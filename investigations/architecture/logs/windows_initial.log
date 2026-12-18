@@ -1,0 +1,54 @@
+start Fri Dec 18 15:14:37 UTC 2026 windows
+mask n 1691 36
+  name assignment  valid      mature       h_age  pc_controlAge    pc_P13  pc_adult  color_adult
+ Bend7        tss  False -552.268402 -539.849122      -0.649261  0.173883  0.345856   150.311312
+Pmepa1        tss  False -330.044545 -115.952470      -0.570852  0.146454 -0.015870  -137.255519
+Adgrl2        tss   True -133.652416  -84.829389      -0.756778  0.373602  0.105694    17.532446
+ Auts2        tss   True  -35.278612  168.158718      -0.003367  0.053117 -0.046575   -64.450570
+Gabra6        tss   True  579.749016  -18.716143       0.587983 -0.074265 -0.082171    -0.633548
+  Ntn1        tss   True -171.566828 -213.799276      -0.134496  0.220188  0.096769    46.430990
+Pced1b        tss  False -903.742583 -829.547116      -0.720067  0.107257 -0.025429    -5.726925
+ Clip4        tss   True -299.322434 -355.271005      -0.977700  0.098925  0.248233    11.253641
+ Pkdcc        tss   True -262.656495 -391.966954      -0.527829  0.126462  0.233889    93.222699
+  Svil        tss  False   32.976654 -152.072251      -0.302190  0.114505  0.280390    58.978372
+ Bend7     center  False -552.268402 -539.849122      -0.649261  0.173883  0.345856   150.311312
+Pmepa1     center  False -330.044545 -115.952470      -0.570852  0.146454 -0.015870  -137.255519
+Adgrl2     center   True -133.652416  -84.829389      -0.756778  0.373602  0.105694    17.532446
+ Auts2     center   True   53.982098  196.368302      -0.084067 -0.026508  0.047617    54.541176
+Gabra6     center   True  579.749016  -18.716143       0.587983 -0.074265 -0.082171    -0.633548
+  Ntn1     center   True -171.566828 -213.799276      -0.134496  0.220188  0.096769    46.430990
+Pced1b     center  False -903.742583 -829.547116      -0.720067  0.107257 -0.025429    -5.726925
+ Clip4     center   True -299.322434 -355.271005      -0.977700  0.098925  0.248233    11.253641
+ Pkdcc     center   True -262.656495 -391.966954      -0.527829  0.126462  0.233889    93.222699
+  Svil     center  False   32.976654 -152.072251      -0.302190  0.114505  0.280390    58.978372
+Index(['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4',
+       'Unnamed: 5', 'Unnamed: 6',
+       'Cell Ranger ARC statistics for 10x Multiome data', 'Unnamed: 8',
+       'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11'],
+      dtype='object')
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'experiment name'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/architecture/code/windows.py", line 55, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/architecture/code/windows.py", line 51, in run
+    write(s[s['experiment name'].str.startswith('dipc-mouse-cerebellum',na=False)],'animals.tsv')
+            ~^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4113, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'experiment name'
+stop Fri Dec 18 15:14:47 UTC 2026 status 1

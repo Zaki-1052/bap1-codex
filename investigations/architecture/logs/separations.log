@@ -1,0 +1,24 @@
+start Fri Dec 18 16:53:40 UTC 2026 separations
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+[['B', 'all', np.int64(1691), np.float64(0.7757500012696109)], ['F', 'all', np.int64(1691), np.float64(0.7633196702108992)], ['B', 'common', np.int64(1455), np.float64(0.7394730776807509)], ['F', 'common', np.int64(1455), np.float64(0.729163704371347)]]
+source partners         outcome adjustment        model      term    n    beta       r  r2_model
+     B      all hmc_interaction        raw near_vs_long long_near 1690  0.3692  0.4872    0.2373
+     B      all hmc_interaction        raw        joint      self 1690 -0.2377 -0.1569    0.3310
+     B      all hmc_interaction        raw        joint  adjacent 1690 -0.2057 -0.1397    0.3310
+     B      all hmc_interaction        raw        joint    second 1690 -0.0229 -0.0271    0.3310
+     B      all hmc_interaction        raw        joint      long 1690  0.3738  0.3958    0.3310
+     B      all hmc_interaction        raw         self      self 1690 -0.2026 -0.2674    0.0715
+     B      all hmc_interaction        raw     adjacent  adjacent 1690 -0.3217 -0.4245    0.1802
+     B      all hmc_interaction        raw       second    second 1690 -0.2665 -0.3516    0.1236
+     B      all hmc_interaction        raw         long      long 1690  0.1865  0.2461    0.0605
+     B      all hmc_interaction   adjusted near_vs_long long_near 1690  0.2212  0.2589    0.0670
+     B      all hmc_interaction   adjusted        joint      self 1690 -0.3986 -0.2453    0.1791
+     B      all hmc_interaction   adjusted        joint  adjacent 1690 -0.0314 -0.0216    0.1791
+     B      all hmc_interaction   adjusted        joint    second 1690  0.0236  0.0286    0.1791
+     B      all hmc_interaction   adjusted        joint      long 1690  0.2908  0.2936    0.1791
+     B      all hmc_interaction   adjusted         self      self 1690 -0.2440 -0.3090    0.0955
+     B      all hmc_interaction   adjusted     adjacent  adjacent 1690 -0.2288 -0.3031    0.0919
+     B      all hmc_interaction   adjusted       second    second 1690 -0.1357 -0.1960    0.0384
+     B      all hmc_interaction   adjusted         long      long 1690  0.0387  0.0478    0.0023
+stop Fri Dec 18 16:53:52 UTC 2026 status 0

@@ -1,0 +1,29 @@
+start Fri Dec 18 15:12:37 UTC 2026 omics summaries run examples
+chr1 1286917 2.4139428944636165e-07
+chr2 807728 2.3730142117983632e-07
+chr3 578089 2.3061052445427777e-07
+chr4 1113536 2.2662800347461598e-07
+chr5 1193055 2.508379992605114e-07
+chr6 821861 2.1689146478820476e-07
+chr7 813511 2.818728148668015e-07
+chr8 921145 2.3584929920161812e-07
+chr9 612722 2.3971807650013943e-07
+chr10 596144 2.301324144582395e-07
+chr11 849945 2.2141578881473833e-07
+chr12 586497 2.4795340891614615e-07
+chr13 771404 2.2847392244784714e-07
+chr14 592178 2.169688002595649e-07
+chr15 351230 1.7351575820612197e-07
+chr16 456392 2.493697621730462e-07
+chr17 684565 4.7458509300213336e-07
+chr18 316452 2.95295706109755e-07
+chr19 322912 2.1854839360457845e-07
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/architecture/code/omics.py", line 167, in <module>
+    if k=='summaries':summaries(load()[0])
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/architecture/code/omics.py", line 52, in summaries
+    assert (nsites>0).all() and vals.notna().all().all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+stop Fri Dec 18 15:12:55 UTC 2026 status 1

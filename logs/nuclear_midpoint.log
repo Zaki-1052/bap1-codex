@@ -1,0 +1,18 @@
+2026-12-18T16:52:39Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/crossing.py 
+3805ed5f249f5dcdec965b38bfeb0b12aac67bc2669bb69f747a7cd21e8d2846  research/investigations/nuclear/crossing.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nuclear/crossing.py", line 145, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/nuclear/crossing.py", line 139, in main
+    outputs.append(measures(panel,d,s,y,ORDER))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/crossing.py", line 98, in measures
+    support.append(dict(**data,**dict(zip(extra.columns,w@extra.to_numpy(float)))))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'strength'
+exit 1 at 2026-12-18T16:53:01Z

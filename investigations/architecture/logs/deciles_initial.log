@@ -1,0 +1,13 @@
+start Fri Dec 18 16:55:19 UTC 2026 deciles
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/architecture/code/deciles.py", line 34, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/architecture/code/deciles.py", line 23, in run
+    boot=sample(0)-sample(9)
+         ^^^^^^^^^
+  File "/data2/codex/research/investigations/architecture/code/deciles.py", line 22, in sample
+    return (draws@(b.T@v[q==j].mean(axis=2)))/(draws@b.sum(axis=0))[:,None]
+            ~~~~~^^~~~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 18 is different from 19)
+stop Fri Dec 18 16:55:23 UTC 2026 status 1

@@ -1,0 +1,16 @@
+start Fri Dec 18 15:35:02 UTC 2026 boundary_checks
+[['S1', 'recovered', np.int64(36480), np.float64(0.9754346175824489)], ['S1', 'old_', np.int64(36480), np.float64(0.18830671350318942)], ['S2', 'recovered', np.int64(36480), np.float64(0.970777399112059)], ['S2', 'old_', np.int64(36480), np.float64(0.1593046479839877)], ['S3', 'recovered', np.int64(36480), np.float64(0.976513603398014)], ['S3', 'old_', np.int64(36480), np.float64(0.15496107947315416)], ['S4', 'recovered', np.int64(36480), np.float64(0.9757443851436529)], ['S4', 'old_', np.int64(36480), np.float64(0.12814129391352405)], ['S5', 'recovered', np.int64(36480), np.float64(0.9713588294793406)], ['S5', 'old_', np.int64(36480), np.float64(0.10588323323936663)], ['delta', 'recovered', np.int64(36480), np.float64(0.9423081291006947)], ['delta', 'old_', np.int64(36480), np.float64(0.13475225418501488)]]
+chr5 S23B center 131987500 peak 131887500 score 1183.7805027
+chr16 S23B center 34287500 peak 34287500 score 1125.2053316
+chr4 S23B center 104512500 peak 104512500 score 865.74437578
+chr15 S23B center 103287500 peak 103287500 score 762.75470937
+matched 36324
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/architecture/code/boundary_checks.py", line 57, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/architecture/code/boundary_checks.py", line 44, in main
+    x=z((data.S4-data.S2).to_numpy())
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Series' object is not callable
+stop Fri Dec 18 15:35:07 UTC 2026 status 1

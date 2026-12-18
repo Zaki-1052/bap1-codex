@@ -40,3 +40,20 @@ source research/code/activate.sh
 ```
 
 Tag-to-sample claims in this note reflect experimental records. They cannot exclude pipetting mistakes or establish the proportions in the final data. I have not used these pooling links for cross-assay mouse-level regression.
+
+## Does the shared H3K36 cohort change the 25 kb result?
+
+The [regional comparison](../contacts/cg_response.md) survives the sample checks. The table gives the improvement in chromosome-held-out Q² after adding a single term to the model with nuclear RNA and the other histone and compartment measurements. Each row uses the same 87,797 intervals in every column. A value of 0.01 means an improvement equivalent to one percentage point of the observed outcome variance.
+
+| Predictor and outcome | Batch 1 DNA only | Batch 2 DNA only | All DNA |
+|---|---:|---:|---:|
+| H2AK119ub change for classified sum | .0323 | .0311 | .0346 |
+| H3K36me2 change for classified sum | .0013 | .0020 | .0018 |
+| PC1 change for 5hmCG share | .0081 | .0089 | .0089 |
+| H2AK119ub change for 5hmCG share | .0001 | <.0001 | .0001 |
+
+The first row improves prediction in 19 of 19 chromosomes in each batch. The H3K36me2 contribution is small in this particular joint model. The batches each leave one observed male and one female pool per genotype, and have different precision. The difference between batch 1 and batch 2 is too small here to justify attributing the association to the shared animals. This test does not exclude an H3K36 contribution through a change shared by another measurement.
+
+With all six H3K36me2 pairs and removal of H3K36me3, the corresponding combined-DNA estimates for H2AK119ub versus the classified sum and PC1 versus 5hmCG share are .0333 and .0085. This addresses the H3K36me3 [specificity concern](../polycomb/README.md) and the S8 label. I reproduced the original pooled five-pair ΔQ² values for both terms to within 10⁻⁸. These comparisons apply to the full regional model. Adjacent-window comparisons answer a different [positional question](../asymmetry/).
+
+[Code](region_test.py) · [Results](results/regional.tsv) · [By chromosome](results/regional_chromosomes.tsv) · [Log](../../logs/cohort_region_test.log). After the [contacts RNA steps](../contacts/reproduce.sh), use the same shell as above and run `"$PY" research/investigations/cohorts/region_test.py` from the workspace root. The first series is labelled five pairs. The `include_me3` field denotes inclusion of H3K36me3. The entry `no_RNA_no_PC` measures the increment of PC1 in the model without RNA.

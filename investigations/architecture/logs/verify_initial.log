@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/architecture/code/finalize.py", line 63, in <module>
+    {'names':names,'manifest':manifest,'verify':verify}[key]()
+  File "/data2/codex/research/investigations/architecture/code/finalize.py", line 49, in verify
+    assert (f.parent/target.split('#')[0]).exists(),(str(f),target)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('/data2/codex/research/investigations/architecture/reproduce.md', 'results/hashes.tsv')

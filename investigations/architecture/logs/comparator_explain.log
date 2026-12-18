@@ -1,0 +1,28 @@
+start Fri Dec 18 15:57:04 UTC 2026 comparator_explain
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+              background model    n  partial_r  baseline_Q2  Q2_with_Chd4     gain   chr_lo   chr_hi
+   sequence_age_identity ridge 1479    0.32631      0.28407       0.36125  0.07718  0.05845  0.09764
+   sequence_age_identity  tree 1479    0.32631      0.29445       0.37492  0.08047  0.05525  0.10964
+     normal_and_baseline ridge 1479    0.17788      0.47398       0.48928  0.01530  0.00780  0.02159
+     normal_and_baseline  tree 1479    0.17788      0.47535       0.50156  0.02621  0.00956  0.04291
+  normal_baseline_deltas ridge 1479    0.00444      0.78249       0.78179 -0.00071 -0.00124 -0.00021
+  normal_baseline_deltas  tree 1479    0.00444      0.74869       0.75281  0.00412  0.00112  0.00772
+normal_baseline_earlyDNA ridge 1479    0.14972      0.61067       0.61879  0.00813  0.00375  0.01241
+normal_baseline_earlyDNA  tree 1479    0.14972      0.59440       0.61132  0.01692  0.00968  0.02510
+                                            partial_r                   slope
+                                                 mean     min     max    mean
+background               adjust                                              
+normal_and_baseline      control_trajectory    0.1115  0.1055  0.1174  0.0806
+                         none                  0.1768  0.1724  0.1813  0.1393
+                         young_level           0.1776  0.1736  0.1819  0.1400
+normal_baseline_deltas   control_trajectory   -0.0722 -0.0822 -0.0621 -0.0343
+                         none                  0.0043 -0.0041  0.0129  0.0023
+                         young_level           0.0002 -0.0076  0.0081  0.0001
+normal_baseline_earlyDNA control_trajectory    0.0865  0.0795  0.0933  0.0548
+                         none                  0.1485  0.1438  0.1534  0.1023
+                         young_level           0.1485  0.1438  0.1534  0.1023
+sequence_age_identity    control_trajectory    0.0712  0.0650  0.0774  0.0535
+                         none                  0.3248  0.3169  0.3322  0.2554
+                         young_level           0.3289  0.3213  0.3361  0.2580
+stop Fri Dec 18 15:57:46 UTC 2026 status 0
