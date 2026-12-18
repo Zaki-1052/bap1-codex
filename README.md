@@ -1,9 +1,13 @@
 <!-- research/README.md -->
 # BAP1 and neuronal maturation
 
-Start with [the findings](FINDINGS.md). The most useful comparisons so far are [which sites normally change with age](investigations/development/README.md), [what happens inside a regulatory element](investigations/spatial/README.md) and [how the local histone and regional Hi-C measurements differ](investigations/contacts/cg_response.md). The [pUC19 finding](investigations/assay_qc/README.md) and [Hi-C direction correction](investigations/contacts/audit.md) have immediate implications for interpreting existing analyses.
+**The answer depends on what is maturing.** In mutants, DNA modification at regulatory centers and broad chromosomal organization can follow different developmental trajectories in the same regions. Start with [the findings](FINDINGS.md), which include the main counterexamples, measured effects, corrections and unresolved questions.
 
-[ATAC and 5hmCG](investigations/specificity/figures/specificity.pdf) · [Granule-cell stages](investigations/lineage/figures/states.pdf) · [Regional comparison](investigations/contacts/figures/cg_axes.pdf) · [Cell mixture](investigations/composition/figures/adult_sum.pdf)
+1. [Normal activity predicts two DNA trajectories](investigations/nuclear/timing.md) · [Figure](investigations/nuclear/figures/core_trajectories.pdf)
+2. [Contact structure versus DNA chemistry](investigations/architecture/README.md) · [Matched regions](investigations/architecture/figures/matched.pdf) · [Enhancer contact preferences](investigations/nuclear/trans.md)
+3. [Why 5hmCG reverses within a few hundred bases](investigations/spatial/README.md) · [Independent ATAC splits](investigations/specificity/figures/specificity.pdf) · [Regional H2AK119ub and RNA](investigations/contacts/cg_response.md) · [Scale and precision](investigations/asymmetry/figures/scale.pdf)
+
+For experimental interpretation, see [the mouse and pool crosswalk](investigations/cohorts/README.md), [pUC19 finding](investigations/assay_qc/README.md), [Hi-C direction correction](investigations/contacts/audit.md), [RNA](investigations/rna/REPORT.md) and [cell mixture test](investigations/composition/README.md).
 
 These are interim results. Estimates refer to mutant minus control cerebellum unless stated. The internal comparisons do not establish a molecular mechanism. See [the latest status](STATUS.md) and [open questions](PLAN.md).
 

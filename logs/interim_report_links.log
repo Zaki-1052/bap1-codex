@@ -1,0 +1,14 @@
+2026-12-18T17:15:16Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/code/review/local_links.py README.md FINDINGS.md memory investigations/nuclear investigations/variant investigations/asymmetry investigations/cohorts investigations/architecture literature 
+84c4490e907b3572f7b262b790e15d11f36706fb6171eabe98e09e1085c09e07  research/code/review/local_links.py
+Markdown files 25 local links 884 missing or out of tree 1
+investigations/cohorts/README.md 59 results/regional_chromosomes.tsv
+Traceback (most recent call last):
+  File "/data2/codex/research/code/review/local_links.py", line 37, in <module>
+    scan(p.parse_args().folders)
+  File "/data2/codex/research/code/review/local_links.py", line 33, in scan
+    if bad:raise ValueError('Unresolved links')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unresolved links
+exit 1 at 2026-12-18T17:15:16Z
