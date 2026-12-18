@@ -1,0 +1,176 @@
+2026-12-18T17:25:35Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/maps.py d8_brd4KD d8_top1-2bKD d14_brd4KD_NovaXP_setB 
+ab5aa9f2a39a60be9727233e5246bdd2cd0a5ae4a428bbae2430f8b68207f1f1  research/investigations/nuclear/maps.py
+2026-12-18T17:25:36.431174+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk --version
+hictk-v2.2.0-bioconda
+begin d8_brd4KD free GiB 92.42915725708008
+2026-12-18T17:25:38.410288+00:00 curl --fail --silent --show-error --retry 5 --location --connect-timeout 20 --speed-limit 10000 --speed-time 150 --continue-at - --output /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic.part https://ftp.ncbi.nlm.nih.gov/geo/series/GSE339nnn/GSE339018/suppl/GSE339018_d8_brd4KD.allValidPairs.hic
+{'label': 'd8_brd4KD', 'source': 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE339nnn/GSE339018/suppl/GSE339018_d8_brd4KD.allValidPairs.hic', 'file': 'GSE339018_d8_brd4KD.allValidPairs.hic', 'size': 1620539243, 'sha256': '81defa59cad513548192f0379e0c64399df5ffe3a496ecf713aef7b20922257a'}
+2026-12-18T17:27:07.733385+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk dump /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic --table resolutions
+resolutions 5000
+10000
+25000
+50000
+100000
+250000
+500000
+1000000
+2500000
+
+2026-12-18T17:27:10.019560+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk dump /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic --table normalizations --resolution 25000
+normalization KR
+VC
+VC_SQRT
+
+2026-12-18T17:27:12.298070+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk validate /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic
+[2026-12-18 17:27:14.223] [info]: Running hictk v2.2.0-bioconda
+### SUCCESS: "/data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic" is a valid .hic file.
+{
+    "format": "hic",
+    "is_valid_hic": true,
+    "uri": "/data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic"
+}
+2026-12-18T17:27:19.471406+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk convert /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic /data2/codex/work/scratch/nuclear/d8_brd4KD.25000.partial.cool -r 25000 --tmpdir /data2/codex/work/scratch/nuclear
+[2026-12-18 17:27:20.943] [info]: Running hictk v2.2.0-bioconda
+[2026-12-18 17:27:20.943] [info]: Converting /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic to /data2/codex/work/scratch/nuclear/d8_brd4KD.25000.partial.cool (hic -> cool)...
+[2026-12-18 17:27:20.943] [info]: inferring count type for file "/data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic"...
+[2026-12-18 17:27:21.215] [info]: detected count_type=int
+[2026-12-18 17:27:21.255] [info]: [25000] begin processing 25000bp matrix...
+[2026-12-18 17:27:25.827] [info]: [25000] processing 1:105325000-105350000 at 2191060 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:27:30.631] [info]: [25000] processing 2:28900000-28925000 at 2081165 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:27:36.427] [info]: [25000] processing 2:142650000-142675000 at 1725923 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:27:40.943] [info]: [25000] processing 3:84725000-84750000 at 2213859 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:27:45.983] [info]: [25000] processing 4:57075000-57100000 at 1984521 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:27:50.447] [info]: [25000] processing 5:35100000-35125000 at 2240143 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:27:56.083] [info]: [25000] processing 6:21075000-21100000 at 1775253 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:01.495] [info]: [25000] processing 7:24450000-24475000 at 1847063 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:05.951] [info]: [25000] processing 8:25425000-25450000 at 2245173 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:10.236] [info]: [25000] processing 9:46250000-46275000 at 2335357 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:14.756] [info]: [25000] processing 10:77850000-77875000 at 2212879 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:19.312] [info]: [25000] processing 12:10225000-10250000 at 2193945 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:23.980] [info]: [25000] processing 13:94200000-94225000 at 2143623 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:29.096] [info]: [25000] processing 16:3750000-3775000 at 1955034 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:33.628] [info]: [25000] processing 19:31225000-31250000 at 2206531 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:28:36.396] [info]: [25000] processing KR normalization vector...
+[2026-12-18 17:28:36.648] [info]: [25000] processing VC normalization vector...
+[2026-12-18 17:28:36.860] [info]: [25000] processing VC_SQRT normalization vector...
+[2026-12-18 17:28:38.476] [info]: [25000] DONE! Processed 154590536 pixels across 22 chromosomes in 77.22s
+[2026-12-18 17:28:38.476] [info]: DONE! Processed 1 resolution(s) in 77.53s!
+[2026-12-18 17:28:38.476] [info]: /data2/codex/work/scratch/nuclear/GSE339018_d8_brd4KD.allValidPairs.hic size: 1620.54 MB
+[2026-12-18 17:28:38.476] [info]: /data2/codex/work/scratch/nuclear/d8_brd4KD.25000.partial.cool size: 200.42 MB
+2026-12-18T17:28:39.206715+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk validate /data2/codex/work/scratch/nuclear/d8_brd4KD.25000.partial.cool --validate-index --validate-pixels
+[2026-12-18 17:28:40.572] [info]: Running hictk v2.2.0-bioconda
+### SUCCESS: "/data2/codex/work/scratch/nuclear/d8_brd4KD.25000.partial.cool" is a valid .cool file.
+{
+    "bin_table_dtypes_ok": true,
+    "bin_table_num_invalid_bins": 0,
+    "bin_table_shape_ok": true,
+    "file_was_properly_closed": true,
+    "format": "cool",
+    "index_is_valid": true,
+    "is_hdf5": true,
+    "is_valid_cooler": true,
+    "missing_groups": [],
+    "missing_or_invalid_bin_type_attr": false,
+    "missing_or_invalid_format_attr": false,
+    "pixels_are_sorted": true,
+    "pixels_are_symmetric_upper": true,
+    "pixels_are_unique": true,
+    "pixels_have_valid_counts": true,
+    "unable_to_open_file": false,
+    "uri": "/data2/codex/work/scratch/nuclear/d8_brd4KD.25000.partial.cool"
+}
+{'label': 'd8_brd4KD', 'input': '81defa59cad513548192f0379e0c64399df5ffe3a496ecf713aef7b20922257a', 'resolution': 25000, 'records': 154495268, 'total': 286078569.0, 'bins': ['KR', 'VC', 'VC_SQRT', 'chrom', 'end', 'start'], 'size': 200418718, 'sha256': '7d38be39df970b96d7ee28cd5bc611b25ff27c8ebd439e5651fad34f8dcc248e'}
+begin d8_top1-2bKD free GiB 100.30422973632812
+2026-12-18T17:29:09.629448+00:00 curl --fail --silent --show-error --retry 5 --location --connect-timeout 20 --speed-limit 10000 --speed-time 150 --continue-at - --output /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic.part https://ftp.ncbi.nlm.nih.gov/geo/series/GSE339nnn/GSE339018/suppl/GSE339018_d8_top1-2bKD.allValidPairs.hic
+{'label': 'd8_top1-2bKD', 'source': 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE339nnn/GSE339018/suppl/GSE339018_d8_top1-2bKD.allValidPairs.hic', 'file': 'GSE339018_d8_top1-2bKD.allValidPairs.hic', 'size': 1478529476, 'sha256': '670c9323bd0321d66906994851f6140e03a6f5ef0bc88d03f9b11d34118f6684'}
+2026-12-18T17:30:29.832673+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk dump /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic --table resolutions
+resolutions 5000
+10000
+25000
+50000
+100000
+250000
+500000
+1000000
+2500000
+
+2026-12-18T17:30:32.434605+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk dump /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic --table normalizations --resolution 25000
+normalization KR
+VC
+VC_SQRT
+
+2026-12-18T17:30:34.542638+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk validate /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic
+[2026-12-18 17:30:35.698] [info]: Running hictk v2.2.0-bioconda
+### SUCCESS: "/data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic" is a valid .hic file.
+{
+    "format": "hic",
+    "is_valid_hic": true,
+    "uri": "/data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic"
+}
+2026-12-18T17:30:40.393895+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk convert /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic /data2/codex/work/scratch/nuclear/d8_top1-2bKD.25000.partial.cool -r 25000 --tmpdir /data2/codex/work/scratch/nuclear
+[2026-12-18 17:30:42.230] [info]: Running hictk v2.2.0-bioconda
+[2026-12-18 17:30:42.234] [info]: Converting /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic to /data2/codex/work/scratch/nuclear/d8_top1-2bKD.25000.partial.cool (hic -> cool)...
+[2026-12-18 17:30:42.234] [info]: inferring count type for file "/data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic"...
+[2026-12-18 17:30:42.494] [info]: detected count_type=int
+[2026-12-18 17:30:42.534] [info]: [25000] begin processing 25000bp matrix...
+[2026-12-18 17:30:46.886] [info]: [25000] processing 1:124950000-124975000 at 2307870 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:30:51.298] [info]: [25000] processing 2:53725000-53750000 at 2265519 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:30:56.170] [info]: [25000] processing 3:10275000-10300000 at 2052967 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:00.567] [info]: [25000] processing 3:153150000-153175000 at 2275831 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:05.659] [info]: [25000] processing 4:142075000-142100000 at 1963094 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:10.339] [info]: [25000] processing 5:136075000-136100000 at 2138123 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:16.111] [info]: [25000] processing 6:140175000-140200000 at 1731902 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:22.535] [info]: [25000] processing 8:21950000-21975000 at 1557390 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:29.099] [info]: [25000] processing 9:56675000-56700000 at 1523461 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:35.635] [info]: [25000] processing 10:116200000-116225000 at 1529754 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:41.215] [info]: [25000] processing 12:65150000-65175000 at 1792436 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:47.923] [info]: [25000] processing 14:69700000-69725000 at 1490757 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:53.555] [info]: [25000] processing 17:44550000-44575000 at 1776514 pixels/s (cache hit rate 0.00%)...
+[2026-12-18 17:31:59.088] [info]: [25000] processing KR normalization vector...
+[2026-12-18 17:31:59.304] [info]: [25000] processing VC normalization vector...
+[2026-12-18 17:31:59.592] [info]: [25000] processing VC_SQRT normalization vector...
+[2026-12-18 17:32:01.988] [info]: [25000] DONE! Processed 138709942 pixels across 22 chromosomes in 79.45s
+[2026-12-18 17:32:01.988] [info]: DONE! Processed 1 resolution(s) in 79.75s!
+[2026-12-18 17:32:01.988] [info]: /data2/codex/work/scratch/nuclear/GSE339018_d8_top1-2bKD.allValidPairs.hic size: 1478.53 MB
+[2026-12-18 17:32:01.988] [info]: /data2/codex/work/scratch/nuclear/d8_top1-2bKD.25000.partial.cool size: 181.57 MB
+2026-12-18T17:32:02.730699+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/hictk hictk validate /data2/codex/work/scratch/nuclear/d8_top1-2bKD.25000.partial.cool --validate-index --validate-pixels
+[2026-12-18 17:32:04.524] [info]: Running hictk v2.2.0-bioconda
+### SUCCESS: "/data2/codex/work/scratch/nuclear/d8_top1-2bKD.25000.partial.cool" is a valid .cool file.
+{
+    "bin_table_dtypes_ok": true,
+    "bin_table_num_invalid_bins": 0,
+    "bin_table_shape_ok": true,
+    "file_was_properly_closed": true,
+    "format": "cool",
+    "index_is_valid": true,
+    "is_hdf5": true,
+    "is_valid_cooler": true,
+    "missing_groups": [],
+    "missing_or_invalid_bin_type_attr": false,
+    "missing_or_invalid_format_attr": false,
+    "pixels_are_sorted": true,
+    "pixels_are_symmetric_upper": true,
+    "pixels_are_unique": true,
+    "pixels_have_valid_counts": true,
+    "unable_to_open_file": false,
+    "uri": "/data2/codex/work/scratch/nuclear/d8_top1-2bKD.25000.partial.cool"
+}
+{'label': 'd8_top1-2bKD', 'input': '670c9323bd0321d66906994851f6140e03a6f5ef0bc88d03f9b11d34118f6684', 'resolution': 25000, 'records': 138654971, 'total': 266826653.0, 'bins': ['KR', 'VC', 'VC_SQRT', 'chrom', 'end', 'start'], 'size': 181566065, 'sha256': '7ffaa31a21e3d3abd9802651f5522c6e6e3759d7c52ffe72ed05128ab87ddfc8'}
+begin d14_brd4KD_NovaXP_setB free GiB 99.20116806030273
+2026-12-18T17:32:35.733235+00:00 curl --fail --silent --show-error --retry 5 --location --connect-timeout 20 --speed-limit 10000 --speed-time 150 --continue-at - --output /data2/codex/work/scratch/nuclear/GSE339018_d14_brd4KD_NovaXP_setB.allValidPairs.hic.part https://ftp.ncbi.nlm.nih.gov/geo/series/GSE339nnn/GSE339018/suppl/GSE339018_d14_brd4KD_NovaXP_setB.allValidPairs.hic
+curl: (18) transfer closed with 493311694 bytes remaining to read
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nuclear/maps.py", line 95, in <module>
+    record=get_map(group)
+           ^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/maps.py", line 43, in get_map
+    run(['curl','--fail','--silent','--show-error','--retry','5','--location',
+  File "/data2/codex/research/investigations/nuclear/maps.py", line 18, in run
+    return subprocess.run(cmd,check=True,text=True,cwd=TEMP,stdout=subprocess.PIPE if capture else None).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl', '--fail', '--silent', '--show-error', '--retry', '5', '--location', '--connect-timeout', '20', '--speed-limit', '10000', '--speed-time', '150', '--continue-at', '-', '--output', '/data2/codex/work/scratch/nuclear/GSE339018_d14_brd4KD_NovaXP_setB.allValidPairs.hic.part', 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE339nnn/GSE339018/suppl/GSE339018_d14_brd4KD_NovaXP_setB.allValidPairs.hic']' returned non-zero exit status 18.
+exit 1 at 2026-12-18T17:35:02Z

@@ -1,0 +1,53 @@
+2026-12-18T17:41:47Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/forecast.py lab100 trees mean 
+5dce211b6939b1b23379d3964e4f8a3825a09b53505f643cb658a79feaa4aea4  research/investigations/long_genes/forecast.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+sklearn 1.10.0
+running {'cohort': 'mean', 'method': 'trees', 'n': 1511, 'input_n': 1531}
+sequence [np.float64(0.024), np.float64(0.001), np.float64(0.014), np.float64(0.032)]
+reference_states [np.float64(0.51), np.float64(0.309), np.float64(0.469), np.float64(0.514)]
+initial [np.float64(0.529), np.float64(0.327), np.float64(0.491), np.float64(0.539)]
+initial_RNA [np.float64(0.613), np.float64(0.389), np.float64(0.589), np.float64(0.608)]
+initial_DNA [np.float64(0.595), np.float64(0.371), np.float64(0.55), np.float64(0.603)]
+prior [np.float64(0.655), np.float64(0.468), np.float64(0.636), np.float64(0.652)]
+plus_late [np.float64(0.701), np.float64(0.545), np.float64(0.713), np.float64(0.681)]
+plus_current [np.float64(0.761), np.float64(0.615), np.float64(0.775), np.float64(0.746)]
+prior_no_RNA [np.float64(0.628), np.float64(0.46), np.float64(0.61), np.float64(0.629)]
+prior_no_DNA [np.float64(0.638), np.float64(0.467), np.float64(0.629), np.float64(0.634)]
+prior_no_structure [np.float64(0.649), np.float64(0.472), np.float64(0.64), np.float64(0.641)]
+prior_no_ac [np.float64(0.646), np.float64(0.447), np.float64(0.619), np.float64(0.646)]
+prior_no_ub [np.float64(0.652), np.float64(0.451), np.float64(0.629), np.float64(0.65)]
+prior_no_me3 [np.float64(0.65), np.float64(0.466), np.float64(0.632), np.float64(0.647)]
+plus_late_no_RNA [np.float64(0.688), np.float64(0.544), np.float64(0.702), np.float64(0.669)]
+plus_current_no_RNA [np.float64(0.755), np.float64(0.61), np.float64(0.769), np.float64(0.742)]
+plus_current_no_DNA [np.float64(0.748), np.float64(0.615), np.float64(0.767), np.float64(0.732)]
+plus_late_no_adult_RNA [np.float64(0.654), np.float64(0.468), np.float64(0.635), np.float64(0.65)]
+plus_current_no_adult_RNA [np.float64(0.743), np.float64(0.6), np.float64(0.755), np.float64(0.736)]
+plus_current_no_adult_structure [np.float64(0.742), np.float64(0.618), np.float64(0.771), np.float64(0.716)]
+plus_current_no_adult_ub [np.float64(0.761), np.float64(0.607), np.float64(0.773), np.float64(0.746)]
+plus_current_no_adult_ac [np.float64(0.759), np.float64(0.591), np.float64(0.761), np.float64(0.746)]
+outcome              hmc      mc   share   total
+addition                                        
+DNA_only          0.0640  0.0594  0.0665  0.0443
+RNA_only          0.0691  0.0985  0.0844  0.0618
+after_late_RNA    0.0121  0.0111  0.0129  0.0016
+after_recent_DNA  0.0138  0.0076  0.0124  0.0001
+after_recent_RNA  0.0039  0.0059  0.0054  0.0049
+before_DNA        0.0175  0.0073  0.0167  0.0012
+before_RNA        0.0228  0.0257  0.0275  0.0078
+before_ac         0.0061  0.0174  0.0089  0.0208
+before_me3        0.0049  0.0040  0.0052  0.0023
+before_pc         0.0108 -0.0046  0.0057 -0.0034
+before_ub         0.0019  0.0068  0.0029  0.0170
+initial           0.0251  0.0217  0.0188  0.0180
+late_RNA          0.0305  0.0779  0.0474  0.0774
+prior_all         0.1125  0.1450  0.1262  0.1412
+recent_RNA        0.0098  0.0203  0.0174  0.0152
+recent_ac         0.0001  0.0137  0.0015  0.0237
+recent_all        0.0941  0.1390  0.1058  0.1468
+recent_pc         0.0297  0.0037  0.0185 -0.0028
+recent_ub        -0.0004  0.0014 -0.0004  0.0078
+reference         0.4825  0.4552  0.4860  0.3075
+exit 0 at 2026-12-18T17:45:58Z

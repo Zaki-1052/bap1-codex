@@ -1,0 +1,26 @@
+2026-12-18T17:10:00Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/single.py --threads 3 
+8f01b77b45bd3cb7f51d0e0339ad0a79501df55bece33ff95bdfddb17f9e71cd  research/investigations/nuclear/single.py
+2026-12-18T17:10:01.369729+00:00 parser sha256 6e76595db34f35b07bc4295e4440648024f641bb9125ff6bb43743f33afba71f
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+frank_runs.tsv 19916
+2026-12-18T17:10:01.457258+00:00 archive 35bc76790333a7733cce5ff62ade340efd19ad66a045d69568aec44ebd119ef9 samples 039ebc8b2e6a1ecb681d2a9c41768da6b49d3d0918954bfa2daecbdf16314eca https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA259371&result=read_run&format=tsv&fields=run_accession%2Csample_accession%2Cexperiment_accession%2Cexperiment_title%2Clibrary_layout%2Cfastq_ftp%2Cfastq_bytes%2Cfastq_md5%2Cread_count%2Cbase_count
+2026-12-18T17:10:01.459507+00:00 download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR399/003/SRR3993163/SRR3993163.fastq.gz
+curl: (56) OpenSSL SSL_read: OpenSSL/3.5.4: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+2026-12-18T17:26:46.827014+00:00 transfer status SRR3993163 0 0
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nuclear/single.py", line 100, in <module>
+    write(pd.DataFrame([align(q,args.threads) for q in meta.itertuples()]),TAB/'frank_realignments.tsv')
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/single.py", line 63, in align
+    assert digest==q.fastq_md5 and fq.stat().st_size==int(q.fastq_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T17:26:48Z

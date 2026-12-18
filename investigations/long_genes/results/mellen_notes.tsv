@@ -1,0 +1,319 @@
+series	unit	field	text
+GSE95599	GSE95599	!Series_title	5-hydroxymethylcytosine Accumulation in Postmitotic Neurons Results in Functional Demethylation of Expressed Genes [MethylC-Seq and oxBS-Seq]
+GSE95599	GSE95599	!Series_summary	5-hydroxymethylcytosine (5hmC) occurs at maximal levels in postmitotic neurons where its accumulation is cell specific and correlated with gene expression. Here we demonstrate that the distribution of 5hmC in CG and non-CG dinucleotides is distinct, and that it reflects the binding specificity and genome occupancy of methylcytosine binding protein 2 (MeCP2). In expressed gene bodies, accumulation of 5hmCG acts in opposition to 5mCG resulting in “functional” demethylation and diminished MeCP2 binding, thus facilitating transcription. Non-CG hydroxymethylation occurs predominantly in CA dinucleotides (5hmCA) and it accumulates in regions flanking active enhancers. In these domains, oxidation of 5mCA to 5hmCA does not alter MeCP2 binding or expression of adjacent genes. We conclude that the role of 5-hydroxymethylcytosine in postmitotic neurons is to functionally demethylate expressed gene bodies while retaining the role of MeCP2 in chromatin organization.
+GSE95599	GSE95599	!Series_overall_design	Examination of methylation and hydroxymethylation per context in cerebellar granule cells and their function in MeCP2 binding.
+GSE95599	GSE95599	!Series_overall_design	MethylC-Seq oxBS-Seq dataset.
+GSE95599	GSM2517044	!Sample_title	MethylC granule cells replica1
+GSE95599	GSM2517044	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95599	GSM2517044	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95599	GSM2517044	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95599	GSM2517044	!Sample_characteristics_ch1	dna oxidation: NO
+GSE95599	GSM2517044	!Sample_data_processing	Sequencing data were aligned to UCSC mm10 Mus musculus genome using bsmap aligner (v2.87) (Xi and Li, 2009) with default parameters and un-stranded configuration, allowing read length * 8% number of mismaches.
+GSE95599	GSM2517044	!Sample_data_processing	MOABS (Sun et al., 2014) methylation ratio calling module (mcall) was used to summarize the methylation levels of individual cytosines.
+GSE95599	GSM2517044	!Sample_data_processing	Files were further processed using SAMtools (Li et al., 2009) and BEDtools (Quinlan and Hall, 2010).
+GSE95599	GSM2517044	!Sample_data_processing	Only good-quality base calls (Phred score of 20 or greater) and total read count greater than 5 per site were considered.  Each base call was paired between MethylC-Seq and oxBS-Seq per replica and 5hmC estimated by the difference between the two fractions of modification. Negative values were then removed from the analysis. DNA methylation analysis is based on the level (5(h)mCG/CG, or 5(h)mCA/CA, which are estimates of the fraction of cytosines in the sequenced population that are methylated.
+GSE95599	GSM2517044	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95599	GSM2517044	!Sample_data_processing	Genome_build: mm10
+GSE95599	GSM2517044	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where average percentage of cytosine modifications per CG and CA context are indicated. Technical and biological MethylC-Seq and oxBS-Seq replicas were merged in a single biological replicas before processing. Base calls with less than 5 total reads or more than 100 total reads were eliminated from the analysis. HOMER (v4.8)scripts were used for quantification of percentage of modification in autosomal transcripts.
+GSE95599	GSM2517044	!Sample_library_strategy	Bisulfite-Seq
+GSE95599	GSM2517045	!Sample_title	MethylC granule cells replica2
+GSE95599	GSM2517045	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95599	GSM2517045	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95599	GSM2517045	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95599	GSM2517045	!Sample_characteristics_ch1	dna oxidation: NO
+GSE95599	GSM2517045	!Sample_data_processing	Sequencing data were aligned to UCSC mm10 Mus musculus genome using bsmap aligner (v2.87) (Xi and Li, 2009) with default parameters and un-stranded configuration, allowing read length * 8% number of mismaches.
+GSE95599	GSM2517045	!Sample_data_processing	MOABS (Sun et al., 2014) methylation ratio calling module (mcall) was used to summarize the methylation levels of individual cytosines.
+GSE95599	GSM2517045	!Sample_data_processing	Files were further processed using SAMtools (Li et al., 2009) and BEDtools (Quinlan and Hall, 2010).
+GSE95599	GSM2517045	!Sample_data_processing	Only good-quality base calls (Phred score of 20 or greater) and total read count greater than 5 per site were considered.  Each base call was paired between MethylC-Seq and oxBS-Seq per replica and 5hmC estimated by the difference between the two fractions of modification. Negative values were then removed from the analysis. DNA methylation analysis is based on the level (5(h)mCG/CG, or 5(h)mCA/CA, which are estimates of the fraction of cytosines in the sequenced population that are methylated.
+GSE95599	GSM2517045	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95599	GSM2517045	!Sample_data_processing	Genome_build: mm10
+GSE95599	GSM2517045	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where average percentage of cytosine modifications per CG and CA context are indicated. Technical and biological MethylC-Seq and oxBS-Seq replicas were merged in a single biological replicas before processing. Base calls with less than 5 total reads or more than 100 total reads were eliminated from the analysis. HOMER (v4.8)scripts were used for quantification of percentage of modification in autosomal transcripts.
+GSE95599	GSM2517045	!Sample_library_strategy	Bisulfite-Seq
+GSE95599	GSM2517046	!Sample_title	MethylC granule cells replica3
+GSE95599	GSM2517046	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95599	GSM2517046	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95599	GSM2517046	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95599	GSM2517046	!Sample_characteristics_ch1	dna oxidation: NO
+GSE95599	GSM2517046	!Sample_data_processing	Sequencing data were aligned to UCSC mm10 Mus musculus genome using bsmap aligner (v2.87) (Xi and Li, 2009) with default parameters and un-stranded configuration, allowing read length * 8% number of mismaches.
+GSE95599	GSM2517046	!Sample_data_processing	MOABS (Sun et al., 2014) methylation ratio calling module (mcall) was used to summarize the methylation levels of individual cytosines.
+GSE95599	GSM2517046	!Sample_data_processing	Files were further processed using SAMtools (Li et al., 2009) and BEDtools (Quinlan and Hall, 2010).
+GSE95599	GSM2517046	!Sample_data_processing	Only good-quality base calls (Phred score of 20 or greater) and total read count greater than 5 per site were considered.  Each base call was paired between MethylC-Seq and oxBS-Seq per replica and 5hmC estimated by the difference between the two fractions of modification. Negative values were then removed from the analysis. DNA methylation analysis is based on the level (5(h)mCG/CG, or 5(h)mCA/CA, which are estimates of the fraction of cytosines in the sequenced population that are methylated.
+GSE95599	GSM2517046	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95599	GSM2517046	!Sample_data_processing	Genome_build: mm10
+GSE95599	GSM2517046	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where average percentage of cytosine modifications per CG and CA context are indicated. Technical and biological MethylC-Seq and oxBS-Seq replicas were merged in a single biological replicas before processing. Base calls with less than 5 total reads or more than 100 total reads were eliminated from the analysis. HOMER (v4.8)scripts were used for quantification of percentage of modification in autosomal transcripts.
+GSE95599	GSM2517046	!Sample_library_strategy	Bisulfite-Seq
+GSE95599	GSM2517047	!Sample_title	oxBS granule cells replica1
+GSE95599	GSM2517047	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95599	GSM2517047	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95599	GSM2517047	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95599	GSM2517047	!Sample_characteristics_ch1	dna oxidation: YES
+GSE95599	GSM2517047	!Sample_data_processing	Library strategy: oxBS-Seq
+GSE95599	GSM2517047	!Sample_data_processing	Sequencing data were aligned to UCSC mm10 Mus musculus genome using bsmap aligner (v2.87) (Xi and Li, 2009) with default parameters and un-stranded configuration, allowing read length * 8% number of mismaches.
+GSE95599	GSM2517047	!Sample_data_processing	MOABS (Sun et al., 2014) methylation ratio calling module (mcall) was used to summarize the methylation levels of individual cytosines.
+GSE95599	GSM2517047	!Sample_data_processing	Files were further processed using SAMtools (Li et al., 2009) and BEDtools (Quinlan and Hall, 2010).
+GSE95599	GSM2517047	!Sample_data_processing	Only good-quality base calls (Phred score of 20 or greater) and total read count greater than 5 per site were considered.  Each base call was paired between MethylC-Seq and oxBS-Seq per replica and 5hmC estimated by the difference between the two fractions of modification. Negative values were then removed from the analysis. DNA methylation analysis is based on the level (5(h)mCG/CG, or 5(h)mCA/CA, which are estimates of the fraction of cytosines in the sequenced population that are methylated.
+GSE95599	GSM2517047	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95599	GSM2517047	!Sample_data_processing	Genome_build: mm10
+GSE95599	GSM2517047	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where average percentage of cytosine modifications per CG and CA context are indicated. Technical and biological MethylC-Seq and oxBS-Seq replicas were merged in a single biological replicas before processing. Base calls with less than 5 total reads or more than 100 total reads were eliminated from the analysis. HOMER (v4.8)scripts were used for quantification of percentage of modification in autosomal transcripts.
+GSE95599	GSM2517047	!Sample_library_strategy	OTHER
+GSE95599	GSM2517048	!Sample_title	oxBS granule cells replica2
+GSE95599	GSM2517048	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95599	GSM2517048	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95599	GSM2517048	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95599	GSM2517048	!Sample_characteristics_ch1	dna oxidation: YES
+GSE95599	GSM2517048	!Sample_data_processing	Library strategy: oxBS-Seq
+GSE95599	GSM2517048	!Sample_data_processing	Sequencing data were aligned to UCSC mm10 Mus musculus genome using bsmap aligner (v2.87) (Xi and Li, 2009) with default parameters and un-stranded configuration, allowing read length * 8% number of mismaches.
+GSE95599	GSM2517048	!Sample_data_processing	MOABS (Sun et al., 2014) methylation ratio calling module (mcall) was used to summarize the methylation levels of individual cytosines.
+GSE95599	GSM2517048	!Sample_data_processing	Files were further processed using SAMtools (Li et al., 2009) and BEDtools (Quinlan and Hall, 2010).
+GSE95599	GSM2517048	!Sample_data_processing	Only good-quality base calls (Phred score of 20 or greater) and total read count greater than 5 per site were considered.  Each base call was paired between MethylC-Seq and oxBS-Seq per replica and 5hmC estimated by the difference between the two fractions of modification. Negative values were then removed from the analysis. DNA methylation analysis is based on the level (5(h)mCG/CG, or 5(h)mCA/CA, which are estimates of the fraction of cytosines in the sequenced population that are methylated.
+GSE95599	GSM2517048	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95599	GSM2517048	!Sample_data_processing	Genome_build: mm10
+GSE95599	GSM2517048	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where average percentage of cytosine modifications per CG and CA context are indicated. Technical and biological MethylC-Seq and oxBS-Seq replicas were merged in a single biological replicas before processing. Base calls with less than 5 total reads or more than 100 total reads were eliminated from the analysis. HOMER (v4.8)scripts were used for quantification of percentage of modification in autosomal transcripts.
+GSE95599	GSM2517048	!Sample_library_strategy	OTHER
+GSE95599	GSM2517049	!Sample_title	oxBS granule cells replica3
+GSE95599	GSM2517049	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95599	GSM2517049	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95599	GSM2517049	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95599	GSM2517049	!Sample_characteristics_ch1	dna oxidation: YES
+GSE95599	GSM2517049	!Sample_data_processing	Library strategy: oxBS-Seq
+GSE95599	GSM2517049	!Sample_data_processing	Sequencing data were aligned to UCSC mm10 Mus musculus genome using bsmap aligner (v2.87) (Xi and Li, 2009) with default parameters and un-stranded configuration, allowing read length * 8% number of mismaches.
+GSE95599	GSM2517049	!Sample_data_processing	MOABS (Sun et al., 2014) methylation ratio calling module (mcall) was used to summarize the methylation levels of individual cytosines.
+GSE95599	GSM2517049	!Sample_data_processing	Files were further processed using SAMtools (Li et al., 2009) and BEDtools (Quinlan and Hall, 2010).
+GSE95599	GSM2517049	!Sample_data_processing	Only good-quality base calls (Phred score of 20 or greater) and total read count greater than 5 per site were considered.  Each base call was paired between MethylC-Seq and oxBS-Seq per replica and 5hmC estimated by the difference between the two fractions of modification. Negative values were then removed from the analysis. DNA methylation analysis is based on the level (5(h)mCG/CG, or 5(h)mCA/CA, which are estimates of the fraction of cytosines in the sequenced population that are methylated.
+GSE95599	GSM2517049	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95599	GSM2517049	!Sample_data_processing	Genome_build: mm10
+GSE95599	GSM2517049	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where average percentage of cytosine modifications per CG and CA context are indicated. Technical and biological MethylC-Seq and oxBS-Seq replicas were merged in a single biological replicas before processing. Base calls with less than 5 total reads or more than 100 total reads were eliminated from the analysis. HOMER (v4.8)scripts were used for quantification of percentage of modification in autosomal transcripts.
+GSE95599	GSM2517049	!Sample_library_strategy	OTHER
+GSE95583	GSE95583	!Series_title	5-hydroxymethylcytosine Accumulation in Postmitotic Neurons Results in Functional Demethylation of Expressed Genes [nuclear RNA-Seq]
+GSE95583	GSE95583	!Series_summary	5-hydroxymethylcytosine (5hmC) occurs at maximal levels in postmitotic neurons where its accumulation is cell specific and correlated with gene expression. Here we demonstrate that the distribution of 5hmC in CG and non-CG dinucleotides is distinct, and that it reflects the binding specificity and genome occupancy of methylcytosine binding protein 2 (MeCP2). In expressed gene bodies, accumulation of 5hmCG acts in opposition to 5mCG resulting in “functional” demethylation and diminished MeCP2 binding, thus facilitating transcription. Non-CG hydroxymethylation occurs predominantly in CA dinucleotides (5hmCA) and it accumulates in regions flanking active enhancers. In these domains, oxidation of 5mCA to 5hmCA does not alter MeCP2 binding or expression of adjacent genes. We conclude that the role of 5-hydroxymethylcytosine in postmitotic neurons is to functionally demethylate expressed gene bodies while retaining the role of MeCP2 in chromatin organization.
+GSE95583	GSE95583	!Series_overall_design	Examination of genome wide cytosine methylation and hydroxymethylation per context in cerebellar granule cells and their function in MeCP2 binding.
+GSE95583	GSE95583	!Series_overall_design	Nuclear RNA-Seq dataset.
+GSE95583	GSM2516767	!Sample_title	nuclear RNA granule cells r1
+GSE95583	GSM2516767	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95583	GSM2516767	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95583	GSM2516767	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95583	GSM2516767	!Sample_description	Nuclear_RNA_GC_MellenM_genes.bed.txt
+GSE95583	GSM2516767	!Sample_description	Barcode: CGATGT
+GSE95583	GSM2516767	!Sample_data_processing	50 bp single end sequencing data were aligned to mm10 Mus musculus genome using STAR (v2.4.2a) (Dobin et al., 2013) and processed with SAMtools (Li et al., 2009).
+GSE95583	GSM2516767	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for quality control and to quantify gene expression in gene bodies allowing multiple isoforms per gene.
+GSE95583	GSM2516767	!Sample_data_processing	Genome_build: mm10
+GSE95583	GSM2516767	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the mean RPKM values per transcript are indicated, calculated with HOMER. The magnitude and direction of gene expression dysregulation in  Dnmt3acko compared to the wt IS defined  as the effect size   Z=(M(ko)-M(wt))/√([SD(ko)+SD(wt)]/2). This metric compares the extent of difference between mean Dnmt3acko expression and wt expression (in Reads per Kilobase per Million- RPKM) per each gene, scaled by the degree of variation of both phenotypes.
+GSE95583	GSM2516767	!Sample_library_strategy	RNA-Seq
+GSE95583	GSM2516768	!Sample_title	nuclear RNA granule cells r2
+GSE95583	GSM2516768	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95583	GSM2516768	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95583	GSM2516768	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95583	GSM2516768	!Sample_description	Nuclear_RNA_GC_MellenM_genes.bed.txt
+GSE95583	GSM2516768	!Sample_description	Barcode: CAGATC
+GSE95583	GSM2516768	!Sample_data_processing	50 bp single end sequencing data were aligned to mm10 Mus musculus genome using STAR (v2.4.2a) (Dobin et al., 2013) and processed with SAMtools (Li et al., 2009).
+GSE95583	GSM2516768	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for quality control and to quantify gene expression in gene bodies allowing multiple isoforms per gene.
+GSE95583	GSM2516768	!Sample_data_processing	Genome_build: mm10
+GSE95583	GSM2516768	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the mean RPKM values per transcript are indicated, calculated with HOMER. The magnitude and direction of gene expression dysregulation in  Dnmt3acko compared to the wt IS defined  as the effect size   Z=(M(ko)-M(wt))/√([SD(ko)+SD(wt)]/2). This metric compares the extent of difference between mean Dnmt3acko expression and wt expression (in Reads per Kilobase per Million- RPKM) per each gene, scaled by the degree of variation of both phenotypes.
+GSE95583	GSM2516768	!Sample_library_strategy	RNA-Seq
+GSE95583	GSM2516769	!Sample_title	nuclear RNA granule cells r3
+GSE95583	GSM2516769	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95583	GSM2516769	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95583	GSM2516769	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95583	GSM2516769	!Sample_description	Nuclear_RNA_GC_MellenM_genes.bed.txt
+GSE95583	GSM2516769	!Sample_description	Barcode: GTGAAA
+GSE95583	GSM2516769	!Sample_data_processing	50 bp single end sequencing data were aligned to mm10 Mus musculus genome using STAR (v2.4.2a) (Dobin et al., 2013) and processed with SAMtools (Li et al., 2009).
+GSE95583	GSM2516769	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for quality control and to quantify gene expression in gene bodies allowing multiple isoforms per gene.
+GSE95583	GSM2516769	!Sample_data_processing	Genome_build: mm10
+GSE95583	GSM2516769	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the mean RPKM values per transcript are indicated, calculated with HOMER. The magnitude and direction of gene expression dysregulation in  Dnmt3acko compared to the wt IS defined  as the effect size   Z=(M(ko)-M(wt))/√([SD(ko)+SD(wt)]/2). This metric compares the extent of difference between mean Dnmt3acko expression and wt expression (in Reads per Kilobase per Million- RPKM) per each gene, scaled by the degree of variation of both phenotypes.
+GSE95583	GSM2516769	!Sample_library_strategy	RNA-Seq
+GSE95600	GSE95600	!Series_title	5-hydroxymethylcytosine Accumulation in Postmitotic Neurons Results in Functional Demethylation of Expressed Genes [ORGANIC ChIP-Seq]
+GSE95600	GSE95600	!Series_summary	5-hydroxymethylcytosine (5hmC) occurs at maximal levels in postmitotic neurons where its accumulation is cell specific and correlated with gene expression. Here we demonstrate that the distribution of 5hmC in CG and non-CG dinucleotides is distinct, and that it reflects the binding specificity and genome occupancy of methylcytosine binding protein 2 (MeCP2). In expressed gene bodies, accumulation of 5hmCG acts in opposition to 5mCG resulting in “functional” demethylation and diminished MeCP2 binding, thus facilitating transcription. Non-CG hydroxymethylation occurs predominantly in CA dinucleotides (5hmCA) and it accumulates in regions flanking active enhancers. In these domains, oxidation of 5mCA to 5hmCA does not alter MeCP2 binding or expression of adjacent genes. We conclude that the role of 5-hydroxymethylcytosine in postmitotic neurons is to functionally demethylate expressed gene bodies while retaining the role of MeCP2 in chromatin organization.
+GSE95600	GSE95600	!Series_overall_design	Examination of methylation and hydroxymethylation per context in cerebellar granule cells and their function in MeCP2 binding.
+GSE95600	GSE95600	!Series_overall_design	ORGANIC ChIP-Seq dataset.
+GSE95600	GSM2517050	!Sample_title	ORGANIC MeCP2 granule cells r1 IP
+GSE95600	GSM2517050	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95600	GSM2517050	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95600	GSM2517050	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95600	GSM2517050	!Sample_characteristics_ch1	chip antibody: MeCP2; Cell Signaling; D4F3; lot # 2
+GSE95600	GSM2517050	!Sample_description	native ChIP-Seq
+GSE95600	GSM2517050	!Sample_description	Barcode: CTTGTA
+GSE95600	GSM2517050	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8.
+GSE95600	GSM2517050	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95600	GSM2517050	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95600	GSM2517050	!Sample_data_processing	Genome_build: mm10
+GSE95600	GSM2517050	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the MeCP2 enrichment value is indicated. Enrichment measurements for  ORGANIC MeCP2 ChIP were calculated per transcript length as the fraction of normalized values in Fragments per Kilobase per Million (FPKM) to the mean value of the genome of IP and input (MeCP2 Enrichment=((MeCP2 IP/mean [MeCP2  IP]))/((input/mean [input])). Enrichment of each pair was calculated individually. Final MeCP2 enrichment value is the average of individual replicas.
+GSE95600	GSM2517050	!Sample_library_strategy	ChIP-Seq
+GSE95600	GSM2517051	!Sample_title	ORGANIC MeCP2 granule cells r1 IN
+GSE95600	GSM2517051	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95600	GSM2517051	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95600	GSM2517051	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95600	GSM2517051	!Sample_characteristics_ch1	chip antibody: none
+GSE95600	GSM2517051	!Sample_description	native ChIP-Seq
+GSE95600	GSM2517051	!Sample_description	Barcode: ACAGTG
+GSE95600	GSM2517051	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8.
+GSE95600	GSM2517051	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95600	GSM2517051	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95600	GSM2517051	!Sample_data_processing	Genome_build: mm10
+GSE95600	GSM2517051	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the MeCP2 enrichment value is indicated. Enrichment measurements for  ORGANIC MeCP2 ChIP were calculated per transcript length as the fraction of normalized values in Fragments per Kilobase per Million (FPKM) to the mean value of the genome of IP and input (MeCP2 Enrichment=((MeCP2 IP/mean [MeCP2  IP]))/((input/mean [input])). Enrichment of each pair was calculated individually. Final MeCP2 enrichment value is the average of individual replicas.
+GSE95600	GSM2517051	!Sample_library_strategy	ChIP-Seq
+GSE95600	GSM2517052	!Sample_title	ORGANIC MeCP2 granule cells r2 IP
+GSE95600	GSM2517052	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95600	GSM2517052	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95600	GSM2517052	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95600	GSM2517052	!Sample_characteristics_ch1	chip antibody: MeCP2; Cell Signaling; D4F3; lot # 2
+GSE95600	GSM2517052	!Sample_description	native ChIP-Seq
+GSE95600	GSM2517052	!Sample_description	Barcode: GTGAAA
+GSE95600	GSM2517052	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8.
+GSE95600	GSM2517052	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95600	GSM2517052	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95600	GSM2517052	!Sample_data_processing	Genome_build: mm10
+GSE95600	GSM2517052	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the MeCP2 enrichment value is indicated. Enrichment measurements for  ORGANIC MeCP2 ChIP were calculated per transcript length as the fraction of normalized values in Fragments per Kilobase per Million (FPKM) to the mean value of the genome of IP and input (MeCP2 Enrichment=((MeCP2 IP/mean [MeCP2  IP]))/((input/mean [input])). Enrichment of each pair was calculated individually. Final MeCP2 enrichment value is the average of individual replicas.
+GSE95600	GSM2517052	!Sample_library_strategy	ChIP-Seq
+GSE95600	GSM2517053	!Sample_title	ORGANIC MeCP2 granule cells r2 IN
+GSE95600	GSM2517053	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95600	GSM2517053	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95600	GSM2517053	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95600	GSM2517053	!Sample_characteristics_ch1	chip antibody: none
+GSE95600	GSM2517053	!Sample_description	native ChIP-Seq
+GSE95600	GSM2517053	!Sample_description	Barcode: GCCAAT
+GSE95600	GSM2517053	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8.
+GSE95600	GSM2517053	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95600	GSM2517053	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95600	GSM2517053	!Sample_data_processing	Genome_build: mm10
+GSE95600	GSM2517053	!Sample_data_processing	Supplementary_files_format_and_content: List of autosomal genes analyzed in Mellen et al.,  2017, where the MeCP2 enrichment value is indicated. Enrichment measurements for  ORGANIC MeCP2 ChIP were calculated per transcript length as the fraction of normalized values in Fragments per Kilobase per Million (FPKM) to the mean value of the genome of IP and input (MeCP2 Enrichment=((MeCP2 IP/mean [MeCP2  IP]))/((input/mean [input])). Enrichment of each pair was calculated individually. Final MeCP2 enrichment value is the average of individual replicas.
+GSE95600	GSM2517053	!Sample_library_strategy	ChIP-Seq
+GSE95622	GSE95622	!Series_title	5-hydroxymethylcytosine Accumulation in Postmitotic Neurons Results in Functional Demethylation of Expressed Genes [ChIP-Seq]
+GSE95622	GSE95622	!Series_summary	5-hydroxymethylcytosine (5hmC) occurs at maximal levels in postmitotic neurons where its accumulation is cell specific and correlated with gene expression. Here we demonstrate that the distribution of 5hmC in CG and non-CG dinucleotides is distinct, and that it reflects the binding specificity and genome occupancy of methylcytosine binding protein 2 (MeCP2). In expressed gene bodies, accumulation of 5hmCG acts in opposition to 5mCG resulting in “functional” demethylation and diminished MeCP2 binding, thus facilitating transcription. Non-CG hydroxymethylation occurs predominantly in CA dinucleotides (5hmCA) and it accumulates in regions flanking active enhancers. In these domains, oxidation of 5mCA to 5hmCA does not alter MeCP2 binding or expression of adjacent genes. We conclude that the role of 5-hydroxymethylcytosine in postmitotic neurons is to functionally demethylate expressed gene bodies while retaining the role of MeCP2 in chromatin organization.
+GSE95622	GSE95622	!Series_overall_design	Examination of methylation and hydroxymethylation per context in cerebellar granule cells and their function in MeCP2 binding.
+GSE95622	GSE95622	!Series_overall_design	ChIP-Seq dataset.
+GSE95622	GSM2519367	!Sample_title	H3K4me3 granule cells r1 IP
+GSE95622	GSM2519367	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95622	GSM2519367	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95622	GSM2519367	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95622	GSM2519367	!Sample_characteristics_ch1	chip antibody: H3K4me3-Abcam-ab8580, GR273043-4
+GSE95622	GSM2519367	!Sample_description	GC_E1_Promoters.txt
+GSE95622	GSM2519367	!Sample_description	GC_E2_Non_regulatory.txt
+GSE95622	GSM2519367	!Sample_description	GC_E3_Primed_Enhancers.txt
+GSE95622	GSM2519367	!Sample_description	GC_E4_Active_Enhancers.txt
+GSE95622	GSM2519367	!Sample_description	Barcode: CTTGTA
+GSE95622	GSM2519367	!Sample_data_processing	50 bp single-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95622	GSM2519367	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95622	GSM2519367	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95622	GSM2519367	!Sample_data_processing	We used ChromHMM for the analysis of chromatin states using a combination of marks. We used H3K4me3, H3K4me1 and H3K27Ac bam files and defined a learning model of four chromatin states with a resolution of 200 bp bins.
+GSE95622	GSM2519367	!Sample_data_processing	Genome_build: mm10
+GSE95622	GSM2519367	!Sample_data_processing	Supplementary_files_format_and_content: Chromatin accessibility ratio (EC/HC). To obtain this ratio, we first calculated the normalized (RPM) enrichment as follows:EC=((H3K27Ac ChIP /mean [H3K27Ac ChIP]))/(( input /mean [input])) HC=((H3K9me3 ChIP /mean [H3K9me3 ChIP]))/(( input /mean [input])). These values were then used to obtain the ratio EC/HC and an estimation of euchromatic and heterochromatic DNA. ChromHMM released four chromatin states. After confirmation of genomic localization and ATAC-Seq peak correlation in the genome browser, we defined emitted state 1 as active promoters, state 2 as non-regulatory DNA, state 3 as primed enhancers and state 4 as active enhancers. Genomic coordinates of each state are shown.
+GSE95622	GSM2519367	!Sample_library_strategy	ChIP-Seq
+GSE95622	GSM2519368	!Sample_title	H3K9me3 granule cells r1 IP
+GSE95622	GSM2519368	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95622	GSM2519368	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95622	GSM2519368	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95622	GSM2519368	!Sample_characteristics_ch1	chip antibody: H3K9me3-Abcam-ab8898, GR148830-2
+GSE95622	GSM2519368	!Sample_description	Chromatin_ratio_GC_MellenM_genes.bed.txt
+GSE95622	GSM2519368	!Sample_description	Barcode: GATCAG
+GSE95622	GSM2519368	!Sample_data_processing	50 bp single-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95622	GSM2519368	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95622	GSM2519368	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95622	GSM2519368	!Sample_data_processing	We used ChromHMM for the analysis of chromatin states using a combination of marks. We used H3K4me3, H3K4me1 and H3K27Ac bam files and defined a learning model of four chromatin states with a resolution of 200 bp bins.
+GSE95622	GSM2519368	!Sample_data_processing	Genome_build: mm10
+GSE95622	GSM2519368	!Sample_data_processing	Supplementary_files_format_and_content: Chromatin accessibility ratio (EC/HC). To obtain this ratio, we first calculated the normalized (RPM) enrichment as follows:EC=((H3K27Ac ChIP /mean [H3K27Ac ChIP]))/(( input /mean [input])) HC=((H3K9me3 ChIP /mean [H3K9me3 ChIP]))/(( input /mean [input])). These values were then used to obtain the ratio EC/HC and an estimation of euchromatic and heterochromatic DNA. ChromHMM released four chromatin states. After confirmation of genomic localization and ATAC-Seq peak correlation in the genome browser, we defined emitted state 1 as active promoters, state 2 as non-regulatory DNA, state 3 as primed enhancers and state 4 as active enhancers. Genomic coordinates of each state are shown.
+GSE95622	GSM2519368	!Sample_library_strategy	ChIP-Seq
+GSE95622	GSM2519369	!Sample_title	H3K4me3 H3K9me3 IN1 granule cells r1 IP
+GSE95622	GSM2519369	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95622	GSM2519369	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95622	GSM2519369	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95622	GSM2519369	!Sample_characteristics_ch1	chip antibody: none
+GSE95622	GSM2519369	!Sample_description	GC_E1_Promoters.txt
+GSE95622	GSM2519369	!Sample_description	GC_E2_Non_regulatory.txt
+GSE95622	GSM2519369	!Sample_description	GC_E3_Primed_Enhancers.txt
+GSE95622	GSM2519369	!Sample_description	GC_E4_Active_Enhancers.txt
+GSE95622	GSM2519369	!Sample_description	Chromatin_ratio_GC_MellenM_genes.bed.txt
+GSE95622	GSM2519369	!Sample_description	Barcode: GATCAG
+GSE95622	GSM2519369	!Sample_data_processing	50 bp single-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95622	GSM2519369	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95622	GSM2519369	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95622	GSM2519369	!Sample_data_processing	We used ChromHMM for the analysis of chromatin states using a combination of marks. We used H3K4me3, H3K4me1 and H3K27Ac bam files and defined a learning model of four chromatin states with a resolution of 200 bp bins.
+GSE95622	GSM2519369	!Sample_data_processing	Genome_build: mm10
+GSE95622	GSM2519369	!Sample_data_processing	Supplementary_files_format_and_content: Chromatin accessibility ratio (EC/HC). To obtain this ratio, we first calculated the normalized (RPM) enrichment as follows:EC=((H3K27Ac ChIP /mean [H3K27Ac ChIP]))/(( input /mean [input])) HC=((H3K9me3 ChIP /mean [H3K9me3 ChIP]))/(( input /mean [input])). These values were then used to obtain the ratio EC/HC and an estimation of euchromatic and heterochromatic DNA. ChromHMM released four chromatin states. After confirmation of genomic localization and ATAC-Seq peak correlation in the genome browser, we defined emitted state 1 as active promoters, state 2 as non-regulatory DNA, state 3 as primed enhancers and state 4 as active enhancers. Genomic coordinates of each state are shown.
+GSE95622	GSM2519369	!Sample_library_strategy	ChIP-Seq
+GSE95622	GSM2519370	!Sample_title	H3K27ac granule cells r1 IP
+GSE95622	GSM2519370	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95622	GSM2519370	!Sample_characteristics_ch1	strain: C57BL/6J
+GSE95622	GSM2519370	!Sample_characteristics_ch1	facs condition: GC size
+GSE95622	GSM2519370	!Sample_characteristics_ch1	chip antibody: H3K27Ac-Abcam-ab4729, GR184332-1
+GSE95622	GSM2519370	!Sample_description	GC_E1_Promoters.txt
+GSE95622	GSM2519370	!Sample_description	GC_E2_Non_regulatory.txt
+GSE95622	GSM2519370	!Sample_description	GC_E3_Primed_Enhancers.txt
+GSE95622	GSM2519370	!Sample_description	GC_E4_Active_Enhancers.txt
+GSE95622	GSM2519370	!Sample_description	Chromatin_ratio_GC_MellenM_genes.bed.txt
+GSE95622	GSM2519370	!Sample_description	Barcode: GCCAAT
+GSE95622	GSM2519370	!Sample_data_processing	50 bp single-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95622	GSM2519370	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95622	GSM2519370	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95622	GSM2519370	!Sample_data_processing	We used ChromHMM for the analysis of chromatin states using a combination of marks. We used H3K4me3, H3K4me1 and H3K27Ac bam files and defined a learning model of four chromatin states with a resolution of 200 bp bins.
+GSE95622	GSM2519370	!Sample_data_processing	Genome_build: mm10
+GSE95622	GSM2519370	!Sample_data_processing	Supplementary_files_format_and_content: Chromatin accessibility ratio (EC/HC). To obtain this ratio, we first calculated the normalized (RPM) enrichment as follows:EC=((H3K27Ac ChIP /mean [H3K27Ac ChIP]))/(( input /mean [input])) HC=((H3K9me3 ChIP /mean [H3K9me3 ChIP]))/(( input /mean [input])). These values were then used to obtain the ratio EC/HC and an estimation of euchromatic and heterochromatic DNA. ChromHMM released four chromatin states. After confirmation of genomic localization and ATAC-Seq peak correlation in the genome browser, we defined emitted state 1 as active promoters, state 2 as non-regulatory DNA, state 3 as primed enhancers and state 4 as active enhancers. Genomic coordinates of each state are shown.
+GSE95622	GSM2519370	!Sample_library_strategy	ChIP-Seq
+GSE95622	GSM2519371	!Sample_title	H3K4me1 granule cells r1 IP
+GSE95622	GSM2519371	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95622	GSM2519371	!Sample_characteristics_ch1	strain: C57BL/6J
+GSE95622	GSM2519371	!Sample_characteristics_ch1	facs condition: GC size
+GSE95622	GSM2519371	!Sample_characteristics_ch1	chip antibody: H3K4me1-Abcam-ab8895, GR114265-2
+GSE95622	GSM2519371	!Sample_description	GC_E1_Promoters.txt
+GSE95622	GSM2519371	!Sample_description	GC_E2_Non_regulatory.txt
+GSE95622	GSM2519371	!Sample_description	GC_E3_Primed_Enhancers.txt
+GSE95622	GSM2519371	!Sample_description	GC_E4_Active_Enhancers.txt
+GSE95622	GSM2519371	!Sample_description	Barcode: ATGTCA
+GSE95622	GSM2519371	!Sample_data_processing	50 bp single-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95622	GSM2519371	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95622	GSM2519371	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95622	GSM2519371	!Sample_data_processing	We used ChromHMM for the analysis of chromatin states using a combination of marks. We used H3K4me3, H3K4me1 and H3K27Ac bam files and defined a learning model of four chromatin states with a resolution of 200 bp bins.
+GSE95622	GSM2519371	!Sample_data_processing	Genome_build: mm10
+GSE95622	GSM2519371	!Sample_data_processing	Supplementary_files_format_and_content: Chromatin accessibility ratio (EC/HC). To obtain this ratio, we first calculated the normalized (RPM) enrichment as follows:EC=((H3K27Ac ChIP /mean [H3K27Ac ChIP]))/(( input /mean [input])) HC=((H3K9me3 ChIP /mean [H3K9me3 ChIP]))/(( input /mean [input])). These values were then used to obtain the ratio EC/HC and an estimation of euchromatic and heterochromatic DNA. ChromHMM released four chromatin states. After confirmation of genomic localization and ATAC-Seq peak correlation in the genome browser, we defined emitted state 1 as active promoters, state 2 as non-regulatory DNA, state 3 as primed enhancers and state 4 as active enhancers. Genomic coordinates of each state are shown.
+GSE95622	GSM2519371	!Sample_library_strategy	ChIP-Seq
+GSE95622	GSM2519372	!Sample_title	H3K27ac H3K4me1 IN2 granule cells r1 IP
+GSE95622	GSM2519372	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95622	GSM2519372	!Sample_characteristics_ch1	strain: C57BL/6J
+GSE95622	GSM2519372	!Sample_characteristics_ch1	facs condition: GC size
+GSE95622	GSM2519372	!Sample_characteristics_ch1	chip antibody: none
+GSE95622	GSM2519372	!Sample_description	GC_E1_Promoters.txt
+GSE95622	GSM2519372	!Sample_description	GC_E2_Non_regulatory.txt
+GSE95622	GSM2519372	!Sample_description	GC_E3_Primed_Enhancers.txt
+GSE95622	GSM2519372	!Sample_description	GC_E4_Active_Enhancers.txt
+GSE95622	GSM2519372	!Sample_description	Chromatin_ratio_GC_MellenM_genes.bed.txt
+GSE95622	GSM2519372	!Sample_description	Barcode: ACAGTG
+GSE95622	GSM2519372	!Sample_data_processing	50 bp single-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95622	GSM2519372	!Sample_data_processing	Duplicates removed using  SAMtools (Li et al., 2009)
+GSE95622	GSM2519372	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS and transcripts.
+GSE95622	GSM2519372	!Sample_data_processing	We used ChromHMM for the analysis of chromatin states using a combination of marks. We used H3K4me3, H3K4me1 and H3K27Ac bam files and defined a learning model of four chromatin states with a resolution of 200 bp bins.
+GSE95622	GSM2519372	!Sample_data_processing	Genome_build: mm10
+GSE95622	GSM2519372	!Sample_data_processing	Supplementary_files_format_and_content: Chromatin accessibility ratio (EC/HC). To obtain this ratio, we first calculated the normalized (RPM) enrichment as follows:EC=((H3K27Ac ChIP /mean [H3K27Ac ChIP]))/(( input /mean [input])) HC=((H3K9me3 ChIP /mean [H3K9me3 ChIP]))/(( input /mean [input])). These values were then used to obtain the ratio EC/HC and an estimation of euchromatic and heterochromatic DNA. ChromHMM released four chromatin states. After confirmation of genomic localization and ATAC-Seq peak correlation in the genome browser, we defined emitted state 1 as active promoters, state 2 as non-regulatory DNA, state 3 as primed enhancers and state 4 as active enhancers. Genomic coordinates of each state are shown.
+GSE95622	GSM2519372	!Sample_library_strategy	ChIP-Seq
+GSE95627	GSE95627	!Series_title	5-hydroxymethylcytosine Accumulation in Postmitotic Neurons Results in Functional Demethylation of Expressed Genes [ATAC-Seq]
+GSE95627	GSE95627	!Series_summary	5-hydroxymethylcytosine (5hmC) occurs at maximal levels in postmitotic neurons where its accumulation is cell specific and correlated with gene expression. Here we demonstrate that the distribution of 5hmC in CG and non-CG dinucleotides is distinct, and that it reflects the binding specificity and genome occupancy of methylcytosine binding protein 2 (MeCP2). In expressed gene bodies, accumulation of 5hmCG acts in opposition to 5mCG resulting in “functional” demethylation and diminished MeCP2 binding, thus facilitating transcription. Non-CG hydroxymethylation occurs predominantly in CA dinucleotides (5hmCA) and it accumulates in regions flanking active enhancers. In these domains, oxidation of 5mCA to 5hmCA does not alter MeCP2 binding or expression of adjacent genes. We conclude that the role of 5-hydroxymethylcytosine in postmitotic neurons is to functionally demethylate expressed gene bodies while retaining the role of MeCP2 in chromatin organization.
+GSE95627	GSE95627	!Series_overall_design	Examination of methylation and hydroxymethylation per context in cerebellar granule cells and their function in MeCP2 binding.
+GSE95627	GSE95627	!Series_overall_design	ATAC-Seq dataset.
+GSE95627	GSM2519476	!Sample_title	ATAC granule cells r1
+GSE95627	GSM2519476	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95627	GSM2519476	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95627	GSM2519476	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95627	GSM2519476	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95627	GSM2519476	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS, transcripts and regions of interest (enhancers)
+GSE95627	GSM2519476	!Sample_data_processing	BAM files from triplicates were merged and BED file created with BEDTools.
+GSE95627	GSM2519476	!Sample_data_processing	Genome_build: mm10
+GSE95627	GSM2519476	!Sample_data_processing	Supplementary_files_format_and_content: Transcripts are divided according to H3K4m3 coverage levels. For each group, ATAC-Seq RPM were calculated in contiguous 100 bp bins from 10 Kb upstream to TSS, from TTS to 10 Kb downstream and gene bodies (dividing each individual transcript in 100 fragments) using HOMER scripts.
+GSE95627	GSM2519476	!Sample_library_strategy	ATAC-seq
+GSE95627	GSM2519477	!Sample_title	ATAC granule cells r2
+GSE95627	GSM2519477	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95627	GSM2519477	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95627	GSM2519477	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95627	GSM2519477	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95627	GSM2519477	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS, transcripts and regions of interest (enhancers)
+GSE95627	GSM2519477	!Sample_data_processing	BAM files from triplicates were merged and BED file created with BEDTools.
+GSE95627	GSM2519477	!Sample_data_processing	Genome_build: mm10
+GSE95627	GSM2519477	!Sample_data_processing	Supplementary_files_format_and_content: Transcripts are divided according to H3K4m3 coverage levels. For each group, ATAC-Seq RPM were calculated in contiguous 100 bp bins from 10 Kb upstream to TSS, from TTS to 10 Kb downstream and gene bodies (dividing each individual transcript in 100 fragments) using HOMER scripts.
+GSE95627	GSM2519477	!Sample_library_strategy	ATAC-seq
+GSE95627	GSM2519478	!Sample_title	ATAC granule cells r3
+GSE95627	GSM2519478	!Sample_source_name_ch1	Cerebellar Granule Cells
+GSE95627	GSM2519478	!Sample_characteristics_ch1	strain: NeuroD1-EGFP-Rpl10a-JP241
+GSE95627	GSM2519478	!Sample_characteristics_ch1	facs condition: GFP+
+GSE95627	GSM2519478	!Sample_data_processing	100 bp paired-end reads were aligned using Bowtie2 (v2.1.0) (Langmead and Salzberg, 2012) with default parameters in a sensitive-local configuration with a minimum alignment score of G,20,8
+GSE95627	GSM2519478	!Sample_data_processing	HOMER (v4.8) (Heinz et al., 2010) scripts were used for tag quantification in RefSeq annotated TSS, TTS, transcripts and regions of interest (enhancers)
+GSE95627	GSM2519478	!Sample_data_processing	BAM files from triplicates were merged and BED file created with BEDTools.
+GSE95627	GSM2519478	!Sample_data_processing	Genome_build: mm10
+GSE95627	GSM2519478	!Sample_data_processing	Supplementary_files_format_and_content: Transcripts are divided according to H3K4m3 coverage levels. For each group, ATAC-Seq RPM were calculated in contiguous 100 bp bins from 10 Kb upstream to TSS, from TTS to 10 Kb downstream and gene bodies (dividing each individual transcript in 100 fragments) using HOMER scripts.
+GSE95627	GSM2519478	!Sample_library_strategy	ATAC-seq

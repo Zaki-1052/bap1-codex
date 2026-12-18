@@ -53,3 +53,7 @@ mkdir -p "$WORK/retained/nuclear/single" "$WORK/scratch/nuclear"
 g++ -std=c++17 -O3 -Wall -Wextra -I"$MARINER/include" "$n/single.cpp" -L"$MARINER/lib" -Wl,-rpath,"$MARINER/lib" -lhts -o "$WORK/retained/nuclear/single/single"
 "$PY" "$n/single.py" --threads 3
 ```
+
+### Storage and alignment revisions
+
+The [first four scratch .hic files](../../logs/nuclear_scratch.log) were released after reconfirming their checksums, on-disk sizes, source IDs and the four 25 kb products with [a restricted verification script](../../code/review/verified_map_scratch.py). The 12,623,738,736 bytes can be retrieved from the same sources. The converted maps remain. The first Frank transfer ended early at 738,311,746 of 910,393,380 bytes. Curl reported error 56 followed by status 0 after automatic retry. The length and digest checks in the script stopped the workflow. The [revised script](single.py) uses verified byte ranges. The [new log](../../logs/nuclear_healthy_ranges.log) confirms the completed file matched the archive MD5 before alignment. No result used a truncated file.

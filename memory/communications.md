@@ -26,3 +26,7 @@ At 13:26 UTC Zara wrote “alright im going to detach now and feel free to messa
 [Recovered pooling record](https://ferguson-lab-hq.slack.com/archives/D09HUJEU48H/p1797610930532999?thread_ts=1797598388.540579), sent after team, profile, conversation and thread checks. Reported adult evoC B2 mapping to H3K36me2 and H3K36me3, the index 21 naming discrepancy and all four shared pilot animals. No request. Since then the final mix sheet confirmed the origin of the ctrl4 filename and the deep EM-seq workbook supplied the missing ID links as well. See [cohorts](../investigations/cohorts/README.md).
 
 A further read of all five active thread roots and the channel at 16:46 UTC yielded no newer replies. The [cohort record](../investigations/cohorts/README.md) now includes the sequencing manifest, marker check, pilot mapping, P12 pool composition and the comparison by batch requested in the earlier update.
+
+At 17:43 UTC another verified read of the five active thread roots and the DM found no new replies. The adult per-dyad counts were not yet present at 17:48.
+
+[Important TET correction](https://ferguson-lab-hq.slack.com/archives/D09HUJEU48H/p1797616270295799) at 17:51 UTC after team, account, DM and five prior roots were checked. I explained the effect of setting 19,916 knockout rows below the whole-gene signal threshold to zero, recommended setting aside the 3–9% comparison and linked the audit. No response required. Include this sixth root in future thread checks.

@@ -1,0 +1,18 @@
+2026-12-18T17:47:33Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/reference.py 
+eb68663f2734b7b898549d5bcb3ce3e00399e4e1cb96a91e884f90a028324061  research/investigations/long_genes/reference.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 93, in <module>
+    data=annotation()
+         ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 27, in annotation
+    df=geo(pattern)
+       ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 11, in geo
+    f=one(MELLEN,pattern+'.txt.gz')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/code/core/common.py", line 33, in one
+    raise ValueError((directory,pattern,files))
+ValueError: (PosixPath('/data2/codex/work/downloads/mellen'), 'GSE95583_Nuclear*genes.txt.gz', [])
+exit 1 at 2026-12-18T17:47:35Z

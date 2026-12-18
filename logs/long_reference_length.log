@@ -1,0 +1,59 @@
+2026-12-18T17:48:32Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/reference.py 
+e1e0b77ce180d5cbd98dbfe7c28cdb30c69b8bdc14739def5943616d7104db2b  research/investigations/long_genes/reference.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+S2 (31161, 17) GEO (31161, 13)
+_merge
+both          31161
+left_only         0
+right_only        0
+Name: count, dtype: int64
+length conflicts 665
+        label  compared      largest  different  nmissing   minimum     maximum
+        m_ref     31161 1.110223e-16          0         0  0.000000    1.000000
+        h_ref     31161 2.775558e-17          0         0  0.000000    0.920000
+      mca_ref     31161 2.500000e-08          0         0  0.000000    0.821562
+     hmca_ref     31161 1.734723e-18          0         0  0.000000    1.234108
+  binding_ref     31161 1.110223e-16          0         0 -0.989615    8.996537
+chromatin_ref     31161 4.440892e-16          0         0  0.000000   76.796500
+      rna_ref     31161 8.881784e-16          0         0  0.000000 1738.434667
+MeCP2_null            effect  difference
+count  31161.0000  31161.0000
+mean      -0.0295     -0.1960
+std        1.3223     26.9382
+min      -33.5056  -4155.7130
+25%       -0.5531     -0.3157
+50%        0.0000      0.0000
+75%        0.5000      0.2255
+max       66.5430    331.8968
+Dnmt3a_cKO            effect  difference
+count  31161.0000  31158.0000
+mean       0.4987      0.2011
+std        0.6909     14.6568
+min        0.0000    -76.6790
+25%        0.1491     -0.0300
+50%        0.3734      0.0063
+75%        0.6590      0.1177
+max       62.6786   2458.1340
+    target  effect_sign  difference_sign     n
+MeCP2_null         -1.0             -1.0 13897
+MeCP2_null         -1.0              0.0     1
+MeCP2_null          0.0              0.0  4452
+MeCP2_null          1.0              0.0     2
+MeCP2_null          1.0              1.0 12809
+Dnmt3a_cKO          0.0              0.0  1529
+Dnmt3a_cKO          1.0             -1.0 11323
+Dnmt3a_cKO          1.0              0.0   448
+Dnmt3a_cKO          1.0              1.0 17858
+Dnmt3a_cKO          1.0              NaN     3
+matched no threshold 2296 invalid CG sum 0
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 102, in <module>
+    match(coords(),data)
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 94, in match
+    assert select.refseq.is_unique
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T17:48:42Z

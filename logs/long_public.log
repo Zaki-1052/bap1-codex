@@ -1,0 +1,18 @@
+2026-12-18T17:30:38Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/contact_measure.py public_unmasked 
+dd2c97dd10f84707bf10282553e9d1886b11640ea964536a6480a5bb6a42ab79  research/investigations/long_genes/contact_measure.py
+             n  same  complete
+panel                         
+brd4_loss  165   163       164
+etv1_gain  334   329       334
+etv1_loss  105   105       105
+    panel                gid    name                 tx source_name  same_symbol chrom    start      end chrom_gene  start_gene  end_gene  width  length  common  fraction
+brd4_loss ENSMUSG00000102938 Gm38112 ENSMUST00000193117       Ralyl        False  chr3 13471681 14181972       chr3    13471654  13474596 710291    2942    2915  0.004104
+public_unmasked d8_ctrl_m6 n 2594 body fraction >=.5 2584
+public_unmasked d8_etv1KD n 2594 body fraction >=.5 2584
+public_unmasked d14_ctrl_NovaXP_setA n 2594 body fraction >=.5 2587
+public_unmasked d14_etv1KD_NovaXP_setA n 2594 body fraction >=.5 2587
+minimum support zero counts {'balanced_observed_enh': np.int64(1), 'raw_observed_enh': np.int64(1)}
+/data2/codex/work/retained/long_genes/public_unmasked.parquet (10376, 27) d456f0fd6bdceb15bca25680f9d8907a9981499e6835543292b5291f7e397512
+exit 0 at 2026-12-18T17:30:46Z

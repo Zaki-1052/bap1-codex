@@ -1,0 +1,21 @@
+2026-12-18T17:47:46Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/reference.py 
+d46490a40eece758a18bb780df186e760ad30884ad9486d3816fd51701b5296f  research/investigations/long_genes/reference.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+S2 (31161, 17) GEO (31161, 13)
+_merge
+both          31161
+left_only         0
+right_only        0
+Name: count, dtype: int64
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 93, in <module>
+    data=annotation()
+         ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/long_genes/reference.py", line 51, in annotation
+    assert (z.length==z.end-z.start).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T17:47:57Z

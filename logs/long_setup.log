@@ -1,0 +1,36 @@
+2026-12-18T17:28:44Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/regions_long.py setup 
+3edeca74571bc200515982b17d959fa074a343e76ff7373a46fc406d74f4435c  research/investigations/long_genes/regions_long.py
+biotype    TEC  antisense  lincRNA  processed_transcript  protein_coding  sense_intronic  sense_overlapping  transcribed_processed_pseudogene  transcribed_unprocessed_pseudogene  unitary_pseudogene  unprocessed_pseudogene
+panel                                                                                                                                                                                                                        
+Brd          0          1        2                     0              77               0                  0                                 0                                   0                   0                       0
+Etv          0          2        2                     0              41               0                  0                                 0                                   0                   0                       0
+Etv_up       0          4        5                     4             127               1                  1                                 0                                   0                   0                       0
+both_down    0          0        0                     0               8               0                  0                                 0                                   0                   0                       0
+opposite     0          0        0                     0               4               0                  0                                 0                                   0                   0                       0
+other        3         43      139                    44            2072               0                  3                                 2                                   2                   1                       6
+missing RNA markers               n  young  adult  sepp  cre  artifact
+panel                                             
+Brd          80     80     80    78    0        23
+Etv          45     44     41    45    0         7
+Etv_up      142    137    132   139    1        24
+both_down     8      8      8     8    0         2
+opposite      4      4      4     4    0         1
+other      2315   2114   2075  2221    9       495
+non-autosomal or below length
+Empty DataFrame
+Columns: [panel, gid, all_symbols]
+Index: []
+    panel     name                 gid  length
+455   Brd  Gm38112  ENSMUSG00000102938    2942
+          P13_frac   adult_frac
+count  2594.000000  2594.000000
+mean      0.946529     0.946540
+std       0.147531     0.147534
+min       0.000000     0.000000
+25%       1.000000     1.000000
+50%       1.000000     1.000000
+75%       1.000000     1.000000
+max       1.000000     1.000000
+exit 0 at 2026-12-18T17:28:50Z

@@ -52,13 +52,34 @@ def align(q,threads):
     if not fq.is_file() or fq.stat().st_size!=int(q.fastq_bytes):
         url='https://'+q.fastq_ftp
         note('download',url)
-        for i in range(4):
-            x=subprocess.run(['curl','--fail','--location','--silent','--show-error','--retry','4',
-                   '--connect-timeout','20','--speed-limit','4000','--speed-time','100','--continue-at','-',
-                   '--output',fq,url])
-            note('transfer status',key,i,x.returncode)
-            if x.returncode==0:break
-            if x.returncode!=18 or i==3:x.check_returncode()
+        # Automatic curl retries can report success on a partially resumed file.
+        # Request explicit byte intervals and check progress and the server's range.
+        size=int(q.fastq_bytes)
+        failures=0
+        with requests.Session() as client:
+            while True:
+                old=fq.stat().st_size if fq.exists() else 0
+                assert old<=size
+                if old==size:break
+                end=min(size,old+64*1024*1024)-1
+                try:
+                    headers={'Range':f'bytes={old}-{end}', 'Accept-Encoding':'identity'}
+                    with client.get(url,headers=headers,timeout=(30,90),stream=True) as response:
+                        response.raise_for_status()
+                        assert response.status_code==206
+                        assert response.headers['Content-Range']==f'bytes {old}-{end}/{size}'
+                        assert int(response.headers['Content-Length'])==end-old+1
+                        with fq.open('ab') as stream:
+                            for piece in response.iter_content(256*1024):
+                                if piece:stream.write(piece)
+                    assert fq.stat().st_size==end+1
+                    failures=0
+                    note('complete interval',key,old,end,size)
+                except requests.RequestException as err:
+                    failures+=1
+                    note('transfer interrupted',key,failures,str(err)[:360])
+                    if failures>=7:raise
+                    time.sleep(min(30,2**failures))
     with fq.open('rb') as handle:digest=hashlib.file_digest(handle,'md5').hexdigest()
     assert digest==q.fastq_md5 and fq.stat().st_size==int(q.fastq_bytes)
     note('verified',key,fq.stat().st_size,digest)
