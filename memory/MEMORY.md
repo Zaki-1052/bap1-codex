@@ -1,16 +1,13 @@
 <!-- research/memory/MEMORY.md -->
-# Research memory
+# BAP1 research memory
 
-- [Central hypotheses, tests and outcomes](hypotheses.md)
-- [Verified and unresolved inputs](../manifests/inputs.tsv)
-- [Operational status](../STATUS.md) and [continuation](../CONTINUATION.md)
-- [Launch instructions and context](../setup/README.md)
+- [Current scientific synthesis](../FINDINGS.md), [hypotheses and test history](hypotheses.md), [investigations still to pursue](handoffs/next_science.md)
+- [Status](../STATUS.md), [continuation](../CONTINUATION.md), [messages from Zara](communications.md), [delegates](delegates.md), [historical launch snapshot](../setup/README.md)
+- [Data locations](../manifests/inputs.tsv), [large regenerated files](../manifests/retained_files.tsv), [core code and assay definitions](../code/core/README.md), [evoC QC and sample identity](../manifests/evoc_samples.tsv), [signal tracks](../manifests/chromatin_tracks.tsv)
+- [Spatial regulation at accessible elements](../investigations/spatial/README.md) and [external chromatin history](../investigations/development/README.md)
+- [Conditional 25 kb CG results](../investigations/contacts/cg_response.md), [corrected Hi-C panel](../investigations/contacts/audit.md), [ABC issue](../investigations/contacts/abc.md)
+- [RNA and sample reconciliation](../investigations/rna/REPORT.md), [RNA age alignment](../investigations/rna/DEVELOPMENTAL_ALIGNMENT.md), [RNA composition](../investigations/rna/COMPOSITION.md)
+- [pUC19 control](../investigations/assay_qc/README.md), [non-CG and GST](../investigations/noncg/README.md), [available external cells](../investigations/composition/results/reference_manifest.tsv)
+- [Biological literature](../literature/README.md), [design criticism and response](../reviews/design/assessment.md)
 
-The main comparison concerns the cerebellar granule lineage after Bap1 deletion. Keep forebrain physiology separate. Keep source-specific ages. Assay agreement at shared loci alone cannot establish causal order or animal-level covariance. Re-evaluate manuscript claims against the relevant executions and original data.
-- [Delegates and investigation paths](delegates.md) and [communications](communications.md)
-- [Individual evoC measurements and upstream control metrics](../manifests/evoc_samples.tsv), [chromatin tracks](../manifests/chromatin_tracks.tsv)
-- [Corrected Hi-C panel and normalization audit](../investigations/contacts/audit.md). Use the age-specific DiffBind concentrations to orient Fold. Preserve PC1 orientation separately.
-- [RNA candidate estimates](../investigations/rna/tables/workbook_candidates.tsv). Check source-specific age labels, workbook cohorts and filtered releases.
-- [Initial scientific findings](../FINDINGS.md) and [contacts checkpoint](../investigations/contacts/checkpoint.md). See the latest sections of [continuation](../CONTINUATION.md) before resuming jobs. [RNA checkpoint](../investigations/rna/checkpoint.md) and [non-CG checkpoint](../investigations/noncg/checkpoint.md).
-- Primary results and executable code live in investigations/{assay_qc,spatial}, code/core and results/core. See [retained files](../manifests/retained_files.tsv). The protected .git mount is the reason for the planned restart. No completed science was lost.
-- Git restored on resume, see [communications](communications.md). The [new EM-seq controls](../investigations/assay_qc/em_mask_summary.tsv) passed the count checks. Adult CG counts expected under repos/new/quant/.
+The main molecular system is enriched bulk cerebellar nuclei in the Math1-Cre model. Keep Emx1-Cre phenotypes separate. Preserve actual ages and cohort overlap. Avoid claiming causal order or animal-level cross-assay correlation from genomic associations. GST is an exogenous reagent. Distinguish changes in relative composition, true total modification, and kinetics.
