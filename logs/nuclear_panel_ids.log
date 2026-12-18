@@ -1,0 +1,48 @@
+2026-12-18T16:01:59Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/panels.py 
+2ebf43b4a988fe3597cef43162d01d643e6b5b4b0e5ef41b4a7b6738bf80e738  research/investigations/nuclear/panels.py
+enh P6 195 median 1.948
+enh P22 195 median 5.607
+enh d2 192 median 2.166
+enh d4 195 median 2.678
+enh d8 195 median 3.814
+enh d14 195 median 5.226
+enh d28 195 median 7.463
+gene P6 261 median 4.719
+gene P22 261 median 6.688
+gene d2 249 median 4.259
+gene d4 261 median 5.828
+gene d8 261 median 6.2
+gene d14 261 median 6.437
+gene d28 261 median 7.841
+maximum d8 error 5.000000413701855e-10 minimum other distance 1.9414799999672994e-05
+day 14 correlations and score ranges
+NC 50 0.9724680108833521 -0.04961980983362439 0.16575882253632218
+strong 41 0.9438850200339971 -0.44818661777958196 -0.20310672570529797
+weak 104 0.9448633416677857 -0.1974819592179893 -0.05094268913990475
+top1_2b 244 145 directional conflict 0
+etv1 1662 779 directional conflict 0
+brd4 656 344 directional conflict 0
+brd4_loss rows 165 unique tx 165 genes 92 unmatched 67 opposite 0 short 0 weak 0 chrX 0
+etv1_loss rows 105 unique tx 105 genes 53 unmatched 29 opposite 0 short 0 weak 0 chrX 0
+etv1_gain rows 334 unique tx 334 genes 146 unmatched 112 opposite 0 short 0 weak 0 chrX 0
+ panel    n  passing     span    mean_width  over100kb  n_merged  unique_bp  hits_enh   bp_enh  hits_gene  bp_gene  hits_ac    bp_ac  hits_etv_ac  bp_etv_ac  hits_hgd   bp_hgd  hits_lab   bp_lab
+   enh  195      177 20475000 105000.000000        195       195   20475000       195 20475000          0        0      191 15789361           52     722555         0        0        78  7142913
+  gene  261      238 26100000 100000.000000          0        66   26100000         0        0        261 26100000        0        0           12      95053       212 16510000         2   135481
+    ac  191      179 16323954  85465.727749         53       191   16323954       191 15789361          0        0      191 16323954           52     735482         0        0        77  6713402
+etv_ac 1063     1055  4739051   4458.185325          0      1063    4739051        82   722555         16    95053       82   735482         1063    4739051         9    34500        76   561822
+   hgd  320      253 39995000 124984.375000        129       320   39995000         0        0         95 16510000        0        0            5      34500       320 39995000         0        0
+   lab  171      161 24288407 142037.467836        171       171   24288407        79  7142913          1   135481       78  6713402           51     561822         0        0       171 24288407
+ED9c negative overlaps weak 19 104 any hit 24
+ED9c negative overlaps strong 14 41 any hit 14
+ED9c negative overlaps NC 6 50 any hit 14
+9c loss/gain by inclusion
+autosomal  clean  direction
+False      True   gain           2
+                  loss           2
+True       False  gain           5
+                  loss           3
+           True   gain         496
+                  loss         559
+exit 0 at 2026-12-18T16:02:13Z

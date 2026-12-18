@@ -6,15 +6,35 @@ import gc
 
 DEST=STORE/'effects'
 SPLIT_A=dict(atac=[1,2,3], ac=[1,2,3], ub=[1,3,4], me3=[1,2],
-             k36me2=[1,2], k36me3=[1,2,3], z=[1,2,3], zac=[1,2,3], zub=[1,2,3], ring=[1])
+             k36me2=[1,2], k36me3=[1,2,3], ring=[1])
 MAIN=['atac','ac','ub']
-MARKS=list(SPLIT_A)
+MARKS=['atac','ac','ub','me3','k36me2','k36me3','z','zac','zub','ring']
 MOD=['mc','hmc','sum']
 SAMPLES=qc_samples()
 IDENTITY=['chrom','reference','center','id','band']
 PARAMS=['gc','nref','ncg','ns']
 CHIP=TRACK[TRACK.stage.eq('adult')&TRACK.mark.isin(MARKS)].copy()
-CHIP['split']=['A' if r.replicate in SPLIT_A[r.mark] else 'B' for r in CHIP.itertuples()]
+# Replicate IDs of H2A.Zac have different flowcell order in the two genotypes.
+# This split uses the verified BAM-to-track key. Leave entire sequencing runs out.
+VARIANT=TAB.parents[1]/'variant/results'
+def split_table():
+    match=read(VARIANT/'bam_matches.tsv')
+    z=read(VARIANT/'bam_metadata.tsv')
+    best=match.loc[match['rank']==1]
+    assert set(best.chrom)=={'chr10','chr19'} and len(best)==2*len(z)
+    assert best.nominal.eq(best.track).all() and z.track.is_unique
+    assert set(z.track)==set(CHIP.loc[CHIP.mark.isin(['z','zac','zub']),'track'])
+    lanes=z.set_index('track').flowcell_lane.to_dict()
+    groups=[]
+    for r in CHIP.itertuples():
+        if r.track in lanes:
+            seq=int(lanes[r.track].split(':')[1])
+            assert seq in ([190,239,330] if r.mark=='z' else [354,375])
+            use_A=seq in [190,239,354]
+        else:use_A=r.replicate in SPLIT_A[r.mark]
+        groups.append('A' if use_A else 'B')
+    return groups
+CHIP['split']=split_table()
 EARLY=TRACK[TRACK.stage.eq('P12')&TRACK.mark.isin(['ac','ub','me3'])]
 ALLCOL=IDENTITY+['side']+PARAMS+CG+CHIP.track.tolist()+EARLY.track.tolist()
 
