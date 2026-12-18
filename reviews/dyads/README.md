@@ -1,0 +1,8 @@
+<!-- reviews/dyads/README.md -->
+# Direct calculation of the co-change estimates
+
+[Reproduction script](direct.py) independently queried all 32 original BigWig tracks rather than the compressed site arrays. It used the [existing locus selection](../../investigations/spatial/README.md) for ATAC gain and loss centers, H2AK119ub and RING1B gains, and chose the 17,635 clean coding gene intervals from GENCODE and the actual coverage rule. It checked equal support and computed differences directly, retaining one weight per interval. At regions with at least two CpGs, for each position the comparison with all other positions excludes that position before multiplication. No library-product matrix entered this check.
+
+Across [189 comparisons](product_check.tsv), including shared pools, independent batches and separate sexes, the largest discrepancy was below 0.000000005 squared percentage points. [Run log](../../logs/direct_dyad_tracks.log). To repeat from the workspace after the [main inputs](../../code/core/README.md), the paired peak selections and the [new site calculations](../../investigations/dyads/contrasts.py), use `source research/code/activate.sh` and `"$PY" -u research/reviews/dyads/direct.py`. For an interrupted run using unchanged inputs, `--resume` verifies completed chromosome checksums before reusing them.
+
+This verifies arithmetic, interval integration and sample correspondence in a second calculation. It cannot validate the biological attribution of a signal. [Independent scientific review](response.md) · [Prompt](prompt.txt) · [Model use](answer.json) · [Invocation](../../logs/consult_dyads.log).

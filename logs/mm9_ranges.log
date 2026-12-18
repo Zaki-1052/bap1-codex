@@ -1,0 +1,32 @@
+2026-12-18T19:06:00Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/mm9.py 
+6261a097ee6ddb12e32d59e69bfacc59280edcefd8b73819b67bd45d09778168  research/investigations/ring_dna/mm9.py
+mm10 chr1 1362579
+mm10 chr2 1407369
+mm10 chr3 1097189
+mm10 chr4 1191135
+mm10 chr5 1236918
+mm10 chr6 1079089
+mm10 chr7 1088830
+mm10 chr8 1050189
+mm10 chr9 1002084
+mm10 chr10 1021825
+mm10 chr11 1083033
+mm10 chr12 874410
+mm10 chr13 912925
+mm10 chr14 841886
+mm10 chr15 800356
+mm10 chr16 696644
+mm10 chr17 773350
+mm10 chr18 667247
+mm10 chr19 511697
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ring_dna/mm9.py", line 77, in <module>
+    site_list(retrieve_fasta())
+              ^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/mm9.py", line 13, in retrieve_fasta
+    assert probe.status_code==206 and probe.headers['Content-Range'].startswith('bytes 0-0/')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T19:06:07Z

@@ -1,0 +1,31 @@
+2026-12-18T19:26:09Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/code/core/pack_counts.py --stage adult --folder /data2/codex/repos/quant_CG_adult --workers 3 
+037228f8679ca248551a92ec409fc1cbdc98df7f91c5bfb81e99771875a6f90e  research/code/core/pack_counts.py
+evoC-Bap1-ctrl-F /data2/codex/repos/quant_CG_adult/evoC-Bap1-ctrl-F.genome.modc_quant.tsv.gz
+evoC-Bap1-ctrl-F-B2 /data2/codex/repos/quant_CG_adult/evoC-Bap1-ctrl-F-B2.genome.modc_quant.tsv.gz
+evoC-Bap1-ctrl-M /data2/codex/repos/quant_CG_adult/evoC-Bap1-ctrl-M.genome.modc_quant.tsv.gz
+evoC-Bap1-ctrl-M-B2 /data2/codex/repos/quant_CG_adult/evoC-Bap1-ctrl-M-B2.genome.modc_quant.tsv.gz
+evoC-Bap1-mut-F /data2/codex/repos/quant_CG_adult/evoC-Bap1-mut-F.genome.modc_quant.tsv.gz
+evoC-Bap1-mut-F-B2 /data2/codex/repos/quant_CG_adult/evoC-Bap1-mut-F-B2.genome.modc_quant.tsv.gz
+evoC-Bap1-mut-M /data2/codex/repos/quant_CG_adult/evoC-Bap1-mut-M.genome.modc_quant.tsv.gz
+evoC-Bap1-mut-M-B2 /data2/codex/repos/quant_CG_adult/evoC-Bap1-mut-M-B2.genome.modc_quant.tsv.gz
+evoC-Bap1-ctrl-F-B2 127371315 2c25ceeb27dcdf994e2bc6f1a8766468c87e9e9c34a92a8cfd4ac77a58e04e64
+evoC-Bap1-ctrl-F 123062465 f4ca8b21655834edd1f8ad1ef647537e7e725c79687802808b50105dce8cae54
+evoC-Bap1-ctrl-M 121157093 befa87b03791e59a47037b17ac418d226ddc53e09e7f13924552f700090fe0bf
+evoC-Bap1-mut-F-B2 126172692 91607939c3a62bf17b88c39eda714d34cdf45da07c56ff68488faa40dcb24130
+evoC-Bap1-mut-F 130495508 82b09bd0dd58d6530d337dcf162369e6223664d125f88303991c7b44c0401f1c
+evoC-Bap1-ctrl-M-B2 130159160 659c83ea1a6dca62ff7be88f7d1972fd78b83ed54082bd6b8be2fe3bdcc13079
+evoC-Bap1-mut-M 126811103 8346e4bc72fae23bd0ecb38bcab02c239b7e792f9ddea7f18a87b891c8759f01
+evoC-Bap1-mut-M-B2 131702244 413dbe9b542cecea2a8d7d7bfdf1f916458442d1c0f298385ce7c0e5f445e925
+Traceback (most recent call last):
+  File "/data2/codex/research/code/core/pack_counts.py", line 117, in <module>
+    main()
+  File "/data2/codex/research/code/core/pack_counts.py", line 105, in main
+    raw,audit=verify(chrom,ids)
+              ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/code/core/pack_counts.py", line 57, in verify
+    assert np.array_equal(covered,valid),(chrom,sid,np.sum(covered!=valid))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('chr1', 'evoC-Bap1-ctrl-F', np.int64(11))
+exit 1 at 2026-12-18T19:27:46Z

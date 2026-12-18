@@ -1,0 +1,8 @@
+Fri Dec 18 17:25:20 UTC 2026
+identical order False
+region remaps [('CULa', 'Va', 4421), ('CULb', 'Vb', 4707), ('CULc', 'Vc', 5091), ('VI2a', 'DECa', 11918), ('VI2b', 'DECb', 10788), ('VI2c', 'DECc', 8448), ('VI', 'Vl', 1373), ('CUL', 'IV', 1824), ('CULd', 'Vd', 4432)]
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/cell_identity/group.py", line 26, in <module>
+    assert len({p for p,q in a})==len(a)==len({q for p,q in a})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

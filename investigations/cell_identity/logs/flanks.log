@@ -1,0 +1,72 @@
+Fri Dec 18 17:45:16 UTC 2026
+5f0e6f6412c79eeafc33cdda17b49a04ac88f2cd55ee515e2a9fa9a687ab25fb  flanks.py
+Python 3.12.16
+/data2/codex/work/environments/astra/bin/python flanks.py
+                              region   ncg stage  mark      wt     mut   delta      lo      hi  p_perm
+                            upstream  47.0   P12 total  12.982  12.309  -0.673  -2.624   1.278   0.444
+                            upstream  47.0 adult total  48.211  27.872 -20.338 -26.434 -14.242   0.125
+                            promoter  90.0   P12 total   0.028   0.235   0.207  -0.132   0.546   0.278
+                            promoter  90.0 adult total   0.432   0.683   0.251  -0.033   0.534   0.250
+                                body 186.0   P12 total  42.988  42.200  -0.787  -2.010   0.435   0.167
+                                body 186.0 adult total  51.590  52.353   0.764  -0.974   2.502   0.375
+                            interior 105.0   P12    mc  67.383  66.352  -1.031  -2.511   0.449   0.167
+                            interior 105.0   P12   hmc   5.790   5.061  -0.728  -1.669   0.213   0.111
+                            interior 105.0   P12 total  73.173  71.414  -1.759  -2.923  -0.595   0.056
+                            interior 105.0 adult    mc  66.554  74.897   8.343   5.001  11.685   0.125
+                            interior 105.0 adult   hmc  18.870  11.721  -7.149  -9.902  -4.396   0.125
+                            interior 105.0 adult total  85.424  86.618   1.194  -1.445   3.834   0.250
+                          downstream  70.0   P12 total   4.687   2.232  -2.455  -4.141  -0.769   0.056
+                          downstream  70.0 adult total  47.941  17.449 -30.492 -35.148 -25.837   0.125
+               downstream_nonoverlap  70.0   P12 total   4.687   2.232  -2.455  -4.141  -0.769   0.056
+               downstream_nonoverlap  70.0 adult total  47.941  17.449 -30.492 -35.148 -25.837   0.125
+             upstream_minus_interior   NaN   P12 total -60.191 -59.105   1.086  -0.900   3.073   0.222
+             upstream_minus_interior   NaN adult total -37.214 -58.746 -21.532 -25.925 -17.140   0.125
+downstream_nonoverlap_minus_interior   NaN   P12 total -68.485 -69.181  -0.696  -3.292   1.900   0.500
+downstream_nonoverlap_minus_interior   NaN adult total -37.483 -69.169 -31.686 -36.919 -26.453   0.125
+               region     start       end  nref  ncg      ctrl      mut  shared  delta_bs  delta_evoC
+             upstream 118468000 118470000    53   47 ctrl_3139 mut_3201       1     0.000     -27.200
+             upstream 118468000 118470000    53   47 ctrl_3139 mut_3391       4   -25.000     -21.813
+             upstream 118468000 118470000    53   47 ctrl_3200 mut_3201       3  -100.000     -24.633
+             upstream 118468000 118470000    53   47 ctrl_3200 mut_3391      10   -15.000     -20.907
+             promoter 118477211 118479211   127   90 ctrl_3139 mut_3201       0       NaN         NaN
+             promoter 118477211 118479211   127   90 ctrl_3139 mut_3391      20   -30.000      -0.034
+             promoter 118477211 118479211   127   90 ctrl_3200 mut_3201       0       NaN         NaN
+             promoter 118477211 118479211   127   90 ctrl_3200 mut_3391       0       NaN         NaN
+                 body 118478211 118486132   242  186 ctrl_3139 mut_3201       3     0.000      -1.858
+                 body 118478211 118486132   242  186 ctrl_3139 mut_3391      14    14.286       1.332
+                 body 118478211 118486132   242  186 ctrl_3200 mut_3201       1     0.000      -0.375
+                 body 118478211 118486132   242  186 ctrl_3200 mut_3391      10    10.000      -3.172
+             interior 118480000 118486000   106  105 ctrl_3139 mut_3201       3     0.000      -1.858
+             interior 118480000 118486000   106  105 ctrl_3139 mut_3391      13    15.385       0.863
+             interior 118480000 118486000   106  105 ctrl_3200 mut_3201       1     0.000      -0.375
+             interior 118480000 118486000   106  105 ctrl_3200 mut_3391       8     0.000      -6.466
+           downstream 118486000 118488000    70   70 ctrl_3139 mut_3201       0       NaN         NaN
+           downstream 118486000 118488000    70   70 ctrl_3139 mut_3391      21   -47.619     -27.400
+           downstream 118486000 118488000    70   70 ctrl_3200 mut_3201       0       NaN         NaN
+           downstream 118486000 118488000    70   70 ctrl_3200 mut_3391      15   -46.667     -22.185
+downstream_nonoverlap 118486132 118488000    70   70 ctrl_3139 mut_3201       0       NaN         NaN
+downstream_nonoverlap 118486132 118488000    70   70 ctrl_3139 mut_3391      21   -47.619     -27.400
+downstream_nonoverlap 118486132 118488000    70   70 ctrl_3200 mut_3201       0       NaN         NaN
+downstream_nonoverlap 118486132 118488000    70   70 ctrl_3200 mut_3391      15   -46.667     -22.185
+core 756 mean -4.508229197920257 median -2.4131009413395077
+near 775 mean -3.9475308741046673 median -2.3089319467544556
+body 775 mean -2.940364466422433 median -1.7715280409902334
+   center  ncg  Fold  P12_delta  adult_ctrl  adult_mut  adult_delta  rank    comparison  peers  median  at_least_as_low
+118468861   14 2.141     -2.700      36.495     10.395      -26.100  30.0           all    751  -2.428               29
+118468861   14 2.141     -2.700      36.495     10.395      -26.100  30.0 same_age_mean     60  -9.429                1
+118468861   14 2.141     -2.700      36.495     10.395      -26.100  30.0    early_mean    237  -1.212               10
+118487760   20 1.621     -1.549      15.696      1.705      -13.991 108.0           all    751  -2.428              106
+118487760   20 1.621     -1.549      15.696      1.705      -13.991 108.0 same_age_mean     65  -3.021                0
+118487760   20 1.621     -1.549      15.696      1.705      -13.991 108.0    early_mean    139  -0.495                9
+118477226   17 1.296      0.121       0.691      0.507       -0.184 502.0           all    751  -2.428              499
+118477226   17 1.296      0.121       0.691      0.507       -0.184 502.0 same_age_mean    112  -0.097               52
+118477226   17 1.296      0.121       0.691      0.507       -0.184 502.0    early_mean    139  -0.280               78
+118464507    6 0.881      0.396      59.483     72.713       13.229 739.0           all    751  -2.428              734
+118464507    6 0.881      0.396      59.483     72.713       13.229 739.0 same_age_mean     13  -8.315               13
+118464507    6 0.881      0.396      59.483     72.713       13.229 739.0    early_mean      9  -3.244                8
+118489713   15 0.757     -0.158       0.270      0.098       -0.172 504.0           all    751  -2.428              500
+118489713   15 0.757     -0.158       0.270      0.098       -0.172 504.0 same_age_mean    112  -0.076               50
+118489713   15 0.757     -0.158       0.270      0.098       -0.172 504.0    early_mean    152  -0.485               88
+Ring log2 promoter {'delta': np.float64(1.6738357486563418), 'se': np.float64(0.16952202557224855), 'df': np.float64(3.8707443723838986), 'lo': np.float64(1.1969033994261624), 'hi': np.float64(2.1507680978865213), 'p': np.float64(0.0006939161017645), 'n_ctrl': 3, 'n_mut': 3, 'wt': np.float64(7.212291386171764), 'mut': np.float64(8.886127134828106), 'min_pair': np.float64(1.2642445335953125), 'max_pair': np.float64(2.019694057630443), 'n_perm': 20, 'p_perm': np.float64(0.1)}
+Fri Dec 18 17:45:23 UTC 2026
+status 0

@@ -32,3 +32,5 @@ The [cohort map](../investigations/cohorts/README.md) supersedes earlier uncerta
 Latest at 18:52 UTC. Both integrations restored on resume. See end of CONTINUATION.md before resuming jobs.
 
 18:55 UTC. Access restored and active jobs checked. [Current status](../STATUS.md) supersedes every prior job list. [Age projections](../investigations/progression/age.md), [second chromatin study](../investigations/progression/README.md), [assay uncertainty](../investigations/assay_model/README.md), [verified recovery](communications.md).
+
+19:34 UTC. [Adult counts located and under audit](../investigations/counts/plan.md). The [source check](../investigations/counts/results/source_check.tsv) supersedes the expectation of identical agreement with all adult BigWigs. [Within-dyad criticism](../reviews/dyads/assessment.md), [Eomes](../reviews/cell_identity/README.md), [H3K27me1 merged genes](../reviews/merged_genes/README.md), [cortical reference](../investigations/ring_dna/predictions.md) and [status](../STATUS.md).

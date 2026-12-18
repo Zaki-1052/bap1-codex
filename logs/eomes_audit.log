@@ -1,0 +1,18 @@
+2026-12-18T19:19:40Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/cell_identity/check.py 
+99f3cf54a99bfad92f85729c5053b0f1a95e9082d494bf328be86534ea3de869  research/reviews/cell_identity/check.py
+         total  detected       n         umi  fraction_of_Eomes        CPM
+Granule  14496     13224  477176  1320045857           0.930483  10.981437
+UBC        763       533    1613     8012499           0.048976  95.226221
+UBC-only depletion log2 lower limit -0.07244662754871459
+           sense  spliced  CDS  outside_antisense
+condition                                        
+ctrl        1276      392  745               1157
+mut          651      158  363                581
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/cell_identity/check.py", line 36, in <module>
+    vals=np.stack([bw.values('chr9',u.start,u.end,numpy=True) for bw in b],axis=1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: The start coordinate must be a number!
+exit 1 at 2026-12-18T19:19:43Z

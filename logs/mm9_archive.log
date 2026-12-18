@@ -1,0 +1,33 @@
+2026-12-18T19:05:18Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/fetch.py mm9 
+f890a6210eaf156e82c988724b23d408c78be3921a47e05fbdd5b3414434a6ce  research/investigations/ring_dna/fetch.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ring_dna/fetch.py", line 99, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/fetch.py", line 89, in main
+    rows=list(jobs.map(size_of,source))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/fetch.py", line 52, in size_of
+    return {**r,'size':int(s.headers['Content-Length']),'modified':s.headers['Last-Modified']}
+                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/requests/structures.py", line 65, in __getitem__
+    return self._store[key.lower()][1]
+           ~~~~~~~~~~~^^^^^^^^^^^^^
+KeyError: 'content-length'
+exit 1 at 2026-12-18T19:05:20Z

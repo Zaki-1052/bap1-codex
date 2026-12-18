@@ -1,0 +1,19 @@
+2026-12-18T19:30:41Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/counts/regional_check.py --chroms chr1 
+5d783598d986a19e78604e10059f0d304a221b46eda1cf4c6000ba22ab148876  research/investigations/counts/regional_check.py
+genes adult /data2/codex/research/investigations/spatial/legacy/adult_genes.tsv.gz bc086fb46da0b0c7ff0c3248f30459ae2e00dca4f80ee4b0bd61a418527805b3 /home/zalibhai/miniforge3/envs/modality/bin/modality -v dmr call --zarr-path /expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/duet-1.5.0_evoC_Bap1_run_6bp/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz --sample-sheet /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/metadata.tsv --condition-array-name condition --methylation-contexts num_mc num_hmc --bedfile /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/mm10/gencode.vM25.mouse.genes.annotation.bed.gz --covariates sex batch --filter-context-depth 10 --condition-order control mutant --output-dir /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/outputs_CG/Results/gencode.vM25.mouse.genes.annotation
+peaks adult /data2/codex/research/investigations/spatial/legacy/adult_peaks.tsv.gz ee73b940fe5f4e35f1d5ccb622f4f601856b6da28d4a6e0fb43e2f99c0ced1b1 /home/zalibhai/miniforge3/envs/modality/bin/modality dmr call --zarr-path /expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/late-output/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz --sample-sheet /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/metadata1.tsv --bedfile /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/k119ub_adult_peaks.annotation.bed --condition-array-name condition --condition-order control mutant --covariates sex --methylation-contexts num_mc num_hmc --min-coverage 10 --output-dir /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/outputs_CG_k119ub_adult/Results/k119ub_adult_peaks.annotation
+chr1 genes 1194 6 388 580 563 0.1313014903115202 0.16285913246579486
+chr1 peaks 3393 0 0 0 0 4.970746037002982e-11 4.992534163861251e-11
+genes 1194 disagreement n 6
+mc quantiles in pp [4.93667607e-12 6.18484095e-03 2.93427778e-02 1.24259683e-01
+ 1.31301490e-01] more than .1 pp 4
+hmc quantiles in pp [4.44887183e-12 4.46959606e-03 1.53928140e-02 4.59932710e-02
+ 1.62859132e-01] more than .1 pp 1
+peaks 3393 disagreement n 0
+mc quantiles in pp [1.91374694e-12 4.61214400e-12 4.11539691e-11 4.93807217e-11
+ 4.97074604e-11] more than .1 pp 0
+hmc quantiles in pp [1.15810139e-12 4.28518332e-12 8.58690896e-12 4.50434134e-11
+ 4.99253416e-11] more than .1 pp 0
+exit 0 at 2026-12-18T19:30:51Z

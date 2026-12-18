@@ -1,0 +1,104 @@
+Fri Dec 18 17:29:16 UTC 2026
+8a087e12dc701b0ff22f271a40fd668f3227841a93e9d6160790ad4706675843  chromatin.py
+Python 3.12.16
+/data2/codex/work/environments/astra/bin/python chromatin.py
+Promoters 8206 name                                 Eomes
+ensembl                 ENSMUSG00000032446
+chrom                                 chr9
+start                            118477211
+end                              118479211
+tss                              118478211
+nref                                   127
+ncg                                     90
+adult_log2FoldChange             -1.453637
+p12_log2FoldChange               -1.408853
+adult_baseMean                  148.486973
+p12_baseMean                    306.956417
+frac_UBC                          0.048976
+frac_Granule                      0.930483
+adult_RNA                        -1.453637
+P12_RNA                          -1.408853
+P12_ac_control                   11.432671
+P12_ac_absolute                   -6.15327
+P12_ac                           -1.113926
+P12_me3_control                  13.533656
+P12_me3_absolute                 24.626075
+P12_me3                           1.528697
+P12_ub_control                    4.043077
+P12_ub_absolute                   0.620375
+P12_ub                            0.191269
+adult_ac_control                 17.294673
+adult_ac_absolute               -10.036186
+adult_ac                         -1.257185
+adult_atac_control               12.675437
+adult_atac_absolute              -6.863522
+adult_atac                       -1.115784
+adult_me3_control                 4.241633
+adult_me3_absolute               15.591207
+adult_me3                         2.183308
+adult_ub_control                  5.015896
+adult_ub_absolute                 0.446458
+adult_ub                          0.103847
+P12_RNA_rank                          21.0
+P12_ac_rank                           16.0
+P12_me3_rank                         678.0
+P12_ub_rank                         2730.0
+adult_RNA_rank                        40.0
+adult_ac_rank                         32.0
+adult_me3_rank                       178.0
+adult_ub_rank                       3400.0
+adult_atac_rank                        6.0
+worst_rank                          3400.0
+   name  P12_RNA_rank  P12_ac_rank  P12_me3_rank  P12_ub_rank  adult_RNA_rank  adult_ac_rank  adult_me3_rank  adult_ub_rank  adult_atac_rank  worst_rank
+ Angpt1         237.0         23.0          23.0        113.0            50.0            5.0             5.0          153.0            183.0       237.0
+Slc18b1         211.0         62.0           2.0        342.0           174.0           98.0             1.0           35.0            400.0       400.0
+ Ptpn21         340.0        320.0           7.0        126.0           127.0           37.0            13.0          108.0            454.0       454.0
+  Cflar         366.0        487.0         375.0        627.0           413.0           74.0           127.0          678.0            746.0       746.0
+  Fkbp7         534.0        303.0         767.0        544.0           367.0           95.0             3.0           27.0             79.0       767.0
+  Usp25         736.0        143.0         154.0        601.0           425.0          861.0           787.0          986.0           1001.0      1001.0
+   Patj         152.0        121.0         162.0        712.0            23.0         1096.0           256.0          248.0           1221.0      1221.0
+   Scg2          47.0         13.0        1240.0         80.0           188.0          150.0           142.0          883.0            493.0      1240.0
+  Itm2c         442.0        266.0        1290.0        598.0           678.0          260.0           681.0          521.0            244.0      1290.0
+   Alad        1310.0        279.0          69.0        461.0            36.0           92.0           475.0          806.0            347.0      1310.0
+  Parp4        1313.0        425.0         539.0        369.0            68.0           58.0            58.0          146.0            141.0      1313.0
+Ccdc181         195.0        405.0         987.0         13.0           526.0          307.0           179.0           19.0           1358.0      1358.0
+Slc19a2         345.0        511.0          58.0       1046.0          1435.0          916.0          1162.0         1101.0           1356.0      1435.0
+  Armh4         706.0       1494.0         181.0        704.0          1312.0          688.0          1045.0         1369.0           1159.0      1494.0
+  Plin2         287.0       1572.0         570.0        285.0            13.0           17.0            83.0          304.0            182.0      1572.0
+/data2/codex/research/investigations/development/code/external_contrasts.py:66: RuntimeWarning: invalid value encountered in scalar divide
+  return dict(delta=b,se=se,df=df,lo=b-half,hi=b+half,p=2*t.sf(abs(b/se),df))
+/data2/codex/research/investigations/development/code/external_contrasts.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  df=(va+vb)**2/(va*va/(len(a)-1)+vb*vb/(len(b)-1))
+/data2/codex/research/investigations/development/code/external_contrasts.py:66: RuntimeWarning: invalid value encountered in scalar divide
+  return dict(delta=b,se=se,df=df,lo=b-half,hi=b+half,p=2*t.sf(abs(b/se),df))
+/data2/codex/research/investigations/development/code/external_contrasts.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  df=(va+vb)**2/(va*va/(len(a)-1)+vb*vb/(len(b)-1))
+/data2/codex/research/investigations/development/code/external_contrasts.py:66: RuntimeWarning: invalid value encountered in scalar divide
+  return dict(delta=b,se=se,df=df,lo=b-half,hi=b+half,p=2*t.sf(abs(b/se),df))
+/data2/codex/research/investigations/development/code/external_contrasts.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  df=(va+vb)**2/(va*va/(len(a)-1)+vb*vb/(len(b)-1))
+/data2/codex/research/investigations/development/code/external_contrasts.py:66: RuntimeWarning: invalid value encountered in scalar divide
+  return dict(delta=b,se=se,df=df,lo=b-half,hi=b+half,p=2*t.sf(abs(b/se),df))
+    stage   mark              scale     wt    mut  delta     lo     hi  p_perm
+0     P12     ac               log2  3.504  2.374 -1.129 -1.329 -0.930   0.056
+1     P12    me3               log2  3.714  5.250  1.536  1.058  2.015   0.056
+2     P12     ub               log2  2.007  2.202  0.195 -0.260  0.651   0.278
+3   adult     ac               log2  4.089  2.820 -1.269 -1.761 -0.778   0.008
+4   adult   atac               log2  3.627  2.497 -1.130 -1.615 -0.645   0.002
+5   adult    me3               log2  2.083  4.293  2.210  1.817  2.602   0.029
+6   adult     ub               log2  2.319  2.424  0.106 -0.216  0.427   0.448
+7     P12     ac      log2_plus_0.1  3.516  2.403 -1.114 -1.309 -0.919   0.056
+8     P12    me3      log2_plus_0.1  3.726  5.254  1.529  1.053  2.004   0.056
+9     P12     ub      log2_plus_0.1  2.042  2.234  0.191 -0.254  0.636   0.278
+10  adult     ac      log2_plus_0.1  4.098  2.840 -1.257 -1.743 -0.771   0.008
+11  adult   atac      log2_plus_0.1  3.639  2.524 -1.116 -1.593 -0.638   0.002
+12  adult    me3      log2_plus_0.1  2.117  4.300  2.183  1.792  2.575   0.029
+13  adult     ub      log2_plus_0.1  2.348  2.452  0.104 -0.212  0.419   0.448
+14    P12     mc  percentage_points  0.000  0.216  0.216 -0.084  0.516   0.167
+15    P12    hmc  percentage_points  0.028  0.019 -0.009 -0.087  0.068   1.000
+16    P12  total  percentage_points  0.028  0.235  0.207 -0.132  0.546   0.278
+17  adult     mc  percentage_points  0.208  0.393  0.185 -0.023  0.394   0.250
+18  adult    hmc  percentage_points  0.225  0.290  0.065 -0.060  0.191   0.125
+19  adult  total  percentage_points  0.432  0.683  0.251 -0.033  0.534   0.250
+Fri Dec 18 17:29:29 UTC 2026
+status 0

@@ -1,0 +1,15 @@
+Fri Dec 18 17:45:02 UTC 2026
+15179a65cf97cd4db947070c8516ca54bb6bf172ebf2e62130852a8033f19cb9  flanks.py
+Python 3.12.16
+/data2/codex/work/environments/astra/bin/python flanks.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/cell_identity/flanks.py", line 119, in <module>
+    local()
+  File "/data2/codex/research/investigations/cell_identity/flanks.py", line 83, in local
+    row['delta_evoC']=np.mean((detail.adult_mut_sum-detail.adult_control_sum)[use])
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'adult_mut_sum'. Did you mean: 'adult_mutant_sum'?
+status 1

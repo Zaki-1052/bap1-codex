@@ -1,0 +1,74 @@
+2026-12-18T19:17:20Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/dyads/heterogeneity.py 
+088cd959964e1c9bca86ce32718a21614e8e237cd0107fbcb0866785f0678ed1  research/investigations/dyads/heterogeneity.py
+chr1 1088
+chr2 2176
+chr3 3264
+chr4 4352
+chr5 5440
+chr6 6528
+chr7 7616
+chr8 8704
+chr9 9792
+chr10 10880
+chr11 11968
+chr12 13056
+chr13 14144
+chr14 15232
+chr15 16320
+chr16 17408
+chr17 18496
+chr18 19584
+chr19 20672
+metric                    ctrl_A  ctrl_B  end_bias  location  log_SU   mut_A   mut_B    net  share_A  share_B  start_bias  within
+panel      window weight                                                                                                         
+atac_gain  core   both    41.347  40.799     0.284     0.416  -0.423  43.132  42.848  2.332    1.784    2.049       0.548   1.916
+                  ctrl    41.499  41.136       NaN       NaN  -0.534  42.657     NaN  1.521    1.158      NaN       0.363     NaN
+                  mut        NaN  41.185     0.327       NaN  -0.357  42.896  42.569  1.711      NaN    1.385         NaN     NaN
+                  plain      NaN  40.944       NaN       NaN  -0.400  41.011     NaN  0.068      NaN      NaN         NaN     NaN
+           flank  both    26.533  26.540    -0.161    -0.084   0.076  27.815  27.976  1.275    1.282    1.436      -0.007   1.359
+                  ctrl    27.806  28.220       NaN       NaN  -0.004  29.018     NaN  0.798    1.212      NaN      -0.414     NaN
+                  mut        NaN  27.864     0.052       NaN   0.084  29.244  29.192  1.379      NaN    1.327         NaN     NaN
+                  plain      NaN  30.521       NaN       NaN  -0.025  31.310     NaN  0.789      NaN      NaN         NaN     NaN
+atac_loss  core   both    50.930  48.648     3.269     2.775   1.561  46.374  43.106 -2.274   -4.556   -5.543       2.282  -5.049
+                  ctrl    48.935  46.325       NaN       NaN   1.390  45.817     NaN -0.508   -3.119      NaN       2.610     NaN
+                  mut        NaN  46.592     3.242       NaN   1.779  47.406  44.164  0.813      NaN   -2.429         NaN     NaN
+                  plain      NaN  42.366       NaN       NaN   1.417  45.981     NaN  3.615      NaN      NaN         NaN     NaN
+           flank  both    41.764  35.341     5.316     5.869   0.625  34.649  29.333 -0.692   -7.115   -6.008       6.423  -6.561
+                  ctrl    42.071  35.853       NaN       NaN   0.587  35.136     NaN -0.718   -6.935      NaN       6.217     NaN
+                  mut        NaN  37.243     6.329       NaN   0.840  37.566  31.237  0.323      NaN   -6.006         NaN     NaN
+                  plain      NaN  38.085       NaN       NaN   0.805  38.526     NaN  0.441      NaN      NaN         NaN     NaN
+frank_Late core   both    53.659  52.289     1.355     1.363   0.739  49.301  47.946 -2.988   -4.359   -4.343       1.370  -4.351
+                  ctrl    52.203  51.005       NaN       NaN   0.600  48.852     NaN -2.153   -3.351      NaN       1.199     NaN
+                  mut        NaN  51.121     1.513       NaN   0.905  49.601  48.088 -1.520      NaN   -3.033         NaN     NaN
+                  plain      NaN  48.055       NaN       NaN   0.674  47.923     NaN -0.132      NaN      NaN         NaN     NaN
+           flank  both    41.524  38.284     2.464     2.852   0.293  36.516  34.053 -1.767   -5.008   -4.231       3.240  -4.619
+                  ctrl    42.625  39.652       NaN       NaN   0.262  37.793     NaN -1.860   -4.832      NaN       2.972     NaN
+                  mut        NaN  40.319     2.951       NaN   0.369  39.067  36.116 -1.252      NaN   -4.203         NaN     NaN
+                  plain      NaN  42.210       NaN       NaN   0.338  40.987     NaN -1.223      NaN      NaN         NaN     NaN
+genes      body   both    18.585  17.262     0.986     1.155  -0.036  16.804  15.818 -0.458   -1.781   -1.444       1.323  -1.613
+                  ctrl    19.719  18.542       NaN       NaN  -0.054  17.978     NaN -0.564   -1.740      NaN       1.176     NaN
+                  mut        NaN  18.662     1.464       NaN  -0.015  18.649  17.184 -0.013      NaN   -1.477         NaN     NaN
+                  plain      NaN  21.188       NaN       NaN  -0.035  21.174     NaN -0.014      NaN      NaN         NaN     NaN
+grid       body   both    14.001  13.154     0.678     0.762  -0.001  13.302  12.625  0.149   -0.698   -0.529       0.847  -0.614
+                  ctrl    14.824  14.129       NaN       NaN  -0.016  14.138     NaN  0.009   -0.685      NaN       0.695     NaN
+                  mut        NaN  14.145     1.015       NaN   0.013  14.610  13.595  0.465      NaN   -0.550         NaN     NaN
+                  plain      NaN  15.974       NaN       NaN  -0.004  16.329     NaN  0.355      NaN      NaN         NaN     NaN
+ring_gain  core   both    35.211  33.436     0.360     1.067  -0.544  36.469  36.110  3.033    1.258    2.674       1.775   1.966
+                  ctrl    34.563  33.259       NaN       NaN  -0.780  36.415     NaN  3.156    1.852      NaN       1.304     NaN
+                  mut        NaN  33.644     0.552       NaN  -0.396  36.766  36.215  3.122      NaN    2.571         NaN     NaN
+                  plain      NaN  33.562       NaN       NaN  -0.567  36.196     NaN  2.634      NaN      NaN         NaN     NaN
+           flank  both    26.900  25.445     0.625     1.040   0.119  27.260  26.635  1.814    0.360    1.189       1.455   0.774
+                  ctrl    27.362  26.450       NaN       NaN  -0.046  27.870     NaN  1.420    0.508      NaN       0.913     NaN
+                  mut        NaN  26.318     1.334       NaN   0.201  28.782  27.447  2.464      NaN    1.129         NaN     NaN
+                  plain      NaN  27.713       NaN       NaN   0.015  29.683     NaN  1.970      NaN      NaN         NaN     NaN
+ub_gain    core   both    39.253  35.467     2.609     3.197   0.496  36.775  34.167  1.308   -2.477   -1.301       3.785  -1.889
+                  ctrl    39.848  36.558       NaN       NaN   0.377  37.693     NaN  1.135   -2.156      NaN       3.291     NaN
+                  mut        NaN  37.499     3.544       NaN   0.631  39.756  36.212  2.257      NaN   -1.288         NaN     NaN
+                  plain      NaN  38.521       NaN       NaN   0.463  40.686     NaN  2.165      NaN      NaN         NaN     NaN
+           flank  both    33.073  29.035     3.027     3.532   0.463  30.742  27.715  1.708   -2.330   -1.319       4.038  -1.825
+                  ctrl    33.820  30.183       NaN       NaN   0.404  31.565     NaN  1.381   -2.255      NaN       3.636     NaN
+                  mut        NaN  30.936     4.055       NaN   0.572  33.534  29.479  2.598      NaN   -1.457         NaN     NaN
+                  plain      NaN  32.961       NaN       NaN   0.492  35.135     NaN  2.174      NaN      NaN         NaN     NaN
+exit 0 at 2026-12-18T19:21:05Z
