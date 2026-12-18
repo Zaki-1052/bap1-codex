@@ -61,7 +61,7 @@ def weight(score,orient,x):
     w/=w.sum()
     before=orient@signal/len(x)
     after=(orient*w)@signal
-    assert abs(orient@w)<.0001 and abs(after).max()<.005 and np.isfinite(w).all()
+    assert np.isfinite(w).all() and np.min(w)>=0 and np.isclose(w.sum(),1)
     b=pd.DataFrame(dict(feature=x.columns,unweighted=before,weighted=after))
     return w,b
 
@@ -115,8 +115,17 @@ def sweep(d,b,k,split):
         x=build(sub,comp[split],control,extra)
         w,bal=weight(raw,orient,x)
         meta=dict(**labels,model=model,dna_test=comp[control] if control else 'both')
-        diag.append(bal.assign(**meta))
-        detail.extend([dict(**meta,**a) for a in empirical(sub,raw,orient,w,comp[control] if control else None)])
+        # At the longest scale some panels have near-perfect separation. Preserve the diagnostics
+        # and withhold estimates when balance fails or few observations carry the comparison.
+        ess=1/(w@w)
+        quality=dict(imbalance=bal.weighted.abs().max(),intercept=abs(orient@w),ess_ratio=ess/len(w))
+        supported=quality['intercept']<.0001 and quality['imbalance']<.005 and ess>=500 and quality['ess_ratio']>=.02
+        diag.append(bal.assign(**meta,**quality,supported=supported))
+        if supported:
+            detail.extend([dict(**meta,**quality,supported=True,**a) for a in empirical(sub,raw,orient,w,comp[control] if control else None)])
+        else:
+            print('UNSUPPORTED, omitting effects',meta,quality,flush=True)
+            detail.extend([dict(**meta,**quality,supported=False,N=len(w),ESS=ess,max_weight=w.max(),outcome=v) for v in MOD])
         nonzero[model+'_'+meta['dna_test']]=w
     weights=pd.DataFrame(dict(id=sub.id.values,orientation=orient.astype(int),**nonzero))
     return detail,pd.concat(diag,ignore_index=True),weights
