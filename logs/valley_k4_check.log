@@ -1,0 +1,28 @@
+2026-12-18T22:01:01Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/valleys/activation_check.py 
+d0fc7f8936e6a02547dfe2f345c309be26b0064c6743eecb3d3fc24450309278  research/investigations/valleys/activation_check.py
+                     size      min       max
+assay          gt                           
+ATAC_late      ctrl     6  8338283  24753352
+               mut      6  8899197  30567555
+H3K27ac_early  ctrl     4  8539441  17211106
+               mut      4  5284030  11295565
+H3K27ac_late   ctrl     5  7635419  12138306
+               mut      5  8086422  13466634
+H3K27me3_early ctrl     4  7127034  14091300
+               mut      4  5254041  11348551
+H3K27me3_late  ctrl     4  5346771  14601227
+               mut      4  5597843  12388221
+H3K4me3_late   ctrl     4  3281284  15570853
+               mut      3  5226095  19786019
+  group  early  late filter width kind   stat   n  K4  ATAC  both  both_DNA_down5  both_me3  both_ac_me3
+R_below      1     1 unique  near rate change 557 410   373   304             130       187          120
+R_below      1     2 unique  near rate change 534 389   367   297             140       182          111
+R_below      2     1 unique  near rate change 551 405   373   308             134       196          124
+R_below      2     2 unique  near rate change 533 382   372   303             141       192          115
+ R_gain      1     1 unique  near rate change 144 128   126   116              85        83           70
+ R_gain      1     2 unique  near rate change 143 128   122   112              83        82           68
+ R_gain      2     1 unique  near rate change 145 128   124   114              83        82           68
+ R_gain      2     2 unique  near rate change 144 128   120   110              85        81           66
+exit 0 at 2026-12-18T22:01:03Z

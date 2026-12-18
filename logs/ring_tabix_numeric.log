@@ -1,0 +1,47 @@
+2026-12-18T21:24:14Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/ring_dna/direct.py 
+66e37c3264c431d536011129be169011e04914e410065cfb7f43961e84a56392  research/reviews/ring_dna/direct.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+acetylation with one bp offset -1 changed 0
+acetylation with one bp offset 1 changed 0
+clean before coverage group
+both_active     102
+both_other      396
+ub_active      3021
+ub_other       1508
+dtype: int64
+0 chr1 1
+500 chr10 484
+1000 chr12 975
+1500 chr13 1464
+2000 chr15 1950
+2500 chr18 2442
+3000 chr2 2934
+3500 chr3 3412
+4000 chr5 3902
+4500 chr6 4384
+5000 chr9 4877
+all labels and per-group peak means match 4903
+    summarize        weight       group   P12  adult  adult_lo  adult_hi
+    equal_CGs equal_summits ac_gap_both 0.866 12.357    11.363    13.351
+    equal_CGs equal_summits  difference 0.482  7.826     6.940     8.711
+    equal_CGs  eligible_CGs ac_gap_both 0.700 10.376     9.468    11.283
+    equal_CGs  eligible_CGs  difference 0.569  7.986     7.117     8.855
+pooled_counts equal_summits ac_gap_both 0.697 12.313    11.100    13.525
+pooled_counts equal_summits  difference 0.308  7.634     6.457     8.811
+pooled_counts  eligible_CGs ac_gap_both 0.616 10.322     9.583    11.061
+pooled_counts  eligible_CGs  difference 0.468  7.827     7.071     8.583
+       flanks equal_summits ac_gap_both 1.800  8.781     8.347     9.215
+       flanks equal_summits  difference 1.550  3.844     3.531     4.157
+       flanks  eligible_CGs ac_gap_both 1.414  7.548     7.062     8.034
+       flanks  eligible_CGs  difference 1.193  3.457     3.159     3.754
+summarize        weight       group contrast  control  mutant  delta
+equal_CGs equal_summits ac_gap_both    batch    0.332  -0.102    NaN
+equal_CGs equal_summits ac_gap_both      sex   -0.412  -0.212    NaN
+equal_CGs equal_summits ac_gap_both    cross   -0.729  -0.616    NaN
+equal_CGs equal_summits  difference    batch    0.101  -0.182    NaN
+equal_CGs equal_summits  difference      sex   -0.399  -0.084    NaN
+equal_CGs equal_summits  difference    cross   -0.747  -0.408    NaN
+exit 0 at 2026-12-18T21:25:40Z

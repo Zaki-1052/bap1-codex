@@ -1,0 +1,25 @@
+2026-12-18T21:57:35Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/valleys/chromatin.py base 
+b9ff3fe5d469484dc42772a44d0ad64362c7b590ce9c1873b3e91a3145f83918  research/investigations/valleys/chromatin.py
+array (6, 55531, 3, 61)
+statistic       enrich_below  enrich_gain  enrichment  log_below  log_gain  mean_log_diff  rate_below  rate_gain  ratio
+assay                                                                                                                  
+ATAC_late             -0.018        0.512       0.530      0.141     0.364          0.223       0.142      0.685  0.543
+H3K27ac_early         -0.002        0.027       0.028     -0.127    -0.196         -0.069      -0.212     -0.306 -0.094
+H3K27ac_late           0.079        0.235       0.157     -0.076     0.241          0.317      -0.400      0.122  0.522
+H3K27me3_early         0.041       -0.017      -0.058      0.118     0.439          0.321      -0.076      0.314  0.391
+H3K27me3_late         -0.020       -0.051      -0.030      0.274     0.569          0.295       0.115      0.437  0.321
+H3K4me3_late           0.353        0.834       0.481      0.371     1.021          0.649       0.456      1.204  0.747
+ring                   0.005        0.316       0.311     -0.018     1.277          1.296      -0.073      1.473  1.546
+ring_extra            -0.085        0.138       0.223     -0.245     0.519          0.764      -0.334      0.871  1.204
+ group  early  late filter width  kind rule   n  n_down5  H3K27ac_late  H3K27me3_late  ATAC_late  H3K4me3_late  ring  ring_extra  ac_me3  atac_me3  all3  all3_earlier_ring  all3_down5
+R_gain      1     1 unique  near  rate   up 144      105           118            109        126           128   144         100      83        92    73                 55          60
+R_gain      1     1 unique  near flank   up 144      105           101             71        114           128   130          80      50        56    41                 26          33
+R_gain      1     2 unique  near  rate   up 143      106           115            110        122           128   143         100      83        90    70                 53          58
+R_gain      1     2 unique  near flank   up 143      106           101             70        112           129   132          79      49        55    40                 24          34
+R_gain      2     1 unique  near  rate   up 145      104           114            111        124           128   145         103      80        91    71                 52          57
+R_gain      2     1 unique  near flank   up 145      104            98             75        115           128   131          82      52        59    43                 28          36
+R_gain      2     2 unique  near  rate   up 144      109           111            112        120           128   144         103      80        89    68                 50          58
+R_gain      2     2 unique  near flank   up 144      109            98             74        113           129   133          81      51        58    42                 26          38
+exit 0 at 2026-12-18T21:58:25Z

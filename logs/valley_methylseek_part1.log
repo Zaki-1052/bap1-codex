@@ -1,0 +1,355 @@
+2026-12-18T21:29:10Z
+cwd /data2/codex
+run env R_LIBS_USER=/data2/codex/work/environments/segmentation-R:/data2/codex/work/environments/mariner_env/astra-R /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/valleys/segment.R all 
+20951b5eb60a4e9277084204c52b117fd1988a627da5aefe6e8284e363b07931  research/investigations/valleys/segment.R
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+MethylSeekR mean cutoff 0.3 and 0.5, minCover=5, nCpG=7, smoothing=3
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] parallel  stats4    stats     graphics  grDevices utils     datasets 
+[8] methods   base     
+
+other attached packages:
+ [1] data.table_1.17.8                  MethylSeekR_1.46.0                
+ [3] mhsmm_0.5.0                        mvtnorm_1.5-0                     
+ [5] BSgenome.Mmusculus.UCSC.mm10_1.4.3 BSgenome_1.74.0                   
+ [7] rtracklayer_1.66.0                 BiocIO_1.16.0                     
+ [9] Biostrings_2.74.0                  XVector_0.46.0                    
+[11] GenomicRanges_1.58.0               GenomeInfoDb_1.42.0               
+[13] IRanges_2.40.0                     S4Vectors_0.44.0                  
+[15] BiocGenerics_0.52.0               
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-4                jsonlite_2.0.0             
+ [3] compiler_4.4.2              rjson_0.2.23               
+ [5] crayon_1.5.3                Rcpp_1.1.2                 
+ [7] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [9] Rsamtools_2.22.0            bitops_1.0-9               
+[11] GenomicAlignments_1.42.0    BiocParallel_1.40.0        
+[13] yaml_2.3.10                 lattice_0.22-7             
+[15] R6_2.6.1                    S4Arrays_1.6.0             
+[17] curl_7.0.0                  XML_3.99-0.17              
+[19] DelayedArray_0.32.0         MatrixGenerics_1.18.0      
+[21] GenomeInfoDbData_1.2.13     SparseArray_1.6.0          
+[23] zlibbioc_1.52.0             grid_4.4.2                 
+[25] codetools_0.2-20            abind_1.4-8                
+[27] RCurl_1.98-1.17             restfulr_0.0.16            
+[29] httr_1.4.7                  matrixStats_1.5.0          
+[31] tools_4.4.2                 UCSC.utils_1.2.0           
+identifying UMRs and LMRs
+chr1_P12_1_30 3293 low regions, 31 large deep UMRs
+identifying UMRs and LMRs
+chr1_P12_1_50 5320 low regions, 50 large deep UMRs
+identifying UMRs and LMRs
+chr1_P12_2_30 3285 low regions, 31 large deep UMRs
+identifying UMRs and LMRs
+chr1_P12_2_50 5364 low regions, 54 large deep UMRs
+identifying UMRs and LMRs
+chr1_adult_1_30 2350 low regions, 26 large deep UMRs
+identifying UMRs and LMRs
+chr1_adult_1_50 3795 low regions, 42 large deep UMRs
+identifying UMRs and LMRs
+chr1_adult_2_30 2361 low regions, 26 large deep UMRs
+identifying UMRs and LMRs
+chr1_adult_2_50 3797 low regions, 42 large deep UMRs
+identifying UMRs and LMRs
+chr2_P12_1_30 4321 low regions, 56 large deep UMRs
+identifying UMRs and LMRs
+chr2_P12_1_50 6662 low regions, 75 large deep UMRs
+identifying UMRs and LMRs
+chr2_P12_2_30 4321 low regions, 53 large deep UMRs
+identifying UMRs and LMRs
+chr2_P12_2_50 6649 low regions, 78 large deep UMRs
+identifying UMRs and LMRs
+chr2_adult_1_30 3243 low regions, 52 large deep UMRs
+identifying UMRs and LMRs
+chr2_adult_1_50 5083 low regions, 69 large deep UMRs
+identifying UMRs and LMRs
+chr2_adult_2_30 3231 low regions, 53 large deep UMRs
+identifying UMRs and LMRs
+chr2_adult_2_50 5105 low regions, 63 large deep UMRs
+identifying UMRs and LMRs
+chr3_P12_1_30 2383 low regions, 23 large deep UMRs
+identifying UMRs and LMRs
+chr3_P12_1_50 3867 low regions, 42 large deep UMRs
+identifying UMRs and LMRs
+chr3_P12_2_30 2385 low regions, 27 large deep UMRs
+identifying UMRs and LMRs
+chr3_P12_2_50 3874 low regions, 40 large deep UMRs
+identifying UMRs and LMRs
+chr3_adult_1_30 1811 low regions, 26 large deep UMRs
+identifying UMRs and LMRs
+chr3_adult_1_50 2907 low regions, 41 large deep UMRs
+identifying UMRs and LMRs
+chr3_adult_2_30 1808 low regions, 25 large deep UMRs
+identifying UMRs and LMRs
+chr3_adult_2_50 2932 low regions, 39 large deep UMRs
+identifying UMRs and LMRs
+chr4_P12_1_30 3921 low regions, 36 large deep UMRs
+identifying UMRs and LMRs
+chr4_P12_1_50 5991 low regions, 60 large deep UMRs
+identifying UMRs and LMRs
+chr4_P12_2_30 3953 low regions, 39 large deep UMRs
+identifying UMRs and LMRs
+chr4_P12_2_50 6004 low regions, 58 large deep UMRs
+identifying UMRs and LMRs
+chr4_adult_1_30 2893 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr4_adult_1_50 4445 low regions, 49 large deep UMRs
+identifying UMRs and LMRs
+chr4_adult_2_30 2891 low regions, 29 large deep UMRs
+identifying UMRs and LMRs
+chr4_adult_2_50 4548 low regions, 47 large deep UMRs
+identifying UMRs and LMRs
+chr5_P12_1_30 3697 low regions, 41 large deep UMRs
+identifying UMRs and LMRs
+chr5_P12_1_50 5789 low regions, 65 large deep UMRs
+identifying UMRs and LMRs
+chr5_P12_2_30 3738 low regions, 43 large deep UMRs
+identifying UMRs and LMRs
+chr5_P12_2_50 5834 low regions, 66 large deep UMRs
+identifying UMRs and LMRs
+chr5_adult_1_30 2818 low regions, 45 large deep UMRs
+identifying UMRs and LMRs
+chr5_adult_1_50 4400 low regions, 61 large deep UMRs
+identifying UMRs and LMRs
+chr5_adult_2_30 2854 low regions, 44 large deep UMRs
+identifying UMRs and LMRs
+chr5_adult_2_50 4430 low regions, 56 large deep UMRs
+identifying UMRs and LMRs
+chr6_P12_1_30 2650 low regions, 24 large deep UMRs
+identifying UMRs and LMRs
+chr6_P12_1_50 4257 low regions, 36 large deep UMRs
+identifying UMRs and LMRs
+chr6_P12_2_30 2635 low regions, 23 large deep UMRs
+identifying UMRs and LMRs
+chr6_P12_2_50 4304 low regions, 40 large deep UMRs
+identifying UMRs and LMRs
+chr6_adult_1_30 1945 low regions, 29 large deep UMRs
+identifying UMRs and LMRs
+chr6_adult_1_50 3123 low regions, 43 large deep UMRs
+identifying UMRs and LMRs
+chr6_adult_2_30 1947 low regions, 26 large deep UMRs
+identifying UMRs and LMRs
+chr6_adult_2_50 3138 low regions, 41 large deep UMRs
+identifying UMRs and LMRs
+chr7_P12_1_30 3376 low regions, 29 large deep UMRs
+identifying UMRs and LMRs
+chr7_P12_1_50 5117 low regions, 54 large deep UMRs
+identifying UMRs and LMRs
+chr7_P12_2_30 3347 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr7_P12_2_50 5130 low regions, 52 large deep UMRs
+identifying UMRs and LMRs
+chr7_adult_1_30 2592 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr7_adult_1_50 3906 low regions, 47 large deep UMRs
+identifying UMRs and LMRs
+chr7_adult_2_30 2640 low regions, 32 large deep UMRs
+identifying UMRs and LMRs
+chr7_adult_2_50 3936 low regions, 44 large deep UMRs
+identifying UMRs and LMRs
+chr8_P12_1_30 2982 low regions, 31 large deep UMRs
+identifying UMRs and LMRs
+chr8_P12_1_50 4736 low regions, 45 large deep UMRs
+identifying UMRs and LMRs
+chr8_P12_2_30 2974 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr8_P12_2_50 4734 low regions, 36 large deep UMRs
+identifying UMRs and LMRs
+chr8_adult_1_30 2366 low regions, 26 large deep UMRs
+identifying UMRs and LMRs
+chr8_adult_1_50 3733 low regions, 43 large deep UMRs
+identifying UMRs and LMRs
+chr8_adult_2_30 2379 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr8_adult_2_50 3746 low regions, 39 large deep UMRs
+identifying UMRs and LMRs
+chr9_P12_1_30 2960 low regions, 29 large deep UMRs
+identifying UMRs and LMRs
+chr9_P12_1_50 4700 low regions, 41 large deep UMRs
+identifying UMRs and LMRs
+chr9_P12_2_30 2996 low regions, 36 large deep UMRs
+identifying UMRs and LMRs
+chr9_P12_2_50 4708 low regions, 38 large deep UMRs
+identifying UMRs and LMRs
+chr9_adult_1_30 2145 low regions, 35 large deep UMRs
+identifying UMRs and LMRs
+chr9_adult_1_50 3339 low regions, 50 large deep UMRs
+identifying UMRs and LMRs
+chr9_adult_2_30 2161 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr9_adult_2_50 3328 low regions, 51 large deep UMRs
+identifying UMRs and LMRs
+chr10_P12_1_30 2649 low regions, 25 large deep UMRs
+identifying UMRs and LMRs
+chr10_P12_1_50 4156 low regions, 44 large deep UMRs
+identifying UMRs and LMRs
+chr10_P12_2_30 2646 low regions, 27 large deep UMRs
+identifying UMRs and LMRs
+chr10_P12_2_50 4190 low regions, 43 large deep UMRs
+identifying UMRs and LMRs
+chr10_adult_1_30 2147 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr10_adult_1_50 3315 low regions, 53 large deep UMRs
+identifying UMRs and LMRs
+chr10_adult_2_30 2147 low regions, 28 large deep UMRs
+identifying UMRs and LMRs
+chr10_adult_2_50 3344 low regions, 52 large deep UMRs
+identifying UMRs and LMRs
+chr11_P12_1_30 4066 low regions, 53 large deep UMRs
+identifying UMRs and LMRs
+chr11_P12_1_50 6032 low regions, 77 large deep UMRs
+identifying UMRs and LMRs
+chr11_P12_2_30 4068 low regions, 51 large deep UMRs
+identifying UMRs and LMRs
+chr11_P12_2_50 5984 low regions, 77 large deep UMRs
+identifying UMRs and LMRs
+chr11_adult_1_30 3092 low regions, 50 large deep UMRs
+identifying UMRs and LMRs
+chr11_adult_1_50 4532 low regions, 76 large deep UMRs
+identifying UMRs and LMRs
+chr11_adult_2_30 3109 low regions, 54 large deep UMRs
+identifying UMRs and LMRs
+chr11_adult_2_50 4608 low regions, 69 large deep UMRs
+identifying UMRs and LMRs
+chr12_P12_1_30 2214 low regions, 24 large deep UMRs
+identifying UMRs and LMRs
+chr12_P12_1_50 3613 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr12_P12_2_30 2263 low regions, 24 large deep UMRs
+identifying UMRs and LMRs
+chr12_P12_2_50 3651 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr12_adult_1_30 1601 low regions, 22 large deep UMRs
+identifying UMRs and LMRs
+chr12_adult_1_50 2628 low regions, 36 large deep UMRs
+identifying UMRs and LMRs
+chr12_adult_2_30 1614 low regions, 22 large deep UMRs
+identifying UMRs and LMRs
+chr12_adult_2_50 2636 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr13_P12_1_30 2312 low regions, 40 large deep UMRs
+identifying UMRs and LMRs
+chr13_P12_1_50 3646 low regions, 59 large deep UMRs
+identifying UMRs and LMRs
+chr13_P12_2_30 2321 low regions, 37 large deep UMRs
+identifying UMRs and LMRs
+chr13_P12_2_50 3669 low regions, 61 large deep UMRs
+identifying UMRs and LMRs
+chr13_adult_1_30 1770 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr13_adult_1_50 2799 low regions, 46 large deep UMRs
+identifying UMRs and LMRs
+chr13_adult_2_30 1787 low regions, 34 large deep UMRs
+identifying UMRs and LMRs
+chr13_adult_2_50 2823 low regions, 44 large deep UMRs
+identifying UMRs and LMRs
+chr14_P12_1_30 1881 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr14_P12_1_50 3024 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr14_P12_2_30 1887 low regions, 28 large deep UMRs
+identifying UMRs and LMRs
+chr14_P12_2_50 3028 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr14_adult_1_30 1391 low regions, 23 large deep UMRs
+identifying UMRs and LMRs
+chr14_adult_1_50 2195 low regions, 32 large deep UMRs
+identifying UMRs and LMRs
+chr14_adult_2_30 1378 low regions, 23 large deep UMRs
+identifying UMRs and LMRs
+chr14_adult_2_50 2207 low regions, 29 large deep UMRs
+identifying UMRs and LMRs
+chr15_P12_1_30 2190 low regions, 19 large deep UMRs
+identifying UMRs and LMRs
+chr15_P12_1_50 3426 low regions, 34 large deep UMRs
+identifying UMRs and LMRs
+chr15_P12_2_30 2220 low regions, 18 large deep UMRs
+identifying UMRs and LMRs
+chr15_P12_2_50 3419 low regions, 31 large deep UMRs
+identifying UMRs and LMRs
+chr15_adult_1_30 1678 low regions, 18 large deep UMRs
+identifying UMRs and LMRs
+chr15_adult_1_50 2577 low regions, 26 large deep UMRs
+identifying UMRs and LMRs
+chr15_adult_2_30 1687 low regions, 18 large deep UMRs
+identifying UMRs and LMRs
+chr15_adult_2_50 2606 low regions, 28 large deep UMRs
+identifying UMRs and LMRs
+chr16_P12_1_30 1577 low regions, 9 large deep UMRs
+identifying UMRs and LMRs
+chr16_P12_1_50 2517 low regions, 16 large deep UMRs
+identifying UMRs and LMRs
+chr16_P12_2_30 1574 low regions, 11 large deep UMRs
+identifying UMRs and LMRs
+chr16_P12_2_50 2538 low regions, 16 large deep UMRs
+identifying UMRs and LMRs
+chr16_adult_1_30 1189 low regions, 8 large deep UMRs
+identifying UMRs and LMRs
+chr16_adult_1_50 1865 low regions, 10 large deep UMRs
+identifying UMRs and LMRs
+chr16_adult_2_30 1190 low regions, 8 large deep UMRs
+identifying UMRs and LMRs
+chr16_adult_2_50 1888 low regions, 10 large deep UMRs
+identifying UMRs and LMRs
+chr17_P12_1_30 2372 low regions, 21 large deep UMRs
+identifying UMRs and LMRs
+chr17_P12_1_50 3620 low regions, 30 large deep UMRs
+identifying UMRs and LMRs
+chr17_P12_2_30 2369 low regions, 22 large deep UMRs
+identifying UMRs and LMRs
+chr17_P12_2_50 3633 low regions, 31 large deep UMRs
+identifying UMRs and LMRs
+chr17_adult_1_30 1842 low regions, 18 large deep UMRs
+identifying UMRs and LMRs
+chr17_adult_1_50 2785 low regions, 32 large deep UMRs
+identifying UMRs and LMRs
+chr17_adult_2_30 1863 low regions, 17 large deep UMRs
+identifying UMRs and LMRs
+chr17_adult_2_50 2803 low regions, 29 large deep UMRs
+identifying UMRs and LMRs
+chr18_P12_1_30 1584 low regions, 25 large deep UMRs
+identifying UMRs and LMRs
+chr18_P12_1_50 2674 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr18_P12_2_30 1610 low regions, 27 large deep UMRs
+identifying UMRs and LMRs
+chr18_P12_2_50 2703 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr18_adult_1_30 1219 low regions, 23 large deep UMRs
+identifying UMRs and LMRs
+chr18_adult_1_50 2036 low regions, 33 large deep UMRs
+identifying UMRs and LMRs
+chr18_adult_2_30 1216 low regions, 21 large deep UMRs
+identifying UMRs and LMRs
+chr18_adult_2_50 2041 low regions, 33 large deep UMRs
+null device 
+          1 
+    source   cut     n  umrs valleys
+    <char> <num> <int> <int>   <int>
+1:   P12_1   0.3 51930 16413     565
+2:   P12_1   0.5 81448 19295     852
+3:   P12_2   0.3 52084 16385     577
+4:   P12_2   0.5 81733 19343     847
+5: adult_1   0.3 39268 15178     557
+6: adult_1   0.5 61322 16791     823
+7: adult_2   0.3 39462 15228     553
+8: adult_2   0.5 61783 16853     782
+exit 0 at 2026-12-18T21:35:37Z

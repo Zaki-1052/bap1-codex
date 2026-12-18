@@ -1,0 +1,302 @@
+2026-12-18T21:25:35Z
+cwd /data2/codex
+run bash research/environments/segmentation.sh 
+95f8eb73fb1d87b77cc581d6421751bbb7507a9034f2d763683d6bdfa03892ce  research/environments/segmentation.sh
+/data2/codex/work/downloads/segmentation-R/xtable_1.8-8.tar.gz: OK
+b999c031b91255fb92134b0e70e5f84c5609e9312c0518393b9d0a4aaf6b2510  /data2/codex/work/downloads/segmentation-R/xtable_1.8-8.tar.gz
+* installing *source* package ‘xtable’ ...
+** package ‘xtable’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (xtable)
+/data2/codex/work/downloads/segmentation-R/mvtnorm_1.5-0.tar.gz: OK
+f3848f7d85ddfbe2f53687ac0232e943812236f80901a99098496d644c8604d0  /data2/codex/work/downloads/segmentation-R/mvtnorm_1.5-0.tar.gz
+* installing *source* package ‘mvtnorm’ ...
+** package ‘mvtnorm’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 15.1.0-3) 15.1.0’
+using Fortran compiler: ‘GNU Fortran (conda-forge gcc 15.1.0-3) 15.1.0’
+x86_64-conda-linux-gnu-cc -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib   -fvisibility=hidden -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c C_FORTRAN_interface.c -o C_FORTRAN_interface.o
+x86_64-conda-linux-gnu-cc -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib   -fvisibility=hidden -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c lpmvnorm.c -o lpmvnorm.o
+x86_64-conda-linux-gnu-cc -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib   -fvisibility=hidden -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c ltMatrices.c -o ltMatrices.o
+x86_64-conda-linux-gnu-cc -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib   -fvisibility=hidden -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c miwa.c -o miwa.o
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c mvt.f -o mvt.o
+x86_64-conda-linux-gnu-cc -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib   -fvisibility=hidden -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c mvtnorm-init.c -o mvtnorm-init.o
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix  -c tvpack.f -o tvpack.o
+x86_64-conda-linux-gnu-cc -shared -L/data2/codex/work/environments/mariner_env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib -L/data2/codex/work/environments/mariner_env/lib -o mvtnorm.so C_FORTRAN_interface.o lpmvnorm.o ltMatrices.o miwa.o mvt.o mvtnorm-init.o tvpack.o -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/data2/codex/work/environments/mariner_env/lib/R/lib -lR
+installing to /data2/codex/work/environments/segmentation-R/00LOCK-mvtnorm/00new/mvtnorm/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (mvtnorm)
+/data2/codex/work/downloads/segmentation-R/mhsmm_0.5.0.tar.gz: OK
+70a4ea651c633f9ea11acee8f181d4b514ad401c9b3b2c4d2e095014a9b471bd  /data2/codex/work/downloads/segmentation-R/mhsmm_0.5.0.tar.gz
+* installing *source* package ‘mhsmm’ ...
+** package ‘mhsmm’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 15.1.0-3) 15.1.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG  -I'/data2/codex/work/environments/mariner_env/lib/R/library/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG  -I'/data2/codex/work/environments/mariner_env/lib/R/library/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix   -c hmm.cpp -o hmm.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/data2/codex/work/environments/mariner_env/lib/R/include" -DNDEBUG  -I'/data2/codex/work/environments/mariner_env/lib/R/library/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include -I/data2/codex/work/environments/mariner_env/include -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1734381570424/work=/usr/local/src/conda/r-base-4.4.2 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix   -c hsmm.cpp -o hsmm.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -shared -L/data2/codex/work/environments/mariner_env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib -L/data2/codex/work/environments/mariner_env/lib -o mhsmm.so RcppExports.o hmm.o hsmm.o -L/data2/codex/work/environments/mariner_env/lib/R/lib -lR
+installing to /data2/codex/work/environments/segmentation-R/00LOCK-mhsmm/00new/mhsmm/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (mhsmm)
+/data2/codex/work/downloads/segmentation-R/annotate_1.84.0.tar.gz: OK
+fed0e3e8cc818091d7847ce34f920d5bdb1b69648ed01816a8bb7dae6061ecd4  /data2/codex/work/downloads/segmentation-R/annotate_1.84.0.tar.gz
+* installing *source* package ‘annotate’ ...
+** package ‘annotate’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+Warning message:
+package ‘XML’ was built under R version 4.4.3 
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: package ‘XML’ was built under R version 4.4.3
+** testing if installed package can be loaded from final location
+Warning: package ‘XML’ was built under R version 4.4.3
+** testing if installed package keeps a record of temporary installation path
+* DONE (annotate)
+/data2/codex/work/downloads/segmentation-R/geneplotter_1.84.0.tar.gz: OK
+476dc1c27d76dd57983705fcb73c6f36f7873fc6a9a6f84b35d9e023143778fb  /data2/codex/work/downloads/segmentation-R/geneplotter_1.84.0.tar.gz
+* installing *source* package ‘geneplotter’ ...
+** package ‘geneplotter’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+Warning messages:
+1: package ‘lattice’ was built under R version 4.4.3 
+2: package ‘XML’ was built under R version 4.4.3 
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: package ‘lattice’ was built under R version 4.4.3
+Warning: package ‘XML’ was built under R version 4.4.3
+** testing if installed package can be loaded from final location
+Warning: package ‘lattice’ was built under R version 4.4.3
+Warning: package ‘XML’ was built under R version 4.4.3
+** testing if installed package keeps a record of temporary installation path
+* DONE (geneplotter)
+/data2/codex/work/downloads/segmentation-R/MethylSeekR_1.46.0.tar.gz: OK
+59e8bd04e6bea759c6d57a69c902e995c8db7e6ed49f052a6deb825758445553  /data2/codex/work/downloads/segmentation-R/MethylSeekR_1.46.0.tar.gz
+* installing *source* package ‘MethylSeekR’ ...
+** package ‘MethylSeekR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: package ‘rtracklayer’ was built under R version 4.4.3
+** testing if installed package can be loaded from final location
+Warning: package ‘rtracklayer’ was built under R version 4.4.3
+** testing if installed package keeps a record of temporary installation path
+* DONE (MethylSeekR)
+Loading required package: rtracklayer
+Loading required package: GenomicRanges
+Loading required package: stats4
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: S4Vectors
+
+Attaching package: ‘S4Vectors’
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+Loading required package: GenomeInfoDb
+Loading required package: parallel
+Loading required package: mhsmm
+Loading required package: mvtnorm
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+[1] "/data2/codex/work/environments/segmentation-R/MethylSeekR"
+function (m, meth.cutoff = 0.5, nCpG.cutoff = 3, PMDs = NA, pdfFilename = NULL, 
+    num.cores = 1, myGenomeSeq, seqLengths, nCpG.smoothing = 3, 
+    minCover = 5) 
+{
+    nCG.classification <- 30
+    message("identifying UMRs and LMRs")
+    m = m[values(m)[, 1] >= minCover]
+    nCGsPerChr = table(as.character(seqnames(m)))
+    chrs = names(nCGsPerChr)[nCGsPerChr >= nCpG.smoothing]
+    res <- mclapply(chrs, function(chr) {
+        sel <- which(as.character(seqnames(m)) == chr)
+        mean.meth <- runmean(Rle(values(m)[sel, 2]/values(m)[sel, 
+            1]), k = nCpG.smoothing, endrule = "constant")
+        indx <- mean.meth < meth.cutoff
+        runValue(indx)[runLength(indx) < nCpG.cutoff & runValue(indx) == 
+            TRUE] = FALSE
+        runValue(indx)[runLength(indx) < nCpG.cutoff & runValue(indx) == 
+            FALSE] = TRUE
+        tmp.ids <- rep(1:length(runLength(indx)), runLength(indx))
+        tmp <- split(1:length(sel), tmp.ids)
+        tmp <- tmp[runValue(indx) == TRUE]
+        if (length(tmp) > 0) {
+            coords <- cbind(sapply(tmp, min), sapply(tmp, max))
+            starts <- round((start(m)[sel[pmax(1, coords[, 1] - 
+                1)]] + start(m)[sel[coords[, 1]]])/2)
+            ends <- round((start(m)[sel[coords[, 2]]] + start(m)[sel[pmin(length(sel), 
+                coords[, 2] + 1)]])/2)
+            hmr.gr = GRanges(seqnames = unique(seqnames(m[sel])), 
+                strand = "*", ranges = IRanges(starts, ends), 
+                seqlengths = seqLengths)
+        }
+        else {
+            hmr.gr = GRanges(, seqlengths = seqLengths)
+        }
+        hmr.gr
+    }, mc.cores = num.cores)
+    segments.gr = do.call(c, unname(res))
+    if (class(PMDs) == "GRanges") {
+        segments.gr = subsetByOverlaps(segments.gr, PMDs[values(PMDs)$type == 
+            "notPMD"])
+    }
+    nCG = vcountPattern("CG", getSeq(myGenomeSeq, resize(segments.gr, 
+        width(segments.gr), fix = "start"), as.character = FALSE))
+    ov <- findOverlaps(m, segments.gr)
+    T = tapply(values(m[queryHits(ov)])[, 1], subjectHits(ov), 
+        sum)
+    M = tapply(values(m[queryHits(ov)])[, 2], subjectHits(ov), 
+        sum)
+    nCG.segmentation = tapply(values(m[queryHits(ov)])[, 1], 
+        subjectHits(ov), length)
+    median.meth = tapply(as.vector(runmean(Rle(values(m[queryHits(ov)])[, 
+        2]/values(m[queryHits(ov)])[, 1]), nCpG.smoothing, endrule = "constant")), 
+        subjectHits(ov), median)
+    median.meth = pmax(0, median.meth)
+    if (!all.equal(as.numeric(names(T)), 1:length(segments.gr))) {
+        message("error in calculating methylation levels for PMDs")
+    }
+    type = c("UMR", "LMR")[as.integer(nCG < nCG.classification) + 
+        1]
+    values(segments.gr) = DataFrame(nCG.segmentation, nCG, T, 
+        M, pmeth = M/T, median.meth = median.meth, type)
+    jet.colors <- colorRampPalette(c("#00007F", "blue", "#007FFF", 
+        "cyan", "#7FFF7F", "yellow", "#FF7F00", "red", "#7F0000"))
+    if (!is.null(pdfFilename)) {
+        pdf(pdfFilename, height = 5, width = 5)
+    }
+    smoothScatter(log2(values(segments.gr)$nCG), 100 * values(segments.gr)$median.meth, 
+        colramp = jet.colors, xlab = "log2 number of CpGs in segment", 
+        ylab = "median methylation (%)")
+    abline(v = log2(nCG.classification), lty = 5)
+    if (!is.null(pdfFilename)) 
+        dev.off()
+    segments.gr
+}
+<bytecode: 0x55cb21de3088>
+<environment: namespace:MethylSeekR>
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] parallel  stats4    stats     graphics  grDevices utils     datasets 
+[8] methods   base     
+
+other attached packages:
+[1] MethylSeekR_1.46.0   mhsmm_0.5.0          mvtnorm_1.5-0       
+[4] rtracklayer_1.66.0   GenomicRanges_1.58.0 GenomeInfoDb_1.42.0 
+[7] IRanges_2.40.0       S4Vectors_0.44.0     BiocGenerics_0.52.0 
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-4                jsonlite_2.0.0             
+ [3] compiler_4.4.2              rjson_0.2.23               
+ [5] crayon_1.5.3                Rcpp_1.1.2                 
+ [7] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [9] Rsamtools_2.22.0            bitops_1.0-9               
+[11] Biostrings_2.74.0           GenomicAlignments_1.42.0   
+[13] BiocParallel_1.40.0         yaml_2.3.10                
+[15] lattice_0.22-7              R6_2.6.1                   
+[17] XVector_0.46.0              S4Arrays_1.6.0             
+[19] curl_7.0.0                  XML_3.99-0.17              
+[21] DelayedArray_0.32.0         MatrixGenerics_1.18.0      
+[23] GenomeInfoDbData_1.2.13     BSgenome_1.74.0            
+[25] SparseArray_1.6.0           zlibbioc_1.52.0            
+[27] grid_4.4.2                  codetools_0.2-20           
+[29] abind_1.4-8                 RCurl_1.98-1.17            
+[31] restfulr_0.0.16             httr_1.4.7                 
+[33] matrixStats_1.5.0           tools_4.4.2                
+[35] BiocIO_1.16.0               UCSC.utils_1.2.0           
+exit 0 at 2026-12-18T21:27:52Z

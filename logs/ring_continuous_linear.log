@@ -1,0 +1,23 @@
+2026-12-18T21:14:23Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/continuous.py linear 
+dfd97f11ebe7ee9a827cee747b08bc996c31a3cdd7a21829ad9059ab02d12d08  research/investigations/ring_dna/continuous.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+versions 1.10.0 2.3.5 2.3.3
+cohort sizes {'RING': 16433, 'H2A': 39098, 'H2A_gain': 15567, 'H2A_gain_tested': 5000, 'H2A_gain_other': 4419, 'H2A_gain_inactive': 1878, 'H2A_gain_active': 3122, 'RING_other': 4110, 'RING_gene': 8820, 'H2A_gene': 10764}
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ring_dna/continuous.py", line 219, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/continuous.py", line 206, in main
+    a,b,c=analyze(d,name,stage,source,split,kind,omit)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/continuous.py", line 165, in analyze
+    fit=predict(z,y[:,[0]],folds,kind)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/continuous.py", line 110, in predict
+    result[take]=ridge(x,y,train,take)
+    ~~~~~~^^^^^^
+ValueError: shape mismatch: value array of shape (2509,) could not be broadcast to indexing result of shape (2509,1)
+exit 1 at 2026-12-18T21:14:31Z

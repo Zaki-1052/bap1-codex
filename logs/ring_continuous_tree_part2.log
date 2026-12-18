@@ -1,0 +1,29 @@
+2026-12-18T21:23:06Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/continuous.py tree 
+d3409b80e785478c28473bbf84cc45944121126a121d12387bfe0607400a2d6d  research/investigations/ring_dna/continuous.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+versions 1.10.0 2.3.5 2.3.3
+cohort sizes {'RING': 16433, 'H2A': 39098, 'H2A_gain': 15567, 'H2A_gain_tested': 5000, 'H2A_gain_other': 4419, 'H2A_gain_inactive': 1878, 'H2A_gain_active': 3122, 'RING_other': 4110, 'RING_gene': 8820, 'H2A_gene': 10764}
+tree RING baseline all bU / bR 2.012 -1.778
+tree RING extended all bU / bR 0.57 -0.862
+tree RING baseline earlier bU / bR 0.919 -0.305
+tree RING extended earlier bU / bR 0.222 -0.155
+tree H2A baseline all bU / bR 2.78 -1.536
+tree H2A extended all bU / bR 1.274 -0.655
+tree H2A baseline earlier bU / bR 2.033 -0.168
+tree H2A extended earlier bU / bR 1.064 -0.075
+tree H2A_gain_tested baseline all bU / bR 5.39 -3.112
+tree H2A_gain_tested extended all bU / bR 2.156 -1.85
+tree H2A_gain_tested baseline earlier bU / bR 3.691 -0.593
+tree H2A_gain_tested extended earlier bU / bR 1.54 -0.399
+                           state  state_UR  gain_R  gain_U
+panel           stage                                     
+H2A             baseline  0.2659    0.2864  0.0100  0.0148
+                extended  0.3750    0.3760 -0.0001  0.0005
+H2A_gain_tested baseline  0.3618    0.3968  0.0216  0.0184
+                extended  0.4756    0.4809  0.0028  0.0009
+RING            baseline  0.3264    0.3634  0.0249  0.0189
+                extended  0.4315    0.4318  0.0003  0.0000
+exit 0 at 2026-12-18T21:35:49Z

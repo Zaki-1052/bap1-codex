@@ -1,0 +1,17 @@
+2026-12-18T21:18:35Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/contribution.py 
+456acf5f2094f32b7455630b49fdd3db2274bf5402051f7028ad2820c59bb06b  research/investigations/ring_dna/contribution.py
+summits with full tests 39070 of 39098
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ring_dna/contribution.py", line 106, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/contribution.py", line 62, in main
+    a=harmonize(x)
+      ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/contribution.py", line 29, in harmonize
+    assert np.isfinite(a['full_'+mark+'_call']).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T21:18:44Z

@@ -1,0 +1,28 @@
+2026-12-18T21:23:38Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/ring_dna/direct.py 
+ffa9535c6bf318fde0823bd63731b6f08bc90f583bc82a03369586fbb00aa0ef  research/reviews/ring_dna/direct.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/ring_dna/direct.py", line 161, in <module>
+    df,obs=counts()
+           ^^^^^^^^
+  File "/data2/codex/research/reviews/ring_dna/direct.py", line 78, in counts
+    y=eligible()
+      ^^^^^^^^^^
+  File "/data2/codex/research/reviews/ring_dna/direct.py", line 46, in eligible
+    q=q[clear(q.assign(start=q.center-2000,end=q.center+2001))]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/ring_dna/direct.py", line 23, in clear
+    n=bf.count_overlaps(q[COLUMNS],mask)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/bioframe/ops.py", line 1424, in count_overlaps
+    df_counts = overlap(
+                ^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/bioframe/ops.py", line 448, in overlap
+    checks.is_bedframe(df1, raise_errors=True, cols=[ck1, sk1, ek1])
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/bioframe/core/checks.py", line 67, in is_bedframe
+    raise TypeError("Invalid bedFrame: Invalid column dtypes")
+TypeError: Invalid bedFrame: Invalid column dtypes
+exit 1 at 2026-12-18T21:23:42Z

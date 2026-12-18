@@ -1,0 +1,18 @@
+2026-12-18T21:06:05Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/balance.py main 
+c0dd61590e332d838959ac2a3487119ccbadfb134c35da460c6fc427fa0167f4  research/investigations/ring_dna/balance.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ring_dna/balance.py", line 190, in <module>
+    execute(p.parse_args().mode)
+  File "/data2/codex/research/investigations/ring_dna/balance.py", line 165, in execute
+    r,s,w,b=analyze(x,panel,which,mode=='omit')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/balance.py", line 131, in analyze
+    left,right,meta=overlap(base,high)
+                    ^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/balance.py", line 85, in overlap
+    if not fit.success:raise ValueError((fit.message,fit.nit))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT', 1500)
+exit 1 at 2026-12-18T21:06:11Z

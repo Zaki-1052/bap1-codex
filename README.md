@@ -1,7 +1,9 @@
 <!-- research/README.md -->
 # BAP1 and neuronal maturation
 
-**Normal chromatin activity helps distinguish which genes reverse their early DNA response and which retain it.** At regulatory elements, 5hmCG can increase in the center and decrease nearby. Much of that difference follows how much CG modification those positions normally carry. Three-dimensional organization, RNA and DNA chemistry also show different developmental effects at the same genomic locations.
+**At a subset of sites that gain RING1B, Bap1 mutants acquire less than half the normal increase in modified CG.** The same genomic positions are sensitive to DNMT3A1 loss in cortical neurons. The cortical response alone explains little of the selectivity in cerebellum. [Start with the developmental comparison](investigations/valleys/README.md) and its [figure](investigations/valleys/figures/acquisition.pdf).
+
+At peaks where H2AK119ub and RING1B both increase, normal activity distinguishes opposite DNA responses. [The measured distributions](investigations/ring_dna/figures/dual_gains.pdf) and [the matched comparisons](investigations/ring_dna/README.md) qualify a simple coupling between ubiquitination and methylation. The [H3K4me3 and accessibility result](investigations/valleys/chromatin.md) is an active lead. [A reference masking issue](investigations/masking/README.md) prompted a new read analysis.
 
 Start with the [scientific findings](FINDINGS.md). The strongest current observations and qualifications are here.
 
