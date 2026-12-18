@@ -1,0 +1,33 @@
+2026-12-18T13:39:18Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/development/code/zic_anchors.py 
+fb1d66b1b71e4fc93b468fc2cbe6815a8aa6005bf9b468016088983006fb277a  research/investigations/development/code/zic_anchors.py
+initial labels zic_class
+Static    34745
+Early     11721
+Late      10468
+NaN           7
+Name: count, dtype: int64
+negative early-to-late 0 positive early-to-late among Early 0
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/development/code/zic_anchors.py", line 49, in <module>
+    x=prepare()
+      ^^^^^^^^^
+  File "/data2/codex/research/investigations/development/code/zic_anchors.py", line 29, in prepare
+    x["dhs_class"]=x.dhs_labels.map(parse_class)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 4719, in map
+    new_values = self._map_values(arg, na_action=na_action)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "/data2/codex/research/investigations/development/code/zic_anchors.py", line 12, in parse_class
+    if not u<={"Early","Late","Static"}: raise ValueError(s)
+                                         ^^^^^^^^^^^^^^^^^^^
+ValueError: Late , NA
+exit 1 at 2026-12-18T13:39:20Z

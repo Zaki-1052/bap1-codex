@@ -1,0 +1,58 @@
+2026-12-18T13:27:08Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/investigations/spatial/wgbs.py 
+0f28441dca97254d5da2cc233ed91cd59e162c018f2e6107e20057d2bd35dabb  research/investigations/spatial/wgbs.py
+library  subset group  zone  n_peaks    sample genotype  n_peaks_hit  n_observed  modified  bs_percent  peak_weight  pooled_evoC_expected  adjusted
+primary  gain  core     8266 ctrl_3139     ctrl         5555       31397      7191      22.903       24.133                13.837     9.067
+primary  gain  core     8266 ctrl_3200     ctrl         4525       20174      3520      17.448       22.041                16.008     1.440
+primary  gain  core     8266  mut_3201      mut         1936        6927      1216      17.554       21.939                14.557     2.997
+primary  gain  core     8266  mut_3391      mut         5775       34479      4567      13.246       18.164                13.847    -0.602
+primary  gain flank     8266 ctrl_3139     ctrl         8252      158741    110077      69.344       75.034                66.490     2.853
+primary  gain flank     8266 ctrl_3200     ctrl         8221      114436     79557      69.521       74.762                69.562    -0.041
+primary  gain flank     8266  mut_3201      mut         6810       37169     25121      67.586       75.155                67.231     0.355
+primary  gain flank     8266  mut_3391      mut         8253      165510    107067      64.689       72.948                65.073    -0.383
+primary  loss  core     3782 ctrl_3139     ctrl         2481        9259      1965      21.223       20.850                22.924    -1.702
+primary  loss  core     3782 ctrl_3200     ctrl         1998        6529      1190      18.226       19.718                23.432    -5.205
+primary  loss  core     3782  mut_3201      mut          911        2278       710      31.168       32.431                24.458     6.710
+primary  loss  core     3782  mut_3391      mut         2616       10972      3094      28.199       30.612                23.008     5.191
+primary  loss flank     3782 ctrl_3139     ctrl         3773       61834     48253      78.036       80.418                78.722    -0.686
+primary  loss flank     3782 ctrl_3200     ctrl         3754       45989     36383      79.112       80.542                80.854    -1.741
+primary  loss flank     3782  mut_3201      mut         3109       15043     12383      82.317       85.251                79.914     2.404
+primary  loss flank     3782  mut_3391      mut         3773       66644     52930      79.422       83.462                77.400     2.022
+pair  subset group  zone  n_peaks      ctrl      mut  n_peaks_hit  n_shared_cpg  bs_wt  bs_mut  delta  evoc_delta  delta_per_peak  evoc_per_peak
+primary  gain  core     8266 ctrl_3139 mut_3201          937          2279 24.995  18.590 -6.405      -2.416          -3.777         -2.371
+primary  gain  core     8266 ctrl_3139 mut_3391         3076          9254 22.002  14.898 -7.104      -2.343          -5.071         -2.747
+primary  gain  core     8266 ctrl_3200 mut_3201          744          1705 18.167  19.501  1.334      -3.133           0.145         -2.998
+primary  gain  core     8266 ctrl_3200 mut_3391         2439          6486 18.164  15.303 -2.861      -2.751          -3.164         -2.877
+primary  gain flank     8266 ctrl_3139 mut_3201         4916         14600 72.882  70.669 -2.213      -0.371          -1.151         -0.040
+primary  gain flank     8266 ctrl_3139 mut_3391         7875         51078 70.095  67.623 -2.471      -0.524          -1.482         -0.139
+primary  gain flank     8266 ctrl_3200 mut_3201         4290         11352 72.622  73.147  0.525      -0.334           0.478          0.006
+primary  gain flank     8266 ctrl_3200 mut_3391         7542         39758 70.754  70.587 -0.167      -0.522          -0.006         -0.092
+primary  loss  core     3782 ctrl_3139 mut_3201          430           798 21.303  29.407  8.104      11.394          11.352         12.479
+primary  loss  core     3782 ctrl_3139 mut_3391         1381          3099 22.808  28.513  5.705      10.869           8.306         11.876
+primary  loss  core     3782 ctrl_3200 mut_3201          324           575 18.783  27.014  8.232      11.292          11.328         12.351
+primary  loss  core     3782 ctrl_3200 mut_3391         1103          2258 17.571  28.429 10.858      11.175          11.816         12.063
+primary  loss flank     3782 ctrl_3139 mut_3201         2224          5955 81.065  83.560  2.495       4.664           2.825          4.974
+primary  loss flank     3782 ctrl_3139 mut_3391         3579         20721 77.798  80.895  3.097       4.474           3.966          4.703
+primary  loss flank     3782 ctrl_3200 mut_3201         1907          4633 80.332  84.999  4.667       4.483           5.169          4.952
+primary  loss flank     3782 ctrl_3200 mut_3391         3421         16512 78.199  82.289  4.089       4.392           4.594          4.678
+all_four  subset group  zone  n_peaks  n_shared_cpg  n_peaks_hit  ctrl_3139  ctrl_3200  mut_3201  mut_3391  evoc_delta  delta
+primary  gain  core     8266           260          157     24.103     20.577    20.577    22.276      -3.355 -0.913
+primary  gain flank     8266          2319         1358     77.614     75.876    77.584    76.516      -0.193  0.305
+primary  loss  core     3782           122           84     17.350     12.978    22.951    30.055      11.163 11.339
+primary  loss flank     3782           954          603     80.704     79.525    85.395    85.369       4.827  5.267
+             bs_percent  peak_weight  pooled_evoC_expected  adjusted
+group zone                                                          
+gain  core       -4.776       -3.035                -0.720    -4.056
+      flank      -3.295       -0.846                -1.874    -1.420
+      inner      -5.860       -3.464                -1.340    -4.521
+      outer      -0.756        0.423                -1.045     0.288
+loss  core        9.959       11.237                 0.555     9.404
+      flank       2.295        3.877                -1.131     3.426
+      inner       9.129       10.095                 0.227     8.902
+      outer       1.965        2.928                -0.463     2.429
+other core       -3.948       -1.080                -0.712    -3.236
+      flank      -1.890        0.389                -1.460    -0.429
+      inner      -3.714       -1.154                -1.040    -2.674
+      outer      -0.559        0.608                -0.949     0.390
+exit 0 at 2026-12-18T13:27:26Z

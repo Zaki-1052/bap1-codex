@@ -4,3 +4,7 @@ cg	work/retained/cg/	Autosomal reference CpGs and sample-resolved 5mC/5hmC in th
 signal	work/retained/signal/	Autosomal 50 bp bins, one HDF5 per library	code/core/track_catalog.py and bin_tracks.py from labeled signal tracks	Rapid exact signal integration, regenerate from BigWigs
 region matrices	work/retained/regions/	1.6 GiB of region and 1 kb means, CG and 194 tracks	code/core/measure_all.py from cg, signal, results/core	High reuse at matched regions, regenerate as needed
 pilot WGBS	work/retained/wgbs/	66 MiB aligned per-dyad counts	code/core/pack_wgbs.py and results/core/wgbs_samples.tsv	Shallow total-modification comparison with evoC
+spatial	work/retained/spatial/	Core, flank, per-CpG and paired WGBS matrices for adult peaks	investigations/spatial/{matched,site_panel,wgbs,profiles}.py	Reproducible intermediate for validation and plotting
+public workbooks	work/downloads/literature/	Minto et al. and publications, public PMC metadata and reading copies	literature/get_papers.py and investigations/development/code/minto_download.py	Public sources can be downloaded again. No distribution of article texts
+GEO	work/downloads/geo/	1.8 GiB public GSE60731, GSE166423, GSE212441 supplements	investigations/development/code/{list_geo,get_geo,external_metadata}.py	Archive checksums in logs/get_geo.log
+development	work/retained/development/	Public peak tables, Purkinje BigWigs and external anchor signal panels	investigations/development/code/{unpack_pc,public_peaks,parse_minto,zic_anchors}.py	Recreate on demand from public and private tracks

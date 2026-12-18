@@ -1,0 +1,49 @@
+2026-12-18T13:37:50Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/investigations/development/code/minto_download.py 
+aac753d80305dd5518f2bf25b33d033c6ab9fbe775452635e76a98a8907c4f27  research/investigations/development/code/minto_download.py
+2 Zic Peak Information 60268 16
+Chr Start End Label Size Avg Norm Reads (Early) Avg Norm Reads (Late) DNAse seequence H3K27ac sequence Num. Overlap (DNAse) Num. Overlap (H3K27ac) Sig Label (DNAse) Sig Label (H3K27ac) Zic Motifs Found Matched Sequence Zic Motif Category
+chr1 3552536 3552888 Early 352 42.13985757466818 9.178857310277174 chr1:3552516-3552772 no overlap 1 0 Early NA no motif NA No Zic Motif
+chr1 3670911 3672585 Static 1674 270.3133050325554 208.0540990329493 chr1:3670954-367
+2 Zic Annotation Table 28 3
+Label Feature Frequency
+Early Promoter 11.17652077467793
+Early 5' UTR 0.4095213718965958
+Early 3' UTR 2.243835850183431
+2 Data Dictionary 19 2
+Columns Description
+Chr Chromosome positon of Zic peak on mm10 genome
+Start Start postion of Zic Peak on mm10 genome
+End End position of Zic peak on mm10 genome
+4 Loop Anchor Mapping 175804 13
+Loop id Anchor 1 Anchor 2 Zic Sequence Sig Label (Zic) Gene Symbol ensemblID ChIPSeeker Annotation ChIPSeeker Distance to TSS Avg Norm Expression (Early) Avg Norm Expression (Late) Gene Log2FoldChange Sig Label (Gene)
+adult_loop_1 chr1:6210000-6220000 chr1:6260000-6270000 chr1:6214297-6215341 Late Rb1cc1 ENSMUST00000027040.12 Promoter (<=1kb) 0 2309.921357484286 3828.055977013054 0.7285946759764232 Late
+adult_loop_1 chr1:6260000-6270000 chr1:6210000-622000
+4 Data Dictionary 14 2
+Columns Description
+Loop id Loop indentifier, where 'adult' loops are sourced from Yamada et al and 'young' 
+Anchor 1 The first anchor of each loop, spanning 10kb
+Anchor 2 The second anchor of each loop, spanning 10kb
+5 in-vitro CUTNRUN Results 202136 19
+Zic CUTNRUN Peak Sequence Log2FC 3v1 Log2FC 5v3 Log2FC 7v5 Log2FC 7v1 Log2FC 5v1 Log2FC 7v3 p-value 3v1 p-value 5v3 p-value 7v5 p-value 7v1 p-value 5v1 p-value 7v3 Adjusted p-value 3v1 Adjusted p-value 5v3 Adjusted p-value 7v5 Adjusted p-value 7v1 Adjusted p-value 5v1 Adjusted p-value 7v3
+chr1:3058093-3058897 0.01574575195679761 0.008687339469627194 -0.02647260824781969 -0.1025901371682583 0.09409749833606254 -0.1011136600178674 0.8356689706992309 0.588142
+5 in-vitro Zic-Gene Results 2155 15
+Gene Symbol 7v3 Gene Log2FC  7v3 Gene p-value  7v3 Gene Adjusted p-value  7v3 Gene Sig Label Zic1 KDvCtrl Gene Log2FC   Zic2 KDvCtrl Gene Log2FC   Zic1 KDvCtrl Gene p-value   Zic2 KDvCtrl Gene p-value   Zic1 KDvCtrl Gene Adjusted p-value  Zic2 KDvCtrl Gene Adjusted p-value  Zic1 KDvCtrl Gene Sig Label Zic2 KDvCtrl Gene Sig Label Zic1 KDvCtrl RRHO Enrichment Category (Gene) Zic2 KDvCtrl RRHO Enrichment Category (Gene)
+0610010F05Rik -0.7929965024893143 0.000
+5 Gene to Anchor 45825 6
+Gene Symbol Zic CUTNRUN Peak Sequence Zic CUTNRUN Sig Label (7v3) Loop ID Anchor 1 Anchor 2
+1500009L16Rik chr10:83644994-83645313 adult_loop_13052 chr10:83530000-83540000 chr10:83640000-83650000
+1500009L16Rik chr10:83644994-83645313 adult_loop_13053 chr10:83590000-83600000 chr10:83640000-83650000
+1500009L16Rik chr10:83644994-83645313 adult_loop_13054 chr10:83600000-83610000 chr10:83640000-83650000
+5 GO Results 92 5
+ZDD Category GO ID Description GO q-value Enriched Gene Symbols
+Fail to Down-regulate GO:0001764 neuron migration 2.718135769190406e-06 Dcc/Erbb4/Nrg3/Tubb2b/Barhl1/Cntn2
+Fail to Down-regulate GO:0007411 axon guidance 4.761336210358533e-06 Dcc/Epha3/Robo2/Tubb2b/Cntn2/Dpysl5
+Fail to Down-regulate GO:0097485 neuron projection guidance 4.761336210358533e-06 Dcc/Epha3/Robo2/Tubb2b/Cntn2/Dpysl5
+5 Data Dictionary 44 2
+Columns Description
+Zic CUTNRUN Peak Sequence genomic position of Zic CUTNRUN in-vitro peak Chr:Start-End
+Loop ID Loop indentifier, where 'adult' loops are sourced from Yamada et al and 'young' 
+Anchor 1 The first anchor of each loop, spanning 10kb
+exit 0 at 2026-12-18T13:38:02Z

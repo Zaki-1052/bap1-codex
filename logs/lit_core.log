@@ -1,0 +1,38 @@
+2026-12-18T13:30:10Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/literature/get_papers.py core PMC8683082 PMC5604027 PMC4153871 10.1371/journal.pgen.1011843 10.1038/s41588-022-01063-6 10.1038/s44319-024-00306-3 10.1038/s41467-024-50526-3 PMC10962225 10.1186/s13072-025-00650-1 
+dd14c9ccebcaa7ef1bcbd2b83bd9e0ebe98d630bb640bec6a802bb15c8fdbb46  research/literature/get_papers.py
+PMC5604027 PMC5604027 metadata only
+PMC4153871 PMC4153871 metadata only
+10.1038/s41588-022-01063-6 PMC9295050 metadata only
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12500107/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8683082/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11624362/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12500107/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8683082/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11624362/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12500107/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8683082/fullTextXML
+unresolved PMC8683082 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8683082/fullTextXML
+unresolved 10.1371/journal.pgen.1011843 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12500107/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11624362/fullTextXML
+unresolved 10.1038/s44319-024-00306-3 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11624362/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11266573/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12853687/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10962225/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11266573/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12853687/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10962225/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11266573/fullTextXML
+unresolved 10.1038/s41467-024-50526-3 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11266573/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12853687/fullTextXML
+HTTPError 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10962225/fullTextXML
+unresolved PMC10962225 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10962225/fullTextXML
+unresolved 10.1186/s13072-025-00650-1 503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12853687/fullTextXML
+Traceback (most recent call last):
+  File "/data2/codex/research/literature/get_papers.py", line 103, in <module>
+    main()
+  File "/data2/codex/research/literature/get_papers.py", line 100, in main
+    raise RuntimeError(f"{len(records)}/{len(args.ids)} papers retrieved")
+RuntimeError: 3/9 papers retrieved
+exit 1 at 2026-12-18T13:30:24Z

@@ -1,0 +1,51 @@
+2026-12-18T13:38:20Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/investigations/development/code/parse_minto.py 
+d17a9364dc9fa07bd183cb3298be7ee1d55d76875dd1fcab0c2c151554f1e4ff  research/investigations/development/code/parse_minto.py
+2 0 Zic Peak Information 60268 ['Chr', 'Start', 'End', 'Label', 'Size', 'Avg Norm Reads (Early)', 'Avg Norm Reads (Late)', 'DNAse seequence', 'H3K27ac sequence', 'Num. Overlap (DNAse)', 'Num. Overlap (H3K27ac)', 'Sig Label (DNAse)', 'Sig Label (H3K27ac)', 'Zic Motifs Found', 'Matched Sequence', 'Zic Motif Category']
+(60267, 16) unique [21, 56933, 56929, 3, 1880, 18029, 1401, 48095, 36157, 5, 5, 38, 27, 1240, 32580, 4] empty [0, 0, 0, 7, 0, 0, 0, 0, 7, 0, 7, 0, 7, 7, 7, 7]
+{'Static': 36502, 'Early': 12316, 'Late': 11442}
+        Avg Norm Reads (Early)  Avg Norm Reads (Late)
+Label                                                
+Early                65.496372              12.238476
+Late                139.497765             310.041402
+Static               55.687728              55.073144
+Saved 2 0
+2 1 Zic Annotation Table 28 ['Label', 'Feature', 'Frequency']
+(27, 3) unique [3, 9, 27] empty [0, 0, 0]
+Saved 2 1
+2 2 Data Dictionary 19 ['Columns', 'Description']
+(18, 2) unique [17, 17] empty [0, 0]
+               Columns                                                                                                                                                                                   Description
+                   Chr                                                                                                                                                 Chromosome positon of Zic peak on mm10 genome
+                 Start                                                                                                                                                      Start postion of Zic Peak on mm10 genome
+                   End                                                                                                                                                       End position of Zic peak on mm10 genome
+                 Label     Zic peak significance category where 'Early' is enriched at P7, 'Late' is enriched at P60 and 'Static' is neither differe
+4 0 Loop Anchor Mapping 175804 ['Loop id', 'Anchor 1', 'Anchor 2', 'Zic Sequence', 'Sig Label (Zic)', 'Gene Symbol', 'ensemblID', 'ChIPSeeker Annotation', 'ChIPSeeker Distance to TSS', 'Avg Norm Expression (Early)', 'Avg Norm Expression (Late)', 'Gene Log2FoldChange', 'Sig Label (Gene)']
+(175802, 13) unique [27604, 9289, 20897, 56941, 3, 55787, 8710, 268, 960, 20050, 19642, 27576, 3] empty [88477, 88477, 88477, 50343, 50350, 48208, 88477, 88477, 88477, 50745, 50745, 75441, 84337]
+Saved 4 0
+4 1 Data Dictionary 14 ['Columns', 'Description']
+(13, 2) unique [13, 13] empty [0, 0]
+                    Columns                                                                                                                                                                               Description
+                    Loop id                                                                      Loop indentifier, where 'adult' loops are sourced from Yamada et al and 'young' loops are sourced from Goodman et al
+                   Anchor 1                                                                                                                                              The first anchor of each loop, spanning 10kb
+                   Anchor 2                                                                                                                                             The second anchor of each loop, spanning 10kb
+               Zic Sequence                                                                                                                     
+5 0 in-vitro CUTNRUN Results 202136 ['Zic CUTNRUN Peak Sequence', 'Log2FC 3v1', 'Log2FC 5v3', 'Log2FC 7v5', 'Log2FC 7v1', 'Log2FC 5v1', 'Log2FC 7v3', 'p-value 3v1', 'p-value 5v3', 'p-value 7v5', 'p-value 7v1', 'p-value 5v1', 'p-value 7v3', 'Adjusted p-value 3v1', 'Adjusted p-value 5v3', 'Adjusted p-value 7v5', 'Adjusted p-value 7v1', 'Adjusted p-value 5v1', 'Adjusted p-value 7v3']
+(202135, 19) unique [202135, 202134, 202134, 202134, 202132, 202134, 202134, 202134, 202134, 202134, 202132, 202134, 202134, 23915, 4503, 7408, 37210, 28939, 25159] empty [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 137163, 184190, 172433, 125406, 137163, 152839]
+Saved 5 0
+5 1 in-vitro Zic-Gene Results 2155 ['Gene Symbol', '7v3 Gene Log2FC ', '7v3 Gene p-value ', '7v3 Gene Adjusted p-value ', '7v3 Gene Sig Label', 'Zic1 KDvCtrl Gene Log2FC  ', 'Zic2 KDvCtrl Gene Log2FC  ', 'Zic1 KDvCtrl Gene p-value  ', 'Zic2 KDvCtrl Gene p-value  ', 'Zic1 KDvCtrl Gene Adjusted p-value ', 'Zic2 KDvCtrl Gene Adjusted p-value ', 'Zic1 KDvCtrl Gene Sig Label', 'Zic2 KDvCtrl Gene Sig Label', 'Zic1 KDvCtrl RRHO Enrichment Category (Gene)', 'Zic2 KDvCtrl RRHO Enrichment Category (Gene)']
+(2154, 15) unique [2154, 2154, 2154, 1854, 3, 1609, 1658, 1609, 1658, 1278, 1383, 3, 3, 3, 3] empty [0, 0, 0, 0, 0, 545, 496, 545, 496, 545, 496, 545, 496, 545, 496]
+Saved 5 1
+5 2 Gene to Anchor 45825 ['Gene Symbol', 'Zic CUTNRUN Peak Sequence', 'Zic CUTNRUN Sig Label (7v3)', 'Loop ID', 'Anchor 1', 'Anchor 2']
+(45824, 6) unique [684, 10970, 3, 7538, 3253, 3310] empty [0, 0, 25426, 0, 0, 0]
+Saved 5 2
+5 3 GO Results 92 ['ZDD Category', 'GO ID', 'Description', 'GO q-value', 'Enriched Gene Symbols']
+(91, 5) unique [2, 91, 91, 38, 61] empty [0, 0, 0, 0, 0]
+Saved 5 3
+5 4 Data Dictionary 44 ['Columns', 'Description']
+(43, 2) unique [43, 43] empty [0, 0]
+                            Columns                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Description
+          Zic CUTNRUN Peak Sequence                                                                                                                                                                                                                                                                                                                                                     
+finished
+exit 0 at 2026-12-18T13:39:21Z
