@@ -1,7 +1,7 @@
 # investigations/counts/audit.py
 """Compare the adult quant export with the older fraction tracks before any analysis on counts."""
 from pack_counts import *
-import json,pysam
+import json,pysam,zipfile
 
 HERE=Path(__file__).resolve().parent
 TAB=HERE/'results'
@@ -110,8 +110,17 @@ def measure(folder,samples,chrom):
         if bad.mean()>.01:raise ValueError(('unexpected discrepancy',chrom,sid,rows[-1]))
     shift=summarize_region(pos,rates,raw)
     f=AD/f'{chrom}.npz'
-    np.savez_compressed(f,raw=raw,sample_id=np.asarray(samples),fields=SUFFIX)
-    with np.load(f) as tmp:np.testing.assert_array_equal(tmp['raw'],raw)
+    if not f.is_file() or not zipfile.is_zipfile(f):
+        if f.exists():print('replace incomplete archive',f,f.stat().st_size,hash_file(f),flush=True)
+        t=f.with_suffix('.partial')
+        with zipfile.ZipFile(t,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as store:
+            for name,array in [('raw',raw),('sample_id',np.asarray(samples)),('fields',np.asarray(SUFFIX))]:
+                with store.open(name+'.npy','w') as handle:np.save(handle,array,allow_pickle=False)
+        with np.load(t) as tmp:np.testing.assert_array_equal(tmp['raw'],raw)
+        t.replace(f)
+    with np.load(f) as tmp:
+        np.testing.assert_array_equal(tmp['raw'],raw)
+        assert tmp['sample_id'].tolist()==samples and tmp['fields'].tolist()==SUFFIX
     print(chrom,'counts on shared sites',shift['both'],'lost',shift['absent_adult_new'],'different',
           [int(r['either_fraction']) for r in rows],flush=True)
     return pd.DataFrame(rows),pd.concat(different,ignore_index=True),dict(chrom=chrom,**shift,sha256=hash_file(f))
@@ -125,7 +134,29 @@ def main():
     samples=info.index.to_list()
     AD.mkdir(parents=True,exist_ok=True)
     evidence(args.folder,samples)
-    z=[measure(args.folder,samples,c) for c in AUTO]
+    z=[]
+    for c in AUTO:
+        stage=AD/(c+'_qc')
+        stage.mkdir(exist_ok=True)
+        info=stage/'check.json'
+        f=AD/(c+'.npz')
+        status=stage/'overview.tsv'
+        bad=stage/'different.tsv.gz'
+        signature=hash_file(TAB/'sources.tsv')+hash_file(Path(__file__))
+        if info.is_file():
+            cached=json.loads(info.read_text())
+            assert cached['signature']==signature and cached['sha256']==hash_file(f)
+            assert cached['qc']==hash_file(status) and cached['detail']==hash_file(bad)
+            print('verified committed block',c,flush=True)
+        else:
+            a,b,cached=measure(args.folder,samples,c)
+            write(a,status,float_format='%.16g')
+            write(b,bad)
+            cached.update(signature=signature,qc=hash_file(status),detail=hash_file(bad))
+            t=info.with_suffix('.partial')
+            t.write_text(json.dumps(cached,indent=2,default=int))
+            t.replace(info)
+        z.append((read(status),read(bad),{k:v for k,v in cached.items() if k not in ['signature','qc','detail']}))
     d=pd.concat([a for a,_,_ in z],ignore_index=True)
     bad=pd.concat([a for _,a,_ in z],ignore_index=True)
     changed=pd.DataFrame([a for _,_,a in z])

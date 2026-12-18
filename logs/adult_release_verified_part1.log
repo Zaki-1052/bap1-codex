@@ -1,0 +1,33 @@
+2026-12-18T19:34:47Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/counts/audit.py 
+0cadf4bfbd3b1596e7043511d2c43079fa9430f8402ef8ca9a8ee4ae3f89e361  research/investigations/counts/audit.py
+chr1 counts on shared sites 1362577 lost 2 different [1760, 0, 1409, 0, 2822, 0, 2058, 0]
+chr2 counts on shared sites 1407369 lost 0 different [1535, 0, 1177, 0, 2348, 0, 1615, 0]
+chr3 counts on shared sites 1097188 lost 1 different [1326, 0, 1036, 0, 2075, 0, 1529, 0]
+chr4 counts on shared sites 1191131 lost 4 different [1563, 0, 1306, 0, 2480, 0, 1954, 0]
+chr5 counts on shared sites 1236917 lost 1 different [1531, 0, 1295, 0, 2339, 0, 1815, 0]
+chr6 counts on shared sites 1079085 lost 4 different [1323, 0, 1016, 0, 1935, 0, 1330, 0]
+chr7 counts on shared sites 1088826 lost 4 different [1276, 0, 1033, 0, 2101, 0, 1471, 0]
+chr8 counts on shared sites 1050189 lost 0 different [1330, 0, 1187, 0, 2044, 0, 1527, 0]
+chr9 counts on shared sites 1002083 lost 1 different [1410, 0, 1032, 0, 1896, 0, 1403, 0]
+chr10 counts on shared sites 1021824 lost 1 different [1048, 0, 870, 0, 1822, 0, 1206, 0]
+replace incomplete archive /data2/codex/work/retained/quant/adult/chr11.npz 15466937 2225071e54de72332b7d91e9ada9c4d1241cb4fe06728bdab473c55f6e0c209d
+chr11 counts on shared sites 1083033 lost 0 different [1118, 0, 784, 0, 1600, 0, 1185, 0]
+chr12 counts on shared sites 874406 lost 4 different [1089, 0, 834, 0, 1608, 0, 1114, 0]
+chr13 counts on shared sites 912924 lost 1 different [1225, 0, 927, 0, 1808, 0, 1223, 0]
+chr14 counts on shared sites 841883 lost 3 different [1081, 0, 841, 0, 1568, 0, 1312, 0]
+chr15 counts on shared sites 800356 lost 0 different [854, 0, 633, 0, 1275, 0, 872, 0]
+chr16 counts on shared sites 696644 lost 0 different [823, 0, 670, 0, 1343, 0, 997, 0]
+chr17 counts on shared sites 773350 lost 0 different [1105, 0, 845, 0, 1592, 0, 1182, 0]
+chr18 counts on shared sites 667246 lost 1 different [743, 0, 534, 0, 1126, 0, 836, 0]
+chr19 counts on shared sites 511697 lost 0 different [543, 0, 391, 0, 752, 0, 564, 0]
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/counts/audit.py", line 181, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/counts/audit.py", line 172, in main
+    original=info['modality_summary_cg_autosomes_'+lookup]
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'PosixPath' object is not subscriptable
+exit 1 at 2026-12-18T19:37:51Z
