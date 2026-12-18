@@ -1,0 +1,6 @@
+product	location	contents	generation	purpose
+mm10	work/reference_data/mm10.fa{,.fai}	UCSC mm10 major chromosomes and FASTA index	code/export_reference.R with BSgenome 1.4.3	Coordinates and sequence controls, regenerated on demand
+cg	work/retained/cg/	Autosomal reference CpGs and sample-resolved 5mC/5hmC in thousandths, -1 missing	code/core/build_cg.py from manifests/evoc_samples.tsv	Exact common-site comparisons, regenerate from BigWigs
+signal	work/retained/signal/	Autosomal 50 bp bins, one HDF5 per library	code/core/track_catalog.py and bin_tracks.py from labeled signal tracks	Rapid exact signal integration, regenerate from BigWigs
+region matrices	work/retained/regions/	1.6 GiB of region and 1 kb means, CG and 194 tracks	code/core/measure_all.py from cg, signal, results/core	High reuse at matched regions, regenerate as needed
+pilot WGBS	work/retained/wgbs/	66 MiB aligned per-dyad counts	code/core/pack_wgbs.py and results/core/wgbs_samples.tsv	Shallow total-modification comparison with evoC

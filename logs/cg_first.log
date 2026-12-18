@@ -1,0 +1,28 @@
+2026-12-18T12:57:30Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/code/core/build_cg.py --workers 1 --chroms chr19 --suffix _first 
+4afe1ad66a4b4077b7ab04419beb28fd0809f8acede64d28e0275af0e1b45fe0  research/code/core/build_cg.py
+Traceback (most recent call last):
+  File "/data2/codex/research/code/core/build_cg.py", line 68, in <module>
+    main()
+  File "/data2/codex/research/code/core/build_cg.py", line 61, in main
+    with ProcessPoolExecutor(args.workers) as pool:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 747, in __init__
+    self._call_queue = _SafeQueue(
+                       ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 177, in __init__
+    super().__init__(max_size, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 43, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+exit 1 at 2026-12-18T12:57:30Z

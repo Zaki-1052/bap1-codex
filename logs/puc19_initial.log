@@ -1,0 +1,54 @@
+2026-12-18T13:07:42Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/investigations/assay_qc/puc19.py 
+6dbdad0bd32ffad698dbd0dcfe2f614880f3e45cd1aaaea71b359964234745ea  research/investigations/assay_qc/puc19.py
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-ctrl-F all strand-site counts matched 346 2757
+[W::hts_idx_load3] The index file is older than the data file: /data2/codex/repos/mariner_hi-c/biomodal/upstream/duet-1.5.0_evoC_Bap1_run_6bp/controls/bams/evoC-Bap1-ctrl-F-B2.ss-ctrls-long-v24.200X.dedup.bam.bai
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-ctrl-F-B2 all strand-site counts matched 346 2815
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-ctrl-M all strand-site counts matched 346 2668
+[W::hts_idx_load3] The index file is older than the data file: /data2/codex/repos/mariner_hi-c/biomodal/upstream/duet-1.5.0_evoC_Bap1_run_6bp/controls/bams/evoC-Bap1-ctrl-M-B2.ss-ctrls-long-v24.200X.dedup.bam.bai
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-ctrl-M-B2 all strand-site counts matched 346 2836
+[W::hts_idx_load3] The index file is older than the data file: /data2/codex/repos/mariner_hi-c/biomodal/upstream/duet-1.5.0_evoC_Bap1_run_6bp/controls/bams/evoC-Bap1-mut-F.ss-ctrls-long-v24.200X.dedup.bam.bai
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-mut-F all strand-site counts matched 346 2734
+[W::hts_idx_load3] The index file is older than the data file: /data2/codex/repos/mariner_hi-c/biomodal/upstream/duet-1.5.0_evoC_Bap1_run_6bp/controls/bams/evoC-Bap1-mut-F-B2.ss-ctrls-long-v24.200X.dedup.bam.bai
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-mut-F-B2 all strand-site counts matched 346 2826
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-mut-M all strand-site counts matched 346 2722
+duet-1.5.0_evoC_Bap1_run_6bp evoC-Bap1-mut-M-B2 all strand-site counts matched 346 2785
+run-1 evoC-Bap1-ctrl-F all strand-site counts matched 346 2775
+run-1 evoC-Bap1-ctrl-M all strand-site counts matched 346 2745
+run-1 evoC-Bap1-mut-F all strand-site counts matched 346 2769
+run-1 evoC-Bap1-mut-M all strand-site counts matched 346 2747
+run-2 evoC-Bap1-ctrl-F all strand-site counts matched 346 2757
+run-2 evoC-Bap1-ctrl-M all strand-site counts matched 346 2668
+run-2 evoC-Bap1-mut-F all strand-site counts matched 346 2734
+run-2 evoC-Bap1-mut-M all strand-site counts matched 346 2722
+             filter context omitted  n         r       r2     slope  intercept  delta_puc19_pp  delta_apparent_ch_pp  implied_delta_pp
+          all_sites     chh    none  8  0.701583 0.492219  0.291476   0.837500        0.085825              0.024632          0.025016
+          all_sites     chg    none  8  0.842118 0.709163  0.376627   0.596219        0.085825              0.031515          0.032324
+  exclude_junctions     chh    none  8  0.182132 0.033172  0.207735   0.856466        0.005032              0.024632          0.001045
+  exclude_junctions     chg    none  8  0.122951 0.015117  0.150962   0.630811        0.005032              0.031515          0.000760
+exclude_near_breaks     chh    none  8  0.182132 0.033172  0.207735   0.856466        0.005032              0.024632          0.001045
+exclude_near_breaks     chg    none  8  0.122951 0.015117  0.150962   0.630811        0.005032              0.031515          0.000760
+         mask_112bp     chh    none  8  0.066017 0.004358  0.068940   0.868231        0.003795              0.024632          0.000262
+         mask_112bp     chg    none  8  0.009438 0.000089  0.010610   0.642838        0.003795              0.031515          0.000040
+          mask_72bp     chh    none  8  0.100146 0.010029  0.108684   0.864712        0.003812              0.024632          0.000414
+          mask_72bp     chg    none  8  0.045465 0.002067  0.053117   0.639086        0.003812              0.031515          0.000202
+       no_clip_ge10     chh    none  8 -0.008582 0.000074 -0.010036   0.875122       -0.002730              0.024632          0.000027
+       no_clip_ge10     chg    none  8 -0.081158 0.006587 -0.102167   0.652115       -0.002730              0.031515          0.000279
+                               mc  hmc  modc  denominator
+condition filter                                         
+control   all_sites            25   40    66        79393
+          exclude_junctions    25   40    66        79393
+          exclude_near_breaks  25   40    66        79393
+          mask_112bp           25   39    65        75629
+          mask_72bp            25   40    66        76642
+          no_clip_ge10         24   37    61        73679
+          only_junctions        0    0     0            0
+mutant    all_sites            87   46   134        79298
+          exclude_junctions    26   43    70        79102
+          exclude_near_breaks  26   43    70        79102
+          mask_112bp           26   41    68        75479
+          mask_72bp            26   42    69        76435
+          no_clip_ge10         21   38    59        73229
+          only_junctions       61    3    64          196
+exit 0 at 2026-12-18T13:07:50Z

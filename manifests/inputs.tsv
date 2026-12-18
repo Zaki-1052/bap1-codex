@@ -1,0 +1,26 @@
+dataset	stage	assay	source_path	ec2_path	availability	evidence
+astra-sources	mixed or unchecked	project directory	unknown	/data2/codex/repos/astra-sources	verified directory only	setup/production.md and launch directory listing
+bigwig	mixed or unchecked	project directory	unknown	/data2/codex/repos/bigwig	verified directory only	setup/production.md and launch directory listing
+early-modality	mixed or unchecked	project directory	unknown	/data2/codex/repos/early-modality	verified directory only	setup/production.md and launch directory listing
+early-tp	mixed or unchecked	project directory	unknown	/data2/codex/repos/early-tp	verified directory only	setup/production.md and launch directory listing
+emseq-repo	mixed or unchecked	project directory	unknown	/data2/codex/repos/emseq-repo	verified directory only	setup/production.md and launch directory listing
+hic	mixed or unchecked	project directory	unknown	/data2/codex/repos/hic	verified directory only	setup/production.md and launch directory listing
+lab_notes	mixed or unchecked	project directory	unknown	/data2/codex/repos/lab_notes	verified directory only	setup/production.md and launch directory listing
+loop-class	mixed or unchecked	project directory	unknown	/data2/codex/repos/loop-class	verified directory only	setup/production.md and launch directory listing
+mariner_hi-c	mixed or unchecked	project directory	unknown	/data2/codex/repos/mariner_hi-c	verified directory only	setup/production.md and launch directory listing
+preflight	mixed or unchecked	project directory	unknown	/data2/codex/repos/preflight	verified directory only	setup/production.md and launch directory listing
+sdsc	mixed or unchecked	project directory	unknown	/data2/codex/repos/sdsc	verified directory only	setup/production.md and launch directory listing
+Adult CG	prepared adult (P60 label)	DUET evoC 1.5.0	deep run via upstream	/data2/codex/repos/bigwig/bigwig	verified per-sample fractions	manifests/evoc_samples.tsv and results/core/cpg_sources.tsv
+Early CG	P12	DUET evoC 1.6.0	early-output	/data2/codex/repos/bigwig	verified per-sample fractions and quant_CG	manifests/evoc_samples.tsv and quant_CG JSON
+pUC19 EM	adult	MethylDackel	Expanse emseq/em-seq_output/methylDackelExtracts	/data2/codex/repos/new/puc19_cpg	verified 8 × 346 rows	memory/communications.md
+Raw adult CG	adult	DUET evoC	Expanse late-output	unknown	export underway per Zara	memory/communications.md
+WGBS pilot	adult	Bismark coverage	mariner_hi-c/biomodal/qc-compare	/data2/codex/repos/mariner_hi-c/biomodal/qc-compare/wgbs/bismark/methylation_calls/methylation_coverage	verified 4 libraries	results/core/wgbs_samples.tsv
+Adult chromatin	adult	CUT&RUN and ATAC	shared EC2	/data/rs_256/genomewide_plots	verified numbered tracks	manifests/chromatin_tracks.tsv
+Early chromatin	P12	CUT&RUN	SDSC	/data2/codex/repos/early-tp	verified H3K27 marks and K4	manifests/chromatin_tracks.tsv
+Early H2AK119ub	P12	CUT&RUN	SDSC	/data2/codex/repos/sdsc/bigwigs/k119ub	verified 8 libraries	early-modality/data/k119ub_p12_samples.tsv
+Other marks	adult and early	GST, H3K36, CTCF, Ring1B	shared EC2	/media/rs_256/normalization	verified including two mutant CTCF tracks with distinct protocol labels	manifests/chromatin_tracks.tsv
+H2A.Z	early and adult	variant, acetylated, ubiquitinated	shared EC2	/data2/rs_256/genomewide_plots	verified individual tracks	manifests/chromatin_tracks.tsv
+mm10	na	major chromosomes	BSgenome.Mmusculus.UCSC.mm10 1.4.3	/data2/codex/work/reference_data/mm10.fa	verified indexed FASTA	logs/reference.log
+Hi-C adult	adult	Hi-C	shared EC2	/data2/rs_256/hic/cool/adult_reps	verified 6 libraries	contacts/checkpoint.md
+Hi-C early	P13 label	Hi-C	shared EC2	/data2/rs_256/hic/cool/P13/reps	verified 6 libraries	contacts/checkpoint.md
+RNA	workbook early and adult	nuclear RNA	shared workbooks	/data2/codex/repos/mariner_hi-c/tads	verified normalized counts	investigations/rna/tables/workbook_audit.tsv

@@ -1,0 +1,61 @@
+2026-12-18T13:13:09Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/investigations/spatial/legacy.py 
+79be54e4c57fd8e0102132f89edf1c5eb28639732c5505575ad6a895b8ef3810  research/investigations/spatial/legacy.py
+adult peaks sample order ['evoC-Bap1-ctrl-F', 'evoC-Bap1-ctrl-F-B2', 'evoC-Bap1-ctrl-M', 'evoC-Bap1-ctrl-M-B2', 'evoC-Bap1-mut-F', 'evoC-Bap1-mut-F-B2', 'evoC-Bap1-mut-M', 'evoC-Bap1-mut-M-B2']
+raw mc 40987 41354 dup coords 0 0
+raw hmc 40987 41354 dup coords 0 0
+mc ctrl fraction max group discrepancy in autosomes 0.0004644165629908992
+mc mut fraction max group discrepancy in autosomes 0.00047792668935975335
+hmc ctrl fraction max group discrepancy in autosomes 0.00047186299285689737
+hmc mut fraction max group discrepancy in autosomes 0.00046945331084502495
+adult genes sample order ['evoC-Bap1-ctrl-F', 'evoC-Bap1-ctrl-F-B2', 'evoC-Bap1-ctrl-M', 'evoC-Bap1-ctrl-M-B2', 'evoC-Bap1-mut-F', 'evoC-Bap1-mut-F-B2', 'evoC-Bap1-mut-M', 'evoC-Bap1-mut-M-B2']
+raw mc 20991 21673 dup coords 0 0
+raw hmc 20991 21673 dup coords 0 0
+mc ctrl fraction max group discrepancy in autosomes 0.0004637013779567045
+mc mut fraction max group discrepancy in autosomes 0.00046029264130886816
+hmc ctrl fraction max group discrepancy in autosomes 0.00046465825777369796
+hmc mut fraction max group discrepancy in autosomes 0.0004543545268826943
+Gene symbols with discordant coords 11
+P12 peaks sample order ['evoC-Bap1-P12-ctrl-F-1', 'evoC-Bap1-P12-ctrl-F-2', 'evoC-Bap1-P12-ctrl-M-1', 'evoC-Bap1-P12-ctrl-M-2', 'evoC-Bap1-P12-mut-F-1', 'evoC-Bap1-P12-mut-F-2', 'evoC-Bap1-P12-mut-M-1', 'evoC-Bap1-P12-mut-M-2']
+raw mc 31768 39296 dup coords 1 3
+raw hmc 31768 39296 dup coords 1 3
+mc ctrl fraction max group discrepancy in autosomes 0.000472167629327197
+mc mut fraction max group discrepancy in autosomes 0.00046930085165380886
+hmc ctrl fraction max group discrepancy in autosomes 0.00045920912092970584
+hmc mut fraction max group discrepancy in autosomes 0.0004958809460537117
+P12 genes sample order ['evoC-Bap1-P12-ctrl-F-1', 'evoC-Bap1-P12-ctrl-F-2', 'evoC-Bap1-P12-ctrl-M-1', 'evoC-Bap1-P12-ctrl-M-2', 'evoC-Bap1-P12-mut-F-1', 'evoC-Bap1-P12-mut-F-2', 'evoC-Bap1-P12-mut-M-1', 'evoC-Bap1-P12-mut-M-2']
+raw mc 20994 21673 dup coords 0 0
+raw hmc 20994 21673 dup coords 0 0
+mc ctrl fraction max group discrepancy in autosomes 0.0004686944745234678
+mc mut fraction max group discrepancy in autosomes 0.0004801312057312046
+hmc ctrl fraction max group discrepancy in autosomes 0.00046961520147659197
+hmc mut fraction max group discrepancy in autosomes 0.0004718846080849978
+Gene symbols with discordant coords 10
+stage             mode     n  n_mc  n_hmc  both  m_gain_h_loss  m_loss_h_gain  median_dmc  median_dhmc
+adult    legacy_symbol 20969 10775  11484  8371           6589           1255    0.004299    -0.006895
+adult unique_intervals 20991 10789  11499  8383           6597           1259    0.004300    -0.006897
+adult  clean_autosomes 18589  9762  10317  7590           6025           1094    0.004753    -0.007355
+  P12    legacy_symbol 20972  5080   2768  1586             96           1404   -0.004833     0.001442
+  P12 unique_intervals 20994  5084   2771  1586             96           1404   -0.004833     0.001442
+  P12  clean_autosomes 18576  4529   2387  1375             83           1222   -0.004933     0.001482
+stage             mode           mark            group     n  positive  negative  zero      mean    median       p10      p90  median_n_cg  median_coverage  gain_q05  loss_q05       rho  same_sign
+adult legacy_intervals             mc      K119ub_Down  5016      1601      3415     0 -0.011579 -0.012281 -0.053933 0.031572         28.0        15.869861     390.0    1200.0 -0.032307     3415.0
+adult legacy_intervals             mc K119ub_Invariant 19352      8693     10603    56 -0.001627 -0.004005 -0.052573 0.054756         24.0        16.715376    2929.0    3619.0  0.130544    10673.0
+adult legacy_intervals             mc        K119ub_Up 16619     10866      5749     4  0.025128  0.017391 -0.039050 0.099703         21.0        20.754630    5936.0    1861.0  0.277692    10866.0
+adult legacy_intervals            hmc      K119ub_Down  5016      2643      2371     2 -0.001370  0.000874 -0.031472 0.025180         28.0        15.869861     395.0     453.0  0.034827     2371.0
+adult legacy_intervals            hmc K119ub_Invariant 19352     10106      9208    38  0.000708  0.001157 -0.034115 0.033580         24.0        16.715376    2032.0    1799.0  0.041891     9820.0
+adult legacy_intervals            hmc        K119ub_Up 16619      9414      7202     3  0.005842  0.004462 -0.035037 0.048070         21.0        20.754630    2786.0    1708.0  0.069365     9414.0
+adult legacy_intervals classified_sum      K119ub_Down  5016      1644      3372     0 -0.012950 -0.010340 -0.056840 0.025089         28.0        15.869861       NaN       NaN  0.006068     3372.0
+adult legacy_intervals classified_sum K119ub_Invariant 19352      9246     10081    25 -0.000920 -0.001539 -0.053278 0.051865         24.0        16.715376       NaN       NaN  0.166758    10960.0
+adult legacy_intervals classified_sum        K119ub_Up 16619     12204      4413     2  0.030970  0.019812 -0.027297 0.104528         21.0        20.754630       NaN       NaN  0.319755    12204.0
+stage             mode mark       group  sign   sig  target_yes  target_n  bg_yes  bg_n     odds      low     high
+adult legacy_intervals   mc   K119ub_Up     1  True        5936     16619    2929 19352 3.115441 2.961184 3.278182
+adult legacy_intervals   mc   K119ub_Up     1 False       10866     16619    8693 19352 2.315857 2.218579 2.417529
+adult legacy_intervals   mc   K119ub_Up    -1  True        1861     16619    3619 19352 0.548212 0.515858 0.582469
+adult legacy_intervals   mc   K119ub_Up    -1 False        5749     16619   10603 19352 0.436418 0.418067 0.455550
+adult legacy_intervals   mc K119ub_Down     1  True         390      5016    2929 19352 0.472719 0.422137 0.528294
+adult legacy_intervals   mc K119ub_Down     1 False        1601      5016    8693 19352 0.574853 0.537886 0.614201
+adult legacy_intervals   mc K119ub_Down    -1  True        1200      5016    3619 19352 1.367067 1.268087 1.473214
+adult legacy_intervals   mc K119ub_Down    -1 False        3415      5016   10603 19352 1.760027 1.647285 1.880976
+exit 0 at 2026-12-18T13:16:13Z

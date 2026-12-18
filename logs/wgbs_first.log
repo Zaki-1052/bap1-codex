@@ -1,0 +1,11 @@
+2026-12-18T13:15:08Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python research/code/core/pack_wgbs.py 
+11ba0e33a9024bf0d6e7e1defa44da77dc2c85998c8589a1e988b382d01c9ee5  research/code/core/pack_wgbs.py
+Traceback (most recent call last):
+  File "/data2/codex/research/code/core/pack_wgbs.py", line 46, in <module>
+    extract()
+  File "/data2/codex/research/code/core/pack_wgbs.py", line 30, in extract
+    raise ValueError((sid,chrom,keep.mean()))
+ValueError: ('ctrl_3139', 'chr1', np.float64(0.9989960000759942))
+exit 1 at 2026-12-18T13:15:17Z
