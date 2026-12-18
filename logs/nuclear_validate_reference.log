@@ -1,0 +1,22 @@
+2026-12-18T16:31:56Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/validate_reference.py 
+3f35134d435276a1a0fc0699ac8250faf6fe63c21497c12844c6d9936d44dce8  research/investigations/nuclear/validate_reference.py
+comparison               d14_KD  d14_ctrl5j  ...  d8_ctrl5j  d8_log2KD
+score                                        ...                      
+balanced_oe_enh           0.995       0.995  ...      0.994      0.872
+balanced_preference_enh   0.816       0.793  ...      0.853      0.820
+balanced_uniform_enh      0.994       0.994  ...      0.993      0.859
+raw_oe_enh                0.953       0.950  ...      0.953      0.843
+raw_preference_enh        0.820       0.799  ...      0.854      0.800
+raw_uniform_enh           0.954       0.949  ...      0.954      0.825
+
+[6 rows x 6 columns]
+comparison           score  group   n  published  measured  measured_med  measured_neg
+        d8 balanced_oe_enh strong  41     -0.039    -0.031        -0.010            22
+        d8 balanced_oe_enh   weak 104     -0.013    -0.021        -0.025            60
+        d8 balanced_oe_enh     NC  50      0.023     0.016        -0.008            26
+       d14 balanced_oe_enh strong  41     -0.269    -0.231        -0.222            41
+       d14 balanced_oe_enh   weak 104     -0.126    -0.123        -0.126           103
+       d14 balanced_oe_enh     NC  50      0.009    -0.021        -0.027            34
+exit 0 at 2026-12-18T16:32:10Z

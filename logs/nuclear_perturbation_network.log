@@ -1,0 +1,37 @@
+2026-12-18T16:23:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/network.py public_unmasked 
+5b8d65a8d80655c0cbf0632112c3578e441076029d0a4f7c4cc93b0a78cad030  research/investigations/nuclear/network.py
+                sample      total  divisive  autosomal_valid  within_scale  common
+            d8_ctrl_m6  457717528      True            95489         94269   88035
+             d8_etv1KD  500368978      True            95504         94292   88035
+  d14_ctrl_NovaXP_setA 1058755258      True            95656         94989   88035
+d14_etv1KD_NovaXP_setA 1063227650      True            95659         95011   88035
+          study        panel         bp   valid_bp  occupied  usable
+public_unmasked          enh 20475000.0 19790000.0       975     943
+public_unmasked         gene 26100000.0 25275000.0      1044    1011
+public_unmasked           ac 16323954.0 15807345.0       847     819
+public_unmasked          lab 24288407.0 23780430.0      1150    1119
+public_unmasked          hgd 39995000.0 36795000.0      1854    1690
+public_unmasked       strong  4305000.0  4045000.0       205     193
+public_unmasked         weak 10920000.0 10670000.0       520     508
+public_unmasked           NC  5250000.0  5075000.0       250     242
+public_unmasked     etv_loss  2871648.0  2795106.0       607     588
+public_unmasked     etv_gain  1867403.0  1820440.0       534     519
+public_unmasked etv1_tx_loss 13668474.0 13279342.0       590     574
+public_unmasked etv1_tx_gain 44605898.0 42093147.0      1925    1822
+public_unmasked brd4_tx_loss 31637635.0 30128461.0      1364    1300
+measure public_unmasked d8_ctrl_m6 95489
+done public_unmasked {'sample': 'd8_ctrl_m6', 'n': 95489, 'bin_size': 25000, 'pixels': 208861339, 'total': 457717528, 'cis': 343817555, 'trans': 113899973, 'valid_trans_raw': np.float64(107135447.0), 'valid_trans_balanced': np.float64(114184656.26062691)}
+measure public_unmasked d8_etv1KD 95504
+done public_unmasked {'sample': 'd8_etv1KD', 'n': 95504, 'bin_size': 25000, 'pixels': 226124363, 'total': 500368978, 'cis': 374663305, 'trans': 125705673, 'valid_trans_raw': np.float64(118327457.0), 'valid_trans_balanced': np.float64(126359035.41803366)}
+measure public_unmasked d14_ctrl_NovaXP_setA 95656
+done public_unmasked {'sample': 'd14_ctrl_NovaXP_setA', 'n': 95656, 'bin_size': 25000, 'pixels': 404049570, 'total': 1058755258, 'cis': 779081285, 'trans': 279673973, 'valid_trans_raw': np.float64(260034546.0), 'valid_trans_balanced': np.float64(271710998.07720256)}
+measure public_unmasked d14_etv1KD_NovaXP_setA 95659
+done public_unmasked {'sample': 'd14_etv1KD_NovaXP_setA', 'n': 95659, 'bin_size': 25000, 'pixels': 442379385, 'total': 1063227650, 'cis': 731380237, 'trans': 331847413, 'valid_trans_raw': np.float64(308282273.0), 'valid_trans_balanced': np.float64(323162091.5669811)}
+                sample     n  bin_size    pixels      total       cis     trans  valid_trans_raw  valid_trans_balanced
+            d8_ctrl_m6 95489     25000 208861339  457717528 343817555 113899973      107135447.0          1.141847e+08
+             d8_etv1KD 95504     25000 226124363  500368978 374663305 125705673      118327457.0          1.263590e+08
+  d14_ctrl_NovaXP_setA 95656     25000 404049570 1058755258 779081285 279673973      260034546.0          2.717110e+08
+d14_etv1KD_NovaXP_setA 95659     25000 442379385 1063227650 731380237 331847413      308282273.0          3.231621e+08
+exit 0 at 2026-12-18T16:29:38Z

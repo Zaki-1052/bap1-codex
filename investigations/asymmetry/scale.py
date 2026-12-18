@@ -9,7 +9,7 @@ TARGETS=MOD+['share']
 EXTRA=['rna','pc']
 OPP={'A':'B','B':'A'}
 
-def baseline_features(d,s,t,extra):
+def baseline_features(d,s,t,extra,families=FAMILIES):
     # Features are odd under interchange of the two arms. Means and genomic attributes
     # enter through differences of functions of the two arms, preserving the zero null.
     other=OPP[s]
@@ -22,7 +22,7 @@ def baseline_features(d,s,t,extra):
         if k in ['nref','ncg']:l=np.log2(l);r=np.log2(r)
         terms[k]=(r.to_numpy(float),l.to_numpy(float))
     early=['e_sum','e_hmc','e_ub','e_ac','e_me3']
-    adult=['sum','hmc']+FAMILIES+extra
+    adult=['sum','hmc']+families+extra
     for name in early+adult:
         if name in early:key=name+'_ctrl'
         else:key=name+'_'+(OPP[t] if name in ['sum','hmc'] else other)+'ctrl'
@@ -39,12 +39,12 @@ def baseline_features(d,s,t,extra):
         features[i+'*'+j]=terms[i][0]*terms[j][0]-terms[i][1]*terms[j][1]
     return np.column_stack(list(features.values()))
 
-def matrices(d,s,t,extra,extended):
-    effects=FAMILIES+extra
+def matrices(d,s,t,extra,extended,families=FAMILIES):
+    effects=families+extra
     x=d[[k+'_'+s for k in effects]].to_numpy(float)
     y=d[[k+'_'+t for k in TARGETS]].to_numpy(float)
     if extended:
-        b=baseline_features(d,s,t,extra)
+        b=baseline_features(d,s,t,extra,families)
     else:b=np.empty((len(d),0))
     m=np.column_stack([x,b,y])
     assert np.all(np.isfinite(m))

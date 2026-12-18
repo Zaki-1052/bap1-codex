@@ -47,7 +47,7 @@ def get_one(age,s):
         assert d['sha256']==hash_file(dest) and d['source_bytes']==src.stat().st_size and d['source_mtime']==src.stat().st_mtime_ns
         return d
     if space()<70:raise RuntimeError('space')
-    pending=dest.with_name(dest.stem+'.unverified.cool')
+    pending=TEMP/(dest.stem+'.unverified.cool')
     if pending.exists():pending.unlink()
     run(HICTK+['zoomify',src,pending,'--resolutions',25000,'--no-copy-base-resolution','--tmpdir',TEMP])
     assert m.total==check(pending,25000)
@@ -56,7 +56,7 @@ def get_one(age,s):
     with h5py.File(pending) as f:
         w=f['bins/GW_ICE']
         print(age,s,'weight fields',dict(w.attrs),np.nanquantile(w[:],[.02,.5,.98]),flush=True)
-        assert 'divisive_weights' in w.attrs
+        assert 'divisive_weights' in w.attrs and w.attrs['converged']
         assert np.isfinite(w[:]).mean()>.7
     other=compare(pending,s) if age=='adult' else {}
     d=dict(age=age,sample=s,source=str(src),source_bytes=src.stat().st_size,source_mtime=src.stat().st_mtime_ns,
@@ -68,7 +68,12 @@ def get_one(age,s):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--pilot',action='store_true')
+    p.add_argument('--samples',nargs='+',choices=SAMP)
     args=p.parse_args()
+    assert not (args.pilot and args.samples)
     run(HICTK+['--version'])
-    rows=[get_one(age,s) for s in (['ctrl_M1'] if args.pilot else SAMP) for age in ['adult','P13']]
-    write(pd.DataFrame(rows),TAB/('lab25_pilot.tsv' if args.pilot else 'lab25.tsv'))
+    names=['ctrl_M1'] if args.pilot else (SAMP if not args.samples else args.samples)
+    rows=[get_one(age,s) for s in names for age in ['adult','P13']]
+    if args.samples:base='lab25_'+'-'.join(args.samples)
+    else:base='lab25_pilot' if args.pilot else 'lab25'
+    write(pd.DataFrame(rows),TAB/(base+'.tsv'))

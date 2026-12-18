@@ -1,0 +1,17 @@
+2026-12-18T16:41:54Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/trajectory.py 
+1fb27e49f6d7ddc64219c36500c6c475d4c99d4b43dc7a210da31a99d92f048b  research/investigations/nuclear/trajectory.py
+lineage ctrl8_0.07 eligible 80391
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nuclear/trajectory.py", line 157, in <module>
+    for panel in DATASETS:summary(panel)
+                          ^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/trajectory.py", line 132, in summary
+    g,group=make_groups(z,score,cofactors)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/trajectory.py", line 83, in make_groups
+    sub=tmp.groupby('group').level.transform(lambda s:pd.qcut(s,width,labels=False,duplicates='drop'))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'transform'
+exit 1 at 2026-12-18T16:42:05Z
