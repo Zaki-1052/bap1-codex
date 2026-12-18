@@ -1,0 +1,51 @@
+2026-12-18T18:20:17Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/assay_model/aggregate.py P12 
+8c6c833041f69967039153073b790d3a778a040e88111bab26edfeeccbb3f96b  research/investigations/assay_model/aggregate.py
+genes P12 /data2/codex/research/investigations/spatial/legacy/P12_genes.tsv.gz fbdbae128465fc041245948e8d12eea412f761add92a6cf236ca9fcbf4e29313 /home/zalibhai/miniforge3/envs/modality/bin/modality -v dmr call --zarr-path /expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/duet-1.6.0_evoC_Bap1_run_6bp/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz --sample-sheet /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/metadata.tsv --condition-array-name condition --methylation-contexts num_mc num_hmc --bedfile /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/mm10/gencode.vM25.mouse.genes.annotation.bed.gz --covariates sex --filter-context-depth 10 --condition-order control mutant --output-dir /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/outputs_CG/Results/gencode.vM25.mouse.genes.annotation
+peaks P12 /data2/codex/research/investigations/spatial/legacy/P12_peaks.tsv.gz 5efdcf2d951df391970bca53e79adf632df202eca6d0c0788d40f12f2d39b6d3 /home/zalibhai/miniforge3/envs/modality/bin/modality dmr call --zarr-path /expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/early-output/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz --sample-sheet /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/metadata.tsv --bedfile /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/k119ub_p12_peaks.annotation.bed --condition-array-name condition --condition-order control mutant --covariates sex --methylation-contexts num_mc num_hmc --min-coverage 10 --output-dir /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/outputs_CG_k119ub_p12/Results/k119ub_p12_peaks.annotation
+chr1 genes 1194 1194
+chr1 peaks 2293 2293
+chr2 genes 1779 1779
+chr2 peaks 2510 2510
+chr3 genes 982 982
+chr3 peaks 1837 1837
+chr4 genes 1245 1245
+chr4 peaks 2404 2404
+chr5 genes 1231 1231
+chr5 peaks 1727 1727
+chr6 genes 1098 1098
+chr6 peaks 1915 1915
+chr7 genes 1934 1934
+chr7 peaks 1822 1822
+chr8 genes 1009 1009
+chr8 peaks 1842 1842
+chr9 genes 1185 1185
+chr9 peaks 1440 1440
+chr10 genes 956 956
+chr10 peaks 1511 1511
+chr11 genes 1591 1591
+chr11 peaks 1638 1638
+chr12 genes 626 626
+chr12 peaks 1801 1801
+chr13 genes 818 818
+chr13 peaks 1424 1424
+chr14 genes 853 853
+chr14 peaks 1413 1413
+chr15 genes 759 759
+chr15 peaks 1677 1677
+chr16 genes 644 644
+chr16 peaks 1079 1079
+chr17 genes 1021 1021
+chr17 peaks 1301 1301
+chr18 genes 501 501
+chr18 peaks 1097 1097
+chr19 genes 672 672
+chr19 peaks 830 830
+genes 20098 coverage verified 20098 not identical 0
+mc max difference vs saved effect 4.908295991867817e-13
+hmc max difference vs saved effect 4.2463255134350675e-13
+peaks 31561 coverage verified 31561 not identical 0
+mc max difference vs saved effect 5.000860836545939e-13
+hmc max difference vs saved effect 4.996697500203595e-13
+exit 0 at 2026-12-18T18:21:11Z

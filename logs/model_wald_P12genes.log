@@ -1,0 +1,44 @@
+2026-12-18T18:21:49Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/assay_model/binomial.py P12 genes 
+85f67be93930fabcc7a6ed1d524de2766846cad0f6fa8cb7e5658c64ee6408b0  research/investigations/assay_model/binomial.py
+Versions 2.3.5 2.3.3 1.18.1 0.15.0
+autosomal population 20098
+mc genotype n valid 20041 q<.05 4981 scaled 2130
+n compare 20041 Wald absolute diff [0.00365539 0.03175876 0.14240432 1.49711513]
+z magnitude differences [0.00138457 0.01293128 0.04971533 0.60283386]
+autosomal BH calls 4974 classification disagreement 7
+mc pseudo_01010101 n valid 20040 q<.05 381 scaled 17
+mc pseudo_01010110 n valid 20037 q<.05 549 scaled 22
+mc pseudo_01011001 n valid 20039 q<.05 1619 scaled 233
+mc pseudo_01011010 n valid 20037 q<.05 446 scaled 26
+mc pseudo_01100101 n valid 20040 q<.05 651 scaled 36
+mc pseudo_01100110 n valid 20040 q<.05 1643 scaled 210
+mc pseudo_01101001 n valid 20038 q<.05 494 scaled 37
+mc pseudo_01101010 n valid 20038 q<.05 199 scaled 12
+hmc genotype n valid 19939 q<.05 2731 scaled 1442
+n compare 19939 Wald absolute diff [0.00918838 0.15450161 0.57790853 1.4862941 ]
+z magnitude differences [0.00520876 0.07101456 0.21594419 0.60305171]
+autosomal BH calls 2726 classification disagreement 13
+hmc pseudo_01010101 n valid 19922 q<.05 39 scaled 0
+hmc pseudo_01010110 n valid 19925 q<.05 141 scaled 0
+hmc pseudo_01011001 n valid 19927 q<.05 93 scaled 0
+hmc pseudo_01011010 n valid 19921 q<.05 28 scaled 0
+hmc pseudo_01100101 n valid 19924 q<.05 93 scaled 1
+hmc pseudo_01100110 n valid 19930 q<.05 196 scaled 9
+hmc pseudo_01101001 n valid 19928 q<.05 74 scaled 0
+hmc pseudo_01101010 n valid 19928 q<.05 19 scaled 0
+mark        context     n  estimable  median_phi  phi90  released  q05_fixed  q05_scaled  q05_scaled_t  disagree_direction_called
+  mc            all 20098      20041       1.621  3.997    4951.0       4981        2130             0                        0.0
+  mc both_states_10 19696      19696       1.636  4.019    4944.0       4970        2129             0                        0.0
+  mc           lt50  4529       4472       1.154  2.644     320.0        327         102             0                        0.0
+  mc        50to199  6775       6775       1.575  3.611    1146.0       1157         429             0                        0.0
+  mc       200to999  6921       6921       1.774  3.975    2368.0       2378        1057             0                        0.0
+  mc         ge1000  1873       1873       3.251  8.304    1117.0       1119         542             0                        0.0
+ hmc            all 20098      19939       1.189  2.806    2709.0       2731        1442             0                        0.0
+ hmc both_states_10 17405      17405       1.226  2.926    2688.0       2703        1432             0                        0.0
+ hmc           lt50  4529       4370       0.969  2.057      77.0         84          47             0                        0.0
+ hmc        50to199  6775       6775       1.059  2.246     395.0        402         195             0                        0.0
+ hmc       200to999  6921       6921       1.296  2.833    1199.0       1207         629             0                        0.0
+ hmc         ge1000  1873       1873       2.608  6.944    1038.0       1038         571             0                        0.0
+exit 0 at 2026-12-18T18:22:09Z

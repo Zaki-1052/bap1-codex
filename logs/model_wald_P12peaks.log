@@ -1,0 +1,44 @@
+2026-12-18T18:22:09Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/assay_model/binomial.py P12 peaks 
+85f67be93930fabcc7a6ed1d524de2766846cad0f6fa8cb7e5658c64ee6408b0  research/investigations/assay_model/binomial.py
+Versions 2.3.5 2.3.3 1.18.1 0.15.0
+autosomal population 31561
+mc genotype n valid 29546 q<.05 803 scaled 258
+n compare 29546 Wald absolute diff [0.04893907 0.68516654 1.19639994 2.49376938]
+z magnitude differences [0.03033916 0.24371785 0.40703778 0.73972899]
+autosomal BH calls 690 classification disagreement 119
+mc pseudo_01010101 n valid 29389 q<.05 32 scaled 3
+mc pseudo_01010110 n valid 29394 q<.05 31 scaled 3
+mc pseudo_01011001 n valid 29395 q<.05 32 scaled 0
+mc pseudo_01011010 n valid 29401 q<.05 31 scaled 0
+mc pseudo_01100101 n valid 29411 q<.05 43 scaled 3
+mc pseudo_01100110 n valid 29389 q<.05 33 scaled 3
+mc pseudo_01101001 n valid 29394 q<.05 18 scaled 2
+mc pseudo_01101010 n valid 29373 q<.05 21 scaled 0
+hmc genotype n valid 27804 q<.05 10 scaled 0
+n compare 27804 Wald absolute diff [0.08457695 0.85415696 1.30880646 1.9745462 ]
+z magnitude differences [0.06820368 0.34490847 0.48740273 0.75175867]
+autosomal BH calls 0 classification disagreement 10
+hmc pseudo_01010101 n valid 27473 q<.05 0 scaled 0
+hmc pseudo_01010110 n valid 27459 q<.05 0 scaled 0
+hmc pseudo_01011001 n valid 27440 q<.05 0 scaled 0
+hmc pseudo_01011010 n valid 27436 q<.05 0 scaled 0
+hmc pseudo_01100101 n valid 27438 q<.05 0 scaled 0
+hmc pseudo_01100110 n valid 27437 q<.05 1 scaled 0
+hmc pseudo_01101001 n valid 27438 q<.05 0 scaled 0
+hmc pseudo_01101010 n valid 27440 q<.05 0 scaled 0
+mark          context     n  estimable  median_phi  phi90  released  q05_fixed  q05_scaled  q05_scaled_t  disagree_direction_called
+  mc              all 31561      29546       1.108  2.507     688.0        803         258             0                        0.0
+  mc   both_states_10 12199      12199       1.112  2.538     509.0        559         204             0                        0.0
+  mc             lt50 31561      29546       1.108  2.507     688.0        803         258             0                        0.0
+  mc K119ub_Invariant 29120      27289       1.104  2.506     598.0        706         208             0                        0.0
+  mc        K119ub_Up  2214       2047       1.172  2.529      89.0         96          49             0                        0.0
+  mc      K119ub_Down   227        210       0.978  2.203       1.0          1           1             0                        0.0
+ hmc              all 31561      27804       0.995  2.039       0.0         10           0             0                        0.0
+ hmc   both_states_10  2601       2601       0.966  2.116       0.0          6           0             0                        0.0
+ hmc             lt50 31561      27804       0.995  2.039       0.0         10           0             0                        0.0
+ hmc K119ub_Invariant 29120      25675       0.993  2.036       0.0          7           0             0                        0.0
+ hmc        K119ub_Up  2214       1957       1.005  2.124       0.0          3           0             0                        0.0
+ hmc      K119ub_Down   227        172       1.052  1.785       0.0          0           0             0                        0.0
+exit 0 at 2026-12-18T18:22:37Z
