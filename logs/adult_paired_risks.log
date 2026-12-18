@@ -1,0 +1,23 @@
+2026-12-18T19:46:26Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/counts/increase.py 
+d8d1084c32cda2e311f4b3f68e5518d0715142dc8a28301c8f9500252154865f  research/investigations/counts/increase.py
+   category  rule  first_difference  second_difference  value     lo    hi  target_both  target_first_only  target_second_only
+  K119ub_Up edgeR            21.565             18.409  3.155  2.439 3.915         3934               1533                1034
+  K119ub_Up point            25.851             20.435  5.416  3.890 6.861         9893               2241                 888
+  K119ub_Up   one            27.644             22.176  5.468  4.171 6.686         8141               2110                1136
+  K119ub_Up  five            16.365             16.809 -0.445 -1.227 0.395         3424               1007                1258
+K119ub_Down edgeR             5.363              3.187  2.176  1.069 3.108          543                305                 241
+K119ub_Down point            14.869             13.477  1.391 -0.128 2.788         2867                439                 501
+K119ub_Down   one            12.212             10.233  1.979  0.535 3.356         2060                446                 575
+K119ub_Down  five             1.878              0.981  0.896  0.035 1.708          393                245                 202
+   mark    category  target_mean  target_median  ref_mean  ref_median  value  library_lo  library_hi     lo     hi
+     mc   K119ub_Up        2.522          1.750    -0.152      -0.394  2.675       2.508       2.842  2.467  2.917
+    hmc   K119ub_Up        0.589          0.450     0.069       0.116  0.520       0.446       0.595  0.368  0.683
+   modc   K119ub_Up        3.118          1.985    -0.085      -0.149  3.203       3.046       3.359  3.024  3.413
+untyped   K119ub_Up        0.006          0.000    -0.001      -0.000  0.008       0.003       0.013  0.004  0.011
+     mc K119ub_Down       -1.165         -1.244    -0.152      -0.394 -1.013      -1.182      -0.844 -1.230 -0.789
+    hmc K119ub_Down       -0.130          0.101     0.069       0.116 -0.199      -0.315      -0.082 -0.292 -0.091
+   modc K119ub_Down       -1.299         -1.051    -0.085      -0.149 -1.215      -1.315      -1.114 -1.450 -0.965
+untyped K119ub_Down       -0.004         -0.000    -0.001      -0.000 -0.003      -0.010       0.004 -0.007  0.002
+exit 0 at 2026-12-18T19:46:36Z

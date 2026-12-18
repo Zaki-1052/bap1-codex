@@ -1,0 +1,19 @@
+2026-12-18T18:54:12Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/single.py --threads 3 
+a5362c94ba2e96930e96eaaeb991f0d19ef0c359b18f2fb335084f458ec40527  research/investigations/nuclear/single.py
+2026-12-18T18:54:13.439004+00:00 parser sha256 6e76595db34f35b07bc4295e4440648024f641bb9125ff6bb43743f33afba71f
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+frank_runs.tsv 19916
+2026-12-18T18:54:13.497898+00:00 archive 35bc76790333a7733cce5ff62ade340efd19ad66a045d69568aec44ebd119ef9 samples 039ebc8b2e6a1ecb681d2a9c41768da6b49d3d0918954bfa2daecbdf16314eca https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA259371&result=read_run&format=tsv&fields=run_accession%2Csample_accession%2Cexperiment_accession%2Cexperiment_title%2Clibrary_layout%2Cfastq_ftp%2Cfastq_bytes%2Cfastq_md5%2Cread_count%2Cbase_count
+2026-12-18T18:54:13.604766+00:00 verified prior read file SRR3993163
+2026-12-18T18:54:13.689606+00:00 verified prior read file SRR3993161
+2026-12-18T18:54:13.832192+00:00 verified prior read file SRR3993164
+2026-12-18T18:54:13.832410+00:00 download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR399/002/SRR3993162/SRR3993162.fastq.gz
+2026-12-18T18:55:18.675824+00:00 transfer interrupted SRR3993162 1 ('Connection broken: IncompleteRead(60223625 bytes read, 6885239 more expected)', IncompleteRead(60223625 bytes read, 6885239 more expected))

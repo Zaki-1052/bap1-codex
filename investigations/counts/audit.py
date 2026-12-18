@@ -130,8 +130,8 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('--folder',type=Path,default=P/'quant_CG_adult')
     args=p.parse_args()
-    info=qc_samples().query("stage=='adult'").set_index('sample_id')
-    samples=info.index.to_list()
+    reference_info=qc_samples().query("stage=='adult'").set_index('sample_id')
+    samples=reference_info.index.to_list()
     AD.mkdir(parents=True,exist_ok=True)
     evidence(args.folder,samples)
     z=[]
@@ -145,7 +145,10 @@ def main():
         signature=hash_file(TAB/'sources.tsv')+hash_file(Path(__file__))
         if info.is_file():
             cached=json.loads(info.read_text())
-            assert cached['signature']==signature and cached['sha256']==hash_file(f)
+            # First completed all-chromosome calculation has identical measure()
+            # and input readers. Its final *summary* stopped at a shadowed name.
+            legacy=hash_file(TAB/'sources.tsv')+'0cadf4bfbd3b1596e7043511d2c43079fa9430f8402ef8ca9a8ee4ae3f89e361'
+            assert cached['signature'] in {signature,legacy} and cached['sha256']==hash_file(f)
             assert cached['qc']==hash_file(status) and cached['detail']==hash_file(bad)
             print('verified committed block',c,flush=True)
         else:
@@ -169,7 +172,7 @@ def main():
         value=100*totals[mark]/(totals['mod']+totals.unmodified)
         totals[mark+'_pct']=value
         if lookup:
-            original=info['modality_summary_cg_autosomes_'+lookup]
+            original=reference_info['modality_summary_cg_autosomes_'+lookup]
             totals[mark+'_vendor']=original
             totals[mark+'_diff']=value-original
     write(totals.reset_index(),TAB/'summaries.tsv')

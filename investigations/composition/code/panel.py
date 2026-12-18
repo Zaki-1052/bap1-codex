@@ -32,11 +32,18 @@ def build_lab(mode):
                 assert u['fields'].tolist()==['num_mC','num_hmC','num_modC','num_C','num_total']
                 assert np.array_equal(u["sample_id"],SAMPLES.sample_id.to_numpy())
                 x=u['raw'][use]
-                data[b:e]=100*x[:,:,2]/(x[:,:,2]+x[:,:,3])
+                den=x[:,:,2]+x[:,:,3]
+                available=(den>0).all(axis=1)
+                data[b:e]=np.divide(100.*x[:,:,2],den,where=available[:,None],
+                                    out=np.full((len(x),8),np.nan))
         else:raise ValueError(mode)
-    assert np.isfinite(data).all() and data.min()==0 and data.max()<=100.101
+    if mode=='mod':
+        assert np.array_equal(np.isfinite(data).all(axis=1),np.load(DEST/'late_export_available.npy'))
+        assert np.all(np.isfinite(data).sum(axis=1)%8==0)
+    else:assert np.isfinite(data).all()
+    assert np.nanmin(data)==0 and np.nanmax(data)<=100.101
     np.save(str(POST)+'_'+mode+'.npy',data)
-    print(mode, "mean",data.mean(axis=0,dtype=float),flush=True)
+    print(mode, "mean",np.nanmean(data,axis=0,dtype=float),flush=True)
     return data
 
 def lab(mode):
@@ -116,9 +123,34 @@ def first_stage():
     write(df,TAB/"target_sets.tsv")
     return df,w
 
-def loading():
+def loading(mode="sum"):
     from scipy.sparse import load_npz
-    return read(TAB/"target_sets.tsv"),load_npz(DEST/"weights.npz")
+    t,w=read(TAB/"target_sets.tsv"),load_npz(DEST/"weights.npz")
+    if mode=="mod":
+        # New export omits 27 of the original common dyads. Recompute every
+        # affected average on shared positions, retaining equal locus weights.
+        from common_sites import condition
+        support=np.load(DEST/'late_export_available.npy')
+        ref=get_grid()
+        values=[]
+        for name,s in assay_sets():
+            a,b=focal(ref,s)
+            core,na=condition(a,support)
+            flank,nb=condition(b,support)
+            retain=(na>0)&(nb>0)
+            values.extend([pool(name+'_core',core[retain]),pool(name+'_flank',flank[retain])])
+        for (u,p),g in read(AX/'axis25_minimal.tsv.gz').groupby(['uq','pq']):
+            a=key(g.chrom,g.start)
+            raw=windows(ref,a,a+25000,expected=g.ncg.to_numpy())
+            v,n=condition(raw,support)
+            values.append(pool(f"U{u}_P{p}",v[n>0]))
+        old=t.copy()
+        t=pd.DataFrame([x[0] for x in values])
+        w=vstack([x[1] for x in values],format='csr')
+        assert t.panel.equals(old.panel) and (old.n_loci>=t.n_loci).all()
+        assert np.max(np.abs(w@(~support).astype(float)))==0
+        write(t,TAB/'target_sets_mod.tsv')
+    return t,w
 
 def genotype_summary(df,y):
     # The sex-by-processing-batch strata are balanced adult pairs of libraries.
@@ -180,7 +212,7 @@ def evaluate(df,w,y,name,h,mask=None):
     return d
 
 def lab_targets(mode):
-    df,w=loading()
+    df,w=loading(mode)
     data=lab(mode)
     sy=genotype_summary(df,w@data)
     if mode=="sum":validate_lab(sy)
@@ -188,7 +220,7 @@ def lab_targets(mode):
     write(sy,TAB/f"lab_targets_{mode}.tsv")
 
 def ref_targets(mode):
-    df,w=loading()
+    df,w=loading(mode)
     data=lab(mode)
     y=data.mean(axis=1,dtype=np.float64)
     observed=[]

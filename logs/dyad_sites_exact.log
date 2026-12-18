@@ -1,0 +1,13 @@
+2026-12-18T19:48:29Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/dyads/site_counts.py 
+596eb41b2fd882371e93d0dcc4e62e34cbd4da73cbbae39c20d5fbe9e3a1a1d9  research/investigations/dyads/site_counts.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/dyads/site_counts.py", line 98, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/dyads/site_counts.py", line 92, in main
+    info.write_text(json.dumps(q,indent=2,default=int))
+                    ^^^^
+NameError: name 'json' is not defined. Did you forget to import 'json'?
+exit 1 at 2026-12-18T19:48:36Z

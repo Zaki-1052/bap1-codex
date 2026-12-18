@@ -1,0 +1,24 @@
+2026-12-18T19:44:12Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/composition/code/missing.py --mode mod 
+e9dcc1fa9193cd5685657fe849cb1e03510cab919e091b454e791993cadf3431  /data2/codex/research/investigations/composition/code/missing.py
+/data2/codex/research/investigations/composition/code/missing.py:78: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  write(pd.concat(details),TAB/f'unmeasured_profiles_{mode}.tsv.gz')
+sites  marker_extra  level_tolerance  granule_floor  feasible  least_missing  offset  delta_offset  granule_ctrl  granule_mut  frac_ctrl  frac_mut
+ four           1.0              NaN            NaN      True         0.0332 -5.0000        0.4366        0.2065       0.0000     0.0332    0.0332
+ four           1.0              NaN           0.70      True         0.0403 -5.0000       -0.9763        0.8950       0.7000     0.0403    0.0403
+ four           1.0              NaN           0.85      True         0.0546 -5.0000        1.0000        0.9454       0.8500     0.0546    0.0546
+ four           1.0             10.0            NaN      True         0.0340 -0.3260       -0.1735        0.5050       0.1037     0.0340    0.0340
+ four           1.0             10.0           0.70      True         0.0403  5.0000       -0.9763        0.8950       0.7000     0.0403    0.0403
+ four           1.0             10.0           0.85      True         0.0546  5.0000        1.0000        0.9454       0.8500     0.0546    0.0546
+ four           1.0              5.0            NaN      True         0.0379  1.0781       -0.6087        0.8293       0.4530     0.0379    0.0379
+ four           1.0              5.0           0.70      True         0.0403  2.7026       -0.9763        0.8950       0.7000     0.0403    0.0403
+ four           1.0              5.0           0.85      True         0.0546  3.4207        1.0000        0.9454       0.8500     0.0546    0.0546
+ four           1.0              3.0            NaN      True         0.0430  2.3933       -0.4735        0.9570       0.5141     0.0430    0.0430
+ four           1.0              3.0           0.70      True         0.0458  2.2466       -0.4165        0.9552       0.7000     0.0448    0.0458
+ four           1.0              3.0           0.85      True         0.0671  2.5719        1.0000        0.9329       0.8500     0.0671    0.0671
+ four           1.0              1.0            NaN      True         0.1121  3.7233       -1.0000        0.9657       0.8257     0.0289    0.1121
+ four           1.0              1.0           0.70      True         0.1121  3.7233       -1.0000        0.9657       0.8257     0.0289    0.1121
+ four           1.0              1.0           0.85      True         0.1211  3.8501       -0.4586        0.9697       0.8500     0.0276    0.1211
+feasible 120 120
+exit 0 at 2026-12-18T19:44:18Z

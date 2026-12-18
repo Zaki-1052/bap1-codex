@@ -1,0 +1,28 @@
+2026-12-18T19:54:27Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/counts/interpretation.py 
+c434dcfe4bdf6918bfec78dcdec66bd755c63953a77229e4beb2d84dd3442e86  research/investigations/counts/interpretation.py
+genes sex
+genes sex_batch
+peaks sex
+peaks sex_batch
+ unit    design  margin         subset     n  point_inside  above  below  inside  unresolved  unadjusted_inside  eligible_share  lower_share  joint
+genes sex_batch     0.5            all 20109          6653   1194    800       0       18115                317           19580         8673      0
+genes sex_batch     0.5 opposing_calls  5560          2321    758     42       0        4760                125            5560         5545      0
+genes sex_batch     1.0            all 20109         11531    846    351     426       18486               2749           19580         8673     38
+genes sex_batch     1.0 opposing_calls  5560          3627    534      9     179        4838               1353            5560         5545     38
+genes sex_batch     2.0            all 20109         16238    472    119    7498       12020               9373           19580         8673   3335
+genes sex_batch     2.0 opposing_calls  5560          4656    290      1    3150        2119               3634            5560         5545   2717
+peaks sex_batch     0.5            all 40497          5069   5661   2005       0       32831                  0           37165         3964      0
+peaks sex_batch     0.5 opposing_calls  1471           136    388      2       0        1081                  0            1466         1327      0
+peaks sex_batch     1.0            all 40497          9797   4782   1547       0       34168                  2           37165         3964      0
+peaks sex_batch     1.0 opposing_calls  1471           310    322      0       0        1149                  0            1466         1327      0
+peaks sex_batch     2.0            all 40497         17776   3542    870       0       36085                536           37165         3964      0
+peaks sex_batch     2.0 opposing_calls  1471           617    209      0       0        1262                 15            1466         1327      0
+   design  group method   n  reverse  retain  point_reverse  point_retain    m_mean    h_mean    s_mean
+sex_batch      1  edgeR 245        0     158              1           231 -1.491678  1.193014 -0.297204
+sex_batch      2  edgeR 244        0     110              6           194 -1.268622  0.744723 -0.525967
+sex_batch      3  edgeR 244       15      69             40           134 -0.932342  0.212079 -0.721058
+sex_batch      4  edgeR 244       79      17            125            61  0.129757 -0.735195 -0.603290
+sex_batch      5  edgeR 244      100       8            159            24  1.261292 -1.190730  0.073498
+exit 0 at 2026-12-18T19:55:17Z

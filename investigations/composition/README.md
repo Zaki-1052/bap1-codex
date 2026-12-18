@@ -73,3 +73,5 @@ The two training directions share the mutant data and have overlapping windows. 
 * An appropriate conclusion is that previous observations have a spatial specificity a simple change among **the represented mature populations** cannot match. A direct composition measurement on the same nuclei, or class-resolved 5mCG and 5hmCG in mutants and controls from the relevant maturation stages, would distinguish a change of cell state from a change of representation. The existing chemistry and sample overlap do not settle those possibilities.
 
 [Scientific critique](../../reviews/alternatives/response.md) · [Investigator assessment](../../reviews/alternatives/assessment.md) · [Methods](methods.md) · [Primary references and applicability](../../literature/README.md)
+
+The [analysis with full modified counts](exact.md) repeats the test with the adult integer export. The genotype effects and rejection of the simple mature-class model are similar. Baseline composition of the DNA in a window and the proportion of different nuclei in a sample are separate questions. See also the [matched same-site analysis](../dyads/README.md).

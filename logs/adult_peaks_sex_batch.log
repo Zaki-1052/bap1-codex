@@ -1,0 +1,74 @@
+2026-12-18T19:40:17Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/counts/inference.R peaks sex_batch 
+67c81a4da00c332b3808baba9dd021871331f979432e32d85884abf62f546a1b  research/investigations/counts/inference.R
+            sample_id    sex stage condition batch gt male
+1    evoC-Bap1-ctrl-F female adult   control     1  0    0
+2 evoC-Bap1-ctrl-F-B2 female adult   control     2  0    0
+3    evoC-Bap1-ctrl-M   male adult   control     1  0    1
+4 evoC-Bap1-ctrl-M-B2   male adult   control     2  0    1
+5     evoC-Bap1-mut-F female adult    mutant     1  1    0
+6  evoC-Bap1-mut-F-B2 female adult    mutant     2  1    0
+7     evoC-Bap1-mut-M   male adult    mutant     1  1    1
+8  evoC-Bap1-mut-M-B2   male adult    mutant     2  1    1
+  (Intercept) male factor(batch)2 gt
+1           1    0              0  0
+2           1    0              1  0
+3           1    1              0  0
+4           1    1              1  0
+5           1    0              0  1
+6           1    0              1  1
+7           1    1              0  1
+8           1    1              1  1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$`factor(batch)`
+[1] "contr.treatment"
+
+peaks sex_batch mc percent eligible 40497 estimable 40437 up 6685 down 3954 
+peaks sex_batch mc asin eligible 40497 estimable 40437 up 7181 down 4282 
+edgeR common dispersion 0.00131557 sites with counts 40437 
+peaks sex_batch mc edgeR eligible 40497 estimable 40437 up 7486 down 4495 
+peaks sex_batch hmc percent eligible 40497 estimable 40455 up 2815 down 2322 
+peaks sex_batch hmc asin eligible 40497 estimable 40455 up 3741 down 2796 
+edgeR common dispersion 0.0007146108 sites with counts 40455 
+peaks sex_batch hmc edgeR eligible 40497 estimable 40455 up 4394 down 3149 
+peaks sex_batch modc percent eligible 40497 estimable 40468 up 6093 down 3265 
+peaks sex_batch modc asin eligible 40497 estimable 40468 up 7280 down 3924 
+edgeR common dispersion 0.002185287 sites with counts 40468 
+peaks sex_batch modc edgeR eligible 40497 estimable 40468 up 7896 down 3995 
+peaks sex_batch typed percent eligible 40497 estimable 40468 up 6101 down 3281 
+peaks sex_batch typed asin eligible 40497 estimable 40468 up 7219 down 3924 
+peaks sex_batch share percent eligible 37165 estimable 37165 up 2070 down 3688 
+peaks sex_batch share asin eligible 37165 estimable 37165 up 2678 down 3882 
+edgeR common dispersion 0.0007282665 sites with counts 37165 
+peaks sex_batch share edgeR eligible 37165 estimable 37165 up 3689 down 4600 
+peaks sex_batch untyped percent eligible 40497 estimable 35718 up 0 down 0 
+peaks sex_batch untyped asin eligible 40497 estimable 35718 up 3 down 0 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  splines_4.4.2   grid_4.4.2      locfit_1.5-9.12
+[5] lattice_0.22-7  statmod_1.5.0  
+exit 0 at 2026-12-18T19:42:15Z

@@ -1,0 +1,55 @@
+2026-12-18T19:38:41Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/counts/regional_check.py 
+5d783598d986a19e78604e10059f0d304a221b46eda1cf4c6000ba22ab148876  research/investigations/counts/regional_check.py
+genes adult /data2/codex/research/investigations/spatial/legacy/adult_genes.tsv.gz bc086fb46da0b0c7ff0c3248f30459ae2e00dca4f80ee4b0bd61a418527805b3 /home/zalibhai/miniforge3/envs/modality/bin/modality -v dmr call --zarr-path /expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/duet-1.5.0_evoC_Bap1_run_6bp/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz --sample-sheet /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/metadata.tsv --condition-array-name condition --methylation-contexts num_mc num_hmc --bedfile /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/mm10/gencode.vM25.mouse.genes.annotation.bed.gz --covariates sex batch --filter-context-depth 10 --condition-order control mutant --output-dir /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/outputs_CG/Results/gencode.vM25.mouse.genes.annotation
+peaks adult /data2/codex/research/investigations/spatial/legacy/adult_peaks.tsv.gz ee73b940fe5f4e35f1d5ccb622f4f601856b6da28d4a6e0fb43e2f99c0ced1b1 /home/zalibhai/miniforge3/envs/modality/bin/modality dmr call --zarr-path /expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/late-output/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz --sample-sheet /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/metadata1.tsv --bedfile /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/k119ub_adult_peaks.annotation.bed --condition-array-name condition --condition-order control mutant --covariates sex --methylation-contexts num_mc num_hmc --min-coverage 10 --output-dir /expanse/lustre/projects/csd940/zalibhai/biomodal/modality/outputs_CG_k119ub_adult/Results/k119ub_adult_peaks.annotation
+chr1 genes 1194 6 388 580 563 0.1313014903115202 0.16285913246579486
+chr1 peaks 3393 0 0 0 0 4.970746037002982e-11 4.992534163861251e-11
+chr2 genes 1780 2 426 637 615 0.11056060517959203 0.0920810313083392
+chr2 peaks 3577 0 0 0 0 4.994893387788579e-11 4.9442394622900565e-11
+chr3 genes 981 2 290 460 417 0.14285714285727102 0.0409836065601207
+chr3 peaks 2299 0 0 0 0 4.995726055057048e-11 4.96117036341559e-11
+chr4 genes 1244 5 349 522 504 0.8986928104623975 0.062034739453687045
+chr4 peaks 2967 0 0 0 0 4.990591273568157e-11 4.773959005888173e-11
+chr5 genes 1232 7 389 583 549 0.4598508543461721 0.06586512836674095
+chr5 peaks 2263 0 0 0 0 4.998501612618611e-11 4.9518722455843545e-11
+chr6 genes 1098 5 301 459 407 0.41666666666820007 0.11312217194599533
+chr6 peaks 2674 0 0 0 0 4.994754609910501e-11 4.7963022442587544e-11
+chr7 genes 1938 3 360 590 524 1.2499999999761506 0.07836990595621404
+chr7 peaks 1573 0 0 0 0 4.98212582300539e-11 4.636707684468888e-11
+chr8 genes 1010 1 263 382 364 0.10204081632316925 0.05630630630629849
+chr8 peaks 2379 0 0 0 0 4.9797665990780615e-11 4.483080573436382e-11
+chr9 genes 1185 4 288 471 447 0.12499999999956288 0.10822510822196002
+chr9 peaks 1644 0 0 0 0 4.9690807024660444e-11 4.786587792793284e-11
+chr10 genes 959 1 275 408 386 0.06631299734777439 0.059665871121702095
+chr10 peaks 2177 0 0 0 0 4.94770890924201e-11 4.861389069077404e-11
+chr11 genes 1594 10 327 511 490 0.18844221105296483 0.14189499059236668
+chr11 peaks 1813 0 0 0 0 4.9239778920906474e-11 4.8154535914335383e-11
+chr12 genes 626 1 193 297 289 0.3484320557522638 0.07716049383012444
+chr12 peaks 2123 0 0 0 0 4.962974475830606e-11 4.838074385560276e-11
+chr13 genes 819 1 219 328 313 0.05591681077983099 0.028935185183570633
+chr13 peaks 2016 0 0 0 0 4.98809327176275e-11 4.997252611715908e-11
+chr14 genes 851 3 241 347 334 0.396845738777004 0.303863165744683
+chr14 peaks 1945 0 0 0 0 4.980182932712296e-11 4.322514568499969e-11
+chr15 genes 759 2 209 309 307 0.4132231404924691 0.41322314049897435
+chr15 peaks 2190 0 0 0 0 4.938827125045009e-11 4.9191206663579123e-11
+chr16 genes 644 2 196 290 272 0.10416666666688434 0.10416666666691128
+chr16 peaks 1587 0 0 0 0 4.995726055057048e-11 4.959782584634809e-11
+chr17 genes 1021 3 231 355 326 0.18115942029018633 0.07637099741923253
+chr17 peaks 1370 0 0 0 0 4.9374393462642274e-11 4.853339952148872e-11
+chr18 genes 501 1 204 285 276 0.06775067750272659 0.034415260111927276
+chr18 peaks 1748 0 0 0 0 4.9815707114930774e-11 4.603123437973977e-11
+chr19 genes 673 1 156 239 223 0.29767027260494094 0.07510876336502931
+chr19 peaks 759 0 0 0 0 4.990730051446235e-11 4.979489043321905e-11
+genes 20109 disagreement n 60
+mc quantiles in pp [3.74977827e-12 6.15066697e-03 3.93676007e-02 1.32169979e-01
+ 1.25000000e+00] more than .1 pp 46
+hmc quantiles in pp [2.96013214e-12 3.67236255e-03 1.85817939e-02 6.83771701e-02
+ 4.13223140e-01] more than .1 pp 8
+peaks 40497 disagreement n 0
+mc quantiles in pp [1.99146255e-12 4.71497841e-12 4.23078794e-11 4.94202013e-11
+ 4.99850161e-11] more than .1 pp 0
+hmc quantiles in pp [1.28300148e-12 4.31599201e-12 9.96924765e-12 4.59931093e-11
+ 4.99725261e-11] more than .1 pp 0
+exit 0 at 2026-12-18T19:39:58Z

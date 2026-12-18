@@ -1,0 +1,26 @@
+2026-12-18T19:45:46Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/dyads/within.py 
+915b941a13d3161f89e5f0c2c3006b72f03f1752e35b274b8af4b672b9296370  research/investigations/dyads/within.py
+atac_loss 1296
+atac_gain 2592
+ub_gain 3888
+ring_gain 5184
+ac_loss 6480
+frank_Late 7776
+frank_Early 9072
+metric                                               train_S  train_H  ctrl_S  ctrl_H      M      H      S      MH  log_SU
+panel     test             rule         n_min n_max                                                                       
+atac_gain high_share_core  bin5_delta20 1766  1862     0.028   10.720   0.271   1.797  0.263 -0.760 -0.497   2.919  -0.046
+          high_share_flank bin5_delta20 5845  5917    -0.052   22.327  -1.608  12.276  0.187 -0.412 -0.225   0.348  -0.016
+          spatial          MH5          3998  4080    -0.427   -0.186  -2.788  -0.204 -1.462 -0.580 -2.042  -1.025  -0.448
+                           S5           5341  5387    -0.245    3.806  -3.930   2.428 -2.311 -1.070 -3.380   1.652  -0.498
+atac_loss high_share_core  bin5_delta20 738   772      0.041    9.065   0.648   1.112 -0.057  1.112  1.055  13.215   0.057
+          high_share_flank bin5_delta20 2571  2651    -0.035   24.557  -1.377  13.691  2.768  0.329  3.097  -7.180   0.303
+          spatial          MH5          1476  1495    -0.429   -0.240  -2.837  -0.914 -1.169 -0.800 -1.969 -33.743   0.018
+                           S5           2050  2089    -0.202    3.502  -4.226   1.751  0.560 -0.109  0.451 -19.637   0.212
+ub_gain   high_share_core  bin5_delta20 1700  1820     0.045   12.226   0.489   3.916  0.553  0.194  0.747   9.983   0.065
+          high_share_flank bin5_delta20 9358  9466    -0.055   22.871  -1.474  13.973  1.182  0.202  1.384   4.594   0.114
+          spatial          MH5          8497  8539    -0.144   -0.048  -0.791   0.452 -0.558 -0.316 -0.873  -7.413  -0.171
+                           S5           12057 12130   -0.096    4.092  -1.332   3.618 -0.367 -0.457 -0.824  -8.660  -0.150
+exit 0 at 2026-12-18T19:46:47Z

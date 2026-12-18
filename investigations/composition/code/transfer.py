@@ -91,8 +91,11 @@ def tilemeans(data,tiles):
 def lab_values(mode,tiles):
     # Store 5mCG and 5hmCG separately as well for comparison. Source alignment is identical to panel.py.
     y=lab(mode)
+    if mode=="mod":
+        # The 27 newly missing positions have been excluded with their whole
+        # tiles below. Remove NaN contributions to the genome prefix only.
+        return {mode:tilemeans(np.nan_to_num(y,nan=0.),tiles)}
     sums=tilemeans(y,tiles)
-    if mode=="mod":return {mode:sums}
     h=np.empty_like(y)
     ref=get_grid()
     for j,c in enumerate(AUTO):
@@ -112,6 +115,15 @@ def chrom_bootstrap(df,w,y):
 
 def project(mode):
     df=pd.read_parquet(D)
+    if mode=="mod":
+        available=np.load(DEST/'late_export_available.npy')
+        assert np.array_equal(available,np.isfinite(lab(mode)).all(axis=1))
+        first=df['first'].to_numpy()
+        end=first+df.n.to_numpy()
+        bad=np.cumsum(np.r_[0,~available])
+        keep=bad[end]==bad[first]
+        print("tiles excluded because a lab CG is absent in the new export",sum(~keep),flush=True)
+        df=df.loc[keep].copy().reset_index(drop=True)
     data=lab_values(mode,df)
     refs=reference_bin_estimates(df,NAMES)
     specs=[];support=[];est=[];rows=[];library=[]

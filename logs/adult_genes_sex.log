@@ -1,0 +1,70 @@
+2026-12-18T19:40:18Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/counts/inference.R genes sex 
+67c81a4da00c332b3808baba9dd021871331f979432e32d85884abf62f546a1b  research/investigations/counts/inference.R
+            sample_id    sex stage condition batch gt male
+1    evoC-Bap1-ctrl-F female adult   control     1  0    0
+2 evoC-Bap1-ctrl-F-B2 female adult   control     2  0    0
+3    evoC-Bap1-ctrl-M   male adult   control     1  0    1
+4 evoC-Bap1-ctrl-M-B2   male adult   control     2  0    1
+5     evoC-Bap1-mut-F female adult    mutant     1  1    0
+6  evoC-Bap1-mut-F-B2 female adult    mutant     2  1    0
+7     evoC-Bap1-mut-M   male adult    mutant     1  1    1
+8  evoC-Bap1-mut-M-B2   male adult    mutant     2  1    1
+  (Intercept) male gt
+1           1    0  0
+2           1    0  0
+3           1    1  0
+4           1    1  0
+5           1    0  1
+6           1    0  1
+7           1    1  1
+8           1    1  1
+attr(,"assign")
+[1] 0 1 2
+genes sex mc percent eligible 20109 estimable 20087 up 6032 down 1893 
+genes sex mc asin eligible 20109 estimable 20087 up 6149 down 2028 
+edgeR common dispersion 0.0001433473 sites with counts 20087 
+genes sex mc edgeR eligible 20109 estimable 20087 up 6237 down 2032 
+genes sex hmc percent eligible 20109 estimable 20068 up 1482 down 8114 
+genes sex hmc asin eligible 20109 estimable 20068 up 1636 down 8676 
+edgeR common dispersion 0.0001483257 sites with counts 20068 
+genes sex hmc edgeR eligible 20109 estimable 20068 up 1701 down 8725 
+genes sex modc percent eligible 20109 estimable 20095 up 1804 down 2011 
+genes sex modc asin eligible 20109 estimable 20095 up 1901 down 2253 
+edgeR common dispersion 0.0002356774 sites with counts 20095 
+genes sex modc edgeR eligible 20109 estimable 20095 up 1963 down 2231 
+genes sex typed percent eligible 20109 estimable 20095 up 1794 down 2001 
+genes sex typed asin eligible 20109 estimable 20095 up 1882 down 2243 
+genes sex share percent eligible 19580 estimable 19576 up 1567 down 8237 
+genes sex share asin eligible 19580 estimable 19576 up 1717 down 8682 
+edgeR common dispersion 0.0001669703 sites with counts 19576 
+genes sex share edgeR eligible 19580 estimable 19576 up 1790 down 8805 
+genes sex untyped percent eligible 20109 estimable 19387 up 1 down 0 
+genes sex untyped asin eligible 20109 estimable 19387 up 0 down 0 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  splines_4.4.2   grid_4.4.2      locfit_1.5-9.12
+[5] lattice_0.22-7  statmod_1.5.0  
+exit 0 at 2026-12-18T19:41:21Z

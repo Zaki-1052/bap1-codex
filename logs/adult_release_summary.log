@@ -1,0 +1,49 @@
+2026-12-18T19:38:16Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/counts/audit.py 
+c0749692079df6eded07d3c11032da254fd3b80d50a84a4cb196c4a5266cf320  research/investigations/counts/audit.py
+verified committed block chr1
+verified committed block chr2
+verified committed block chr3
+verified committed block chr4
+verified committed block chr5
+verified committed block chr6
+verified committed block chr7
+verified committed block chr8
+verified committed block chr9
+verified committed block chr10
+verified committed block chr11
+verified committed block chr12
+verified committed block chr13
+verified committed block chr14
+verified committed block chr15
+verified committed block chr16
+verified committed block chr17
+verified committed block chr18
+verified committed block chr19
+                        n_old     n_new  old_only  new_only  either_fraction     mc_pct   mc_diff    hmc_pct  hmc_diff      mod_diff  unknown_pct
+sample_id                                                                                                                                        
+evoC-Bap1-ctrl-F     19256878  19256880       147       149            22683  72.093906  0.000003  10.251551 -0.000019 -1.494203e-05     0.167825
+evoC-Bap1-ctrl-F-B2  19265882  19265882         0         0                0  72.209564  0.000000  10.243043  0.000000 -4.148565e-07     0.149040
+evoC-Bap1-ctrl-M     19227021  19226983       135        97            17820  72.427852  0.000004  10.188833  0.000030  3.275223e-05     0.161439
+evoC-Bap1-ctrl-M-B2  19285037  19285037         0         0                0  72.133831  0.000000  10.082797  0.000000  1.133626e-07     0.150528
+evoC-Bap1-mut-F      19286925  19286918       197       190            34534  72.622863  0.000059   9.679485 -0.000031  3.326178e-05     0.165029
+evoC-Bap1-mut-F-B2   19262332  19262332         0         0                0  72.486808  0.000000   9.771170  0.000000 -3.698211e-07     0.144123
+evoC-Bap1-mut-M      19273921  19273920       144       143            25193  72.516173 -0.000042   9.834238  0.000017 -2.578694e-05     0.167940
+evoC-Bap1-mut-M-B2   19292655  19292655         0         0                0  72.508324  0.000000   9.903161  0.000000  1.358802e-07     0.146786
+grid                2.038362e+07
+old_all             1.869876e+07
+adult_new           1.898245e+07
+both                1.869873e+07
+absent_adult_new    2.700000e+01
+mc_shift_sum       -6.072762e+03
+hmc_shift_sum       8.998141e+03
+mc_abs_sum          3.179821e+05
+hmc_abs_sum         2.559358e+05
+mc_shift_gt_1       2.409000e+04
+hmc_shift_gt_1      1.435400e+04
+dtype: float64
+         r_mc     r_hmc    mc_mad   hmc_mad
+min  0.999969  0.999863  0.000170  0.000123
+max  1.000000  0.999999  0.000233  0.000176
+exit 0 at 2026-12-18T19:38:26Z
