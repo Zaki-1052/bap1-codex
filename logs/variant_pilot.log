@@ -1,0 +1,11 @@
+2026-12-18T15:59:25Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/variant/original.py --marks z --single variant_z_ctrl_1 
+de7674edc3a990a2eaa681ae11162409e1ab727797a795880ce2dc8bade4cef6  research/investigations/variant/original.py
+2026-12-18T15:59:26.595716+00:00 local variant_z_ctrl_1 /data/rs_256/workdir/aligned.aug10/H2AZ_ctrl_late_sorted_2/sorted/sorted_H2AZ_ctrl_1_late_aligned_reads.bam
+2026-12-18T15:59:26.596140+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/variant_z_ctrl_1/collating /data/rs_256/workdir/aligned.aug10/H2AZ_ctrl_late_sorted_2/sorted/sorted_H2AZ_ctrl_1_late_aligned_reads.bam
+2026-12-18T15:59:26.624179+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/variant_z_ctrl_1/pairs.bin
+2026-12-18T15:59:56.021988+00:00 /data2/codex/work/environments/mariner_env/bin/samtools view -c -f 67 -F 2316 /data/rs_256/workdir/aligned.aug10/H2AZ_ctrl_late_sorted_2/sorted/sorted_H2AZ_ctrl_1_late_aligned_reads.bam
+2026-12-18T16:00:08.065313+00:00 independent samtools count variant_z_ctrl_1 11451694
+2026-12-18T16:00:15.352457+00:00 completed variant_z_ctrl_1 {'all_pairs': 11451694, 'proper': 11451694, 'autosomes': 11037094, 'mapq30': 10498717, 'sex_x': 327572, 'sex_y': 60082, 'disagree_tlen': 0}
+exit 0 at 2026-12-18T16:00:15Z

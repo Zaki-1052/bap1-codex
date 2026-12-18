@@ -70,7 +70,12 @@ def one_library(r):
         if status or ret.returncode:raise RuntimeError(("read pairs",status,ret.returncode))
     counts=dict(zip(METRICS,map(int,ret.stdout.split()),strict=True))
     frag=np.fromfile(output,FRAG)
-    assert counts['all_pairs']<=r.public_pairs and counts['all_pairs']>=.4*r.public_pairs,(r,counts)
+    if hasattr(r,'aligned_records'):
+        # The H2A.Z family is represented by lab BAMs with no associated SRA run in this release.
+        # Require every indexed BAM record to contribute to one pair before filtering.
+        assert 2*counts['all_pairs']==r.aligned_records, (r,counts)
+    else:
+        assert counts['all_pairs']<=r.public_pairs and counts['all_pairs']>=.4*r.public_pairs,(r,counts)
     assert 0<counts["mapq30"]<=len(frag)==counts["autosomes"]<=counts["proper"]<=counts["all_pairs"]
     assert counts["mapq30"]==np.sum(frag["mapq"]>=30)
     assert np.all((frag['ch']>=1)&(frag['ch']<=19))
