@@ -1,0 +1,68 @@
+2026-12-18T16:19:01Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/network.py lab100 
+5b8d65a8d80655c0cbf0632112c3578e441076029d0a4f7c4cc93b0a78cad030  research/investigations/nuclear/network.py
+       sample     total  divisive  autosomal_valid  within_scale  common
+  P13_ctrl_M1 580485689     False            23300         23299   19606
+  P13_ctrl_M2 554939573     False            23579         23578   19606
+  P13_ctrl_M3 595787200     False            23608         23607   19606
+   P13_mut_M1 601029558     False            23551         23550   19606
+   P13_mut_M2 602054134     False            23442         23441   19606
+   P13_mut_M3 611121345     False            23540         23539   19606
+adult_ctrl_M1 385458608     False            23490         23489   19606
+adult_ctrl_M2 551539568     False            23525         23524   19606
+adult_ctrl_M3 527385372     False            23512         23511   19606
+ adult_mut_M1 467747187     False            23359         23358   19606
+ adult_mut_M2 474490023     False            23504         23503   19606
+ adult_mut_M3 417513506     False            23497         23496   19606
+ study        panel         bp   valid_bp  occupied  usable
+lab100          enh 20475000.0 18355000.0       388     350
+lab100         gene 26100000.0 23800000.0       261     238
+lab100           ac 16323954.0 14583859.0       351     317
+lab100          lab 24288407.0 22624425.0       413     384
+lab100          hgd 39995000.0 33900000.0       671     547
+lab100       strong  4305000.0  3585000.0        82      68
+lab100         weak 10920000.0 10245000.0       206     193
+lab100           NC  5250000.0  4525000.0       100      89
+lab100     etv_loss  2871648.0  2496081.0       484     431
+lab100     etv_gain  1867403.0  1701095.0       441     390
+lab100 etv1_tx_loss 13668474.0 12470878.0       186     170
+lab100 etv1_tx_gain 44605898.0 39087090.0       590     517
+lab100 brd4_tx_loss 31637635.0 27218429.0       413     357
+measure lab100 P13_ctrl_M1 19606
+done lab100 {'sample': 'P13_ctrl_M1', 'n': 19606, 'bin_size': 100000, 'pixels': 108790739, 'total': 580485689, 'cis': 448905476, 'trans': 131580213, 'valid_trans_raw': np.float64(87971391.0), 'valid_trans_balanced': np.float64(86949360.24240837)}
+measure lab100 P13_ctrl_M2 19606
+done lab100 {'sample': 'P13_ctrl_M2', 'n': 19606, 'bin_size': 100000, 'pixels': 110102905, 'total': 554939573, 'cis': 417861146, 'trans': 137078427, 'valid_trans_raw': np.float64(93457894.0), 'valid_trans_balanced': np.float64(89531856.31985576)}
+measure lab100 P13_ctrl_M3 19606
+done lab100 {'sample': 'P13_ctrl_M3', 'n': 19606, 'bin_size': 100000, 'pixels': 119818150, 'total': 595787200, 'cis': 438458414, 'trans': 157328786, 'valid_trans_raw': np.float64(107698535.0), 'valid_trans_balanced': np.float64(102297903.0134775)}
+measure lab100 P13_mut_M1 19606
+done lab100 {'sample': 'P13_mut_M1', 'n': 19606, 'bin_size': 100000, 'pixels': 118219109, 'total': 601029558, 'cis': 449043006, 'trans': 151986552, 'valid_trans_raw': np.float64(103905461.0), 'valid_trans_balanced': np.float64(99899765.92477189)}
+measure lab100 P13_mut_M2 19606
+done lab100 {'sample': 'P13_mut_M2', 'n': 19606, 'bin_size': 100000, 'pixels': 104008455, 'total': 602054134, 'cis': 474753227, 'trans': 127300907, 'valid_trans_raw': np.float64(87141235.0), 'valid_trans_balanced': np.float64(84573760.87181209)}
+measure lab100 P13_mut_M3 19606
+done lab100 {'sample': 'P13_mut_M3', 'n': 19606, 'bin_size': 100000, 'pixels': 114291373, 'total': 611121345, 'cis': 463787761, 'trans': 147333584, 'valid_trans_raw': np.float64(102811680.0), 'valid_trans_balanced': np.float64(99411566.02417225)}
+verified existing output lab100 adult_ctrl_M1
+measure lab100 adult_ctrl_M2 19606
+done lab100 {'sample': 'adult_ctrl_M2', 'n': 19606, 'bin_size': 100000, 'pixels': 86458288, 'total': 551539568, 'cis': 455810567, 'trans': 95729001, 'valid_trans_raw': np.float64(65918850.0), 'valid_trans_balanced': np.float64(62605062.26653199)}
+measure lab100 adult_ctrl_M3 19606
+done lab100 {'sample': 'adult_ctrl_M3', 'n': 19606, 'bin_size': 100000, 'pixels': 80587997, 'total': 527385372, 'cis': 441453416, 'trans': 85931956, 'valid_trans_raw': np.float64(58957720.0), 'valid_trans_balanced': np.float64(56243044.31927402)}
+measure lab100 adult_mut_M1 19606
+done lab100 {'sample': 'adult_mut_M1', 'n': 19606, 'bin_size': 100000, 'pixels': 73556599, 'total': 467747187, 'cis': 392834866, 'trans': 74912321, 'valid_trans_raw': np.float64(51361207.0), 'valid_trans_balanced': np.float64(49810322.654423736)}
+measure lab100 adult_mut_M2 19606
+done lab100 {'sample': 'adult_mut_M2', 'n': 19606, 'bin_size': 100000, 'pixels': 75243041, 'total': 474490023, 'cis': 396594047, 'trans': 77895976, 'valid_trans_raw': np.float64(53701116.0), 'valid_trans_balanced': np.float64(51055335.885628745)}
+measure lab100 adult_mut_M3 19606
+done lab100 {'sample': 'adult_mut_M3', 'n': 19606, 'bin_size': 100000, 'pixels': 68496419, 'total': 417513506, 'cis': 349609625, 'trans': 67903881, 'valid_trans_raw': np.float64(46975820.0), 'valid_trans_balanced': np.float64(44508424.558313094)}
+       sample     n  bin_size    pixels     total       cis     trans  valid_trans_raw  valid_trans_balanced
+  P13_ctrl_M1 19606    100000 108790739 580485689 448905476 131580213       87971391.0          8.694936e+07
+  P13_ctrl_M2 19606    100000 110102905 554939573 417861146 137078427       93457894.0          8.953186e+07
+  P13_ctrl_M3 19606    100000 119818150 595787200 438458414 157328786      107698535.0          1.022979e+08
+   P13_mut_M1 19606    100000 118219109 601029558 449043006 151986552      103905461.0          9.989977e+07
+   P13_mut_M2 19606    100000 104008455 602054134 474753227 127300907       87141235.0          8.457376e+07
+   P13_mut_M3 19606    100000 114291373 611121345 463787761 147333584      102811680.0          9.941157e+07
+adult_ctrl_M1 19606    100000  62068786 385458608 327247507  58211101       39724601.0          3.814493e+07
+adult_ctrl_M2 19606    100000  86458288 551539568 455810567  95729001       65918850.0          6.260506e+07
+adult_ctrl_M3 19606    100000  80587997 527385372 441453416  85931956       58957720.0          5.624304e+07
+ adult_mut_M1 19606    100000  73556599 467747187 392834866  74912321       51361207.0          4.981032e+07
+ adult_mut_M2 19606    100000  75243041 474490023 396594047  77895976       53701116.0          5.105534e+07
+ adult_mut_M3 19606    100000  68496419 417513506 349609625  67903881       46975820.0          4.450842e+07
+exit 0 at 2026-12-18T16:24:12Z
