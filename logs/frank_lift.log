@@ -1,0 +1,11 @@
+2026-12-18T13:44:17Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/development/code/lift_frank.R 
+1157b037bb9da836f74a94dc4878ed4db55c4ab96c1b785a4dc751b0dcccfb8f  research/investigations/development/code/lift_frank.R
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+Error in h(simpleError(msg, call)) : 
+  error in evaluating the argument 'x' in selecting a method for function 'which': the 2 objects to compare have seqlevels in incompatible orders
+Calls: which ... OP2_Vector_method -> pcompare -> pcompare -> .pcompare_GenomicRanges
+Execution halted
+exit 1 at 2026-12-18T13:44:33Z

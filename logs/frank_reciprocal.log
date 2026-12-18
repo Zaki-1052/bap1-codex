@@ -1,0 +1,11 @@
+2026-12-18T13:45:14Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/development/code/lift_frank.R 
+db8fadad356f8fa82e012e71dff7d7e99254e9e389168dcb3f290b0a342172c0  research/investigations/development/code/lift_frank.R
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+Error in h(simpleError(msg, call)) : 
+  error in evaluating the argument 'x' in selecting a method for function 'liftOver': type 'S4' passed to shift(). Must be a vector, list, data.frame or data.table
+Calls: lapply ... one -> liftOver -> shift -> .handleSimpleError -> h
+Execution halted
+exit 1 at 2026-12-18T13:45:29Z
