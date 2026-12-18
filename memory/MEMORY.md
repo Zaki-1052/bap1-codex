@@ -29,3 +29,6 @@ The [cohort map](../investigations/cohorts/README.md) supersedes earlier uncerta
 **Latest**. [Status and access issue](../STATUS.md), [new DNA result](../investigations/progression/README.md), [direct stage verification](../reviews/stage/README.md), [statistical reassessment](../investigations/assay_model/README.md), [independent critique](../reviews/long_genes/assessment.md). Read [the operational notice](communications.md) before attempting Slack.
 
 18:51 UTC. Authentication refresh and one retry each still returned `token_revoked` for Slack and web. See [latest continuation](../CONTINUATION.md) and [messages](communications.md). Keep same active research goal after recovery.
+Latest at 18:52 UTC. Both integrations restored on resume. See end of CONTINUATION.md before resuming jobs.
+
+18:55 UTC. Access restored and active jobs checked. [Current status](../STATUS.md) supersedes every prior job list. [Age projections](../investigations/progression/age.md), [second chromatin study](../investigations/progression/README.md), [assay uncertainty](../investigations/assay_model/README.md), [verified recovery](communications.md).

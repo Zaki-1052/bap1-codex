@@ -1,0 +1,36 @@
+2026-12-18T18:08:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/single.py --threads 3 
+a5362c94ba2e96930e96eaaeb991f0d19ef0c359b18f2fb335084f458ec40527  research/investigations/nuclear/single.py
+2026-12-18T18:08:29.763399+00:00 parser sha256 6e76595db34f35b07bc4295e4440648024f641bb9125ff6bb43743f33afba71f
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+frank_runs.tsv 19916
+2026-12-18T18:08:29.997945+00:00 archive 35bc76790333a7733cce5ff62ade340efd19ad66a045d69568aec44ebd119ef9 samples 039ebc8b2e6a1ecb681d2a9c41768da6b49d3d0918954bfa2daecbdf16314eca https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA259371&result=read_run&format=tsv&fields=run_accession%2Csample_accession%2Cexperiment_accession%2Cexperiment_title%2Clibrary_layout%2Cfastq_ftp%2Cfastq_bytes%2Cfastq_md5%2Cread_count%2Cbase_count
+2026-12-18T18:08:30.239397+00:00 verified prior read file SRR3993163
+2026-12-18T18:08:30.394289+00:00 verified prior read file SRR3993161
+2026-12-18T18:08:30.394582+00:00 download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR399/004/SRR3993164/SRR3993164.fastq.gz
+2026-12-18T18:10:03.890529+00:00 complete interval SRR3993164 81788928 148897791 1345624742
+2026-12-18T18:11:16.547873+00:00 complete interval SRR3993164 148897792 216006655 1345624742
+2026-12-18T18:11:16.693308+00:00 transfer interrupted SRR3993164 1 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-18T18:12:46.041778+00:00 complete interval SRR3993164 216006656 283115519 1345624742
+2026-12-18T18:13:48.066339+00:00 complete interval SRR3993164 283115520 350224383 1345624742
+2026-12-18T18:15:03.238836+00:00 complete interval SRR3993164 350224384 417333247 1345624742
+2026-12-18T18:16:15.079622+00:00 complete interval SRR3993164 417333248 484442111 1345624742
+2026-12-18T18:17:35.553017+00:00 complete interval SRR3993164 484442112 551550975 1345624742
+2026-12-18T18:19:50.596961+00:00 complete interval SRR3993164 551550976 618659839 1345624742
+2026-12-18T18:20:57.931285+00:00 complete interval SRR3993164 618659840 685768703 1345624742
+2026-12-18T18:22:51.568013+00:00 complete interval SRR3993164 685768704 752877567 1345624742
+2026-12-18T18:24:01.450170+00:00 complete interval SRR3993164 752877568 819986431 1345624742
+2026-12-18T18:26:02.213850+00:00 complete interval SRR3993164 819986432 887095295 1345624742
+2026-12-18T18:27:22.931449+00:00 complete interval SRR3993164 887095296 954204159 1345624742
+2026-12-18T18:29:29.205209+00:00 complete interval SRR3993164 954204160 1021313023 1345624742
+2026-12-18T18:29:29.358643+00:00 transfer interrupted SRR3993164 1 HTTPSConnectionPool(host='ftp.sra.ebi.ac.uk', port=443): Max retries exceeded with url: /vol1/fastq/SRR399/004/SRR3993164/SRR3993164.fastq.gz (Caused by NewConnectionError("HTTPSConnection(host='ftp.sra.ebi.ac.uk', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-12-18T18:29:31.505807+00:00 transfer interrupted SRR3993164 2 HTTPSConnectionPool(host='ftp.sra.ebi.ac.uk', port=443): Max retries exceeded with url: /vol1/fastq/SRR399/004/SRR3993164/SRR3993164.fastq.gz (Caused by NewConnectionError("HTTPSConnection(host='ftp.sra.ebi.ac.uk', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-12-18T18:30:06.198914+00:00 transfer interrupted SRR3993164 3 ('Connection broken: IncompleteRead(12407622 bytes read, 54701242 more expected)', IncompleteRead(12407622 bytes read, 54701242 more expected))
+2026-12-18T18:32:25.714388+00:00 complete interval SRR3993164 1033633792 1100742655 1345624742
