@@ -1,0 +1,70 @@
+{
+  "run": "SRR37101529",
+  "route": "original",
+  "total_pairs": 12405460,
+  "filtered_pairs": 12145395,
+  "summary": {
+    "fastp_version": "1.0.1",
+    "sequencing": "paired end (101 cycles + 101 cycles)",
+    "before_filtering": {
+      "total_reads": 24810920,
+      "total_bases": 2505902920,
+      "q20_bases": 2462299976,
+      "q30_bases": 2382315083,
+      "q20_rate": 0.9826,
+      "q30_rate": 0.950681,
+      "read1_mean_length": 101,
+      "read2_mean_length": 101,
+      "gc_content": 0.536735
+    },
+    "after_filtering": {
+      "total_reads": 24290790,
+      "total_bases": 2441322904,
+      "q20_bases": 2410016810,
+      "q30_bases": 2342881317,
+      "q20_rate": 0.987177,
+      "q30_rate": 0.959677,
+      "read1_mean_length": 100,
+      "read2_mean_length": 100,
+      "gc_content": 0.53334
+    }
+  },
+  "filtering": {
+    "passed_filter_reads": 24290790,
+    "low_quality_reads": 326014,
+    "too_many_N_reads": 2312,
+    "too_short_reads": 191804,
+    "too_long_reads": 0
+  },
+  "duplication": {
+    "rate": 0.226414
+  },
+  "pairs": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006",
+    "0007",
+    "0008"
+  ],
+  "hashes": {
+    "0001.trim1.fq.gz": "35bf9ae9848c892570c508aa1b0f5fd726fc02e3dcd10448027d3d5498354888",
+    "0001.trim2.fq.gz": "abbe4252b3947f9883b1daede9727a366658ed2c10b5c7352c6583da02178d7a",
+    "0002.trim1.fq.gz": "17a8e799c57a127350533efec39746c1c045bbe853cef4fb289e8325e5297545",
+    "0002.trim2.fq.gz": "c664490e72e2b7ff69e1eeadf2709a8c38a98d99d1c7b9c38b9482ac961ca984",
+    "0003.trim1.fq.gz": "7d96eccda6f425be8c08548a603fdf5136d79d08fc0e21a49fc8effc55df3112",
+    "0003.trim2.fq.gz": "3b11bb7074419dd64c806829446be98e2ce2c2ac7eefb9802d0d70ebd46e582c",
+    "0004.trim1.fq.gz": "e2ac9057d53e0e3f0d52d8310cd069c35fedbe7d6d920278f0bdd8713622519f",
+    "0004.trim2.fq.gz": "e1c379e2e063f1fa3093191eb8c23887ab48c76366c0dfc96f4d1af537cb45be",
+    "0005.trim1.fq.gz": "9168a2fc4941e38b1d3236496024321da21ea5066eaed5f4ca0e9afd51ad0d78",
+    "0005.trim2.fq.gz": "9e1c627da6035bede967fd60d9d376215ad7e04803e9bb5ed2681a2c72db4155",
+    "0006.trim1.fq.gz": "3796d362cffb38ab26afeee68edc1fd8b162133bab845bc6f16ea2cf244c7daa",
+    "0006.trim2.fq.gz": "3788511318a8881ef4920c54e9e658264be297472caf931a9b356050bda1a61e",
+    "0007.trim1.fq.gz": "bd84bbf48626b50ee2d6c3bfacd515e3384db7e9b4aa06c144d4123c15f35de0",
+    "0007.trim2.fq.gz": "77c2b72e740de9579014e8c79d534b5bed2cb0bfed2259fb361290d90677fc8d",
+    "0008.trim1.fq.gz": "3659000616b3ffc07edf1ca5604469919444f9bcaa958f75faefaf674e2c040c",
+    "0008.trim2.fq.gz": "6a7bd592298a48297c56ae9e9557a8a96fdc73b3ceb3e4f4eac3af4410315f98"
+  }
+}

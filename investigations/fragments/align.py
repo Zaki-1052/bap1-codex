@@ -40,7 +40,8 @@ def free():
     return gb
 
 def fetch(dest,url,size,md5):
-    assert url.startswith(("https://sra-pub-src-1.s3.amazonaws.com/","https://sra-pub-run-odp.s3.amazonaws.com/"))
+    assert url.startswith(("https://sra-pub-src-1.s3.amazonaws.com/","https://sra-pub-src-2.s3.amazonaws.com/",
+                           "https://sra-pub-run-odp.s3.amazonaws.com/"))
     if not dest.exists() or dest.stat().st_size!=size:
         free()
         subprocess.run(command(["curl","--fail","--location","--silent","--show-error","--retry","5",
