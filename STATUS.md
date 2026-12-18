@@ -1,11 +1,13 @@
 <!-- research/STATUS.md -->
 # Investigation status
 
-Updated 2026-12-18 18:47 UTC. Active primary thread `01a2892e-247f-7590-a929-97837dfa3737`. Monday night Pacific is a review point.
+Updated 2026-12-18 18:51 UTC. Active primary thread `01a2892e-247f-7590-a929-97837dfa3737`. Monday night Pacific is a review point.
 
 [Findings](FINDINGS.md) · [Next questions](PLAN.md) · [Hypothesis and result history](memory/hypotheses.md) · [Current job table and detailed next steps](memory/handoffs/after_trajectory.md)
 
-**Slack and web search unavailable at 18:46 UTC.** The primary and delegated web searches and the Slack profile and DM reads returned HTTP 401, code `token_expired`, “Provided authentication token is expired.” No recovery time was given. I notified Zara in the primary conversation. Last successful DM and six thread reads were at 18:25. No pending message was sent after access failed. [Communication history](memory/communications.md). Recheck before any new message. Public archive access, the research files and jobs continue.
+**Slack and web search still unavailable after refresh at 18:50 UTC.** Zara refreshed Codex auth. As requested, I tried each once. Both returned HTTP 401 `token_revoked`, “Encountered invalidated oauth token for user, failing request”. I notified Zara in the primary conversation and recommended exiting/resuming. The workers have been asked to checkpoint. [Recovery immediately after restart](CONTINUATION.md). Continue the same goal. No credentials are needed.
+
+**Earlier incident at 18:46 UTC.** The primary and delegated web searches and the Slack profile and DM reads returned HTTP 401, code `token_expired`, “Provided authentication token is expired.” No recovery time was given. I notified Zara in the primary conversation. Last successful DM and six thread reads were at 18:25. No pending message was sent after access failed. [Communication history](memory/communications.md). Recheck before any new message. Public archive access, the research files and jobs continue.
 
 **New findings.** [Earlier and later DNA effects](investigations/progression/README.md) separate strongly by independent P20 acetylation. Among 1,221 selected early responders, 125/244 versus 0/245 reverse both calls in the top versus bottom fifth. A second normal reference and the unthresholded estimates give similar separation. Adult control DNA accounts for much of the 5hmCG prediction. [DMR calibration](investigations/assay_model/README.md) materially affects early gene counts. Adult enrichment is more robust. [TET correction](reviews/tet_legacy/README.md) and [RNA verification](reviews/rna/README.md). [Independent criticism](reviews/long_genes/assessment.md). No claim of molecular order.
 

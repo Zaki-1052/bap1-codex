@@ -27,3 +27,5 @@ The [cohort map](../investigations/cohorts/README.md) supersedes earlier uncerta
 [The new same-gene analysis](../investigations/long_genes/checkpoint.md) and [figures for Eomes](../investigations/cell_identity/README.md) are under review. [RNA verification](../reviews/rna/README.md) completed. The [TET correction](../reviews/tet_legacy/README.md) prompted a new private message. [Current jobs supersede earlier lists](../STATUS.md). Six Slack roots through 1797616270.295799.
 
 **Latest**. [Status and access issue](../STATUS.md), [new DNA result](../investigations/progression/README.md), [direct stage verification](../reviews/stage/README.md), [statistical reassessment](../investigations/assay_model/README.md), [independent critique](../reviews/long_genes/assessment.md). Read [the operational notice](communications.md) before attempting Slack.
+
+18:51 UTC. Authentication refresh and one retry each still returned `token_revoked` for Slack and web. See [latest continuation](../CONTINUATION.md) and [messages](communications.md). Keep same active research goal after recovery.
