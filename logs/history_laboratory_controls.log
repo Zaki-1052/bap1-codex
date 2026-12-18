@@ -1,0 +1,63 @@
+2026-12-18T20:18:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/temporal_split.py 
+e8da8cf672bc28f44b33f22bdfb6111e4ccc4b793eba668d9e65a560c8f73fc5  research/investigations/nuclear/temporal_split.py
+condition       ctrl  mut
+stage mark arm           
+P12   ac   0.0     2    2
+           1.0     2    2
+      me3  0.0     2    2
+           1.0     2    2
+      ub   0.0     2    2
+           1.0     2    2
+adult ac   0.0     3    3
+           1.0     2    2
+      atac 0.0     3    3
+           1.0     3    3
+      me3  0.0     2    2
+           1.0     2    2
+      ub   0.0     4    4
+           1.0     2    2
+Frank 0 0 external 3034 2888 9e-07
+Frank 0 0 study_chromatin 1591 1566 8e-07
+Frank 0 0 study_CG 2870 2749 4e-07
+Frank 0 0 study_both 1513 1480 4e-07
+Frank 0 1 external 3034 2888 9e-07
+Frank 0 1 study_chromatin 1591 1566 8e-07
+Frank 0 1 study_CG 2863 2744 1.5e-06
+Frank 0 1 study_both 1509 1474 6e-07
+Frank 1 0 external 3034 2888 9e-07
+Frank 1 0 study_chromatin 1821 1722 5e-07
+Frank 1 0 study_CG 2870 2749 4e-07
+Frank 1 0 study_both 1760 1653 6e-07
+Frank 1 1 external 3034 2888 9e-07
+Frank 1 1 study_chromatin 1821 1722 5e-07
+Frank 1 1 study_CG 2863 2744 1.5e-06
+Frank 1 1 study_both 1753 1651 6e-07
+Zhao 0 0 external 2715 2537 3e-07
+Zhao 0 0 study_chromatin 2230 2117 7e-07
+Zhao 0 0 study_CG 2495 2324 4e-07
+Zhao 0 0 study_both 2130 2025 4e-07
+Zhao 0 1 external 2715 2537 3e-07
+Zhao 0 1 study_chromatin 2230 2117 7e-07
+Zhao 0 1 study_CG 2493 2322 3e-07
+Zhao 0 1 study_both 2129 2021 3e-07
+Zhao 1 0 external 2715 2537 3e-07
+Zhao 1 0 study_chromatin 2300 2162 4e-07
+Zhao 1 0 study_CG 2495 2324 4e-07
+Zhao 1 0 study_both 2159 2021 2e-07
+Zhao 1 1 external 2715 2537 3e-07
+Zhao 1 1 study_chromatin 2300 2162 4e-07
+Zhao 1 1 study_CG 2493 2322 3e-07
+Zhao 1 1 study_both 2156 2021 1e-06
+mark                       ac   atac  core_sum  focal_hmc
+target model                                             
+Frank  external        -0.208 -0.119     2.265      0.655
+       study_CG        -0.179 -0.107     2.041      0.414
+       study_both      -0.066 -0.048     1.211      0.059
+       study_chromatin -0.095 -0.053     1.348      0.146
+Zhao   external         0.265  0.115    -0.939     -0.980
+       study_CG         0.111  0.088    -0.403     -0.417
+       study_both       0.187  0.118    -1.015     -0.605
+       study_chromatin  0.311  0.146    -1.582     -1.259
+exit 0 at 2026-12-18T20:19:01Z

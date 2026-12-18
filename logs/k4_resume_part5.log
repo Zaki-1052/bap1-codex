@@ -1,0 +1,100 @@
+2026-12-18T20:04:23Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/align.py --threads 4 --marks H3K4me3 
+97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b  research/investigations/fragments/align.py
+2026-12-18T20:04:24.016037+00:00 library 20.0.0 2.3.5 pairs 20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862 reference /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10
+2026-12-18T20:04:24.016162+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-18T20:04:24.065453+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-18T20:04:24.086885+00:00 processing SRR37101533 H3K4me3Ctrl1 pairs 5955840
+2026-12-18T20:04:24.150786+00:00 verified previous output SRR37101533
+2026-12-18T20:04:24.150913+00:00 processing SRR37101529 H3K4me3Mut1 pairs 12405460
+2026-12-18T20:04:24.242065+00:00 verified previous output SRR37101529
+2026-12-18T20:04:24.242213+00:00 processing SRR37101532 H3K4me3Ctrl2 pairs 12866068
+2026-12-18T20:04:24.323440+00:00 verified previous output SRR37101532
+2026-12-18T20:04:24.323564+00:00 processing SRR37101528 H3K4me3Mut2 pairs 27274781
+2026-12-18T20:04:24.544366+00:00 verified previous output SRR37101528
+2026-12-18T20:04:24.544489+00:00 processing SRR37101531 H3K4me3Ctrl3 pairs 24968381
+2026-12-18T20:04:24.739534+00:00 verified previous output SRR37101531
+2026-12-18T20:04:24.739661+00:00 processing SRR37101526 H3K4me3Mut3 pairs 35957536
+2026-12-18T20:04:25.210287+00:00 verified previous output SRR37101526
+2026-12-18T20:04:25.210427+00:00 processing SRR37101530 H3K4me3Ctrl4 pairs 27011057
+2026-12-18T20:04:25.210605+00:00 space 84.02044677734375
+2026-12-18T20:04:29.831472+00:00 SRR37101530.sra verified 2482372414 028ffd18b512e1de33046e44e39d3877
+2026-12-18T20:04:29.831555+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-validate /data2/codex/work/scratch/fragments/SRR37101530/SRR37101530.sra
+2026-12-18T20:04:33 vdb-validate.3.4.1 info: Database 'SRR37101530.sra' metadata: md5 ok
+2026-12-18T20:04:33 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-18T20:04:33 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-18T20:04:34 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-18T20:04:38 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-18T20:04:38 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-18T20:04:38 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-18T20:04:38 vdb-validate.3.4.1 info: Database 'SRR37101530.sra' is consistent
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis fastq-dump --split-spot --skip-technical --stdout --readids /data2/codex/work/scratch/fragments/SRR37101530/SRR37101530.sra
+Read 27011057 spots for /data2/codex/work/scratch/fragments/SRR37101530/SRR37101530.sra
+Written 27011057 spots for /data2/codex/work/scratch/fragments/SRR37101530/SRR37101530.sra
+Converted 27011057 validated complete pairs
+2026-12-18T20:15:25.122118+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/fragments/SRR37101530/in1.fq.gz -I /data2/codex/work/scratch/fragments/SRR37101530/in2.fq.gz -o /data2/codex/work/scratch/fragments/SRR37101530/trim1.fq.gz -O /data2/codex/work/scratch/fragments/SRR37101530/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/fragments/SRR37101530/fastp.json --html /data2/codex/work/scratch/fragments/SRR37101530/fastp.html
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 27011057
+total bases: 4078669607
+Q20 bases: 3940410042(96.6102%)
+Q30 bases: 3724148418(91.3079%)
+Q40 bases: 3724148418(91.3079%)
+
+Read2 before filtering:
+total reads: 27011057
+total bases: 4078669607
+Q20 bases: 3969862187(97.3323%)
+Q30 bases: 3743673853(91.7866%)
+Q40 bases: 3743673853(91.7866%)
+
+Read1 after filtering:
+total reads: 26760049
+total bases: 3386580785
+Q20 bases: 3360941661(99.2429%)
+Q30 bases: 3276455719(96.7482%)
+Q40 bases: 3276455719(96.7482%)
+
+Read2 after filtering:
+total reads: 26760049
+total bases: 3385606776
+Q20 bases: 3358204379(99.1906%)
+Q30 bases: 3271931564(96.6424%)
+Q40 bases: 3271931564(96.6424%)
+
+Filtering result:
+reads passed filter: 53520098
+reads failed due to low quality: 418756
+reads failed due to too many N: 3084
+reads failed due to too short: 80176
+reads with adapter trimmed: 25769329
+bases trimmed due to adapters: 1057624359
+
+Duplication rate: 8.80116%
+
+Insert size peak (evaluated by paired-end reads): 151
+
+JSON report: /data2/codex/work/scratch/fragments/SRR37101530/fastp.json
+HTML report: /data2/codex/work/scratch/fragments/SRR37101530/fastp.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/fragments/SRR37101530/in1.fq.gz -I /data2/codex/work/scratch/fragments/SRR37101530/in2.fq.gz -o /data2/codex/work/scratch/fragments/SRR37101530/trim1.fq.gz -O /data2/codex/work/scratch/fragments/SRR37101530/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/fragments/SRR37101530/fastp.json --html /data2/codex/work/scratch/fragments/SRR37101530/fastp.html 
+fastp v1.0.1, time used: 335 seconds
+2026-12-18T20:21:13.534706+00:00 trimmed SRR37101530 chunks ['0001', '0002', '0003', '0004', '0005', '0006', '0007', '0008', '0009', '0010', '0011', '0012'] pairs 26760049
+2026-12-18T20:21:14.270605+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 4 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101530/0001.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101530/0001.trim2.fq.gz
+2026-12-18T20:21:14.281059+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101530/0001.bin

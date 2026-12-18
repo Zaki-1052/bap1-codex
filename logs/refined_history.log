@@ -1,0 +1,27 @@
+2026-12-18T20:13:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/refine_history.py 
+418d71d3c686825b3734d051197d61ef20a936c102dbbbed3ffa6679752451d3  research/investigations/nuclear/refine_history.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nuclear/refine_history.py", line 184, in <module>
+    main()
+  File "/data2/codex/research/investigations/nuclear/refine_history.py", line 132, in main
+    uptake=lineage(x)
+           ^^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/refine_history.py", line 42, in lineage
+    np.testing.assert_allclose(merged[lib+':'+label],d[age+'_'+sex+'_mature'])
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=0
+
+Mismatched elements: 36418 / 36419 (100%)
+Max absolute difference among violations: 0.07920052
+Max relative difference among violations: 0.2498312
+ ACTUAL: array([7.163266, 7.116676, 0.687208, ..., 0.116476, 0.04659 , 0.081533],
+      shape=(36419,))
+ DESIRED: array([7.161655, 7.115075, 0.687053, ..., 0.11645 , 0.04658 , 0.081515],
+      shape=(36419,))
+exit 1 at 2026-12-18T20:14:05Z
