@@ -1,0 +1,90 @@
+2026-12-18T18:24:05Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/assay_model/pool_models.R P12 genes rounded 
+ec8dfd1f1a5025897e8a8b4684d98f724575b03adcb3701479e2a0e849c6c163  research/investigations/assay_model/pool_models.R
+               sample_id stage condition    sex batch gt male
+1 evoC-Bap1-P12-ctrl-F-1   P12   control female     3  0    0
+2 evoC-Bap1-P12-ctrl-F-2   P12   control female     3  0    0
+3 evoC-Bap1-P12-ctrl-M-1   P12   control   male     3  0    1
+4 evoC-Bap1-P12-ctrl-M-2   P12   control   male     3  0    1
+5  evoC-Bap1-P12-mut-F-1   P12    mutant female     3  1    0
+6  evoC-Bap1-P12-mut-F-2   P12    mutant female     3  1    0
+7  evoC-Bap1-P12-mut-M-1   P12    mutant   male     3  1    1
+8  evoC-Bap1-P12-mut-M-2   P12    mutant   male     3  1    1
+  (Intercept) male gt
+1           1    0  0
+2           1    0  0
+3           1    1  0
+4           1    1  0
+5           1    0  1
+6           1    0  1
+7           1    1  1
+8           1    1  1
+attr(,"assign")
+[1] 0 1 2
+mc genotype arcsine called 1063 
+mc genotype unweighted called 884 
+mc pseudo_01010101 arcsine called 0 
+mc pseudo_01010101 unweighted called 0 
+mc pseudo_01010110 arcsine called 0 
+mc pseudo_01010110 unweighted called 0 
+mc pseudo_01011001 arcsine called 0 
+mc pseudo_01011001 unweighted called 0 
+mc pseudo_01011010 arcsine called 0 
+mc pseudo_01011010 unweighted called 0 
+mc pseudo_01100101 arcsine called 0 
+mc pseudo_01100101 unweighted called 0 
+mc pseudo_01100110 arcsine called 0 
+mc pseudo_01100110 unweighted called 0 
+mc pseudo_01101001 arcsine called 0 
+mc pseudo_01101001 unweighted called 0 
+mc pseudo_01101010 arcsine called 0 
+mc pseudo_01101010 unweighted called 0 
+hmc genotype arcsine called 833 
+hmc genotype unweighted called 330 
+hmc pseudo_01010101 arcsine called 0 
+No residual variation in 3 additional rows
+hmc pseudo_01010101 unweighted called 0 
+hmc pseudo_01010110 arcsine called 0 
+hmc pseudo_01010110 unweighted called 0 
+hmc pseudo_01011001 arcsine called 0 
+hmc pseudo_01011001 unweighted called 0 
+hmc pseudo_01011010 arcsine called 0 
+hmc pseudo_01011010 unweighted called 0 
+hmc pseudo_01100101 arcsine called 0 
+No residual variation in 3 additional rows
+hmc pseudo_01100101 unweighted called 0 
+hmc pseudo_01100110 arcsine called 0 
+No residual variation in 2 additional rows
+hmc pseudo_01100110 unweighted called 0 
+hmc pseudo_01101001 arcsine called 0 
+No residual variation in 1 additional rows
+hmc pseudo_01101001 unweighted called 1 
+hmc pseudo_01101010 arcsine called 0 
+hmc pseudo_01101010 unweighted called 0 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  splines_4.4.2   grid_4.4.2      locfit_1.5-9.12
+[5] lattice_0.22-7  statmod_1.5.0  
+exit 0 at 2026-12-18T18:24:28Z

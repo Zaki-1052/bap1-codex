@@ -1,0 +1,50 @@
+2026-12-18T18:44:46Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/progression/conditional.py 
+e8251c7fce1c9622515f3697bb1326e42cb39eb560d11413311d5e479783b19a  research/investigations/progression/conditional.py
+target               mc     hmc   total      mc     hmc   total
+test_batch            2       2       2       1       1       1
+model                                                          
+ages_P20         0.3775  0.4377  0.0995  0.3861  0.4878  0.0882
+ages_P21         0.3417  0.4418  0.0547  0.3565  0.4891  0.0544
+ages_P7          0.3391  0.4533  0.0576  0.3560  0.5000  0.0579
+ages_input       0.3359  0.4346  0.0559  0.3541  0.4847  0.0564
+ages_normal      0.4047  0.4405  0.1323  0.4031  0.4889  0.1095
+ages_second      0.3423  0.4550  0.0549  0.3567  0.5004  0.0557
+ages_span        0.3678  0.4427  0.1133  0.3729  0.4994  0.1040
+both_ages        0.3363  0.4353  0.0568  0.3543  0.4854  0.0565
+early            0.1061  0.1045  0.0079  0.0980  0.1186  0.0067
+early_P20        0.3588  0.2963  0.0686  0.3513  0.3253  0.0573
+early_P21        0.2090  0.2007  0.0224  0.1986  0.2105  0.0211
+early_chrom      0.1287  0.1217  0.0384  0.1224  0.1368  0.0393
+early_chrom_P20  0.3738  0.3150  0.0933  0.3680  0.3460  0.0843
+target                                     hmc      mc   total
+panel      start       full                                   
+all        both_ages   ages_P20         0.0004  0.0244  0.0430
+                       ages_P21         0.0002  0.0069  0.0132
+                       ages_P7          0.0010  0.0035  0.0022
+                       ages_input       0.0000 -0.0000  0.0000
+                       ages_normal      0.0015  0.0314  0.0560
+           early       early_P20        0.0692  0.2264  0.1550
+                       early_P21        0.0071  0.0736  0.0737
+           early_P20   ages_P20         0.3312  0.1539  0.0644
+           early_chrom early_chrom_P20  0.0716  0.2252  0.1512
+selected   both_ages   ages_P20         0.0024  0.0365  0.0372
+                       ages_P21         0.0051  0.0038 -0.0021
+                       ages_P7          0.0163  0.0023  0.0011
+                       ages_input      -0.0007 -0.0003 -0.0005
+                       ages_normal      0.0044  0.0586  0.0643
+           early       early_P20        0.1993  0.2530  0.0556
+                       early_P21        0.0940  0.1017  0.0145
+           early_P20   ages_P20         0.1519  0.0267  0.0309
+           early_chrom early_chrom_P20  0.2012  0.2453  0.0499
+unselected both_ages   ages_P20         0.0004  0.0254  0.0436
+                       ages_P21         0.0003  0.0072  0.0134
+                       ages_P7          0.0009  0.0034  0.0022
+                       ages_input       0.0000 -0.0000  0.0000
+                       ages_normal      0.0015  0.0322  0.0560
+           early       early_P20        0.0627  0.2268  0.1599
+                       early_P21        0.0058  0.0735  0.0750
+           early_P20   ages_P20         0.3299  0.1594  0.0682
+           early_chrom early_chrom_P20  0.0643  0.2255  0.1568
+exit 0 at 2026-12-18T18:45:14Z

@@ -1,0 +1,43 @@
+2026-12-18T18:13:57Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/progression/reversals.py 
+2f176936460e37d3e297f665e135b46d68ca7a3d4a957048d4a5fa61d6919b89  research/investigations/progression/reversals.py
+shared availability _merge
+both          20971
+left_only        23
+right_only       20
+Name: count, dtype: int64
+fixed grid match 17561
+P12_mc 17561 0.6916904972743005
+P12_hmc 17561 0.7637718963859719
+adult_mc 17561 0.9273885060822087
+adult_hmc 17561 0.9377857164785216
+cohort measurement  threshold  selection early adult    n  early_total  adult_total  population
+vendor      vendor        0.0        all  M-H+  M+H- 5444        11404        10892       20971
+vendor      vendor        0.0   P12_both  M-H+  M+H-  390         1404          522        1586
+vendor      vendor        0.0 adult_both  M-H+  M+H- 3287         4740         6597        8382
+vendor      vendor        0.0  both_ages  M-H+  M+H-  278          873          403        1019
+vendor      vendor        0.0   P12_only  M-H+  M+H-  112          531          119         567
+vendor      vendor        0.0 adult_only  M-H+  M+H- 3009         3867         6194        7363
+all adult  M+H+  M+H-  M-H+  M-H-  zero
+early                              
+M+H+    332  1205   637   555     8
+M+H-    207  1661   326   523     6
+M-H+    583  5444  3031  2336    10
+M-H-    189  2570   434   830     6
+zero      4    12    13    11    38
+both_ages adult  M+H+  M+H-  M-H+  M-H-  zero
+early                              
+M+H+      7    34     5     0     0
+M+H-      4    85     0     1     0
+M-H+     11   278   509    75     0
+M-H-      0     6     0     4     0
+zero      0     0     0     0     0
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/progression/reversals.py", line 136, in <module>
+    conjunction()
+  File "/data2/codex/research/investigations/progression/reversals.py", line 113, in conjunction
+    assert np.all(s>0)
+           ^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T18:14:06Z

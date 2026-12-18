@@ -1,0 +1,86 @@
+2026-12-18T18:25:21Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/assay_model/pool_models.R adult peaks rounded 
+ec8dfd1f1a5025897e8a8b4684d98f724575b03adcb3701479e2a0e849c6c163  research/investigations/assay_model/pool_models.R
+             sample_id stage condition    sex batch gt male
+9     evoC-Bap1-ctrl-F adult   control female     1  0    0
+10 evoC-Bap1-ctrl-F-B2 adult   control female     2  0    0
+11    evoC-Bap1-ctrl-M adult   control   male     1  0    1
+12 evoC-Bap1-ctrl-M-B2 adult   control   male     2  0    1
+13     evoC-Bap1-mut-F adult    mutant female     1  1    0
+14  evoC-Bap1-mut-F-B2 adult    mutant female     2  1    0
+15     evoC-Bap1-mut-M adult    mutant   male     1  1    1
+16  evoC-Bap1-mut-M-B2 adult    mutant   male     2  1    1
+   (Intercept) male factor(batch)2 gt
+9            1    0              0  0
+10           1    0              1  0
+11           1    1              0  0
+12           1    1              1  0
+13           1    0              0  1
+14           1    0              1  1
+15           1    1              0  1
+16           1    1              1  1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$`factor(batch)`
+[1] "contr.treatment"
+
+mc genotype arcsine called 11458 
+mc genotype unweighted called 10615 
+mc pseudo_00111100 arcsine called 0 
+mc pseudo_00111100 unweighted called 0 
+No residual variation in 1 additional rows
+mc pseudo_01011010 arcsine called 0 
+No residual variation in 1 additional rows
+mc pseudo_01011010 unweighted called 0 
+mc pseudo_01100110 arcsine called 1 
+mc pseudo_01100110 unweighted called 0 
+mc pseudo_01101001 arcsine called 0 
+mc pseudo_01101001 unweighted called 0 
+No residual variation in 1 additional rows
+hmc genotype arcsine called 6530 
+No residual variation in 1 additional rows
+hmc genotype unweighted called 5139 
+No residual variation in 1 additional rows
+hmc pseudo_00111100 arcsine called 0 
+No residual variation in 2 additional rows
+hmc pseudo_00111100 unweighted called 0 
+No residual variation in 2 additional rows
+hmc pseudo_01011010 arcsine called 0 
+No residual variation in 4 additional rows
+hmc pseudo_01011010 unweighted called 0 
+No residual variation in 2 additional rows
+hmc pseudo_01100110 arcsine called 0 
+No residual variation in 3 additional rows
+hmc pseudo_01100110 unweighted called 0 
+No residual variation in 1 additional rows
+hmc pseudo_01101001 arcsine called 0 
+No residual variation in 2 additional rows
+hmc pseudo_01101001 unweighted called 0 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  splines_4.4.2   grid_4.4.2      locfit_1.5-9.12
+[5] lattice_0.22-7  statmod_1.5.0  
+exit 0 at 2026-12-18T18:25:54Z

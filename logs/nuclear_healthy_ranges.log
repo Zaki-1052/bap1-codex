@@ -1,0 +1,44 @@
+2026-12-18T17:27:43Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/single.py --threads 3 
+a5362c94ba2e96930e96eaaeb991f0d19ef0c359b18f2fb335084f458ec40527  research/investigations/nuclear/single.py
+2026-12-18T17:27:44.648655+00:00 parser sha256 6e76595db34f35b07bc4295e4440648024f641bb9125ff6bb43743f33afba71f
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+frank_runs.tsv 19916
+2026-12-18T17:27:44.833702+00:00 archive 35bc76790333a7733cce5ff62ade340efd19ad66a045d69568aec44ebd119ef9 samples 039ebc8b2e6a1ecb681d2a9c41768da6b49d3d0918954bfa2daecbdf16314eca https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA259371&result=read_run&format=tsv&fields=run_accession%2Csample_accession%2Cexperiment_accession%2Cexperiment_title%2Clibrary_layout%2Cfastq_ftp%2Cfastq_bytes%2Cfastq_md5%2Cread_count%2Cbase_count
+2026-12-18T17:27:44.835997+00:00 download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR399/003/SRR3993163/SRR3993163.fastq.gz
+2026-12-18T17:27:44.992757+00:00 transfer interrupted SRR3993163 1 HTTPSConnectionPool(host='ftp.sra.ebi.ac.uk', port=443): Max retries exceeded with url: /vol1/fastq/SRR399/003/SRR3993163/SRR3993163.fastq.gz (Caused by NewConnectionError("HTTPSConnection(host='ftp.sra.ebi.ac.uk', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-12-18T17:29:00.173210+00:00 complete interval SRR3993163 738311746 805420609 910393380
+2026-12-18T17:30:07.399144+00:00 complete interval SRR3993163 805420610 872529473 910393380
+2026-12-18T17:31:05.807975+00:00 complete interval SRR3993163 872529474 910393379 910393380
+2026-12-18T17:31:08.153545+00:00 verified SRR3993163 910393380 d0684972dee044796c403729aba4423c
+2026-12-18T17:31:08.153734+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --end-to-end --sensitive --seed 311 --phred33 -p 3 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -U /data2/codex/work/scratch/nuclear/SRR3993163.fastq.gz
+17341171 reads; of these:
+  17341171 (100.00%) were unpaired; of these:
+    6053334 (34.91%) aligned 0 times
+    10835999 (62.49%) aligned exactly 1 time
+    451838 (2.61%) aligned >1 times
+65.09% overall alignment rate
+2026-12-18T17:40:16.863285+00:00 statuses 0 0 17341171	867058550	11287837	11073413	10457110
+
+2026-12-18T17:40:24.774369+00:00 complete {'accession': 'SRR3993163', 'age': 'P60', 'rep': 1, 'reads': 17341171, 'bases': 867058550, 'mapped': 11287837, 'autosomal': 11073413, 'mapq30': 10457110, 'bytes': 36652221, 'sha256': '152dfd3a5087138c5699bebac7c04349a7fa04f19e3ba1d5d21dcd54c9798077', 'fq_md5': 'd0684972dee044796c403729aba4423c'}
+2026-12-18T17:40:24.924904+00:00 download https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR399/001/SRR3993161/SRR3993161.fastq.gz
+2026-12-18T17:43:07.755586+00:00 transfer interrupted SRR3993161 1 ('Connection broken: IncompleteRead(62775634 bytes read, 4333230 more expected)', IncompleteRead(62775634 bytes read, 4333230 more expected))
+2026-12-18T17:44:17.267715+00:00 complete interval SRR3993161 62652416 129761279 735300056
+2026-12-18T17:44:17.418062+00:00 transfer interrupted SRR3993161 1 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-18T17:45:26.981092+00:00 transfer interrupted SRR3993161 2 ('Connection broken: IncompleteRead(71625 bytes read, 67037239 more expected)', IncompleteRead(71625 bytes read, 67037239 more expected))
+2026-12-18T17:46:41.438095+00:00 complete interval SRR3993161 129761280 196870143 735300056
+2026-12-18T17:48:20.304614+00:00 complete interval SRR3993161 196870144 263979007 735300056
+2026-12-18T17:49:25.568951+00:00 complete interval SRR3993161 263979008 331087871 735300056
+2026-12-18T17:50:30.236338+00:00 complete interval SRR3993161 331087872 398196735 735300056
+2026-12-18T17:51:45.828066+00:00 complete interval SRR3993161 398196736 465305599 735300056
+2026-12-18T17:53:44.964912+00:00 transfer interrupted SRR3993161 1 ('Connection broken: IncompleteRead(57815625 bytes read, 9293239 more expected)', IncompleteRead(57815625 bytes read, 9293239 more expected))
+2026-12-18T17:55:16.364950+00:00 complete interval SRR3993161 522977280 590086143 735300056
+2026-12-18T17:56:33.570003+00:00 complete interval SRR3993161 590086144 657195007 735300056
+2026-12-18T17:56:33.714632+00:00 transfer interrupted SRR3993161 1 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

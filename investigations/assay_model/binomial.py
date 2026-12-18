@@ -135,7 +135,7 @@ def summary(values,frame,layer,name,design):
     return rows
 
 
-def main(stage,layer):
+def main(stage,layer,raw_counts):
     print('Versions',np.__version__,pd.__version__,scipy.__version__,statsmodels.__version__,flush=True)
     d=read(TAB/f'{stage}_{layer}_counts.tsv.gz')
     m=read(TAB/f'{stage}_samples.tsv')
@@ -148,6 +148,11 @@ def main(stage,layer):
         y=d[m.sample_id+'_'+mark].to_numpy(float)
         n=d[m.sample_id+'_total_c'].to_numpy(float)
         d['interior']=np.all((y>=10)&(n-y>=10),axis=1)
+        # The v1.0.0 Wald routine uses one extra success and one extra
+        # failure per pool. Its descriptive means use the original counts.
+        if not raw_counts:
+            y=y+1
+            n=n+2
         raw=d[mark+'_p'].to_numpy(float)
         # Re-derive the FDR on the same autosomal tests before comparing methods.
         released=false_discovery_control(raw)<.05
@@ -168,10 +173,11 @@ def main(stage,layer):
                 results.append(a.assign(mark=mark,source_idx=d.source_idx,released_p=raw,released_q=d[mark+'_q'],
                          auto_q=false_discovery_control(raw),delta=d[mark+'_delta'],ncg=d.num_contexts))
             sensitivity.extend(summary(a,d,layer,mark,name))
-    write(pd.concat(validation,ignore_index=True),TAB/f'{stage}_{layer}_statsmodels.tsv')
-    write(pd.concat(results,ignore_index=True),TAB/f'{stage}_{layer}_wald.tsv.gz',float_format='%.10g')
+    assay=layer if raw_counts else layer+'_published'
+    write(pd.concat(validation,ignore_index=True),TAB/f'{stage}_{assay}_statsmodels.tsv')
+    write(pd.concat(results,ignore_index=True),TAB/f'{stage}_{assay}_wald.tsv.gz',float_format='%.10g')
     s=pd.DataFrame(sensitivity)
-    write(s,TAB/f'{stage}_{layer}_dispersion.tsv')
+    write(s,TAB/f'{stage}_{assay}_dispersion.tsv')
     print(s[s.design.eq('genotype')][['mark','context','n','estimable','median_phi','phi90','released','q05_fixed',
                       'q05_scaled','q05_scaled_t','disagree_direction_called']].round(3).to_string(index=False),flush=True)
 
@@ -179,5 +185,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('stage',choices=['P12','adult'])
     p.add_argument('layer',choices=['genes','peaks'])
+    p.add_argument('--raw-counts',action='store_true')
     args=p.parse_args()
-    main(args.stage,args.layer)
+    main(args.stage,args.layer,args.raw_counts)

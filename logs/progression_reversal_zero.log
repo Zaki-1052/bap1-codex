@@ -1,0 +1,54 @@
+2026-12-18T18:14:34Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/progression/reversals.py 
+48e63ec7130638957b77c56b86bd6ade2ffdd590db4e5c8175960d06463706e8  research/investigations/progression/reversals.py
+shared availability _merge
+both          20971
+left_only        23
+right_only       20
+Name: count, dtype: int64
+fixed grid match 17561
+P12_mc 17561 0.6916904972743005
+P12_hmc 17561 0.7637718963859719
+adult_mc 17561 0.9273885060822087
+adult_hmc 17561 0.9377857164785216
+cohort measurement  threshold  selection early adult    n  early_total  adult_total  population
+vendor      vendor        0.0        all  M-H+  M+H- 5444        11404        10892       20971
+vendor      vendor        0.0   P12_both  M-H+  M+H-  390         1404          522        1586
+vendor      vendor        0.0 adult_both  M-H+  M+H- 3287         4740         6597        8382
+vendor      vendor        0.0  both_ages  M-H+  M+H-  278          873          403        1019
+vendor      vendor        0.0   P12_only  M-H+  M+H-  112          531          119         567
+vendor      vendor        0.0 adult_only  M-H+  M+H- 3009         3867         6194        7363
+all adult  M+H+  M+H-  M-H+  M-H-  zero
+early                              
+M+H+    332  1205   637   555     8
+M+H-    207  1661   326   523     6
+M-H+    583  5444  3031  2336    10
+M-H-    189  2570   434   830     6
+zero      4    12    13    11    38
+both_ages adult  M+H+  M+H-  M-H+  M-H-  zero
+early                              
+M+H+      7    34     5     0     0
+M+H-      4    85     0     1     0
+M-H+     11   278   509    75     0
+M-H-      0     6     0     4     0
+zero      0     0     0     0     0
+zero residual error with zero effect [16 11  8  7]
+ threshold   model    event     n  point  p10  p05  BH05  smallest  minimum_q
+       0.0 stage_t   switch 17635   4545  670  276     0  0.000818        1.0
+       0.0 stage_t  reverse 17635    246    3    0     0  0.083694        1.0
+       0.0 stage_t stable_A 17635   1457  123   53     0  0.001125        1.0
+       0.0 stage_t stable_B 17635   2381  612  371     0  0.000296        1.0
+       0.5 stage_t   switch 17635    364   12    3     0  0.023623        1.0
+       0.5 stage_t  reverse 17635     16    0    0     0  0.129584        1.0
+       0.5 stage_t stable_A 17635    147   13    5     0  0.006874        1.0
+       0.5 stage_t stable_B 17635    495   65   26     0  0.001611        1.0
+       1.0 stage_t   switch 17635     32    1    0     0  0.077203        1.0
+       1.0 stage_t  reverse 17635      6    0    0     0  0.197374        1.0
+       1.0 stage_t stable_A 17635     21    1    1     0  0.025043        1.0
+       1.0 stage_t stable_B 17635     79    3    0     0  0.060601        1.0
+       2.0 stage_t   switch 17635      0    0    0     0  0.557146        1.0
+       2.0 stage_t  reverse 17635      1    0    0     0  0.407352        1.0
+       2.0 stage_t stable_A 17635      4    0    0     0  0.291814        1.0
+       2.0 stage_t stable_B 17635      4    0    0     0  0.323480        1.0
+exit 0 at 2026-12-18T18:14:47Z

@@ -1,0 +1,89 @@
+2026-12-18T17:56:46Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/read_overlap.py 
+4e4162e64a0eaaafb2317684ea6b0da4f75e281424fa67209fdd6d5ab2bb3f92  research/investigations/long_genes/read_overlap.py
+/home/ubuntu/miniconda3/bin/conda run --prefix /home/ubuntu/miniconda3/envs/cleave --no-capture-output featureCounts -p --countReadPairs -B -Q 30 -s 2 --nonSplitOnly --fracOverlap 1 -F SAF -a /data2/codex/work/scratch/long_genes/overlap_check/selected.saf --tmpDir /data2/codex/work/scratch/long_genes/overlap_check -T 1 -o /data2/codex/work/scratch/long_genes/overlap_check/counts.tsv -R CORE --Rpath /data2/codex/work/scratch/long_genes/overlap_check /data2/codex/work/scratch/long_genes/overlap_check/selected.bam
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                                                                            ||
+||                           selected.bam                                     ||
+||                                                                            ||
+||             Output file : counts.tsv                                       ||
+||                 Summary : counts.tsv.summary                               ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : selected.saf (SAF)                               ||
+||      Dir for temp files : /data2/codex/work/scratch/long_genes/overlap ... ||
+||      Assignment details : <input_file>.featureCounts                       ||
+||     Details output path : /data2/codex/work/scratch/long_genes/overlap ... ||
+||                                                                            ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||        Split alignments : only exonic alignments                           ||
+||   Min overlapping bases : 1                                                ||
+||   Min overlapping frac. : 100.0% to reads                                  ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file selected.saf ...                                      ||
+||    Features : 137                                                          ||
+||    Meta-features : 40                                                      ||
+||    Chromosomes/contigs : 4                                                 ||
+||                                                                            ||
+|| Process BAM file selected.bam...                                           ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 93918                                                ||
+||    Successfully assigned alignments : 8477 (9.0%)                          ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/data2/codex/work/scrat  ||
+|| ch/long_genes/overlap_check/counts.tsv.summary"                            ||
+||                                                                            ||
+\\============================================================================//
+
+ overlaps  clipped  insertion  deletion                        reason     n
+    False    False      False     False                      Assigned  4192
+    False    False      False      True                      Assigned    29
+    False    False       True     False Unassigned_Overlapping_Length    43
+    False    False       True      True Unassigned_Overlapping_Length     1
+    False     True      False     False Unassigned_Overlapping_Length 43750
+    False     True      False      True Unassigned_Overlapping_Length   354
+    False     True       True     False Unassigned_Overlapping_Length   262
+    False     True       True      True Unassigned_Overlapping_Length     1
+     True    False      False     False                      Assigned  4138
+     True    False      False      True                      Assigned    20
+     True    False       True     False                      Assigned     1
+     True    False       True     False Unassigned_Overlapping_Length    15
+     True     True      False     False                      Assigned    85
+     True     True      False     False Unassigned_Overlapping_Length 40555
+     True     True      False      True                      Assigned     6
+     True     True      False      True Unassigned_Overlapping_Length   260
+     True     True       True     False                      Assigned     6
+     True     True       True     False Unassigned_Overlapping_Length   197
+     True     True       True      True Unassigned_Overlapping_Length     3
+       total  assigned
+name                  
+Dnmt1    120         5
+Lsamp  64926      5976
+Rims1  28609      2482
+Tet1     263        14
+exit 0 at 2026-12-18T17:57:03Z

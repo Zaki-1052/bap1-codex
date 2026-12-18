@@ -1,0 +1,82 @@
+2026-12-18T18:26:52Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/progression/switching.py 
+58cc3fae0f451940c16be19933dc149501a6fedc71fa9aca01270cdeffb00a2b  research/investigations/progression/switching.py
+study size 17561 panel
+remaining      16340
+other_early      544
+persist          439
+switch           238
+Name: count, dtype: int64
+panel               other_early  persist  remaining  switch
+feature                                                    
+P12_RNA                   0.107    0.154      0.015   0.038
+P12_ac                    1.963    2.933      0.111   1.377
+P12_hmc_common            0.471    0.519      0.087   0.392
+P12_hmc_delta             0.583    0.632      0.122   0.492
+P12_hmc_mean              5.829    6.101      4.105   6.803
+P12_mc_common            -1.215   -1.039     -0.399  -0.972
+P12_mc_delta             -1.362   -1.056     -0.439  -1.167
+P12_mc_mean              65.781   66.675     65.949  66.730
+P12_me3                  -1.194   -1.595     -0.215  -0.636
+P12_ub                   -0.176   -0.010     -0.248  -0.068
+ac_timing                 0.047   -0.038      0.101   0.201
+adult_RNA                 0.092    0.165      0.015   0.001
+adult_ac                  0.653    1.165      0.363  -0.955
+adult_atac                0.349    0.905      0.184   0.311
+adult_hmc_common         -0.185    0.927     -0.782  -1.692
+adult_hmc_delta          -0.096    1.111     -0.894  -1.874
+adult_mc_common          -0.679   -1.544      0.494   1.785
+adult_mc_delta           -0.540   -1.535      0.640   2.036
+adult_me3                -0.386   -1.498     -0.367   1.794
+adult_ring                0.210    2.283     -0.240  -0.336
+adult_total_common       -1.003   -0.554     -0.245   0.009
+adult_ub                 -1.798   -2.065     -0.371   0.614
+d14                      -3.928   -4.157     -3.746  -3.284
+d4                       -3.934   -4.089     -3.806  -3.520
+d8                       -3.929   -4.109     -3.766  -3.458
+density                  13.315   12.317     12.671  12.222
+development_hmc           5.308    3.442      5.120  12.120
+development_mc            0.061    1.903     -1.623  -8.197
+gc_specificity           -0.116   -1.186      0.000   0.098
+log_length               15.712   16.680     14.111  16.486
+normal                    3.922    2.872      4.322   6.301
+wt_brd                   -3.784   -3.871     -3.709  -3.624
+      panel     n  tested stage specification  eligible  lower  higher
+other_early   544     382 adult           all       382    128     254
+other_early   544     382 adult       RNA_q05        67     12      55
+other_early   544     382 adult    RNA_abs025       153     55      98
+    persist   439     297 adult           all       297     81     216
+    persist   439     297 adult       RNA_q05        54      4      50
+    persist   439     297 adult    RNA_abs025       135     19     116
+  remaining 16340    9945 adult           all      9945   4654    5291
+  remaining 16340    9945 adult       RNA_q05       908    537     371
+  remaining 16340    9945 adult    RNA_abs025      2636   1498    1138
+     switch   238     231 adult           all       231    113     118
+     switch   238     231 adult       RNA_q05        35     22      13
+     switch   238     231 adult    RNA_abs025        59     41      18
+   population  group    n  switch  persist  raw_switch  raw_persist  P12_mc_common_mean  P12_hmc_common_mean  adult_mc_common_mean  adult_hmc_common_mean  adult_RNA_mean
+     P12_both      1  245       0      185           1          224              -1.206                0.618                -1.484                  1.038           0.168
+     P12_both      2  244       1      138           5          187              -1.081                0.544                -1.326                  0.636           0.117
+     P12_both      3  244      19       79          40          124              -1.184                0.492                -1.012                  0.078           0.084
+     P12_both      4  244      93       27         120           54              -1.196                0.490                 0.010                 -0.739           0.034
+     P12_both      5  244     125       10         152           18              -1.551                0.516                 1.022                 -1.177           0.058
+P12_both_pool      1   46       0       43           0           44              -1.743                0.725                -1.818                  1.823           0.323
+P12_both_pool      2   45       0       33           0           39              -1.610                0.745                -2.006                  0.969           0.055
+P12_both_pool      3   45       1       28           1           34              -1.644                0.632                -1.546                  0.645           0.203
+P12_both_pool      4   45      15        8          19           10              -1.854                0.615                -0.642                 -0.607           0.041
+P12_both_pool      5   45      18        3          24            7              -2.179                0.781                 0.157                 -0.725           0.021
+ not_selected      1 3238      30      328         521         1403              -0.459                0.162                -0.739                  0.047           0.091
+ not_selected      2 3237     223      202         855          968              -0.408                0.139                -0.478                 -0.248           0.026
+ not_selected      3 3237    1663       87        2267          309              -0.461                0.084                 0.773                 -1.400          -0.010
+ not_selected      4 3237    2117       21        2700          100              -0.500                0.082                 1.745                 -1.808          -0.011
+ not_selected      5 3238    1644        9        2482           83              -0.427                0.040                 2.464                 -1.352          -0.052
+outcome                adult_hmc_common  adult_mc_common  adult_persist  adult_switch  adult_total_common
+model                                                                                                    
+early                             0.163            0.108          0.102         0.110               0.029
+early_ac                          0.374            0.374          0.265         0.269               0.088
+early_normal                      0.384            0.397          0.266         0.273               0.109
+early_normal_histones             0.402            0.416          0.283         0.272               0.134
+start                            -0.001            0.020          0.035         0.011               0.009
+start_ac                          0.284            0.308          0.219         0.237               0.050
+exit 0 at 2026-12-18T18:27:31Z

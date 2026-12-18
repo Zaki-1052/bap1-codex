@@ -1,0 +1,48 @@
+2026-12-18T18:30:08Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/assay_model/compare.py P12 exact 
+ae1e513fb055c5c992c620ec0b093befda191cc9eacb44139966020d73859d35  research/investigations/assay_model/compare.py
+genes mc discrepancy on original autosome BH 0
+genes hmc discrepancy on original autosome BH 0
+P12 exact genes ['original', 'binomial', 'arcsine', 'unweighted', 'edgeR', 'scaled']
+peaks mc discrepancy on original autosome BH 0
+peaks hmc discrepancy on original autosome BH 0
+P12 exact peaks ['original', 'binomial', 'arcsine', 'unweighted', 'edgeR', 'scaled']
+ unit mark      model  called  higher  lower  common_with_binomial  middle_abs_pp  n_gt1
+genes   mc   original    4951     526   4425                  4951          1.266   3154
+genes  hmc   original    2709    2462    247                  2709          0.546    403
+genes   mc   binomial    4974     528   4446                  4974          1.265   3166
+genes  hmc   binomial    2726    2475    251                  2726          0.546    407
+genes   mc    arcsine    1053      91    962                  1050          1.943    994
+genes  hmc    arcsine     878     818     60                   870          0.749    252
+genes   mc unweighted     884      75    809                   883          1.984    849
+genes  hmc unweighted     344     323     21                   340          0.798    110
+genes   mc      edgeR    1178     105   1073                  1178          1.823   1066
+genes  hmc      edgeR    1106    1033     73                  1105          0.693    266
+genes   mc     scaled    2134     191   1943                  2134          1.469   1594
+genes  hmc     scaled    1434    1361     73                  1434          0.612    264
+genes   mc        all   20098    5247  14818                  4974          0.686   6965
+genes  hmc        all   20098   13564   6469                  2726          0.252   1291
+peaks   mc   original     688     295    393                   688         10.519    688
+peaks  hmc   original       0       0      0                     0            NaN      0
+peaks   mc   binomial     690     295    395                   690         10.508    690
+peaks  hmc   binomial       0       0      0                     0            NaN      0
+peaks   mc    arcsine       8       6      2                     8         23.057      8
+peaks  hmc    arcsine       0       0      0                     0            NaN      0
+peaks   mc unweighted       0       0      0                     0            NaN      0
+peaks  hmc unweighted       0       0      0                     0            NaN      0
+peaks   mc      edgeR      64      36     28                    63         14.856     64
+peaks  hmc      edgeR       1       1      0                     0          5.655      1
+peaks   mc     scaled     238      93    145                   238         12.299    238
+peaks  hmc     scaled       0       0      0                     0            NaN      0
+peaks   mc        all   31561   14152  16378                   690          2.578  23786
+peaks  hmc        all   31561   16863  13222                     0          1.367  18879
+     model  events    n  ref_events  ref_n  difference    lo    hi  odds_ratio
+  original      50 2214         245  29120       0.014 0.007 0.022       2.723
+  binomial      50 2214         245  29120       0.014 0.007 0.022       2.723
+   arcsine       4 2214           2  29120       0.002 0.000 0.003      26.351
+unweighted       0 2214           0  29120       0.000 0.000 0.000         NaN
+     edgeR      13 2214          23  29120       0.005 0.002 0.009       7.472
+    scaled      28 2214          65  29120       0.010 0.006 0.015       5.726
+       all    1103 2214       12947  29120       0.054 0.035 0.072       1.240
+exit 0 at 2026-12-18T18:30:15Z

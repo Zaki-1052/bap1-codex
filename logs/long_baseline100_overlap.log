@@ -1,0 +1,80 @@
+2026-12-18T17:54:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/baseline.py lab100 
+6d9c7304143bf738cb7b2df0c5eb5000d8629ea973da6660c0d582a629f5d0bd  research/investigations/long_genes/baseline.py
+feature           binding_ref  d14_enh  d14_signal  frac_ref  h_ref  normal_ex
+outcome                                                                       
+adult_PC1_diff         -0.004   -0.095      -0.295    -0.073 -0.084     -0.232
+adult_ac_diff           0.120   -0.190      -0.312    -0.130 -0.159     -0.057
+adult_enh_diff          0.166   -0.288      -0.418    -0.205 -0.219     -0.319
+adult_exons_base       -0.483    0.514       0.643     0.589  0.582      0.745
+adult_exons_diff       -0.107    0.021      -0.042     0.079  0.049      0.031
+adult_hmc_base         -0.858    0.792       0.875     0.947  0.950      0.688
+adult_hmc_diff          0.397   -0.508      -0.629    -0.477 -0.488     -0.568
+adult_mc_diff          -0.412    0.494       0.683     0.487  0.494      0.534
+adult_share_base       -0.877    0.804       0.887     0.964  0.947      0.669
+adult_share_diff        0.458   -0.550      -0.698    -0.542 -0.544     -0.585
+adult_total_base        0.496   -0.332      -0.385    -0.549 -0.420     -0.070
+adult_total_diff       -0.212    0.180       0.355     0.249  0.239      0.187
+adult_ub_diff          -0.016   -0.006       0.161     0.093  0.124      0.046
+match support 1 0.25 0.75 False 9
+match support 1 0.25 1.5 False 17
+match support 1 0.25 1.5 True 8
+match support 1 0.4 0.75 False 73
+match support 1 0.4 0.75 True 46
+match support 1 0.5 0.75 False 174
+match support 1 0.5 0.75 True 141
+match support 2 0.25 0.75 False 8
+match support 2 0.25 1.5 False 17
+match support 2 0.25 1.5 True 8
+match support 2 0.4 0.75 False 72
+match support 2 0.4 0.75 True 45
+match support 2 0.5 0.75 False 174
+match support 2 0.5 0.75 True 137
+ batch  tail  caliper  sequence  delta_ac  delta_cg_density  delta_length  select_mc  select_hmc  check_mc  check_hmc  effect_share  effect_total  effect_mc  effect_hmc   n  prop_hmc_negative  poor_support
+     1  0.25     0.75     False     1.153            -3.562         0.144      0.087       0.156    -0.135      0.163        -3.441         2.445      4.917      -2.472   9              0.889          True
+     1  0.25     1.50     False     1.221            -2.582        -0.120     -0.090       0.227    -0.340      0.258        -3.134         2.663      4.845      -2.182  17              0.765         False
+     1  0.25     1.50      True     1.060             0.352        -0.295     -0.252      -0.137    -0.375     -0.131        -2.679         2.603      4.412      -1.809   8              1.000          True
+     1  0.40     0.75     False     0.696            -1.529        -0.290     -0.087       0.050    -0.203      0.052        -1.894         1.411      2.774      -1.363  73              0.753         False
+     1  0.40     0.75      True     0.691            -0.116        -0.103      0.021       0.068    -0.039      0.005        -1.693         1.131      2.389      -1.258  46              0.761         False
+     1  0.50     0.75     False     0.442            -1.252        -0.139     -0.049       0.034    -0.144      0.016        -1.439         0.979      2.032      -1.053 174              0.713         False
+     1  0.50     0.75      True     0.412            -0.211        -0.047     -0.021       0.081    -0.080      0.082        -1.215         0.759      1.664      -0.905 141              0.674         False
+     2  0.25     0.75     False     1.377            -4.051        -0.066      0.053       0.106     0.443      0.143        -4.018         2.633      5.537      -2.904   8              1.000          True
+     2  0.25     1.50     False     1.240            -2.903        -0.207     -0.289       0.335     0.043      0.328        -3.999         2.492      5.428      -2.936  17              0.941         False
+     2  0.25     1.50      True     1.023            -0.050        -0.245     -0.273      -0.307    -0.155     -0.277        -2.698         2.735      4.546      -1.811   8              1.000          True
+     2  0.40     0.75     False     0.713            -1.900        -0.152     -0.025       0.033     0.033      0.057        -1.842         1.152      2.504      -1.353  72              0.764         False
+     2  0.40     0.75      True     0.675            -0.293        -0.146     -0.026       0.025    -0.016      0.090        -1.606         0.917      2.117      -1.200  45              0.800         False
+     2  0.50     0.75     False     0.463            -1.381        -0.066     -0.033       0.035     0.052      0.068        -1.329         0.843      1.826      -0.983 174              0.695         False
+     2  0.50     0.75      True     0.422            -0.194        -0.072     -0.052       0.051    -0.038      0.092        -1.321         0.795      1.776      -0.980 137              0.730         False
+done independent_CG 1 1299
+done independent_CG 2 1299
+metric                         hmc     mc  share  total
+method model                                           
+linear affine                0.344  0.301  0.370  0.086
+       levels_ac             0.382  0.355  0.401  0.160
+       levels_plus_response  0.735  0.701  0.748  0.450
+       levels_ref_DNA        0.393  0.319  0.406  0.105
+       levels_reference      0.524  0.455  0.526  0.235
+       levels_seq            0.414  0.346  0.428  0.139
+       levels_seq_ac         0.433  0.402  0.451  0.194
+       normal                0.496  0.438  0.509  0.244
+       quadratic             0.363  0.296  0.377  0.103
+       ref_DNA               0.188  0.217  0.257  0.083
+done complete 1 1511
+done complete 2 1511
+metric                            hmc     mc  share  total
+method    model                                           
+linear    affine                0.351  0.311  0.378  0.095
+          levels_ac             0.387  0.378  0.409  0.192
+          levels_plus_response  0.732  0.708  0.745  0.485
+          levels_reference      0.516  0.470  0.524  0.273
+          levels_seq            0.416  0.355  0.429  0.149
+          levels_seq_ac         0.432  0.420  0.453  0.224
+          normal                0.479  0.445  0.498  0.281
+          quadratic             0.368  0.305  0.381  0.109
+nonlinear affine                0.289  0.264  0.321  0.103
+          levels_plus_response  0.694  0.761  0.738  0.597
+          levels_reference      0.527  0.481  0.529  0.308
+          levels_seq            0.430  0.362  0.440  0.155
+          levels_seq_ac         0.487  0.436  0.492  0.247
+exit 0 at 2026-12-18T17:55:41Z

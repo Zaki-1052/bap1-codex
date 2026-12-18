@@ -1,0 +1,13 @@
+2026-12-18T18:26:25Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/progression/switching.py 
+5a4d8395b89d94d056cc4952d57bb2a5cc954fc5eae89c4e3186d5f61672bfd9  research/investigations/progression/switching.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/progression/switching.py", line 192, in <module>
+    g=build()
+      ^^^^^^^
+  File "/data2/codex/research/investigations/progression/switching.py", line 65, in build
+    source=read(LEG/'P12_genes.tsv.gz').reset_index(names='source_idx')
+                ^^^
+NameError: name 'LEG' is not defined
+exit 1 at 2026-12-18T18:26:33Z

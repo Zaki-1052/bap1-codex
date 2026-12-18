@@ -1,0 +1,34 @@
+2026-12-18T18:30:21Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/assay_model/compare.py adult rounded 
+ae1e513fb055c5c992c620ec0b093befda191cc9eacb44139966020d73859d35  research/investigations/assay_model/compare.py
+adult rounded genes ['original', 'binomial', 'arcsine', 'unweighted']
+adult rounded peaks ['original', 'binomial', 'arcsine', 'unweighted']
+ unit mark      model  called  higher  lower  common_with_binomial  middle_abs_pp  n_gt1
+genes   mc   original   10537    7405   3132                 10537          2.516   9418
+genes  hmc   original   11160    1914   9246                 11160          1.964   9056
+genes   mc   binomial   10568    7414   3154                 10568          2.510   9440
+genes  hmc   binomial   11166    1916   9250                 11166          1.963   9059
+genes   mc    arcsine    8353    6229   2124                  8340          2.913   7923
+genes  hmc    arcsine   10351    1653   8698                 10285          2.075   8858
+genes   mc unweighted    8061    6096   1965                  8042          2.983   7685
+genes  hmc unweighted    9531    1436   8095                  9359          2.180   8508
+genes   mc        all   20109   11805   8282                 10568          1.433  12385
+genes  hmc        all   20109    5494  14574                 11166          1.054  10342
+peaks   mc   original   15845    9220   6625                 15845          5.932  15816
+peaks  hmc   original    9126    5192   3934                  9126          4.411   9081
+peaks   mc   binomial   15876    9235   6641                 15876          5.929  15847
+peaks  hmc   binomial    9145    5202   3943                  9145          4.408   9100
+peaks   mc    arcsine   11458    7173   4285                 11375          7.084  11445
+peaks  hmc    arcsine    6530    3740   2790                  6402          5.058   6505
+peaks   mc unweighted   10615    6671   3944                 10546          7.356  10615
+peaks  hmc unweighted    5139    2815   2324                  5025          5.397   5137
+peaks   mc        all   40497   20946  19491                 15876          2.790  32066
+peaks  hmc        all   40497   21934  18521                  9145          1.683  27105
+     model  events     n  ref_events  ref_n  difference    lo    hi  odds_ratio
+  original    5913 16471        2919  19085       0.206 0.191 0.222       3.102
+  binomial    5922 16471        2924  19085       0.206 0.192 0.223       3.103
+   arcsine    4645 16471        2252  19085       0.164 0.152 0.179       2.936
+unweighted    4402 16471        2020  19085       0.161 0.150 0.175       3.081
+       all   10781 16471        8592  19085       0.204 0.186 0.222       2.314
+exit 0 at 2026-12-18T18:30:26Z

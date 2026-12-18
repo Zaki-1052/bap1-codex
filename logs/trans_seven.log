@@ -1,0 +1,20 @@
+2026-12-18T18:42:01Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/nuclear/public_cross.py 
+0f23317b0025471a0618a7282f2676e4aeb902e4a3209ff6aae1f39548c14c7f  research/investigations/nuclear/public_cross.py
+individual brd4_loss 8 165
+individual brd4_loss 14 165
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nuclear/public_cross.py", line 63, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/nuclear/public_cross.py", line 48, in main
+    reference=MAPS[u],knockdown=MAPS[v],**corr(g,h)))
+                                          ^^^^^^^^^
+  File "/data2/codex/research/investigations/nuclear/validate_reference.py", line 29, in corr
+    return dict(n=int(ok.sum()),r=pearsonr(a,b).statistic,rho=spearmanr(a,b).statistic,mean_a=a.mean(),mean_b=b.mean())
+                                  ^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/stats/_stats_py.py", line 4696, in pearsonr
+    raise ValueError('`x` and `y` must have length at least 2.')
+ValueError: `x` and `y` must have length at least 2.
+exit 1 at 2026-12-18T18:42:18Z

@@ -27,7 +27,7 @@ With the same mask in all 12 maps, 350 of 388 bins touched by the enhancer refer
 
 The contrast is clear in these libraries. Inference beyond them is limited by only three biological replicates per group, and by age being confounded with the experimental series. The smallest possible two-sided fraction among genotype allocations within either age is 2/20 = 0.10. Both age comparisons reach this limit. These are Welch-type intervals on log₂ estimates. We cannot establish that the interaction is exactly zero or resolve small changes in trajectory.
 
-The adult preference result also holds for raw contacts (−6.06% [−11.09, −0.74]) and in each chromosome omission. Using the laboratory's own domains gives −5.50% [−9.87, −0.92]. The uniform reference gives a larger adult loss at the external regions (−9.77%), with another −3.37% in the part attributable to the regions' marginal trans contacts. The factors combine by multiplication. The larger result from the uniform reference should not all be read as loss of partner selectivity. The 25 kb cross-resolution test is under way.
+The adult preference result also holds for raw contacts (−6.06% [−11.09, −0.74]) and in each chromosome omission. Using the laboratory's own domains gives −5.50% [−9.87, −0.92]. The uniform reference gives a larger adult loss at the external regions (−9.77%), with another −3.37% in the part attributable to the regions' marginal trans contacts. The factors combine by multiplication. The larger result from the uniform reference should not all be read as loss of partner selectivity. The [25 kb cross-resolution test](#the-comparison-at-25-kb) gives similar genotype effects.
 
 ### Is this a specific failure of the Etv1-dependent process?
 
@@ -51,7 +51,27 @@ The [published long-transcript lists](results/long_transcripts.tsv.gz) distingui
 
 The first two sets illustrate a pitfall. A large contrast between groups can come from the *opposite* group. Here the set with higher expression following Etv1 knockdown shows a large increase in Bap1 contact preference and still has fewer contacts than expected. We cannot attribute the entire relative change to loss from the Etv1-dependent genes. A general weakening of segregation between very different chromatin states could produce this pattern.
 
-The two groups with reduced expression after knockdown have similar **mean** preference in controls and different responses to Bap1 loss. The ratio of the first row to the last rises 8.29% [3.57, 13.22] in adults and 2.73% [1.26, 4.21] at P13. Direct interaction +5.41% [1.18, 9.82]. This comparison is exploratory. The perturbation assays distinguished FANS nuclear RNA from ribosome-associated RNA. Gene length, the distribution of baseline states, developmental change and overlap with the partner windows could differ despite these near-identical means. A gene-by-gene comparison balancing those properties is pending. The difference does not show that Brd4 causes the contact change or that transcription drives compartmentalization.
+The two groups with reduced expression after knockdown have similar **mean** preference in controls and different responses to Bap1 loss. The ratio of the first row to the last rises 8.29% [3.57, 13.22] in adults and 2.73% [1.26, 4.21] at P13. Direct interaction +5.41% [1.18, 9.82]. This comparison is exploratory. The perturbation assays distinguished FANS nuclear RNA from ribosome-associated RNA. Gene length, the distribution of baseline states, developmental change and overlap with the partner windows could differ despite these near-identical means. The [gene-by-gene comparison](../long_genes/checkpoint.md) subsequently found that which partners appear most affected depends on the masks and resolution. The difference does not show that Brd4 causes the contact change or that transcription drives compartmentalization.
+
+## The comparison at 25 kb
+
+At this resolution the 195 regions overlap 975 bins. The common filter retains 941 bins and 19.74 of the 20.475 Mb, compared with 18.355 Mb at 100 kb. Starting with the original 5 kb maps, I independently coarsened and balanced all 12 libraries. The six adult files match 60,000 sampled pixels per library from a separate cooler implementation. Among >100,000 common finite bins in each file, the 99th percentile absolute log₂ weight difference after removal of the median scale is <8 × 10⁻¹¹. All 12 maps have converged ICE weights and agree on raw totals with their source libraries. [Exact checks for each map](results/lab25.tsv) · [Mask support](results/lab25_support.tsv) · [Pixel counts](results/lab25_depth.tsv) · [Plot](figures/lab25.pdf) · [All effects](results/lab25_effects.tsv.gz).
+
+| 25 kb data | P13 | Adult | Adult versus P13 |
+|---|---:|---:|---:|
+| Control self-preference | 1.736 | 2.876 | +65.63% [53.72, 78.46] |
+| Mutant self-preference | 1.605 | 2.657 | +65.57% [57.00, 74.61] |
+| Mutant versus control | −7.58% [−14.09, −0.58] | −7.61% [−13.64, −1.16] | Interaction −0.04% [−7.19, +7.67] |
+
+The raw common-mask comparison at 25 kb also has negative point estimates, −7.29% [−17.32, +3.97] early and −6.50% [−13.09, +0.60] late. The intervals include zero. The two resolutions use the same source libraries. Thus the data favor an offset in enhancer-dense preference with most developmental strengthening retained. They provide limited evidence on the size of a small genotype-by-age interaction.
+
+The difference between Bap1 effects at the strong vs NC Etv1 groups is −0.91% [−5.53, 3.94] in adults, consistent with the weak 100 kb result. The published Brd4-loss and Etv1-loss transcript regions start with almost identical adult preference (1.4155 vs 1.4158). Bap1 effects are −10.06% vs −0.62%, respectively. The ratio of the *Etv1 to Brd4* groups changes +10.50% [6.85, 14.27], with a +6.78% [3.56, 10.11] genotype-by-age interaction. These are the original span-weighted comparisons. The [balanced gene scores](../long_genes/results/resolution_summary.tsv) show why they do not by themselves establish a mechanism specific to a particular class of trans partners.
+
+### What did the other perturbations do in their own Hi-C experiment?
+
+I retrieved three additional public merged maps for Brd4 at day 8 and day 14, and Top1/2b at day 8. In the gene windows, the calculated versus published day-14 log₂ response ranks for Brd4 and Etv1 loss groups correlate at .863 and .878, respectively. The corresponding correlations of the underlying control and perturbation scores exceed .99 in both groups. The Etv1 gain set is less well recovered (change ρ = .600). Its panel provides only day 14. The day-14 Brd4 map has a different sequencing set label (B) than the released control (A). Use as a check on the public scores, with no new individual biological variance estimate.
+
+In a shared 88,023-bin mask, the day-14 Brd4 perturbation changes preference of the Brd4-loss transcript regions for enhancer-dense partners by +.010 log₂, even though the selected RNA changes are negative. The corresponding comparison of Etv1 perturbation at Etv1-loss genes is −.080 log₂. At day 8 those changes are −.028 and −.030. This illustrates a limitation of treating changes in RNA as proof of a particular contact shift. Experimental timing, assay, cohort and perturbation differ from those in Bap1. [Control and perturbation comparisons](results/transcript_checks.tsv) · [Individual transcript values](results/transcript_scores.tsv.gz) · [Seven-map comparisons](results/public_seven.tsv.gz) · [Reproduction](reproduction.md).
 
 ## Methods
 

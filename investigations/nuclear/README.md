@@ -1,7 +1,7 @@
 <!-- investigations/nuclear/README.md -->
 # Are the affected long genes in the same parts of the nucleus?
 
-**Start with [the two DNA trajectories](timing.md) and [altered contact preferences](trans.md).** The first 100 kb trans results and the comparison against public Etv1 maps are ready. The 25 kb cross-resolution check and transcript comparisons are in progress. [Reproduction steps](reproduction.md). [Predictions before examining overlap](../../memory/hypotheses.md). The central scientific opportunity here is to place methylation, chromatin and transcription at loci defined in separate measurements of normal cerebellar development and perturbations of Etv1 and Brd4. The laboratory already knows that many of the longest genes and strongest enhancers are affected.
+**Start with [the two DNA trajectories](timing.md) and [altered contact preferences](trans.md).** The first 100 kb trans results and the comparison against public Etv1 maps are ready. The [25 kb comparison](trans.md#the-comparison-at-25-kb) and [same-gene follow-up](../long_genes/checkpoint.md) test that interpretation. [Reproduction steps](reproduction.md). [Predictions before examining overlap](../../memory/hypotheses.md). The central scientific opportunity here is to place methylation, chromatin and transcription at loci defined in separate measurements of normal cerebellar development and perturbations of Etv1 and Brd4. The laboratory already knows that many of the longest genes and strongest enhancers are affected.
 
 ## Prior work in the lab
 
