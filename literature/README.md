@@ -1,0 +1,32 @@
+<!-- research/literature/README.md -->
+# What previous experiments establish
+
+The [bibliographic table](resolved.tsv) gives DOI, PubMed ID, indexed title, author list and journal. [Minto et al.](zic.tsv) is in a second table. I searched for neuronal chromatin maturation, enhancer 5hmC and 5mC profiles, TET perturbation, recognition of histone marks by DNMT3A and cell-specific methylome references. These are targeted searches. They cannot establish an absence of prior work.
+
+## Developmental chromatin
+
+[Parmar et al., PLOS Genetics, 2025](https://doi.org/10.1371/journal.pgen.1011843) mapped multiple histone marks across normal cerebellar maturation. Their H2AK119ub signal has a substantial euchromatic component, and a large fraction of its genomic distribution does not coincide with H3K27me3. The distinction between age and genotype matters here. A locus gaining ubiquitin with normal maturation can respond to Bap1 deletion in either direction.
+
+[Frank et al., Nature Neuroscience, 2015](https://doi.org/10.1038/nn.3995) used DNase, ChIP and RNA measurements across postnatal cerebellum and differentiated granule cultures. Their enhancer tests at selected loci and Zic knockdowns support functional involvement of a subset of sites. They observed that loss of activity and loss of accessibility need not occur at the same developmental stage. We use their independent reference sites to ask whether the mutant changes the contrast between regulatory cohorts. See [the external developmental investigation](../investigations/development/README.md).
+
+[Minto et al., BMC Biology, 2024](https://doi.org/10.1186/s12915-024-01989-9) reused the in vivo Zic ChIP and cultured-neuron perturbation expression data, with added Zic binding and 3D links. They found that binding and transcription do not move in lockstep. Their early and late Zic sites also differ in nearby motifs, including bHLH factors early and stimulus-linked factors late. We treat their annotations as an external definition of normal regulatory history. Their cell culture KD contrast and in vivo Bap1 mutation are different perturbations. [Ramesh et al., eLife, 2023](https://doi.org/10.7554/eLife.86273) independently studied postmitotic H3K27me3 dynamics, including a Kdm6b perturbation. H3K27me3 changes alone cannot establish the direction of cell maturation.
+
+## Hydroxymethylation at enhancers
+
+[Mellén, Ayata and Heintz, PNAS, 2017](https://doi.org/10.1073/pnas.1708044114) connected 5hmCG accumulation at expressed granule-cell genes with the distribution and binding specificity of MeCP2. Their discussion of 5hmCA around enhancers concerns a different sequence context from our CG profiles. [Colquitt et al., Neuron, 2014](https://doi.org/10.1016/j.neuron.2014.07.013) reported Dnmt3a-dependent modification near enhancers in olfactory sensory neurons. These findings provide a rationale for testing centers separately from flanks. Neither is a Bap1 loss experiment.
+
+[Stoyanova et al., eLife, 2021](https://doi.org/10.7554/eLife.66973), particularly figures 2 and 4, is a caution against reading an absolute 5hmCG increase as evidence of increased oxidation. Purkinje cells losing Tet1/2/3 postnatally retained more of both 5mCG and 5hmCG at sites that normally became more accessible and lost both modifications. Their timing allows earlier 5hmCG to persist. The knockout uses a different lineage, a later onset and paired BS/OxBS chemistry. We therefore ask about a possible spatial analogy. The existing section 26 code correctly uses [GSE166423](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166423) but misattributes that series to López-Moyado in a comment.
+
+## Recruitment versus catalytic activity
+
+[Gu et al., Nature Genetics, 2022](https://doi.org/10.1038/s41588-022-01063-6) characterized DNMT3A1 isoform requirements and the effect of N-terminal loss, with evidence for binding around bivalent promoters in mouse cortex. [Chen et al., Nature Communications, 2024](https://doi.org/10.1038/s41467-024-50526-3) used structural, biochemical and reconstituted cell experiments to examine recognition of H2AK119ub nucleosomes, with a potential overlap with the JARID2 interface. These support a recruitment hypothesis. Neither measures the sequence of events in mutant cerebellum.
+
+[Wapenaar et al., EMBO Reports, 2024](https://doi.org/10.1038/s44319-024-00306-3) separated binding from enzymatic stimulation in reconstituted nucleosomes. H2AK119ub promoted binding and H3K36me2 stimulated catalysis under their conditions. The two effects can coexist. The construct, assay and comparison with binding-defective proteins differ from Chen et al. It is unsafe to assume that at every locus an increase in binding to the substrate creates a proportional gain in DNA methylation. [Wheeler et al.](https://doi.org/10.1186/s13072-025-00650-1) found that enhancer and promoter responses to perturbing this system in human embryonic stem cells and patient blood can diverge. None of these studies permits a direct inference of DNMT3A recruitment from a steady-state DNA modification map.
+
+## External reference and methods
+
+[Liu et al., Nature, 2023](https://doi.org/10.1038/s41586-023-06805-y) profiled DNA methylation across adult mouse brain regions. We linked their supplementary cell annotations to [GSE213262](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213262) and its subseries. These male P56 reference nuclei help test cell-type mixture explanations of total bisulfite-resistant CG. Their cell counts are an atlas sampling scheme, not an estimate of the proportions in our preparations.
+
+[NEB's EM-seq controls](https://www.neb.com/en/faqs/what-levels-of-conversion-are-typical-with-the-control-dnas-supplied-in-the-em-seq-kit) and [biomodal's interpretation guide](https://software-docs.biomodal.com/projects/data-interpretation-guide/en/1.5/reference.html) describe distinct control chemistries. See the [read-level control investigation](../investigations/assay_qc/README.md). Detailed methodological and companion references reside in the individual investigations.
+
+[Reading-copy code](get_papers.py) · [Successful public retrieval](../logs/lit_read.log) · [Zic retrieval](../logs/zic_lit.log). An initial Europe PMC full-text endpoint returned 503 for some queries. The public NIH PMC archive supplied these reading copies. Article texts remain in working storage for reading only. No unpublished data were submitted for external searches.

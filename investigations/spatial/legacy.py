@@ -1,7 +1,7 @@
 # investigations/spatial/legacy.py
 """Reconstruct the legacy peak, directional and gene comparisons and release per-library observations."""
 from pathlib import Path
-from scipy.stats import spearmanr, fisher_exact
+from scipy.stats import spearmanr
 from scipy.stats.contingency import odds_ratio
 from common import *
 from regions import source,sources,clean
@@ -17,8 +17,7 @@ MOD=["mc","hmc"]
 def historical():
     project=E/"plots/visualizations"
     f=[project/"tables"/f"102_k119ub_{n}.tsv" for n in ["enrichment_fisher","peak_dmr_summary","quadrant_analysis"]]
-    f+=[one(project/"102_k119ub_peak_methylation", f"102{k}*/*.pdf")
-        for k in ["e","k_mc_vs_k119ub_scatter/.."] if k=="e"]
+    f+=[one(project/"102_k119ub_peak_methylation","102e*/*.pdf")]
     f+=[project/"102_k119ub_peak_methylation/102k_mc_vs_k119ub_scatter/102k_mc_vs_k119ub_scatter.pdf",
         E/"viz_sections/section_102_k119ub_peak_methylation.R"]
     for path in f:

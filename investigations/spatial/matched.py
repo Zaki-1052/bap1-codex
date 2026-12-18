@@ -62,6 +62,12 @@ def extract_panel(name):
     n=np.column_stack(counts)
     p=np.stack(rates,axis=1)
     # Direct core vs disjoint shoulder contrast, region by region.
+    # BigWig values have exactly three decimal places. Recover their integer sums to prevent
+    # near-zero sign flips from floating-point subtraction in the flanks.
+    expressed=p*n[:,:,None,None]*1000
+    assert np.nanmax(abs(expressed-np.rint(expressed)))<.1
+    denom=np.where(n==0,np.nan,n)[:,:,None,None]
+    p=np.rint(expressed)/(denom*1000)
     return meta,n,components(100*p)
 
 def adjust_ols(Y, X, k):
@@ -124,7 +130,7 @@ def nonoverlap(meta):
     for chrom,idx in meta.groupby("chrom").indices.items():
         order=idx[np.argsort(meta.center.to_numpy()[idx])]
         dx=np.diff(meta.center.to_numpy()[order])
-        out[order]=np.r_[np.inf,dx].__gt__(4000) & np.r_[dx,np.inf].__gt__(4000)
+        out[order]=(np.r_[np.inf,dx]>4000) & (np.r_[dx,np.inf]>4000)
     return out
 
 def first_pass():
@@ -168,10 +174,12 @@ def summary(name):
             head=dict(assay=name,group=direction,subset=subset,n=len(idx))
             core,flank=p[idx,0],p[idx,2]
             core_delta,flank_delta=[describe(group_means(a))[:,1] for a in [core,flank]]
+            core_delta=np.round(core_delta,7)
+            flank_delta=np.round(flank_delta,7)
             for j,mark in enumerate(MARKS):
                 a,b=core_delta[:,j],flank_delta[:,j]
-                au=core[:,12:16,j]-core[:,8:12,j]
-                bu=flank[:,12:16,j]-flank[:,8:12,j]
+                au=np.round(core[:,12:16,j]-core[:,8:12,j],7)
+                bu=np.round(flank[:,12:16,j]-flank[:,8:12,j],7)
                 av=(au[:,0]+au[:,2])/2;aw=(au[:,1]+au[:,3])/2
                 bv=(bu[:,0]+bu[:,2])/2;bw=(bu[:,1]+bu[:,3])/2
                 concordance.append({**head,"mark":mark,"core_up_flank_down":((a>0)&(b<0)).sum(),

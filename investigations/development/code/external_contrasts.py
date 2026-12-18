@@ -165,7 +165,8 @@ def run_panel(panel):
                     stage_changes.append({**tag,"mark":mark,"younger_stage":age,"method":method,**interaction})
             fractions={win:y}
             if win=="local":
-                fractions.update(flank=flank,core_matched=np.where(np.isfinite(flank),prev,np.nan),core_minus_flank=prev-flank)
+                fractions.update(flank=flank,flank_matched=np.where(np.isfinite(prev),flank,np.nan),
+                                 core_matched=np.where(np.isfinite(flank),prev,np.nan),core_minus_flank=prev-flank)
             for region,mat in fractions.items():
                 for label,k in [("early",i),("late",j)]:
                     sel=k[np.isfinite(mat[k]).all(axis=(1,2))]

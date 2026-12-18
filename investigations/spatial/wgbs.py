@@ -1,24 +1,12 @@
 # investigations/spatial/wgbs.py
 """Compare shallow WGBS to evoC changes, testing both all read and site-matched estimates."""
-from itertools import product
 from site_panel import *
 
 REGIONS=["core","inner","flank","outer"]
 PAIRS=[(i,j) for i,j in product([0,1],[2,3])]
-def counts_at_peaks(x,g):
-    return np.bincount(x,weights=g,minlength=int(x.max()+1))
-
-def add_sums(counters,k,values,idx):
-    if k not in counters:
-        counters[k]=np.zeros((4,4,3,max_id),dtype="f8")
-    for i,v in enumerate(values):
-        np.add.at(counters[k][i],(idx[0],idx[1],idx[2]),v)
-
 def wgbs_by_locus():
-    global max_id
     anchors=load_anchors()
     max_id=len(anchors)
-    # Each argument to add_sums is a set of four measurements, one entry for each CpG occurrence.
     # The last axis indexes actual row IDs. The three statistics are count, BS numerator, evoC sum.
     # Explicit arrays keep genomic overlaps distinct from independent biological replication.
     library=np.zeros((4,4,3,max_id),dtype="f8")

@@ -104,6 +104,6 @@ def main():
     if args.limit:z=z.iloc[:args.limit]
     with ThreadPoolExecutor(args.workers) as pool:
         rows=list(pool.map(transfer,z.itertuples()))
-    write(pd.DataFrame(rows), TAB/("reference_first.tsv" if args.limit else "reference_provenance.tsv"))
+    write(pd.DataFrame(rows), TAB/(f"reference_first_{args.limit}.tsv" if args.limit else "reference_provenance.tsv"))
 
 if __name__=="__main__":main()

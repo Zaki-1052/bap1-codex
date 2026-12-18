@@ -1,0 +1,67 @@
+2026-12-18T14:02:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/development/code/preference_controls.py 
+ce0b0a59e870813012117a89b529ccb90d5efafa2d2b864e9fbd689558eaf612  research/investigations/development/code/preference_controls.py
+             method       stage   delta       lo      hi  p_perm
+          raw_ratio         P12  0.3523   0.1754  0.5293  0.0556
+          raw_ratio       adult -0.5084  -0.7396 -0.2771  0.0079
+          raw_ratio interaction -0.8607  -1.1172 -0.6042     NaN
+subtract_background         P12  0.4141   0.1926  0.6355  0.0556
+subtract_background       adult -0.8876  -1.2042 -0.5710  0.0079
+subtract_background interaction -1.3017  -1.6534 -0.9499     NaN
+    background_only         P12  0.2256   0.1339  0.3173  0.0556
+    background_only       adult -0.1298  -0.4070  0.1474  0.3095
+    background_only interaction -0.3554  -0.6341 -0.0767     NaN
+   local_enrichment         P12  0.1267   0.0275  0.2260  0.0556
+   local_enrichment       adult -0.3785  -0.5287 -0.2284  0.0079
+   local_enrichment interaction -0.5053  -0.6695 -0.3411     NaN
+           winsor99         P12  0.3524   0.1762  0.5287  0.0556
+           winsor99       adult -0.5114  -0.7423 -0.2805  0.0079
+           winsor99 interaction -0.8638  -1.1196 -0.6080     NaN
+               rank         P12  5.0739   2.4662  7.6817  0.0556
+               rank       adult -4.8279  -5.4907 -4.1650  0.0079
+               rank interaction -9.9018 -12.5024 -7.3012     NaN
+                log         P12  0.2761   0.1141  0.4381  0.0556
+                log       adult -0.5252  -0.7919 -0.2585  0.0079
+                log interaction -0.8013  -1.0868 -0.5158     NaN
+     inverse_normal         P12  0.1526   0.0667  0.2385  0.0556
+     inverse_normal       adult -0.1306  -0.1629 -0.0983  0.0079
+     inverse_normal interaction -0.2832  -0.3692 -0.1971     NaN
+        subset  n_bins stage    method     wt    mut  delta  minimum  maximum  folds
+            AC       1   P12 raw_ratio -1.133 -0.781  0.352    0.286    0.418      4
+            AC       1 adult raw_ratio  2.901  2.393 -0.508   -0.564   -0.464     10
+            AC      50   P12 raw_ratio -0.062  0.212  0.274    0.223    0.330      4
+            AC      50 adult raw_ratio  0.209 -0.095 -0.304   -0.359   -0.282     10
+AC_bothCulture       1   P12 raw_ratio -1.069 -0.722  0.347    0.267    0.427      4
+AC_bothCulture       1 adult raw_ratio  2.567  2.130 -0.437   -0.473   -0.408     10
+AC_bothCulture      50   P12 raw_ratio -0.058  0.198  0.255    0.194    0.320      4
+AC_bothCulture      50 adult raw_ratio  0.179 -0.034 -0.214   -0.252   -0.201     10
+    AC_bothDHS       1   P12 raw_ratio -1.071 -0.763  0.308    0.237    0.378      4
+    AC_bothDHS       1 adult raw_ratio  2.317  1.824 -0.492   -0.533   -0.447     10
+    AC_bothDHS      50   P12 raw_ratio -0.056  0.153  0.209    0.160    0.265      4
+    AC_bothDHS      50 adult raw_ratio  0.163 -0.129 -0.293   -0.329   -0.278     10
+     AC_noCTCF       1   P12 raw_ratio -1.143 -0.785  0.358    0.298    0.418      4
+     AC_noCTCF       1 adult raw_ratio  2.987  2.462 -0.525   -0.583   -0.479     10
+     AC_noCTCF      50   P12 raw_ratio -0.063  0.215  0.278    0.232    0.327      4
+     AC_noCTCF      50 adult raw_ratio  0.223 -0.086 -0.310   -0.365   -0.279     10
+      AC_noZic       1   P12 raw_ratio -0.852 -0.542  0.311    0.261    0.360      4
+      AC_noZic       1 adult raw_ratio  2.559  2.148 -0.412   -0.516   -0.314     10
+      AC_noZic      50   P12 raw_ratio -0.069  0.194  0.263    0.214    0.311      4
+      AC_noZic      50 adult raw_ratio  0.206 -0.168 -0.373   -0.428   -0.325     10
+    AC_sameDHS       1   P12 raw_ratio -1.230 -0.796  0.434    0.360    0.508      4
+    AC_sameDHS       1 adult raw_ratio  3.443  2.976 -0.467   -0.530   -0.409     10
+    AC_sameDHS      50   P12 raw_ratio -0.073  0.279  0.352    0.293    0.417      4
+    AC_sameDHS      50 adult raw_ratio  0.253 -0.017 -0.271   -0.349   -0.201     10
+           DHS       1   P12 raw_ratio -0.395 -0.218  0.177    0.137    0.216      4
+           DHS       1 adult raw_ratio  2.220  2.008 -0.212   -0.284   -0.135     10
+           DHS      50   P12 raw_ratio -0.030  0.114  0.143    0.107    0.178      4
+           DHS      50 adult raw_ratio  0.038  0.134  0.096    0.023    0.178     10
+           Zic       1   P12 raw_ratio -0.450 -0.321  0.129    0.086    0.172      4
+           Zic       1 adult raw_ratio  3.140  2.609 -0.531   -0.578   -0.486     10
+           Zic      50   P12 raw_ratio -0.026  0.041  0.067    0.021    0.113      4
+           Zic      50 adult raw_ratio  0.117  0.109 -0.008   -0.053    0.023     10
+ Zic_neitherAC       1   P12 raw_ratio -0.330 -0.375 -0.045   -0.069   -0.021      4
+ Zic_neitherAC       1 adult raw_ratio  1.278  1.076 -0.201   -0.372    0.004     10
+ Zic_neitherAC      50   P12 raw_ratio -0.047 -0.094 -0.047   -0.073   -0.021      4
+ Zic_neitherAC      50 adult raw_ratio  0.210  0.045 -0.165   -0.242   -0.102     10
+exit 0 at 2026-12-18T14:02:37Z
