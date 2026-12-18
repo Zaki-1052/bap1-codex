@@ -65,7 +65,7 @@ A pre-specified prediction was that WGBS should show an increase in total modifi
 
 * At closing centers, all four two-by-two comparisons between pilot libraries gave a positive change over shared CG dyads, +5.71 to +10.86 points by site. Using equal peak weights gave +8.31 to +11.82. Each comparison covers only 324–1,381 peaks. Flanking effects were smaller (+2.50 to +4.67 by site).
 * At opening centers, three pairwise estimates were negative and one positive (range −7.10 to +1.33 points). Restricting to sites covered in all four libraries leaves just 260 CG occurrences at 157 gain peaks and 122 at 84 loss peaks. Estimates there are −0.91 and +11.34, respectively.
-* Pilot IDs 3139 and 3391 also appear in the male control and mutant batch 1 evoC pools. The four pairings reuse two animals per genotype. This is supporting evidence from another chemistry, with partial animal overlap and uneven coverage. Sample 3139 is unusually high at many normally accessible centers. The sign at gain sites deserves further verification.
+* Pilot IDs 3139 and 3391 occur in adult batch 1, and 3200 and 3201 in [adult batch 2](../cohorts/README.md). The four pairings reuse two animals per genotype. This is supporting evidence from another chemistry, with all four pilot mice shared and uneven coverage. Sample 3139 is unusually high at many normally accessible centers. The sign at gain sites deserves further verification.
 
 [Per-library read counts](results/wgbs_library.tsv) · [Pairwise identical sites](results/wgbs_pair.tsv) · [Four-way overlap](results/wgbs_all_four.tsv) · [Pilot code](wgbs.py) · [Raw-count alignment](../../code/core/pack_wgbs.py)
 

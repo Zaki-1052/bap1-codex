@@ -3,7 +3,7 @@
 
 **Interim findings.** The direction of the 5hmCG response changes within a few hundred bases of a regulatory center. A second distinction appears at 25 kb. H2AK119ub tracks how much CG modification is present, while nuclear RNA and the Hi-C compartment score track how much of that modification is 5hmCG. The data explain why a locus can gain both modifications at its center while a gene containing it gains 5mCG and loses 5hmCG. They do not settle the causal order.
 
-I recommend starting with the [independent ATAC collections](investigations/specificity/figures/specificity.pdf), [cell-state comparisons](investigations/lineage/figures/states.pdf) and [regional effects](investigations/contacts/figures/cg_axes.pdf). All genotype differences refer to mutant minus control in Math1-Cre cerebellum. The current CG summary uses the sum of classified calls. Separate full modified counts including unclassified calls are still pending for adults.
+I recommend starting with the [independent ATAC collections](investigations/specificity/figures/specificity.pdf), [cell-state comparisons](investigations/lineage/figures/states.pdf) and [regional effects](investigations/contacts/figures/cg_axes.pdf). All genotype differences refer to mutant minus control in Math1-Cre cerebellum. The [mouse and library crosswalk](investigations/cohorts/README.md) connects all 24 adult evoC contributors to the deep EM pools, and all 12 batch 2 animals to both H3K36 experiments. Each evoC library represents a pool of three. Adult batch 2 could be substantially older than its P60 analysis label. The current CG summary uses the sum of classified calls. Separate full modified counts including unclassified calls are still pending for adults.
 
 ## 1. Is the adult genotype effect a delay?
 
@@ -15,7 +15,7 @@ In the same external sets, the adult spatial 5hmCG contrast differs by **5.58 pe
 
 ## 2. Why the window matters
 
-At 3,782 sites with lower adult accessibility in mutants, the mutant 5hmCG fraction increases by **5.15 points within ±200 bp** and falls by **2.34 points 0.5–2 kb away**. 5mCG increases by about 6.95 points in both windows. Among these sites 2,218 show the estimated 5hmCG pattern individually, and 192 show its reverse. At sites gaining accessibility, both spatial directions reverse on average with smaller magnitudes. A shallow bisulfite pilot supports larger gains of total modified CG at closing centers than in their flanks. Two mice contributed to both assays.
+At 3,782 sites with lower adult accessibility in mutants, the mutant 5hmCG fraction increases by **5.15 points within ±200 bp** and falls by **2.34 points 0.5–2 kb away**. 5mCG increases by about 6.95 points in both windows. Among these sites 2,218 show the estimated 5hmCG pattern individually, and 192 show its reverse. At sites gaining accessibility, both spatial directions reverse on average with smaller magnitudes. A shallow bisulfite pilot supports larger gains of total modified CG at closing centers than in their flanks. The [pooling records](investigations/cohorts/README.md) place all four pilot mice in the adult evoC cohort.
 
 ![Accessible element profiles](investigations/spatial/figures/paired_profiles.png)
 
@@ -54,7 +54,7 @@ Thirty-three mutant evoC reads carry shared junctions. The same junctions occur 
 ## 6. Corrections to review before using existing results
 
 * In the EC2 [Hi-C panel 4G](investigations/contacts/audit.md), H3K27me3 direction labels were reversed. The corrected adult gain bins have more positive control PC1 than loss bins. The current 3 × 3 loop tables reproduce with TMM.
-* The [adult nuclear RNA results](investigations/rna/REPORT.md) do not support the proposed reduction of Tet1, Tet2 and Tet3 transcripts. TET protein, activity and recruitment remain unresolved. The [early RNA workbooks](investigations/rna/tables/p12_workbook_gene_comparison.tsv) differ by one mutant library.
+* The [adult nuclear RNA results](investigations/rna/REPORT.md) do not support the proposed reduction of Tet1, Tet2 and Tet3 transcripts. TET protein, activity and recruitment remain unresolved. The [early RNA workbooks](investigations/rna/tables/p12_workbook_gene_comparison.tsv) differ by one mutant library. [All ten deposited libraries](investigations/rna/tables/p12_workbook_salmon_library_matches.tsv) match the version containing mut3.
 * Some genotype reference BigWigs are [single numbered examples](results/core/reference_identity.tsv). Primary genotype analyses here use replicate tracks where available. [ABC recovery](investigations/contacts/abc.md) also found contact and activity values set to zero when a promoter crossed an eligibility threshold.
 
 ## 7. What is still being tested?

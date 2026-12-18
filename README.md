@@ -8,7 +8,7 @@ Start with [the findings](FINDINGS.md). The most useful comparisons so far are [
 These are interim results. Estimates refer to mutant minus control cerebellum unless stated. The internal comparisons do not establish a molecular mechanism. See [the latest status](STATUS.md) and [open questions](PLAN.md).
 
 * [Research memory](memory/MEMORY.md), [hypotheses and outcomes](memory/hypotheses.md) and [continuation](CONTINUATION.md)
-* [Shared measurement methods](code/core/README.md), [input inventory](manifests/inputs.tsv), [retained data](manifests/retained_files.tsv) and [environments](environments/)
+* [Cohorts and shared animals](investigations/cohorts/README.md), [shared measurement methods](code/core/README.md), [input inventory](manifests/inputs.tsv), [retained data](manifests/retained_files.tsv) and [environments](environments/)
 * [Literature](literature/README.md), [first outside critique](reviews/design/assessment.md) and [scope at launch](setup/README.md)
 * [RNA](investigations/rna/REPORT.md), [non-CG and MeCP2-GST](investigations/noncg/README.md), [contacts](investigations/contacts/README.md), [cell-state references](investigations/lineage/README.md), [composition](investigations/composition/README.md), [raw alignments](investigations/fragments/README.md) and [Polycomb](investigations/polycomb/README.md)
 
