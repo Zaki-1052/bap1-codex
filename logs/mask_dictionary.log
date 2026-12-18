@@ -1,0 +1,10 @@
+2026-12-18T20:50:16Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/dictionary.py 
+5446d342b677f47c21bd4d89d56801c3d25890ec6f6ce7843f3af15bff55c854  research/investigations/masking/dictionary.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/masking/dictionary.py", line 11, in <module>
+    assert chrom==seq.references[len(rows)] and int(attr['LN'])==seq.get_reference_length(chrom)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T20:50:31Z

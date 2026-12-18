@@ -1,0 +1,16 @@
+2026-12-18T20:46:03Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/index.py 
+1d4f98b37ddf4677b96541141f15832d293dbf5d21c82a77e4fcb29125def623  research/investigations/masking/index.py
+['curl', '-fsSL', '--retry', '4', '--retry-connrefused', '--connect-timeout', '30', '--max-time', '3600', '--continue-at', '-', '--output', '/data2/codex/work/scratch/masking/mm10.zip', 'https://genome-idx.s3.amazonaws.com/bt/mm10.zip']
+archive e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033
+mm10.1.bt2 888464705 b56fe18673a92a32c0b0ac92e142773e579b32b22d2e66a8325a3f83938e43e3
+mm10.2.bt2 663195880 e44a5d3d633eacdd8e03666d5bcc9e65feb641478f69e7a136bad2960d542cd4
+mm10.3.bt2 6119 620734a27d24162b9a0f0b743867dbb0ecb6eb04d5fce2a727acf59e684dd35b
+mm10.4.bt2 663195875 94b1a1525fa6c6c4f71c046297bc7ee988d0242b78544749f98b7a621e5b430b
+mm10.rev.1.bt2 888464705 76d67a060a2eda8aa4326f0b75a3848636fdae312336a64a2ef4b82113e02cfd
+mm10.rev.2.bt2 663195880 f502d3826f0186215eac8d00f6542a387df99b953ef4ad8f260f5ab75eb0214c
+mm10.dict 9414 80211121aaf7e61447bdebc2147d5d762b4432e9c2b24d7d8b294ab749eca9fa
+mm10.manifest.json 1040 3507913120451471c40ccf2fab041350617d652abfc5410a0b737d2cdd47c94c
+{'actual_extension': 'bt2', 'assembly': 'mm10', 'builder': 'aws-indexes:metadata-backfill', 'built_utc': '2026-05-28T20:43:51Z', 'command': 'unknown', 'date': '2026-05-28', 'expected_extension': 'bt2', 'id': 'mm10', 'index_base': 'mm10', 'inputs': [{'md5': 'db005b65828db31735f384e4c5787be5', 'path': 'source.fa.gz'}], 'notes': 'UCSC mm10 Metadata-only backfill; index .bt2 shards unchanged from s3://genome-idx/bt; original bowtie2-build version/date/command not recorded.', 'outputs': ['mm10.1.bt2', 'mm10.2.bt2', 'mm10.3.bt2', 'mm10.4.bt2', 'mm10.rev.1.bt2', 'mm10.rev.2.bt2', 'mm10.dict', 'mm10.zip', 'mm10.md5', 'mm10.build.txt', 'mm10.manifest.json'], 'schema_version': '1.0', 'source': 'UCSC', 'source_urls': ['https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/mm10.fa.gz'], 'species': 'Mouse', 'threads': 'unknown', 'tool': 'bowtie2-build', 'tool_version': 'unknown', 'tool_version_output': 'unknown'}
+exit 0 at 2026-12-18T20:49:48Z

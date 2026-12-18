@@ -1,0 +1,38 @@
+2026-12-18T20:43:33Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/verify_cross.py 
+d5f3e2ac1f27fd719f86799b1dac0ad7ecc45d28b94a90541c65747c952efa00  research/investigations/ring_dna/verify_cross.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+            column    n  original_max_error  original_errors_over_1e_minus5    max_after
+               P12 4644            1.164005                            4643 7.400000e-08
+            P12_se 4644            0.265303                            4644 3.018069e-08
+            P12_lo 4644            1.599367                            4644 9.938076e-08
+            P12_hi 4644            1.494402                            4644 8.966225e-08
+             adult 4644            2.928674                            4644 7.500001e-08
+          adult_se 4644            1.433424                            4644 3.697104e-08
+          adult_lo 4644            5.803153                            4644 1.255463e-07
+          adult_hi 4644            4.554995                            4644 1.037369e-07
+   age_interaction 4644            2.693967                            4643 1.050000e-07
+age_interaction_se 4644            1.438656                            4644 2.968117e-08
+age_interaction_lo 4644            5.115457                            4644 1.142979e-07
+age_interaction_hi 4644            5.403900                            4644 1.225884e-07
+                                n       mean  below_both
+ring_direction ac_direction                             
+gain           gain            20  -3.369132           3
+               loss            87   8.895121           3
+               none           357  -4.776328         113
+               other           20  -1.772849           3
+loss           loss            45  14.067064           0
+               none            18   2.944661           2
+               other           34   1.310441           0
+none           gain            62  -3.428476          11
+               loss          1333  11.960740           7
+               none          8687   2.258735         524
+               other          485   3.877972          10
+other          gain           127  -1.128010          10
+               loss          1513   6.899633          10
+               none          1225  -0.526987         125
+               other         1554   1.025439          36
+checked arithmetic 4644 rows 773 external 7736 frequency
+exit 0 at 2026-12-18T20:43:44Z

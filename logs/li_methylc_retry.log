@@ -1,0 +1,63 @@
+2026-12-18T20:40:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/ring_dna/li_sources.py 
+5c02328b785f15ded9589a00ee06f7a9fb8bdb978a5db35a517a7fbffd2f4181  research/investigations/ring_dna/li_sources.py
+{'P0_Control_rep1': (1, 732805740), 'P0_Control_rep2': (1, 598297586), 'P0_Control_rep3': (1, 751769774), 'P0_Control_rep4': (1, 741530088), 'P0_Control_rep5': (1, 639781736), 'P0_Control_rep6': (1, 715518846), 'P0_Dnmt3a_cKO_rep1': (1, 674542776), 'P0_Dnmt3a_cKO_rep2': (1, 777931786), 'P39_Control_rep1': (2, 2342629134), 'P39_Control_rep2': (2, 2105796724), 'P39_Dnmt3a_cKO_rep1': (2, 1998271048), 'P39_Dnmt3a_cKO_rep2': (2, 2000137628)}
+       gsm                           title  pooled  raw_reads       size
+GSM6346236    MethylC-seq_P39_Control_rep1       2 2342629134 4812194475
+GSM6346237    MethylC-seq_P39_Control_rep2       2 2105796724 4796719632
+GSM6346238 MethylC-seq_P39_Dnmt3a_cKO_rep1       2 1998271048 4494915079
+GSM6346239 MethylC-seq_P39_Dnmt3a_cKO_rep2       2 2000137628 4502576468
+GSM5050891     MethylC-seq_P0_Control_rep1       1  732805740 4264706478
+GSM5050892     MethylC-seq_P0_Control_rep2       1  598297586 4179354293
+GSM5050893     MethylC-seq_P0_Control_rep3       1  751769774 4275161071
+GSM5050894     MethylC-seq_P0_Control_rep4       1  741530088 4256490217
+GSM5050895     MethylC-seq_P0_Control_rep5       1  639781736 4203879475
+GSM5050896     MethylC-seq_P0_Control_rep6       1  715518846 4244026260
+GSM5050897  MethylC-seq_P0_Dnmt3a_cKO_rep1       1  674542776 4219810150
+GSM5050898  MethylC-seq_P0_Dnmt3a_cKO_rep2       1  777931786 4285470001
+total bytes 52535303599
+GSM6346236 32768 ['10\t3100006\t+\tCTC\t0\t1\t0', '10\t3100008\t+\tCAC\t0\t2\t0', '10\t3100010\t+\tCCT\t0\t2\t0', '10\t3100011\t+\tCTG\t0\t3\t0']
+GSM5050891 32768 ['10\t3100006\t+\tCTC\t0\t1\t0', '10\t3100008\t+\tCAC\t0\t1\t0', '10\t3100010\t+\tCCT\t0\t1\t0', '10\t3100011\t+\tCTG\t0\t1\t0']
+GSE141587_ChIPseq_differential_H3K27me3_P39_Dnmt3aCKO_vs_P39_Control_up.bed.gz chr2	116315200	116327399	DB_H3K27me3_cKO_DEseq2_up_2|7.08|4.12|2.96
+GSE141587_MethylCseq_P0_Control_DMVs.bed.gz chr1	4489015	4499996	UMR_6|310|310|1303|49821|0.02615362999538347	0.008843237734697439	.
+GSE141587_MethylCseq_P0_Control_vs_P39_Control_CG_DMR_delta0.3_P0_Control_hypo.bed.gz chr1	3191499	3192142	P0vsP39_P0_hypo_dmr_22|5|0.538|0.842	0	.
+GSE141587_MethylCseq_P0_Control_vs_P39_Control_CG_DMR_delta0.3_P39_Control_hypo.bed.gz chr1	3118935	3119397	P0vsP39_P39_hypo_dmr_15|6|0.551|0.157	0	.
+GSE141587_MethylCseq_P0_Dnmt3aCKO_DMVs.bed.gz chr1	4489015	4499996	UMR_5|310|310|457|16337|0.027973312113607148	0.011159735729060542	.
+GSE141587_MethylCseq_P39_Control_DMVs.bed.gz chr1	4490503	4498490	UMR_4|293|293|915|20869|0.044	0.014	.
+GSE141587_MethylCseq_P39_Dnmt3aCKO_DMVs.bed.gz chr1	4489429	4498682	UMR_6|298|298|477|15419|0.031	0.005	.
+GSE141587_MethylCseq_P39_Dnmt3aCKO_vs_Control_CG_DMR_delta0.3_cKO_hypo.bed.gz chr1	3073818	3074049	P39_cKOvsControl_cKO_hypo_dmr_2|3|0.481|0.852	0	.
+## RNA-seq count table and TPM table:
+Gene listed here are from the Gencode vM10 annotation.
+The TPM table includes the TPM (transcripts per million) values of all the genes in the annotation without filtering.
+In the edgeR results table, genes were first filtered by CPM (counts per million). Only genes that have CPM > 2 in at least 2 of the 4 samples (Dnmt3a cKO and Control, two replicates each) were kept. Differentially expressed (DE) genes were then called using edgeR with the QLF test. DE genes were defined as genes wit
+h FDR < 0.05 and a fold-change of at least 20%. For transparency all genes that passed the previous CPM filter are shown here.
+"log2FC" is the base 2 logarithm value of the expression fold change in Dnmt3a cKO vs Control. "log2CPM" is the base 2 logarithm value of the average CPM of the 4 samples.
+
+## MethylC-seq differential methylated regions (DMRs) BED file:
+DMRs were called using methylpy (https://github.com/yupenghe/methylpy). The coordinates are from the mm10 genome and 0-based.
+The "name" field contains the following information of each DMR in order, separated by the pipe symbol ("|"): unique DMR id, number of DMS(differentially methylated site) in the DMR, mCG level in the Dnmt3a cKO sample, mCG level in the control sample.
+The "score" field is a placeholder to fulfill the requirement of the BED6 format and hence contains no specific infromation about the DMRs. And the "strand" field is filled with all "." signs to indicate no strand information for DMRs.
+
+## MethylC-seq DNA methylation valleys (DMVs) BED files:
+DMVs were defined as UMRs (undermethylated regions, identified using MethylSeekR) with length >= 5kb and mean methylation level <= 15%. The coordinates are from the mm10 genome and 0-based.
+The "name" field contains the following information of each DMV in order, separated by the pipe symbol ("|"): unique DMV id, the number of CG sites covered by at least 5 reads in the DMV, the number of CG sites in the DMV, the sum of reads representing methylated cytosines in the DMV, the sum of covered reads in the DMV, the mean mCG level in the DMV.
+The "score" field shows the median mCG levels by each cytosine site in the DMV. And the "strand" field is filled with all "." signs to indicate no strand information for DMVs.
+
+## ChIP-seq peaks:
+ChIP-seq peak calling was performed using epic2, a reimplementation of SICER. The coordinates are from the mm10 genome and 0-based.
+The "name" field shows a unique ID for each peak.
+The "score" field shows the enrichment score of the targeted histone modification, which is the log2 fold-change of the signal of target vs. control (IgG), times 100. And the "strand" field is filled with all "." signs to indicate no strand information for the peaks.
+
+## ChIP-seq differential regions:
+Differential histone signal analysis were performed using DiffBind.
+The coordinates are from the mm10 genome and 0-based.
+The "name" field contains the following information of each regions in order, separated by the pipe symbol ("|"): unique region id, the H3K27me3 signal (log2 mean reads count) in sample 1 in the region, the H3K27me3 signal (log2 mean reads count) in sample 2 in the region, log2 fold difference between sample 1 and sample 2.
+The "score" field is a placeholder to fulfill the requirement of the BED6 format and hence contains no specific infromation about the regions. And the "strand" field is filled with all "." signs to indicate no strand information for the regions.
+
+## SNPs called from gDNA (genomic DNA) from the two mouse strains (BED files):
+SNPs were called against the mouse mm10 reference genome using GATK.
+The "name" field of the BED files contains the loci and the reference-to-alternative base.
+The "score" field shows the quality score reported by GATK (the QUAL column in the VCF files).
+
+exit 0 at 2026-12-18T20:40:32Z
