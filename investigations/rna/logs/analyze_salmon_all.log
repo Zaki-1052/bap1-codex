@@ -1,0 +1,276 @@
+Transcript index: 116148 entries, annotation: 117667 transcripts
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 
+summarizing abundance
+summarizing counts
+summarizing length
+Model p12 unadjusted ~condition 
+              accession condition age_days    sex
+SRR37101589 SRR37101589       mut       11 female
+SRR37101590 SRR37101590       mut       11   male
+SRR37101591 SRR37101591       mut       12 female
+SRR37101592 SRR37101592       mut       12 female
+SRR37101594 SRR37101594       mut       12   male
+SRR37101595 SRR37101595      ctrl       11   male
+SRR37101596 SRR37101596      ctrl       11   male
+SRR37101597 SRR37101597      ctrl       12   male
+SRR37101598 SRR37101598      ctrl       12 female
+SRR37101599 SRR37101599      ctrl       12   male
+                                             stratum
+SRR37101589 11.female.2025-08-26T00:00:00.2025-09-06
+SRR37101590   11.male.2025-08-26T00:00:00.2025-09-06
+SRR37101591 12.female.2025-08-18T00:00:00.2025-08-30
+SRR37101592 12.female.2025-08-18T00:00:00.2025-08-30
+SRR37101594   12.male.2025-08-18T00:00:00.2025-08-30
+SRR37101595   11.male.2025-08-26T00:00:00.2025-09-06
+SRR37101596   11.male.2025-08-26T00:00:00.2025-09-06
+SRR37101597   12.male.2025-08-18T00:00:00.2025-08-30
+SRR37101598 12.female.2025-08-18T00:00:00.2025-08-30
+SRR37101599   12.male.2025-08-18T00:00:00.2025-08-30
+using counts and average transcript lengths from tximport
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+Model p12 adjusted ~age + sex + condition 
+              accession condition age_days    sex
+SRR37101589 SRR37101589       mut       11 female
+SRR37101590 SRR37101590       mut       11   male
+SRR37101591 SRR37101591       mut       12 female
+SRR37101592 SRR37101592       mut       12 female
+SRR37101594 SRR37101594       mut       12   male
+SRR37101595 SRR37101595      ctrl       11   male
+SRR37101596 SRR37101596      ctrl       11   male
+SRR37101597 SRR37101597      ctrl       12   male
+SRR37101598 SRR37101598      ctrl       12 female
+SRR37101599 SRR37101599      ctrl       12   male
+                                             stratum
+SRR37101589 11.female.2025-08-26T00:00:00.2025-09-06
+SRR37101590   11.male.2025-08-26T00:00:00.2025-09-06
+SRR37101591 12.female.2025-08-18T00:00:00.2025-08-30
+SRR37101592 12.female.2025-08-18T00:00:00.2025-08-30
+SRR37101594   12.male.2025-08-18T00:00:00.2025-08-30
+SRR37101595   11.male.2025-08-26T00:00:00.2025-09-06
+SRR37101596   11.male.2025-08-26T00:00:00.2025-09-06
+SRR37101597   12.male.2025-08-18T00:00:00.2025-08-30
+SRR37101598 12.female.2025-08-18T00:00:00.2025-08-30
+SRR37101599   12.male.2025-08-18T00:00:00.2025-08-30
+using counts and average transcript lengths from tximport
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+Model adult unadjusted ~condition 
+              accession condition age_days    sex
+SRR37101516 SRR37101516       mut       82   male
+SRR37101527 SRR37101527       mut       82   male
+SRR37101538 SRR37101538       mut      122   male
+SRR37101549 SRR37101549      ctrl       50   male
+SRR37101560 SRR37101560      ctrl       50   male
+SRR37101571 SRR37101571      ctrl      113 female
+SRR37101582 SRR37101582      ctrl      126 female
+SRR37101593 SRR37101593      ctrl       82   male
+SRR37101600 SRR37101600       mut       50   male
+SRR37101601 SRR37101601       mut       50   male
+SRR37101602 SRR37101602       mut      113 female
+SRR37101608 SRR37101608       mut      126 female
+SRR37101609 SRR37101609      ctrl       82   male
+SRR37101610 SRR37101610      ctrl      122   male
+                                              stratum
+SRR37101516    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101527    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101538   122.male.2024-09-07T00:00:00.2025-01-07
+SRR37101549    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101560    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101571 113.female.2024-09-16T00:00:00.2025-01-07
+SRR37101582 126.female.2024-09-03T00:00:00.2025-01-07
+SRR37101593    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101600    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101601    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101602 113.female.2024-09-16T00:00:00.2025-01-07
+SRR37101608 126.female.2024-09-03T00:00:00.2025-01-07
+SRR37101609    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101610   122.male.2024-09-07T00:00:00.2025-01-07
+using counts and average transcript lengths from tximport
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+-- replacing outliers and refitting for 32 genes
+-- DESeq argument 'minReplicatesForReplace' = 7 
+-- original counts are preserved in counts(dds)
+estimating dispersions
+fitting model and testing
+Model adult adjusted ~stratum + condition 
+              accession condition age_days    sex
+SRR37101516 SRR37101516       mut       82   male
+SRR37101527 SRR37101527       mut       82   male
+SRR37101538 SRR37101538       mut      122   male
+SRR37101549 SRR37101549      ctrl       50   male
+SRR37101560 SRR37101560      ctrl       50   male
+SRR37101571 SRR37101571      ctrl      113 female
+SRR37101582 SRR37101582      ctrl      126 female
+SRR37101593 SRR37101593      ctrl       82   male
+SRR37101600 SRR37101600       mut       50   male
+SRR37101601 SRR37101601       mut       50   male
+SRR37101602 SRR37101602       mut      113 female
+SRR37101608 SRR37101608       mut      126 female
+SRR37101609 SRR37101609      ctrl       82   male
+SRR37101610 SRR37101610      ctrl      122   male
+                                              stratum
+SRR37101516    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101527    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101538   122.male.2024-09-07T00:00:00.2025-01-07
+SRR37101549    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101560    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101571 113.female.2024-09-16T00:00:00.2025-01-07
+SRR37101582 126.female.2024-09-03T00:00:00.2025-01-07
+SRR37101593    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101600    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101601    50.male.2024-06-05T00:00:00.2024-07-25
+SRR37101602 113.female.2024-09-16T00:00:00.2025-01-07
+SRR37101608 126.female.2024-09-03T00:00:00.2025-01-07
+SRR37101609    82.male.2024-10-17T00:00:00.2025-01-07
+SRR37101610   122.male.2024-09-07T00:00:00.2025-01-07
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+estimating size factors
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+final dispersion estimates
+fitting model and testing
+using counts and average transcript lengths from tximport
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+-- replacing outliers and refitting for 22 genes
+-- DESeq argument 'minReplicatesForReplace' = 7 
+-- original counts are preserved in counts(dds)
+estimating dispersions
+fitting model and testing
+[1] "Intercept"               "stage_adult_vs_p12"     
+[3] "condition_mut_vs_ctrl"   "stageadult.conditionmut"
+  the design formula contains one or more numeric variables with integer values,
+  specifying a model with increasing fold change for higher values.
+  did you mean for this to be a factor? if so, first convert
+  this variable to a factor using the factor() function
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+estimating size factors
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+final dispersion estimates
+fitting model and testing
+ [1] "Intercept"                                                                                  
+ [2] "stratum_126.female.2024.09.03T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"
+ [3] "stratum_122.male.2024.09.07T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"  
+ [4] "stratum_113.female.2024.09.16T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"
+ [5] "stratum_82.male.2024.10.17T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"   
+ [6] "stratum_12.female.2025.08.18T00.00.00.2025.08.30_vs_50.male.2024.06.05T00.00.00.2024.07.25" 
+ [7] "stratum_12.male.2025.08.18T00.00.00.2025.08.30_vs_50.male.2024.06.05T00.00.00.2024.07.25"   
+ [8] "stratum_11.female.2025.08.26T00.00.00.2025.09.06_vs_50.male.2024.06.05T00.00.00.2024.07.25" 
+ [9] "stratum_11.male.2025.08.26T00.00.00.2025.09.06_vs_50.male.2024.06.05T00.00.00.2024.07.25"   
+[10] "condition_mut_vs_ctrl"                                                                      
+[11] "adult_mutant"                                                                               
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+estimating size factors
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+final dispersion estimates
+fitting model and testing
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/cleave/lib/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] DESeq2_1.50.2               SummarizedExperiment_1.40.0
+ [3] Biobase_2.70.0              MatrixGenerics_1.22.0      
+ [5] matrixStats_1.5.0           GenomicRanges_1.62.1       
+ [7] Seqinfo_1.0.0               IRanges_2.44.0             
+ [9] S4Vectors_0.48.0            BiocGenerics_0.56.0        
+[11] generics_0.1.4              tximport_1.38.2            
+
+loaded via a namespace (and not attached):
+ [1] bit_4.6.0           Matrix_1.7-5        jsonlite_2.0.0     
+ [4] gtable_0.3.6        crayon_1.5.3        dplyr_1.2.0        
+ [7] compiler_4.5.3      tidyselect_1.2.1    Rcpp_1.1.1         
+[10] parallel_4.5.3      scales_1.4.0        BiocParallel_1.44.0
+[13] lattice_0.22-9      readr_2.2.0         ggplot2_4.0.3      
+[16] R6_2.6.1            XVector_0.50.0      S4Arrays_1.10.1    
+[19] tibble_3.3.1        DelayedArray_0.36.0 tzdb_0.5.0         
+[22] pillar_1.11.1       RColorBrewer_1.1-3  rlang_1.1.7        
+[25] S7_0.2.1            bit64_4.6.0-1       SparseArray_1.10.8 
+[28] cli_3.6.5           magrittr_2.0.4      locfit_1.5-9.12    
+[31] grid_4.5.3          vroom_1.7.0         hms_1.1.4          
+[34] lifecycle_1.0.5     vctrs_0.7.2         glue_1.8.0         
+[37] farver_2.1.2        codetools_0.2-20    abind_1.4-8        
+[40] pkgconfig_2.0.3     tools_4.5.3        

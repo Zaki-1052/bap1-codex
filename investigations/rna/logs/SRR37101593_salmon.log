@@ -1,0 +1,161 @@
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output -n salmon salmon quant --index /data2/rs_256/rnaseq/mouse/vM10_index --libType A --mates1 /data2/rs_256/rnaseq/mouse/fastqs/RNAseqLateCtrl3_1.fastq.gz --mates2 /data2/rs_256/rnaseq/mouse/fastqs/RNAseqLateCtrl3_2.fastq.gz --threads 4 --validateMappings --seqBias --gcBias --output /data2/codex/work/retained/rna/public_salmon/SRR37101593
+Version Server Response: Not Found
+### salmon (selective-alignment-based) v1.10.1
+### [ program ] => salmon 
+### [ command ] => quant 
+### [ index ] => { /data2/rs_256/rnaseq/mouse/vM10_index }
+### [ libType ] => { A }
+### [ mates1 ] => { /data2/rs_256/rnaseq/mouse/fastqs/RNAseqLateCtrl3_1.fastq.gz }
+### [ mates2 ] => { /data2/rs_256/rnaseq/mouse/fastqs/RNAseqLateCtrl3_2.fastq.gz }
+### [ threads ] => { 4 }
+### [ validateMappings ] => { }
+### [ seqBias ] => { }
+### [ gcBias ] => { }
+### [ output ] => { /data2/codex/work/retained/rna/public_salmon/SRR37101593 }
+Logs will be written to /data2/codex/work/retained/rna/public_salmon/SRR37101593/logs
+[2026-12-18 14:20:06.189] [jointLog] [info] setting maxHashResizeThreads to 4
+[2026-12-18 14:20:06.189] [jointLog] [info] Fragment incompatibility prior below threshold.  Incompatible fragments will be ignored.
+[2026-12-18 14:20:06.189] [jointLog] [info] Usage of --validateMappings implies use of minScoreFraction. Since not explicitly specified, it is being set to 0.65
+[2026-12-18 14:20:06.189] [jointLog] [info] Setting consensusSlack to selective-alignment default of 0.35.
+[2026-12-18 14:20:06.189] [jointLog] [info] parsing read library format
+[2026-12-18 14:20:06.189] [jointLog] [info] There is 1 library.
+[2026-12-18 14:20:06.190] [jointLog] [info] Loading pufferfish index
+[2026-12-18 14:20:06.190] [jointLog] [info] Loading dense pufferfish index.
+-----------------------------------------
+| Loading contig table | Time = 231.46 ms
+-----------------------------------------
+size = 655585
+-----------------------------------------
+| Loading contig offsets | Time = 1.1659 ms
+-----------------------------------------
+-----------------------------------------
+| Loading reference lengths | Time = 352.4 us
+-----------------------------------------
+-----------------------------------------
+| Loading mphf table | Time = 38.855 ms
+-----------------------------------------
+size = 122735026
+Number of ones: 655584
+Number of ones per inventory item: 512
+Inventory entries filled: 1281
+-----------------------------------------
+| Loading contig boundaries | Time = 253 ms
+-----------------------------------------
+size = 122735026
+-----------------------------------------
+| Loading sequence | Time = 18.65 ms
+-----------------------------------------
+size = 103067506
+-----------------------------------------
+| Loading positions | Time = 211.7 ms
+-----------------------------------------
+size = 197799600
+-----------------------------------------
+| Loading reference sequence | Time = 29.897 ms
+-----------------------------------------
+-----------------------------------------
+| Loading reference accumulative lengths | Time = 745.99 us
+-----------------------------------------
+[2026-12-18 14:20:06.976] [jointLog] [info] done
+[2026-12-18 14:20:07.055] [jointLog] [info] Index contained 116,148 targets
+
+
+
+
+[2026-12-18 14:20:08.430] [jointLog] [info] Number of decoys : 0
+[2026-12-18 14:20:11.622] [jointLog] [info] Automatically detected most likely library type as ISR
+
+[A[32mprocessed[31m 500,000 [32mfragments[0m
+hits: 310,868, hits per frag:  0.628542[A[32mprocessed[31m 1,000,000 [32mfragments[0m
+hits: 625,176, hits per frag:  0.632257[A[32mprocessed[31m 1,500,000 [32mfragments[0m
+hits: 943,098, hits per frag:  0.633754[A[32mprocessed[31m 2,000,000 [32mfragments[0m
+hits: 1,260,302, hits per frag:  0.633736[A[32mprocessed[31m 2,500,000 [32mfragments[0m
+hits: 1,578,148, hits per frag:  0.634661[A[32mprocessed[31m 3,000,001 [32mfragments[0m
+hits: 1,897,027, hits per frag:  0.634145[A[32mprocessed[31m 3,500,000 [32mfragments[0m
+hits: 2,217,840, hits per frag:  0.636593[A[32mprocessed[31m 4,000,000 [32mfragments[0m
+hits: 2,542,436, hits per frag:  0.638817[A[32mprocessed[31m 4,500,000 [32mfragments[0m
+hits: 2,864,978, hits per frag:  0.638258[A[32mprocessed[31m 5,000,000 [32mfragments[0m
+hits: 3,187,631, hits per frag:  0.638129[A[32mprocessed[31m 5,500,000 [32mfragments[0m
+hits: 3,507,565, hits per frag:  0.63881[A[32mprocessed[31m 6,000,000 [32mfragments[0m
+hits: 3,819,416, hits per frag:  0.636975[A[32mprocessed[31m 6,500,000 [32mfragments[0m
+hits: 4,138,158, hits per frag:  0.638026[A[32mprocessed[31m 7,000,000 [32mfragments[0m
+hits: 4,456,718, hits per frag:  0.638048[A[32mprocessed[31m 7,500,000 [32mfragments[0m
+hits: 4,775,189, hits per frag:  0.638203[A[32mprocessed[31m 8,000,000 [32mfragments[0m
+hits: 5,092,972, hits per frag:  0.637633[A[32mprocessed[31m 8,500,000 [32mfragments[0m
+hits: 5,412,072, hits per frag:  0.637175[A[32mprocessed[31m 9,000,000 [32mfragments[0m
+hits: 5,735,686, hits per frag:  0.637757[A[32mprocessed[31m 9,500,000 [32mfragments[0m
+hits: 6,058,254, hits per frag:  0.637876[A[32mprocessed[31m 10,000,000 [32mfragments[0m
+hits: 6,382,919, hits per frag:  0.639205[A[32mprocessed[31m 10,500,000 [32mfragments[0m
+hits: 6,707,558, hits per frag:  0.639252[A[32mprocessed[31m 11,000,000 [32mfragments[0m
+hits: 7,023,697, hits per frag:  0.639007[A[32mprocessed[31m 11,500,000 [32mfragments[0m
+hits: 7,337,818, hits per frag:  0.638728[A[32mprocessed[31m 12,000,000 [32mfragments[0m
+hits: 7,655,671, hits per frag:  0.638441[A[32mprocessed[31m 12,500,000 [32mfragments[0m
+hits: 7,975,964, hits per frag:  0.638379[A[32mprocessed[31m 13,000,000 [32mfragments[0m
+hits: 8,297,965, hits per frag:  0.638752[A[32mprocessed[31m 13,500,000 [32mfragments[0m
+hits: 8,616,336, hits per frag:  0.638442[A[32mprocessed[31m 14,000,000 [32mfragments[0m
+hits: 8,939,073, hits per frag:  0.638715[A[32mprocessed[31m 14,500,000 [32mfragments[0m
+hits: 9,260,973, hits per frag:  0.639247[A[32mprocessed[31m 15,000,000 [32mfragments[0m
+hits: 9,583,610, hits per frag:  0.639344[A[32mprocessed[31m 15,500,000 [32mfragments[0m
+hits: 9,908,555, hits per frag:  0.640016[A[32mprocessed[31m 16,000,000 [32mfragments[0m
+hits: 10,233,268, hits per frag:  0.64007[A[32mprocessed[31m 16,500,000 [32mfragments[0m
+hits: 10,547,936, hits per frag:  0.639816[A[32mprocessed[31m 17,000,000 [32mfragments[0m
+hits: 10,864,128, hits per frag:  0.639351[A[32mprocessed[31m 17,500,000 [32mfragments[0m
+hits: 11,184,874, hits per frag:  0.639341[A[32mprocessed[31m 18,000,000 [32mfragments[0m
+hits: 11,506,126, hits per frag:  0.639603[A[32mprocessed[31m 18,500,000 [32mfragments[0m
+hits: 11,823,787, hits per frag:  0.639679[A[32mprocessed[31m 19,000,000 [32mfragments[0m
+hits: 12,142,961, hits per frag:  0.63945[A[32mprocessed[31m 19,500,000 [32mfragments[0m
+hits: 12,466,701, hits per frag:  0.639548[A[32mprocessed[31m 20,000,000 [32mfragments[0m
+hits: 12,789,689, hits per frag:  0.640021[A[32mprocessed[31m 20,500,000 [32mfragments[0m
+hits: 13,112,125, hits per frag:  0.639882[2026-12-18 14:28:12.149] [jointLog] [info] Thread saw mini-batch with a maximum of 2.48% zero probability fragments
+[2026-12-18 14:28:12.153] [jointLog] [info] Thread saw mini-batch with a maximum of 2.54% zero probability fragments
+[2026-12-18 14:28:12.513] [jointLog] [info] Thread saw mini-batch with a maximum of 2.42% zero probability fragments
+[2026-12-18 14:28:12.545] [jointLog] [info] Thread saw mini-batch with a maximum of 2.52% zero probability fragments
+
+
+
+
+
+
+
+
+[2026-12-18 14:28:12.762] [jointLog] [info] Computed 276,896 rich equivalence classes for further processing
+[2026-12-18 14:28:12.762] [jointLog] [info] Counted 5,341,446 total reads in the equivalence classes 
+[2026-12-18 14:28:12.765] [jointLog] [info] Number of mappings discarded because of alignment score : 93,752,208
+[2026-12-18 14:28:12.765] [jointLog] [info] Number of fragments entirely discarded because of alignment score : 2,955,805
+[2026-12-18 14:28:12.765] [jointLog] [info] Number of fragments discarded because they are best-mapped to decoys : 0
+[2026-12-18 14:28:12.765] [jointLog] [info] Number of fragments discarded because they have only dovetail (discordant) mappings to valid targets : 738,204
+[2026-12-18 14:28:12.765] [jointLog] [info] Mapping rate = 25.4913%
+
+[2026-12-18 14:28:12.765] [jointLog] [info] finished quantifyLibrary()
+[2026-12-18 14:28:12.766] [jointLog] [info] Starting optimizer
+[2026-12-18 14:28:12.855] [jointLog] [info] Marked 0 weighted equivalence classes as degenerate
+[2026-12-18 14:28:12.871] [jointLog] [info] iteration = 0 | max rel diff. = 4080.59
+[2026-12-18 14:28:13.024] [jointLog] [info] iteration 11, adjusting effective lengths to account for biases
+[2026-12-18 14:29:09.558] [jointLog] [info] Computed expected counts (for bias correction)
+[2026-12-18 14:29:09.558] [jointLog] [info] processed bias for 0.0% of the transcripts
+[2026-12-18 14:29:15.525] [jointLog] [info] processed bias for 10.0% of the transcripts
+[2026-12-18 14:29:21.777] [jointLog] [info] processed bias for 20.0% of the transcripts
+[2026-12-18 14:29:28.355] [jointLog] [info] processed bias for 30.0% of the transcripts
+[2026-12-18 14:29:34.749] [jointLog] [info] processed bias for 40.0% of the transcripts
+[2026-12-18 14:29:40.967] [jointLog] [info] processed bias for 50.0% of the transcripts
+[2026-12-18 14:29:46.939] [jointLog] [info] processed bias for 60.0% of the transcripts
+[2026-12-18 14:29:52.416] [jointLog] [info] processed bias for 70.0% of the transcripts
+[2026-12-18 14:29:58.025] [jointLog] [info] processed bias for 80.0% of the transcripts
+[2026-12-18 14:30:03.852] [jointLog] [info] processed bias for 90.0% of the transcripts
+[2026-12-18 14:30:09.233] [jointLog] [info] processed bias for 100.0% of the transcripts
+[2026-12-18 14:30:09.239] [jointLog] [info] processed bias for 100.0% of the transcripts
+[2026-12-18 14:30:10.452] [jointLog] [info] iteration = 100 | max rel diff. = 18.4636
+[2026-12-18 14:30:11.793] [jointLog] [info] iteration = 200 | max rel diff. = 3.85402
+[2026-12-18 14:30:13.132] [jointLog] [info] iteration = 300 | max rel diff. = 8.34984
+[2026-12-18 14:30:14.477] [jointLog] [info] iteration = 400 | max rel diff. = 1.26086
+[2026-12-18 14:30:15.845] [jointLog] [info] iteration = 500 | max rel diff. = 0.170326
+[2026-12-18 14:30:17.211] [jointLog] [info] iteration = 600 | max rel diff. = 3.07708
+[2026-12-18 14:30:18.589] [jointLog] [info] iteration = 700 | max rel diff. = 0.746077
+[2026-12-18 14:30:19.978] [jointLog] [info] iteration = 800 | max rel diff. = 0.0293456
+[2026-12-18 14:30:21.357] [jointLog] [info] iteration = 900 | max rel diff. = 0.130199
+[2026-12-18 14:30:22.743] [jointLog] [info] iteration = 1,000 | max rel diff. = 0.365263
+[2026-12-18 14:30:24.126] [jointLog] [info] iteration = 1,100 | max rel diff. = 0.046597
+[2026-12-18 14:30:24.768] [jointLog] [info] iteration = 1,147 | max rel diff. = 0.00831181
+[2026-12-18 14:30:24.773] [jointLog] [info] Finished optimizer
+[2026-12-18 14:30:24.773] [jointLog] [info] writing output 
+

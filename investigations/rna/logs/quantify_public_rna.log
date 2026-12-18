@@ -1,0 +1,46 @@
+2026-12-18T12:55:31.215586+00:00 SRR37101589: starting p12 mut
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/rna/quantify_public_rna.py", line 174, in <module>
+    main()
+  File "/data2/codex/research/investigations/rna/quantify_public_rna.py", line 150, in main
+    paths = download_pair(row, args.scratch, log_path)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/rna/quantify_public_rna.py", line 91, in download_pair
+    raise RuntimeError(f"FASTQ download failed, exit statuses {statuses}")
+RuntimeError: FASTQ download failed, exit statuses [7, 7]
+2026-12-18T12:57:53.049654+00:00 SRR37101589: starting p12 mut
+2026-12-18T12:58:06.568456+00:00 SRR37101589: archive downloaded; checking internal checksums
+2026-12-18T13:01:31.427947+00:00 SRR37101589: starting p12 mut
+2026-12-18T13:01:31.666944+00:00 SRR37101589: archive downloaded; checking internal checksums
+2026-12-18T13:05:39.871151+00:00 SRR37101589: starting p12 mut
+2026-12-18T13:14:46.713045+00:00 SRR37101589: complete
+2026-12-18T13:14:46.713205+00:00 SRR37101591: starting p12 mut
+2026-12-18T13:23:37.347587+00:00 SRR37101591: complete
+2026-12-18T13:23:37.347749+00:00 SRR37101594: starting p12 mut
+2026-12-18T13:35:17.362755+00:00 SRR37101594: complete
+2026-12-18T13:35:17.362910+00:00 SRR37101595: starting p12 ctrl
+2026-12-18T13:47:33.940798+00:00 SRR37101595: complete
+2026-12-18T13:47:33.940966+00:00 SRR37101596: starting p12 ctrl
+2026-12-18T13:58:54.183788+00:00 SRR37101596: complete
+2026-12-18T13:58:54.183932+00:00 SRR37101597: starting p12 ctrl
+2026-12-18T14:08:11.294921+00:00 SRR37101597: complete
+2026-12-18T14:08:11.295092+00:00 SRR37101598: starting p12 ctrl
+2026-12-18T14:21:47.199002+00:00 SRR37101598: complete
+2026-12-18T14:21:47.199165+00:00 SRR37101599: starting p12 ctrl
+2026-12-18T14:22:46.087990+00:00 SRR37101589: validated previous Salmon result
+2026-12-18T14:22:46.109948+00:00 SRR37101591: validated previous Salmon result
+2026-12-18T14:22:46.131443+00:00 SRR37101594: validated previous Salmon result
+2026-12-18T14:22:46.151157+00:00 SRR37101595: validated previous Salmon result
+2026-12-18T14:22:46.170873+00:00 SRR37101596: validated previous Salmon result
+2026-12-18T14:22:46.190577+00:00 SRR37101597: validated previous Salmon result
+2026-12-18T14:22:46.210985+00:00 SRR37101598: validated previous Salmon result
+2026-12-18T14:22:46.211223+00:00 SRR37101599: starting p12 ctrl
+2026-12-18T14:34:36.747571+00:00 SRR37101599: complete
+2026-12-18T14:34:36.747778+00:00 SRR37101590: starting p12 mut
+2026-12-18T14:34:36.978654+00:00 SRR37101590: archive downloaded; checking internal checksums
+2026-12-18T14:54:40.736119+00:00 SRR37101590: complete
+2026-12-18T14:54:40.736326+00:00 SRR37101592: starting p12 mut
+2026-12-18T14:54:40.995169+00:00 SRR37101592: archive downloaded; checking internal checksums
+2026-12-18T15:45:11.313438+00:00 SRR37101592: starting p12 mut
+2026-12-18T16:22:27.540620+00:00 SRR37101592: complete
+2026-12-18T16:22:27.540689+00:00 All libraries quantified
