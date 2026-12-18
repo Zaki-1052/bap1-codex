@@ -1,0 +1,23 @@
+2026-12-18T20:34:03Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/identity.py 
+13f099f9b20fc8e00256d67983ea184199506cee74ccc5ea573eca57ec4886a7  research/investigations/fragments/identity.py
+                             recovered   n   minimum   maximum  other_max
+assay        panel   method                                              
+ATAC         frank   proper         12  12  0.900464  0.978677   0.242826
+                     unique         12  12  0.798372  0.933054   0.236463
+             lineage proper         12  12  0.869957  0.970632   0.165669
+                     unique         12  12  0.775113  0.947894   0.180753
+H3K27acEarly frank   proper          8   8  0.904499  0.972814   0.292377
+                     unique          8   8  0.832863  0.955146   0.302726
+             lineage proper          8   8  0.895625  0.969159   0.250255
+                     unique          8   8  0.825774  0.952362   0.255913
+H3K27acLate  frank   proper         10  10  0.897951  0.971370   0.288313
+                     unique         10  10  0.823251  0.946788   0.292770
+             lineage proper         10  10  0.889653  0.967129   0.275593
+                     unique         10  10  0.820112  0.946464   0.279293
+mismatches
+ Empty DataFrame
+Columns: [panel, sample, method, n_sites, expected, first, second, expected_r, next_best_r, matches, gt, assay]
+Index: []
+exit 0 at 2026-12-18T20:34:24Z

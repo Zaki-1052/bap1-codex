@@ -1,0 +1,58 @@
+2026-12-18T20:33:13Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/history_counts.py 
+0b36c687d1c400467aec85dff27555ea179a373435a788b2d94af8bea750275f  research/investigations/fragments/history_counts.py
+           sample                track       date nominal  proper_pearson_r  proper_pearson_gap      proper_residual
+H3K27acEarlyCtrl1 P12_ac_ctrl_230815_1 2023-08-15  230815            0.9967              0.0332 P12_ac_ctrl_230815_1
+H3K27acEarlyCtrl2 P12_ac_ctrl_230815_2 2023-08-15  230815            0.9976              0.0306 P12_ac_ctrl_230815_2
+H3K27acEarlyCtrl3 P12_ac_ctrl_241206_1 2024-12-06  241206            0.9897              0.0373 P12_ac_ctrl_241206_1
+H3K27acEarlyCtrl4 P12_ac_ctrl_241206_2 2024-12-06  241206            0.9908              0.0373 P12_ac_ctrl_241206_2
+ H3K27acEarlyMut1  P12_ac_mut_230815_1 2023-08-15  230815            0.9963              0.0499  P12_ac_mut_230815_1
+ H3K27acEarlyMut2  P12_ac_mut_230815_2 2023-08-15  230815            0.9945              0.0526  P12_ac_mut_230815_2
+ H3K27acEarlyMut3  P12_ac_mut_241206_1 2024-12-06  241206            0.9878              0.0616  P12_ac_mut_241206_1
+ H3K27acEarlyMut4  P12_ac_mut_241206_2 2024-12-06  241206            0.9841              0.0613  P12_ac_mut_241206_2
+          sample               track       date    nominal  proper_pearson_r  proper_pearson_gap     proper_residual
+H3K27acLateCtrl1 adult_ac_ctrl_all_1 2024-01-03 2024-01-03            0.9971              0.0284 adult_ac_ctrl_all_1
+H3K27acLateCtrl2 adult_ac_ctrl_all_2 2024-08-12 2024-08-12            0.9936              0.0242 adult_ac_ctrl_all_2
+H3K27acLateCtrl3 adult_ac_ctrl_all_3 2024-08-12 2024-08-12            0.9963              0.0249 adult_ac_ctrl_all_3
+H3K27acLateCtrl4 adult_ac_ctrl_all_4 2025-04-01 2025-04-01            0.9980              0.0164 adult_ac_ctrl_all_4
+H3K27acLateCtrl5 adult_ac_ctrl_all_5 2025-04-01 2025-04-01            0.9977              0.0160 adult_ac_ctrl_all_5
+ H3K27acLateMut1  adult_ac_mut_all_1 2024-01-03 2024-01-03            0.9975              0.0258  adult_ac_mut_all_1
+ H3K27acLateMut2  adult_ac_mut_all_2 2024-08-12 2024-08-12            0.9957              0.0240  adult_ac_mut_all_1
+ H3K27acLateMut3  adult_ac_mut_all_3 2024-08-12 2024-08-12            0.9943              0.0249  adult_ac_mut_all_1
+ H3K27acLateMut4  adult_ac_mut_all_4 2025-04-01 2025-04-01            0.9974              0.0151  adult_ac_mut_all_1
+ H3K27acLateMut5  adult_ac_mut_all_5 2025-04-01 2025-04-01            0.9981              0.0168  adult_ac_mut_all_1
+   sample                 track       date    nominal  proper_pearson_r  proper_pearson_gap       proper_residual
+ATACctrl1 adult_atac_ctrl_all_1 2025-03-10 2025-03-10            0.9994              0.0081 adult_atac_ctrl_all_2
+ATACctrl2 adult_atac_ctrl_all_2 2025-03-10 2025-03-10            0.9995              0.0082 adult_atac_ctrl_all_2
+ATACctrl3 adult_atac_ctrl_all_3 2025-03-10 2025-03-10            0.9991              0.0133 adult_atac_ctrl_all_2
+ATACctrl4 adult_atac_ctrl_all_4 2025-07-31 2025-07-31            0.9983              0.0086 adult_atac_ctrl_all_4
+ATACctrl5 adult_atac_ctrl_all_5 2025-07-31 2025-07-31            0.9981              0.0084 adult_atac_ctrl_all_6
+ATACctrl6 adult_atac_ctrl_all_6 2025-07-31 2025-07-31            0.9984              0.0094 adult_atac_ctrl_all_6
+ ATACmut1  adult_atac_mut_all_1 2025-03-10 2025-03-10            0.9993              0.0084 adult_atac_ctrl_all_2
+ ATACmut2  adult_atac_mut_all_2 2025-03-10 2025-03-10            0.9995              0.0090  adult_atac_mut_all_2
+ ATACmut3  adult_atac_mut_all_3 2025-03-10 2025-03-10            0.9994              0.0093  adult_atac_mut_all_3
+ ATACmut4  adult_atac_mut_all_4 2025-07-31 2025-07-31            0.9982              0.0105  adult_atac_mut_all_4
+ ATACmut5  adult_atac_mut_all_5 2025-07-31 2025-07-31            0.9975              0.0095  adult_atac_mut_all_4
+ ATACmut6  adult_atac_mut_all_6 2025-07-31 2025-07-31            0.9980              0.0107 adult_atac_ctrl_all_6
+assay                                                   ATAC  H3K27acEarly  H3K27acLate  interaction
+panel   model                       reference                                                       
+frank   detection                   original         -0.3510        0.4520      -0.4843      -0.9363
+        quintiles                   Frank            -0.1231        0.2184      -0.0101      -0.2285
+                                    Frank_minus_Zhao -0.1066       -0.0871      -0.1837      -0.0966
+                                    Laas             -0.0549        0.0867       0.0529      -0.0338
+                                    Zhao             -0.0165        0.3055       0.1736      -0.1319
+lineage conditional_all_measured    Frank            -0.1113       -0.0649      -0.2199      -0.1549
+                                    Frank_minus_Zhao -0.2179       -0.2391      -0.4946      -0.2555
+                                    Zhao              0.1066        0.1742       0.2747       0.1005
+        conditional_raw             Frank            -0.1550       -0.0907      -0.2821      -0.1915
+                                    Frank_minus_Zhao -0.2900       -0.3273      -0.6347      -0.3073
+                                    Zhao              0.1351        0.2367       0.3525       0.1159
+        conditional_third_chromatin Frank            -0.1318       -0.0505      -0.2128      -0.1623
+                                    Frank_minus_Zhao -0.2748       -0.2054      -0.4473      -0.2418
+                                    Zhao              0.1430        0.1550       0.2345       0.0796
+        quintiles                   Frank            -0.1138        0.2071       0.0039      -0.2032
+                                    Frank_minus_Zhao -0.1003       -0.0986      -0.1965      -0.0979
+                                    Laas             -0.0555        0.0819       0.0752      -0.0067
+                                    Zhao             -0.0135        0.3057       0.2004      -0.1053
+exit 0 at 2026-12-18T20:33:52Z
