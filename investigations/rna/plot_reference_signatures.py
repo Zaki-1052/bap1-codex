@@ -41,6 +41,6 @@ for ax,(stage,entries) in zip(axs,sources.items()):
     ax.legend(loc="upper center",bbox_to_anchor=(.5,-.15),ncol=1,frameon=False,fontsize=8)
 axs[0].invert_yaxis()
 fig.suptitle("Top 100 independently defined sorted-nucleus cell-type markers",fontweight="bold")
-fig.text(.15,.018,"Error bars: 95% CI. Outer circles: BH q < .05 across six reference classes. Marker scores quantify RNA abundance; cell proportions remain undetermined.",fontsize=8)
+fig.text(.5,.018,"Bars show 95% intervals. Circles mark BH q < .05 across six classes. RNA scores alone cannot identify cell fractions.",ha="center",fontsize=8)
 for ext in ("pdf","png"):fig.savefig(a.figures/f"reference_signature_validation.{ext}",dpi=220)
 plt.close(fig)
