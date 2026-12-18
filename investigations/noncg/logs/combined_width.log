@@ -1,0 +1,41 @@
+Fri Dec 18 14:03:56 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/combined.py --combine-only 
+3cda92723cd47ba21762041882627d0fbd6187c36ef0d939b85c514d519d6ced  /data2/codex/research/investigations/noncg/code/combined.py
+context field     n  pearson      rho  median_abs_error_pp  mean_pooled  mean_deep
+     CA  ctrl 19600 0.991419 0.985590             0.169431     2.355153   2.187288
+     CA   mut 19600 0.992852 0.986745             0.132712     2.228831   2.093189
+     CA delta 19600 0.972060 0.937347             0.062014    -0.126322  -0.094099
+     CH  ctrl 19600 0.979664 0.966945             0.144150     1.917870   1.775786
+     CH   mut 19600 0.985980 0.973587             0.113141     1.920426   1.809651
+     CH delta 19600 0.916727 0.894381             0.061488     0.002557   0.033865
+        assay     group          subset context  n_interval  n_observed   n_sites  n_increase  n_decrease   ctrl    mut  delta_site  delta_locus  median
+       GST401      down          noncre     CAC        1194        1194   22905.0          95        1099 24.025 17.058      -6.967       -7.037  -6.704
+       GST401      down       CpGabsent     CAC          25          25     496.0           0          25 28.186 19.403      -8.784       -9.439  -8.543
+       GST401      down sec56_CGnotincr     CAC         782         782   15058.0          48         734 25.102 17.617      -7.485       -7.730  -7.349
+       GST401 invariant          noncre     CAC      190046      189986 2982027.0       82599      107357  7.746  7.531      -0.214       -0.134  -0.257
+       GST401 invariant       CpGabsent     CAC        5750        5723   89124.0        2953        2768 10.923 11.453       0.530        0.867   0.079
+       GST401 invariant sec56_CGnotincr     CAC      100315      100266 1565605.0       40532       59713  7.922  7.429      -0.492       -0.412  -0.378
+       GST401        up          noncre     CAC        7518        7518  120910.0        7395         123 19.347 30.959      11.613       12.155  11.006
+       GST401        up       CpGabsent     CAC         634         634    9437.0         623          11 22.722 36.576      13.854       14.908  13.874
+       GST401        up sec56_CGnotincr     CAC        2644        2644   42104.0        2579          65 21.705 32.523      10.818       11.409  10.374
+     GSTbroad      down          noncre     CAC        1104        1104   77268.0          21        1083 24.246 17.217      -7.029       -7.199  -6.828
+     GSTbroad invariant          noncre     CAC       29601       29601 1918923.0       11889       17712 12.753 12.233      -0.520       -0.451  -0.386
+     GSTbroad        up          noncre     CAC        5574        5574  330778.0        5524          50 18.225 28.257      10.033       10.644   9.402
+         ATAC      gain            core     CAC        8266        8266  116958.0        3464        4801  3.232  2.757      -0.474       -0.445  -0.256
+ATAC_isolated      gain            core     CAC        5088        5088   71453.0        2178        2910  2.897  2.513      -0.384       -0.355  -0.211
+         ATAC      loss            core     CAC        3782        3781   55916.0        2531        1248  3.170  4.478       1.308        1.399   0.665
+ATAC_isolated      loss            core     CAC        2114        2113   30646.0        1375         737  2.937  3.917       0.980        1.030   0.557
+         ATAC     other            core     CAC       55364       55360  786719.0       26160       29179  3.161  3.016      -0.145       -0.124  -0.090
+ATAC_isolated     other            core     CAC       32858       32856  462708.0       15412       17432  2.902  2.741      -0.161       -0.138  -0.096
+         ATAC      gain           flank     CAC        8266        8266  887709.0        3813        4453 12.749 12.962       0.214        0.415  -0.231
+ATAC_isolated      gain           flank     CAC        5088        5088  538339.0        2630        2458 13.360 14.031       0.671        0.914   0.107
+         ATAC      loss           flank     CAC        3782        3782  406626.0        2706        1076 13.250 17.024       3.774        4.134   2.609
+ATAC_isolated      loss           flank     CAC        2114        2114  222868.0        1468         646 14.201 17.929       3.727        4.091   2.412
+         ATAC     other           flank     CAC       55364       55364 5944031.0       24757       30607  9.538  9.702       0.164        0.277  -0.218
+ATAC_isolated     other           flank     CAC       32858       32858 3470965.0       14645       18213  9.704  9.884       0.179        0.296  -0.216
+     pair_CAC       low            main     CAC       15802       15731  131448.0        5796        9898  6.878  5.904      -0.973       -0.886  -0.548
+     pair_CAC      high            main     CAC       16119       16045  128786.0       10401        5619  8.070 10.480       2.410        2.542   0.861
+     pair_CTC       low            main     CAC       15802       15375   67550.0        6099        9060  7.015  5.978      -1.037       -0.937  -0.471
+     pair_CTC      high            main     CAC       16119       15643   64479.0        9814        5703  7.995 10.330       2.335        2.576   0.854
+Fri Dec 18 14:04:08 UTC 2026
+Exit 0

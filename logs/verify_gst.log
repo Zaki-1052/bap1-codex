@@ -1,0 +1,32 @@
+2026-12-18T14:17:41Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/gst/verify.py 
+1f421bef8a943171412979aecf015c45512dc2c52573424f7f5b6b06d141e328  research/reviews/gst/verify.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/repos/mariner_hi-c/peaks/mecp2/MeCP2_annotated.txt 8a3b206e013da6e131e72f5af55a11ae6d8968c2987c6b68cfa0cad012f0866a
+col_0        -1.0   0.0    1.0
+group                         
+down         1194     0      0
+invariant  110401    50  79595
+up              0     0   7518
+    group subset      n  observed  increase  decrease  gain5  loss5   mean_pp  median_pp
+     down    all   1194      1194        95      1099      4    749 -7.036639  -6.703601
+     down  clean   1194      1194        95      1099      4    749 -7.036639  -6.703601
+     down   noCG     25        25         0        25      0     21 -9.438915  -8.542708
+invariant    all 190046    189986     82599    107357   8667   6824 -0.134176  -0.257222
+invariant  clean 190046    189986     82599    107357   8667   6824 -0.134176  -0.257222
+invariant   noCG   5750      5723      2953      2768    696    250  0.867114   0.078908
+       up    all   7518      7518      7395       123   6406      6 12.155466  11.006008
+       up  clean   7518      7518      7395       123   6406      6 12.155466  11.006008
+       up   noCG    634       634       623        11    585      2 14.907920  13.873522
+Independent directional and site check 9912 0.0
+Input support 196641
+         subset   model      n       R2  previous         error
+          clean     new 196641 0.280939  0.280939  2.310319e-12
+          clean new_CAC 196641 0.521130  0.521130  2.006562e-11
+          clean  new_CH 196641 0.587388  0.587388  9.388867e-11
+below_threshold     new 187997 0.098034  0.098034 -4.358375e-11
+below_threshold new_CAC 187997 0.195750  0.195750 -2.317349e-11
+below_threshold  new_CH 187997 0.227476  0.227476 -3.205314e-11
+exit 0 at 2026-12-18T14:18:01Z

@@ -1,0 +1,28 @@
+Fri Dec 18 12:57:50 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python /data2/codex/research/investigations/noncg/code/pilot_extract.py --workers 3 
+1400fb9ed4b292611ec79e8d1fdc8b49cc21359fb9b2cb1668805990c88001f4  /data2/codex/research/investigations/noncg/code/pilot_extract.py
+Sequence and header tests passed.
+0.24.1 0.3.30 3.15.1 2.3.5
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/noncg/code/pilot_extract.py", line 146, in <module>
+    with ProcessPoolExecutor(max_workers=args.workers) as workers:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 747, in __init__
+    self._call_queue = _SafeQueue(
+                       ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 177, in __init__
+    super().__init__(max_size, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 43, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+Fri Dec 18 12:57:52 UTC 2026
+Exit 1

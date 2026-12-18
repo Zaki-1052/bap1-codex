@@ -1,0 +1,120 @@
+# samples.yaml
+#
+# Per-sample spike-in QC rates and metadata for the mCH pipeline.
+#
+# CH rates: from combined_ch/*.methylKit.gz (step 01 output).
+#   Lambda (unmethylated phage) = CH false positive rate.
+#   pUC19 (CpG-methylated plasmid, no CH methylation) = independent CH false positive rate.
+#
+# CpG rates: from methylDackelExtracts/*_CpG.methylKit.gz.
+#   Lambda = CpG false positive rate.
+#   pUC19 = CpG true positive rate (conversion efficiency).
+#
+# Lambda CH rates have full precision from pipeline step 02 TSV output.
+# pUC19 CH rates are derived from 2-decimal-place weighted averages (1,014 CH sites per sample).
+# CpG rates are derived from 2-decimal-place weighted averages.
+
+samples:
+  ctrl_M1:
+    genotype: ctrl
+    sex: M
+    lambda_ch_rate: 0.01326470436906
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 505326
+    lambda_ch_meth: 6703
+    puc19_ch_rate: 0.01640842353228
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 49243
+    lambda_cpg_rate: 0.0111
+    puc19_cpg_rate: 0.9857
+
+  ctrl_M2:
+    genotype: ctrl
+    sex: M
+    lambda_ch_rate: 0.00992852971206
+    lambda_ch_sites: 17935
+    lambda_ch_cov: 238001
+    lambda_ch_meth: 2363
+    puc19_ch_rate: 0.01330376940133
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 42845
+    lambda_cpg_rate: 0.0090
+    puc19_cpg_rate: 0.9869
+
+  ctrl_F1:
+    genotype: ctrl
+    sex: F
+    lambda_ch_rate: 0.01019236592423
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 475552
+    lambda_ch_meth: 4847
+    puc19_ch_rate: 0.01650243598667
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 54598
+    lambda_cpg_rate: 0.0087
+    puc19_cpg_rate: 0.9814
+
+  ctrl_F2:
+    genotype: ctrl
+    sex: F
+    lambda_ch_rate: 0.01118056133607
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 264298
+    lambda_ch_meth: 2955
+    puc19_ch_rate: 0.01991482582187
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 32639
+    lambda_cpg_rate: 0.0096
+    puc19_cpg_rate: 0.9874
+
+  mut_M1:
+    genotype: mut
+    sex: M
+    lambda_ch_rate: 0.00866961020746
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 279482
+    lambda_ch_meth: 2423
+    puc19_ch_rate: 0.01429007766821
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 45836
+    lambda_cpg_rate: 0.0074
+    puc19_cpg_rate: 0.9018
+
+  mut_M2:
+    genotype: mut
+    sex: M
+    lambda_ch_rate: 0.01623241360470
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 585680
+    lambda_ch_meth: 9507
+    puc19_ch_rate: 0.01649512957177
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 87056
+    lambda_cpg_rate: 0.0134
+    puc19_cpg_rate: 0.7959
+
+  mut_F1:
+    genotype: mut
+    sex: F
+    lambda_ch_rate: 0.01175115628599
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 820515
+    lambda_ch_meth: 9642
+    puc19_ch_rate: 0.01399440223910
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 80032
+    lambda_cpg_rate: 0.0103
+    puc19_cpg_rate: 0.8636
+
+  mut_F2:
+    genotype: mut
+    sex: F
+    lambda_ch_rate: 0.01814480897306
+    lambda_ch_sites: 17951
+    lambda_ch_cov: 309014
+    lambda_ch_meth: 5607
+    puc19_ch_rate: 0.02159703687565
+    puc19_ch_sites: 1014
+    puc19_ch_cov: 36718
+    lambda_cpg_rate: 0.0141
+    puc19_cpg_rate: 0.8489

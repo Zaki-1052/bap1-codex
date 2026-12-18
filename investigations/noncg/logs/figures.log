@@ -1,0 +1,22 @@
+Fri Dec 18 14:08:25 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/figures.py 
+bc544dc3ee18db6ab3e2580d886bb1b91460dc2e4eda6fa3b4bdf9bbba45e8f7  /data2/codex/research/investigations/noncg/code/figures.py
+readout
+motif
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/noncg/code/figures.py", line 184, in <module>
+    spatial()
+  File "/data2/codex/research/investigations/noncg/code/figures.py", line 162, in spatial
+    cb=dots(ax,u,'stage',['P12','P13','adult'],['P12\n2 per group','P13\n5 per group','Adult\n7 per group'])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/noncg/code/figures.py", line 56, in dots
+    h=d[(d[var]==k)&(d.condition==cond)].sort_values(['batch','replicate'])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 7194, in sort_values
+    keys = [self._get_label_or_level_values(x, axis=axis) for x in by]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 1914, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'replicate'
+Fri Dec 18 14:08:35 UTC 2026
+Exit 1

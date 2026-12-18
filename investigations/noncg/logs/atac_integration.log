@@ -1,0 +1,69 @@
+Fri Dec 18 13:39:25 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/atac_integration.py --workers 1 
+545604c0edfec5ea73e13844987a623b393af7162ea666536377c4e7060c9d1a  /data2/codex/research/investigations/noncg/code/atac_integration.py
+assay  direction
+ac     gain          4778
+       loss          6334
+       other        13054
+atac   gain          8266
+       loss          3782
+       other        55364
+ub     gain         15567
+       loss          4864
+       other        18667
+dtype: int64
+chr1 9514 ok
+chr2 11165 ok
+chr3 6509 ok
+chr4 9352 ok
+chr5 8502 ok
+chr6 7612 ok
+chr7 7331 ok
+chr8 6889 ok
+chr9 6955 ok
+chr10 6861 ok
+chr11 8362 ok
+chr12 6050 ok
+chr13 5685 ok
+chr14 5447 ok
+chr15 6152 ok
+chr16 4771 ok
+chr17 5347 ok
+chr18 5023 ok
+chr19 3149 ok
+assay group subset method context    n    design    core   inner   flank   outer  flank_minus_core
+ atac  gain    all  emseq     CAC 8266 available -0.2150 -1.0559  0.6639  0.3710            0.8790
+ atac  gain    all  emseq     CAC 8266 identical -0.1278 -0.7487  0.8166  0.5642            0.9443
+ atac  gain    all  emseq      CC 8266 available  0.0219 -0.0513 -0.0323 -0.0440           -0.0542
+ atac  gain    all  emseq      CC 8266 identical  0.0668  0.0045 -0.0549 -0.0440           -0.1216
+ atac  gain    all   wgbs     CAC 8266 available -1.2444 -1.2916  0.2249  0.4475            1.4693
+ atac  gain    all   wgbs     CAC 8266 identical -1.2231 -1.1974  0.7114  0.6604            1.9345
+ atac  gain    all   wgbs      CC 8266 available -1.4576 -1.3577 -0.4422 -0.1306            1.0154
+ atac  gain    all   wgbs      CC 8266 identical -1.1669 -1.0182 -0.3029 -0.0415            0.8640
+ atac  loss    all  emseq     CAC 3782 available  1.1200  2.3148  3.8318  2.6854            2.7118
+ atac  loss    all  emseq     CAC 3782 identical  1.6614  2.6871  4.2598  2.9936            2.5984
+ atac  loss    all  emseq      CC 3782 available -0.0863 -0.0255  0.0757 -0.0239            0.1620
+ atac  loss    all  emseq      CC 3782 identical -0.1180  0.0045  0.0953 -0.0162            0.2133
+ atac  loss    all   wgbs     CAC 3782 available  1.1294  2.3026  4.1197  2.8962            2.9903
+ atac  loss    all   wgbs     CAC 3782 identical  0.4689  2.5043  4.0877  3.4982            3.6188
+ atac  loss    all   wgbs      CC 3782 available -0.3281 -0.4200 -0.2494 -0.1366            0.0787
+ atac  loss    all   wgbs      CC 3782 identical -0.4999 -0.5139 -0.0943 -0.1073            0.4055
+assay group subset    n stage   batch  n_per_genotype    core   inner   flank  core_minus_flank_library
+ atac  gain    all 8266   P12 primary               2 -0.1907 -0.0964 -0.0622                   -0.1274
+ atac  gain    all 8266   P12  260404               2 -0.1907 -0.0964 -0.0622                   -0.1274
+ atac  gain    all 8266   P13 primary               5  0.0425  0.0672  0.0621                   -0.0177
+ atac  gain    all 8266   P13  260226               5  0.0425  0.0672  0.0621                   -0.0177
+ atac  gain    all 8266 adult primary               7 -0.0740 -0.1062 -0.0007                   -0.0796
+ atac  gain    all 8266 adult  250724               2 -0.0931 -0.1161 -0.0905                   -0.0011
+ atac  gain    all 8266 adult  250917               5 -0.0682 -0.1030  0.0331                   -0.1110
+ atac  gain    all 8266 adult  260404               1 -0.0449 -0.2944 -0.1348                    0.0899
+ atac  loss    all 3782   P12 primary               2 -0.2570 -0.0902 -0.0346                   -0.2221
+ atac  loss    all 3782   P12  260404               2 -0.2570 -0.0902 -0.0346                   -0.2221
+ atac  loss    all 3782   P13 primary               5 -0.1043 -0.0088  0.0533                   -0.1544
+ atac  loss    all 3782   P13  260226               5 -0.1043 -0.0088  0.0533                   -0.1544
+ atac  loss    all 3782 adult primary               7 -0.0783  0.1753  0.4794                   -0.5499
+ atac  loss    all 3782 adult  250724               2 -0.0122  0.3349  0.5894                   -0.5994
+ atac  loss    all 3782 adult  250917               5 -0.1009  0.1180  0.4357                   -0.5300
+ atac  loss    all 3782 adult  260404               1 -0.0190  0.0373  0.3544                   -0.3733
+Fri Dec 18 13:45:19 UTC 2026
+Exit 0

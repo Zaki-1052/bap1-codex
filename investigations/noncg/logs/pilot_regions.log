@@ -1,0 +1,13 @@
+Fri Dec 18 13:07:59 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/pilot_regions.py --workers 3 
+6ca7b17fb2eb4fc41015d11b3133656b14907e7f8c4424ce4de07e87dd6bc2a5  /data2/codex/research/investigations/noncg/code/pilot_regions.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/noncg/code/pilot_regions.py", line 207, in <module>
+    regions_data=regions()
+                 ^^^^^^^^^
+  File "/data2/codex/research/investigations/noncg/code/pilot_regions.py", line 55, in regions
+    assert not p12.duplicated(COLS).any()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Fri Dec 18 13:08:02 UTC 2026
+Exit 1

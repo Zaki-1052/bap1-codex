@@ -1,0 +1,37 @@
+Fri Dec 18 13:50:35 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/spatial_ratio.py 
+6d9a6b2cd86152736fb586468164935a2163a9c111299e398c4ca046835e8ea3  /data2/codex/research/investigations/noncg/code/spatial_ratio.py
+assay group subset    n stage   batch  quantity  relative_to_other  n_ctrl  n_mut  df  diff_log2ratio      se  ci95_low  ci95_high  ctrl_min  ctrl_max  mut_min  mut_max  two_sided_batch_permutation  n_batch_perm  two_sided_pair_swap  n_pair_perm
+ atac  loss    all 3782 adult primary log2ratio              False       7      7  11        -0.60570 0.10045  -0.82678   -0.38461   0.74081   1.20406  0.04070  0.65541                      0.00132          1512              0.01562          128
+ atac  loss    all 3782 adult primary log2ratio               True       7      7  11        -0.43874 0.01789  -0.47812   -0.39937   0.00908   0.08907 -0.45899 -0.32693                      0.00132          1512              0.01562          128
+ atac  loss    all 3782 adult primary  log2core              False       7      7  11        -0.07802 0.08500  -0.26511    0.10906   1.67478   2.20726  1.60572  2.02868                      0.37037          1512              0.17188          128
+ atac  loss    all 3782 adult primary  log2core               True       7      7  11         0.14197 0.06251   0.00439    0.27955  -0.01730   0.30234  0.02160  0.51852                      0.04233          1512              0.04688          128
+ atac  loss    all 3782 adult primary log2flank              False       7      7  11         0.52768 0.05749   0.40114    0.65421   0.84101   1.02375  1.26788  1.63219                      0.00132          1512              0.01562          128
+ atac  loss    all 3782 adult primary log2flank               True       7      7  11         0.58071 0.07368   0.41855    0.74288  -0.03874   0.28175  0.36593  0.97751                      0.00132          1512              0.01562          128
+assay group subset    n  core_mc  core_hmc  flank_mc  flank_hmc method   support chemical  CAC_weight  ctrl_core_CG  mut_core_CG  ctrl_flank_CG  mut_flank_CG  ctrl_core_CAC  mut_core_CAC  ctrl_flank_CAC  mut_flank_CAC  core_log2  flank_log2  core_minus_flank
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG        0.00       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.73091     0.17850           0.55242
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG        0.25       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.70607     0.21809           0.48798
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG        0.50       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.68735     0.24513           0.44222
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG        1.00       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.66102     0.27969           0.38133
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG        2.00       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.63075     0.31514           0.31560
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG        4.00       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.60304     0.34417           0.25888
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG       10.00       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.57760     0.36838           0.20922
+ atac  loss    all 3782  6.94179   5.15202   6.96115   -2.33693  emseq reference     5mCG         inf       1.29682      2.15231        5.31762       6.01797        0.90143       1.32356         4.58175        5.99925    0.55414     0.38888           0.16525
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/noncg/code/spatial_ratio.py", line 117, in <module>
+    calc()
+  File "/data2/codex/research/investigations/noncg/code/spatial_ratio.py", line 97, in calc
+    z,gst=signals(t)
+          ^^^^^^^^^^
+  File "/data2/codex/research/investigations/noncg/code/atac_integration.py", line 89, in signals
+    assert np.min(a)>-1e-4
+           ^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 3302, in min
+    return _wrapreduction(a, np.minimum, 'min', axis, None, out,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation minimum which has no identity
+Fri Dec 18 13:51:04 UTC 2026
+Exit 1

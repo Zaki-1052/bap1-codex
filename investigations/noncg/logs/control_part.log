@@ -1,0 +1,24 @@
+Fri Dec 18 13:05:57 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python /data2/codex/research/investigations/noncg/code/control_qc.py --partial --evo-hashes /data2/codex/research/investigations/assay_qc/clip_hashes.tsv 
+22110716ac4c78d723ad19858645bf33cd94907dbb48fe9b651ceca7925f3897  /data2/codex/research/investigations/noncg/code/control_qc.py
+evoC consensus /data2/codex/research/investigations/assay_qc/clip_hashes.tsv 7d648949cf711342b132943d08c4c122af03cd4baa921a40e978391c79cb13fc
+                                 assay genotype     pairs  n_candidates  n_positive  junction20  junction20_unique  left10  left15  left20  left25  left30  left35  left40  right10  right15  right20  right25  right30  right35  right40  within  within_unique  full  full_unique  outside  outside_unique
+sample                                                                                                                                                                                                                                                                                                      
+ATACctrl3                         ATAC     ctrl  24333689            37          29           0                  0       0       0       0       0       0       0       0        0        0        0        0        0        0        0       0              0     0            0       29              27
+ATACctrl4                         ATAC     ctrl  21642029            36          29           0                  0       0       0       0       0       0       0       0        0        0        0        0        0        0        0       0              0     0            0       29              27
+ATACmut3                          ATAC      mut  19477639            35          29           4                  4       3       3       1       1       1       1       1        4        3        3        3        1        1        0      10             10     2            2       19              19
+ATACmut4                          ATAC      mut  20672583            36          32           2                  2       4       3       0       0       0       0       0        3        3        2        2        2        1        0       7              7     1            1       24              22
+ATACmut5                          ATAC      mut  20349807            37          33          13                  8      12      12      11      11      11      11      11        6        6        5        5        2        2        2      16             11     3            1       17              16
+H3K27acEarlyCtrl1_SRR37101517  H3K27ac     ctrl  34274307           119         119           0                  0       0       0       0       0       0       0       0        0        0        0        0        0        0        0      78             28     0            0       38              37
+H3K27acEarlyCtrl2_SRR37101515  H3K27ac     ctrl  36507950           121         121           0                  0       0       0       0       0       0       0       0        0        0        0        0        0        0        0      91             25     0            0       29              26
+H3K27acEarlyCtrl3_SRR37101514  H3K27ac     ctrl  25778003            58          58           0                  0       0       0       0       0       0       0       0        0        0        0        0        0        0        0       5              5     0            0       55              31
+H3K27acEarlyCtrl4_SRR37101513  H3K27ac     ctrl  28293105            25          25           0                  0       0       0       0       0       0       0       0        0        0        0        0        0        0        0       1              1     0            0       24               8
+  assay genotype  side  length                                                           sha256  reference  n_samples  n_pairs  n_unique
+H3K27ac     ctrl  left      15 7528e65df230b630941de34d6dc35a9fbfad99f8cb8d17285f68c51595693dda      False          3      167        44
+   ATAC      mut  left      15 cbfbaf8c661818b112c3a2fc922c7b61dcaa68a6b33799fc3925c99ee341716f      False          3       18        13
+H3K27ac     ctrl  left      15 52b94a031ff10d624fb7904d8488d6e1f18edb7be6f773f790471955d6826eb1      False          1        1         1
+H3K27ac     ctrl  left      15 f28961e782469d36b3ddc5920830eb81e7c0bb1509760b521a7eef56870ed0c4      False          1        1         1
+   ATAC      mut right      15 44ec02d1fbd5b92de001289b357fb50d563d9e82e298cb932fc3dc35e3c9f64a      False          3       12        10
+CpG start positions inside [237,309) [243, 257, 275, 279, 284, 294, 302]
+Fri Dec 18 13:05:59 UTC 2026
+Exit 0

@@ -1,0 +1,13 @@
+Fri Dec 18 14:02:54 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/combined_check.py 
+0174902b0fd2f3d0413a38ed81dce1c0d7d0666553b2e69053b01496f936d458  /data2/codex/research/investigations/noncg/code/combined_check.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/noncg/code/combined_check.py", line 79, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/noncg/code/combined_check.py", line 18, in run
+    assert np.allclose(t.Fold,t.prior_Fold) and (t.end-t.start==401).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Fri Dec 18 14:03:01 UTC 2026
+Exit 1

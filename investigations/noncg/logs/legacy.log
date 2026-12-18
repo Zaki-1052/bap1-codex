@@ -1,0 +1,37 @@
+Fri Dec 18 13:46:00 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/legacy.py 
+3ac5f3f33151a5e62bab4509bf404816b61b9ee16dccc000417f6590b28161a7  /data2/codex/research/investigations/noncg/code/legacy.py
+section 56 all contigs /data2/codex/repos/mariner_hi-c/biomodal/downstream/plots/visualizations/tables/56_mecp2_peak_annotated.tsv f718ab4af255eb91bc587fd3e3998b846d8d8e8ff499e6f88998b1628822b664 up, cg_log2fc<=0 2726 R2 0.012761398916930625
+mecp2 {'mark': 'mecp2', 'pseudo_log': np.float64(1.5897495237557668), 'pseudo_lfc': np.float64(1.4458541168759291), 'n_ctrl': np.int64(202574), 'n_mut': np.int64(202574)}
+cg_mc {'mark': 'cg_mc', 'pseudo_log': np.float64(0.0005635598629708417), 'pseudo_lfc': np.float64(0.0005610972791538571), 'n_ctrl': np.int64(186660), 'n_mut': np.int64(187260)}
+cg_hmc {'mark': 'cg_hmc', 'pseudo_log': np.float64(0.00012468827651474542), 'pseudo_lfc': np.float64(0.00012468827651474542), 'n_ctrl': np.int64(185625), 'n_mut': np.int64(186246)}
+k27me3 {'mark': 'k27me3', 'pseudo_log': np.float64(0.13930174128670347), 'pseudo_lfc': np.float64(0.15710722701507912), 'n_ctrl': np.int64(174797), 'n_mut': np.int64(143906)}
+k27ac {'mark': 'k27ac', 'pseudo_log': np.float64(0.1999501147472353), 'pseudo_lfc': np.float64(0.1885286697425747), 'n_ctrl': np.int64(161589), 'n_mut': np.int64(153762)}
+k119ub {'mark': 'k119ub', 'pseudo_log': np.float64(0.3830623500142015), 'pseudo_lfc': np.float64(0.25017457353206646), 'n_ctrl': np.int64(201430), 'n_mut': np.int64(197801)}
+atac {'mark': 'atac', 'pseudo_log': np.float64(0.08563591112519738), 'pseudo_lfc': np.float64(0.09623441464288573), 'n_ctrl': np.int64(197842), 'n_mut': np.int64(189842)}
+k4me3 {'mark': 'k4me3', 'pseudo_log': np.float64(0.10314214437679757), 'pseudo_lfc': np.float64(0.10314214437679757), 'n_ctrl': np.int64(90691), 'n_mut': np.int64(81305)}
+k36me3 {'mark': 'k36me3', 'pseudo_log': np.float64(0.9088091767079516), 'pseudo_lfc': np.float64(0.7644170048007941), 'n_ctrl': np.int64(202568), 'n_mut': np.int64(202570)}
+k27me1 {'mark': 'k27me1', 'pseudo_log': np.float64(0.1600249371029195), 'pseudo_lfc': np.float64(0.21523690847981897), 'n_ctrl': np.int64(164960), 'n_mut': np.int64(192840)}
+section 56 mCG difference absolute residuals [0.00000000e+00 4.16333634e-17 3.88578059e-16 4.44089210e-16
+ 4.99600361e-16 3.71698318e-10]
+   kind model      n       R2                                                                                    predictors  archived_R2  R2_difference
+binding    CG 202574 0.016796                                                                          cg_mc_log cg_hmc_log     0.016795   1.268219e-07
+binding chrom 202574 0.245655                      k27me3_log k27ac_log k119ub_log atac_log k4me3_log k36me3_log k27me1_log     0.245650   4.959095e-06
+binding  both 202574 0.260256 k27me3_log k27ac_log k119ub_log atac_log k4me3_log k36me3_log k27me1_log cg_mc_log cg_hmc_log     0.260251   5.413881e-06
+ change    CG 202574 0.012761                                                                                     cg_mc_lfc     0.012761  -3.089543e-15
+ change chrom 202574 0.170392                      k27me3_lfc k27ac_lfc k119ub_lfc atac_lfc k4me3_lfc k36me3_lfc k27me1_lfc     0.170389   2.967672e-06
+ change  both 202574 0.173199 k27me3_lfc k27ac_lfc k119ub_lfc atac_lfc k4me3_lfc k36me3_lfc k27me1_lfc cg_mc_lfc cg_hmc_lfc     0.173196   2.913018e-06
+emseq adjacent1 197600
+emseq near1to5 198720
+emseq local5to20 198741
+emseq core 83996
+emseq central2k 198190
+emseq local10k 198731
+wgbs adjacent1 133431
+wgbs near1to5 197083
+wgbs local5to20 198753
+wgbs core 12447
+wgbs central2k 146677
+wgbs local10k 198347
+Fri Dec 18 13:51:45 UTC 2026
+Exit 0

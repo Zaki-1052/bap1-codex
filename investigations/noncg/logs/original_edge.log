@@ -1,0 +1,135 @@
+Fri Dec 18 13:14:21 UTC 2026
+Call env NONCG_EDGER=historical R_LIBS_USER=/data2/codex/work/retained/noncg/rlib:/data2/codex/work/environments/mariner_env/astra-R /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/noncg/code/edge_sensitivity.R 
+26660e21d52c9e3b16f8c3dd3029a8279eee3437cd6969b1582e8f49c8cce215  /data2/codex/research/investigations/noncg/code/edge_sensitivity.R
+R package sources
+[1] "/data2/codex/work/retained/noncg/rlib/edgeR"                        
+[2] "/data2/codex/work/retained/noncg/rlib/limma"                        
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/data.table"
+[4] "/data2/codex/work/environments/mariner_env/lib/R/library/statmod"   
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.0.16      limma_3.58.1      data.table_1.17.8
+
+loaded via a namespace (and not attached):
+[1] bit_4.6.0       compiler_4.4.2  tools_4.4.2     Rcpp_1.1.2     
+[5] bit64_4.6.0-1   grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[9] statmod_1.5.0  
+Starting CH lambda 
+   context max_abs_logFC median_abs_logFC  max_abs_FDR n_FDR_disagree
+    <char>         <num>            <num>        <num>          <int>
+1:      CH  8.405329e-09     4.082568e-13 6.945929e-09              0
+Starting CH unadjusted 
+Starting CH lambda_suffix 
+Starting CH suffix 
+Starting CH lambda_depth 
+Starting CH plasmid_CH 
+Starting CH lambda_plasmid_CG 
+Starting CA lambda 
+   context max_abs_logFC median_abs_logFC  max_abs_FDR n_FDR_disagree
+    <char>         <num>            <num>        <num>          <int>
+1:      CA  1.512884e-11     7.006062e-13 2.119321e-09              0
+Starting CA unadjusted 
+Starting CA lambda_suffix 
+Starting CA suffix 
+Starting CA lambda_depth 
+Starting CA plasmid_CH 
+Starting CA lambda_plasmid_CG 
+Starting CY lambda 
+Starting CY unadjusted 
+Starting CY lambda_suffix 
+Starting CY suffix 
+Starting CY lambda_depth 
+Starting CY plasmid_CH 
+Starting CY lambda_plasmid_CG 
+    context            method     n n_positive n_sig_pos n_sig_neg
+     <char>            <char> <int>      <int>     <int>     <int>
+ 1:      CH            lambda 21097       4214       642      4915
+ 2:      CH        unadjusted 21097      11864        90         9
+ 3:      CH     lambda_suffix 21097       4389       634      5164
+ 4:      CH            suffix 21097      11054        71         8
+ 5:      CH      lambda_depth 21097       4429       520      4001
+ 6:      CH        plasmid_CH 21097      11311       215        52
+ 7:      CH lambda_plasmid_CG 21097       7430        69       112
+ 8:      CA            lambda 20369       4353      1301      7466
+ 9:      CA        unadjusted 20369       6907       828      1150
+10:      CA     lambda_suffix 20369       4431      1320      7827
+11:      CA            suffix 20369       6717       759      1019
+12:      CA      lambda_depth 20369       4594      1203      6652
+13:      CA        plasmid_CH 20369       6743       912      1601
+14:      CA lambda_plasmid_CG 20369       7496       401       973
+15:      CY            lambda 20863       3828        54      1080
+16:      CY        unadjusted 20863      16165         0         0
+17:      CY     lambda_suffix 20863       4042        44       907
+18:      CY            suffix 20863      15150         0         0
+19:      CY      lambda_depth 20863       3896        32       710
+20:      CY        plasmid_CH 20863      15545         1         0
+21:      CY lambda_plasmid_CG 20863       6663         0         0
+    context            method     n n_positive n_sig_pos n_sig_neg
+    n_sig_pos_among_lambda_pos n_sig_neg_among_lambda_neg median_logFC
+                         <int>                      <int>        <num>
+ 1:                        642                       4915 -0.173129798
+ 2:                         90                          9  0.026354849
+ 3:                        604                       4687 -0.175187722
+ 4:                         71                          8  0.009458269
+ 5:                        514                       3799 -0.180810825
+ 6:                        215                         52  0.014886362
+ 7:                         69                        112 -0.143206756
+ 8:                       1301                       7466 -0.197930279
+ 9:                        828                       1150 -0.088437129
+10:                       1279                       7348 -0.200116118
+11:                        759                       1019 -0.094227452
+12:                       1179                       6366 -0.197537902
+13:                        912                       1601 -0.093024112
+14:                        391                        958 -0.145369159
+15:                         54                       1080 -0.157685022
+16:                          0                          0  0.107181800
+17:                         38                        814 -0.164024080
+18:                          0                          0  0.081340040
+19:                         31                        612 -0.177626794
+20:                          1                          0  0.091093718
+21:                          0                          0 -0.165748429
+    n_sig_pos_among_lambda_pos n_sig_neg_among_lambda_neg median_logFC
+    rho_with_lambda genotype_vif lambda_gc
+              <num>        <num>     <num>
+ 1:       1.0000000     1.214899 4.9619823
+ 2:       0.8485585     1.000000 0.5763161
+ 3:       0.9677170     1.297076 5.1759850
+ 4:       0.8862004     1.000000 0.5636574
+ 5:       0.9401331     1.483768 4.2570486
+ 6:       0.8700692     1.000180 0.7352436
+ 7:       0.5371538    10.847700 1.2650029
+ 8:       1.0000000     1.148565 8.4572364
+ 9:       0.9179974     1.000000 2.2346784
+10:       0.9871609     1.193156 8.9777038
+11:       0.9320997     1.000000 2.2410471
+12:       0.9547903     1.392856 7.0754909
+13:       0.9255851     1.000180 2.5695952
+14:       0.5370290    12.707159 1.8892387
+15:       1.0000000     1.242815 3.1169586
+16:       0.8176527     1.000000 0.5158239
+17:       0.9537413     1.343849 3.1772059
+18:       0.8720936     1.000000 0.3889004
+19:       0.9234732     1.529604 2.8950540
+20:       0.8473967     1.000180 0.6097808
+21:       0.5165600    10.179390 0.8889904
+    rho_with_lambda genotype_vif lambda_gc
+Fri Dec 18 13:16:46 UTC 2026
+Exit 0

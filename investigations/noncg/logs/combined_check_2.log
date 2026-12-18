@@ -1,0 +1,54 @@
+Fri Dec 18 14:04:08 UTC 2026
+Call /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/noncg/code/combined_check.py 
+3fd96d448e0852b73caca1d662eac6fd70619a675ecca3175c33f849ab9afb0d  /data2/codex/research/investigations/noncg/code/combined_check.py
+wider than 401 bp group      core_cre
+down       False         2
+invariant  False       326
+           True          1
+up         False         3
+dtype: int64
+subset     group context  n_input  n_with_sites  n_sites  mean_sites_per_peak  n_chrom  threshold_pp  n_increase  n_decrease  n_within  fraction_increase  jack_se_fraction_increase  mean_locus  mean_site  median  jack_se_mean  jack_lo  jack_hi
+noncre      down     CAC     1194          1194    22905              19.1834       19           0.0          95        1099         0             0.0796                     0.0097     -7.0366    -6.9672 -6.7036        0.3559  -7.7342  -6.3391
+noncre      down     CAC     1194          1194    22905              19.1834       19           0.5          63        1070        61             0.0528                     0.0068     -7.0366    -6.9672 -6.7036        0.3559  -7.7342  -6.3391
+noncre      down     CAC     1194          1194    22905              19.1834       19           2.0          21         956       217             0.0176                     0.0048     -7.0366    -6.9672 -6.7036        0.3559  -7.7342  -6.3391
+noncre      down     CAC     1194          1194    22905              19.1834       19           5.0           4         749       441             0.0034                     0.0016     -7.0366    -6.9672 -6.7036        0.3559  -7.7342  -6.3391
+noncre      down     CAC     1194          1194    22905              19.1834       19          10.0           1         319       874             0.0008                     0.0008     -7.0366    -6.9672 -6.7036        0.3559  -7.7342  -6.3391
+noncre invariant     CAC   190046        189986  2982027              15.6960       19           0.0       82599      107357        30             0.4348                     0.0058     -0.1342    -0.2143 -0.2572        0.0502  -0.2326  -0.0358
+noncre invariant     CAC   190046        189986  2982027              15.6960       19           0.5       60129       83538     46319             0.3165                     0.0050     -0.1342    -0.2143 -0.2572        0.0502  -0.2326  -0.0358
+noncre invariant     CAC   190046        189986  2982027              15.6960       19           2.0       24793       33852    131341             0.1305                     0.0039     -0.1342    -0.2143 -0.2572        0.0502  -0.2326  -0.0358
+noncre invariant     CAC   190046        189986  2982027              15.6960       19           5.0        8666        6822    174498             0.0456                     0.0024     -0.1342    -0.2143 -0.2572        0.0502  -0.2326  -0.0358
+noncre invariant     CAC   190046        189986  2982027              15.6960       19          10.0        2204         708    187074             0.0116                     0.0008     -0.1342    -0.2143 -0.2572        0.0502  -0.2326  -0.0358
+noncre        up     CAC     7518          7518   120910              16.0827       19           0.0        7395         123         0             0.9836                     0.0018     12.1555    11.6128 11.0060        0.1681  11.8259  12.4850
+noncre        up     CAC     7518          7518   120910              16.0827       19           0.5        7354          80        84             0.9782                     0.0018     12.1555    11.6128 11.0060        0.1681  11.8259  12.4850
+noncre        up     CAC     7518          7518   120910              16.0827       19           2.0        7164          25       329             0.9529                     0.0028     12.1555    11.6128 11.0060        0.1681  11.8259  12.4850
+noncre        up     CAC     7518          7518   120910              16.0827       19           5.0        6406           6      1106             0.8521                     0.0061     12.1555    11.6128 11.0060        0.1681  11.8259  12.4850
+noncre        up     CAC     7518          7518   120910              16.0827       19          10.0        4227           1      3290             0.5623                     0.0098     12.1555    11.6128 11.0060        0.1681  11.8259  12.4850
+feature outcome         method             model      n     R2   rmse  pearson    rho
+ GST401    Fold emseq_combined                mc 198599 0.0124 0.3864   0.1112 0.0821
+ GST401    Fold emseq_combined                CG 198599 0.0125 0.3863   0.1120 0.0920
+ GST401    Fold emseq_combined             chrom 198599 0.1689 0.3544   0.4110 0.2529
+ GST401    Fold emseq_combined          combined 198599 0.1717 0.3538   0.4143 0.2561
+ GST401    Fold emseq_combined               CAC 198599 0.4877 0.2783   0.6983 0.3336
+ GST401    Fold emseq_combined          CAC_dose 198599 0.4416 0.2905   0.6645 0.3338
+ GST401    Fold emseq_combined          with_CAC 198599 0.5021 0.2743   0.7086 0.3490
+ GST401    Fold emseq_combined     with_CAC_dose 198599 0.4679 0.2836   0.6840 0.3534
+ GST401    Fold emseq_combined                CA 198599 0.5029 0.2741   0.7092 0.3251
+ GST401    Fold emseq_combined           CA_dose 198599 0.4971 0.2757   0.7050 0.3261
+ GST401    Fold emseq_combined           with_CA 198599 0.5173 0.2701   0.7192 0.3419
+ GST401    Fold emseq_combined      with_CA_dose 198599 0.5130 0.2713   0.7162 0.3436
+ GST401    Fold emseq_combined                CC 198599 0.0046 0.3879   0.0676 0.0435
+ GST401    Fold emseq_combined           CC_dose 198599 0.0006 0.3887   0.0261 0.0190
+ GST401    Fold emseq_combined           with_CC 198599 0.1744 0.3533   0.4176 0.2570
+ GST401    Fold emseq_combined      with_CC_dose 198599 0.1723 0.3537   0.4151 0.2565
+ GST401    Fold emseq_combined               CTC 198599 0.3230 0.3199   0.5683 0.2609
+ GST401    Fold emseq_combined          CTC_dose 198599 0.2056 0.3465   0.4535 0.2455
+ GST401    Fold emseq_combined          with_CTC 198599 0.3754 0.3073   0.6127 0.3060
+ GST401    Fold emseq_combined     with_CTC_dose 198599 0.2933 0.3268   0.5416 0.3026
+ GST401    Fold emseq_combined           CAother 198599 0.4318 0.2931   0.6571 0.2905
+ GST401    Fold emseq_combined      CAother_dose 198599 0.4285 0.2939   0.6546 0.2908
+ GST401    Fold emseq_combined      with_CAother 198599 0.4595 0.2858   0.6779 0.3191
+ GST401    Fold emseq_combined with_CAother_dose 198599 0.4565 0.2866   0.6757 0.3196
+ GST401    Fold emseq_combined          CH_group 198599 0.5679 0.2556   0.7536 0.3467
+ GST401    Fold emseq_combined               all 198599 0.5745 0.2536   0.7579 0.3581
+Fri Dec 18 14:04:24 UTC 2026
+Exit 0

@@ -1,0 +1,14 @@
+(base) [zalibhai@login01 ~]$ for f in /expanse/lustre/projects/csd940/zalibhai/emseq/combined_ch/*_CH.methylKit.gz; do
+>     sample=$(basename "$f" _CH.methylKit.gz)
+>     puc_data=$(zcat "$f" | grep "plasmid_puc19c" | awk '{total_cov+=$5; total_meth+=($6/100)*$5} END {if(total_cov>0) printf "%.2f\t%d\t%d", total_meth/total_cov*100, total_cov, NR; else print "NA\tNA\tNA"}')
+>     lam_data=$(zcat "$f" | grep "phage_lambda" | awk '{total_cov+=$5; total_meth+=($6/100)*$5} END {if(total_cov>0) printf "%.2f\t%d\t%d", total_meth/total_cov*100, total_cov, NR; else print "NA\tNA\tNA"}')>     echo -e "${sample}\tpUC19\t${puc_data}\tlambda\t${lam_data}"
+> done
+ctrl_F1 pUC19   1.65    54598   1014    lambda  1.02    475552  17951
+ctrl_F2 pUC19   1.99    32639   1014    lambda  1.12    264298  17951
+ctrl_M1 pUC19   1.64    49243   1014    lambda  1.33    505326  17951
+ctrl_M2 pUC19   1.33    42845   1014    lambda  0.99    238001  17935
+mut_F1  pUC19   1.40    80032   1014    lambda  1.18    820515  17951
+mut_F2  pUC19   2.16    36718   1014    lambda  1.81    309014  17951
+mut_M1  pUC19   1.43    45836   1014    lambda  0.87    279482  17951
+mut_M2  pUC19   1.65    87056   1014    lambda  1.62    585680  17951
+(base) [zalibhai@login01 ~]$
