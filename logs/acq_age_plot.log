@@ -1,0 +1,16 @@
+2026-12-18T22:57:17Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/plot_age.py 
+d0251773ab2ce6bfba864aaf1ffb3a39fa7020ba44285f1a2e7f75f1d6044589  research/investigations/acquisition/plot_age.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/acquisition/plot_age.py", line 124, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/acquisition/plot_age.py", line 106, in main
+    pts=table()
+        ^^^^^^^
+  File "/data2/codex/research/investigations/acquisition/plot_age.py", line 20, in table
+    assert sample.stage==stage and sample.condition.startswith(genotype)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T22:57:19Z

@@ -1,0 +1,21 @@
+2026-12-18T22:21:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/cage.py 
+12e47fd57aaaff244a7217966d474b9f5429e5611e0d334eec79f6a80d98f5e8  research/investigations/acquisition/cage.py
+input 5451806a3f56da6b366b252afb3a0410823fbfb4647d2a9e41f8dc4472e0ab1a
+format b'table RobustPeaks\n"FANTOM5 Robust peaks"\n    (\n    string  chrom;      "Reference sequence chromosome or scaffold"\n    uint    chromStart; "Start position of feature on chromosome"\n    uint    chromEnd;   "End position of feature on chromosome"\n    string  name;       "Name of peak"\n    uint    score;      "Score from 0-1000"\n    char[1] strand;     "+ or - for strand"\n    uint    thickStart; "Coding region start"\n    uint    thickEnd;   "Coding region end"\n    lstring  sourceScores; "Source scores"\n    )\n'
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/acquisition/cage.py", line 107, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/acquisition/cage.py", line 70, in main
+    df,h=chromosome(db,c)
+         ^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/acquisition/cage.py", line 44, in chromosome
+    record,levels=extract(row)
+                  ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/acquisition/cage.py", line 19, in extract
+    assert strand in DIRECTION and p>=start and p<end and int(b)==p+1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T22:21:37Z

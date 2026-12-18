@@ -1,0 +1,17 @@
+2026-12-18T22:30:54Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/summits.py 
+331f94890dab1cac9b0cdb77c006e13989d9123faed7255d5af3eb3c7b7d2855  research/investigations/acquisition/summits.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/acquisition/summits.py", line 142, in <module>
+    if __name__=='__main__':summarize(positions())
+                                      ^^^^^^^^^^^
+  File "/data2/codex/research/investigations/acquisition/summits.py", line 88, in positions
+    out['down5']=out.DNA.lt(-5)
+    ~~~^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4312, in __setitem__
+    self._set_item_frame_value(key, value)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4470, in _set_item_frame_value
+    raise ValueError(
+ValueError: Cannot set a DataFrame with multiple columns to the single column down5
+exit 1 at 2026-12-18T22:31:06Z

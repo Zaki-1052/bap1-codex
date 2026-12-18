@@ -1,0 +1,35 @@
+2026-12-18T22:26:18Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/calibrate.py 
+9c5fc5c95be6c4354dd144759d5bff6416f661997519e547681c0b205d77d95f  research/investigations/acquisition/calibrate.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+sklearn 1.10.0
+{'early': 1, 'late': 1, 'held_sex': 'F', 'cal_early': np.int64(3), 'cal_adult': np.int64(11), 'test_early': np.int64(1), 'test_adult': np.int64(9)} quadratic 8.5
+{'early': 1, 'late': 1, 'held_sex': 'F', 'cal_early': np.int64(3), 'cal_adult': np.int64(11), 'test_early': np.int64(1), 'test_adult': np.int64(9)} trees 28.9
+{'early': 1, 'late': 1, 'held_sex': 'M', 'cal_early': np.int64(1), 'cal_adult': np.int64(9), 'test_early': np.int64(3), 'test_adult': np.int64(11)} quadratic 8.1
+{'early': 1, 'late': 1, 'held_sex': 'M', 'cal_early': np.int64(1), 'cal_adult': np.int64(9), 'test_early': np.int64(3), 'test_adult': np.int64(11)} trees 28.3
+{'early': 1, 'late': 2, 'held_sex': 'F', 'cal_early': np.int64(3), 'cal_adult': np.int64(10), 'test_early': np.int64(1), 'test_adult': np.int64(8)} quadratic 7.3
+{'early': 1, 'late': 2, 'held_sex': 'F', 'cal_early': np.int64(3), 'cal_adult': np.int64(10), 'test_early': np.int64(1), 'test_adult': np.int64(8)} trees 27.7
+{'early': 1, 'late': 2, 'held_sex': 'M', 'cal_early': np.int64(1), 'cal_adult': np.int64(8), 'test_early': np.int64(3), 'test_adult': np.int64(10)} quadratic 6.8
+{'early': 1, 'late': 2, 'held_sex': 'M', 'cal_early': np.int64(1), 'cal_adult': np.int64(8), 'test_early': np.int64(3), 'test_adult': np.int64(10)} trees 29.5
+{'early': 2, 'late': 1, 'held_sex': 'F', 'cal_early': np.int64(2), 'cal_adult': np.int64(11), 'test_early': np.int64(0), 'test_adult': np.int64(9)} quadratic 7.2
+{'early': 2, 'late': 1, 'held_sex': 'F', 'cal_early': np.int64(2), 'cal_adult': np.int64(11), 'test_early': np.int64(0), 'test_adult': np.int64(9)} trees 28.6
+{'early': 2, 'late': 1, 'held_sex': 'M', 'cal_early': np.int64(0), 'cal_adult': np.int64(9), 'test_early': np.int64(2), 'test_adult': np.int64(11)} quadratic 6.7
+{'early': 2, 'late': 1, 'held_sex': 'M', 'cal_early': np.int64(0), 'cal_adult': np.int64(9), 'test_early': np.int64(2), 'test_adult': np.int64(11)} trees 30.4
+{'early': 2, 'late': 2, 'held_sex': 'F', 'cal_early': np.int64(2), 'cal_adult': np.int64(10), 'test_early': np.int64(0), 'test_adult': np.int64(8)} quadratic 6.5
+{'early': 2, 'late': 2, 'held_sex': 'F', 'cal_early': np.int64(2), 'cal_adult': np.int64(10), 'test_early': np.int64(0), 'test_adult': np.int64(8)} trees 28.2
+{'early': 2, 'late': 2, 'held_sex': 'M', 'cal_early': np.int64(0), 'cal_adult': np.int64(8), 'test_early': np.int64(2), 'test_adult': np.int64(10)} quadratic 6.6
+{'early': 2, 'late': 2, 'held_sex': 'M', 'cal_early': np.int64(0), 'cal_adult': np.int64(8), 'test_early': np.int64(2), 'test_adult': np.int64(10)} trees 27.0
+measure             hmc_adult  hmc_adult_ctrl  mc_adult  pred_hmc  pred_total  total_P12  total_adult  total_adult_ctrl  total_interaction  total_normal
+model     match                                                                                                                                         
+quadratic adult         2.995           0.699     3.407     0.542      -0.406     -0.345        6.424            -0.440              6.769       -50.128
+          both          3.095           0.743     3.434     0.577      -0.428     -0.303        6.553            -0.489              6.856       -50.401
+          fine          3.110           0.365     3.341     0.168      -0.117     -0.276        6.475            -0.165              6.751       -50.373
+          raw           3.018           2.486     3.926     2.365       1.220     -0.358        6.966             1.245              7.324       -50.052
+          sequence      2.996           0.744     3.456     0.594      -0.420     -0.447        6.476            -0.485              6.923       -50.519
+trees     adult         2.953           0.980     3.463     0.584      -0.436     -0.317        6.437            -0.244              6.754       -50.231
+          both          3.003           1.000     3.501     0.599      -0.464     -0.284        6.527            -0.281              6.812       -50.318
+          fine          2.923           0.570     3.454     0.158      -0.133     -0.287        6.402             0.056              6.689       -50.109
+          sequence      2.902           0.981     3.420     0.604      -0.442     -0.460        6.348            -0.317              6.808       -50.364
+exit 0 at 2026-12-18T22:30:24Z

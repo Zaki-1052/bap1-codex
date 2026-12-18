@@ -1,0 +1,10 @@
+2026-12-18T22:50:22Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/kinetics/validate.py 
+02cf7161445f929655f6f23db0b76317b9bc2f888336714bc21e5d97bc7aba1d  research/investigations/kinetics/validate.py
+scipy 1.18.1 numpy 2.3.5
+72 matrix checks with known rates and unidentifiable no-change case passed
+loss rates np.float64(1.0) 1.000000000000005 expm total 99.9992416985045 nontriangular total 99.99999999999997 expm max discrepancy 0.0007583014954830603 IVP discrepancy 2.9976021664879227e-13
+gain rates np.float64(1.0) 1.0000000000000182 expm total 100.00042732507578 nontriangular total 99.99999999999997 expm max discrepancy 0.00042732507578024936 IVP discrepancy 2.3936408410918375e-13
+240 independent numerical integrations at varying compositions and rate checks passed
+exit 0 at 2026-12-18T22:50:25Z

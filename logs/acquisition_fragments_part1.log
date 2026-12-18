@@ -1,0 +1,15 @@
+2026-12-18T22:11:44Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/midpoints.py base 
+a9781cd2f36dc58a9ec699e1a10da2c7f2ac8c608e63f1f0b77cdfcd860dd524  research/investigations/acquisition/midpoints.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/acquisition/midpoints.py", line 127, in <module>
+    run(p.parse_args().set)
+  File "/data2/codex/research/investigations/acquisition/midpoints.py", line 113, in run
+    meta=metadata(key)
+         ^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/acquisition/midpoints.py", line 38, in metadata
+    assert x['sample'].is_unique and x.gt.isin(['mut','ctrl']).all()
+                                     ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'isin'
+exit 1 at 2026-12-18T22:11:45Z

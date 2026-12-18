@@ -1,0 +1,50 @@
+2026-12-18T22:56:02Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/normalization.py me1 
+7c8c9341dc0e1b47c44fd7e889a40a3ad0ce96b81076a574b9332e9fe3806149  research/investigations/acquisition/normalization.py
+R script 933355c8aeca73980b3e46ea55214971b7931ec164626de9e376c64104e25375
+me1 main ['/data2/codex/work/environments/mariner_env/bin/Rscript', '--vanilla', '/data2/codex/research/investigations/acquisition/normalization.R', '/data2/codex/work/scratch/acquisition/lib_ahcfusge']
+       sample mark   gt included   unique total_retained   bins       TMM
+1 SRR37101534  me1  mut     True  9233376        9019895 456016 0.8107160
+2 SRR37101535  me1  mut     True  9926721        9707864 456016 0.7542088
+3 SRR37101536  me1  mut     True 12199631       11878211 456016 1.2589489
+4 SRR37101537  me1  mut     True  9369037        9123018 456016 1.1203695
+5 SRR37101539  me1 ctrl     True  8594526        8399838 456016 0.8274837
+6 SRR37101540  me1 ctrl     True  8846142        8653347 456016 0.8020372
+7 SRR37101541  me1 ctrl     True 11823986       11510354 456016 1.4217781
+8 SRR37101542  me1 ctrl     True  8569637        8347827 456016 1.2288093
+     TMMwsp
+1 0.7485312
+2 0.7198021
+3 1.3523424
+4 1.1474448
+5 0.7999045
+6 0.7779272
+7 1.4617674
+8 1.3149314
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+exit 0 at 2026-12-18T22:56:21Z

@@ -1,0 +1,68 @@
+2026-12-18T23:05:35Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/validate_external.py 
+298d71914269663ca36502e5721d11ab7822151a010a5a0440c876ac6f334270  research/investigations/acquisition/validate_external.py
+b1 1 2 38
+b1 2 2 76
+b2 1 1 122
+b2 2 1 160
+he5 1 1 216
+he5 1 2 260
+he5 2 1 308
+he5 2 2 352
+he3 1 1 416
+he3 1 2 460
+he3 2 1 508
+he3 2 2 552
+mode definition   group  signal against  n_min  n_max  all_min  all_max  splits measure   value      lo     hi  smallest  largest
+  b1  lab_tiles    gain     all          40969  41624    80315    81542       2   pilot  -1.631  -2.148 -1.113    -1.646   -1.615
+  b1  lab_tiles    gain    both           1610   1630     3158     3176       2   pilot -10.947 -12.499 -9.395   -11.131  -10.762
+  b1  lab_tiles    gain    both neither   1610   1630     3158     3176       2   pilot -10.354 -11.730 -8.977   -10.581  -10.126
+  b1  lab_tiles    gain neither          29923  30429    58692    59601       2   pilot  -0.593  -1.095 -0.092    -0.636   -0.550
+  b1  lab_tiles    gain ac_loss           3583   3708     7114     7250       2   pilot   5.384   3.437  7.331     5.366    5.401
+  b1  lab_tiles    loss     all           7814   7826    15601    15649       2   pilot   5.623   4.624  6.621     5.408    5.838
+  b1  lab_tiles    loss     all    gain   7814   7826    15601    15649       2   pilot   7.254   6.304  8.203     7.054    7.453
+  b1  lab_tiles    loss    both            169    171      316      317       2   pilot   1.726  -1.988  5.440     0.987    2.465
+  b1  lab_tiles    loss    both    gain    169    171      316      317       2   pilot  12.673   8.080 17.266    11.749   13.596
+  b1  lab_tiles    loss    both neither    169    171      316      317       2   pilot  -4.609  -8.787 -0.432    -5.191   -4.028
+  b1  lab_tiles    loss neither           6106   6130    12261    12295       2   pilot   6.335   5.081  7.589     6.178    6.493
+  b1  lab_tiles    loss neither    gain   6106   6130    12261    12295       2   pilot   6.929   5.722  8.136     6.814    7.043
+  b1  lab_tiles    loss ac_loss           1478   1501     2952     2975       2   pilot  17.535  14.797 20.273    17.488   17.582
+  b1  lab_tiles    loss ac_loss    gain   1478   1501     2952     2975       2   pilot  12.151   8.271 16.032    12.122   12.181
+  b1  matched_1    gain     all           6913   7736    14213    15831       2   pilot   0.655  -1.157  2.468     0.644    0.666
+  b1  matched_1    loss     all           3964   3983     7849     7851       2   pilot   7.343   6.271  8.415     6.741    7.945
+  b1  matched_1    loss     all    gain   3964   3983     7849     7851       2   pilot   6.688   4.689  8.688     6.075    7.302
+  b1       RING  R_gain     all             73     74      143      144       2   pilot -17.558 -27.642 -7.474   -17.832  -17.285
+  b1       RING  R_gain     all R_below     73     74      143      144       2   pilot  -9.369 -22.866  4.128   -10.047   -8.692
+  b1       RING R_below     all            225    229      533      534       2   pilot  -8.189 -14.697 -1.681    -9.140   -7.238
+  b2  lab_tiles    gain     all          12134  12280    83834    84860       2   pilot  -0.346  -1.193  0.500    -0.379   -0.314
+  b2  lab_tiles    gain    both            489    491     3259     3295       2   pilot  -3.801  -7.132 -0.471    -3.861   -3.742
+  b2  lab_tiles    gain    both neither    489    491     3259     3295       2   pilot  -4.098  -7.419 -0.777    -4.178   -4.018
+  b2  lab_tiles    gain neither           8891   8994    61478    62213       2   pilot   0.296  -0.624  1.217     0.276    0.317
+  b2  lab_tiles    gain ac_loss           1043   1078     7158     7248       2   pilot   6.270   4.105  8.436     6.122    6.418
+  b2  lab_tiles    loss     all           2105   2127    16318    16400       2   pilot  10.351   7.504 13.198    10.344   10.358
+  b2  lab_tiles    loss     all    gain   2105   2127    16318    16400       2   pilot  10.698   7.865 13.530    10.672   10.723
+  b2  lab_tiles    loss    both             48     50      333      339       2   pilot  -1.887 -12.859  9.084    -4.375    0.600
+  b2  lab_tiles    loss    both    gain     48     50      333      339       2   pilot   1.914  -9.711 13.538    -0.514    4.342
+  b2  lab_tiles    loss    both neither     48     50      333      339       2   pilot -14.258 -25.189 -3.328   -16.420  -12.097
+  b2  lab_tiles    loss neither           1606   1629    12756    12808       2   pilot  12.371   9.693 15.048    12.045   12.697
+  b2  lab_tiles    loss neither    gain   1606   1629    12756    12808       2   pilot  12.074   9.369 14.779    11.727   12.421
+  b2  lab_tiles    loss ac_loss            404    415     3043     3075       2   pilot  19.557  15.309 23.805    19.536   19.578
+  b2  lab_tiles    loss ac_loss    gain    404    415     3043     3075       2   pilot  13.287   9.323 17.251    13.118   13.456
+  b2  matched_1    gain     all           2007   2272    15386    17207       2   pilot   3.606  -0.034  7.245     3.576    3.635
+  b2  matched_1    loss     all           1088   1123     8370     8517       2   pilot   9.419   5.525 13.314     8.833   10.006
+  b2  matched_1    loss     all    gain   1088   1123     8370     8517       2   pilot   5.814  -0.441 12.069     5.257    6.371
+  b2       RING  R_gain     all             17     19      144      145       2   pilot -21.656 -49.846  6.533   -21.842  -21.471
+  b2       RING  R_gain     all R_below     17     19      144      145       2   pilot -21.980 -59.715 15.756   -22.798  -21.162
+  b2       RING R_below     all             49     54      551      557       2   pilot   0.323 -18.572 19.219    -0.680    1.327
+measure                              T7  T_older     W7  W_older  hmc_adult  hmc_adult_ctrl  total_adult  total_adult_ctrl
+definition   group   n_min n_max                                                                                          
+RING         R_below 517   541     8.12     2.46  22.49     3.66      -0.98            9.80        -2.99             27.19
+             R_gain  140   142     9.91     3.72  31.67     8.16      -3.22           12.73       -13.80             40.75
+external_age gain    30413 31093  19.18     5.35  63.82     6.36      -1.36           22.40        -1.30             71.65
+             loss    14486 14546  19.23    -0.11  37.95    -1.06       2.34           19.44         7.00             39.88
+lab_tiles    gain    77763 82119  18.20     4.79  62.01     7.62      -1.12           20.89        -1.55             71.09
+             loss    15391 16177  19.66    -0.74  38.26    -4.10       2.86           19.42         8.16             36.52
+matched_1    gain    13749 16635  18.41     5.74  41.76     4.27      -1.32           23.37         1.59             48.73
+             loss    7746  8393   22.55     0.82  48.58    -3.51       1.86           23.39         8.01             47.75
+exit 0 at 2026-12-18T23:06:44Z

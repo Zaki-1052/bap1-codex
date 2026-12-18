@@ -1,0 +1,63 @@
+2026-12-18T22:16:33Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/annotations_source.py 
+ac5b0f2b13311ec5c95ca267221bc1abc3b86af59c688ad0bef55345873459c2  research/investigations/acquisition/annotations_source.py
+['curl', '--silent', '--show-error', '--fail', '--location', '--connect-timeout', '20', '--retry', '4', '--retry-connrefused', '--max-time', '1200', '--output', '/data2/codex/work/downloads/acquisition/ncbiRefSeq.sql.part', 'https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/ncbiRefSeq.sql']
+['curl', '--silent', '--show-error', '--fail', '--location', '--connect-timeout', '20', '--retry', '4', '--retry-connrefused', '--max-time', '1200', '--output', '/data2/codex/work/downloads/acquisition/ncbiRefSeq.txt.gz.part', 'https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/ncbiRefSeq.txt.gz']
+['curl', '--silent', '--show-error', '--fail', '--location', '--connect-timeout', '20', '--retry', '4', '--retry-connrefused', '--max-time', '1200', '--output', '/data2/codex/work/downloads/acquisition/cpgIslandExt.sql.part', 'https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/cpgIslandExt.sql']
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.haxx.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+['curl', '--silent', '--show-error', '--fail', '--location', '--connect-timeout', '20', '--retry', '4', '--retry-connrefused', '--max-time', '1200', '--output', '/data2/codex/work/downloads/acquisition/cpgIslandExt.txt.gz.part', 'https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/cpgIslandExt.txt.gz']
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.haxx.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.haxx.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+['curl', '--silent', '--show-error', '--fail', '--location', '--connect-timeout', '20', '--retry', '4', '--retry-connrefused', '--max-time', '1200', '--output', '/data2/codex/work/downloads/acquisition/cpgIslandExtUnmasked.sql.part', 'https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/cpgIslandExtUnmasked.sql']
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.haxx.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.haxx.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/acquisition/annotations_source.py", line 51, in <module>
+    entries=list(pool.map(get,ITEMS))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/acquisition/annotations_source.py", line 24, in get
+    subprocess.run(cmd,check=True)
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl', '--silent', '--show-error', '--fail', '--location', '--connect-timeout', '20', '--retry', '4', '--retry-connrefused', '--max-time', '1200', '--output', '/data2/codex/work/downloads/acquisition/ncbiRefSeq.sql.part', 'https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/ncbiRefSeq.sql']' returned non-zero exit status 60.
+exit 1 at 2026-12-18T22:16:34Z

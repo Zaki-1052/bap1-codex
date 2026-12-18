@@ -1,0 +1,25 @@
+2026-12-18T22:49:37Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/kinetics/flows.py 
+259984df904773661ddb7e5eaeb63d64805b122d49988b8ddc52509a46b839c5  research/investigations/kinetics/flows.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/kinetics/flows.py", line 155, in <module>
+    if __name__=='__main__':test()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/kinetics/flows.py", line 147, in test
+    q.matrix_check(x,t)
+  File "/data2/codex/research/investigations/kinetics/flows.py", line 61, in matrix_check
+    np.testing.assert_allclose(v,z[seq],atol=2e-8,rtol=1e-8)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-08, atol=2e-08
+
+Mismatched elements: 1 / 3 (33.3%)
+Max absolute difference among violations: 0.0007583
+Max relative difference among violations: 0.00042955
+ ACTUAL: array([ 0.336897,  1.764584, 97.897761])
+ DESIRED: array([ 0.336897,  1.765342, 97.897761])
+exit 1 at 2026-12-18T22:49:39Z

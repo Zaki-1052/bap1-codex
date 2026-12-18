@@ -62,3 +62,16 @@ g++ -std=c++17 -Wall -Wextra -O3 -I"$MARINER/include" "$q/li_cg.cpp" -o "$WORK/r
 ~~~
 
 The P39 stages can proceed after successful processing of the four P39 files by li_cg.py. The complete P0 stage will be recorded separately. [Install](../../logs/segment_r_install.log) · [Count preparation](../../logs/valley_controls.log) · [Pilot](../../logs/segment_chr19.log) · [All segments](../../logs/valley_methylseek_part1.log) · [Independent validation](../../logs/segment_all_regions.log) · [Summit assignments](../../logs/segment_anchors.log) · [Initial survey](../../logs/valley_strata.log) · [Fates](../../logs/valley_fate.log) · [GEO metadata](../../logs/li_methylc_retry.log) · [Count processing](../../logs/li_cg_first_status.tsv) · [Native ChIP](../../logs/ring_cortex_signal_part1.log) · [Region check](../../logs/li_cortical_paper.log) · [Joint support](../../logs/cortical_joint_P39.log) · [Direct results](../../logs/cortex_p39_effects.log) · [Frequencies](../../logs/valley_frequency.log) · [Weighting](../../logs/valley_matched.log) · [Inspected figure](../../logs/valley_plot_spacing.log).
+
+### Completed P0 comparison
+
+When all twelve published allC files have passed li_cg.py, repeat the two calculations for all P0 and P39 libraries. These write new outputs. P0 requires coverage ≥2 in all eight libraries and P39 requires coverage ≥5 in each of the four published libraries. The P0 and P39 sets differ in technical processing. The change in genotype differences does not estimate a longitudinal effect.
+
+~~~bash
+source research/code/activate.sh
+d="$RESEARCH/investigations/valleys"
+"$PY" "$d/li_matrix.py" all
+"$PY" "$d/external.py" all
+~~~
+
+[Input checks](results/li_all_sources.tsv) · [Coverage](results/li_all_grid.tsv) · [Matrix manifest](results/li_all_manifest.tsv) · [Joint count log](../../logs/cortical_joint_all.log) · [Analysis log](../../logs/cortex_full_effects.log).

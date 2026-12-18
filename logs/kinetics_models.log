@@ -1,0 +1,57 @@
+2026-12-18T22:53:33Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/kinetics/evaluate.py 
+8eacbeca31cadd3bb4bf90609b83dec2999e2cdc30398743cbacc683588d3de5  research/investigations/kinetics/evaluate.py
+direction  version             status                
+by_mean    all_unknown_h       fitted                     3
+                               mutant total unreached     1
+           all_unknown_m       fitted                     3
+                               mutant total unreached     1
+           error_control       fitted                     3
+                               mutant total unreached     1
+           error_missing_to_m  fitted                     3
+                               mutant total unreached     1
+           raw                 fitted                     3
+                               mutant total unreached     1
+gain       all_unknown_h       fitted                    13
+           all_unknown_m       fitted                    13
+           error_control       fitted                    13
+           error_missing_to_m  fitted                    13
+           raw                 fitted                    46
+loss       all_unknown_h       fitted                    13
+           all_unknown_m       fitted                    13
+           error_control       fitted                    13
+           error_missing_to_m  fitted                    13
+           raw                 fitted                    46
+direction       selection  n_min  n_max  progress  total_normal  total_mutant  h_normal  h_mutant  h_resid_linear  h_resid_share  h_error  at74_sum_err  at74_h_err
+  by_mean       atac_gain  10762  10762     0.358         3.578         1.306     5.321     4.759           2.817          2.982    2.833        -1.372       0.845
+  by_mean       atac_loss   3957   3957       NaN        -5.881         3.890     6.791     9.881          14.373         16.210      NaN         8.022       3.660
+  by_mean       ring_gain   2665   2665     0.738        13.635        10.268     7.085     6.507           1.171          1.356    1.374        -0.024       1.360
+  by_mean         ub_gain  52063  52063     1.284         8.402        10.441     9.924     9.923          -2.409         -2.907   -2.739         4.123       2.538
+     gain         ac_down   7114   7250     1.310        31.533        36.592    19.707    17.457          -5.411         -6.731   -9.218        11.863       3.051
+     gain           ac_up  10080  10670     0.771        30.001        25.061    12.827    11.589           0.874          1.192    2.263         0.785       2.701
+     gain     at_least_10 224457 240460     0.935        18.111        17.205     9.835     8.938          -0.405         -0.417   -0.173         2.935       1.832
+     gain     at_least_20  80315  84860     0.918        29.970        28.121    12.627    11.271          -0.577         -0.561   -0.148         4.132       2.359
+     gain     at_least_30  35885  37909     0.904        39.504        36.776    14.634    12.823          -0.800         -0.711   -0.152         4.733       2.681
+     gain          h_down     52     90     0.907        22.728        21.226     4.432     3.945          -0.194         -0.368    0.026         3.104       0.842
+     gain            h_up  67947  71656     0.924        30.871        29.135    14.046    12.447          -0.809         -0.769   -0.362         4.345       2.515
+     gain     k4_and_ring   3158   3295     0.648        33.615        24.280    13.728    11.211           1.295          1.898    3.276        -2.727       1.853
+     gain k4_without_ring   6554   6861     0.779        31.541        26.370    15.820    13.381           0.154          0.683    1.760         1.034       2.440
+     gain             n10  17337  18265     0.822        31.354        27.320    12.509    10.676          -0.223          0.014    0.833         2.108       1.988
+     gain          n5_all  39146  41324     0.948        29.603        28.132    12.806    11.518          -0.652         -0.719   -0.588         4.585       2.373
+     gain         no_mask  38120  39995     0.908        30.923        28.831    12.747    11.331          -0.554         -0.504   -0.032         4.067       2.382
+     gain      no_ub_ring  50966  54673     0.918        28.421        26.586    11.703    10.338          -0.609         -0.603   -0.271         3.944       2.041
+     loss         ac_down   2952   3075     0.461       -30.318       -13.403     4.841    12.143          10.002          7.398    3.915         9.224       4.602
+     loss           ac_up   2241   2395     0.946       -28.537       -26.534     9.279     8.952           0.325         -0.058   -0.741        -6.211      -1.858
+     loss     at_least_10  36174  38270     0.727       -19.330       -13.259     9.896    11.344           4.557          3.354    1.225         0.282       1.197
+     loss     at_least_20  15601  16400     0.740       -30.375       -22.208     6.020     9.174           4.773          2.717    0.759        -0.001       0.759
+     loss     at_least_30   7427   7949     0.749       -39.052       -29.961     2.143     6.460           4.816          2.261    0.636        -0.359       0.531
+     loss          h_down   3230   3460     0.757       -37.086       -30.756    -7.575    -3.618           2.664          1.271    0.766        -0.510       0.573
+     loss            h_up   7558   8041     0.710       -27.171       -18.105    14.975    17.350           7.372          5.060    1.403         0.941       1.372
+     loss     k4_and_ring    316    339     0.964       -26.578       -25.319     8.117     7.540          -0.193         -0.219   -0.505        -6.244      -1.621
+     loss k4_without_ring   2132   2287     0.899       -29.095       -25.725     7.388     7.928           1.396          0.630   -0.288        -4.795      -1.287
+     loss             n10   3497   3644     0.753       -30.687       -22.841     4.773     7.566           4.014          2.227    0.505        -0.424       0.421
+     loss          n5_all   7933   8281     0.739       -31.136       -22.681     7.772    11.053           5.391          3.042    0.798         0.047       0.806
+     loss         no_mask   7172   7517     0.740       -30.912       -22.686     4.788     7.969           4.455          2.460    0.649         0.015       0.652
+     loss      no_ub_ring  11218  11882     0.759       -30.136       -22.442     7.697    10.433           4.701          2.651    0.569        -0.605       0.478
+exit 0 at 2026-12-18T22:53:53Z

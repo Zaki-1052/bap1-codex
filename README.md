@@ -1,9 +1,13 @@
 <!-- research/README.md -->
 # BAP1 and neuronal maturation
 
+**Regions that normally gain or lose DNA modification to reach the same adult level separate after Bap1 loss.** Adult controls have about 48.5% modified CG in both groups. Adult mutants have 50.0% and 56.3%. The difference recurs in both shallow WGBS comparisons in four mice who also contributed to the other assay. Much of it narrows when we also match normal DNA and acetylation from independent developmental studies.
+
+Start with the [figure and observed pools](investigations/acquisition/figures/age_response.pdf), [chromatin and absolute frequencies](investigations/acquisition/figures/marks.pdf) and [the study](investigations/acquisition/README.md). See [how the broader comparison changes the interpretation](investigations/acquisition/broader_match.md). The [two-step counterexample](investigations/kinetics/figures/paths.pdf) explains why unusually high 5hmCG alone cannot exclude an earlier developmental state.
+
 **At a subset of sites that gain RING1B, Bap1 mutants acquire less than half the normal increase in modified CG.** The same genomic positions are sensitive to DNMT3A1 loss in cortical neurons. The cortical response alone explains little of the selectivity in cerebellum. [Start with the developmental comparison](investigations/valleys/README.md) and its [figure](investigations/valleys/figures/acquisition.pdf).
 
-At peaks where H2AK119ub and RING1B both increase, normal activity distinguishes opposite DNA responses. [The measured distributions](investigations/ring_dna/figures/dual_gains.pdf) and [the matched comparisons](investigations/ring_dna/README.md) qualify a simple coupling between ubiquitination and methylation. The [H3K4me3 and accessibility result](investigations/valleys/chromatin.md) is an active lead. [A reference masking issue](investigations/masking/README.md) prompted a new read analysis.
+At peaks where H2AK119ub and RING1B both increase, normal activity distinguishes opposite DNA responses. [The measured distributions](investigations/ring_dna/figures/dual_gains.pdf) and [the matched comparisons](investigations/ring_dna/README.md) qualify a simple coupling between ubiquitination and methylation. The [H3K4me3 increase at distant elements](investigations/acquisition/activation.md) extends beyond those peaks. [A reference masking issue](investigations/masking/README.md) prompted a new read analysis.
 
 Start with the [scientific findings](FINDINGS.md). The strongest current observations and qualifications are here.
 
