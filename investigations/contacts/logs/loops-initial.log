@@ -1,0 +1,156 @@
+Fri Dec 18 12:54:28 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/loops.R 
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+563241fe4157a8f4adbc679a96fb0612ceb3d11ba9e7a8427c6263c0d22eb4e0  code/loops.R
+77384c5f3e60d7201ee6dc1d474d8b0df21dd637d8f4662c1095a04a6b0e6c4d  run.sh
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] GenomicRanges_1.58.0 GenomeInfoDb_1.42.0  IRanges_2.40.0      
+[4] S4Vectors_0.44.0     BiocGenerics_0.52.0  data.table_1.17.8   
+[7] edgeR_4.4.0          limma_3.62.1        
+
+loaded via a namespace (and not attached):
+ [1] R6_2.6.1                zlibbioc_1.52.0         lattice_0.22-7         
+ [4] GenomeInfoDbData_1.2.13 XVector_0.46.0          UCSC.utils_1.2.0       
+ [7] grid_4.4.2              statmod_1.5.0           compiler_4.4.2         
+[10] httr_1.4.7              tools_4.4.2             locfit_1.5-9.12        
+[13] jsonlite_2.0.0         
+[1] "data.table"                                                         
+[2] "1.17.8"                                                             
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/data.table"
+[1] "edgeR"                                                         
+[2] "4.4.0"                                                         
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/edgeR"
+[1] "limma"                                                         
+[2] "3.62.1"                                                        
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/limma"
+[1] "mariner"                                                         
+[2] "1.9.1"                                                           
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/mariner"
+[1] "statmod"                                                         
+[2] "1.5.0"                                                           
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/statmod"
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/raw_5x5_native_5kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult      5    7901                0      156     1  7744   432    357
+   diff_calls max_diff_lfc max_diff_fdr   rho_lfc   rho_fdr
+        <int>        <num>        <num>     <num>     <num>
+1:          0 0.0005432564  0.002256228 0.9999999 0.9999995
+        group lib.size norm.factors
+ctrl_M1  ctrl  1011542    1.0005168
+ctrl_M2  ctrl  1358471    1.0006806
+ctrl_M3  ctrl  1484775    0.9947200
+mut_M1    mut  1149757    1.0033634
+mut_M2    mut  1230049    1.0028298
+mut_M3    mut  1169798    0.9979157
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/raw_5x5_native_10kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult     10   14553                0      389     4 14160  1898   1253
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 9.650321e-05 0.0001690776       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  3542833    1.0041699
+ctrl_M2  ctrl  4987912    1.0051977
+ctrl_M3  ctrl  5155318    0.9959946
+mut_M1    mut  4190843    1.0026410
+mut_M2    mut  4417666    0.9980246
+mut_M3    mut  4140721    0.9940257
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/raw_5x5_native_25kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult     25   16890                0      740     1 16149  2505   1910
+   diff_calls max_diff_lfc max_diff_fdr   rho_lfc   rho_fdr
+        <int>        <num>        <num>     <num>     <num>
+1:          1  0.001634735  0.001799981 0.9999999 0.9999995
+        group lib.size norm.factors
+ctrl_M1  ctrl  9179305    1.0077316
+ctrl_M2  ctrl 13367635    1.0074821
+ctrl_M3  ctrl 13129817    0.9951332
+mut_M1    mut 11103168    1.0040568
+mut_M2    mut 11529323    0.9953190
+mut_M3    mut 10624250    0.9904122
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/P13_raw_5x5_native_5kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13      5    8174                0       27     1  8146    20      8
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc   rho_fdr
+        <int>        <num>        <num>   <num>     <num>
+1:          0 6.544196e-05 0.0004563889       1 0.9999999
+        group lib.size norm.factors
+ctrl_M1  ctrl  1272868    1.0057744
+ctrl_M2  ctrl  1378415    0.9935030
+ctrl_M3  ctrl  1372041    0.9945850
+mut_M1    mut  1443200    0.9983641
+mut_M2    mut  1627455    1.0030400
+mut_M3    mut  1376015    1.0048035
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/P13_raw_5x5_native_10kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13     10   13760                0       84     0 13676   114     66
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc   rho_fdr
+        <int>        <num>        <num>   <num>     <num>
+1:          0 0.0001400932  0.001832221       1 0.9999999
+        group lib.size norm.factors
+ctrl_M1  ctrl  4552708    1.0121115
+ctrl_M2  ctrl  4670454    0.9919149
+ctrl_M3  ctrl  4766158    0.9915255
+mut_M1    mut  5061009    0.9956285
+mut_M2    mut  5412793    1.0030259
+mut_M3    mut  4911392    1.0059674
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/P13_raw_5x5_native_25kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13     25   17190                0      158     0 17032   149    148
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 1.437771e-05 0.0002988489       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl 14530056    1.0147639
+ctrl_M2  ctrl 14099147    0.9925653
+ctrl_M3  ctrl 14701840    0.9926194
+mut_M1    mut 15658663    0.9919285
+mut_M2    mut 16207118    1.0013464
+mut_M3    mut 15580836    1.0069975
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult      5    7901                0      156     1  7744   432    357
+2:  adult     10   14553                0      389     4 14160  1898   1253
+3:  adult     25   16890                0      740     1 16149  2505   1910
+4:    P13      5    8174                0       27     1  8146    20      8
+5:    P13     10   13760                0       84     0 13676   114     66
+6:    P13     25   17190                0      158     0 17032   149    148
+   diff_calls max_diff_lfc max_diff_fdr   rho_lfc   rho_fdr
+        <int>        <num>        <num>     <num>     <num>
+1:          0 5.432564e-04 0.0022562283 0.9999999 0.9999995
+2:          0 9.650321e-05 0.0001690776 1.0000000 1.0000000
+3:          1 1.634735e-03 0.0017999806 0.9999999 0.9999995
+4:          0 6.544196e-05 0.0004563889 1.0000000 0.9999999
+5:          0 1.400932e-04 0.0018322212 1.0000000 0.9999999
+6:          0 1.437771e-05 0.0002988489 1.0000000 1.0000000
+
+finished Fri Dec 18 12:54:48 UTC 2026
+exit 0

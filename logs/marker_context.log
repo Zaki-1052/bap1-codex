@@ -1,0 +1,45 @@
+2026-12-18T15:11:16Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/transfer.py --prepare --mode sum 
+49336a80fe25b156f50009d36ddc5be8533cdf03943f8fbf8c82f6d1465f13ce  research/investigations/composition/code/transfer.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+tile counts {'mature': 41622, 'quiet': 613447, 'strong': 19784, 'DHS': 79337, 'noDHS': 597814, 'away': 502186}
+0 P63 greater15 8567 24042 6165 10653 5.6
+0 P63 greater25 3604 3760 2231 2497 6.641
+0 P63 variable 18536 145578 13741 29391 4.552
+0 P63 all 40406 492161 26777 56833 3.746
+0 P63 opposite 968 6652 693 1598 3.053
+0 P63_strong greater15 4065 24042 2913 6399 6.315
+0 P63_strong greater25 1971 3760 1215 1800 6.965
+0 P63_strong variable 8272 145578 6038 13558 5.223
+0 P63_strong all 19376 492161 11608 20539 4.23
+0 P63_strong opposite 272 6652 195 500 3.69
+0 P60_DHS greater15 11971 22262 9098 12858 2.7
+0 P60_DHS greater25 4010 3539 2896 2657 3.266
+0 P60_DHS variable 31858 138025 23938 49223 1.934
+0 P60_DHS all 76166 477027 53175 131516 1.363
+0 P60_DHS opposite 2280 7090 1768 3371 0.952
+1 P63 greater15 8480 26133 6066 10757 5.457
+1 P63 greater25 3593 4538 2311 2846 6.273
+1 P63 variable 18231 137946 13325 27646 4.462
+1 P63 all 39398 433521 25816 52925 3.698
+1 P63 opposite 1187 6739 819 1636 2.996
+1 P63_strong greater15 3965 26133 2811 6095 6.133
+1 P63_strong greater25 1905 4538 1207 1931 6.8
+1 P63_strong variable 8124 137946 5796 12189 5.061
+1 P63_strong all 19000 433521 11301 18945 4.159
+1 P63_strong opposite 329 6739 215 466 3.211
+1 P60_DHS greater15 12289 23880 9263 13517 2.6
+1 P60_DHS greater25 4238 4132 3042 2988 3.053
+1 P60_DHS variable 31430 130366 23185 47215 1.862
+1 P60_DHS all 73554 419139 50614 121146 1.331
+1 P60_DHS opposite 2629 7164 1963 3463 0.743
+ train      panel     group  active  comparison mark  active_ctrl  comparison_ctrl  active_pp  comparison_pp  contrast    lo    hi  chr025  chr975
+     0        P63 greater15    8567       24042  sum       56.552           60.782      5.163         -0.436     5.600 5.089 6.111   5.287   5.917
+     0 P63_strong greater15    4065       24042  sum       51.703           56.696      5.920         -0.395     6.315 5.849 6.781   5.990   6.636
+     0    P60_DHS greater15   11971       22262  sum       61.301           63.279      2.812          0.112     2.700 2.400 3.000   2.554   2.860
+     1        P63 greater15    8480       26133  sum       56.499           60.950      4.983         -0.474     5.457 4.928 5.986   5.164   5.764
+     1 P63_strong greater15    3965       26133  sum       51.294           56.349      5.682         -0.451     6.133 5.619 6.646   5.770   6.502
+     1    P60_DHS greater15   12289       23880  sum       61.996           63.984      2.597         -0.003     2.600 2.328 2.872   2.444   2.766
+exit 0 at 2026-12-18T15:12:41Z

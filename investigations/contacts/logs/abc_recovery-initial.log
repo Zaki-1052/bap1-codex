@@ -1,0 +1,76 @@
+Fri Dec 18 13:03:03 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/abc_recovery.py 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+Step 6 pairs 179709 20538
+Step 7 with RNA 113943 13749
+cohort             subset  pairs  all_pairs  genes  all_genes
+   all                all 179709     179709  20538      20538
+   all      both_positive 150293     179709  18772      20538
+   all    either_positive 178384     179709  20528      20538
+   all          both_zero   1325     179709    640      20538
+   all        inactive_WT   7380     179709    856      20538
+   all        inactive_KO   7077     179709    857      20538
+   all     other promoter  87703     179709  19764      20538
+   all        nonpromoter  92006     179709  19509      20538
+   all nonpromoter ≥20 kb  71572     179709  18400      20538
+   all         all <20 kb  28876     179709  13322      20538
+   RNA                all 113943     113943  13749      13749
+   RNA      both_positive 104828     113943  13397      13749
+   RNA    either_positive 113789     113943  13749      13749
+   RNA          both_zero    154     113943     95      13749
+   RNA        inactive_WT   1580     113943    176      13749
+   RNA        inactive_KO   1455     113943    163      13749
+   RNA     other promoter  56016     113943  13137      13749
+   RNA        nonpromoter  57927     113943  12987      13749
+   RNA nonpromoter ≥20 kb  43446     113943  12107      13749
+   RNA         all <20 kb  19835     113943   9029      13749
+condition excluded WT 7380 856
+condition excluded KO 7077 857
+max error in product decomposition 7.061123700002891e-05
+max error in product decomposition 7.061123700002891e-05
+cohort restored  pairs  genes  reversed_normalized  reversed_product  at_or_below_0.01_after_recovery  opposite_and_above_0.01_after_recovery
+   all       WT   7380    856                 2313              2014                             3071                                    1089
+   all       KO   7077    857                 2611              2704                             3230                                    1169
+   all   either  14457   1713                 4924              4718                             6301                                    2258
+   RNA       WT   1580    176                  513               466                              741                                     229
+   RNA       KO   1455    163                  580               573                              743                                     241
+   RNA   either   3035    339                 1093              1039                             1484                                     470
+                       model        subset  n_genes  n_pairs     dA     dC    dAC    dABC  contact_weighted_dA  activity_weighted_dC  linear_dA  reference_dA
+                      source       all RNA    13749   113943 0.2516 0.1748 0.3434  0.1064               0.3378                0.1704     0.3314        0.3321
+                      source RNA padj<0.05     1895    15673 0.5287 0.4165 0.6604  0.2416               0.6435                0.4201     0.6380        0.6378
+                    restored       all RNA    13749   113943 0.2687 0.1847 0.3595  0.1152               0.3533                0.1789     0.3495        0.3510
+                    restored RNA padj<0.05     1895    15673 0.5561 0.4328 0.6791  0.2537               0.6604                0.4332     0.6613        0.6627
+               both_eligible       all RNA    13410   110908 0.2684 0.1871 0.3616  0.1154               0.3543                0.1810     0.3503        0.3516
+               both_eligible RNA padj<0.05     1861    15374 0.5517 0.4351 0.6815  0.2539               0.6599                0.4369     0.6604        0.6616
+             other_promoters       all RNA    13137    56016 0.1422 0.1192 0.1685 -0.1048               0.1350                0.1158     0.1469        0.1488
+             other_promoters RNA padj<0.05     1718     5907 0.2571 0.3103 0.3787 -0.3442               0.2826                0.2994     0.2915        0.2935
+                 nonpromoter       all RNA    12987    57927 0.2731 0.1615 0.3639  0.1970               0.3717                0.1526     0.3614        0.3619
+                 nonpromoter RNA padj<0.05     1855     9766 0.5631 0.3795 0.6754  0.4368               0.6672                0.3746     0.6685        0.6698
+                 inside_20kb       all RNA     9029    19835 0.3630 0.0867 0.3666  0.1958               0.3683                0.0773     0.3731        0.3729
+                 inside_20kb RNA padj<0.05     1400     3220 0.6595 0.1457 0.6602  0.3911               0.6640                0.1401     0.6675        0.6679
+                 beyond_20kb       all RNA    13703    94108 0.2092 0.1867 0.2693 -0.0035               0.2442                0.1690     0.2397        0.2404
+                 beyond_20kb RNA padj<0.05     1888    12453 0.4463 0.4750 0.5665 -0.0270               0.4862                0.4341     0.4737        0.4775
+          distal_nonpromoter       all RNA    12107    43446 0.2098 0.1692 0.2701  0.0840               0.2682                0.1523     0.2526        0.2523
+          distal_nonpromoter RNA padj<0.05     1725     7011 0.4578 0.4338 0.5531  0.2031               0.5152                0.3958     0.4991        0.5021
+               distal_strict       all RNA     7144    18919 0.2478 0.1945 0.3049  0.1363               0.3141                0.1686     0.2894        0.2899
+               distal_strict RNA padj<0.05     1313     4107 0.4441 0.4185 0.5288  0.2396               0.5088                0.3680     0.4968        0.4997
+distal_positive_contact_both       all RNA    11943    40465 0.2297 0.1720 0.2744  0.0958               0.2719                0.1556     0.2569        0.2573
+distal_positive_contact_both RNA padj<0.05     1711     6764 0.4683 0.4339 0.5529  0.2096               0.5179                0.3979     0.4999        0.5030
+genes changing summed direction after reinstatement dABC 70
+genes changing summed direction after reinstatement dAC 92
+genes changing summed direction after reinstatement dA 146
+genes changing summed direction after reinstatement dC 100
+
+finished Fri Dec 18 13:03:37 UTC 2026
+exit 0

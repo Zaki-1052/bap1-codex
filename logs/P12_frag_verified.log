@@ -1,0 +1,25 @@
+2026-12-18T15:06:13Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/contrasts.py --assay H3K27acEarly 
+da89be578bc9b8155ffeffdbd1b7538c6fb21d19c49637fcbe0dd999d9417be1  research/investigations/fragments/contrasts.py
+method                           long  nucleosomal  proper     q30   short  unique
+numerator      denominator                                                        
+FrankLate      FrankEarly      0.3190       0.3780  0.3554  0.3556  0.3275  0.3552
+GC_diff_P14    GCP_postnatal   0.0903       0.0621  0.0546  0.0537  0.1116  0.0527
+               GC_diff_P4P7    0.1280       0.1526  0.1442  0.1434  0.1703  0.1417
+GC_mature_P14  GCP_postnatal   0.0125       0.0173 -0.0151 -0.0149 -0.0165 -0.0159
+               GC_mature_P4P7  0.1423       0.1909  0.1716  0.1716  0.1605  0.1783
+GC_mature_P4P7 GCP_postnatal  -0.1298      -0.1736 -0.1868 -0.1865 -0.1770 -0.1942
+               GC_diff_P4P7   -0.0921      -0.0831 -0.0972 -0.0968 -0.1183 -0.1052
+GC_mature_P63  GCP_postnatal   0.0578       0.0575  0.0585  0.0583  0.0601  0.0549
+               GC_diff_P4P7    0.0954       0.1479  0.1481  0.1480  0.1189  0.1438
+               GC_mature_P14   0.0453       0.0402  0.0737  0.0732  0.0766  0.0708
+               GC_mature_P4P7  0.1876       0.2311  0.2453  0.2448  0.2371  0.2491
+     method   n1   n0  delta     se     lo     hi  p_perm
+     proper 5524 4986 0.3554 0.0702 0.1748 0.5359  0.0556
+        q30 5524 4986 0.3556 0.0701 0.1754 0.5358  0.0556
+     unique 5524 4986 0.3552 0.0693 0.1772 0.5333  0.0556
+      short 5524 4986 0.3275 0.0806 0.1204 0.5347  0.0556
+nucleosomal 5524 4986 0.3780 0.0670 0.2057 0.5503  0.0556
+       long 5524 4986 0.3190 0.0739 0.1291 0.5089  0.0556
+exit 0 at 2026-12-18T15:06:24Z

@@ -1,0 +1,60 @@
+2026-12-18T14:42:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/mixtures.py --mode sum 
+8ab0e992d2b3750e2eff9984151920db1fac8944b48a0f89652e17de6821342d  research/investigations/composition/code/mixtures.py
+Two-type checks passed
+             panel  observed  delta  residual
+    atac_loss_core    12.094  0.181    11.912
+   atac_loss_flank     4.624 -0.350     4.974
+    atac_gain_core    -2.586  0.056    -2.642
+   atac_gain_flank    -0.147 -0.376     0.229
+  frank_Early_core    -1.995 -0.405    -1.590
+ frank_Early_flank    -0.371 -0.428     0.057
+   frank_Late_core     5.881  0.263     5.618
+  frank_Late_flank     2.105 -0.298     2.403
+             U1_P1    -0.799 -0.378    -0.421
+             U1_P5    -0.825 -0.379    -0.446
+             U5_P1     1.165 -0.366     1.531
+             U5_P5     0.925 -0.403     1.328
+      ub_gain_core     3.086 -0.196     3.282
+     ub_gain_flank     2.586 -0.364     2.950
+      ub_loss_core    -1.095 -0.331    -0.764
+     ub_loss_flank    -1.237 -0.373    -0.864
+      ac_gain_core    -1.498 -0.065    -1.433
+      ac_loss_core     8.686  0.158     8.528
+   atac_other_core     1.003 -0.244     1.247
+  atac_other_flank     0.871 -0.348     1.219
+   frank_Both_core     4.398  0.011     4.387
+frank_Neither_core    -0.975 -0.348    -0.627
+   spec  offset_limit     panel_set  possible  least_tv  min_marker_slack  min_site_slack
+primary             0 closed_center      True     0.212             2.542           0.000
+primary             0        closed      True     0.543            13.762           0.000
+primary             0          atac     False       NaN               NaN           1.275
+primary             0         frank      True     0.417             4.844           0.000
+primary             0      regional     False       NaN               NaN           0.040
+primary             0    atac_frank     False       NaN               NaN           1.567
+primary             0           all     False       NaN               NaN           2.913
+primary             1 closed_center      True     0.193             2.388           0.000
+primary             1        closed      True     0.420             9.970           0.000
+primary             1          atac     False       NaN               NaN           1.215
+primary             1         frank      True     0.310             3.758           0.000
+primary             1      regional      True     0.911            23.559           0.000
+primary             1    atac_frank     False       NaN               NaN           1.386
+primary             1           all     False       NaN               NaN           2.776
+   spec  offset_limit  level_slack  marker_slack  feasible          panel  observed    lo     hi     min    max
+primary             1          NaN             0     False atac_loss_core    12.094 11.35 12.838     NaN    NaN
+primary             1          NaN             1      True atac_loss_core    12.094 11.35 12.838  -5.441  5.049
+primary             1          NaN             2      True atac_loss_core    12.094 11.35 12.838  -9.286  9.602
+primary             1          NaN             3      True atac_loss_core    12.094 11.35 12.838 -12.291 13.773
+primary             1          NaN             5      True atac_loss_core    12.094 11.35 12.838 -17.806 19.912
+primary             1         10.0             0     False atac_loss_core    12.094 11.35 12.838     NaN    NaN
+primary             1         10.0             1      True atac_loss_core    12.094 11.35 12.838  -5.441  5.049
+primary             1         10.0             2      True atac_loss_core    12.094 11.35 12.838  -8.725  9.591
+primary             1         10.0             3      True atac_loss_core    12.094 11.35 12.838 -11.490 13.259
+primary             1         10.0             5      True atac_loss_core    12.094 11.35 12.838 -15.971 18.397
+primary             1          5.0             0     False atac_loss_core    12.094 11.35 12.838     NaN    NaN
+primary             1          5.0             1      True atac_loss_core    12.094 11.35 12.838  -4.494  4.953
+primary             1          5.0             2      True atac_loss_core    12.094 11.35 12.838  -6.837  8.742
+primary             1          5.0             3      True atac_loss_core    12.094 11.35 12.838  -8.570 10.713
+primary             1          5.0             5      True atac_loss_core    12.094 11.35 12.838 -11.227 13.935
+exit 0 at 2026-12-18T14:42:33Z

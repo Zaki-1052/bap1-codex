@@ -32,3 +32,14 @@ GSE212441	P7 P14 P60 and culture	H3K27me3, RNA	public GEO	/data2/codex/work/down
 Whole mouse brain atlas	P56	snmC-seq3 adult male reference	GSE213262 subseries	/data2/codex/work/retained/atlas	in progress	investigations/composition/results/reference_manifest.tsv
 Bap1 and PRC1	unverified 260812 sets	H2AK119ub H3K27ac H3K27me3	shared EC2	/data2/rs_256/fastq/260812_index_*	verified files only, two lanes per identity	FASTQ names, no tissue or age confirmed
 PRC1 inhibition	unverified 250806 and 250819	H2AK119ub H3K27ac	shared EC2	/media/rs_256/normalization/sorted_2508*PRC1inhibit*rnorm.bw	12 tracks including noRx, system under review	BigWig listing
+PRJNA1418631	P11 through P144, assay specific	105 cerebellar Math1 libraries	NCBI BioSample, SRA, ENA	/data2/codex/research/investigations/fragments/results/public_metadata.tsv	verified accessions, sample ages, sexes, submitted file metadata	logs/public_chromatin.log
+Early H3K27ac, me3	P12	CUT&RUN BAM	shared EC2	/data2/rs_256/workdir/aligned.aug10/sorted/P12/	verified 8 each with SRR labels	individual filenames, public_metadata.tsv
+Early H2AK119ub	P12 label	CUT&RUN BAM	shared EC2	/data2/rs_256/workdir/aligned.aug10/sorted/P12/	verified files, relationship to SRR accession unconfirmed	8 indexed local filenames
+Bowtie 2 index	mm10	mapping reference	EC2 CUT&RUN	/home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10	verified index files and reference sequence	Bowtie 2 BAM PG record P12 H3K27ac control 1
+Sarropoulos snATAC	E10–P63	SummarizedExperiment and annotations	E-MTAB-9765 and authors' atlas	/data2/codex/work/downloads/lineage/	verified names, dimensions and sums of CRE signal	investigations/lineage/results/reference_sources.tsv
+Zhao paper	P6 and later	External Hi-C, ChIP, RNA	literature article source tables DOI 10.1038/s41556-026-02043-2	/data2/codex/work/downloads/nuclear/	verified three source workbooks including trans coordinates and Etv1 perturbation	investigations/nuclear/results/nature_files.tsv
+Zhao data	electroporation days 4, 8, 14 and P22	ChIP-seq	GSE339012	/data2/codex/work/downloads/nuclear/GSE339012*bigwig	verified 6 public tracks	investigations/nuclear/results/external_marks.tsv
+Tan study	P0 to aged mouse	Dip-C	GSE246785	/data2/codex/work/downloads/nuclear/GSE246785_mouse.cpg_b1m.color2.tar.gz	verified 6432 files and public annotations	investigations/nuclear/results/external_dip.tsv
+Previous trans study	adult	Hi-C, histones and transcription	shared EC2	/data2/rs_256/hic/cool/megaenhancer_report/	verified scripts and results	README.md and scripts/14_testJ_etv1.py
+Hi-C paper	P13 and adult	Hi-C and integrated results	shared EC2	/data2/rs_256/hic/cool/paper/	verified current figure directories	Figure5_K119ub_K27ac_trans/README.md and NORMALIZATION_NOTES.md
+ATAC original	adult label	nuclear accessibility	shared EC2	/data/rs_256/atac_workdir/aligned.aug10/	verified 12 original BAMs	investigations/fragments/results/ATAC_sources.tsv

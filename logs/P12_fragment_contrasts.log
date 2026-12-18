@@ -1,0 +1,13 @@
+2026-12-18T15:04:40Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/contrasts.py --assay H3K27acEarly 
+6b4fe9580519b21559abd33370f5c9a5accae12c123a2cbdb4b0b5390e1def96  research/investigations/fragments/contrasts.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/fragments/contrasts.py", line 101, in <module>
+    else:run(args.assay)
+         ^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/fragments/contrasts.py", line 76, in run
+    wt=g.gt.eq("ctrl").to_numpy()
+       ^^^^^^^
+AttributeError: 'function' object has no attribute 'eq'
+exit 1 at 2026-12-18T15:04:47Z

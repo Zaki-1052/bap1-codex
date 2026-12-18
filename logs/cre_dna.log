@@ -1,0 +1,38 @@
+2026-12-18T14:46:19Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/lineage/profiles.py --stage DNA 
+f8db5b2c22423637d8dc72bc3704da598c381e39186e874f2944c0e861a73bf6  research/investigations/lineage/profiles.py
+mark                 mc    hmc    sum     mc    hmc    sum               mc              hmc              sum
+zone               core   core   core  flank  flank  flank core_minus_flank core_minus_flank core_minus_flank
+first                                                                                                        
+GCP_postnatal     0.076 -0.020  0.056 -0.729  0.911  0.181            0.806           -0.931           -0.125
+GCP_prenatal      1.108  0.001  1.108 -0.317  0.621  0.304            1.425           -0.620            0.804
+GC_diff_P14       1.418  0.317  1.736 -0.285  1.282  0.997            1.703           -0.964            0.739
+GC_diff_P4P7      1.021  0.584  1.604 -0.175  0.940  0.765            1.196           -0.356            0.840
+GC_diff_prenatal  1.727  0.721  2.448  0.045  0.235  0.279            1.682            0.486            2.168
+GC_mature_P14     3.630  2.143  5.773  2.749 -0.226  2.523            0.881            2.368            3.249
+GC_mature_P4P7    2.143  0.675  2.817  0.484  0.357  0.842            1.658            0.318            1.976
+GC_mature_P63     4.732  2.962  7.694  5.927 -0.985  4.942           -1.195            3.947            2.752
+Interneuron_late  1.729  0.215  1.944  0.620 -0.284  0.335            1.109            0.499            1.609
+Microglia         0.578 -0.858 -0.280  0.546 -0.653 -0.108            0.033           -0.205           -0.172
+OPC              -0.778 -0.391 -1.168  0.095 -0.257 -0.162           -0.873           -0.134           -1.006
+Oligodendrocyte   0.125 -1.013 -0.888  0.741 -0.835 -0.094           -0.615           -0.179           -0.794
+PC                0.968 -0.503  0.465  0.197 -0.143  0.055            0.771           -0.360            0.411
+UBC_diff          2.716  0.264  2.979  0.213  0.079  0.293            2.502            0.184            2.687
+Vascular         -0.257 -0.458 -0.715  0.137 -0.324 -0.187           -0.393           -0.135           -0.528
+astro_Bergmann    1.019 -0.193  0.825  0.972 -0.527  0.444            0.047            0.334            0.381
+         first         second   n1   n0      wt    mut  delta     lo    hi
+ GC_mature_P63  GC_mature_P14 2283  730  -5.217 -3.638  1.579  1.194 1.964
+ GC_mature_P14    GC_diff_P14  730 1302  -4.790 -1.457  3.333  2.974 3.691
+ GC_mature_P63    GC_diff_P14 2283 1302 -10.006 -5.095  4.912  4.560 5.263
+ GC_mature_P63  GCP_postnatal 2283  744  -9.492 -4.613  4.878  4.527 5.229
+GC_mature_P4P7  GCP_postnatal  735  744   1.109  2.358  1.249  0.879 1.619
+  GC_diff_P4P7  GCP_postnatal  536  744   1.565  2.140  0.575 -0.068 1.219
+GC_mature_P4P7   GC_diff_P4P7  735  536  -0.456  0.217  0.674  0.034 1.313
+ GC_mature_P14 GC_mature_P4P7  730  735  -5.384 -3.334  2.051  1.614 2.487
+ GC_mature_P63 GC_mature_P4P7 2283  735 -10.601 -6.971  3.630  3.550 3.709
+   GC_diff_P14   GC_diff_P4P7 1302  536  -1.051 -1.659 -0.608 -1.565 0.348
+ GC_mature_P14  GCP_postnatal  730  744  -4.275 -0.976  3.299  2.656 3.943
+   GC_diff_P14  GCP_postnatal 1302  744   0.514  0.481 -0.033 -0.711 0.644
+ GC_mature_P63   GC_diff_P4P7 2283  536 -11.057 -6.754  4.303  3.636 4.971
+exit 0 at 2026-12-18T14:46:45Z

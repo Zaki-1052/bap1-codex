@@ -1,0 +1,67 @@
+Fri Dec 18 13:16:09 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/sensitivity.py full general 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+3196744ee13709a5e7658930467ffa307f97fd49d5cfc5f56bb384e487043464  code/abc_validation.py
+cfa0e1d929e48cf7b6a2e74721d57f1e45958554d3f84183b2f385d9614a8802  code/annotations.py
+58fd422032e540dadd926fc85bc7c47d622c5adddadad167b23fc8fdb047f88c  code/check_ice.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+5e1704d8b26bf74ee1d503f4192741f0df0e67d3017b34e1878a1c647234da2a  code/contact_data.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+a6914e84d6b8d7d586365be63cd5633a664144af514be64ccc9986cf09f16c8c  code/features.py
+0272eee69664c73b0973b49e8612b89b0c9a685573da3ebdbc9844ae49116dbe  code/ice.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396  code/prediction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+9b4d07de5755121e0ba7727ff7dd5524c7da2ac96b22acec22eb4489ae4abddf  code/restore_pairs.py
+8863bbf7a394879410de4b8ef9157499e914b9783eb0a18bfcb65ad5690dce34  code/sensitivity.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+adult_vc_3_reg n 10324 testable 10324
+adult_vc_3_strict n 10324 testable 10322
+adult_vc_3_extragenic n 10324 testable 10318
+adult_vc_3_intragenic n 10324 testable 3892
+adult_vc_3_intergenic n 10324 testable 10288
+adult_vc_3_upstream n 10324 testable 10221
+adult_vc_3_downstream n 10324 testable 10121
+adult_vc_3_interior_distance n 10324 testable 10324
+adult_vc_1_reg n 10324 testable 10324
+adult_raw_3_reg n 10324 testable 10324
+adult_raw_1_reg n 10324 testable 10324
+P13_vc_3_reg n 10314 testable 10314
+model1                           linear preference   linear      background background_pref background
+model2                       preference       both     both background_pref             all        all
+spec                                                                                                  
+P13_vc_3_reg                    0.00113   -0.00035  0.00079         0.00036        -0.00030    0.00006
+adult_raw_1_reg                 0.00074   -0.00046  0.00028         0.00049        -0.00029    0.00019
+adult_raw_3_reg                 0.00154   -0.00009  0.00145         0.00085         0.00040    0.00126
+adult_vc_1_reg                  0.00170   -0.00043  0.00127         0.00095        -0.00028    0.00068
+adult_vc_3_downstream          -0.00033   -0.00025 -0.00059        -0.00007         0.00002   -0.00006
+adult_vc_3_extragenic           0.00024   -0.00015  0.00009         0.00009         0.00045    0.00055
+adult_vc_3_intergenic           0.00071   -0.00032  0.00040        -0.00014        -0.00027   -0.00041
+adult_vc_3_interior_distance    0.00186   -0.00024  0.00162         0.00088         0.00057    0.00145
+adult_vc_3_intragenic          -0.00038   -0.00039 -0.00078        -0.00079        -0.00063   -0.00142
+adult_vc_3_reg                  0.00204   -0.00033  0.00170         0.00106         0.00049    0.00154
+adult_vc_3_strict               0.00096   -0.00018  0.00079         0.00015         0.00046    0.00061
+adult_vc_3_upstream            -0.00003    0.00013  0.00010         0.00007         0.00025    0.00032
+metric                        background_quiet_20_1000_diff  dyn_reg_20_1000  linear_reg_20_1000_diff  pref_reg_20_1000_diff
+spec                                                                                                                        
+P13_vc_3_reg                                        0.13845          0.16045                  0.30860                0.13218
+adult_raw_1_reg                                     0.13160          0.21015                  0.30855                0.11558
+adult_raw_3_reg                                     0.17946          0.26649                  0.30855                0.12666
+adult_vc_1_reg                                      0.08926          0.20337                  0.30855                0.13404
+adult_vc_3_downstream                               0.12669          0.14333                  0.13322                0.07211
+adult_vc_3_extragenic                               0.12669          0.21835                  0.20725                0.10993
+adult_vc_3_intergenic                               0.12669          0.11316                  0.14104                0.09451
+adult_vc_3_interior_distance                        0.12669          0.25270                  0.29338                0.13924
+adult_vc_3_intragenic                               0.12669          0.19091                  0.30868                0.03989
+adult_vc_3_reg                                      0.12669          0.25538                  0.30855                0.13828
+adult_vc_3_strict                                   0.12669          0.23246                  0.27742                0.13524
+adult_vc_3_upstream                                 0.12669          0.16508                  0.15392                0.07381
+
+finished Fri Dec 18 13:17:04 UTC 2026
+exit 0

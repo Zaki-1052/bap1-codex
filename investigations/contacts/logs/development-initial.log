@@ -1,0 +1,75 @@
+Fri Dec 18 13:16:46 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/development.py 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+3196744ee13709a5e7658930467ffa307f97fd49d5cfc5f56bb384e487043464  code/abc_validation.py
+cfa0e1d929e48cf7b6a2e74721d57f1e45958554d3f84183b2f385d9614a8802  code/annotations.py
+58fd422032e540dadd926fc85bc7c47d622c5adddadad167b23fc8fdb047f88c  code/check_ice.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+5e1704d8b26bf74ee1d503f4192741f0df0e67d3017b34e1878a1c647234da2a  code/contact_data.py
+eff576e2f1f91f413964e03b790c4bddcacb2878668d662f49d1daff070ea680  code/development.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+a6914e84d6b8d7d586365be63cd5633a664144af514be64ccc9986cf09f16c8c  code/features.py
+0272eee69664c73b0973b49e8612b89b0c9a685573da3ebdbc9844ae49116dbe  code/ice.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396  code/prediction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+9b4d07de5755121e0ba7727ff7dd5524c7da2ac96b22acec22eb4489ae4abddf  code/restore_pairs.py
+8863bbf7a394879410de4b8ef9157499e914b9783eb0a18bfcb65ad5690dce34  code/sensitivity.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+P13 HOMER autosomal bins 95425 missing per library [0 0 0 0 0 0] largest discrepancy vs reported difference 3.3333394378054493e-10
+adult HOMER autosomal bins 95460 missing per library [0 0 0 0 0 0] largest discrepancy vs reported difference 3.3333394378054493e-10
+95394 shared bins. Clean: 88448
+source bins, flips, held, in A 7128 1414 604 430
+100kb merge _merge
+both          816
+left_only       0
+right_only      0
+Name: count, dtype: int64
+source labels vs recompute col_0  flips  held  mid
+grp                    
+flips    217     0    0
+held       0   329    0
+mid        0     0  270
+       count      mean       min       max
+grp                                       
+flips    217 -0.090762 -0.392000 -0.000833
+held     329  0.434133  0.200333  1.121556
+mid      270  0.092077  0.000250  0.199333
+RNA n records 472 n distinct genes 325
+rho dpc vs RNA SignificanceResult(statistic=np.float64(0.23425492598348546), pvalue=np.float64(2.638093677280919e-07))
+rho dpc vs transA SignificanceResult(statistic=np.float64(0.8958825604397417), pvalue=np.float64(4.959311947598427e-289))
+rho dpc vs local marks [('dK27ac', np.float64(0.5750554271427898)), ('dK27me3', np.float64(-0.26094395310805885)), ('dK119ub', np.float64(0.45348876364585927))]
+held threshold vs still A in_A   False  True 
+held               
+False    753     57
+True     231    373
+25kb overlap by age shared  False  True 
+held                
+False      22    788
+True        7    597
+Binning and coverage        me3_shared_bp    P13_me3_bp  adult_me3_bp
+count    1414.000000   1414.000000   1414.000000
+mean     4641.243989   5816.557992   5902.633663
+std      4315.548554   4964.396234   4553.883486
+min         0.000000      2.000000     11.000000
+25%      1702.750000   2126.500000   2584.500000
+50%      3129.500000   4172.500000   4560.000000
+75%      6154.750000   7958.500000   7887.500000
+max     25000.000000  25000.000000  25000.000000
+              group trajectory  candidate_bins  n_bins  n_100kb  n_5Mb  n_shared_bp  n_dpc_over_0.2  n_mutant_A  n_mutant_A_and_dpc_over_0.2  early_control  early_mutant  adult_control  adult_mutant  early_shift  adult_shift  interaction  median_interaction
+           original         AB            7128    1414      816    196         1385             604         430                          373         0.4941        0.7026        -0.4464       -0.2453       0.2085       0.2011      -0.0074             -0.0400
+          half_open         AB            7128    1414      816    196         1385             604         430                          373         0.4941        0.7026        -0.4464       -0.2453       0.2085       0.2011      -0.0074             -0.0400
+              clean         AB            6872    1376      802    195         1348             589         419                          363         0.4935        0.7019        -0.4458       -0.2437       0.2084       0.2021      -0.0063             -0.0373
+            overlap         AB            6753    1348      790    195         1348             583         416                          362         0.4951        0.7024        -0.4427       -0.2386       0.2073       0.2041      -0.0032             -0.0340
+different_intervals         AB             119      28       27     25            0               6           3                            1         0.4145        0.6758        -0.5938       -0.4900       0.2613       0.1039      -0.1574             -0.1817
+           unmarked         AB           76228    4316     1910    270            0            1120         806                          623         0.4505        0.6439        -0.4691       -0.3702       0.1934       0.0989      -0.0945             -0.1058
+         all_usable         AB           88448    6387     2316    281         1348            1968        1408                         1136         0.4694        0.6678        -0.4623       -0.3335       0.1985       0.1287      -0.0697             -0.0880
+
+finished Fri Dec 18 13:16:53 UTC 2026
+exit 0

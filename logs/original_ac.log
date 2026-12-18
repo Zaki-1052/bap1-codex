@@ -1,0 +1,41 @@
+2026-12-18T14:39:37Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/local.py --assay H3K27ac 
+eb8c305ea87548103eb73f09c6cfa94e2f0b0f4ecba466a0e6c2d84ac6473c68  research/investigations/fragments/local.py
+2026-12-18T14:39:38.332706+00:00 local H3K27acEarlyCtrl1 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl1_SRR37101517_aligned_reads.bam
+2026-12-18T14:39:38.332990+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl1/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl1_SRR37101517_aligned_reads.bam
+2026-12-18T14:39:38.333543+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl1/pairs.bin
+2026-12-18T14:40:31.418130+00:00 /data2/codex/work/environments/mariner_env/bin/samtools view -c -f 67 -F 2316 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl1_SRR37101517_aligned_reads.bam
+2026-12-18T14:40:55.150349+00:00 independent samtools count H3K27acEarlyCtrl1 18138268
+2026-12-18T14:41:06.635480+00:00 completed H3K27acEarlyCtrl1 {'all_pairs': 33282647, 'proper': 18138268, 'autosomes': 17533340, 'mapq30': 16768336, 'sex_x': 505869, 'sex_y': 25340, 'disagree_tlen': 0}
+2026-12-18T14:41:06.637043+00:00 local H3K27acEarlyCtrl2 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl2_SRR37101515_aligned_reads.bam
+2026-12-18T14:41:06.637355+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl2/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl2_SRR37101515_aligned_reads.bam
+2026-12-18T14:41:06.637907+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl2/pairs.bin
+2026-12-18T14:42:18.604880+00:00 completed H3K27acEarlyCtrl2 {'all_pairs': 35627228, 'proper': 20427582, 'autosomes': 19750681, 'mapq30': 18835168, 'sex_x': 581918, 'sex_y': 27798, 'disagree_tlen': 0}
+2026-12-18T14:42:18.606398+00:00 local H3K27acEarlyCtrl3 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl3_SRR37101514_aligned_reads.bam
+2026-12-18T14:42:18.606721+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl3/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl3_SRR37101514_aligned_reads.bam
+2026-12-18T14:42:18.607246+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl3/pairs.bin
+2026-12-18T14:43:07.340545+00:00 completed H3K27acEarlyCtrl3 {'all_pairs': 25642129, 'proper': 12429778, 'autosomes': 12081241, 'mapq30': 11538546, 'sex_x': 255097, 'sex_y': 63359, 'disagree_tlen': 0}
+2026-12-18T14:43:07.341581+00:00 local H3K27acEarlyCtrl4 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl4_SRR37101513_aligned_reads.bam
+2026-12-18T14:43:07.341882+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl4/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyCtrl4_SRR37101513_aligned_reads.bam
+2026-12-18T14:43:07.342470+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyCtrl4/pairs.bin
+2026-12-18T14:44:05.753657+00:00 completed H3K27acEarlyCtrl4 {'all_pairs': 28160836, 'proper': 13972577, 'autosomes': 13570672, 'mapq30': 13022707, 'sex_x': 347724, 'sex_y': 20073, 'disagree_tlen': 0}
+2026-12-18T14:44:05.755128+00:00 local H3K27acEarlyMut1 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut1_SRR37101512_aligned_reads.bam
+2026-12-18T14:44:05.755488+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyMut1/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut1_SRR37101512_aligned_reads.bam
+2026-12-18T14:44:05.756093+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyMut1/pairs.bin
+2026-12-18T14:44:43.692374+00:00 /data2/codex/work/environments/mariner_env/bin/samtools view -c -f 67 -F 2316 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut1_SRR37101512_aligned_reads.bam
+2026-12-18T14:44:58.687945+00:00 independent samtools count H3K27acEarlyMut1 13390244
+2026-12-18T14:45:07.612190+00:00 completed H3K27acEarlyMut1 {'all_pairs': 23919260, 'proper': 13390244, 'autosomes': 12953686, 'mapq30': 12394862, 'sex_x': 374201, 'sex_y': 17211, 'disagree_tlen': 0}
+2026-12-18T14:45:07.613320+00:00 local H3K27acEarlyMut2 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut2_SRR37101511_aligned_reads.bam
+2026-12-18T14:45:07.613630+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyMut2/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut2_SRR37101511_aligned_reads.bam
+2026-12-18T14:45:07.614141+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyMut2/pairs.bin
+2026-12-18T14:45:44.669729+00:00 completed H3K27acEarlyMut2 {'all_pairs': 18532651, 'proper': 9858494, 'autosomes': 9529059, 'mapq30': 9046080, 'sex_x': 290227, 'sex_y': 15194, 'disagree_tlen': 0}
+2026-12-18T14:45:44.670741+00:00 local H3K27acEarlyMut3 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut3_SRR37101510_aligned_reads.bam
+2026-12-18T14:45:44.671033+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyMut3/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut3_SRR37101510_aligned_reads.bam
+2026-12-18T14:45:44.671559+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyMut3/pairs.bin
+2026-12-18T14:46:27.139381+00:00 completed H3K27acEarlyMut3 {'all_pairs': 21409374, 'proper': 10563297, 'autosomes': 10278004, 'mapq30': 9848178, 'sex_x': 221123, 'sex_y': 45572, 'disagree_tlen': 0}
+2026-12-18T14:46:27.142978+00:00 local H3K27acEarlyMut4 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut4_SRR37101509_aligned_reads.bam
+2026-12-18T14:46:27.143265+00:00 /data2/codex/work/environments/mariner_env/bin/samtools collate -u -O -f -r 100000 -T /data2/codex/work/scratch/fragments/H3K27acEarlyMut4/collating /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27acEarlyMut4_SRR37101509_aligned_reads.bam
+2026-12-18T14:46:27.143680+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/H3K27acEarlyMut4/pairs.bin
+2026-12-18T14:46:59.110694+00:00 completed H3K27acEarlyMut4 {'all_pairs': 16346342, 'proper': 7892811, 'autosomes': 7672429, 'mapq30': 7369328, 'sex_x': 195391, 'sex_y': 10906, 'disagree_tlen': 0}
+exit 0 at 2026-12-18T14:46:59Z

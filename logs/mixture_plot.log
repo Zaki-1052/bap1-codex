@@ -1,0 +1,18 @@
+2026-12-18T15:13:56Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/display.py 
+ab436120414bbfc03029c2e559781d010202019861a95a0a44b03ac33b2045ab  research/investigations/composition/code/display.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/composition/code/display.py", line 124, in <module>
+    figure(p.parse_args().mode)
+  File "/data2/codex/research/investigations/composition/code/display.py", line 51, in figure
+    results=data(mode)
+            ^^^^^^^^^^
+  File "/data2/codex/research/investigations/composition/code/display.py", line 26, in data
+    res=genotype_summary(pd.DataFrame(dict(spec=[g['spec'] for g in a])),np.array([[q[k] for k in KEYS] for q in a]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/composition/code/panel.py", line 125, in genotype_summary
+    assert y.shape==(len(df),8) and np.isfinite(y).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T15:13:59Z

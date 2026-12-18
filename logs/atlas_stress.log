@@ -1,0 +1,42 @@
+2026-12-18T14:59:49Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/stress.py --mode sum 
+0d249d710a5b724ee90c6bd4b2ad9e45872ba553199d2a2c66ff9c7c5d995977  research/investigations/composition/code/stress.py
+                      rmse  granule  offset  residual_GClow  residual_GChigh
+fitted scored group                                                         
+all    all    ct     0.474    0.877   2.275           0.204            0.565
+              mu     0.785    0.778   2.466           1.232            0.974
+       away   ct     0.470    0.877   2.275           0.210           -0.107
+              mu     0.644    0.778   2.466          -1.603            1.020
+away   all    ct     0.788    0.868   2.509          -1.208            0.785
+              mu     1.223    0.866   2.180           4.098           -0.286
+       away   ct     0.332    0.868   2.509          -0.512           -0.026
+              mu     0.319    0.866   2.180          -0.004            0.362
+4 pairs [[14.764  5.008]
+ [14.715  4.76 ]
+ [14.422  4.646]
+ [14.817  4.671]] signs as extreme [2 2] 16
+   extra     targets  possible  min_extra  best_tv
+no_extra        ATAC     False      1.215    1.000
+no_extra development      True      0.000    1.000
+no_extra    regional      True      0.000    1.000
+no_extra core_panels     False      2.246    1.000
+no_extra         all     False      2.776    1.000
+  WT_P12        ATAC     False      1.215    1.000
+  WT_P12 development      True      0.000    0.401
+  WT_P12    regional      True      0.000    1.000
+  WT_P12 core_panels     False      2.236    1.000
+  WT_P12         all     False      2.726    1.000
+both_P12        ATAC     False      1.215    1.000
+both_P12 development      True      0.000    1.000
+both_P12    regional      True      0.000    1.000
+both_P12 core_panels     False      2.236    1.000
+both_P12         all     False      2.663    1.000
+marker_extra     NaN     0.0     1.0     2.0     3.0     5.0
+targets                                                     
+ATAC          0.0123  0.0352  0.0331  0.0310  0.0288  0.0246
+all           0.0279  0.0355  0.0339  0.0325  0.0315  0.0299
+core_panels   0.0226  0.0352  0.0331  0.0310  0.0288  0.0246
+development   0.0000  0.0104  0.0054  0.0027  0.0011  0.0000
+regional      0.0000  0.0063  0.0049  0.0045  0.0041  0.0033
+exit 0 at 2026-12-18T15:00:10Z

@@ -1,0 +1,16 @@
+2026-12-18T15:22:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/lineage/figure.py 
+0ff41a5438531bf5b2f3921874da2ef5b8cdfa018390810cb3f654d022c890fb  research/investigations/lineage/figure.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/lineage/figure.py", line 91, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/lineage/figure.py", line 61, in main
+    c.set_yticks(range(6),[f'{z} ({k:,})' for z,k in zip(LABELS,h.n)])
+                                                                ^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'n'. Did you mean: 'n0'?
+exit 1 at 2026-12-18T15:22:19Z

@@ -1,0 +1,67 @@
+# Source extracts. Figure4_development, panel G. For review only.
+/data2/rs_256/hic/cool/paper/Figure4_development/scripts/stage_fig4_data.py
+  64 # ---------------------------------------------------------------- G: significant K27me3 DiffBind peaks,
+  65 # control PC1, split by the direction of the K27me3 change in cKO (the exploratory
+  66 # "ko_disrupts" / A-vs-B analysis). Fold here = log2(control / cKO), so Fold < 0 = K27me3 UP in cKO.
+  67 DBDIR = "/data2/rs_256/hic/cool/cooltools/mark_saddle/diffbind_rep/fullpeak_diffbind"
+  68 DBF = {"P13": "P12_H3K27me3_annotated.xlsx", "adult": "adult_H3K27me3_annotated.xlsx"}
+  69 rows = []
+  70 for tp in ("P13", "adult"):
+  71     lut = dict(zip(zip(PC[tp].chrom, PC[tp].k), PC[tp].WT))        # (chrom, 25kb bin) -> control PC1
+  72     d = pd.read_excel(f"{DBDIR}/{DBF[tp]}"); d = d[d.FDR < 0.05].copy()
+  73     d["chrom"] = d.seqnames.astype(str); d = d[d.chrom.isin(autos)]
+  74     d["mid"] = ((d.start + d.end) // 2).astype(int); d["k"] = d.mid // R
+  75     d["PC1_ctrl"] = [lut.get((c, k), np.nan) for c, k in zip(d.chrom, d.k)]
+  76     d = d.dropna(subset=["PC1_ctrl"])
+  77     # DEDUP to one row per 25 kb bin: PC1 is a bin property, so multiple differential K27me3 peaks
+  78     # in the same bin are not independent PC1 observations (K27me3-dense Polycomb domains otherwise
+  79     # multi-count, A-skewing the up group). Fold = mean log2(control/cKO) of the bin's peaks;
+  80     # direction from the sign of that net change (mixed up&down bins are <0.5%). n_peaks = provenance.
+  81     g = (d.groupby(["chrom", "k"], as_index=False)
+  82            .agg(Fold=("Fold", "mean"), FDR=("FDR", "min"), PC1_ctrl=("PC1_ctrl", "first"),
+  83                 n_peaks=("Fold", "size")))
+  84     g["start"] = (g.k * R).astype(int); g["end"] = ((g.k + 1) * R).astype(int)
+  85     g["direction"] = np.where(g.Fold < 0, "up", "down")           # up = K27me3 gained in cKO
+  86     g["timepoint"] = tp
+  87     rows.append(g[["chrom", "start", "end", "Fold", "FDR", "PC1_ctrl", "direction", "timepoint", "n_peaks"]])
+  88 G = pd.concat(rows, ignore_index=True)
+  89 G.to_csv(RES / "F4G_k27me3_pc1_by_cko_direction.csv", index=False)
+  90 print("G:", G.groupby(["timepoint", "direction"]).size().to_dict())
+/data2/rs_256/hic/cool/paper/Figure4_development/README.md
+  32 ### Things to check in the layout
+  33 - **G** is from the exploratory A-vs-B / `ko_disrupts` analysis, rebuilt here: significant **K27me3 DiffBind peaks**
+  34   (FDR < 0.05; `diffbind_rep/fullpeak_diffbind/{P12,adult}_H3K27me3_annotated.xlsx`), each placed at its control PC1
+  35   (HOMER 25 kb bin), split by the direction of the K27me3 change in cKO. **Fold = log₂(control/cKO)**, so Fold < 0 =
+  36   K27me3 **up** in cKO. n's match the layout exactly: P12/13 up 7,067 / down 3,182; adult up 4,776 / down 2,287.
+  37 - **D vs E:** D plots the WT score `selfassoc_score_WT`, E plots `log2_KO_over_WT`, both from `mark_selfassoc_dev.csv`
+/data2/rs_256/hic/cool/paper/Figure4_development/Figure4_plot.ipynb cell index 12
+## G · H3K27me3 control PC1, split by ΔK27me3 direction in cKO
+Significant K27me3 DiffBind peaks (FDR < 0.05), each placed at its control PC1; split by whether K27me3 goes **up**
+(red) or **down** (blue) in cKO. Fold = log₂(control/cKO), so Fold < 0 = K27me3 gained in cKO. n's match the layout
+exactly (P12/13 up 7,067 / down 3,182; adult up 4,776 / down 2,287).
+/data2/rs_256/hic/cool/paper/Figure4_development/Figure4_plot.ipynb cell index 13
+G = pd.read_csv(RESULTS / "F4G_k27me3_pc1_by_cko_direction.csv")
+UP, DN = "#c0392b", "#2166ac"
+TP = ["P13","adult"]; xs = np.arange(len(TP))
+def half(ax, data, pos, side, color, width=0.82):
+    if len(data) < 2: return
+    v = ax.violinplot([data], positions=[pos], widths=width, showextrema=False)
+    verts = v["bodies"][0].get_paths()[0].vertices
+    verts[:,0] = np.clip(verts[:,0], -np.inf, pos) if side=="left" else np.clip(verts[:,0], pos, np.inf)
+    v["bodies"][0].set_facecolor(color); v["bodies"][0].set_alpha(.55); v["bodies"][0].set_edgecolor("none")
+fig, ax = plt.subplots(figsize=(3.4, 3.6))
+for x, tp in zip(xs, TP):
+    up = G[(G.timepoint==tp)&(G.direction=="up")].PC1_ctrl.values
+    dn = G[(G.timepoint==tp)&(G.direction=="down")].PC1_ctrl.values
+    half(ax, up, x, "left", UP); half(ax, dn, x, "right", DN)
+    for d, side in [(up,-1),(dn,1)]:
+        if len(d): ax.plot([x, x+side*.33],[np.median(d)]*2, color="k", lw=1.3)
+    ax.annotate(f"up {len(up):,}\ndown {len(dn):,}", (x, 2.05), fontsize=6.5, ha="center", va="top", color="#555")
+ax.axhline(0, color="k", lw=.6, ls=":")
+ax.set_xticks(xs); ax.set_xticklabels(["P12/13","adult"]); ax.set_ylim(-1.75, 2.35)
+ax.set_ylabel("Control PC1 score   (+ = A · − = B)", fontsize=8)
+ax.set_title("H3K27me3", fontsize=9)
+ax.legend(handles=[Line2D([0],[0],color=UP,lw=6,alpha=.6,label="up in cKO"),Line2D([0],[0],color=DN,lw=6,alpha=.6,label="down in cKO")],
+          frameon=False, fontsize=7, loc="lower center")
+for s in ("top","right"): ax.spines[s].set_visible(False)
+fig.tight_layout(); save(fig, "F4G_k27me3_pc1_by_cko_direction"); STEMS.append("F4G_k27me3_pc1_by_cko_direction")

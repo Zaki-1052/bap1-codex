@@ -1,0 +1,75 @@
+Fri Dec 18 13:28:56 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/pc_predict.py tree 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+3196744ee13709a5e7658930467ffa307f97fd49d5cfc5f56bb384e487043464  code/abc_validation.py
+2a57c99938128120bd6507a22bb4c2210c675a243e0f3edda97642eff07b6de7  code/age_rna.py
+cfa0e1d929e48cf7b6a2e74721d57f1e45958554d3f84183b2f385d9614a8802  code/annotations.py
+58fd422032e540dadd926fc85bc7c47d622c5adddadad167b23fc8fdb047f88c  code/check_ice.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+5e1704d8b26bf74ee1d503f4192741f0df0e67d3017b34e1878a1c647234da2a  code/contact_data.py
+eff576e2f1f91f413964e03b790c4bddcacb2878668d662f49d1daff070ea680  code/development.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+a6914e84d6b8d7d586365be63cd5633a664144af514be64ccc9986cf09f16c8c  code/features.py
+e6b3cce5fe66f5cc0f93682bc7c5e5e858f2324ae305328a94df3c55ef50f3ae  code/held_subset.py
+0272eee69664c73b0973b49e8612b89b0c9a685573da3ebdbc9844ae49116dbe  code/ice.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+61c6d97bee7fb2951df340c410cf068a48937368bd267d820f8001537b331426  code/pc_predict.py
+e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396  code/prediction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+9b4d07de5755121e0ba7727ff7dd5524c7da2ac96b22acec22eb4489ae4abddf  code/restore_pairs.py
+8863bbf7a394879410de4b8ef9157499e914b9783eb0a18bfcb65ad5690dce34  code/sensitivity.py
+93830ab8cb5756f1a97240405892332e295b764660c935d8e7a39c613bbeb625  code/trajectory.py
+e33acd14bbe2e7c355c4a30875e54b20fc2816b9e2c0e5a63b52769dfa66011c  code/trans_contacts.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+Cohort sizes 1376 1281 7467
+cohort           model  bins  p  chr      q2    rho  auc_higher  auc_in_A
+switch     PC1_context  1376  2   19 -0.0187 0.1101      0.5429    0.5788
+switch      early_ctrl  1376 11   19  0.0019 0.2089      0.6013    0.5980
+switch  early_ctrl_dpc  1376 12   19  0.0525 0.3018      0.6437    0.5944
+switch           early  1376 15   19  0.0975 0.3492      0.6621    0.6174
+switch    early_region  1376 45   19  0.1779 0.4777      0.7338    0.6669
+switch   local_control  1376 21   19  0.0155 0.2429      0.6271    0.6840
+switch      both_local  1376 28   19  0.2577 0.5007      0.7427    0.7328
+switch     both_region  1376 84   19  0.3830 0.6206      0.7997    0.7377
+switch early_ctrl_near  1376 33   19  0.1103 0.3743      0.6802    0.6484
+switch     early_wo_pc  1376 36   19  0.0906 0.3818      0.6929    0.6400
+switch      late_wo_pc  1376 36   19  0.3627 0.5810      0.7711    0.6884
+switch   deltaP12_only  1376  9   19  0.0967 0.3983      0.7113    0.6495
+switch deltaAdult_only  1376  9   19  0.3340 0.5443      0.7558    0.6617
+cohort           model  bins  p  chr      q2    rho  auc_higher  auc_in_A
+pooled     PC1_context  1281  2   19 -0.0202 0.0858      0.5428    0.5691
+pooled      early_ctrl  1281 11   19 -0.0039 0.1873      0.5911    0.6142
+pooled  early_ctrl_dpc  1281 12   19  0.0783 0.3133      0.6591    0.6046
+pooled           early  1281 15   19  0.0899 0.3368      0.6716    0.6021
+pooled    early_region  1281 45   19  0.1922 0.4624      0.7241    0.6548
+pooled   local_control  1281 21   19  0.0785 0.3182      0.6858    0.5402
+pooled      both_local  1281 28   19  0.2280 0.4973      0.7641    0.6235
+pooled     both_region  1281 84   19  0.3377 0.6186      0.7993    0.6787
+pooled early_ctrl_near  1281 33   19  0.0574 0.2783      0.6348    0.6199
+pooled     early_wo_pc  1281 36   19  0.1344 0.3999      0.6995    0.6414
+pooled      late_wo_pc  1281 36   19  0.3008 0.5805      0.7651    0.6715
+pooled   deltaP12_only  1281  9   19  0.1352 0.3920      0.7056    0.6589
+pooled deltaAdult_only  1281  9   19  0.2976 0.5602      0.7611    0.6463
+cohort           model  bins  p  chr     q2    rho  auc_higher  auc_in_A
+ early     PC1_context  7467  2   19 0.0442 0.2291      0.6293    0.4167
+ early      early_ctrl  7467 11   19 0.1283 0.3921      0.7072    0.4330
+ early  early_ctrl_dpc  7467 12   19 0.2669 0.5547      0.7953    0.3283
+ early           early  7467 15   19 0.2935 0.5737      0.8032    0.3496
+ early    early_region  7467 45   19 0.3118 0.5975      0.8172    0.3680
+ early   local_control  7467 21   19 0.3228 0.6013      0.8408    0.2998
+ early      both_local  7467 28   19 0.4744 0.6821      0.8792    0.3659
+ early     both_region  7467 84   19 0.5328 0.7225      0.8965    0.3921
+ early early_ctrl_near  7467 33   19 0.1804 0.4934      0.7597    0.3907
+ early     early_wo_pc  7467 36   19 0.2130 0.5114      0.7774    0.3709
+ early      late_wo_pc  7467 36   19 0.4733 0.6733      0.8723    0.3514
+ early   deltaP12_only  7467  9   19 0.1827 0.4569      0.7471    0.4100
+ early deltaAdult_only  7467  9   19 0.4461 0.6346      0.8623    0.3315
+
+finished Fri Dec 18 13:31:08 UTC 2026
+exit 0

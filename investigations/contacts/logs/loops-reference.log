@@ -1,0 +1,154 @@
+Fri Dec 18 12:55:03 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+env -u R_LIBS_SITE -u R_LIBS_USER conda run --prefix /home/ubuntu/miniconda3/envs/diffHiC Rscript --vanilla code/loops.R 
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffHiC/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] GenomicRanges_1.62.1 Seqinfo_1.0.0        IRanges_2.44.0      
+[4] S4Vectors_0.48.1     BiocGenerics_0.56.0  generics_0.1.4      
+[7] data.table_1.18.6.1  edgeR_4.8.2          limma_3.66.0        
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.3  grid_4.5.3      locfit_1.5-9.12 lattice_0.23-1 
+[5] statmod_1.5.2  
+[1] "data.table"                                                   
+[2] "1.18.6.1"                                                     
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/data.table"
+[1] "edgeR"                                                   
+[2] "4.8.2"                                                   
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/edgeR"
+[1] "limma"                                                   
+[2] "3.66.0"                                                  
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/limma"
+[1] "mariner"                                                   
+[2] "1.10.2"                                                    
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/mariner"
+[1] "statmod"                                                   
+[2] "1.5.2"                                                     
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/statmod"
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/raw_5x5_native_5kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult      5    7901                0      156     1  7744   432    357
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 3.996803e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  1011542    1.0005168
+ctrl_M2  ctrl  1358471    1.0006806
+ctrl_M3  ctrl  1484775    0.9947200
+mut_M1    mut  1149757    1.0033634
+mut_M2    mut  1230049    1.0028298
+mut_M3    mut  1169798    0.9979157
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/raw_5x5_native_10kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult     10   14553                0      389     4 14160  1898   1253
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 4.884981e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  3542833    1.0041699
+ctrl_M2  ctrl  4987912    1.0051977
+ctrl_M3  ctrl  5155318    0.9959946
+mut_M1    mut  4190843    1.0026410
+mut_M2    mut  4417666    0.9980246
+mut_M3    mut  4140721    0.9940257
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/raw_5x5_native_25kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult     25   16890                0      740     1 16149  2505   1909
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 5.107026e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  9179305    1.0077316
+ctrl_M2  ctrl 13367635    1.0074821
+ctrl_M3  ctrl 13129817    0.9951332
+mut_M1    mut 11103168    1.0040568
+mut_M2    mut 11529323    0.9953190
+mut_M3    mut 10624250    0.9904122
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/P13_raw_5x5_native_5kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13      5    8174                0       27     1  8146    20      8
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 5.107026e-15 5.551115e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  1272868    1.0057744
+ctrl_M2  ctrl  1378415    0.9935030
+ctrl_M3  ctrl  1372041    0.9945850
+mut_M1    mut  1443200    0.9983641
+mut_M2    mut  1627455    1.0030400
+mut_M3    mut  1376015    1.0048035
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/P13_raw_5x5_native_10kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13     10   13760                0       84     0 13676   114     66
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 4.884981e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  4552708    1.0121115
+ctrl_M2  ctrl  4670454    0.9919149
+ctrl_M3  ctrl  4766158    0.9915255
+mut_M1    mut  5061009    0.9956285
+mut_M2    mut  5412793    1.0030259
+mut_M3    mut  4911392    1.0059674
+[1] "/data2/rs_256/hic/cool/diffhic_troubleshoot/results/P13_raw_5x5_native_25kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13     25   17190                0      158     0 17032   149    148
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 4.884981e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl 14530056    1.0147639
+ctrl_M2  ctrl 14099147    0.9925653
+ctrl_M3  ctrl 14701840    0.9926194
+mut_M1    mut 15658663    0.9919285
+mut_M2    mut 16207118    1.0013464
+mut_M3    mut 15580836    1.0069975
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult      5    7901                0      156     1  7744   432    357
+2:  adult     10   14553                0      389     4 14160  1898   1253
+3:  adult     25   16890                0      740     1 16149  2505   1909
+4:    P13      5    8174                0       27     1  8146    20      8
+5:    P13     10   13760                0       84     0 13676   114     66
+6:    P13     25   17190                0      158     0 17032   149    148
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 3.996803e-15 6.661338e-16       1       1
+2:          0 4.884981e-15 6.661338e-16       1       1
+3:          0 5.107026e-15 6.661338e-16       1       1
+4:          0 5.107026e-15 5.551115e-16       1       1
+5:          0 4.884981e-15 6.661338e-16       1       1
+6:          0 4.884981e-15 6.661338e-16       1       1
+
+
+finished Fri Dec 18 12:55:23 UTC 2026
+exit 0

@@ -1,0 +1,80 @@
+Fri Dec 18 13:30:02 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/multi25.py 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+3196744ee13709a5e7658930467ffa307f97fd49d5cfc5f56bb384e487043464  code/abc_validation.py
+2a57c99938128120bd6507a22bb4c2210c675a243e0f3edda97642eff07b6de7  code/age_rna.py
+cfa0e1d929e48cf7b6a2e74721d57f1e45958554d3f84183b2f385d9614a8802  code/annotations.py
+58fd422032e540dadd926fc85bc7c47d622c5adddadad167b23fc8fdb047f88c  code/check_ice.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+5e1704d8b26bf74ee1d503f4192741f0df0e67d3017b34e1878a1c647234da2a  code/contact_data.py
+eff576e2f1f91f413964e03b790c4bddcacb2878668d662f49d1daff070ea680  code/development.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+a6914e84d6b8d7d586365be63cd5633a664144af514be64ccc9986cf09f16c8c  code/features.py
+e6b3cce5fe66f5cc0f93682bc7c5e5e858f2324ae305328a94df3c55ef50f3ae  code/held_subset.py
+0272eee69664c73b0973b49e8612b89b0c9a685573da3ebdbc9844ae49116dbe  code/ice.py
+e64ee4c857f6fd5b116e8abde02c116356da36ebbf8335300a6a5db1ea1a4e7b  code/multi25.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+61c6d97bee7fb2951df340c410cf068a48937368bd267d820f8001537b331426  code/pc_predict.py
+e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396  code/prediction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+9b4d07de5755121e0ba7727ff7dd5524c7da2ac96b22acec22eb4489ae4abddf  code/restore_pairs.py
+8863bbf7a394879410de4b8ef9157499e914b9783eb0a18bfcb65ad5690dce34  code/sensitivity.py
+93830ab8cb5756f1a97240405892332e295b764660c935d8e7a39c613bbeb625  code/trajectory.py
+e33acd14bbe2e7c355c4a30875e54b20fc2816b9e2c0e5a63b52769dfa66011c  code/trans_contacts.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+chr1 bins 7690 clean 7550 common CG median 158.0
+chr2 bins 7071 clean 6301 common CG median 188.0
+chr3 bins 6256 clean 5599 common CG median 156.0
+chr4 bins 6028 clean 5886 common CG median 173.0
+chr5 bins 5868 clean 5813 common CG median 192.0
+chr6 bins 5851 clean 5475 common CG median 169.0
+chr7 bins 5501 clean 5083 common CG median 186.0
+chr8 bins 5034 clean 4422 common CG median 196.0
+chr9 bins 4854 clean 4381 common CG median 201.0
+chr10 bins 5086 clean 4574 common CG median 187.0
+chr11 bins 4749 clean 4479 common CG median 221.0
+chr12 bins 4652 clean 4253 common CG median 168.0
+chr13 bins 4662 clean 4474 common CG median 181.0
+chr14 bins 4758 clean 4245 common CG median 164.0
+chr15 bins 4031 clean 3562 common CG median 172.0
+chr16 bins 3800 clean 3529 common CG median 160.0
+chr17 bins 3672 clean 3543 common CG median 199.0
+chr18 bins 3505 clean 3150 common CG median 178.0
+chr19 bins 2326 clean 2129 common CG median 209.0
+subset stage     mark              unit  n_case  n_other  n_ctrl  n_mut  ctrl_case  mut_case  ctrl_other  mut_other  ctrl_diff  mut_diff  contrast      se       lo       hi       p   df  min_leave1  max_leave1  separated  q_within_comparison  q_across_all
+higher   P12       ac        log2_ratio     589      787       4      4    1.06914   1.22580     0.96508    1.04383    0.14841   0.23308   0.08466 0.01515  0.04573  0.12360 0.00253  5.0     0.07822     0.09470       True              0.00487       0.00543
+higher   P12 fraction percentage_points     582      784       4      4    8.28847   9.19312     7.69983    8.28633    0.58864   0.90679   0.31815 0.01655  0.27560  0.36069 0.00001  5.0     0.30890     0.33110       True              0.00003       0.00004
+higher   P12      gst        log2_ratio     589      787       2      2    1.66899   1.63261     1.59279    1.56551    0.06750   0.06059  -0.00691 0.01007 -0.05023  0.03640 0.56320  2.0    -0.01575     0.00192      False              0.58461       0.58486
+higher   P12      hmc percentage_points     582      784       4      4    5.76514   6.38529     5.20849    5.61248    0.55665   0.77281   0.21616 0.00965  0.19134  0.24097 0.00000  5.0     0.21044     0.22263       True              0.00002       0.00002
+higher   P12       mc percentage_points     582      784       4      4   64.59660  63.90907    62.82180   62.43967    1.77480   1.46940  -0.30539 0.02433 -0.36794 -0.24284 0.00006  5.0    -0.32634    -0.28759       True              0.00015       0.00020
+higher   P12      me3        log2_ratio     589      787       4      4    8.56629   7.91983     8.44854    8.59206    0.01907  -0.11761  -0.13668 0.01815 -0.18334 -0.09001 0.00065  5.0    -0.14758    -0.12743       True              0.00136       0.00161
+higher   P12    total percentage_points     582      784       4      4   70.36174  70.29436    68.03029   68.05215    2.33145   2.24221  -0.08924 0.02813 -0.16154 -0.01694 0.02474  5.0    -0.10919    -0.06496      False              0.03181       0.03553
+higher   P12       ub        log2_ratio     589      787       4      4    2.88641   2.34602     2.61559    2.18138    0.14085   0.10311  -0.03774 0.00857 -0.05977 -0.01571 0.00699  5.0    -0.04587    -0.03059      False              0.01180       0.01293
+higher   P13      gst        log2_ratio     589      787       5      5    1.58240   1.64472     1.51902    1.58357    0.05884   0.05477  -0.00406 0.00714 -0.02052  0.01239 0.58461  8.0    -0.00842     0.00014      False              0.58461       0.59341
+higher adult       ac        log2_ratio     589      787       5      5    0.63810   0.96464     0.53878    0.73583    0.27909   0.44385   0.16475 0.10498 -0.07733  0.40684 0.15519  8.0     0.10586     0.21926      False              0.16761       0.17907
+higher adult     atac        log2_ratio     589      787       6      6    0.80721   0.88751     0.73724    0.69990    0.14578   0.35084   0.20506 0.06799  0.05358  0.35655 0.01298 10.0     0.17451     0.25633      False              0.01845       0.02086
+higher adult fraction percentage_points     582      784       4      4   11.59802  13.60797    10.40293   11.40743    1.19509   2.20054   1.00545 0.01646  0.95975  1.05114 0.00000  4.0     0.99419     1.02267       True              0.00000       0.00000
+higher adult      gst        log2_ratio     589      787       7      7    1.70962   1.60032     1.45889    1.23386    0.24387   0.39435   0.15048 0.04627  0.04863  0.25232 0.00771 11.0     0.11298     0.20304      False              0.01224       0.01406
+higher adult      hmc percentage_points     582      784       4      4    8.84551  10.51240     7.58519    8.28671    1.26031   2.22569   0.96538 0.01171  0.93287  0.99788 0.00000  4.0     0.95223     0.97609       True              0.00000       0.00000
+higher adult   k36me2        log2_ratio     589      787       5      5    1.11890   1.38869     0.99987    0.96634    0.16259   0.52379   0.36119 0.01893  0.31754  0.40485 0.00000  8.0     0.34999     0.37523       True              0.00000       0.00000
+higher adult   k36me3        log2_ratio     589      787       6      6    1.72753   1.46707     1.78824    1.64561   -0.05006  -0.16530  -0.11525 0.02054 -0.16101 -0.06949 0.00022 10.0    -0.12895    -0.10558       True              0.00055       0.00069
+higher adult       mc percentage_points     582      784       4      4   67.51574  66.60577    65.17948   64.10788    2.33626   2.49789   0.16163 0.04059  0.04893  0.27433 0.01638  4.0     0.12841     0.18739       True              0.02211       0.02429
+higher adult      me3        log2_ratio     589      787       4      4    7.74862   7.01939     7.25934    6.99746    0.09317   0.00363  -0.08953 0.03823 -0.18307  0.00401 0.05768  6.0    -0.11986    -0.06548      False              0.06771       0.07634
+higher adult     ring        log2_ratio     589      787       3      3    3.02172   3.53092     6.57875    5.49150   -1.11773  -0.63189   0.48584 0.10877  0.18385  0.78783 0.01110  4.0     0.40597     0.54131       True              0.01665       0.01922
+higher adult    total percentage_points     582      784       4      4   76.36125  77.11817    72.76468   72.39460    3.59657   4.72357   1.12700 0.03518  1.02932  1.22469 0.00001  4.0     1.10135     1.15022       True              0.00003       0.00003
+higher adult       ub        log2_ratio     589      787       6      6    1.93444   1.71558     1.72464    1.18674    0.16655   0.53181   0.36526 0.01449  0.33298  0.39754 0.00000 10.0     0.35860     0.37439       True              0.00000       0.00000
+higher adult        z        log2_ratio     589      787       5      5    1.07816   1.38239     1.14058    1.32223   -0.07940   0.06805   0.14744 0.02543  0.08880  0.20608 0.00041  8.0     0.12792     0.15858       True              0.00091       0.00109
+higher adult      zac        log2_ratio     589      787       6      6    1.06975   1.64858     0.91925    1.09761    0.22940   0.60367   0.37426 0.05041  0.26195  0.48657 0.00002 10.0     0.33591     0.39963       True              0.00007       0.00009
+higher adult      zub        log2_ratio     589      787       6      6    1.63501   1.39308     1.60035    1.27520    0.03079   0.12875   0.09796 0.01233  0.07049  0.12542 0.00001 10.0     0.09179     0.10411       True              0.00004       0.00006
+higher early        z        log2_ratio     589      787       4      4    0.71918   0.83385     0.76949    0.84546   -0.10690  -0.02067   0.08623 0.01865  0.04059  0.13186 0.00360  6.0     0.07340     0.10161       True              0.00648       0.00737
+higher early      zac        log2_ratio     589      787       4      4    0.87083   1.43437     0.83510    1.32910    0.05554   0.15902   0.10348 0.04379 -0.00366  0.21063 0.05602  6.0     0.08462     0.14597      False              0.06771       0.07488
+higher early      zub        log2_ratio     589      787       4      4    1.41623   1.20278     1.38849    1.14614    0.02868   0.08993   0.06125 0.03719 -0.02975  0.15226 0.15068  6.0     0.02509     0.07883       True              0.16761       0.17536
+
+finished Fri Dec 18 13:30:34 UTC 2026
+exit 0

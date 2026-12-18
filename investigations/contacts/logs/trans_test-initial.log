@@ -1,0 +1,98 @@
+Fri Dec 18 13:30:45 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/trans_test.py 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+3196744ee13709a5e7658930467ffa307f97fd49d5cfc5f56bb384e487043464  code/abc_validation.py
+2a57c99938128120bd6507a22bb4c2210c675a243e0f3edda97642eff07b6de7  code/age_rna.py
+cfa0e1d929e48cf7b6a2e74721d57f1e45958554d3f84183b2f385d9614a8802  code/annotations.py
+58fd422032e540dadd926fc85bc7c47d622c5adddadad167b23fc8fdb047f88c  code/check_ice.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+5e1704d8b26bf74ee1d503f4192741f0df0e67d3017b34e1878a1c647234da2a  code/contact_data.py
+eff576e2f1f91f413964e03b790c4bddcacb2878668d662f49d1daff070ea680  code/development.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+a6914e84d6b8d7d586365be63cd5633a664144af514be64ccc9986cf09f16c8c  code/features.py
+e6b3cce5fe66f5cc0f93682bc7c5e5e858f2324ae305328a94df3c55ef50f3ae  code/held_subset.py
+0272eee69664c73b0973b49e8612b89b0c9a685573da3ebdbc9844ae49116dbe  code/ice.py
+e64ee4c857f6fd5b116e8abde02c116356da36ebbf8335300a6a5db1ea1a4e7b  code/multi25.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+61c6d97bee7fb2951df340c410cf068a48937368bd267d820f8001537b331426  code/pc_predict.py
+e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396  code/prediction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+9b4d07de5755121e0ba7727ff7dd5524c7da2ac96b22acec22eb4489ae4abddf  code/restore_pairs.py
+8863bbf7a394879410de4b8ef9157499e914b9783eb0a18bfcb65ad5690dce34  code/sensitivity.py
+93830ab8cb5756f1a97240405892332e295b764660c935d8e7a39c613bbeb625  code/trajectory.py
+e33acd14bbe2e7c355c4a30875e54b20fc2816b9e2c0e5a63b52769dfa66011c  code/trans_contacts.py
+9b4f4d941985e69216237452250e158bd49e1f39e303977b56413ae1f426155f  code/trans_test.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+25 kb originally usable 6872 usable with trans 6338
+switching with trans 1278 unique loci 734
+     subset                       measure  n_min  n_max  early  adult  interaction  min_interaction  max_interaction
+        all                           PC1    707    754 0.2037 0.1804      -0.0234          -0.1003           0.0234
+        all                    balanced_A    707    754 0.0865 0.1125       0.0260          -0.0272           0.0798
+        all               balanced_AoverB    707    754 0.1550 0.2344       0.0794          -0.0346           0.2121
+        all                  balanced_all    707    754 0.0294 0.0343       0.0049          -0.0187           0.0279
+        all                    raw_AoverB    707    754 0.1468 0.2187       0.0719          -0.1936           0.2734
+        all             z_balanced_AoverB    707    754 0.1026 0.0972      -0.0054          -0.0373           0.0263
+        all z_balanced_activeoverdepleted    707    754 0.1312 0.1228      -0.0084          -0.0532           0.0291
+     higher                           PC1    273    318 0.2280 0.4298       0.2017           0.1031           0.2738
+     higher                    balanced_A    273    318 0.1066 0.2476       0.1410           0.0877           0.2031
+     higher               balanced_AoverB    273    318 0.1853 0.4815       0.2962           0.1352           0.4476
+     higher                  balanced_all    273    318 0.0349 0.0815       0.0466           0.0237           0.0725
+     higher                    raw_AoverB    273    318 0.1762 0.4640       0.2878           0.0753           0.4622
+     higher             z_balanced_AoverB    273    318 0.1254 0.2277       0.1023           0.0629           0.1321
+     higher z_balanced_activeoverdepleted    273    318 0.1735 0.2591       0.0855           0.0296           0.1370
+higher_in_A                           PC1    171    200 0.2087 0.4948       0.2861           0.1904           0.3654
+higher_in_A                    balanced_A    171    200 0.1108 0.2957       0.1849           0.1256           0.2483
+higher_in_A               balanced_AoverB    171    200 0.1842 0.5365       0.3523           0.1605           0.5397
+higher_in_A                  balanced_all    171    200 0.0366 0.0977       0.0611           0.0371           0.0888
+higher_in_A                    raw_AoverB    171    200 0.1753 0.5190       0.3437           0.1420           0.5116
+higher_in_A             z_balanced_AoverB    171    200 0.1238 0.2558       0.1321           0.0944           0.1653
+higher_in_A z_balanced_activeoverdepleted    171    200 0.1745 0.2869       0.1124           0.0546           0.1682
+       in_A                           PC1    194    228 0.2003 0.4473       0.2469           0.1559           0.3274
+       in_A                    balanced_A    194    228 0.1063 0.2724       0.1660           0.1044           0.2334
+       in_A               balanced_AoverB    194    228 0.1783 0.4913       0.3129           0.1187           0.5055
+       in_A                  balanced_all    194    228 0.0353 0.0915       0.0562           0.0332           0.0838
+       in_A                    raw_AoverB    194    228 0.1695 0.4739       0.3044           0.0927           0.4854
+       in_A             z_balanced_AoverB    194    228 0.1189 0.2313       0.1123           0.0718           0.1490
+       in_A z_balanced_activeoverdepleted    194    228 0.1658 0.2609       0.0951           0.0382           0.1413
+       in_B                           PC1    507    529 0.2052 0.0738      -0.1314          -0.2147          -0.0835
+       in_B                    balanced_A    507    529 0.0786 0.0488      -0.0299          -0.0898           0.0260
+       in_B               balanced_AoverB    507    529 0.1457 0.1322      -0.0135          -0.1405           0.1063
+       in_B                  balanced_all    507    529 0.0271 0.0115      -0.0156          -0.0411           0.0068
+       in_B                    raw_AoverB    507    529 0.1377 0.1172      -0.0205          -0.3095           0.1987
+       in_B             z_balanced_AoverB    507    529 0.0960 0.0436      -0.0524          -0.0903          -0.0202
+       in_B z_balanced_activeoverdepleted    507    529 0.1174 0.0677      -0.0497          -0.0938          -0.0149
+       rest                           PC1    419    457 0.1875 0.0135      -0.1739          -0.2583          -0.1210
+       rest                    balanced_A    419    457 0.0731 0.0222      -0.0508          -0.1096           0.0016
+       rest               balanced_AoverB    419    457 0.1347 0.0695      -0.0653          -0.1906           0.0505
+       rest                  balanced_all    419    457 0.0257 0.0028      -0.0230          -0.0485          -0.0015
+       rest                    raw_AoverB    419    457 0.1271 0.0550      -0.0721          -0.3572           0.1388
+       rest             z_balanced_AoverB    419    457 0.0872 0.0098      -0.0774          -0.1179          -0.0451
+       rest z_balanced_activeoverdepleted    419    457 0.1028 0.0317      -0.0711          -0.1149          -0.0369
+    outcome                     measure   mean    min    max
+      adult                         PC1 0.9600 0.9400 0.9727
+      adult                  balanced_A 0.8499 0.8238 0.8628
+      adult             balanced_AoverB 0.8380 0.7627 0.8724
+      adult balanced_activeoverdepleted 0.7815 0.6984 0.8206
+      adult                balanced_all 0.7066 0.6296 0.7533
+      adult                  raw_AoverB 0.8371 0.7603 0.8711
+      early                         PC1 0.8194 0.7536 0.8552
+      early                  balanced_A 0.4889 0.4234 0.5203
+      early             balanced_AoverB 0.5272 0.4584 0.6094
+      early balanced_activeoverdepleted 0.4175 0.3909 0.4449
+      early                balanced_all 0.3137 0.2585 0.3839
+      early                  raw_AoverB 0.5226 0.4552 0.6021
+interaction                         PC1 0.9144 0.8681 0.9394
+interaction                  balanced_A 0.7345 0.6760 0.7750
+interaction             balanced_AoverB 0.7359 0.6259 0.7867
+interaction balanced_activeoverdepleted 0.6503 0.5359 0.7112
+interaction                balanced_all 0.5543 0.4521 0.6222
+interaction                  raw_AoverB 0.7346 0.6240 0.7848
+
+finished Fri Dec 18 13:30:50 UTC 2026
+exit 0

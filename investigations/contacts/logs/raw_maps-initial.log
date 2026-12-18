@@ -1,0 +1,88 @@
+Fri Dec 18 12:59:21 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/raw_maps.py 
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+/data2/rs_256/hic/cool/adult_reps/ctrl_M1.5000.raw.cool/data2/rs_256/hic/cool/adult_reps/ctrl_M2.5000.raw.cool  {'bin-size': np.int64(5000), 'bin-type': 'fixed', 'creation-date': '2025-08-28T14:40:53.417850', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': '3', 'generated-by': 'cooler-0.8.11', 'genome-assembly': 'unknown', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int64(22), 'nnz': np.int64(231933529), 'storage-mode': 'symmetric-upper', 'sum': np.int64(385458608)}{'bin-size': np.int64(5000), 'bin-type': 'fixed', 'creation-date': '2025-09-08T09:31:26.416094', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.int64(3), 'generated-by': 'cooler-0.10.4', 'genome-assembly': 'unknown', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int64(22), 'nnz': np.int64(338462831), 'storage-mode': 'symmetric-upper', 'sum': np.int64(551539568)}
+
+/data2/rs_256/hic/cool/adult_reps/ctrl_M3.5000.raw.cool {'bin-size': np.int64(5000), 'bin-type': 'fixed', 'creation-date': '2025-08-28T21:52:02.832662', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': '3', 'generated-by': 'cooler-0.8.11', 'genome-assembly': 'unknown', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int64(22), 'nnz': np.int64(312589532), 'storage-mode': 'symmetric-upper', 'sum': np.int64(527385372)}
+adult ctrl_M1 385458608 327247507 {'near': 84247236, 'mid': 126880009, 'far': 116120262, 'trans': 58211101}
+verified /data2/rs_256/hic/cool/adult_reps/ctrl_M1.5000.raw.cool
+/data2/rs_256/hic/cool/adult_reps/mut_M1.5000.raw.cool {'bin-size': np.int64(5000), 'bin-type': 'fixed', 'creation-date': '2025-08-28T21:08:17.531196', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': '3', 'generated-by': 'cooler-0.8.11', 'genome-assembly': 'unknown', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int64(22), 'nnz': np.int64(281839252), 'storage-mode': 'symmetric-upper', 'sum': np.int64(467747187)}
+adult ctrl_M3 527385372 441453416 {'near': 104126347, 'mid': 177528859, 'far': 159798210, 'trans': 85931956}
+verified /data2/rs_256/hic/cool/adult_reps/ctrl_M3.5000.raw.cool
+/data2/rs_256/hic/cool/adult_reps/mut_M2.5000.raw.cool {'bin-size': np.int64(5000), 'bin-type': 'fixed', 'creation-date': '2025-09-08T09:30:48.632341', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.int64(3), 'generated-by': 'cooler-0.10.4', 'genome-assembly': 'unknown', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int64(22), 'nnz': np.int64(285906710), 'storage-mode': 'symmetric-upper', 'sum': np.int64(474490023)}
+adult ctrl_M2 551539568 455810567 {'near': 97235254, 'mid': 185298379, 'far': 173276934, 'trans': 95729001}
+verified /data2/rs_256/hic/cool/adult_reps/ctrl_M2.5000.raw.cool
+/data2/rs_256/hic/cool/adult_reps/mut_M3.5000.raw.cool {'bin-size': np.int64(5000), 'bin-type': 'fixed', 'creation-date': '2025-08-28T16:55:53.994665', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': '3', 'generated-by': 'cooler-0.8.11', 'genome-assembly': 'unknown', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int64(22), 'nnz': np.int64(251925715), 'storage-mode': 'symmetric-upper', 'sum': np.int64(417513506)}
+adult mut_M1 467747187 392834866 {'near': 93701585, 'mid': 156401888, 'far': 142731393, 'trans': 74912321}
+verified /data2/rs_256/hic/cool/adult_reps/mut_M1.5000.raw.cool
+/data2/rs_256/hic/cool/P13/reps/ctrl_M1_merged.5000.cool {'assembly': 'unknown', 'bin-size': np.uint32(5000), 'bin-type': 'fixed', 'cis': np.int64(448905476), 'creation-date': '2025-11-17T21:08:08', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.uint8(3), 'generated-by': 'hictk-v2.1.4-bioconda', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int32(22), 'nnz': np.int64(340046070), 'storage-mode': 'symmetric-upper', 'sum': np.int64(580485689)}
+adult mut_M3 417513506 349609625 {'near': 84522886, 'mid': 141641119, 'far': 123445620, 'trans': 67903881}
+verified /data2/rs_256/hic/cool/adult_reps/mut_M3.5000.raw.cool
+/data2/rs_256/hic/cool/P13/reps/ctrl_M2_merged.5000.cool {'assembly': 'unknown', 'bin-size': np.uint32(5000), 'bin-type': 'fixed', 'cis': np.int64(417861146), 'creation-date': '2025-11-17T21:13:34', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.uint8(3), 'generated-by': 'hictk-v2.1.4-bioconda', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int32(22), 'nnz': np.int64(334823042), 'storage-mode': 'symmetric-upper', 'sum': np.int64(554939573)}
+adult mut_M2 474490023 396594047 {'near': 94811523, 'mid': 157889164, 'far': 143893360, 'trans': 77895976}
+verified /data2/rs_256/hic/cool/adult_reps/mut_M2.5000.raw.cool
+/data2/rs_256/hic/cool/P13/reps/ctrl_M3_merged.5000.cool {'assembly': 'unknown', 'bin-size': np.uint32(5000), 'bin-type': 'fixed', 'cis': np.int64(438458414), 'creation-date': '2025-11-17T21:14:36', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.uint8(3), 'generated-by': 'hictk-v2.1.4-bioconda', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int32(22), 'nnz': np.int64(369352877), 'storage-mode': 'symmetric-upper', 'sum': np.int64(595787200)}
+P13 ctrl_M1 580485689 448905476 {'near': 79667663, 'mid': 225605311, 'far': 143632502, 'trans': 131580213}
+verified /data2/rs_256/hic/cool/P13/reps/ctrl_M1_merged.5000.cool
+/data2/rs_256/hic/cool/P13/reps/mut_M1_merged.5000.cool {'assembly': 'unknown', 'bin-size': np.uint32(5000), 'bin-type': 'fixed', 'cis': np.int64(449043006), 'creation-date': '2025-11-17T21:15:43', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.uint8(3), 'generated-by': 'hictk-v2.1.4-bioconda', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int32(22), 'nnz': np.int64(357656873), 'storage-mode': 'symmetric-upper', 'sum': np.int64(601029558)}
+P13 ctrl_M2 554939573 417861146 {'near': 75288548, 'mid': 205916259, 'far': 136656339, 'trans': 137078427}
+verified /data2/rs_256/hic/cool/P13/reps/ctrl_M2_merged.5000.cool
+/data2/rs_256/hic/cool/P13/reps/mut_M2_merged.5000.cool {'assembly': 'unknown', 'bin-size': np.uint32(5000), 'bin-type': 'fixed', 'cis': np.int64(474753227), 'creation-date': '2025-11-17T21:14:12', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.uint8(3), 'generated-by': 'hictk-v2.1.4-bioconda', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int32(22), 'nnz': np.int64(330052854), 'storage-mode': 'symmetric-upper', 'sum': np.int64(602054134)}
+P13 ctrl_M3 595787200 438458414 {'near': 70551617, 'mid': 216974603, 'far': 150932194, 'trans': 157328786}
+verified /data2/rs_256/hic/cool/P13/reps/ctrl_M3_merged.5000.cool
+/data2/rs_256/hic/cool/P13/reps/mut_M3_merged.5000.cool {'assembly': 'unknown', 'bin-size': np.uint32(5000), 'bin-type': 'fixed', 'cis': np.int64(463787761), 'creation-date': '2025-11-17T21:15:08', 'format': 'HDF5::Cooler', 'format-url': 'https://github.com/open2c/cooler', 'format-version': np.uint8(3), 'generated-by': 'hictk-v2.1.4-bioconda', 'metadata': '{}', 'nbins': np.int64(545118), 'nchroms': np.int32(22), 'nnz': np.int64(365517893), 'storage-mode': 'symmetric-upper', 'sum': np.int64(611121345)}
+P13 mut_M1 601029558 449043006 {'near': 78688689, 'mid': 228303743, 'far': 142050574, 'trans': 151986552}
+verified /data2/rs_256/hic/cool/P13/reps/mut_M1_merged.5000.cool
+P13 mut_M2 602054134 474753227 {'near': 101530821, 'mid': 235051482, 'far': 138170924, 'trans': 127300907}
+verified /data2/rs_256/hic/cool/P13/reps/mut_M2_merged.5000.cool
+P13 mut_M3 611121345 463787761 {'near': 78333938, 'mid': 233691719, 'far': 151762104, 'trans': 147333584}
+verified /data2/rs_256/hic/cool/P13/reps/mut_M3_merged.5000.cool
+  age  sample  kb       n    same  same_fraction  correlation  median_ratio  mean_abs_difference
+  P13 ctrl_M1   5  8116.0  7863.0       0.968827     0.999997           1.0             0.033760
+  P13 ctrl_M1  10 13442.0 12993.0       0.966597     0.999999           1.0             0.036750
+  P13 ctrl_M1  25 15543.0 14988.0       0.964293     1.000000           1.0             0.038796
+  P13 ctrl_M2   5  8116.0  7828.0       0.964515     0.999997           1.0             0.039182
+  P13 ctrl_M2  10 13442.0 12977.0       0.965407     1.000000           1.0             0.038685
+  P13 ctrl_M2  25 15543.0 15033.0       0.967188     1.000000           1.0             0.036479
+  P13 ctrl_M3   5  8116.0  7855.0       0.967841     0.999998           1.0             0.034993
+  P13 ctrl_M3  10 13442.0 12941.0       0.962729     1.000000           1.0             0.041660
+  P13 ctrl_M3  25 15543.0 15017.0       0.966158     1.000000           1.0             0.037123
+  P13  mut_M1   5  8116.0  7836.0       0.965500     0.999997           1.0             0.037703
+  P13  mut_M1  10 13442.0 12948.0       0.963250     1.000000           1.0             0.041065
+  P13  mut_M1  25 15543.0 14954.0       0.962105     1.000000           1.0             0.041369
+  P13  mut_M2   5  8116.0  7852.0       0.967472     0.999998           1.0             0.036102
+  P13  mut_M2  10 13442.0 12939.0       0.962580     1.000000           1.0             0.041809
+  P13  mut_M2  25 15543.0 14966.0       0.962877     1.000000           1.0             0.041562
+  P13  mut_M3   5  8116.0  7835.0       0.965377     0.999997           1.0             0.036718
+  P13  mut_M3  10 13442.0 12935.0       0.962282     1.000000           1.0             0.041140
+  P13  mut_M3  25 15543.0 14962.0       0.962620     1.000000           1.0             0.041691
+adult ctrl_M1   5  7720.0  7526.0       0.974870     0.999998           1.0             0.025907
+adult ctrl_M1  10 13966.0 13581.0       0.972433     1.000000           1.0             0.028283
+adult ctrl_M1  25 14894.0 14567.0       0.978045     1.000000           1.0             0.022962
+adult ctrl_M2   5  7720.0  7457.0       0.965933     0.999998           1.0             0.036010
+adult ctrl_M2  10 13966.0 13463.0       0.963984     1.000000           1.0             0.037878
+adult ctrl_M2  25 14894.0 14401.0       0.966899     1.000000           1.0             0.035451
+adult ctrl_M3   5  7720.0  7452.0       0.965285     0.999999           1.0             0.035622
+adult ctrl_M3  10 13966.0 13461.0       0.963841     1.000000           1.0             0.038093
+adult ctrl_M3  25 14894.0 14413.0       0.967705     1.000000           1.0             0.033839
+adult  mut_M1   5  7720.0  7511.0       0.972927     0.999998           1.0             0.027720
+adult  mut_M1  10 13966.0 13543.0       0.969712     1.000000           1.0             0.031433
+adult  mut_M1  25 14894.0 14467.0       0.971331     1.000000           1.0             0.029408
+adult  mut_M2   5  7720.0  7477.0       0.968523     0.999998           1.0             0.032642
+adult  mut_M2  10 13966.0 13518.0       0.967922     1.000000           1.0             0.033653
+adult  mut_M2  25 14894.0 14435.0       0.969182     1.000000           1.0             0.031825
+adult  mut_M3   5  7720.0  7503.0       0.971891     0.999998           1.0             0.029534
+adult  mut_M3  10 13966.0 13593.0       0.973292     1.000000           1.0             0.027782
+adult  mut_M3  25 14894.0 14500.0       0.973546     1.000000           1.0             0.026991
+
+finished Fri Dec 18 13:02:28 UTC 2026
+exit 0

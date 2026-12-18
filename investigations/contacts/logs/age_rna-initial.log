@@ -1,0 +1,92 @@
+Fri Dec 18 13:21:47 UTC 2026
+cd /data2/codex/research/investigations/contacts
+REPOS=/data2/codex/repos LAB_RS=/data2/rs_256 CACHE_CONTACTS=/data2/codex/work/retained/contacts
+/data2/codex/work/environments/astra/bin/python -B -u code/age_rna.py 
+b5dd8605a5dd558479d8be91e77355ca01012d0690c0e9f6c3989821cee44142  code/abc_recovery.py
+3196744ee13709a5e7658930467ffa307f97fd49d5cfc5f56bb384e487043464  code/abc_validation.py
+2a57c99938128120bd6507a22bb4c2210c675a243e0f3edda97642eff07b6de7  code/age_rna.py
+cfa0e1d929e48cf7b6a2e74721d57f1e45958554d3f84183b2f385d9614a8802  code/annotations.py
+58fd422032e540dadd926fc85bc7c47d622c5adddadad167b23fc8fdb047f88c  code/check_ice.py
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  code/common.py
+5e1704d8b26bf74ee1d503f4192741f0df0e67d3017b34e1878a1c647234da2a  code/contact_data.py
+eff576e2f1f91f413964e03b790c4bddcacb2878668d662f49d1daff070ea680  code/development.py
+3dea6f49798a739087fb7045929b7596a679f9e85ea7b2fc32969b8918190211  code/direction_figure.py
+a6914e84d6b8d7d586365be63cd5633a664144af514be64ccc9986cf09f16c8c  code/features.py
+0272eee69664c73b0973b49e8612b89b0c9a685573da3ebdbc9844ae49116dbe  code/ice.py
+4ee81a34e6ca4279934ad182e57e94b9bdf9f2dd00aba56d611abe9484c3f1c3  code/panel_direction.py
+e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396  code/prediction.py
+ee1fdf82d7d1596cae0087a80d43b3a3cffd148c2b2c8d5045ff4fa4457d716a  code/prepare.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  code/raw_maps.py
+9b4d07de5755121e0ba7727ff7dd5524c7da2ac96b22acec22eb4489ae4abddf  code/restore_pairs.py
+8863bbf7a394879410de4b8ef9157499e914b9783eb0a18bfcb65ad5690dce34  code/sensitivity.py
+93830ab8cb5756f1a97240405892332e295b764660c935d8e7a39c613bbeb625  code/trajectory.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  code/loops.R
+5284163d4da1319dbff548724df6aa1f79cdaf4de8b6599b20f646ea75b4301b  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+RNA age logFC vs young/adult normalized means 0.9634102674360449
+agreement with source adult estimates 472 472 4.885900573015078e-10
+              cohort         rna  gene_labels     n    mean  median  negative  positive  negative_q05  positive_q05  negative_q005  positive_q005  negative_q05_half  positive_q05_half
+       all adult RNA       adult        16572 16572 -0.0192  0.0151      7778      8794          1297           830            889            458                812                354
+       all adult RNA control_age        16572 16555 -0.0050  0.0312      7965      8590          4964          4976           4098           3880               3676               3609
+       all adult RNA interaction        16572 14901 -0.0001 -0.0035      7537      7364           243           358            123            187                206                298
+original gene labels       adult          579   325  0.1282  0.0663       118       207            12            37              9             32                  8                 26
+original gene labels control_age          579   325 -0.5020 -0.3937       214       111           161            61            148             46                143                 47
+original gene labels interaction          579   294  0.1931  0.1302       102       192             2            35              1             23                  2                 33
+              higher       adult          210   118  0.2556  0.1301        36        82             2            23              1             20                  1                 15
+              higher control_age          210   118 -0.7246 -0.6613        84        34            65            22             61             16                 60                 17
+              higher interaction          210   110  0.2714  0.1981        35        75             1            17              0             11                  1                 16
+              middle       adult          202   121  0.1063  0.0773        42        79             5            11              4             11                  4                 10
+              middle control_age          202   121 -0.4762 -0.3046        80        41            61            22             55             16                 52                 18
+              middle interaction          202   110  0.2001  0.1163        37        73             0            14              0             10                  0                 13
+               lower       adult          167    86 -0.0156  0.0181        40        46             5             3              4              1                  3                  1
+               lower control_age          167    86 -0.2329 -0.2155        50        36            35            17             32             14                 31                 12
+               lower interaction          167    74  0.0663  0.0640        30        44             1             4              1              2                  1                  4
+            any_held       adult          228   132  0.2455  0.1213        42        90             2            25              1             22                  1                 16
+            any_held control_age          228   132 -0.6703 -0.6262        91        41            70            27             66             21                 65                 22
+            any_held interaction          228   124  0.2584  0.1902        40        84             1            19              0             13                  1                 18
+            all_held       adult          200   110  0.2627  0.1405        31        79             2            22              1             19                  1                 14
+            all_held control_age          200   110 -0.6128 -0.6262        77        33            59            22             55             16                 54                 17
+            all_held interaction          200   102  0.2804  0.2070        32        70             1            16              0             10                  1                 15
+                in_A       adult          164    92  0.2457  0.1029        32        60             2            19              1             17                  2                 13
+                in_A control_age          164    92 -0.5515 -0.5074        63        29            47            21             43             15                 42                 17
+                in_A interaction          164    84  0.2349  0.1659        30        54             1            12              0              7                  1                 11
+         genotype_up       adult           37    37  0.9273  0.7693         0        37             0            37              0             32                  0                 26
+         genotype_up control_age           37    37 -0.9146 -0.6807        29         8            22             3             21              3                 20                  3
+         genotype_up interaction           37    37  0.7873  0.7219         1        36             0            22              0             17                  0                 22
+     chromatin         rna   n  spearman
+      early_pc       adult 325    0.1001
+      early_pc       young 294    0.0906
+      early_pc control_age 325    0.0483
+      early_pc interaction 294    0.0170
+      early_pc   alternate 300   -0.0131
+      adult_pc       adult 325    0.2584
+      adult_pc       young 294    0.1282
+      adult_pc control_age 325   -0.1460
+      adult_pc interaction 294    0.1553
+      adult_pc   alternate 300    0.1384
+pc_interaction       adult 325    0.1867
+pc_interaction       young 294    0.0726
+pc_interaction control_age 325   -0.1727
+pc_interaction interaction 294    0.1362
+pc_interaction   alternate 300    0.1448
+         trans       adult 325    0.2353
+         trans       young 294    0.1033
+         trans control_age 325   -0.0948
+         trans interaction 294    0.1471
+         trans   alternate 300    0.1320
+ctrl10 control workbook scaling span 1.1889320650039812 1.1889320650039978
+ctrl2 control workbook scaling span 1.184502901285082 1.1845029012851003
+ctrl3 control workbook scaling span 1.179730128947415 1.1797301289474318
+ctrl4 control workbook scaling span 1.1873668840752796 1.1873668840752973
+ctrl5 control workbook scaling span 1.1885088240318797 1.1885088240318948
+ctrl6 control workbook scaling span 1.1874433715832986 1.187443371583314
+ctrl9 control workbook scaling span 1.1880375434077541 1.1880375434077701
+          n             decreasing             up_mutant             decreasing_up_mutant             rho_dev_genotype                     rho_dev_PC1                    
+        min median  max        min median  max       min median  max                  min median  max              min    median       max         min    median       max
+cohort                                                                                                                                                                    
+all     325  325.0  325        205  216.0  225       181  201.0  218                  118  133.0  157        -0.208224 -0.097409 -0.021083   -0.170140 -0.139188 -0.110486
+higher  118  118.0  118         81   86.0   89        70   81.0   93                   54   62.0   71        -0.333523 -0.193321 -0.085330    0.002852  0.041013  0.078855
+
+finished Fri Dec 18 13:21:50 UTC 2026
+exit 0

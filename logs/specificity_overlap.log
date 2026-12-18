@@ -1,0 +1,58 @@
+2026-12-18T15:07:50Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/specificity/overlap.py 
+f51335a1eccc255185f06a184e2d0395211ee3ed5c0b62d259ac748e443fab90  research/investigations/specificity/overlap.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+loss_small_sequence_ATAC_0 effective 3609 10428 max imbalance 6e-06 spatial h contrast 5.792
+loss_small_preexisting_0 effective 3364 7455 max imbalance 8e-06 spatial h contrast 4.468
+loss_small_other_batch_CG_1 effective 3343 7168 max imbalance 9e-06 spatial h contrast 4.077
+loss_small_other_batch_CG_2 effective 3344 7183 max imbalance 9e-06 spatial h contrast 4.079
+loss_small_also_match_ub_0 effective 3308 7159 max imbalance 9e-06 spatial h contrast 4.468
+loss_small_also_match_ac_0 effective 2230 4075 max imbalance 1.7e-05 spatial h contrast 1.912
+loss_small_also_match_response_0 effective 2011 3722 max imbalance 1.8e-05 spatial h contrast 1.934
+gain_small_sequence_ATAC_0 effective 6748 13739 max imbalance 5e-06 spatial h contrast -2.783
+gain_small_preexisting_0 effective 6041 10981 max imbalance 7e-06 spatial h contrast -2.462
+gain_small_other_batch_CG_1 effective 5972 10670 max imbalance 7e-06 spatial h contrast -2.415
+gain_small_other_batch_CG_2 effective 5974 10688 max imbalance 7e-06 spatial h contrast -2.594
+gain_small_also_match_ub_0 effective 5677 10227 max imbalance 7e-06 spatial h contrast -2.385
+gain_small_also_match_ac_0 effective 4614 7869 max imbalance 7e-06 spatial h contrast -1.488
+gain_small_also_match_response_0 effective 4150 7033 max imbalance 8e-06 spatial h contrast -1.261
+loss_other_sequence_ATAC_0 effective 3725 21092 max imbalance 4e-06 spatial h contrast 5.724
+loss_other_preexisting_0 effective 3627 14488 max imbalance 5e-06 spatial h contrast 4.412
+loss_other_other_batch_CG_1 effective 3618 13986 max imbalance 6e-06 spatial h contrast 4.114
+loss_other_other_batch_CG_2 effective 3619 14035 max imbalance 6e-06 spatial h contrast 4.137
+loss_other_also_match_ub_0 effective 3595 13710 max imbalance 5e-06 spatial h contrast 4.38
+loss_other_also_match_ac_0 effective 2926 7203 max imbalance 9e-06 spatial h contrast 1.728
+loss_other_also_match_response_0 effective 2774 6608 max imbalance 9e-06 spatial h contrast 1.734
+gain_other_sequence_ATAC_0 effective 7723 30585 max imbalance 3e-06 spatial h contrast -2.547
+gain_other_preexisting_0 effective 7402 24169 max imbalance 4e-06 spatial h contrast -2.183
+gain_other_other_batch_CG_1 effective 7362 23497 max imbalance 4e-06 spatial h contrast -2.148
+gain_other_other_batch_CG_2 effective 7364 23531 max imbalance 4e-06 spatial h contrast -2.259
+gain_other_also_match_ub_0 effective 7127 22112 max imbalance 3e-06 spatial h contrast -2.1
+gain_other_also_match_ac_0 effective 6472 17294 max imbalance 3e-06 spatial h contrast -1.215
+gain_other_also_match_response_0 effective 6100 15566 max imbalance 3e-06 spatial h contrast -0.952
+loss_gain_sequence_ATAC_0 effective 2722 3081 max imbalance 2.2e-05 spatial h contrast 9.635
+loss_gain_preexisting_0 effective 2065 2155 max imbalance 2.6e-05 spatial h contrast 7.979
+loss_gain_other_batch_CG_1 effective 2020 2117 max imbalance 2.5e-05 spatial h contrast 7.527
+loss_gain_other_batch_CG_2 effective 2026 2124 max imbalance 2.4e-05 spatial h contrast 7.878
+loss_gain_also_match_ub_0 effective 1846 1890 max imbalance 2.3e-05 spatial h contrast 7.972
+loss_gain_also_match_ac_0 effective 517 616 max imbalance 8.4e-05 spatial h contrast 4.238
+loss_gain_also_match_response_0 effective 350 436 max imbalance 0.000148 spatial h contrast 3.676
+outcome                               core_h  core_m  core_sum  flank_h  flank_m  flank_sum  spatial_h  spatial_m  spatial_sum
+case model               train_batch                                                                                          
+gain also_match_ac       0            -0.692  -1.375    -2.066    0.796   -0.374      0.422     -1.488     -1.001       -2.488
+     also_match_response 0            -0.892  -1.286    -2.178    0.369   -0.445     -0.076     -1.261     -0.841       -2.102
+     also_match_ub       0            -1.417  -2.211    -3.628    0.968   -1.752     -0.784     -2.385     -0.459       -2.844
+     other_batch_CG      1            -1.278  -2.389    -3.667    1.137   -1.427     -0.289     -2.415     -0.962       -3.378
+                         2            -1.369  -2.418    -3.787    1.225   -1.599     -0.374     -2.594     -0.819       -3.413
+     preexisting         0            -1.259  -2.261    -3.520    1.202   -1.555     -0.353     -2.462     -0.705       -3.167
+     sequence_ATAC       0            -1.039  -2.171    -3.210    1.744   -2.410     -0.665     -2.783      0.239       -2.545
+loss also_match_ac       0             1.178   1.657     2.835   -0.734    0.472     -0.262      1.912      1.185        3.097
+     also_match_response 0             1.471   1.761     3.231   -0.463    0.561      0.097      1.934      1.200        3.134
+     also_match_ub       0             2.907   4.087     6.994   -1.560    3.134      1.574      4.468      0.952        5.420
+     other_batch_CG      1             2.672   3.944     6.616   -1.405    2.936      1.531      4.077      1.008        5.085
+                         2             2.660   4.016     6.676   -1.420    2.967      1.547      4.079      1.049        5.129
+     preexisting         0             2.879   4.097     6.976   -1.589    3.067      1.479      4.468      1.030        5.498
+     sequence_ATAC       0             3.943   5.521     9.464   -1.849    4.002      2.153      5.792      1.519        7.311
+exit 0 at 2026-12-18T15:08:44Z

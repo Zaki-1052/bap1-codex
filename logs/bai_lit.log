@@ -1,0 +1,12 @@
+2026-12-18T14:57:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/literature/get_papers.py bai 10.1186/s13059-026-04351-0 
+e57144bdf7408b2c17800e5587d431def570779133a08398d4c358a34d7bcaad  research/literature/get_papers.py
+unresolved 10.1186/s13059-026-04351-0 ('10.1186/s13059-026-04351-0', 0)
+Traceback (most recent call last):
+  File "/data2/codex/research/literature/get_papers.py", line 113, in <module>
+    main()
+  File "/data2/codex/research/literature/get_papers.py", line 110, in main
+    raise RuntimeError(f"{len(records)}/{len(args.ids)} papers retrieved")
+RuntimeError: 0/1 papers retrieved
+exit 1 at 2026-12-18T14:57:54Z
