@@ -1,0 +1,43 @@
+<!-- research/reviews/opus_audit/settle_ctrl3/README.md -->
+# Genotype check from the Bap1 floxed exons: Ctrl3 and the RING1B mutants
+
+Primary Opus, 16:13–16:18 UTC, December 19, 2026. A settle item from the [audit plan](../README.md). The question was asked because H2AK119ubLateCtrl3 carries Cre transgene reads at mutant levels ([spike/](../../../investigations/ub_composition/spike/README.md)). The RING1B result was not expected.
+
+## Method
+
+CUT&RUN fragments are genomic DNA. In cells where Math1-Cre has recombined the floxed Bap1 allele, the DNA between the loxP sites in introns 5 and 12 is gone. I counted MAPQ≥30 fragments (midpoints) in the certainly deleted core, exon 6 start to exon 12 end of ENSMUST00000022458 (chr14:31,254,033–31,256,791; 2,705 readable bp in the lab's hard-masked mm10). I compared them with 10 kb of Bap1 flank on each side (15,433 readable bp). Retention is a library's core/flank odds divided by the pooled odds of the other control libraries of the same mark.
+
+- [bap1_floxed_coverage.py](bap1_floxed_coverage.py) → [bap1_floxed_coverage.tsv](bap1_floxed_coverage.tsv) ([log](bap1_floxed_coverage.log)): every library with a fragment parquet (adult and P12 public libraries, P12 and RING1B from lab BAMs, adult H3K27me3).
+- [ring1b_bam_bap1_counts.tsv](ring1b_bam_bap1_counts.tsv): the same windows counted in the full lab RING1B BAMs (`samtools view -c -q 30 -F 3844`, both mates).
+- [retention.py](retention.py) → [retention.tsv](retention.tsv) ([log](retention.log)): per-library retention with exact 95% intervals.
+- [pair_odds.py](pair_odds.py) → [pair_odds.tsv](pair_odds.tsv) ([log](pair_odds.log)): within-pair odds ratios with conditional-MLE intervals.
+- [cre_marker.py](cre_marker.py) → [cre_marker.tsv](cre_marker.tsv) ([log](cre_marker.log)): fragment density at the lab's Cre-artifact windows (Atoh1 locus; chr8 insertion site) against 1–2 Mb of surrounding DNA. These marks also bind the Atoh1 locus, so the marker is only comparable within one mark.
+
+## Results
+
+**The method works.** Pooled retention in labelled mutants is 0.18 for adult H2AK119ub (17 core / 857 flank fragments), 0.23 for H3K27me1, 0.37 for adult H3K27ac, 0.24 for P12 H2AK119ub and 0.19 for P12 H3K27ac. About 65–80% of Bap1 alleles in these preparations are recombined, as expected when most nuclei are granule neurons. Every one of the 10 H2AK119ub, 4 H3K27me1 and 8 P12 H2AK119ub/H3K27ac mutant libraries has a retention point estimate below 0.45. The adult H3K27me3 and H3K4me3 libraries have too few core fragments to classify, and H3K27acLateMut5 (0.71, interval 0.28–1.49) is ambiguous.
+
+**H2AK119ubLateCtrl3 is probably heterozygous for the recombined allele.** Its retention is 0.51 (exact interval 0.28–0.85; odds ratio against the other five controls 0.51, interval 0.27–0.90). That excludes an intact Bap1 (1.0) and lies above the pooled mutants (0.18). It fits one recombined allele, expected about 1 − r/2 ≈ 0.6. Its Atoh1-locus marker is 38.6, against 14–20 in the other controls and 24–41 in mutants. The most likely genotype is Bap1 fl/+ (or fl/−) with Math1-Cre, used as a control. Its chromatin class shares look like a control's ([spike/](../../../investigations/ub_composition/spike/README.md)). The same-date H3K27me3LateCtrl2 (2024-07-25, male) also has a mutant-level Cre marker (222.7 vs 64–68 in other controls) and may come from the same animal. Genotype records are needed to confirm.
+
+**Two of the four RING1B "mutant" libraries show no Bap1 deletion.**
+
+| Pair (as in [library_enrichment.tsv](../../../investigations/ub_composition/other_assays/results/library_enrichment.tsv)) | Mutant BAM | Odds ratio mut/ctrl, core vs flank (95% CI) |
+|---|---|---:|
+| p1: 260810 idx1 vs idx2 (Ring1Bmut1) | `sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10` | 1.31 (0.67–2.56) |
+| p2: idx3 vs idx4 (Ring1Bmut2) | `sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12` | 0.85 (0.39–1.75) |
+| p3: idx5 vs idx6 (Ring1Bmut3) | `sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14` | 0.23 (0.08–0.56) |
+| p4: 260430 idx9 vs idx10 (Ring1Bmut4) | `sorted_260430_index_10_Bap1Math1_adult_mut_RING1B_S40_L002` | 0.29 (0.09–0.79) |
+
+For comparison, the same-date H2AK119ub mutants Mut3+Mut4 against Ctrl4 give 0.23 (0.09–0.55). Within pairs the control and mutant libraries have nearly the same enrichment, so differences in IP strength do not explain the contrast. Pairs 1 and 2 exclude the 0.2–0.35 range of a recombined fl/fl sample.
+
+This explains an observation already in the record. The [other_assays report](../../../investigations/ub_composition/other_assays/README.md) found the RING1B genotype difference "carried by two of four mutant libraries (mut3 and the single 260430 mutant); mut1 and mut2 sit inside the control range". Those two are the libraries without a detectable deletion. Ring1Bmut1 and Ring1Bmut2 have higher chr8 insertion-site signal than their controls (1.74 and 1.59 against 0.76 and 0.78), so they may carry Cre. Possible explanations are a genotyping or labelling error, a heterozygous or wild-type Bap1 animal with Cre, or tissue in which Math1-Cre had not recombined. The data cannot choose among them; the lab's records can.
+
+## Consequences
+
+- **Opus RING1B numbers** (domains −0.42 compartment-matched; Hox −0.66 raw and −0.34 scaled; ub-up +0.40; ub-down −0.20) average two deleted and two undeleted mutants. They should be restated from pairs 3 and 4, with pairs 1 and 2 shown separately.
+- **Lab and Astra RING1B results** need the same check, wherever these libraries enter: Figure S2 (Ring1B depletion at heterochromatic loci), the RING1B DiffBind calls, and Astra's RING1B-gain analyses ([ring_dna](../../../investigations/ring_dna/README.md), [valleys](../../../investigations/valleys/README.md), [acquisition](../../../investigations/acquisition/README.md)). Propagation is assigned to audit wave 2.
+- **H2AK119ub Ctrl3.** A heterozygous Cre-positive control is a standard design choice, but the other controls appear to be Cre-negative. Any analysis that treats Ctrl3 as a fully intact control is unaffected in direction and slightly diluted in size. The [spike](../../../investigations/ub_composition/spike/README.md) estimate without that pair was +0.217 against +0.225.
+
+## Question for the lab
+
+What are the recorded Bap1 and Cre genotypes of the animals behind `260810_index_2` and `260810_index_4` (RING1B "mut") and behind H2AK119ubLateCtrl3 / H3K27me3LateCtrl2 (2024-07-25)?

@@ -17,7 +17,7 @@ All checks here come after the outcomes they check were seen. They look for defe
 
 | Item | Method | Status |
 |---|---|---|
-| H2AK119ubLateCtrl3 genotype | Genomic coverage over the floxed Bap1 exons 6–12 relative to flanking exons, in every CUT&RUN library; recombination-junction reads | planned |
+| H2AK119ubLateCtrl3 genotype | Genomic coverage over the floxed Bap1 exons 6–12 relative to flanking exons, in every CUT&RUN library | **done 16:18** ([settle_ctrl3](settle_ctrl3/README.md)): Ctrl3 retention 0.51 (0.28–0.85), probably heterozygous with Cre. **Unexpected:** RING1B "mutants" 260810_index_2 and _index_4 show no deletion (within-pair odds ratios 1.31 and 0.85; deleted pairs 0.23 and 0.29). Propagation in wave 2 |
 | Segregating non-B6 blocks (red team) | Allele counts at known strain SNPs on full-depth BAMs | planned |
 | Provenance of the 2023 IgG tracks; track version behind the 6 v 6 volcanoes | Disk search of logs, sample sheets and notebooks | planned |
 | Per-nucleus totals; RING1B limiting pool vs weaker mutant IP | Not settleable from these data | closed: needs lab measurement |
@@ -31,6 +31,17 @@ All checks here come after the outcomes they check were seen. They look for defe
 5. **Line-by-line review of Opus code**, including delegated folders, and of the upstream inputs it reuses (fragment parquets, dedup and MAPQ rules, control peak sets, PC1 table, readable mask).
 6. **Lab and Astra code not covered by Astra's closing audit** that feeds a current claim: build a coverage matrix from [reviews/final/README.md](../final/README.md), [memory/delegates.md](../../memory/delegates.md) and the CONTEXT.md script lists, then audit only the uncovered units.
 
+## Execution
+
+- **Wave 1** (workflow `wf_1114ba55-18d`, launched 16:11 UTC): 14 auditor units, each followed by an adversarial verifier. Output folders: `offset_marks/`, `offset_consumers/`, `gst_scale/`, `rederive_offsets_background/`, `rederive_me3_compartment/`, `me3_matching/`, `factcheck/`, `code_main/`, `code_delegates_1/`, `code_delegates_2/`, `upstream/`, `coverage_matrix/`, `provenance/`, `snp_blocks/`. A first launch as separate background agents (16:07) was stopped within two minutes when the Workflow tool became available; its partial files are in `work/scratch/opus_audit_aborted_first_launch/`.
+- **Wave 2** (workflow `wf_c13ee81b-e2b`, launched 16:20 UTC): `ring1b_propagation/`, `genotype_sweep_chromatin/`, `genotype_sweep_dna_hic_rna/`, each with a verifier. Prompted by the RING1B result in [settle_ctrl3](settle_ctrl3/README.md).
+- **Wave 3** (planned): audits of the uncovered lab and Astra units listed by `coverage_matrix/`.
+
 ## Register of findings
+
+| # | Unit | Finding | Effect | Verification | Action |
+|---|---|---|---|---|---|
+| S1 | settle_ctrl3 | H2AK119ubLateCtrl3 has one recombined Bap1 allele (retention 0.51, 0.28–0.85) and a mutant-level Cre marker | Control group mixes Cre− and Cre+ heterozygous animals; small dilution of genotype effects | Primary Opus; exact intervals | Ask lab for genotype; note in report |
+| S2 | settle_ctrl3 | RING1B Ring1Bmut1 (260810_index_2) and Ring1Bmut2 (260810_index_4) show no Bap1 deletion; Ring1Bmut3 and the 260430 mutant do | Every RING1B genotype contrast averages two non-deleted "mutants"; explains why two libraries carried the difference | Primary Opus; within-pair odds ratios; wave 2 verifier pending | Restate RING1B results by pair; trace lab and Astra uses (wave 2) |
 
 Filled in as units return. Each entry: unit, defect, evidence, effect on a reported number, verification, action.
