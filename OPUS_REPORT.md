@@ -21,8 +21,14 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
    - The gain rises with the element's control H3K27ac level, from +0.08 to +0.46 across deciles (level and H3K27ac change from different collection dates). The H3K27ac loss deepens in parallel, from −0.12 to −0.42.
    - The gain is nucleosomal, holds in every fragment-length class and extends 1–2 kb beyond accessible summits.
    - About half of it is present at P12. At the two measured ages there is no evidence that it precedes the H3K27ac loss: at the same elements P12 already shows 46% of the adult H2AK119ub gain and 33% of the H3K27ac loss. Two ages from different animals cannot order events within cells.
-3. **H3K27me3, not H2AK119ub, shows the clearest relocation away from Polycomb domains.**
-   - **H3K27me3.** In adult mutants it leaves its own domains in all four pairs, −0.24 log2 (5 points of library share). The loss holds under both null models: −0.29 against quiet chromatin and −0.21 after signal-fraction scaling. It moves to sites gaining H2AK119ub (+0.56) and to active sites (+0.64), not into quiet chromatin (+0.06). H2AK119ub-dependent PRC2 recruitment would predict this pattern; it is not the diffuse spread reported in ESCs. On the lab's percentile scale the domain loss nearly disappears (−0.04).
+3. **H3K27me3, not H2AK119ub, shows the clearest loss from Polycomb domains.**
+   - **H3K27me3.** In adult mutants it leaves its own domains in all four pairs, −0.24 log2 (5 points of library share). There are three collection dates, and one pair is −0.01.
+     - The loss holds under both null models: −0.29 against quiet chromatin and −0.21 after signal-fraction scaling.
+     - It holds with region sets not called from the compared libraries: −0.32 with the lab's 2022 peak regions and −0.34 with P12 control peaks. Even mutant-defined peaks, which would bias toward mutants, give −0.17.
+     - The gains are at sites gaining H2AK119ub (+0.56) and at active sites (+0.64), as H2AK119ub-dependent PRC2 recruitment would predict.
+     - The domain-minus-quiet contrast resembles the ESC Bap1-KO value (−0.52, −0.25). A flat quiet share cannot exclude a per-nucleus rise in quiet chromatin.
+     - On the lab's percentile scale the domain loss nearly disappears (−0.04).
+     - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view on the depth scale, the robustness checks, and the finding that the lab's scale hides the domain loss.
    - **H2AK119ub.** Whether H3K27me3 domains lose H2AK119ub specifically is unresolved. The answer depends on whether quiet-chromatin reads count as H2AK119ub signal or as background:
      - −0.001 under the dilution null;
      - −0.33 to −0.38 against quiet chromatin of equal density;
@@ -71,7 +77,7 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 | Quiet chromatin with distance from activity | +0.36 (5–10 kb) → −0.29 (>500 kb) | Strongly supported, relative |
 | 1 Mb quiet map | Between dates r 0.91–0.96; intergenic-only 0.92–0.96; residual after density 0.89–0.97 | Strongly supported; loss tail mappability-sensitive |
 | Intergenic map vs RNA, genes without own gained peak | −0.05 (SE 0.05) | No independent regional association |
-| Adult H3K27me3: domains / ub-up sites / active / quiet | −0.24 / +0.56 / +0.64 / +0.06 (domain loss −0.29 vs quiet, −0.21 scaled; 4/4) | Supported under both nulls; domains from control peaks |
+| Adult H3K27me3: domains / ub-up sites / active / quiet | −0.24 / +0.56 / +0.64 / +0.06 (domain loss −0.29 vs quiet, −0.21 scaled; 4 pairs, 3 dates) | Supported under both nulls and with independent region sets (−0.32, −0.34; mutant-defined −0.17) |
 | H2AK119ub domains minus comparator | −0.57 to +0.21 by comparator and null | Unresolved |
 | Hox, H2AK119ub / RING1B / H3K27me3 (adult shares) | −0.63 / −0.66 / −0.07 | Supported as shares |
 | RING1B after signal-fraction scaling: domains / Hox / ub-down / ub-up | −0.05 / −0.34 / −0.20 / +0.40 | Hox, down and up 4/4 pairs; two of four mutant libraries carry most of the raw difference |
@@ -80,7 +86,7 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 
 ## What this changes in the lab's interpretation
 
-* **Figure 1 (H2AK119ub), if its panels used these tracks.** The 6 v 6 notebooks were not on EC2, so this is inferred from the tracks and the script.
+* **Figure 1 (H2AK119ub).** The lab's deepTools matrices for the ChromHMM-state and DiffBind up/down aggregate heatmaps, the Figure 1I/1L panel types, were computed from these percentile-normalized tracks. Their sample labels are `H2AK119ub{Ctrl,Mut}1–6`. The inputs to the limma volcanoes (1G/1J/1M) are unknown; the 6 v 6 notebooks were not on EC2.
   - *Heterochromatin (1J/1K).* On H3K27me3 regions the lab scale gives −0.45 by ratio of sums and the depth scale −0.15. Quiet windows behave alike (−0.46 and −0.15).
   - *Gene bodies (1M/1N).* The per-gene median is −0.48 on the lab scale (87% of genes negative) and −0.20 on the depth scale (68% negative). The aggregate over all gene territory is −0.31 versus −0.01. The percentile scale roughly doubles the typical decrease and makes it near-universal; it does not create it.
   - *Active sites (1G/1H).* The gain is real on the depth scale. On the lab scale it nearly vanishes at class level (+0.06) but survives at the strongest sites.
@@ -95,10 +101,10 @@ Methods, tables, every check and the agents' reports are in [the investigation R
   | H3K27ac at active sites | −0.04 | −0.23 |
 
   Directions mostly survive. The H3K27me3 domain loss is largely hidden on the lab scale.
-* **PRC1 and PRC2.** RING1B is consistent with a limiting PRC1 pool but cannot distinguish it from a weaker mutant immunoprecipitation. The clearest relocation is H3K27me3, from Polycomb domains to sites gaining H2AK119ub. At Hox, H3K27me3 is retained while RING1B and H2AK119ub fall.
+* **PRC1 and PRC2.** RING1B is consistent with a limiting PRC1 pool but cannot distinguish it from a weaker mutant immunoprecipitation. The clearest class-level change is H3K27me3 leaving Polycomb domains, with gains at sites gaining H2AK119ub. At Hox, H3K27me3 is retained while RING1B and H2AK119ub fall.
 * **What survives.**
   - H2AK119ub moves toward active elements in proportion to their activity, and H3K27ac falls at the same elements; both changes are present by P12.
-  - H3K27me3 relocates from Polycomb domains to sites gaining H2AK119ub.
+  - H3K27me3 leaves Polycomb domains and rises at sites gaining H2AK119ub.
   - The Hox clusters lose H2AK119ub and RING1B but keep H3K27me3.
 
 ## Assessment of Astra's main claims (my judgment; not tested by new analysis)
@@ -133,4 +139,4 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 - **Fable 5.2** was consulted at takeover, after the first numbers, after the O3 results, after the red team, and before finalizing. Each consultation and my response are summarized in [reviews/opus_fable/README.md](reviews/opus_fable/README.md); the advisor tool keeps no transcript on disk. Its corrections withdrew three of my statements: "ESC prediction failed", "the non-gaining genome moves as a block" and "the percentile scale is least compatible with the E. coli estimate". It also reframed domain specificity as unresolved and asked for the intergenic-only map.
 - **The red-team agent** withdrew two supporting arguments: "matched in quiet chromatin" and the immunoblot clause.
 - **The fact-check agent** found mislabelled ranges and a misdescribed covariate set. My refit downgraded the map–RNA association.
-- **Delegated folders.** Eight agents' folders are under [investigations/ub_composition/](investigations/ub_composition/) and [reviews/](reviews/). The ESC-control agent reported that its own advisor call was rate-limited.
+- **Delegated folders.** Nine agents' folders are under [investigations/ub_composition/](investigations/ub_composition/) and [reviews/](reviews/). The ESC-control agent reported that its own advisor call was rate-limited.

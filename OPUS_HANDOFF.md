@@ -1,43 +1,42 @@
 # Opus 5.5 overnight handoff
 
-**Status: IN PROGRESS (consolidating).** Last update 2026-12-19 12:26 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. Target handoff to Zara about 20:00 UTC (noon Pacific) Dec 19.
+**Status: IN PROGRESS (consolidated; holding for replies until final handoff ~19:00–20:00 UTC).** Last update 2026-12-19 12:56 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
 
 ## Takeover reconciliation (09:54 UTC)
 
 - Astra's last commit `d125803` at 08:45:26 UTC; investigation and audit marked complete; no Astra computation running.
-- Astra's STATUS.md, CONTINUATION.md and memory/MEMORY.md untouched. One pointer line added at the top of research/README.md (12:24). Opus tests: `memory/hypotheses.md`, section "Opus 5.5 overnight continuation" (O1–O3).
+- Astra's STATUS.md, CONTINUATION.md and memory/MEMORY.md untouched. One pointer line added at the top of research/README.md. Opus tests: `memory/hypotheses.md`, section "Opus 5.5 overnight continuation" (O1–O3).
 
 ## Current question and state
 
-**O1. Where does the H2AK119ub go after Bap1 loss?** with O2 (temporal order) and O3 (compartment axis). Fable (12:10): after the four blocking fixes, run no further analyses. All four are done (12:23). Now consolidating.
+**O1. Where does the H2AK119ub go after Bap1 loss?** with O2 (temporal order) and O3 (compartment axis). Fable (12:50): no new questions; hold final handoff until ~19:00; answer Slack replies if they arrive.
 
-Entry points: `OPUS_REPORT.md` (main report), `investigations/ub_composition/README.md`, `.../REPRODUCE.md`, main figure `.../figures/ub_composition_main.pdf`.
+Entry points: `OPUS_REPORT.md`, `investigations/ub_composition/README.md`, `.../REPRODUCE.md`, figure `.../figures/ub_composition_main.pdf`, advice log `reviews/opus_fable/README.md`.
 
 ## What changed since Astra's audit (details in OPUS_REPORT.md)
 
-1. The lab's percentile rule (identical p99 within each mark's plotted tracks) offsets mutant libraries: ub −0.276, H3K27ac +0.155, H3K27me3 +0.236 (date-paired); ATAC not percentile-normalized. Verified three times for ub.
-2. Depth scale: ub share rises at active elements (+0.33) scaling with control H3K27ac (held-out); nucleosomal; half present at P12; no precedence over ac loss (O2).
-3. Reproducible ub-specific megabase pattern in quiet chromatin (r 0.91–0.96; intergenic-only 0.92–0.96); exploratory map–RNA slope −0.15 (intergenic map).
-4. Domain-specific ub loss unresolved: −0.001 (dilution null) to −0.57 (signal-fraction null); Hox lose (no Hox RNA). RING1B enrichment-ordered; Hox/down lose, ub-up gain +0.40.
-5. Absolute scale unknown; E. coli carry-over fails as calibration (ub +0.23, H3K27me1 −0.29/−0.30).
+1. Lab percentile rule (identical p99 within each mark's plotted tracks) offsets mutants: ub −0.276, H3K27ac +0.155, H3K27me3 +0.236 (date-paired). The lab's ChromHMM-state and DiffBind heatmap matrices (Fig 1I/1L type) were computed from these tracks; volcano inputs unknown.
+2. Depth scale: ub share rises at active elements (+0.33), scaling with control H3K27ac (+0.08→+0.46, held-out); nucleosomal; half present at P12; no evidence of precedence over ac loss.
+3. Adult H3K27me3 lost from Polycomb domains under both nulls and independent region sets (−0.32/−0.34; mutant-defined −0.17); gains at ub-up and active sites; lab scale hides it (−0.04). ub domain specificity unresolved (−0.001 to −0.57 by null). Hox: ub and RING1B down, H3K27me3 kept, no Hox RNA change.
+4. Reproducible ub-specific megabase pattern in quiet chromatin; no independent regional link to RNA (−0.05, SE 0.05, genes without own peak).
+5. Absolute scale unknown; E. coli carry-over fails (ub +0.23, me1 −0.29/−0.30).
 
 ## Unresolved objections
 
-- Signal vs background in quiet-chromatin reads decides domain specificity; needs IgG/spike-in.
-- RING1B and P12 H3K27me3 target loss vs weaker mutant IP.
-- Megabase loss tail sits in poorly mappable megabases; one same-date H3K27ac pair shares it.
-- Fig 1J/1M/1N 6v6 notebooks not on EC2; lab-scale numbers are reimplementations.
-- Red team's unconfirmed segregating non-B6 blocks (chr8 30–43 Mb in most controls); Ctrl3 carries Cre reads.
+- Signal vs background in quiet-chromatin reads (decides ub domain specificity); needs IgG/spike-in.
+- RING1B: limiting pool vs weaker mutant IP.
+- Megabase loss tail in poorly mappable megabases.
+- Fig 1G/1J/1M volcano inputs unknown (asked Zara 12:51).
+- Red team's unconfirmed segregating non-B6 blocks; Ctrl3 carries Cre reads (asked Zara 12:51).
 
 ## Running jobs
 
-- `investigations/ub_composition/other_assays/` agent still finishing adult H3K27me3 (realigned from public FASTQs). Cutoff 13:30 UTC: if README still has ADULT_ME3 placeholders, record "not completed". Check all 8 H3K27me3 inputs complete.
-- All other agents done: esc_control, verify, sensitivity, lab_trace, specific, spike (expansion), reviews/opus_redteam.
+None. All nine delegated agents finished (verify, sensitivity, esc_control, lab_trace, specific, other_assays, spike, reviews/opus_redteam, reviews/opus_factcheck).
 
 ## Slack
 
-Destination verified 10:00 UTC (threads `1797595986.735489`, `1797673741.719239`). Sent 10:53 UTC question `1797677606.794169` (E. coli spike-in, nuclei counts, IgG, blot). No reply at 12:23. Final handoff message must: correct the 10:53 statement (domains vs quiet is comparator/null dependent), ask for Ctrl3 genotype and the 6v6 Figure 1 notebook.
+Destination verified 10:00 UTC (threads `1797595986.735489`, `1797673741.719239`). Sent 10:53 question `1797677606.794169`. Sent 12:51 correction in that thread `1797684676.293359` (domain specificity unresolved; normalization offsets; asked for Fig 1 tracks/notebook and Ctrl3 genotype). No replies at 12:56. Final handoff as a new DM message ~19:00–20:00 UTC.
 
 ## Last completed step / next action
 
-Completed: revised OPUS_REPORT.md, README pointer, REPRODUCE.md, table-driven figure (12:25). Next: integrate other_assays adult H3K27me3 (or mark not completed at 13:30); final Fable review; mark handoff complete; send Slack handoff in the 10:53 thread or as a new DM message.
+Completed: Fable final-review fixes (H3K27me3 wording, selection check, heatmap provenance), report/README/register updated (12:56). Next: commit; check Slack at intervals; fill Fable log row 5; at ~19:00 final Fable check, mark this file COMPLETE, send handoff DM.

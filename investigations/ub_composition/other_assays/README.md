@@ -4,31 +4,36 @@ Delegated analysis for primary Opus (O1 follow-up). It applies the class-share m
 [../code/composition.py](../code/composition.py) and [../code/summarize.py](../code/summarize.py)
 to three more assays. The adult control-defined 50 bp label array and the counting rule are unchanged.
 
-**Status: complete (December 19, 2026, 12:45 UTC).** All 32 libraries counted; adult H3K27me3 realigned from public FASTQs.
+**Status: complete (December 19, 2026, 13:05 UTC).** 32 libraries counted. Adult H3K27me3 was realigned
+from the public FASTQs because the lab BAMs are no longer on the instance.
 
 ## Bottom line
 
-1. **RING1B does not leave H3K27me3 domains more than it leaves other bound sites.** In mutant
-   libraries quiet chromatin gains share (+0.19) and the active, bivalent, H3K27me3-only, ub-down and
-   Hox classes lose share; other-ub peaks and the ub-up overlay change little (+0.11, +0.06). The changes
-   are ordered by how enriched each class is in controls, which is what a lower signal fraction produces. Relative to a
-   uniform signal-to-noise scaling, the H3K27me3-only class is unchanged (log2 −0.05, signs 2 up, 2 down).
-   The ub-down overlay and the Hox clusters fall beyond that scaling in all four pairs (−0.20 and −0.34).
-   The ub-up overlay rises (+0.40, 4/4). The mean genotype difference is carried by two of four mutant
-   libraries (mut3 and the single 260430 mutant); mut1 and mut2 sit inside the control range. Shares cannot tell lower global RING1B engagement from lower library quality.
-2. **The adult H2AK119ub pattern is already present at P12 at smaller size.** At P12 the ub-up overlay
-   gains +0.34 (adult +0.70), the ub-down overlay loses −0.14 (adult −0.51) and the Hox clusters lose
-   −0.45 (adult −0.63). The H3K27me3-only class falls with quiet chromatin, as in adults
-   (H3K27me3-only minus quiet −0.02; adult 0.00). The quiet loss at P12 is confined to genic quiet
-   chromatin (−0.11, 4/4 negative); intergenic quiet is −0.02 with mixed signs.
-3. **Adult H3K27me3 leaves its own domains and moves to sites that gain H2AK119ub, not into quiet
-   chromatin.** The H3K27me3-only share falls in all four pairs (log2 −0.24; −5.1 percentage points of
-   library share). Quiet chromatin rises little (+0.06, 3/4 pairs), while other-ub peaks (+0.37), the
-   ub-up overlay (+0.56) and active sites (+0.64, a class depleted in H3K27me3 libraries) rise in all
-   four pairs. Both nulls agree here: `me3_only − quiet` is −0.29 (4/4 negative, one pair at −0.01) and the signal-to-noise
-   diagnostic is −0.21 (4/4). The diffuse spread into quiet chromatin that a pervasive, ESC-like
-   redistribution would predict is not seen. At the Hox clusters adult H3K27me3 is unchanged on average
-   (−0.07, mixed signs), although H2AK119ub (−0.63) and RING1B (−0.66) fall there.
+1. **RING1B: no loss from H3K27me3 domains as a whole beyond a uniform signal-to-noise change, but a
+   loss at the domain loci that lose H2AK119ub and at Hox.** In mutant libraries quiet chromatin gains
+   share (+0.19) and the strongly enriched classes lose it, in the order of their control enrichment,
+   as a lower signal fraction would produce. Relative to that uniform scaling the H3K27me3-only class is
+   unchanged (log2 −0.05; 2 pairs up, 2 down). The ub-down overlay (−0.20), bivalent ∩ ub-down (−0.57)
+   and the Hox clusters (−0.34) fall beyond it in 4/4 pairs, and ub-up cells rise (ub-up overlay +0.40;
+   H3K27me3-only ∩ ub-up +0.81; 4/4). Within domains, RING1B follows the direction of the H2AK119ub
+   change. The mean genotype difference is carried by two of four mutant libraries (mut3 and the single
+   260430 mutant); mut1 and mut2 sit inside the control range. Shares cannot tell lower global RING1B
+   engagement from lower library quality.
+2. **P12 H2AK119ub already shows the adult gains and losses at smaller size.** In 4/4 pairs: ub-up
+   overlay +0.34 (adult +0.70), active +0.19, other-ub +0.15, flank +0.06, ub-down −0.14 (adult −0.51),
+   Hox −0.45 (adult −0.63) and genic quiet −0.11. Intergenic quiet (−0.02) and bivalent (+0.11) are mixed.
+   The H3K27me3-only share falls in one date (−0.16 in 2023-08-15) and not the other (0.00 in 2024-12-06);
+   relative to quiet chromatin it is −0.02 on average (adult 0.00).
+3. **Adult H3K27me3 share falls in its own domains and rises at chromatin that gains H2AK119ub, not in
+   quiet chromatin.** The H3K27me3-only share falls in 4/4 pairs (log2 −0.24; −5.1 percentage points of
+   library share). Quiet chromatin rises +0.06, which is less than the +0.11 that the domain loss alone
+   forces on every other class by closure (quiet minus closure −0.05, 4/4). Within the active and
+   other-ub classes the rise is largest where H2AK119ub rises: active ∩ ub-up +1.14 vs active ∩ no call
+   +0.48 (4/4 larger), other-ub ∩ ub-up +0.91 vs other-ub ∩ invariant +0.20. Both nulls agree on the
+   domain loss (`me3_only − quiet` −0.29, 4/4 negative, one pair at −0.01; signal-to-noise diagnostic
+   −0.21, 4/4). The loss is not concentrated in ub-down domains (adj −0.14 there, −0.29 in domains without
+   a ub call). At Hox, adult H3K27me3 is unchanged on average (−0.07, mixed), although H2AK119ub (−0.63)
+   and RING1B (−0.66) fall there.
 
 ## Read this before using the numbers: two null models disagree for H2AK119ub
 
@@ -42,21 +47,22 @@ A share is a fraction of one library. Two simple nulls predict different share c
   `adj_c = log2(R_c / R_quiet)` with `R_c = (s_mut − t_c)/(s_ctrl − t_c)` ([code](code/snr_diagnostic.py)).
 
 For the primary's adult H2AK119ub run the two nulls give opposite readings of the same data:
-`me3_only − quiet` is **0.000** (6 pairs; the dilution null fits exactly), while `adj_me3_only` is
-**−0.57** (all 6 pairs negative). The second treats H2AK119ub in quiet chromatin as background, which
-is the open question. Under pure dilution by the observed mean factor (2^−0.164), the expected `R_c`
-values reproduce the observed ones (me3_only 0.835 expected vs 0.844 observed; quiet 1.254 vs 1.253).
-Only an absolute scale (spike-in or per-nucleus quantification) can separate the two. For RING1B the
-dilution null is excluded by the data (quiet share rises while bound classes fall), so the
-signal-to-noise diagnostic is the relevant one there.
+`me3_only − quiet` is **0.000** (6 pairs; the dilution null fits), while `adj_me3_only` is **−0.57**
+(all 6 pairs negative). The second treats H2AK119ub in quiet chromatin as background, which is the open
+question. Scaling every control share by λ = 0.894 (geometric mean of the quiet ratios) reproduces the
+observed excess ratios: quiet 1.246 expected vs 1.253 observed, H3K27me3-only 0.840 vs 0.844, bivalent
+0.872 vs 0.883 ([dilution_check.tsv](results/dilution_check.tsv)). Only an absolute scale (spike-in or
+per-nucleus quantification) can separate the two. For RING1B the dilution null is excluded (quiet share
+rises while bound classes fall), so the signal-to-noise diagnostic is the relevant one there. For adult
+H3K27me3 the two nulls agree.
 
 ## Data and identities
 
 | Assay | Libraries | Units | Source | Identity check |
 |---|---|---|---|---|
-| Adult RING1B, crosslinked CUT&RUN | 4 ctrl, 4 mut | pairs = lab index 1/2, 3/4, 5/6 (prep 260810) and 9/10 (prep 260430); 2 prep dates | lab BAMs in `/data2/rs_256/workdir/aligned.aug10/sorted/`; fragment parquets from the polycomb delegate (`work/retained/polycomb/bam_fragments/Ring1B*.parquet`) | Ring1Bctrl4 parquet is row-for-row identical to an independent collate+pairs conversion of its BAM ([record](results/bam_pairs_records/Ring1Bctrl4_recheck.json)). No public metadata; sex and exact age unknown. |
+| Adult RING1B, crosslinked CUT&RUN | 4 ctrl, 4 mut | pairs = lab index 1/2, 3/4, 5/6 (prep 260810) and 9/10 (prep 260430); 2 prep dates | lab BAMs in `/data2/rs_256/workdir/aligned.aug10/sorted/`; fragment parquets from the polycomb delegate (`work/retained/polycomb/bam_fragments/Ring1B*.parquet`) | Ring1Bctrl4 parquet is row-for-row identical to an independent collate + pairs conversion of its BAM ([record](results/bam_pairs_records/Ring1Bctrl4_recheck.json)). No public metadata; sex and exact age unknown. |
 | P12 H2AK119ub | 4 ctrl, 4 mut | numbered pairs; dates 2023-08-15 (pairs 1, 2, both female) and 2024-12-06 (pair 3 male, pair 4 female) | lab BAMs `sorted/P12/index_{7,8,9,10,25,26,27,28}_early_*_H2AK119ub_*.bam` converted with collate + `pairs` ([code](code/bam_pairs.py)) | Every read-1 MAPQ≥30 record in each BAM carries one SRR accession, matching the public name (index_7 ctrl_1 = SRR37101525 = H2AK119ubEarlyCtrl1, …, index_28 mut_4 = SRR37101518 = Mut4). Proper pairs per BAM (6.9–23.1 M) are below public spots (15.6–45.6 M). The BAM headers show FASTQ index numbers 27–34 renamed to BAM index numbers 7–10 and 25–28. [counts](results/counts_H2AK119ub_P12_samtools.tsv) (column `qname_prefixes`) · [conversion records](results/bam_pairs_records/) |
-| Adult H3K27me3 | 4 ctrl, 4 mut, all male | numbered pairs; dates 2024-01-03 (P68), 2024-07-25 (P50), 2025-04-01 (P61, 2 pairs) | lab BAMs absent from the instance (only macOS `._` stubs and Bowtie 2 logs remain). Realigned from the public FASTQs with Astra's `align.py` recipe ([code](code/align_me3.py)) | Each realigned run matches one lab Bowtie 2 log: lab input pairs are 98.0–99.3% of public spots and the concordant-unique rate agrees within 0.8 points; every library's best match is the expected lab library ([table](results/me3_identity.tsv)). The 3% window was chosen after seeing the counts; treat this as supporting, not proof. |
+| Adult H3K27me3 | 4 ctrl, 4 mut, all male | numbered pairs; dates 2024-01-03 (P68), 2024-07-25 (P50), 2025-04-01 (P61, 2 pairs) | lab BAMs absent from the instance (only macOS `._` stubs and Bowtie 2 logs remain). Realigned from the public FASTQs with Astra's `align.py` recipe ([code](code/align_me3.py)). Mut4 (SRR37101543) ran in a separate 2-thread process ([log](logs/align_me3_mut4.log)); the main run verified and skipped it. | Each realigned run matches one lab Bowtie 2 log: lab input pairs are 98.0–99.4% of public spots, the concordant-unique rate agrees within 0.8 points, and every library's best match is the expected lab library ([table](results/me3_identity.tsv)). The 3% window was chosen after seeing the counts; treat this as supporting, not proof. |
 | P12 H3K27me3 (extra, not requested) | 4 ctrl, 4 mut | numbered pairs, same dates and sexes as P12 H2AK119ub | polycomb delegate's parquets of the lab's SRR-named BAMs | file names carry the SRR accessions |
 
 The class labels and the ub-up/ub-down/invariant overlay are defined from **adult** control peaks and
@@ -81,14 +87,20 @@ Astra-style realignment, Bowtie 2.5.4). They are not a genotype-by-age interacti
   log2(mutant share / control share) within a unit: the **date** unit uses geometric means over same-date
   libraries, as in the reference summary; the **pair** unit uses numbered (or index-adjacent) pairs.
   Pairing within a date is a labelling choice; date units are the safer experimental unit.
+* **Closure.** If only the H3K27me3-only share changed, every other class would change by
+  `log2((1 − s_me3,mut)/(1 − s_me3,ctrl))`. This matters when one class holds a large share
+  (a third of H3K27me3 libraries). Reported as `closure_me3_only` ([code](code/class_overlay.py)).
+* **Class × overlay cells.** Joint tallies of the seven classes by DiffBind overlay (none, ub-up,
+  ub-down, invariant) ([code](code/class_overlay.py), [cell territory](results/class_overlay_territory.tsv)).
 * **Hox clusters.** GENCODE vM25 Hox gene spans ±10 kb (4 clusters, 502,800 readable bp; territory share
   0.000373), same readable denominator ([code](code/hox.py), [regions](results/hox_regions.tsv)).
 * **Signal-to-noise diagnostic.** See above. Uniform territory background is an approximation: real
-  CUT&RUN background favors accessible, GC-rich, mappable DNA. The diagnostic is read only for classes with
-  control enrichment ≥ 1.5 over territory in every pair. Near 1 the excess is small relative to errors in the
-  background assumption, and for depleted classes (e < 1) the sign of `adj` is inverted. Flagged here:
-  RING1B other-ub peaks and flank; H3K27me3 active, flank and (in some pairs) ub-up; H2AK119ub flank and
-  P12 active in one pair. Read raw ratios for those.
+  CUT&RUN background favors accessible, GC-rich, mappable DNA. The diagnostic is read only where the
+  class (or cell) has control enrichment ≥ 1.5 over territory in that pair; other values are blanked in
+  [pair_table.tsv](results/pair_table.tsv), [key_numbers.tsv](results/key_numbers.tsv) and
+  [class_overlay_snr.tsv](results/class_overlay_snr.tsv). Near 1 the excess is small relative to errors
+  in the background assumption, and for depleted classes (e < 1) the sign of `adj` is inverted. Read raw
+  ratios there.
 
 ## Results
 
@@ -111,9 +123,11 @@ Per-library enrichment over territory (share / territory share), unique fragment
 Two of three 260810 mutants lie inside the 260810 control range for H3K27me3-only enrichment
 (7.9 and 8.0 against 7.2–9.4). The mean genotype difference comes from mut3 and the single 260430 pair.
 Duplication differs about twofold within pairs (unique/MAPQ≥30: ctrl1 57%, mut1 22%; ctrl3 18%, mut3 41%).
-With duplicates kept, the date effects change by ≤0.07 ([summary log](logs/summary.log)).
+With duplicates kept, date-level class effects change by ≤0.07 and pair-level contrasts by ≤0.15
+([summary log](logs/summary.log)).
 
-Raw log2 mutant/control share (date units: 260810 is 3 v 3, 260430 is 1 v 1; then the four pairs):
+Raw log2 mutant/control share (date units: 260810 is 3 v 3, 260430 is 1 v 1; then the four pairs;
+[Hox by date](results/hox_date_effects.tsv)):
 
 | | quiet | active | bivalent | H3K27me3 only | ub-up | ub-down | Hox |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -125,7 +139,8 @@ Raw log2 mutant/control share (date units: 260810 is 3 v 3, 260430 is 1 v 1; the
 The raw changes fall in the order of control enrichment (quiet up; ub-up and active least affected;
 bivalent, ub-down and Hox most). Differences between bound classes in raw shares are therefore **not**
 background-free: a uniform loss of signal fraction lowers more-enriched classes more.
-`me3_only − quiet` is −0.50, but `active − quiet` is −0.42 and `me3_only − active` is −0.07.
+`me3_only − quiet` is −0.50 (`− quiet_inter` −0.51, `− quiet_genic` −0.48; 3/4 pairs negative), but
+`active − quiet` is −0.42 and `me3_only − active` is −0.07.
 
 Signal-to-noise diagnostic, `adj_c = log2(R_c / R_quiet)` per pair (p4 = 260430, then p1–p3 = 260810):
 
@@ -134,20 +149,32 @@ Signal-to-noise diagnostic, `adj_c = log2(R_c / R_quiet)` per pair (p4 = 260430,
 | per pair | 0.70, 1.04, 0.91, 0.59 | +0.05, +0.11, −0.13, −0.23 | −0.09, −0.15, +0.10, +0.11 | −0.19, −0.03, −0.12, −0.26 | +0.34, +0.31, +0.53, +0.41 | −0.09, −0.04, −0.29, −0.39 | −0.10, −0.12, −0.57, −0.59 |
 | mean | 0.81 | −0.05 | −0.01 | −0.15 | +0.40 | −0.20 | −0.34 |
 
-Pair p1 has no signal-to-noise difference (R_quiet 1.04). In that pair the H3K27me3-only share rises
-(+0.14 raw) and Hox falls slightly (−0.07 raw). The largest raw losses come with the largest loss of
-signal fraction (p3, R_quiet 0.59). The other-ub-peak class (raw +0.11, adj +0.73) is flagged
-(control enrichment 1.2–1.4) and its `adj` is not interpreted.
+Inside H3K27me3-only domains, RING1B sits mostly where H2AK119ub is called: control enrichment is 12–29
+in domain ∩ ub-down cells, 3.4–7.4 in domain ∩ invariant and only 1.2–1.5 in domain cells with no ub
+call ([class × overlay](results/class_overlay_snr.tsv)). Per pair (p4, p1, p2, p3):
 
-**Answer.** The share data do not show RING1B leaving H3K27me3 domains specifically. The strongly
-enriched classes fall together with a rise in quiet chromatin. After a uniform signal-to-noise scaling, the
-H3K27me3-only class is unchanged on average. The ub-down overlay (52% of its territory is
-H3K27me3-only, [cross-tab](results/overlay_by_class_bp.tsv)) and the Hox clusters lose a further
-13–21% of excess share, and the ub-up overlay gains about 32%, consistently in four pairs. A lower
-mutant signal fraction could be technical or a global reduction in chromatin-bound RING1B; shares
-cannot separate these. Comparisons of per-library normalized tracks at the most enriched
-heterochromatic sites (Hox) could register a global signal-fraction loss as a heterochromatin-specific
-loss, because those sites are the most enriched. We have not checked how the lab's RING1B figure was normalized.
+| cell | raw log2 share | adj |
+|---|---|---|
+| H3K27me3-only ∩ ub-down | −0.51, +0.05, −0.39, −1.06 (mean −0.48) | −0.05, 0.00, −0.26, −0.39 (−0.18) |
+| H3K27me3-only ∩ invariant | −0.19, +0.30, −0.02, −0.57 (−0.12) | +0.23, +0.30, +0.12, +0.02 (+0.17) |
+| H3K27me3-only ∩ no call | −0.02, +0.01, −0.13, −0.09 (−0.06) | not read (enrichment < 1.5) |
+| H3K27me3-only ∩ ub-up | +0.11, +0.65, +0.56, +0.01 (+0.33) | +0.75, +0.84, +0.90, +0.77 (+0.81) |
+| bivalent ∩ ub-down | −1.09, −0.33, −0.66, −1.38 (−0.86) | −0.66, −0.39, −0.54, −0.69 (−0.57) |
+
+Pair p1 has no signal-to-noise difference (R_quiet 1.04). In that pair the H3K27me3-only share rises
+(+0.14 raw), Hox falls slightly (−0.07) and bivalent ∩ ub-down falls (−0.33). The largest raw losses come
+with the largest loss of signal fraction (p3, R_quiet 0.59). The other-ub-peak class (raw +0.11) has
+control enrichment 1.2–1.4, so its `adj` is not read.
+
+**Answer.** The share data do not show RING1B leaving H3K27me3 domains as a class beyond a uniform
+signal-to-noise change. They do show RING1B falling beyond that scaling at the domain loci that lose
+H2AK119ub, most clearly bivalent ∩ ub-down and the Hox clusters, and rising at ub-up cells, in all four
+pairs. That pattern fits a redistribution that follows H2AK119ub, which is what the lab's limiting-pool
+model proposes at those loci; it does not test the limiting-pool mechanism. A lower mutant signal
+fraction (most of the raw change) could be technical or a global reduction in chromatin-bound RING1B;
+shares cannot separate these. Comparisons of per-library normalized tracks at the most enriched sites
+(Hox) could register a global signal-fraction loss as a heterochromatin-specific loss. We have not
+checked how the lab's RING1B figure was normalized.
 
 ### 2. P12 H2AK119ub (4 controls, 4 mutants; 2 dates)
 
@@ -157,77 +184,97 @@ loss, because those sites are the most enriched. We have not checked how the lab
 | P12 mean | −0.024 | −0.113 | +0.064 | +0.150 | +0.192 | +0.105 | −0.083 | +0.340 | −0.136 | −0.445 |
 | adult reference mean (6 pairs) | −0.122 | −0.210 | +0.153 | +0.183 | +0.328 | −0.150 | −0.162 | +0.695 | −0.505 | −0.632 |
 
-Contrasts (P12 mean, pairs; adult mean): `me3_only − quiet` −0.019 (−0.13, −0.04, +0.12, −0.02;
-adult 0.000). `ub-down − quiet` −0.072 (adult −0.344). `Hox − quiet` −0.381 (adult −0.470).
-`quiet_genic − quiet_inter` −0.089 (adult −0.088). Date units give the same means
-([unit effects](results/unit_effects.tsv)).
+By date: H3K27me3 only −0.163 (2023-08-15) and −0.003 (2024-12-06); intergenic quiet −0.067 and +0.019;
+Hox −0.52 and −0.37 ([unit effects](results/unit_effects.tsv), [Hox by date](results/hox_date_effects.tsv)).
+Contrasts (P12 mean; adult mean): `me3_only − quiet` −0.019 (pairs −0.13, −0.04, +0.12, −0.02; adult
+0.000). `ub-down − quiet` −0.072 (adult −0.344). `Hox − quiet` −0.381 (adult −0.470).
+`quiet_genic − quiet_inter` −0.089 (adult −0.088). Within classes the gain is at ub-up cells
+(active ∩ ub-up +0.40, other-ub ∩ ub-up +0.33) and the loss at ub-down cells (H3K27me3-only ∩ ub-down −0.18).
 
-**Answer.** The direction of every adult shift is already present at P12 except bivalent. Magnitudes
-are about half (ub-up, active) to a quarter (ub-down) of adult, while Hox is about 70% of the adult
-loss. The H3K27me3-only class moves with quiet chromatin at both ages, so neither age shows a domain
-loss beyond dilution under that null. The genic-quiet loss relative to intergenic quiet is the same
-size at both ages (−0.09). The labels are adult-defined; a P12 Polycomb domain set could differ.
+**Answer.** Seven adult shifts are present at P12 in 4/4 pairs (ub-up, active, other-ub, flank gains;
+ub-down, Hox and genic-quiet losses). Magnitudes are about half (ub-up, active) to a quarter (ub-down)
+of adult, while Hox is about 70% of the adult loss. Intergenic quiet, bivalent and the H3K27me3-only
+class are not consistent at P12. The genic-quiet loss relative to intergenic quiet is the same size at
+both ages (−0.09). The labels are adult-defined; a P12 Polycomb domain set could differ.
 
 ### 3. Adult H3K27me3 (4 controls, 4 mutants, all male; 3 dates)
 
 All eight realigned libraries match a lab Bowtie 2 log (see Data). Control enrichment of the
 H3K27me3-only class is 9.7–13.0 and similar across dates; quiet chromatin is 0.44–0.56.
 
-| log2 mut/ctrl share | quiet | flank | other ub | active | bivalent | H3K27me3 only | ub-up | ub-down | Hox |
-|---|---|---|---|---|---|---|---|---|---|
-| p1 2024-01-03 (P68) | +0.040 | +0.162 | +0.357 | +0.535 | −0.552 | −0.253 | +0.540 | −0.224 | +0.036 |
-| p2 2024-07-25 (P50) | +0.162 | +0.004 | +0.451 | +1.001 | −0.013 | −0.294 | +0.521 | −0.198 | −0.222 |
-| p3 2025-04-01 (P61) | −0.077 | +0.094 | +0.379 | +0.522 | −0.135 | −0.086 | +0.625 | −0.030 | +0.127 |
-| p4 2025-04-01 (P61) | +0.094 | +0.097 | +0.285 | +0.507 | −0.438 | −0.316 | +0.534 | −0.327 | −0.223 |
-| mean | +0.055 | +0.089 | +0.368 | +0.641 | −0.284 | −0.237 | +0.555 | −0.195 | −0.071 |
-| change in share, percentage points | +1.35 | +1.33 | +1.76 | +0.95 | −0.27 | −5.12 | +2.48 | −1.32 | |
+| log2 mut/ctrl share | quiet | flank | other ub | active | bivalent | H3K27me3 only | ub-up | ub-down | Hox | closure |
+|---|---|---|---|---|---|---|---|---|---|---|
+| p1 2024-01-03 (P68) | +0.040 | +0.162 | +0.357 | +0.535 | −0.552 | −0.253 | +0.540 | −0.224 | +0.036 | +0.112 |
+| p2 2024-07-25 (P50) | +0.162 | +0.004 | +0.451 | +1.001 | −0.013 | −0.294 | +0.521 | −0.198 | −0.222 | +0.166 |
+| p3 2025-04-01 (P61) | −0.077 | +0.094 | +0.379 | +0.522 | −0.135 | −0.086 | +0.625 | −0.030 | +0.127 | +0.040 |
+| p4 2025-04-01 (P61) | +0.094 | +0.097 | +0.285 | +0.507 | −0.438 | −0.316 | +0.534 | −0.327 | −0.223 | +0.116 |
+| mean | +0.055 | +0.089 | +0.368 | +0.641 | −0.284 | −0.237 | +0.555 | −0.195 | −0.071 | +0.109 |
+| change in share, percentage points | +1.35 | +1.33 | +1.76 | +0.95 | −0.27 | −5.12 | +2.48 | −1.32 | | |
 
-Quiet intergenic +0.060 and quiet genic +0.044 (no genic-specific loss, unlike H2AK119ub).
-`me3_only − quiet`: −0.29, −0.46, −0.01, −0.41 (mean −0.292). Signal-to-noise diagnostic:
-R_quiet 0.97, 0.91, 1.06, 0.91 (small signal-fraction differences); `adj_me3_only` −0.23, −0.18, −0.18,
-−0.23 (mean −0.205); `adj_ov_down` mean −0.17 (4/4 negative); `adj_bivalent` mean −0.26 (3/4 negative).
-Date units give the same picture (2025-04-01, 2 v 2: H3K27me3 only −0.201, quiet +0.008, ub-up +0.580).
+[Percentage points](results/share_change_pp.tsv). Quiet intergenic +0.060 and quiet genic +0.044 (no
+genic-specific loss, unlike H2AK119ub). Quiet minus closure: −0.07, −0.00, −0.12, −0.02 (mean −0.054).
+`me3_only − quiet`: −0.29, −0.46, −0.01, −0.41 (mean −0.292). Signal-to-noise diagnostic: R_quiet 0.97,
+0.91, 1.06, 0.91; `adj_me3_only` −0.23, −0.18, −0.18, −0.23 (mean −0.205); `adj_ov_down` mean −0.17
+(4/4 negative); `adj_bivalent` mean −0.26 (3/4 negative). Date units give the same picture (2025-04-01,
+2 v 2: H3K27me3 only −0.201, quiet +0.008, ub-up +0.580).
 
-Read the gains on the raw scale. The other-ub (control enrichment 1.5–1.7) and ub-up (1.4–1.8) classes
-move away from territory in mutants, which a loss of signal fraction cannot produce. Active sites start
-depleted (enrichment 0.35–0.42), so part of their rise could come from background, but quiet chromatin,
-which a background change would move as well, barely moves.
+Class × overlay cells (per pair p1–p4):
 
-**Answer.** H3K27me3 falls in its control domains under either null. The library share it loses
-(5.1 points from the H3K27me3-only class) reappears about one quarter in quiet chromatin, one quarter
-in 5 kb flanks and about half in other-ub peaks and active sites, which together occupy about 8% of the
-readable genome. So H3K27me3 redistributes toward loci that gain H2AK119ub. This matches the lab's report that
-some H2AK119ub gains acquire H3K27me3, here measured as a genome-wide share. It does not fit a dilution
-of PRC2 activity into quiet chromatin. Shares cannot say whether total H3K27me3 per nucleus changed.
+| cell | control enrichment | raw log2 share | adj |
+|---|---|---|---|
+| active ∩ ub-up | 0.39–0.45 | +1.08, +1.33, +1.14, +0.99 | not read (depleted) |
+| active ∩ no call | 0.23–0.29 | +0.31, +0.94, +0.25, +0.40 | not read (depleted) |
+| other-ub ∩ ub-up | 1.32–1.68 | +0.89, +0.93, +0.96, +0.83 | +1.68 in p1 only |
+| other-ub ∩ invariant | 1.62–1.95 | +0.11, +0.32, +0.22, +0.14 | +0.29, +0.87, +0.36, +0.41 |
+| H3K27me3-only ∩ ub-down | 13.1–17.1 | −0.21, −0.22, −0.00, −0.32 | −0.18, −0.09, −0.08, −0.22 |
+| H3K27me3-only ∩ no call | 7.9–11.0 | −0.30, −0.40, −0.20, −0.34 | −0.29, −0.30, −0.31, −0.27 |
+
+The active rise is larger at ub-up cells than at active cells with no ub call in every pair, although
+the no-call cells are more depleted and would rise more if mutant libraries simply carried more
+accessibility-biased background. Pair p2 has the largest active rise (+1.00) and the lowest concordant
+alignment rate among mutants (0.38 vs 0.46 for its control), so part of its active ∩ no-call rise
+(+0.94) may be technical. Other-ub ∩ ub-up and the ub-up overlay move away from territory, which a loss
+of signal fraction cannot produce.
+
+**Answer.** H3K27me3 share falls in its control domains under either null, across domain cells with and
+without a ub call (the loss is not concentrated where H2AK119ub falls). Quiet chromatin and 5 kb flanks
+do not rise beyond the closure term, so there is no sign of a diffuse spread into quiet chromatin. The
+share rises most at active and other-ub chromatin where H2AK119ub rises. This matches the lab's report
+that some H2AK119ub gains acquire H3K27me3, here as a genome-wide share. Shares cannot say whether total
+H3K27me3 per nucleus changed.
 
 ### 4. P12 H3K27me3 (extra)
 
-| date | quiet | other ub | active | bivalent | H3K27me3 only | ub-up | ub-down | control H3K27me3-only enrichment | mutant |
-|---|---:|---:|---:|---:|---:|---:|---:|---|---|
-| 2023-08-15 (2 v 2) | +0.010 | +0.173 | +0.173 | +0.087 | −0.140 | +0.304 | −0.130 | 7.2, 8.6 | 6.4, 7.9 |
-| 2024-12-06 (2 v 2) | +0.383 | +0.190 | +0.287 | −0.356 | −0.539 | +0.321 | −0.590 | 12.3, 13.1 | 7.9, 9.6 |
+| date | quiet | other ub | active | bivalent | H3K27me3 only | ub-up | ub-down | closure | control H3K27me3-only enrichment | mutant |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
+| 2023-08-15 (2 v 2) | +0.010 | +0.173 | +0.173 | +0.087 | −0.140 | +0.304 | −0.130 | +0.04 | 7.2, 8.6 | 6.4, 7.9 |
+| 2024-12-06 (2 v 2) | +0.383 | +0.190 | +0.287 | −0.356 | −0.539 | +0.321 | −0.590 | +0.26 | 12.3, 13.1 | 7.9, 9.6 |
 
 The dates differ about fourfold in the H3K27me3-only change, and the 2024 controls are more enriched
-than any other library. Report by date; the pooled mean (−0.34) is not a stable summary. In the 2023 date,
-H3K27me3 falls modestly in its own domains and rises at ub-up sites (+0.30), with quiet unchanged.
-Hox: −0.15, −0.20 (2023 pairs), −0.82, −0.53 (2024 pairs).
+than any other P12 library. Report by date; the pooled mean (−0.34) is not a stable summary. In the
+2023 date, H3K27me3 falls modestly in its own domains and rises at ub-up sites (+0.30), with quiet
+unchanged. Hox: −0.15, −0.20 (2023 pairs), −0.82, −0.53 (2024 pairs). Closure values are pair means
+from [class_overlay_pair_effects.tsv](results/class_overlay_pair_effects.tsv).
 
 ## Figure
 
-[PDF](figures/class_shares.pdf) · [PNG](figures/class_shares.png). Top row: raw log2 share ratios per
-pair. Bottom row: `adj_c`. For the adult H2AK119ub panel the bottom row assumes the signal-to-noise
-null, which the dilution null explains equally well (see above).
+![Class shares](figures/class_shares.png)
+
+[PDF](figures/class_shares.pdf). Top row: raw log2 share ratios per pair. Bottom row: `adj_c`; hollow
+grey markers are classes with control enrichment below 1.5 in some pair. For the adult H2AK119ub panel
+the bottom row assumes the signal-to-noise null, which the dilution null explains equally well.
 
 ## Caveats
 
 * Shares are within-library compositions. No statement here is about absolute amounts per nucleus.
 * A lower signal fraction and a genuine pervasive spread into quiet chromatin produce the same share
-  pattern. This applies to the RING1B and H3K27me3 rises in quiet chromatin.
+  pattern. This applies to the RING1B rise in quiet chromatin.
 * Units are few: RING1B has 2 prep dates (one with a single pair), P12 assays 2 dates, adult H3K27me3
   3 dates. Values are descriptive; no p-values are given. Index-adjacent or numbered pairing within a
   date is a labelling choice.
 * The signal-to-noise diagnostic assumes territory-proportional background. The quiet anchor itself has
   control enrichment 0.39–0.83, so model error in the background profile can shift every `adj` value.
+* The class × overlay cell comparisons were added after the class results were seen (prompted by review).
 * All classes are from adult control peaks; P12 results test adult-defined chromatin.
 * RING1B is crosslinked CUT&RUN with high and unequal duplication.
 
@@ -242,25 +289,34 @@ null, which the dilution null explains equally well (see above).
   concordant-unique rate. It was chosen after seeing the data.
 * A first filesystem search used `-xdev` and a timeout and could have missed mounts; a second search without
   them also found no adult H3K27me3 BAMs or fragment files.
+* A first stability rule for the signal-to-noise diagnostic (|e − 1| < 0.2, then < 0.5) still allowed
+  depleted classes, whose `adj` sign is inverted (for example adult H3K27me3 active). The final rule reads
+  only classes with control enrichment ≥ 1.5.
 
 ## Files
 
 * Code: [align_me3.py](code/align_me3.py), [bam_pairs.py](code/bam_pairs.py), [counts.py](code/counts.py),
   [summarize_other.py](code/summarize_other.py), [snr_diagnostic.py](code/snr_diagnostic.py),
-  [hox.py](code/hox.py), [key_numbers.py](code/key_numbers.py), [figure.py](code/figure.py),
+  [hox.py](code/hox.py), [class_overlay.py](code/class_overlay.py), [class_overlay_snr.py](code/class_overlay_snr.py),
+  [key_numbers.py](code/key_numbers.py), [figure.py](code/figure.py),
   [verify_me3_identity.py](code/verify_me3_identity.py), [run_all.sh](code/run_all.sh).
 * Manifests: [manifests/](manifests/).
-* Counts: `results/counts_<assay>_<route>.tsv`. Shares: [library_shares.tsv](results/library_shares.tsv).
+* Counts: `results/counts_<assay>_<route>.tsv`, [class_overlay_counts.tsv](results/class_overlay_counts.tsv).
+  Shares: [library_shares.tsv](results/library_shares.tsv), [share_change_pp.tsv](results/share_change_pp.tsv).
   Effects: [unit_effects.tsv](results/unit_effects.tsv), [mean_effects.tsv](results/mean_effects.tsv),
-  [pair_table.tsv](results/pair_table.tsv), [key_numbers.tsv](results/key_numbers.tsv).
-  Diagnostics: [snr_diagnostic.tsv](results/snr_diagnostic.tsv), [library_enrichment.tsv](results/library_enrichment.tsv),
+  [pair_table.tsv](results/pair_table.tsv), [key_numbers.tsv](results/key_numbers.tsv),
+  [class_overlay_pair_effects.tsv](results/class_overlay_pair_effects.tsv).
+  Diagnostics: [snr_diagnostic.tsv](results/snr_diagnostic.tsv), [class_overlay_snr.tsv](results/class_overlay_snr.tsv),
+  [dilution_check.tsv](results/dilution_check.tsv), [library_enrichment.tsv](results/library_enrichment.tsv),
   [territory_shares.tsv](results/territory_shares.tsv). Hox: [hox_library_shares.tsv](results/hox_library_shares.tsv),
-  [hox_pair_effects.tsv](results/hox_pair_effects.tsv). Identity: [me3_identity.tsv](results/me3_identity.tsv),
-  [align_records/](results/align_records/), [bam_pairs_records/](results/bam_pairs_records/).
+  [hox_pair_effects.tsv](results/hox_pair_effects.tsv), [hox_date_effects.tsv](results/hox_date_effects.tsv).
+  Identity: [me3_identity.tsv](results/me3_identity.tsv), [align_records/](results/align_records/),
+  [bam_pairs_records/](results/bam_pairs_records/).
 * Logs: [logs/](logs/).
 * Large files (scratch, regenerable by `code/run_all.sh all`): fragment parquets for P12 H2AK119ub and adult
-  H3K27me3 in `/data2/codex/work/scratch/opus/other_assays/fragments/` (sha256 in the JSON records).
-  The unsorted Bowtie 2 BAMs of the realigned H3K27me3 runs were deleted after fragment extraction; `align_me3.py` regenerates them.
+  H3K27me3 in `/data2/codex/work/scratch/opus/other_assays/fragments/` (sha256 in the JSON records). The
+  unsorted Bowtie 2 BAMs of the realigned H3K27me3 runs were deleted after fragment extraction;
+  `align_me3.py` regenerates them.
 
 ## Reproduce
 
