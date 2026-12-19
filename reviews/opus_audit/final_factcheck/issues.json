@@ -1,0 +1,632 @@
+[
+ {
+  "id": "R01",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "In young animals the effect is at most about 10–14% of the adult effect.",
+  "problem": "Scope and value. The bound covers P13 (5 v 5) only. P12 (2 v 2, run 260404) gives +0.23 to +0.30 at adult-up sites and cannot be tested alone, and the young batches combined differ from zero (stratified permutation p ≈ 0.02; gst_scale verifier GS3). The gst_young verifier puts the directly measured P13 library-size bound at about 8–13% of the adult effect, depending on the adult reference run (9.6%, 7.6%, 13%). It calls the background-adjusted 16–29% illustrative, and found the auditor's background-corrected 13% wrong (full genome length against a hard-masked reference).",
+  "source": "reviews/opus_audit/gst_young/verify/README.md (GY1; 'The bound is a range'); reviews/opus_audit/gst_scale/verify/README.md (GS3 and proposed correction 2)",
+  "replacement": "At P13 (5 v 5) the effect at adult-up sites is at most about 8–13% of the adult effect on the library-size scale; P12 (2 v 2, +0.23 to +0.30) cannot be tested alone, and the two young batches combined differ from zero (stratified permutation p ≈ 0.02)."
+ },
+ {
+  "id": "R02",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "+0.21 (+0.11 to +0.21 across quintile conventions)",
+  "problem": "+0.11 is the auditor's grid value. The verifier reproduced it (+0.109 by PC1 sign on the auditor's grid) but recommends reporting '+0.21 (+0.13 to +0.21)', and the register's A2 verification column quotes +0.13 to +0.21. The B value also depends on PC1-sign definitions, not only quintile conventions.",
+  "source": "reviews/opus_audit/rederive_me3_compartment/verify/README.md lines 133–135 and 189; register row A2",
+  "replacement": "+0.21 (+0.13 to +0.21 across quintile and PC1-sign conventions)"
+ },
+ {
+  "id": "R03",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "3. **RING1B gains at H2AK119ub-gained sites** after signal-fraction scaling: +0.42 on the three 260810 pairs (+0.40 on all four), above a control–control null of 0.19.",
+  "problem": "Section A is headed 'Holds on every scale tested', but on raw shares the RING1B gain is not robust: the 260810 mean is +0.11 with one pair at −0.22, and the 260430 pair is −0.08 (figure_polycomb_data.tsv panel C; mut3 raw −0.31 against pooled controls). Support besides signal-fraction scaling comes from peak-centred counts (all four pairs +0.21 to +0.36 after deduplication). The 'null of 0.19' is the control–control range −0.19 to +0.10, against nine 260810 mutant pairings of +0.31 to +0.53.",
+  "source": "reviews/opus_audit/ring1b_propagation/verify/README.md §2 and §3; investigations/ub_composition/results/figure_polycomb_data.tsv; reviews/opus_audit/code_delegates_2/verify/results/v2_ring1b_pooled.tsv",
+  "replacement": "3. **RING1B gains at H2AK119ub-gained sites** after signal-fraction scaling: +0.42 on the three 260810 pairs (+0.40 on all four; the nine 260810 mutant–control pairings give +0.31 to +0.53, control–control −0.19 to +0.10). Centred on RING1B peaks without H2AK119ub change, all four pairs gain (+0.21 to +0.36 after deduplication). On raw shares it is not robust (260810 mean +0.11, one pair −0.22)."
+ },
+ {
+  "id": "R04",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "   - Date-paired offsets relative to read depth:",
+  "problem": "Three rows are pooled-library offsets, not paired ones (offsets.tsv, plotted layer): H2A.Z −0.22 is pooled (−0.27 run-paired), H3K36me3 −0.19 has only a pooled value, and MeCP2-GST −0.21 is the pooled 16-track value (batch-paired mean −0.32, or −0.11 without the single 260404 pair). H2A.Zub (−0.29 pooled or run-paired), P12 H2AK119ub (−0.17/−0.18) and P12 H3K27me3 (+0.30 paired) are insensitive to the choice.",
+  "source": "reviews/opus_audit/offset_marks/offsets.tsv (layer 'plotted', column log2_offset by scheme); reviews/opus_audit/offset_marks/README.md 'Answer in brief' item 4",
+  "replacement": "   - Offsets relative to read depth (paired by date or sequencing run, except H2A.Z, H3K36me3 and MeCP2-GST, which are pooled over libraries; paired, H2A.Z is −0.27 and MeCP2-GST −0.32, or −0.11 without the single 260404 pair):"
+ },
+ {
+  "id": "R05",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "Each offset runs opposite to the change at the mark's strongest peaks.",
+  "problem": "Shown for H2AK119ub, H3K27ac and H3K27me3 (O1, 11:32), and for MeCP2-GST, where the lab UP windows account for 39% and 57% of the offset in the two larger batches. offset_marks did not examine the direction of change at the strongest peaks for H2A.Z, H2A.Zub, H3K36me3 or the P12 sets, so 'each' over the nine-row table is not supported.",
+  "source": "memory/hypotheses.md (O1 11:32 entry); reviews/opus_audit/gst_scale/verify/README.md (UP-window share of the offset); reviews/opus_audit/offset_marks/README.md (no such check)",
+  "replacement": "For H2AK119ub, H3K27ac, H3K27me3 and MeCP2-GST the offset runs opposite to the change at the mark's strongest peaks; the other marks were not checked."
+ },
+ {
+  "id": "R06",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "Within each mark, every plotted track has the same 99th percentile of 50 bp bins. The rule produced 220 of 238 plotted CUT&RUN tracks.",
+  "problem": "Identical p99 holds within a normalization run, not within a mark: CTCF splits into two runs and the adult MeCP2-GST run spans three batches. '220 of 238' counts all plotted tracks on the 0.01 output grid; the 238 include the 12 ATAC tracks, so they are not all CUT&RUN.",
+  "source": "reviews/opus_audit/offset_marks/README.md ('Answer in brief' item 1; 'Signatures (chr19)')",
+  "replacement": "Within each normalization run, every plotted track has the same 99th percentile of 50 bp bins. 220 of the 238 plotted tracks lie on the rule's 0.01 output grid; the rest are the 12 ATAC tracks, 2 P12 H3K4me3 references and 4 averaged proxies."
+ },
+ {
+  "id": "R07",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "Hox and DiffBind-down peaks lose on every scale except some of the uniform-background bound scales (at the 1–5% quantile bounds, DiffBind-down +0.05 to +0.14 and Hox −0.06 to +0.03).",
+  "problem": "DiffBind-down also turns positive under the IgG-shape bounds at the 1% and 5% quantiles (+0.07 each), not only under uniform bounds; Hox turns positive only under the uniform 1% bound (+0.03). The verifier's tally: Hox loses under 21 of 22 variants and DiffBind-down under 16 of 22; both lose under all 13 variants without background bounds.",
+  "source": "reviews/opus_audit/norm_compare/results/class_effects_summary.tsv (M8 rows); reviews/opus_audit/norm_compare/verify/README.md (N2)",
+  "replacement": "Hox and DiffBind-down peaks lose on all 13 scales that do not rely on background bounds. Under the IgG-shape and uniform bounds at the 1–5% quantiles, DiffBind-down reaches +0.05 to +0.14 (16 of 22 variants lose) and Hox −0.06 to +0.03 (21 of 22 lose)."
+ },
+ {
+  "id": "R08",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "   - log2 −0.24, on 3/3 dates. The library-level interval is −0.51 to +0.03.",
+  "problem": "−0.24 is the pair (library-level) mean (−0.237). The date-level mean that the '3/3 dates' count refers to is −0.249 [−0.365, −0.134].",
+  "source": "reviews/opus_audit/code_delegates_2/verify/README.md line 55 and table line 148; investigations/ub_composition/other_assays/results/unit_effects.tsv",
+  "replacement": "   - log2 −0.25 at date level (3/3 dates negative; interval −0.37 to −0.13) and −0.24 at library level (interval −0.51 to +0.03)."
+ },
+ {
+  "id": "R09",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "Held out, a same-size bottom tail of domains measures −0.35 beyond the average change of unmarked chromatin, versus −0.57 for the same-size tail of unmarked windows.",
+  "problem": "Wrong population. In the specific report, −0.35 is the held-out bottom tail of the DiffBind consensus peaks (sized like the down set), measured beyond the global quiet shift; −0.57 is the same-size tail of count-matched quiet windows. The domain tails are a different item: the 5% loss tail of H3K27me3-only domains is −0.67 against −0.61 for matched quiet windows.",
+  "source": "investigations/ub_composition/specific/README.md items 2 and 7",
+  "replacement": "Held out, a bottom tail of the DiffBind consensus peaks the size of the down set measures −0.35 beyond the global quiet-chromatin shift, versus −0.57 for the same-size tail of count-matched unmarked windows; the 5% loss tail of H3K27me3-only domains (−0.67) exceeds matched unmarked windows (−0.61) by only −0.06."
+ },
+ {
+  "id": "R10",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "PCA panels separate genotype by construction (significant sites only).",
+  "problem": "Both verifiers say genotype still separates samples when all sites are used (S7A on PC1; S7C on PC2; P12 H3K27ac and H3K27me3 on PC1; P12 H2AK119ub on PC2, where collection run is PC1). Only the displayed share of variance comes from selecting significant sites.",
+  "source": "reviews/opus_audit/crossmark_diffbind/verify/README.md (CM5); reviews/opus_audit/diffbind_runs/verify/README.md (DR4 table)",
+  "replacement": "PCA panels show genotype as the main axis of variance by construction (significant sites only); on all sites genotype still separates samples, on PC2 where collection date or run is PC1 (S7C, P12 H2AK119ub)."
+ },
+ {
+  "id": "R11",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "The Parmar 2025 method sums percentile-normalized tracks, so it inherits the −0.25 offset.",
+  "problem": "The parmar_method verifier: 'The inheritance remains an inference, not a verified fact' (no 1J/1M notebook, figure file or table on disk). The register marks it 'inferred'. The report itself names this as the open link further down.",
+  "source": "reviews/opus_audit/parmar_method/verify/README.md (PM1 and 'I found no 1J or 1M figure file'); register row PM",
+  "replacement": "The Parmar 2025 method sums percentile-normalized tracks, so it would inherit the −0.25 offset (inferred: the 1J/1M notebook is not on disk)."
+ },
+ {
+  "id": "R12",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "only chr8:~47.5–69 Mb (Math1-Cre-linked) tracks genotype, lies outside the lab's Cre exclusion list and explains none of the results tested.",
+  "problem": "The snp_blocks verifier finds genotype-associated windows (FWER<0.05) across chr8:33–71 Mb; about 47.5–69 Mb is the tightly Cre-linked core. 'Explains none' overstates the RNA test: OR 1.62 with exact 95% CI 0.77–3.08, 'no detectable enrichment, underpowered', not a null. Hox and chemosensory windows were not rechecked by the verifier.",
+  "source": "reviews/opus_audit/snp_blocks/verify/README.md (SNP1 verdict; genome-wide scan; 'Quantified-null claims'; proposed corrections 1)",
+  "replacement": "only chr8 tracks genotype (associated windows chr8:33–71 Mb; tightly Math1-Cre-linked core about 47.5–69 Mb, outside the lab's Cre exclusion list). It does not explain the megabase map, Hox or chemosensory results; an RNA enrichment in the core is not detected but not excluded (OR 1.62, 95% CI 0.77–3.08)."
+ },
+ {
+  "id": "R13",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "5. **Extend the Cre exclusion list** to chr8:~44–69 Mb (the genotype-linked core is about 47.5–69 Mb; 44–46 Mb is unreadable).",
+  "problem": "The verifier recommends flagging chr8:30–72 Mb for genotype contrasts; associated windows run to 71 Mb (69–71 Mb: 24–25/25 mutants vs 11/25 controls). The lab list already covers 30–43 Mb, so the extension needed is 43–72 Mb, not 44–69 Mb.",
+  "source": "reviews/opus_audit/snp_blocks/verify/README.md (per-animal table; proposed corrections 1)",
+  "replacement": "5. **Extend the Cre exclusion list** to chr8:43–72 Mb, so that chr8:30–72 Mb is flagged for genotype contrasts (the tightly Cre-linked core is about 47.5–69 Mb; 44–46 Mb cannot be read)."
+ },
+ {
+  "id": "R14",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "- I added three new memory files:",
+  "problem": "Git shows two memory files added after Astra's last commit d125803: memory/opus_instructions.md (16:04) and memory/pi_notes.md (19:27). memory/hypotheses.md is Astra's file with appended sections. Apply together with R14b.",
+  "source": "git log --diff-filter=A d125803..HEAD -- memory/",
+  "replacement": "- I added two new memory files:"
+ },
+ {
+  "id": "R14b",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "  - [memory/hypotheses.md](memory/hypotheses.md) entries as above.",
+  "problem": "This third sub-bullet lists an existing file, already covered by the bullet above. Delete the whole line: the replacement is empty.",
+  "source": "git log --diff-filter=A d125803..HEAD -- memory/",
+  "replacement": ""
+ },
+ {
+  "id": "R28",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "- I added one pointer line each to [README.md](README.md) and [literature/README.md](literature/README.md).",
+  "problem": "Git shows Opus also appended rows to two of Astra's manifests: manifests/inputs.tsv (+10 lines) and manifests/retained_files.tsv (+4 lines, docfix and earlier). The list of changes to Astra's records omits them.",
+  "source": "git diff --stat --diff-filter=M d125803..HEAD",
+  "replacement": "- I added one pointer line each to [README.md](README.md) and [literature/README.md](literature/README.md), and appended rows to [manifests/inputs.tsv](manifests/inputs.tsv) and [manifests/retained_files.tsv](manifests/retained_files.tsv)."
+ },
+ {
+  "id": "R27",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "  - Raw values (Hox −0.66, domains −0.42) mix two signal-fraction groups: −0.08 in pairs 1–2 vs −0.77 in pairs 3–4.",
+  "problem": "−0.08 vs −0.77 is the compartment-matched domains-minus-quiet contrast only (per pair +0.23, −0.38, −1.16, −0.39). Raw Hox per pair is −0.07, −0.69, −1.29 and −0.58, giving −0.38 vs −0.93. The ring1b verifier describes the issue as between-pair heterogeneity that tracks signal fraction (R_quiet 1.04, 0.91, 0.59, 0.70; r 0.86 with raw Hox), driven by mut3 and the 260430 pair, and proposes dropping the two-group means. Pairs 3–4 include the 260430 pair the PI asked to ignore.",
+  "source": "reviews/opus_audit/ring1b_propagation/README.md line 167; reviews/opus_audit/ring1b_propagation/verify/README.md §3 and proposed correction 2; reviews/opus_audit/code_delegates_2/verify/results/v2_ring1b_pooled.tsv",
+  "replacement": "  - Raw values (Hox −0.66, domains −0.42) track each pair's signal fraction (R_quiet 1.04, 0.91, 0.59, 0.70; r 0.86 with raw Hox) and are driven by mut3 and the 260430 pair: raw Hox is −0.07, −0.69, −1.29 and −0.58 by pair, and the compartment-matched domain contrast +0.23, −0.38, −1.16 and −0.39."
+ },
+ {
+  "id": "R29",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "The 2024-07-25 Cre-positive control appears in three assays.",
+  "problem": "Only the H2AK119ub–RNA link is supported at animal level (SNP identity: H2AK119ubLateCtrl3 = RNAseqLateCtrl6). The H3K27me3LateCtrl2 link rests on the shared 'ctrl-1' label and Cre carriage; the provenance verifier calls it inferred, with no animal-level marker tested.",
+  "source": "reviews/opus_audit/provenance/verify/README.md (PROV-5); reviews/opus_audit/snp_blocks/README.md §5",
+  "replacement": "The 2024-07-25 Cre-positive control appears in H2AK119ub and RNA (matched by SNPs) and probably in H3K27me3 (shared label and Cre carriage)."
+ },
+ {
+  "id": "R30",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "the IgG megabase shape is flat and uncorrelated with the map (r −0.03)",
+  "problem": "The igg_new verifier: the IgG shape is flat (SD 0.11) only after blacklist masking (SD 0.36 unmasked, driven by pileups shared by both tracks). The lack of correlation holds either way (r −0.03 masked, −0.01 unmasked).",
+  "source": "reviews/opus_audit/igg_new/verify/README.md (IGG3/IGG6 row; proposed register text)",
+  "replacement": "the IgG megabase shape is flat after blacklist masking (SD 0.11) and uncorrelated with the map (r −0.03; −0.01 unmasked)"
+ },
+ {
+  "id": "R31",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "the timing interaction fits a uniform compression;",
+  "problem": "As S35: the astra_timing verifier (AT2) finds the sign reversal follows from the control ratio's sign reversal, but a constant (uniform) fractional loss is not established; whether it differs by age depends on the statistic and background.",
+  "source": "reviews/opus_audit/astra_timing/verify/README.md (AT2)",
+  "replacement": "the timing interaction's sign reversal follows from a compression of the late–early difference, whose constancy across ages is not identified;"
+ },
+ {
+  "id": "R32",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "The 3v3 RING1B gain:loss balance flips under RLE (789/1,061 → 1,923/1,112).",
+  "problem": "The ring1b verifier: 'lost > gained' appears only under library-size factors with duplicates kept. With duplicates collapsed it flips under library-size factors too (542 up / 435 down) and under RLE (1,426 / 659).",
+  "source": "reviews/opus_audit/ring1b_propagation/verify/README.md §4 (refit table; proposed correction 3)",
+  "replacement": "The 3v3 RING1B loss excess appears only under library-size factors with duplicates kept (789/1,061); it flips under RLE (1,923/1,112) and after deduplication (542/435)."
+ },
+ {
+  "id": "S36",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "The 3v3 loss/gain balance flips under RLE (789/1,061 → 1,923/1,112)",
+  "problem": "As R32: the loss excess needs both library-size factors and kept duplicates; deduplicated library-size calls are 542 up / 435 down.",
+  "source": "reviews/opus_audit/ring1b_propagation/verify/README.md §4",
+  "replacement": "The 3v3 loss excess appears only under library-size factors with duplicates kept (789/1,061); it flips under RLE (1,923/1,112) and after deduplication (542/435)"
+ },
+ {
+  "id": "R33",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "so they are not established.",
+  "problem": "Section C calls scaled ub-down (−0.24) 'borderline', as the ring1b verifier does; this row folds it into 'not established' with Hox.",
+  "source": "reviews/opus_audit/ring1b_propagation/verify/README.md §3 ('ub-down, scaled … borderline')",
+  "replacement": "so the Hox loss is not established and the DiffBind-down loss is borderline."
+ },
+ {
+  "id": "R15",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "During the audit, about 45 auditor and verifier agents ran in five workflows.",
+  "problem": "reviews/opus_audit/ has 38 unit folders, each with a verify/ subfolder (about 76 auditor and verifier agents), and the records name six workflow IDs before this fact-check: wf_1114ba55-18d, wf_c13ee81b-e2b, wf_a5ae2057-db2, wf_599abe58-000, wf_2b342101-788 (fix_rerun) and wf_77fea8a3-830 (docfix); this fact-check is wf_3a8e1447-972. SUMMARY says 'About 40'.",
+  "source": "ls reviews/opus_audit/*/verify; OPUS_HANDOFF.md 'Running jobs'; register 'Execution'",
+  "replacement": "During the audit, about 75 auditor and verifier agents (38 units, each checked by a verifier) ran in six workflows, followed by a final fact-check workflow."
+ },
+ {
+  "id": "R16",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "  - Two claims reported to Zara during the audit were withdrawn within about 30 minutes (Ctrl3, RING1B).",
+  "problem": "Only the RING1B call fits: reported about 19:3x, withdrawn 19:58. The Ctrl3 'probably heterozygous' call was recorded at 16:18 (commit d92605b, 16:19) and withdrawn at 19:30 after the PI's note; no record places a report to Zara 30 minutes before that. The Fable log says 'withdrawn the same day'.",
+  "source": "register rows S1 and S2; memory/hypotheses.md A1; reviews/opus_fable/README.md consultation 9; git log d92605b",
+  "replacement": "  - Two claims reported to Zara during the audit were withdrawn the same day: Ctrl3 'probably heterozygous' (made 16:18, withdrawn 19:30 after the PI's note) and RING1B 'two mutants not deleted' (withdrawn 19:58, within about 30 minutes)."
+ },
+ {
+  "id": "R17",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "2. **H3K27me3 rises inside control active peaks (Figure 4C).** Against bulk references there are 13–18 gains per loss, concentrated at peaks that lose H3K27ac.",
+  "problem": "The crossmark verifier (CM2) finds the gain regional: peaks +0.69, 5–20 kb flanks +0.71 and ≥50 kb +0.22 log2 share. Against the 5–20 kb neighbourhood there is no peak-specific excess (median −0.05). The 13–18 per loss holds against closure and remote references.",
+  "source": "reviews/opus_audit/crossmark_diffbind/verify/README.md (CM2 verdict and proposed correction)",
+  "replacement": "2. **H3K27me3 rises inside control active peaks (Figure 4C).** Against closure and remote references there are 13–18 gains per loss, concentrated at peaks that lose H3K27ac. The gain is regional: 5–20 kb flanks gain as much (+0.71 vs +0.69 log2 share), so it is not specific to the peaks."
+ },
+ {
+  "id": "R18",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "\"Euchromatinized\" overstates a specific excess of about +0.09 at a few hundred peaks.",
+  "problem": "The crossmark verifier (CM1): the bulk-referenced excess (about +0.1 log2 share) comes mainly from the 2025-04-01 pair (+0.21 over flank; +0.05 at 2024-01-03, −0.02 at 2024-08-12). Against bulk references 73–98 peaks stay up without a date term and 374–380 with one, so 'a few hundred' holds only with the date term.",
+  "source": "reviews/opus_audit/crossmark_diffbind/verify/README.md (CM1 verdict and proposed correction)",
+  "replacement": "\"Euchromatinized\" overstates a specific excess of about +0.1 log2 share, carried mainly by one collection date; against bulk references 73–98 peaks remain called (374–380 with a date term)."
+ },
+ {
+  "id": "R19",
+  "severity": "minor",
+  "file": "OPUS_REPORT.md",
+  "quote": "At library level the cerebellum excludes about a quarter of that contrast.",
+  "problem": "Literally this says the cerebellum excludes an effect of a quarter of the ESC size. The verified statement is that the library-level interval [−0.12, +0.12] excludes depletions larger than about 27% of the ESC contrast.",
+  "source": "reviews/opus_audit/code_delegates_2/verify/README.md (CD2-1 table: 27%)",
+  "replacement": "At library level the cerebellum excludes a depletion larger than about a quarter (27%) of that contrast."
+ },
+ {
+  "id": "R20",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "  - selection-date controls in two timing scripts.",
+  "problem": "Only temporal.py used selection-date controls. The level_strata.py fix was different: its H3K27ac stratifier and change were not held out.",
+  "source": "reviews/opus_audit/fix_rerun/README.md lines 16–17; register row M1",
+  "replacement": "  - held-out controls in temporal.py and a held-out H3K27ac stratifier in level_strata.py."
+ },
+ {
+  "id": "R21",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "   - H2AK119ub-gained bins with 7–12-fold less acetylation still gain +0.7 to +1.0.",
+  "problem": "+0.7 to +1.0 is the excess over bins without a call, not a raw gain.",
+  "source": "reviews/opus_audit/me3_matching/README.md lines 29 and 236",
+  "replacement": "   - H2AK119ub-gained bins with 7–12-fold less acetylation still gain +0.7 to +1.0 more H3K27me3 share than bins without a call (4/4 pairs)."
+ },
+ {
+  "id": "R22",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "using only H2AK119ub dates never used for H3K27ac gives +0.05 → +0.42.",
+  "problem": "The factcheck verifier (FC3): this lower curve mostly reflects dropping a high-gain date, not dependence; the like-for-like hold-out (+0.07 → +0.44) is the corrected statement.",
+  "source": "reviews/opus_audit/factcheck/verify/README.md (FC3)",
+  "replacement": "using only H2AK119ub dates never used for H3K27ac gives +0.05 → +0.42, lower mainly because it drops a high-gain date."
+ },
+ {
+  "id": "R23",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "Telling 0% from +12% at a between-animal CV of about 10% needs roughly 11–12 animals per genotype.",
+  "problem": "The 10% CV is an assumption without a source; the sample size reproduces given it (11.9 per group, d = 1.2).",
+  "source": "reviews/opus_freshread/README.md §5; reviews/opus_audit/factcheck/README.md line 155",
+  "replacement": "Telling 0% from +12% needs roughly 11–12 animals per genotype if the between-animal CV is about 10% (an assumed value; ask the facility for its CV)."
+ },
+ {
+  "id": "R24",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "6. **On the depth scale, chromatin without gains loses share because the gains force it.**",
+  "problem": "Closure forces the average of non-gaining chromatin down, not every part of it: unmarked chromatin within 5–10 kb of active elements gains (+0.36) and flanks gain (+0.16), as finding 10 says. As written the heading echoes the withdrawn 'moves as a block' reading.",
+  "source": "memory/hypotheses.md revision 11:08 (withdrawal 2); investigations/ub_composition/sensitivity/README.md",
+  "replacement": "6. **On the depth scale, chromatin without gains loses share on average, because the gains force the total down.**"
+ },
+ {
+  "id": "R25",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "averaged over the three controls per mutant −0.27 and −0.35 (similar in size to the leave-one-out control scatter −0.25, +0.33, −0.12)",
+  "problem": "Since 22:29 the text says the mutant values are averaged over the three controls. The control values are each against the pooled shares of the other two controls, so the two sides use different references; against pooled control shares the mutants give −0.30, −0.37 and −0.68. The conclusion is unchanged.",
+  "source": "reviews/opus_audit/docfix/verify/README.md check 1 item 2; reviews/opus_audit/code_delegates_2/verify/results/v2_ring1b_pooled.tsv",
+  "replacement": "averaged over the three controls per mutant −0.27 and −0.35 (−0.30 and −0.37 against pooled controls), similar in size to the leave-one-out control scatter (−0.25, +0.33, −0.12, each against the other two controls pooled)"
+ },
+ {
+  "id": "R26",
+  "severity": "note",
+  "file": "OPUS_REPORT.md",
+  "quote": "all match their labels (68/68).",
+  "problem": "The verifier rechecked 50 of the 68 rows (16 evoC, 8 deep EM, 12 Hi-C, 14 adult RNA); the 10 P11/P12 RNA, 4 pilot EM and 4 pilot WGBS rows rest on the auditor alone.",
+  "source": "reviews/opus_audit/genotype_sweep_dna_hic_rna/verify/README.md ('Verdict in one paragraph')",
+  "replacement": "all match their labels (68/68; 50 rechecked by the verifier)."
+ },
+ {
+  "id": "S01",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Young effect is a bound: P13 at most about 10–14% of adult at adult-up sites; not a power artefact.",
+  "problem": "As R01: the gst_young verifier's directly measured P13 bound is about 8–13% (library-size scale; it calls the background-adjusted 16–29% illustrative). The row heading says 'none in young', but P12 (+0.23 to +0.30, 2 v 2) cannot be tested alone and the young batches combined differ from zero (p ≈ 0.02).",
+  "source": "reviews/opus_audit/gst_young/verify/README.md (GY1); reviews/opus_audit/gst_scale/verify/README.md (GS3)",
+  "replacement": "Young effect is a bound: P13 at most about 8–13% of adult at adult-up sites (library-size scale); not a power artefact. P12 (2 v 2) cannot be tested alone, and the two young batches combined differ from zero (p ≈ 0.02)."
+ },
+ {
+  "id": "S02",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "[gst_young](gst_young/README.md), [gst_runs](gst_runs/README.md) verifiers pending",
+  "problem": "Both verifier reports exist (gst_young 21:18, gst_runs 21:24 UTC), before this summary's last edit. gst_young: GY1 partly confirmed (bound corrected), GY2 confirmed, GY3 confirmed with the replacement count corrected to 10,177; gst_runs: all four findings stand.",
+  "source": "reviews/opus_audit/gst_young/verify/README.md; reviews/opus_audit/gst_runs/verify/README.md",
+  "replacement": "[gst_young](gst_young/README.md) verified with the bound corrected; [gst_runs](gst_runs/README.md) verified"
+ },
+ {
+  "id": "S03",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "([genotype_sweep_dna_hic_rna](genotype_sweep_dna_hic_rna/README.md), verifier pending.)",
+  "problem": "The verifier reported at 21:11 UTC. It rechecked 50 of 68 rows (16 evoC, 8 deep EM, 12 Hi-C, 14 adult RNA), all matching; the 10 P11/P12 RNA, 4 pilot EM and 4 pilot WGBS rows were not rechecked.",
+  "source": "reviews/opus_audit/genotype_sweep_dna_hic_rna/verify/README.md",
+  "replacement": "([genotype_sweep_dna_hic_rna](genotype_sweep_dna_hic_rna/README.md), verified for 50 of 68 rows; the P11/P12 RNA and pilot EM/WGBS rows were not rechecked.)"
+ },
+ {
+  "id": "S04",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "- **Pending verifiers:** items marked *(verifier pending)* had not yet been checked by a second agent when this summary was written.",
+  "problem": "Every tag marked pending (genotype_sweep_dna_hic_rna, gst_young, gst_runs) had a finished verifier report before this summary's last edit (21:11–21:24 UTC). The only unfinished verifier is align_filters (a draft README appeared at 22:16 UTC, results still running). That unit (register row AF: DiffBind counts each mate as a read; P12 H2AK119ub calls −28% with fragment counting) is not mentioned in this summary.",
+  "source": "ls reviews/opus_audit/*/verify/README.md with modification times; align_filters/verify/README.md ('DRAFT'); register row AF",
+  "replacement": "- **Pending verifiers:** at 22:16 UTC only the align_filters verifier (register row AF: DiffBind summit counting counts each mate as a read, P12 H2AK119ub 2,838 calls vs about 2,042 with fragments) was still running."
+ },
+ {
+  "id": "S05",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Full-peak table counted mates as reads (about 11% more calls).",
+  "problem": "The atac_counts verifier corrected the effect: real read counting adds 6–8% of calls under every library-size definition tested; the auditor's 11% came from exactly doubled fragment counts (+10.0% on the verifier's counts).",
+  "source": "reviews/opus_audit/atac_counts/verify/README.md (AC5; proposed change 3)",
+  "replacement": "Full-peak table counted mates as reads (about 6–8% more calls than fragment counting)."
+ },
+ {
+  "id": "S06",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "| S6A–C, 4K/4L (ATAC counts) | Text uses the full-peak table",
+  "problem": "A blank line separates this row from the table above (line 86), so it has no header and renders as plain text rather than a table row.",
+  "source": "reviews/opus_audit/SUMMARY.md lines 84–87",
+  "replacement": "[INSTRUCTION, not replacement text] Delete the blank line immediately above this row so that it joins the BAP1-manuscript table. The row text itself needs the S05 and S07 changes."
+ },
+ {
+  "id": "S07",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "the volcano/MA plots and 4K/4L region sets come from a 401 bp run (7,620 up, 3,744 down)",
+  "problem": "The atac_counts verifier: the summit run's windows are 99.1% 401 bp; 726 merged windows reach 1,336 bp (55 up and 30 down windows in the 4K/4L BEDs). It also notes the legends state no counts, so which run the submitted artwork used is not certain.",
+  "source": "reviews/opus_audit/atac_counts/verify/README.md (AC1 refinements)",
+  "replacement": "the volcano/MA plots and 4K/4L region sets come from a summit-window run (99.1% of windows 401 bp; 7,620 up, 3,744 down)"
+ },
+ {
+  "id": "S08",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "That break-even lies inside the range of unvalidated scales (−0.28 to +0.65), so the sign is not identified by these data.",
+  "problem": "The norm_compare verifier asks for both ranges: −0.28 to +0.38 for methods without background bounds, +0.65 only with the unsupported bounds. The break-even (+0.1 to +0.2) lies inside either range; OPUS_REPORT finding 6 already quotes both.",
+  "source": "reviews/opus_audit/norm_compare/verify/README.md (N2 'Suggested wording')",
+  "replacement": "That break-even lies inside the range of unvalidated scales (−0.28 to +0.38 without background bounds; +0.65 with the unsupported bounds), so the sign is not identified by these data."
+ },
+ {
+  "id": "S09",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "The Parmar 2025 method uses percentile tracks, so the offset is inherited.",
+  "problem": "As R11: the parmar_method verifier calls the inheritance an inference, not a verified fact; no 1J/1M notebook is on disk.",
+  "source": "reviews/opus_audit/parmar_method/verify/README.md",
+  "replacement": "The Parmar 2025 method uses percentile tracks, so the offset would be inherited (inferred; the 1J/1M notebook is not on disk)."
+ },
+ {
+  "id": "S10",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "By construction (FDR<0.05 sites only). On all sites, collection run or date is PC1",
+  "problem": "True for S7C and P12 H2AK119ub only. On all sites genotype is PC1 for S7A (|r| 0.91, perfect split, date R² 0.04) and for P12 H3K27ac and H3K27me3; the manuscript's statement that PCA separates genotype survives on all sites.",
+  "source": "reviews/opus_audit/crossmark_diffbind/verify/README.md (CM5 table); reviews/opus_audit/diffbind_runs/verify/README.md (DR4 table)",
+  "replacement": "The displayed genotype variance is by construction (FDR<0.05 sites only). On all sites genotype still separates samples: on PC1 for S7A and P12 H3K27ac/H3K27me3, on PC2 for S7C and P12 H2AK119ub, where collection date or run is PC1"
+ },
+ {
+  "id": "S11",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "−0.24 → about −0.17 to −0.24 without the Cre-positive control's pair",
+  "problem": "No source gives −0.17 for the domain share; it may be conflated with the lab-offset change +0.236 → +0.167 (register P3). From the per-unit table, the domain share is −0.237 by pairs → −0.218 without the 2024-07-25 pair, and −0.249 by dates → −0.227. Domain-minus-unmarked goes −0.292 → −0.237 by pairs (−0.320 → −0.251 by dates).",
+  "source": "final_factcheck/code/h3k27me3_without_cre_pair.py and its log (from investigations/ub_composition/other_assays/results/unit_effects.tsv); reviews/opus_audit/provenance/verify/README.md (PROV-5 table)",
+  "replacement": "−0.24 → −0.22 (−0.25 → −0.23 by date) without the Cre-positive control's pair; domain minus unmarked −0.29 → −0.24"
+ },
+ {
+  "id": "S12",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "**Robust: RING1B gain at H2AK119ub-gained sites (+0.40)**",
+  "problem": "The same row says results are reported on Cole's three 260810 pairs, where the value is +0.42; +0.40 is the four-pair value. OPUS_REPORT gives both.",
+  "source": "reviews/opus_audit/fix_rerun/number_changes.tsv (adj_ov_up: +0.397; 260810 +0.417); reviews/opus_audit/ring1b_propagation/verify/README.md §3",
+  "replacement": "**Robust: RING1B gain at H2AK119ub-gained sites after signal-fraction scaling (+0.42 on the 260810 pairs; +0.40 on all four)**"
+ },
+ {
+  "id": "S13",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "the weak-IP pattern fits one of two dates",
+  "problem": "The factcheck verifier: active sites and other ub peaks rise in all four pairs, so even 2024-12-06 is only partly weak-IP-like; only quiet chromatin rises on one date. OPUS_REPORT says 'fits one date at most'.",
+  "source": "reviews/opus_audit/factcheck/verify/README.md (FC1); memory/hypotheses.md revision 21:50",
+  "replacement": "quiet chromatin rises on one of two dates only, so the weak-IP pattern fits one date at most, and only partly"
+ },
+ {
+  "id": "S14",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "- The megabase map (not a background effect; IgG shape flat, r −0.03).",
+  "problem": "igg_new bounds rather than excludes a background contribution: a change in background fraction explains at most 28–44% of map variance, as OPUS_REPORT finding 10 states. The IgG shape is flat only after blacklist masking (SD 0.11; 0.36 unmasked).",
+  "source": "reviews/opus_audit/igg_new/README.md; reviews/opus_audit/igg_new/verify/README.md; register row I1",
+  "replacement": "- The megabase map (the IgG shape is uncorrelated with it, r −0.03, and flat after blacklist masking; a background-fraction change explains at most 28–44% of its variance)."
+ },
+ {
+  "id": "S15",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "so 'heterochromatin became euchromatinized' overstates a specific excess of about +0.09; a few hundred specific peaks remain",
+  "problem": "As R18: the excess (about +0.1) comes mainly from the 2025-04-01 pair; against bulk references 73–98 peaks remain called without a date term, 374–380 with it.",
+  "source": "reviews/opus_audit/crossmark_diffbind/verify/README.md (CM1)",
+  "replacement": "so 'heterochromatin became euchromatinized' overstates a specific excess of about +0.1, carried mainly by the 2025-04-01 pair; against bulk references 73–98 peaks remain called (374–380 with a date term)"
+ },
+ {
+  "id": "S16",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Stands under every normalization (13–18 up per down against bulk references)",
+  "problem": "As R17: the direction stands under every reference, but the gain is regional (5–20 kb flanks +0.71 vs peaks +0.69), so it is not peak-specific.",
+  "source": "reviews/opus_audit/crossmark_diffbind/verify/README.md (CM2)",
+  "replacement": "Direction stands under every reference (about 13–18 up per down against closure and remote references); the gain is regional, as large in 5–20 kb flanks (+0.71 vs +0.69), so it is not peak-specific"
+ },
+ {
+  "id": "S17",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Replacement call counts after correction are approximate",
+  "problem": "The hic_outside_note verifier: the auditor's replacement counts are 'not supported'. An approximate corrected `-x All` rerun gives +10% and +14% in adults and −15% and −18% at P13, so even the sign of the change in call counts is not identified. The verdict is 'partly confirmed', not 'Verified'.",
+  "source": "reviews/opus_audit/hic_outside_note/verify/README.md (HO1)",
+  "replacement": "The auditor's replacement call counts are not supported: an approximate corrected FitHiC2 rerun moves anchor calls by +10% and +14% in adults and −15% and −18% at P13 (verifier: partly confirmed)"
+ },
+ {
+  "id": "S18",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Inflated by control-heavy edge selection.",
+  "problem": "The verifier's mechanism is genotype-specific selection: the union is exactly 'raw count ≥12 in either genotype', with 305 control-only edges 98.4% weakened. At matched n the corrected fraction weakened is about 68–70% (published 76%), and all 3 cKO animals lie below all 3 controls.",
+  "source": "reviews/opus_audit/hic_outside_note/verify/README.md (HO2)",
+  "replacement": "Inflated by genotype-specific edge selection (raw count ≥12 in either genotype; the 305 control-only edges are 98.4% weakened); at matched n about 68–70% weaken (published 76%), with all 3 cKO animals below all 3 controls."
+ },
+ {
+  "id": "S19",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "But the percentile rule also removes lysis only by assuming top-peak height is invariant, and Bap1 gains violate that.",
+  "problem": "The norm_literature verifier (NL1): that Bap1 gains 'violate' the invariance is not shown. The percentile scale is equivalent to asserting x = −0.276 (17% fewer reads per genome in mutants), an untested assumption with only indirect evidence against it; and the end-added-spike limitation does not select the percentile scale over any other relative scale.",
+  "source": "reviews/opus_audit/norm_literature/verify/README.md (NL1)",
+  "replacement": "But that limitation does not favour the percentile scale over other relative scales: the percentile rule removes lysis only by assuming top-peak height is invariant, which amounts to asserting 17% less total signal in mutants, an untested assumption."
+ },
+ {
+  "id": "S20",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "(autosomal sex effect small, about 40 islands)",
+  "problem": "The auditor reports 13–45 CpG-island sex calls against 4–12 for null contrasts; the verifier adds TSS (0–13 vs 0–3) and gene calls and says autosomal sex effects are 'small, not shown to be absent'. 'About 40 islands' has no source.",
+  "source": "reviews/opus_audit/meth_result4/README.md line 25; reviews/opus_audit/meth_result4/verify/README.md (R4-4)",
+  "replacement": "(autosomal sex effects small but not absent: 13–45 CpG-island calls against 4–12 for null contrasts, plus a few TSS and gene calls)"
+ },
+ {
+  "id": "S21",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Only a Math1-Cre-linked block at chr8:~47.5–69 Mb tracks genotype; it lies outside the lab's Cre exclusion list and explains none of the reported results tested (megabase map, Hox, chemosensory clusters, RNA).",
+  "problem": "As R12: associated windows span chr8:33–71 Mb, with the tightly Cre-linked core about 47.5–69 Mb; the RNA test is underpowered (OR 1.62, 95% CI 0.77–3.08), not a null; the verifier's SNP1 verdict is 'partly confirmed'.",
+  "source": "reviews/opus_audit/snp_blocks/verify/README.md (SNP1; proposed corrections 1)",
+  "replacement": "Only chr8 tracks genotype (associated windows chr8:33–71 Mb; tightly Math1-Cre-linked core about 47.5–69 Mb, outside the lab's Cre exclusion list). It does not explain the megabase map, Hox or chemosensory results; an RNA enrichment in the core is not detected but not excluded (OR 1.62, 95% CI 0.77–3.08)."
+ },
+ {
+  "id": "S22",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "About 40 auditor and verifier agents ran in five workflows.",
+  "problem": "As R15, and inconsistent with OPUS_REPORT ('about 45'): 38 unit folders each with a verifier (about 76 agents) in six workflows before the final fact-check.",
+  "source": "ls reviews/opus_audit/*/verify; OPUS_HANDOFF.md 'Running jobs'",
+  "replacement": "About 75 auditor and verifier agents (38 units, each checked by a verifier) ran in six workflows, followed by a final fact-check workflow."
+ },
+ {
+  "id": "S23",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Opus closing audit, December 19, 2026, 16:00–21:xx UTC.",
+  "problem": "Unfilled time placeholder. Verifier reports kept arriving after 22:00 (snp_blocks 22:07, docfix 22:01; align_filters pending).",
+  "source": "file modification times of reviews/opus_audit/*/verify/README.md",
+  "replacement": "[INSTRUCTION, not replacement text] Replace '21:xx' with the UTC time of the final audit commit, which is after 22:08 (the last revision checked here)."
+ },
+ {
+  "id": "S24",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "(−0.08 to −0.21 by batch on depth scales)",
+  "problem": "The gst_scale verifier: depth-scale gene-body median about −0.10 to −0.12 pooled (8 v 8 −0.117); negative in each batch (−0.10, −0.09, −0.21) but not resolved within any batch against library-to-library variation (stratified permutation p = 0.02 one-sided).",
+  "source": "reviews/opus_audit/gst_scale/verify/README.md (GS1 corrected statement)",
+  "replacement": "(depth-scale median about −0.10 to −0.12 pooled; negative in each batch at −0.09 to −0.21 but not resolved within any batch; stratified permutation p = 0.02 one-sided)"
+ },
+ {
+  "id": "S30",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Raw losses mix two signal-fraction groups (−0.08 vs −0.77).",
+  "problem": "As R27: −0.08 vs −0.77 is the compartment-matched domain contrast only (raw Hox gives −0.38 vs −0.93). The verifier describes heterogeneity tracking R_quiet, driven by mut3 and the 260430 pair, and proposes dropping the two-group means.",
+  "source": "reviews/opus_audit/ring1b_propagation/README.md line 167; reviews/opus_audit/ring1b_propagation/verify/README.md §3",
+  "replacement": "Raw losses track each pair's signal fraction (R_quiet 1.04, 0.91, 0.59, 0.70; r 0.86 with raw Hox) and are driven by mut3 and the 260430 pair."
+ },
+ {
+  "id": "S31",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "- About half of the adult change present at P12.",
+  "problem": "The post-rerun values are 45.0% of the held-out adult H2AK119ub gain and 33.5% of the H3K27ac loss; fix_rerun replaced 'about half' with these numbers in the ub_composition README, and OPUS_REPORT gives them.",
+  "source": "reviews/opus_audit/fix_rerun/number_changes.tsv (P12 fraction rows)",
+  "replacement": "- At the canonical elements, P12 already shows 45% of the adult H2AK119ub gain and 33.5% of the H3K27ac loss."
+ },
+ {
+  "id": "S32",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "appears in H2AK119ub (Ctrl3), H3K27me3 (Ctrl2) and adult RNA (Ctrl6, which expresses cre).",
+  "problem": "As R29: Ctrl3 = RNA Ctrl6 is supported by SNP identity; the H3K27me3 Ctrl2 link rests on the shared label and Cre carriage (inferred). Cole's note concerns the CUT&RUN library; RNA cannot determine Ctrl6's Bap1 state.",
+  "source": "reviews/opus_audit/provenance/verify/README.md (PROV-5); reviews/opus_audit/snp_blocks/README.md §5; reviews/opus_audit/genotype_sweep_dna_hic_rna/verify/README.md (G1)",
+  "replacement": "appears in H2AK119ub (Ctrl3) and adult RNA (Ctrl6, which expresses cre; matched by SNPs), and probably in H3K27me3 (Ctrl2; shared label and Cre carriage)."
+ },
+ {
+  "id": "S33",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "The factor is genotype-systematic, not \"small, non-compensating\"",
+  "problem": "The quotation marks suggest manuscript wording, but Methods line 499 says the factors were 'small, generally requiring corrections of less than 10%' and that 'the scaling is not compensating for a global shift'. 'small, non-compensating' is a paraphrase.",
+  "source": "repos/astra-sources/research/bap1-paper.md line 499",
+  "replacement": "The factor is genotype-systematic (about −0.28 for H2AK119ub), whereas the Methods call the factors \"small\" (\"less than 10%\") and say the scaling \"is not compensating for a global shift\""
+ },
+ {
+  "id": "S34",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "| Fig 1 dPC1–dK119ub TAD correlation | Scale-dependent strength (−0.13 → −0.03 to −0.11) |",
+  "problem": "The offset_consumers verifier downgraded this to a note: the lab's Figure1_compute.ipynb (lines 74–75) marks `f1_correlations` as a legacy table for dropped panels that 'aren't used', so no current Hi-C paper claim depends on it.",
+  "source": "reviews/opus_audit/offset_consumers/verify/README.md (OC-Q2 and proposed correction 2)",
+  "replacement": "| Fig 1 dPC1–dK119ub TAD correlation (legacy table for dropped panels; no current claim uses it) | Scale-dependent strength (−0.13 → −0.03 to −0.11) |"
+ },
+ {
+  "id": "S35",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "  - The late/early H3K27ac sign reversal fits a uniform compression of the late–early difference.",
+  "problem": "The astra_timing verifier (AT2, partly confirmed): the sign reversal follows from the control ratio's own sign reversal, but a constant fraction is not established. The 'predicted −0.98' is algebra rather than a test, and whether the fractional loss differs by age depends on the statistic and the assumed background.",
+  "source": "reviews/opus_audit/astra_timing/verify/README.md (AT2)",
+  "replacement": "  - The late/early H3K27ac sign reversal follows from the control ratio's own sign reversal: mutants retain a smaller share of the late–early difference at both ages. Whether that share differs by age is not identified."
+ },
+ {
+  "id": "S25",
+  "severity": "minor",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Library level excludes about one-quarter; an ESC-sized depletion is still excluded",
+  "problem": "As R19: the library-level interval excludes depletions larger than about 27% of the ESC contrast.",
+  "source": "reviews/opus_audit/code_delegates_2/verify/README.md (CD2-1)",
+  "replacement": "Library level excludes depletions larger than about one-quarter (27%) of the ESC contrast; an ESC-sized depletion is still excluded"
+ },
+ {
+  "id": "S26",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "with near-control Cre signal, a diluted mutant",
+  "problem": "The genotype verifier asks for 'low Cre-transgene signal' (the Cre markers are accessibility-weighted). ATAC_mut1's Atoh1 marker is 5.08 against controls 2.77–4.23 and mutants 11.2–14.9; the snp_blocks verifier puts its Cre reads at about 32% of the other mutants and calls its DNA a mixture. Admixture and a germline deleted allele cannot be told apart without lab records.",
+  "source": "reviews/opus_audit/genotype_sweep_chromatin/verify/README.md (GSC-2); reviews/opus_audit/snp_blocks/verify/README.md (SNP2)",
+  "replacement": "with low Cre-transgene signal (about a third of the other mutants'), a diluted mutant whose DNA is a mixture"
+ },
+ {
+  "id": "S27",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "True only for 401 bp windows; full peaks about 2.1-fold",
+  "problem": "The diffbind_runs verifier gives 2.24 (P12) and 2.10 (adult) for full peaks.",
+  "source": "reviews/opus_audit/diffbind_runs/verify/README.md line 45",
+  "replacement": "True only for 401 bp windows; full peaks 2.1–2.2-fold more down"
+ },
+ {
+  "id": "S28",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "Context counts reflect feature number, information and overlap;",
+  "problem": "The meth_result4 verifier: information alone does not explain the short-feature differences; the fit closes only after adding control (baseline) methylation, itself a property of each context.",
+  "source": "reviews/opus_audit/meth_result4/verify/README.md (R4 'Counts mostly reflect feature number and information')",
+  "replacement": "Context counts reflect feature number, information, baseline methylation and overlap;"
+ },
+ {
+  "id": "S29",
+  "severity": "note",
+  "file": "reviews/opus_audit/SUMMARY.md",
+  "quote": "The percentile (\"rnorm\") rule produced nearly every plotted CUT&RUN track (220/238)",
+  "problem": "As R06: 220 of 238 plotted tracks lie on the 0.01 output grid; the 238 include 12 ATAC tracks.",
+  "source": "reviews/opus_audit/offset_marks/README.md ('Signatures (chr19)')",
+  "replacement": "The percentile (\"rnorm\") rule produced nearly every plotted CUT&RUN track (220 of 238 plotted tracks lie on its 0.01 grid; the rest are 12 ATAC, 2 P12 H3K4me3 references and 4 averaged proxies)"
+ }
+]

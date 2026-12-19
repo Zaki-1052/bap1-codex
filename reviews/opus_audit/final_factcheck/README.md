@@ -7,11 +7,11 @@ Delegate of primary Opus, December 19, 2026, 22:00–22:30 UTC. I read only outs
 
 **Precedence.** Verifier report, then post-rerun value, then unit README, then register, then hypotheses.
 
-**Versions checked.** Both targets changed during the check, at 22:08 UTC (commit `f29e5be`, snp_blocks wording). Every quote was re-checked against the new versions, the last time at about 22:30.
+**Versions checked.** Both targets changed during the check. At 22:08 UTC (commit `f29e5be`) both took new snp_blocks wording, and at 22:29 (commit `f162843`) the report took a RING1B wording fix. Every quote was re-checked against the newest versions.
 
 | File | md5 checked |
 |---|---|
-| `OPUS_REPORT.md` | `9d0677a4396e2cbef42576c4e7821958` |
+| `OPUS_REPORT.md` | `ca7266eb3251f5960df844ebb688131a` |
 | `reviews/opus_audit/SUMMARY.md` | `8e04add30aa9917906763b98d01646a0` |
 
 **Verifier reports consulted.** There are 38 unit `verify/` folders.
@@ -21,13 +21,13 @@ Delegate of primary Opus, December 19, 2026, 22:00–22:30 UTC. I read only outs
   - rederive_offsets_background, fix_rerun and offset_marks;
   - gst_runs, upstream, provenance and genotype_sweep_chromatin (GSC-2/3);
   - genotype_sweep_dna_hic_rna, me3_matching, norm_literature and chipseeker;
-  - astra_timing, astra_trans, astra_unreviewed, seacr_adult and coverage_matrix.
-- **Searched for specific numbers:** code_delegates_1, code_delegates_2, rederive_me3_compartment, crossmark_diffbind, diffbind_runs, norm_compare, factcheck and meth_result4.
+  - astra_timing, astra_unreviewed and seacr_adult.
+- **Searched for specific numbers:** code_delegates_1, code_delegates_2, rederive_me3_compartment, crossmark_diffbind, diffbind_runs, norm_compare, factcheck, meth_result4, astra_trans and coverage_matrix (for the last two I saw only script and number tables, not verdicts).
 - **align_filters:** only a draft (22:16 UTC, results still running), used to establish that state.
 
 ## Result
 
-**[issues.tsv](issues.tsv) holds 67 issues: 45 minor and 22 notes. None changes a headline conclusion.**
+**[issues.tsv](issues.tsv) holds 70 issues: 45 minor and 25 notes. None changes a headline conclusion.** The same list is in [issues.json](issues.json).
 - Each row gives the exact quote, the problem, the source and replacement text.
 - [build_issues.py](code/build_issues.py) checks that every quote occurs exactly once in its file ([log](logs/build_issues.log)).
 - Three rows are not literal text replacements:
@@ -86,7 +86,7 @@ Delegate of primary Opus, December 19, 2026, 22:00–22:30 UTC. I read only outs
 **Formatting**
 - **S06.** A blank line detaches the ATAC row from its table.
 
-### Notes (22)
+### Notes (25)
 
 **Wording refinements**
 - excess versus raw gain at low-acetylation bins (R21);
@@ -108,6 +108,10 @@ Delegate of primary Opus, December 19, 2026, 22:00–22:30 UTC. I read only outs
 - a paraphrase shown in quotation marks (S33);
 - 7H mechanism (S18);
 - the code-fix wording (R20).
+
+**RING1B wording**
+- the 3v3 RING1B loss excess needs both library-size factors and kept duplicates; it flips after deduplication too (R32, S36);
+- the defence row calls scaled ub-down "not established", where section C and the verifier say "borderline" (R33).
 
 ## Checked and correct
 

@@ -1,0 +1,40 @@
+[2026-12-19 22:47:07 UTC] start
+-- archived lab calls (FDR<0.05)
+250823_Bap1_early_K119ub: rows 39337 calls 2838 up 2568 down 270
+260929_adult_Ring1B_3rep: rows 17175 calls 1850 up 789 down 1061
+260806_MeCP2_adult_filtered_final: rows 36804 calls 8248 up 6483 down 1765
+261012_Milo_K119ub_ctrl_dev_diffbind: rows 40830 calls 25517 up 12400 down 13117
+261011_Milo_H2AK119ub_ctrl_dev_diffbind: rows 17877 calls 11921 up 6263 down 5658
+261008_P12K119ub_originaldb: rows 39456 calls 6 up 6 down 0
+-- MeCP2 adult run, chr8:30,000,000-43,000,000
+block sites 133 calls 44 up 43
+-- MeCP2 lab broadPeak files: columns, peaks (all / chr1-19XY), -log10 q mass
+250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L005_aligned_reads_peaks_subtracted.bed ncol 9; peaks 56636 main 56493 min_-log10q 1.011 frac_-log10q<2 0.669
+250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L005_aligned_reads_peaks_subtracted.bed ncol 9; peaks 62422 main 62281 min_-log10q 1.007 frac_-log10q<2 0.570
+-- lab MACS2 redundant rates (RING1B 260810 narrow dedup runs; MeCP2 S1/S2 broad dedup runs)
+sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.dedup.macs2: Redundant rate of treatment: 0.42
+sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.dedup.macs2: Redundant rate of treatment: 0.77
+sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.dedup.macs2: Redundant rate of treatment: 0.66
+sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.dedup.macs2: Redundant rate of treatment: 0.72
+sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.dedup.macs2: Redundant rate of treatment: 0.81
+sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.dedup.macs2: Redundant rate of treatment: 0.58
+250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L005_aligned_reads.broad.dedup.macs2: Redundant rate of treatment: 0.14
+250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L005_aligned_reads.broad.dedup.macs2: Redundant rate of treatment: 0.17
+-- samtools markdup -r: records removed
+sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam removed 0.4162 (in 42488994 out 24804020)
+sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam removed 0.7633 (in 46781852 out 11073068)
+sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam removed 0.6528 (in 41067046 out 14260518)
+sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam removed 0.7102 (in 31118470 out 9018022)
+sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam removed 0.8027 (in 51194288 out 10102052)
+sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam removed 0.5703 (in 23906110 out 10273338)
+sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.markdup_stats.txt:ESTIMATED_LIBRARY_SIZE: 17794535
+sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.markdup_stats.txt:ESTIMATED_LIBRARY_SIZE: 5624421
+sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.markdup_stats.txt:ESTIMATED_LIBRARY_SIZE: 7653488
+sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.markdup_stats.txt:ESTIMATED_LIBRARY_SIZE: 4676951
+sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.markdup_stats.txt:ESTIMATED_LIBRARY_SIZE: 5084113
+sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.markdup_stats.txt:ESTIMATED_LIBRARY_SIZE: 5924505
+-- RING1B mutant/control log2 library-size ratio per pair (DiffBind MAPQ>=15 reads), before and after dedup
+pair 1: before +0.147 after -1.203 shift -1.349
+pair 2: before -0.407 after -0.681 shift -0.274
+pair 3: before -1.139 after +0.016 shift +1.155
+[2026-12-19 22:47:08 UTC] end
