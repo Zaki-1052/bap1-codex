@@ -1,7 +1,7 @@
 <!-- research/memory/MEMORY.md -->
 # BAP1 research memory
 
-**Latest state December 19 02:40 UTC.** [Handoff](handoffs/after_orientation.md) · [priorities](handoffs/after_sequence.md) · [STATUS](../STATUS.md) · [CONTINUATION](../CONTINUATION.md). Investigator thread 01a2892e-247f-7590-a929-97837dfa3737. [Hypothesis register](hypotheses.md).
+**Latest state December 19 03:06 UTC.** [Prediction in deep EM-seq](../investigations/em_strands/plan.md) and [first results](../logs/em_prediction.log). [Handoff](handoffs/after_orientation.md) · [priorities](handoffs/after_sequence.md) · [STATUS](../STATUS.md) · [CONTINUATION](../CONTINUATION.md). Investigator thread 01a2892e-247f-7590-a929-97837dfa3737. [Hypothesis register](hypotheses.md).
 * [New opposing-strand signal](../investigations/direction/README.md) · [Mixture inequality](../investigations/direction/mixture.md) · [5hmCG breakdown](../investigations/sequence/composition.md) · [Claude assessment](../reviews/direction/assessment.md) · [Independent pilot audit](../reviews/strand_audit/README.md) · [Nanopore](../investigations/nanopore/README.md) · [Latest request](communications.md).
 
 * [Sequence and DNA state](../investigations/sequence/README.md) · [Primary evidence and calibration](../investigations/sequence/methods.md) · [Published cortical controls under re-evaluation](../investigations/sequence/em_check.md) · [Literature](../literature/sequence.md) · [Independent mouse nanopore](../investigations/nanopore/holdout.md)
@@ -22,3 +22,5 @@
 * Prior [after-counts roadmap](handoffs/after_counts.md) and [trajectory roadmap](handoffs/after_trajectory.md) preserve rationale for the earlier stages. Historical versions of this index are in Git.
 
 The main system is nuclear-enriched Math1-Cre cerebellum. Keep forebrain phenotypes separate. These are genomic relationships in bulk experiments. Preserve uncertainty about cell mixture, causality and temporal order. Twenty-four individual mice contributed to both the adult evoC and EM pools, twelve also have K36 data, all four WGBS pilot animals are among the 24. Exact adult ages differ across experiments and the P12 DNA cohort includes three animals with 11 elapsed days. K36me2 S8's submission conflicts with preparation. The transgene evidence supports mutant, with both versions of side analyses retained. GST is an exogenous affinity reagent. A change in steady-state composition does not directly measure chemical flux or DNMT3A recruitment.
+
+At 02:47 UTC see [STATUS](../STATUS.md) for updates. The P39 extraction, same_sites and discordant commands are complete (g11:1728 and :1938). New P0 extraction, last lab Ub 66 and negative controls on strands are underway. /root/mixture_critique 01a28c2d-e6b7-7cc0-a4d2-ad23a8fedd8d is reviewing the mixture argument. No new messages at the 02:41 check.

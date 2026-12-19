@@ -1,0 +1,44 @@
+2026-12-19T02:45:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/offsets.py 
+1f880e3ad80e790feae7ab0a6fef55d41c7cb29f145b762bf99ad55e4ae2d7aa  research/investigations/direction/offsets.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+ambiguous flanks 0 1019291
+fit He 1
+fit He 2
+fit Li 1
+fit Li 2
+fit control 1
+fit mutant 1
+fit common_adjusted 1
+fit common_raw 1
+fit control 2
+fit mutant 2
+fit common_adjusted 2
+fit common_raw 2
+21bp estimate reproduces pilot regression -1.7928511069097592
+omissions d91fbc23a86ecf684ec7933f9d5cb2ff7fd35c4f7a8788a47c034c1f73bf5923
+         source pair group  center  center_min  center_max  control_min  control_max  control_mean  control_median  n_controls  n_more_negative  n_as_large  center_vs_control_mean     lo     hi
+             He    1  gain  -3.814      -3.818      -3.794       -0.366        0.048        -0.069          -0.036          18                0           0                  -3.744 -3.817 -3.672
+             He    2  gain  -3.519      -3.522      -3.503       -0.294        0.046        -0.046          -0.006          18                0           0                  -3.473 -3.530 -3.416
+             He both  gain  -3.666      -3.670      -3.649       -0.327        0.026        -0.058          -0.023          18                0           0                  -3.608 -3.651 -3.566
+             Li    1  gain  -0.830      -0.835      -0.820       -0.217        0.003        -0.121          -0.128          18                0           0                  -0.710 -0.769 -0.650
+             Li    2  gain  -0.825      -0.828      -0.816       -0.175       -0.015        -0.108          -0.120          18                0           0                  -0.717 -0.760 -0.674
+             Li both  gain  -0.828      -0.831      -0.818       -0.196       -0.006        -0.114          -0.118          18                0           0                  -0.713 -0.758 -0.669
+common_adjusted    1  gain  -1.970      -1.988      -1.941       -0.322        0.259        -0.029           0.003          18                0           0                  -1.941 -2.690 -1.192
+common_adjusted    2  gain  -1.966      -2.051      -1.929       -0.881        0.733        -0.146          -0.069          18                0           0                  -1.819 -3.035 -0.604
+common_adjusted both  gain  -1.968      -2.004      -1.940       -0.392        0.287        -0.088          -0.080          18                0           0                  -1.880 -2.672 -1.089
+     common_raw    1  gain  -1.607      -1.634      -1.591       -0.126        0.585         0.284           0.298          18                0           0                  -1.891 -2.682 -1.101
+     common_raw    2  gain  -1.061      -1.170      -1.020       -0.541        1.292         0.402           0.415          18                0           2                  -1.463 -2.653 -0.273
+     common_raw both  gain  -1.334      -1.390      -1.310       -0.093        0.767         0.343           0.292          18                0           0                  -1.677 -2.467 -0.887
+        control    1  gain   4.017       3.991       4.027       -0.116        0.639         0.176           0.150          18               18           0                   3.841  3.285  4.397
+        control    2  gain   4.102       4.070       4.114       -0.222        0.663         0.202           0.220          18               18           0                   3.900  3.346  4.454
+        control both  gain   4.059       4.031       4.068       -0.085        0.639         0.189           0.149          18               18           0                   3.870  3.447  4.294
+         mutant    1  gain   2.135       2.112       2.147       -0.266        0.355         0.064           0.069          18               18           0                   2.072  1.780  2.363
+         mutant    2  gain   2.399       2.343       2.429       -0.581        1.966         0.289           0.153          18               18           0                   2.110  0.066  4.154
+         mutant both  gain   2.267       2.235       2.286       -0.286        1.093         0.176           0.108          18               18           0                   2.091  1.002  3.180
+          pilot    1  gain  -1.881      -1.889      -1.863       -0.467        0.172        -0.112          -0.123          18                0           0                  -1.769 -2.437 -1.102
+          pilot    2  gain  -1.703      -1.745      -1.650       -0.746        1.347         0.087          -0.052          18                0           0                  -1.790 -3.877  0.297
+          pilot both  gain  -1.792      -1.816      -1.765       -0.580        0.735        -0.013          -0.037          18                0           0                  -1.780 -2.890 -0.669
+exit 0 at 2026-12-19T02:47:26Z

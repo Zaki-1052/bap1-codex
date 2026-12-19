@@ -1,0 +1,98 @@
+2026-12-19T02:47:07Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/flank_basis.py all 
+523d79d473ac59350e2a7f31ffe1d0fb83f94cbeaa37e6939c383d7d0682329b  research/investigations/direction/flank_basis.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+verified population coefficients in point and conditional models
+SD original [0.         1.65492503 1.67588186 0.66530516 1.23945492] partition [0.         1.67588186 0.66530516 1.23945492 1.24761349 0.77735162]
+WGBS standard 32 0
+WGBS deep 64 0
+TAB standard 96 0
+TAB deep 128 0
+Li39 standard 160 0
+Li39 deep 192 0
+pilot standard 208 0
+nano_T standard 224 0
+nano_H standard 240 0
+nano_M standard 256 0
+term                                    A  A_after_bases     TM  additive  residual
+dataset group           effect                                                     
+Li39    gain            control     0.849          0.284 -1.788     1.133     0.180
+                        difference -0.877         -0.299  0.966    -1.161    -0.210
+                        pair1      -0.877         -0.288  0.974    -1.166    -0.195
+                        pair2      -0.878         -0.310  0.957    -1.155    -0.224
+                        perturbed  -0.029         -0.015 -0.822    -0.028    -0.030
+        gain_minus_loss control     0.491          0.167  0.197     0.641     0.126
+                        difference -0.470         -0.119  0.464    -0.641    -0.058
+                        pair1      -0.448         -0.078  0.310    -0.628    -0.014
+                        pair2      -0.492         -0.160  0.618    -0.653    -0.102
+                        perturbed   0.021          0.047  0.661     0.000     0.068
+        loss            control     0.358          0.117 -1.985     0.492     0.054
+                        difference -0.408         -0.180  0.502    -0.520    -0.152
+                        pair1      -0.429         -0.209  0.665    -0.538    -0.182
+                        pair2      -0.386         -0.150  0.339    -0.502    -0.122
+                        perturbed  -0.050         -0.063 -1.483    -0.028    -0.098
+TAB     gain            control     2.166          0.525  1.602     2.920     0.409
+                        difference -0.490         -0.151  0.692    -0.640    -0.141
+                        pair1      -0.498         -0.152  0.740    -0.650    -0.144
+                        pair2      -0.482         -0.149  0.645    -0.629    -0.139
+                        perturbed   1.676          0.374  2.294     2.281     0.268
+        gain_minus_loss control     1.440          0.501  2.463     1.852     0.457
+                        difference  0.051         -0.039  0.077     0.109    -0.069
+                        pair1       0.045         -0.046  0.121     0.107    -0.083
+                        pair2       0.057         -0.031  0.034     0.111    -0.055
+                        perturbed   1.491          0.462  2.540     1.961     0.388
+        loss            control     0.726          0.024 -0.861     1.068    -0.047
+                        difference -0.541         -0.112  0.615    -0.748    -0.072
+                        pair1      -0.544         -0.106  0.619    -0.757    -0.060
+                        pair2      -0.539         -0.118  0.611    -0.740    -0.085
+                        perturbed   0.185         -0.088 -0.246     0.320    -0.120
+WGBS    gain            control     5.545          2.015 -2.953     7.221     1.689
+                        difference -3.667         -1.298  0.673    -4.764    -1.144
+                        pair1      -3.815         -1.347  0.694    -4.958    -1.186
+                        pair2      -3.519         -1.249  0.652    -4.569    -1.102
+                        perturbed   1.878          0.718 -2.280     2.458     0.545
+        gain_minus_loss control     4.305          1.779  1.253     5.469     1.599
+                        difference -2.628         -1.027 -1.919    -3.332    -0.988
+                        pair1      -2.706         -0.974 -1.945    -3.476    -0.912
+                        pair2      -2.551         -1.079 -1.894    -3.188    -1.064
+                        perturbed   1.676          0.752 -0.666     2.137     0.610
+        loss            control     1.240          0.236 -4.206     1.752     0.090
+                        difference -1.038         -0.271  2.592    -1.431    -0.155
+                        pair1      -1.110         -0.373  2.638    -1.482    -0.273
+                        pair2      -0.967         -0.169  2.545    -1.381    -0.038
+                        perturbed   0.202         -0.035 -1.614     0.321    -0.065
+nano_H  gain            average     1.372          0.528  1.019     1.726     0.539
+        gain_minus_loss average     1.311          0.453  2.082     1.697     0.402
+        loss            average     0.062          0.074 -1.063     0.029     0.137
+nano_M  gain            average     3.258          1.412 -3.993     4.150     1.155
+        gain_minus_loss average     2.902          1.140 -1.161     3.713     0.985
+        loss            average     0.356          0.273 -2.832     0.437     0.169
+nano_T  gain            average     4.630          1.940 -2.974     5.876     1.693
+        gain_minus_loss average     4.212          1.593  0.921     5.410     1.387
+        loss            average     0.418          0.347 -3.895     0.466     0.306
+pilot   gain            control     4.068          2.062 -3.312     5.096     1.757
+                        difference -1.796         -0.511  0.551    -2.395    -0.489
+                        pair1      -1.886         -1.618  1.035    -2.048    -1.575
+                        pair2      -1.707          0.596  0.066    -2.742     0.596
+                        perturbed   2.271          1.550 -2.762     2.701     1.267
+        gain_minus_loss control     3.403          2.894  0.368     3.685     2.737
+                        difference  0.727         -1.708  3.132     1.742    -1.439
+                        pair1      -2.162         -2.711 -0.853    -1.850    -2.855
+                        pair2       3.615         -0.706  7.116     5.335    -0.023
+                        perturbed   4.129          1.185  3.500     5.427     1.298
+        loss            control     0.665         -0.832 -3.680     1.411    -0.980
+                        difference -2.523          1.197 -2.581    -4.137     0.950
+                        pair1       0.276          1.092  1.888    -0.198     1.280
+                        pair2      -5.322          1.302 -7.050    -8.077     0.619
+                        perturbed  -1.858          0.365 -6.262    -2.726    -0.030
+exit 0 at 2026-12-19T02:52:49Z

@@ -1,0 +1,138 @@
+2026-12-19T03:06:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/em_strands/reproduce.R 
+4e8420f66c9344aa404159963651a97bbeb2372a528845520172033244f09ac2  research/investigations/em_strands/reproduce.R
+Loading required package: GenomeInfoDb
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+Loading required package: GenomicRanges
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Warning message:
+package ‘Rsamtools’ was built under R version 4.4.3 
+[1] "A"                    "4.92805796170614e-12"
+[1] "B"                    "4.95103957831589e-13"
+[1] "TM"                   "4.95048446680357e-12"
+[1] "D1"                   "4.92650364947167e-12"
+[1] "shift_A"              "4.43894920820753e-13"
+[1] "shift_TM"             "4.97671348576034e-13"
+    group coverage  sample         A
+1    gain    each1 ctrl_F1 3.8977796
+2    loss    each1 ctrl_F1 0.8142831
+3  stable    each1 ctrl_F1 0.4203225
+4    gain    each3 ctrl_F1 3.8939305
+5    loss    each3 ctrl_F1 0.8299050
+6  stable    each3 ctrl_F1 0.4280918
+7    gain    each1 ctrl_F2 4.0459878
+8    loss    each1 ctrl_F2 0.8235772
+9  stable    each1 ctrl_F2 0.4058259
+10   gain    each3 ctrl_F2 4.0479233
+11   loss    each3 ctrl_F2 0.8213273
+12 stable    each3 ctrl_F2 0.4083641
+13   gain    each1 ctrl_M1 4.0566448
+14   loss    each1 ctrl_M1 0.6351364
+15 stable    each1 ctrl_M1 0.4733562
+16   gain    each3 ctrl_M1 4.0760331
+17   loss    each3 ctrl_M1 0.6854386
+18 stable    each3 ctrl_M1 0.5137335
+19   gain    each1 ctrl_M2 4.2594012
+20   loss    each1 ctrl_M2 0.7581783
+21 stable    each1 ctrl_M2 0.3954268
+22   gain    each3 ctrl_M2 4.2687477
+23   loss    each3 ctrl_M2 0.7762184
+24 stable    each3 ctrl_M2 0.4011170
+25   gain    each1  mut_F1 2.4681163
+26   loss    each1  mut_F1 0.4968413
+27 stable    each1  mut_F1 0.2337277
+28   gain    each3  mut_F1 2.4769579
+29   loss    each3  mut_F1 0.4953399
+30 stable    each3  mut_F1 0.2332584
+31   gain    each1  mut_F2 2.5401406
+32   loss    each1  mut_F2 0.5421446
+33 stable    each1  mut_F2 0.1053079
+34   gain    each3  mut_F2 2.5602628
+35   loss    each3  mut_F2 0.5200470
+36 stable    each3  mut_F2 0.1194186
+37   gain    each1  mut_M1 2.5324332
+38   loss    each1  mut_M1 0.5793723
+39 stable    each1  mut_M1 0.2431712
+40   gain    each3  mut_M1 2.5407627
+41   loss    each3  mut_M1 0.6053402
+42 stable    each3  mut_M1 0.2680505
+43   gain    each1  mut_M2 2.7845820
+44   loss    each1  mut_M2 0.5687385
+45 stable    each1  mut_M2 0.2976384
+46   gain    each3  mut_M2 2.7834533
+47   loss    each3  mut_M2 0.5681138
+48 stable    each3  mut_M2 0.2965266
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] Rsamtools_2.22.0     Biostrings_2.74.0    XVector_0.46.0      
+[4] GenomicRanges_1.58.0 GenomeInfoDb_1.42.0  IRanges_2.40.0      
+[7] S4Vectors_0.44.0     BiocGenerics_0.52.0  readxl_1.4.5        
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.6.5             crayon_1.5.3            httr_1.4.7             
+ [4] cli_3.6.5               rlang_1.1.6             UCSC.utils_1.2.0       
+ [7] jsonlite_2.0.0          glue_1.8.0              cellranger_1.1.0       
+[10] tibble_3.3.0            bitops_1.0-9            lifecycle_1.0.4        
+[13] compiler_4.4.2          codetools_0.2-20        rematch_2.0.0          
+[16] pkgconfig_2.0.3         BiocParallel_1.40.0     R6_2.6.1               
+[19] pillar_1.11.1           parallel_4.4.2          GenomeInfoDbData_1.2.13
+[22] magrittr_2.0.4          tools_4.4.2             zlibbioc_1.52.0        
+exit 0 at 2026-12-19T03:08:34Z

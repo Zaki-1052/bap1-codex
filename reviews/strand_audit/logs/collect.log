@@ -1,0 +1,308 @@
+Started 2026-12-19T02:21:39+00:00
+/data2/codex/work/environments/astra/bin/python -u collect.py
+0054a0eed044228e6b7f0a22242af8870da795c8431fb1b333d6d4fad3bdcbe7  collect.py
+da0864e316afd764bd44c4f8509e9656b3a472378edaf2877c316affc0ff715d  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 0.24.1 20.0.0
+/data2/codex/repos/mariner_hi-c/biomodal/qc-compare/wgbs/bismark/methylation_calls/methylation_coverage/Bap1_Math1_ctrl_3139_1_val_1_bismark_bt2_pe.deduplicated.bismark.cov.gz 3f498311be9b768d683163f5f334ffca6f7a972c69f79b2155d33f4c630336c2
+ctrl_3139 m/u totals 9825150 2299095 9825150 2299095
+ctrl_3139 autosomal records 9139995
+/data2/codex/repos/mariner_hi-c/biomodal/qc-compare/wgbs/bismark/methylation_calls/methylation_coverage/Bap1_Math1_mut_3391_1_val_1_bismark_bt2_pe.deduplicated.bismark.cov.gz fb26f88e491b5abe30772926052ae9713f2f57717afaec4fb15579ca00b844cf
+mut_3391 m/u totals 9263443 2424868 9263443 2424868
+mut_3391 autosomal records 9179288
+/data2/codex/repos/mariner_hi-c/biomodal/qc-compare/wgbs/bismark/methylation_calls/methylation_coverage/Bap1_Math1_ctrl_3200_1_val_1_bismark_bt2_pe.deduplicated.bismark.cov.gz 40febc70267bf918440e9b0819a3257e517ef5b0b54f7668c666c56c1388fe98
+ctrl_3200 m/u totals 7473135 1717670 7473135 1717670
+ctrl_3200 autosomal records 6976285
+/data2/codex/repos/mariner_hi-c/biomodal/qc-compare/wgbs/bismark/methylation_calls/methylation_coverage/Bap1_Math1_mut_3201_1_val_1_bismark_bt2_pe.deduplicated.bismark.cov.gz 8427123186a126c57081dbe223eec11d854269f900ff72b7313d8de3bf5a1f99
+mut_3201 m/u totals 2381673 538331 2381673 538331
+mut_3201 autosomal records 2360230
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/retained/sequence/chr1.npz c172b0ad343078ac4c3717b76d3ec018e7de2d9de7d8ad28e54fb9cdcbaf5260
+/data2/codex/work/retained/acquisition/tiles/chr1.parquet 7bf9eb51eeb56741bc51e82c09add14dafe2da7a8b659cf0989b7f9259a6077c
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/strand_audit/collect.py", line 113, in <module>
+    combine()
+  File "/data2/codex/research/reviews/strand_audit/collect.py", line 68, in combine
+    x=pd.read_parquet(tilesource,columns=names,use_threads=False)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parquet.py", line 669, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parquet.py", line 265, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1824, in read_table
+    return dataset.read(columns=columns, use_threads=use_threads,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1475, in read
+    table = self._dataset.to_table(
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/_dataset.pyx", line 579, in pyarrow._dataset.Dataset.to_table
+  File "pyarrow/_dataset.pyx", line 415, in pyarrow._dataset.Dataset.scanner
+  File "pyarrow/_dataset.pyx", line 3676, in pyarrow._dataset.Scanner.from_dataset
+  File "pyarrow/_dataset.pyx", line 3589, in pyarrow._dataset.Scanner._make_scan_options
+  File "pyarrow/_dataset.pyx", line 3539, in pyarrow._dataset._populate_builder
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+pyarrow.lib.ArrowInvalid: No match for FieldRef.Name(repeats) in chrom: string
+start: int32
+end: int32
+n: int32
+masked_cg: int32
+visible: int32
+gc: int32
+nN: int32
+nref: int64
+cre: bool
+cre_wide: bool
+artifact: bool
+artifact_wide: bool
+gaps: bool
+gaps_wide: bool
+clean: bool
+wide: bool
+ring_tested: bool
+ring_gain: bool
+ring_loss: bool
+ub_tested: bool
+ub_gain: bool
+ub_loss: bool
+atac_tested: bool
+atac_gain: bool
+atac_loss: bool
+ac_tested: bool
+ac_gain: bool
+ac_loss: bool
+me3_tested: bool
+me3_gain: bool
+me3_loss: bool
+s30_11: int8
+n_early_11: int32
+n_adult_11: int32
+s30_12: int8
+n_early_12: int32
+n_adult_12: int32
+s30_21: int8
+n_early_21: int32
+n_adult_21: int32
+s30_22: int8
+n_early_22: int32
+n_adult_22: int32
+s50_11: int8
+s50_12: int8
+s50_21: int8
+s50_22: int8
+n5: int32
+mc0: float
+hmc0: float
+total0: float
+mc1: float
+hmc1: float
+total1: float
+mc2: float
+hmc2: float
+total2: float
+mc3: float
+hmc3: float
+total3: float
+mc4: float
+hmc4: float
+total4: float
+mc5: float
+hmc5: float
+total5: float
+mc6: float
+hmc6: float
+total6: float
+mc7: float
+hmc7: float
+total7: float
+mc8: float
+hmc8: float
+total8: float
+mc9: float
+hmc9: float
+total9: float
+mc10: float
+hmc10: float
+total10: float
+mc11: float
+hmc11: float
+total11: float
+mc12: float
+hmc12: float
+total12: float
+mc13: float
+hmc13: float
+total13: float
+mc14: float
+hmc14: float
+total14: float
+mc15: float
+hmc15: float
+total15: float
+cov0: int32
+pooled0: float
+cov1: int32
+pooled1: float
+cov2: int32
+pooled2: float
+cov3: int32
+pooled3: float
+cov4: int32
+pooled4: float
+cov5: int32
+pooled5: float
+cov6: int32
+pooled6: float
+cov7: int32
+pooled7: float
+cov8: int32
+pooled8: float
+cov9: int32
+pooled9: float
+cov10: int32
+pooled10: float
+cov11: int32
+pooled11: float
+cov12: int32
+pooled12: float
+cov13: int32
+pooled13: float
+cov14: int32
+pooled14: float
+cov15: int32
+pooled15: float
+__fragment_index: int32
+__batch_index: int32
+__last_in_fragment: bool
+__filename: string
+Ended 2026-12-19T02:23:18+00:00 exit=1
+Started 2026-12-19T02:23:41+00:00
+STRAND_REUSE=1
+/data2/codex/work/environments/astra/bin/python -u collect.py
+802b73d15d1be9de84525fdf614bfb590709f2100a2ebf6b496e8490ca63907d  collect.py
+1bd6e83a9f833b614c99f7a3ddb537cc0a4aa71617079ee85de37f60c690e120  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 0.24.1 20.0.0
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/retained/sequence/chr1.npz c172b0ad343078ac4c3717b76d3ec018e7de2d9de7d8ad28e54fb9cdcbaf5260
+/data2/codex/work/retained/acquisition/tiles/chr1.parquet 7bf9eb51eeb56741bc51e82c09add14dafe2da7a8b659cf0989b7f9259a6077c
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/strand_audit/collect.py", line 113, in <module>
+    combine()
+  File "/data2/codex/research/reviews/strand_audit/collect.py", line 86, in combine
+    np.testing.assert_array_equal(np.sort(given),win.start.to_numpy()[flag])
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 806, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+(shapes (5636,), (5639,) mismatch)
+ ACTUAL: array([  3400000,   5017500,   5021000, ..., 194683500, 194763000,
+       194781000], shape=(5636,), dtype=int32)
+ DESIRED: array([  3400000,   5017500,   5021000, ..., 194683500, 194763000,
+       194781000], shape=(5639,), dtype=int32)
+Ended 2026-12-19T02:23:47+00:00 exit=1
+Started 2026-12-19T02:24:02+00:00
+STRAND_REUSE=1
+/data2/codex/work/environments/astra/bin/python -u collect.py
+2f4b1983a801e8371697f547954df31daac483f64efbfad020276f226a3c1cc4  collect.py
+1bd6e83a9f833b614c99f7a3ddb537cc0a4aa71617079ee85de37f60c690e120  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 0.24.1 20.0.0
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/retained/sequence/chr1.npz c172b0ad343078ac4c3717b76d3ec018e7de2d9de7d8ad28e54fb9cdcbaf5260
+/data2/codex/work/retained/acquisition/tiles/chr1.parquet 7bf9eb51eeb56741bc51e82c09add14dafe2da7a8b659cf0989b7f9259a6077c
+chr1 ok
+/data2/codex/work/retained/sequence/chr2.npz b1d869c3d5c086cf914ba442b6a3efb5dd933de201d06fa7709886739dc296df
+/data2/codex/work/retained/acquisition/tiles/chr2.parquet e4edc98dcc190dc9cff353893c27a740adf7383c58804c55218a41124b7de6b6
+chr2 ok
+/data2/codex/work/retained/sequence/chr3.npz 0d6f83a5f62643d4d35f64207c257115e6048ab3485c7ace4b1a60208de58c61
+/data2/codex/work/retained/acquisition/tiles/chr3.parquet 13e56206a31a1591321ce5ee6c3b319685fce6dfdd5780e806c054953779897f
+chr3 ok
+/data2/codex/work/retained/sequence/chr4.npz b1eb99d223645db4d4782a37db790e7538edcce54b0d658cd040c21958d63907
+/data2/codex/work/retained/acquisition/tiles/chr4.parquet b8fd356961fb0ff04bcfaeeaf8b999edf664a190914c30a92780f9c63d3d7c24
+chr4 ok
+/data2/codex/work/retained/sequence/chr5.npz 72cf302867630b6cf5e79b8445484a2de4fb1ccdd81aeae367c9d1acedb574d2
+/data2/codex/work/retained/acquisition/tiles/chr5.parquet 3d77917d89c3d3f121a358d688b6bac2115f4535c728e53746c67dc56c0eccba
+chr5 ok
+/data2/codex/work/retained/sequence/chr6.npz 7baeb429496798718ea9d2192c57e272c6510d839d2b837101aa6a22bea8d956
+/data2/codex/work/retained/acquisition/tiles/chr6.parquet 70ecf0ecdf61021476994f311fc455bea15aa5a2a646cef434e9c00b101f6b21
+chr6 ok
+/data2/codex/work/retained/sequence/chr7.npz e8b0678a5a75ee5c2613bc5feccc69e51aa9f0f62b41809b31a6ae82ebaeb6ce
+/data2/codex/work/retained/acquisition/tiles/chr7.parquet 8dce8f7ea8d61db3142e825bdd0c17e64fe5a82a25154025ba57f1e7dcb3d00b
+chr7 ok
+/data2/codex/work/retained/sequence/chr8.npz a2974ac31f0c245e22f2f9ce44ced692b18d81b448d8fde5c304829429e17cf3
+/data2/codex/work/retained/acquisition/tiles/chr8.parquet 0805a16e32e89453494e86233853f0c26458d03dbcef4facf394e5357562b712
+chr8 ok
+/data2/codex/work/retained/sequence/chr9.npz 5fe16cc2c114e74330344778f81396bbd2e5b0dca33ebee88d4ae2671e80a52c
+/data2/codex/work/retained/acquisition/tiles/chr9.parquet 73aa46a73ef997842cdd86a4f12b6cbacfa2af57cf61aa2b2eed716c92d3ea71
+chr9 ok
+/data2/codex/work/retained/sequence/chr10.npz 45ed7fb1e55f2d4cef283448656e154b700d926b3533acd01f3365c66e5f663a
+/data2/codex/work/retained/acquisition/tiles/chr10.parquet 1aa482ae3875f6a9a07e0fa89b1f024b746810ecbc193d52fb7acaa7cd61d64b
+chr10 ok
+/data2/codex/work/retained/sequence/chr11.npz 31cd82bfd043a622732896ab6f90abe217e8f25de921ea8c28a05209fcd9e401
+/data2/codex/work/retained/acquisition/tiles/chr11.parquet 4970ddc117c8a06a0b116f527567f1da0f8bd51f2586b4152e100b637ee85693
+chr11 ok
+/data2/codex/work/retained/sequence/chr12.npz 77ad2272f1a0e7600cc5fc7c33cf790e202807c36cb559890a2b10fef26e9045
+/data2/codex/work/retained/acquisition/tiles/chr12.parquet 16fa4fc4407d2d949b88775590f520e7563fa6f0e9e21987e5e827cb10164b43
+chr12 ok
+/data2/codex/work/retained/sequence/chr13.npz 8d40dc3614dd8900e9ece7b6b1da05624729d0ed07ee5cd6fbf3fc6b87cf3b49
+/data2/codex/work/retained/acquisition/tiles/chr13.parquet 46de2f9fd92ba485de65db34aabada466d4d67479be16b8b11a123a7bee1a83e
+chr13 ok
+/data2/codex/work/retained/sequence/chr14.npz e7174f7521b59c1e0261ef1d2ff2248dcd67efe06bc52b3c4e920a93954e4159
+/data2/codex/work/retained/acquisition/tiles/chr14.parquet 4535d2dbaa43f02f350822515b21e3264a0d4a1bbd3b5a3e7d78448fef73c010
+chr14 ok
+/data2/codex/work/retained/sequence/chr15.npz a9c4f408aed55d35b52f86657e81e0259cb3ad3fd10247be1db534cd3ab98356
+/data2/codex/work/retained/acquisition/tiles/chr15.parquet 7ca3f7628825659adba3b432dcb26dc5102a44244884b9939d1490fcdb08e145
+chr15 ok
+/data2/codex/work/retained/sequence/chr16.npz 210029c31a08bee1e19fb409cdd26c1406fc5894dd6be539c31061a0b328847b
+/data2/codex/work/retained/acquisition/tiles/chr16.parquet 99f11df56524bf8f09a8aab1c75ed16fffe096613986a1c755de0da5319ee72d
+chr16 ok
+/data2/codex/work/retained/sequence/chr17.npz d06a21221a7b49e49bdb49df034ed16f292fe2ee44e5cb63c4252ef990ccbc75
+/data2/codex/work/retained/acquisition/tiles/chr17.parquet b10163d0a4252065e9599695e480a06bea0062a28964744c9b314f4dfacb98e8
+chr17 ok
+/data2/codex/work/retained/sequence/chr18.npz 4ded258f53533b09cbb6933c5e74ad80573a8f8272f5fd0fc63e007e86853276
+/data2/codex/work/retained/acquisition/tiles/chr18.parquet 471534775479b6e16db65a6b3f7724cf6140434d707c9638ad54788774e6891b
+chr18 ok
+/data2/codex/work/retained/sequence/chr19.npz 1d89def13d1b04f72b50fd7816d4cf364e03e67d42e6dadcc3526d0e1f059a2d
+Observed by reviewer at 2026-12-19T02:27:03+00:00. Session 19779 exited 143 during chr19 processing. Resume from logged completed chr1-18.
+Started 2026-12-19T02:27:03+00:00
+STRAND_REUSE=1
+STRAND_COMPLETED=18
+/data2/codex/work/environments/astra/bin/python -u collect.py
+51454b31173e9e82c4208a663c75bdaf37ddf98917336e77cb8abbdb9c2946e6  collect.py
+b82a8e2e1c06fb64de96d95c83919741568afe6beb4003edf392ce09178aed32  run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 0.24.1 20.0.0
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+chr1 reused
+chr2 reused
+chr3 reused
+chr4 reused
+chr5 reused
+chr6 reused
+chr7 reused
+chr8 reused
+chr9 reused
+chr10 reused
+chr11 reused
+chr12 reused
+chr13 reused
+chr14 reused
+chr15 reused
+chr16 reused
+chr17 reused
+chr18 reused
+/data2/codex/work/retained/sequence/chr19.npz 1d89def13d1b04f72b50fd7816d4cf364e03e67d42e6dadcc3526d0e1f059a2d
+/data2/codex/work/retained/acquisition/tiles/chr19.parquet db05c64e171e70407fc675107cdf01509cbbcf23687398e177c146ca4fa2bbea
+chr19 ok
+           windows        cg  covered     plus    minus    both
+sample                                                         
+ctrl_3139  1478795  11779965  5389970  2693601  2696369  544113
+ctrl_3200  1478795  11779965  4085537  2041642  2043895  299131
+mut_3201   1478795  11779965  1410897   705691   705206   34508
+mut_3391   1478795  11779965  5614145  2806751  2807394  617521
+Ended 2026-12-19T02:27:37+00:00 exit=0
