@@ -33,13 +33,13 @@ For each assignment I divided chromosomes into five sets and used the opposite s
 
 | Group tested | Observed adult H | Predicted H, linear | Predicted H, two steps | Observed T | Predicted T, two steps |
 |---|---:|---:|---:|---:|---:|
-| Normal loss | 22.33 | 17.55 | 21.56 | 44.91 | 44.92 |
-| Normal loss, lower H3K27ac | 25.08 | 16.47 | 20.47 | 52.67 | 43.45 |
+| Normal loss | 22.33 | 17.54 | 21.56 | 44.91 | 44.92 |
+| Normal loss, lower H3K27ac | 25.08 | 16.47 | 20.47 | 52.66 | 43.45 |
 | Normal loss, higher H3K27ac | 22.18 | 20.00 | 24.03 | 43.50 | 49.72 |
 | Normal gain | 19.48 | 20.06 | 19.63 | 68.89 | 68.90 |
 | Normal gain, higher H3K4me3 and RING1B | 17.74 | 19.41 | 18.75 | 50.82 | 58.39 |
 
-[Held-out estimates](results/heldout.tsv) · [Every prediction](results/heldout_predictions.tsv.gz) · [Training sets](results/training.tsv) · [Small and infeasible test groups](results/ineligible.tsv). Under normal loss the two-step H errors are +0.43 to +1.05 across assignments. The corresponding errors for lower H3K27ac are +4.13 to +4.85. Even at a separate stopping point for this subgroup chosen to match T, predicted H is low by about 3.92. At the ATAC-loss peak overlaps without an age requirement, control typed modification falls while mutant typed modification rises. The simple loss path from the mutant starting state never reaches that amount.
+The held-out estimates here are 17.54 and 21.56, slightly different from the endpoint-conditioned 17.55 and 21.57 above. [Held-out estimates](results/heldout.tsv) · [Every prediction](results/heldout_predictions.tsv.gz) · [Training sets](results/training.tsv) · [Small and infeasible test groups](results/ineligible.tsv). Under normal loss the two-step H errors are +0.43 to +1.05 across assignments. The corresponding errors for lower H3K27ac are +4.13 to +4.85. Even at a separate stopping point for this subgroup chosen to match T, predicted H is low by about 3.92. At the ATAC-loss peak overlaps without an age requirement, control typed modification falls while mutant typed modification rises. The simple loss path from the mutant starting state never reaches that amount.
 
 A successful prediction at a mean alone could be aided by fitting a control trajectory at the test locations. It does not demonstrate correct behavior of individual CpGs. The disagreement at acetylation-defined subsets cautions against a single timing explanation. A sensitivity assigning the unresolved modified calls entirely to M or H changes the 0.76 point residual in the normal-loss group by <0.01. Using the [control molecule error matrix](../progression/age.md) with opposite allocations of missed 5hmCG gives errors of 0.72–0.76 points. Those transfers assume behavior of spiked controls applies to brain DNA. They are illustrative. [Alternative estimates and coverage](results/by_group.tsv.gz).
 

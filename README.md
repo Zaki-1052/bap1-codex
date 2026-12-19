@@ -1,29 +1,31 @@
 <!-- research/README.md -->
 # BAP1 and maturation of the cerebellar genome
 
-**Two types of region acquire nearly the same amount of modified CG during normal development. In adult Bap1 mutants they diverge.** After matching the control DNA at both ages, regions with higher H3K4me3 and RING1B have 8.76 percentage points less modified CG than controls. Regions with lower H3K27ac have 4.46 points more. Both groups have less 5hmCG. The opposite shifts in the total persist when the two groups have similar measured H2AK119ub gains.
+**Two groups of regions normally go from about 31% to 64% modified CG. In adult Bap1 mutants one reaches 55%, the other 69%.** The first group gains H3K4me3 and RING1B. The second loses H3K27ac. Both have less 5hmCG than controls. Even after matching the increase in H2AK119ub from raw fragment counts, their total modified CG changes in opposite directions.
 
-**At individual CpGs, the two DNA strands reveal another part of the phenotype.** Sequence usually favors one strand more than the other in regions that normally gain modification. The adult mutant has a smaller difference between strands, even in one group where both strands gain modification on average. Two chemistries agree on its magnitude using DNA from the same 24 adult mice. They measure frequencies in the tissue and cannot pair cytosines on one molecule.
+A second feature of the phenotype became visible when Zara provided the two DNA strands separately. **The strand favored by the local sequence loses part of its advantage in both groups**, including where the total rises. Two sequencing chemistries agree on the average. The same 24 adult mice contributed to both assays. Individual CpG changes agree weakly at this depth.
 
-[Read the scientific report](FINDINGS.md) · [Review the corrections first](reviews/final/README.md) · [Check current work](STATUS.md)
+[Open the offline reader](Review.html) · [Scientific report](FINDINGS.md) · [Corrections for the next draft](reviews/final/README.md) · [Verify the principal results locally](verification/README.md) · [Status](STATUS.md)
 
-## Figures to open first
+![Changes in total modification and sequence-associated strand bias at the same CpGs](verification/same_sites.png)
 
-| Figure | What to look for |
+[Download this figure](verification/same_sites.pdf) · [Data and interpretation](verification/README.md). The figure restricts the comparison to the same sampled CpGs in both assays. It retains 63–66% of the matched window weight. The 55% and 69% above describe the larger window analysis.
+
+## Figures to read next
+
+| Question | Figure and evidence |
 |---|---|
-| [Matched regions](investigations/regulatory_dna/figures/matched.pdf) | Similar control levels at P12 and adult, the opposite adult effects and the many individual exceptions. [Within H2AK119ub gains](investigations/regulatory_dna/geography.md) |
-| [Strand chemistry](investigations/evoc_strands/figures/chemistry.pdf) | Where the two strands separate in adults, and which chemical form changes. [EM-seq prediction](investigations/em_strands/README.md) · [Limits of the timing models](investigations/evoc_strands/timing.md) |
-| [DNA and 3D maturation](investigations/architecture/figures/matched.pdf) | The normal broad contact transition largely proceeds while the DNA change is smaller. [Trans contacts](investigations/nuclear/trans.md) |
-| [H3K27me3](investigations/polycomb/figures/joint.pdf) | Signal increases at many more active H2AK119ub gains than acquire a new peak. [Three marks and RNA loss](investigations/polycomb/residue.md) |
-| [Intronic and spliced RNA](investigations/long_genes/figures/relative.pdf) | Much of the RNA loss at affected long genes occurs across the full gene. Its relationship with DNA composition varies with the RNA measurement. [External perturbations](investigations/perturbation_rna/CORE_BRD4.md) |
+| Does the amount of H2AK119ub gain predict the DNA response? | [Normal DNA match](investigations/regulatory_dna/figures/matched.pdf) · [Raw H2AK119ub](investigations/masking/figures/matched_reads.pdf) · [Same genes and neighborhoods](investigations/regulatory_dna/geography.md) |
+| Which strand and chemical form change? | [P12 and adult mutants](investigations/evoc_strands/figures/chemistry.pdf) · [Independent normal P7–P21 series](investigations/granule_dna/complete.md) · [Timing alternatives](investigations/evoc_strands/timing.md) |
+| Could the samples just look younger? | [3D organization and DNA](investigations/architecture/figures/matched.pdf) · [Granule states and accessibility](investigations/state_mixture/figures/opposite.pdf) · [Mixture limits](reviews/integrated/assessment.md) |
+| Which genes lose RNA? | [Three histone changes](investigations/polycomb/figures/three_marks.pdf) · [Long genes and splicing](investigations/long_genes/figures/relative.pdf) · [Age and sample size](reviews/final/rna/rna_comparison.pdf) |
 
-These are associations in bulk mouse cerebellar preparations enriched for granule nuclei. The controls and mutants are distinct cohorts at each age. Genes, sites and chromosome resamples do not increase the number of observed biological samples. The adult DNA results recur across four sex-by-batch comparisons. [Dropping one adult batch](reviews/integrated/assessment.md) preserves both findings. Cell composition is still relevant. The two groups describe a minority of sites, and accounting for additional chromatin changes reduces their separation. The measurements do not establish DNMT3A recruitment, TET activity or an ordered chain of events.
+The studies show genomic associations in bulk mouse cerebellum enriched for granule nuclei. The marker groups cover a minority of normally gaining regions. More extensive adjustment for other chromatin responses reduces their separation and can leave both averages negative. These data cannot establish cell autonomy, DNMT3A recruitment, TET activity or an ordered biochemical pathway.
 
-## Reviewing and rerunning the work
+## Before using the existing figures
 
-* [Denominators at H2AK119ub peaks](investigations/counts/README.md), [developmental differences](investigations/progression/README.md), [baseline chemistry at ATAC sites](investigations/dyads/README.md), [DNA mixture constraints](reviews/integrated/assessment.md), [other Dnmt3a models](investigations/cerebellar_dnmt/README.md) and [MeCP2-GST](investigations/noncg/README.md)
-* [Cohorts and shared animals](investigations/cohorts/README.md), [nuclear RNA](investigations/rna/REPORT.md), [Hi-C](investigations/contacts/README.md), [H2A.Z](investigations/variant/README.md), [reference masking](investigations/masking/README.md) and [CG coverage gaps](investigations/evoc_support/README.md)
-* [Hypotheses, negative results and changes of interpretation](memory/hypotheses.md), [research memory](memory/MEMORY.md), [independent reviews](memory/delegates.md), [literature](literature/README.md) and [scope at launch](setup/README.md)
-* [Input inventory](manifests/inputs.tsv), [shared methods](code/core/README.md), [retained computational files](manifests/retained_files.tsv), [software](environments/) and [continuation](CONTINUATION.md)
+[Check the histone manuscript](reviews/final/histone/README.md) and [Hi-C panels](reviews/audit_contacts/panels.md) before reusing their permutation evidence. The archived histone runs matching the Methods have an incorrect randomization background. The legends describe other analyses. I could not verify the actual submitted artwork. [The version guide](reviews/histone_overlap/versions.md) identifies which plots to check. The current Hi-C 4G labels have already been corrected. Retire the [§74 odds ratio of 5.16](reviews/final/gst.md). Use the [corrected DNA intervals](reviews/final/coordinates/README.md) for new gene and peak comparisons.
 
-The research directory contains the reports, figures, code and supporting estimates. Recomputing from the beginning needs the laboratory and public datasets listed in each study. No further file transfer is pending. The [final quality review](memory/closing.md) is in progress.
+No additional data transfer is needed to review these results. The most useful next evidence would be an independent, lineage-resolved cohort measuring both DNA forms and strands at the same positions. [Proposed tests](FINDINGS.md#interpretation-and-next-tests).
+
+[How to rerun each study](REPRODUCE.md) · [Inputs](manifests/inputs.tsv) · [Cohorts](investigations/cohorts/README.md) · [Grant experiments and pilots](manifests/grant_scope.md) · [Retained data](manifests/retained_files.tsv) · [Literature](literature/README.md) · [Hypotheses and negative results](memory/hypotheses.md) · [Reviews](memory/delegates.md) · [Research memory](memory/MEMORY.md) · [Continuation](CONTINUATION.md)

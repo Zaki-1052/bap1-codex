@@ -1,7 +1,7 @@
 <!-- investigations/fragments/README.md -->
 # Recounting regulatory signal from the sequencing libraries
 
-**The shift changes sign with age in the reprocessed H3K27ac libraries.** The mutant effect on the late-to-early ratio is +0.355 log₂ units at P12 and −0.518 in adults. The direct difference between effects is **−0.873 [−1.090,−0.655]** after adjusting for collection. The two age groups use different cohorts. These analyses use the original laboratory mm10 alignment reference. The [reference sensitivity investigation](../masking/plan.md) is ongoing.
+**The shift changes sign with age in the reprocessed H3K27ac libraries.** The mutant effect on the late-to-early ratio is +0.355 log₂ units at P12 and −0.518 in adults. The direct difference between effects is **−0.873 [−1.090,−0.655]** after adjusting for collection. The two age groups use different cohorts. These analyses use the original laboratory mm10 alignment reference. The [reference sensitivity investigation](../masking/paired.md) subsequently tested the same input pairs on the full index. See also the [complete adult H2AK119ub series](../masking/ubiquitin.md).
 
 ![Individual H3K27ac libraries and the effect of marker choice](figures/age_fragments.png)
 

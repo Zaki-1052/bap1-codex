@@ -7,6 +7,8 @@ I started with two groups of disjoint 500 bp windows where total modified CG nor
 
 ![Matched control and mutant measurements, pairs and sensitivity](figures/matched.png)
 
+[Compare both assays and the strand effect on identical CpGs](../../verification/README.md) · [Test using raw H2AK119ub counts](../masking/ubiquitin.md) · [Refit with pool exchanges](../../reviews/final/dna.md).
+
 [PDF](figures/matched.pdf) · [Groups and controls](results/figure_groups.tsv) · [Individual pairs](results/figure_individual_pairs.tsv.gz) · [Plot code](figure.py) · [Two collections and absolute frequencies](replication.md) · [Matching H2AK119ub and genomic position](geography.md) · [Independent audit](../../reviews/match_audit/README.md) · [New batch omissions and cell-mixture limits](../../reviews/integrated/assessment.md).
 
 Panel D shows the mean of two adult sex-specific effects for each of 2,433 matched pairs. The color requires the indicated directions separately in **both** sexes. Only 978 pairs met the strict joint direction and 48 met its reverse. In 1,779 pairs the first effect was lower than the second in both sexes. The pairs come from a separate one-to-one match with a remaining H imbalance. The better-matched means in panels A–C use overlap weights.

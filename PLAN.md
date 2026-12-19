@@ -1,7 +1,9 @@
 <!-- research/PLAN.md -->
 # Current scientific priorities
 
-**Close the active science and then finish with a full audit.** See the [closing register and final goal](memory/closing.md) and [Zara's instructions](memory/communications.md#instructions-on-scope-and-final-audit) from 04:16 UTC. The earlier priorities below explain the scope of the substantive questions.
+**The science and final audit are complete.** Use the [current report](FINDINGS.md), [correction register](reviews/final/README.md) and [execution guide](REPRODUCE.md). See the [closing register and final goal](memory/closing.md) and [Zara's instructions](memory/communications.md#instructions-on-scope-and-final-audit) from 04:16 UTC. The earlier priorities below explain the scope of the substantive questions.
+
+## Questions at the start of closeout
 
 1. **What distinguishes incomplete removal of DNA modification from incomplete acquisition?** The [control-history comparison](investigations/acquisition/README.md) survives endpoint matching. The [broader balance](investigations/acquisition/broader_match.md) is an important qualification. Next assess cell-state mixtures, regional context and the specific contribution of chromatin in both directions. Challenge the [timing hypotheses](investigations/kinetics/README.md) with [independent substrate preferences](investigations/sequence/predictions.md).
 2. **How much does masking the genome affect the lab's conclusions?** The historical CUT&RUN reference has many additional Ns. Compare the exact indexed sequences and the impact of that difference on the same libraries, locations and effects. Keep historical results available throughout. [Tests](investigations/masking/plan.md).

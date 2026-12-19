@@ -12,6 +12,8 @@
 
 ### Manuscript checks
 
+The [subsequent review of 1C and 2E](../../reviews/audit_contacts/panels.md) supersedes the old overlap tests. [Native raw extraction and candidate selection](../../reviews/audit_contacts/loops/README.md) distinguish recovering the loop results numerically from assessing selection on the same maps. [Updated assessment of ABC](../../reviews/audit_contacts/abc.md).
+
 - [Figure 4G and loop normalization](audit.md). The original staging reversed Figure 4G. The updated lab file corrects all 10,233 labels, and the [reconstruction](figures/panel_G_corrected.pdf) preserves the bin set. The newer 3 × 3 loop estimates reproduce using edgeR TMM.
 - [ABC threshold artifact](abc.md). I recovered 14,457 omitted condition measurements on selected links. The effect on classification of individual links is substantial. [Utility](code/restore_pairs.py) · [Recovered values](results/abc_restored_pairs.tsv.gz)
 - [Biomodal Section 41](k36.md). The six-mark logistic regression reproduces on 483 complete genes, all selected for a significant H3K36me2 peak. The pathway labels cannot measure enzyme-specific contributions. [Original and reproduced coefficients](results/legacy_6mark.tsv)

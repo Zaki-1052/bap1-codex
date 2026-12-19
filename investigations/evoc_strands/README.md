@@ -7,6 +7,8 @@ The most useful distinction is between the **amount** of modified DNA at a CpG a
 
 ![Positions with a large difference in sequence score at both ages, and measured changes in the two adult assays](figures/chemistry.png)
 
+[Adjacent evidence on the same CpGs in both assays](../../verification/README.md) · [Individual CpG limitations](../../reviews/audit_primary/README.md) · [P7 and P21 normal series](../granule_dna/complete.md).
+
 [PDF](figures/chemistry.pdf) · [Figure values](results/figure_chemistry.tsv) · [Code](figure.py) · [Predictions and qualifications](predictions.md) · [Timing and share tests](timing.md) · [Methods and reproduction](methods.md) · [Independent criticism](../../reviews/evoc_chemistry/assessment.md).
 
 ## How to read the measurements
