@@ -69,19 +69,21 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 | **1J, 1M** (H2AK119ub down in H3K27me3 regions and gene bodies) | The Parmar 2025 method uses percentile tracks, so the offset is inherited. On equal track totals down calls and effect sizes halve (late H3K27me3 regions 9,916/456 → 4,888/1,238). Down outnumbers up only while the mutant total is below about 1.07–1.15× the equal-total scale; background-bin and E. coli estimates (about 1.16–1.19×) sit at or beyond that break-even | [parmar_method](parmar_method/README.md), verifier pending |
 | **1L** (H2AK119ub down in ChromHMM bivalent state) | Lab scale −0.22; depth scale +0.02; 0/4 dates fall | Verified ([chromhmm](chromhmm/README.md)) |
 | 1I, 2C, 4E, 4F, 4J (ChromHMM panels) | Directions hold; magnitudes shift about ±0.2. The 4J "bivalent promoters" are mostly not promoters (19.5% of segments near a coding TSS). Legends cite the MACS2 reference for ChromHMM | Verified |
-| **4H / S7D** (H3K27ac up within H3K27me3 peaks; "euchromatinized") | Mostly a depth-scale transfer: quiet chromatin rises nearly as much (+0.19 vs +0.28). Against bulk references 786 up → 73–117. A few hundred specific peaks remain | [crossmark_diffbind](crossmark_diffbind/README.md), verifier pending |
-| 4C (H3K27me3 up within H3K27ac peaks) | Stands under every normalization | Verifier pending |
-| S7A/S7C, S1D/S3A/S4A PCA "genotype explains most variance" | By construction (FDR<0.05 sites only). On all sites, collection run or date is PC1 | Verifier pending ([diffbind_runs](diffbind_runs/README.md)) |
-| Text, line 118 "12%" | True only for full-peak DiffBind (5,097/41,392); 401 bp version 4.0% | Verifier pending |
-| Text, line 144 "slightly more H3K27me3 down" | True only for 401 bp windows; full peaks about 2.1-fold | Verifier pending |
-| Text, line 144 "more perturbed over time" | Fails on call counts in both versions (P12 > adult) | Verifier pending |
-| Text, line 60 "12% of heterochromatic loci" | All-region denominator; inside control H3K27me3 peaks 29.3% | Verifier pending |
+| **4H / S7D** (H3K27ac up within H3K27me3 peaks; "euchromatinized") | Mostly a depth-scale transfer: quiet chromatin rises nearly as much (+0.19 vs +0.28). Against bulk references 786 up → 73–117. A few hundred specific peaks remain | Verified ([crossmark_diffbind](crossmark_diffbind/README.md)) |
+| 4C (H3K27me3 up within H3K27ac peaks) | Stands under every normalization (13–18 up per down against bulk references) | Verified |
+| S7A/S7C, S1D/S3A/S4A PCA "genotype explains most variance" | By construction (FDR<0.05 sites only). On all sites, collection run or date is PC1 | Verified ([diffbind_runs](diffbind_runs/README.md)) |
+| Text, line 118 "12%" | True only for full-peak DiffBind (5,097/41,392); 401 bp version 4.0% | Verified |
+| Text, line 144 "slightly more H3K27me3 down" | True only for 401 bp windows; full peaks about 2.1-fold | Verified |
+| Text, line 144 "more perturbed over time" | Not supported by call counts in either version (P12 > adult); only the 401 bp share of tested regions weakly supports it | Verified |
+| Text, line 60 "12% of heterochromatic loci" | Under full peaks the 12% is the all-region denominator (24–29% of heterochromatic regions); under 401 bp windows 10–11% of heterochromatic windows | Verified |
 | 1D (promoters more commonly depleted of H2Aub) | Holds only relatively (14.5% vs 11.8% down); promoter peaks were up 2,760 vs down 1,177 | Verified ([chipseeker](chipseeker/README.md)) |
 | S6D (ATAC gains at promoters) | Against unchanged peaks, gains are under-represented at promoters (24.1% vs 28.9%); holds only against losses | Verified (minor unless the drawn bar shows it) |
 | 3C (adult H3K27me3 losses "similarly distributed to invariant") | Not similar (intron +9 points) | Verified |
 | S2 RING1B heatmaps; RING1B "more lost than gained" | Only matrices found use the 260430 pair (Cole: ignore). The 3v3 loss/gain balance flips under RLE (789/1,061 → 1,923/1,112) | Verified |
 | Methods: normalization | Script takes the 99th percentile of all non-zero bins with a 158-interval mask, not "local maxima" with 271 regions. The factor is genotype-systematic, not "small, non-compensating" | Verified |
 | ChIPseeker window | ±1 kb promoter window (not the default ±3 kb), unstated | Verified |
+
+| S6A–C, 4K/4L (ATAC counts) | Text uses the full-peak table (12.2% up, 5.5% down: "6%" should be 5%); the volcano/MA plots and 4K/4L region sets come from a 401 bp run (7,620 up, 3,744 down). Full-peak table counted mates as reads (about 11% more calls). The 2:1 gain-to-loss ratio depends on normalization (about 1:1 under RLE/TMM); individual changes replicate across dates; vector reads cannot make peaks | [atac_counts](atac_counts/README.md), verifier pending |
 
 ## 4. Methylation manuscript
 
