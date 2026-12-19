@@ -1,0 +1,101 @@
+2026-12-18T23:23:21Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   83G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+stage script(s) current at launch
+/data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/fine.R 
+Warning messages:
+1: package ‘matrixStats’ was built under R version 4.4.3 
+2: package ‘Matrix’ was built under R version 4.4.3 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] Matrix_1.7-4                SummarizedExperiment_1.36.0
+ [3] Biobase_2.66.0              GenomicRanges_1.58.0       
+ [5] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+ [7] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+ [9] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+[11] data.table_1.17.8          
+
+loaded via a namespace (and not attached):
+ [1] R6_2.6.1                SparseArray_1.6.0       zlibbioc_1.52.0        
+ [4] lattice_0.22-7          abind_1.4-8             GenomeInfoDbData_1.2.13
+ [7] S4Arrays_1.6.0          XVector_0.46.0          UCSC.utils_1.2.0       
+[10] grid_4.4.2              DelayedArray_0.32.0     compiler_4.4.2         
+[13] httr_1.4.7              tools_4.4.2             crayon_1.5.3           
+[16] jsonlite_2.0.0         
+P63mat F 1 1241 14680959 
+P63mat F 2 1241 19867668 
+P63mat F 3 1241 22446303 
+P63mat F 4 1241 28859757 
+Exact agreement with whole-class counts sa036:GC_mature_P63 
+             used   (Mb) gc trigger    (Mb)   max used   (Mb)
+Ncells    6300918  336.6    9735591   520.0    7493434  400.2
+Vcells 1050025195 8011.1 1494568906 11402.7 1245404007 9501.7
+P63mat M 1 1353 14047861 
+P63mat M 2 1353 18293529 
+P63mat M 3 1353 20510235 
+P63mat M 4 1353 25177439 
+Exact agreement with whole-class counts sa057:GC_mature_P63 
+             used   (Mb) gc trigger    (Mb)   max used   (Mb)
+Ncells    6301063  336.6    9735591   520.0    7493434  400.2
+Vcells 1050039547 8011.2 1793562687 13683.8 1254115595 9568.2
+P14diff F 1 217 3220086 
+P14diff F 2 216 3512447 
+P14diff F 3 217 3325726 
+P14diff F 4 216 4301974 
+Exact agreement with whole-class counts sa041:GC_diff_P14 
+             used   (Mb) gc trigger    (Mb)   max used   (Mb)
+Ncells    6301167  336.6    9735591   520.0    7493434  400.2
+Vcells 1050025795 8011.1 1793562687 13683.8 1254115595 9568.2
+P14diff M 1 156 3556333 
+P14diff M 2 155 3462788 
+P14diff M 3 155 3458043 
+P14diff M 4 155 4039720 
+Exact agreement with whole-class counts sa035:GC_diff_P14 
+             used   (Mb) gc trigger    (Mb)   max used   (Mb)
+Ncells    6301271  336.6    9735591   520.0    7493434  400.2
+Vcells 1050034548 8011.2 1793562687 13683.8 1254115595 9568.2
+P14mat F 1 606 11073628 
+P14mat F 2 605 8845654 
+P14mat F 3 605 10214671 
+P14mat F 4 605 13160217 
+Exact agreement with whole-class counts sa041:GC_mature_P14 
+             used   (Mb) gc trigger    (Mb)   max used   (Mb)
+Ncells    6301375  336.6    9735591   520.0    7493434  400.2
+Vcells 1050055251 8011.3 1793562687 13683.8 1254115595 9568.2
+P14mat M 1 459 9839562 
+P14mat M 2 459 8818663 
+P14mat M 3 459 10100549 
+P14mat M 4 458 12257685 
+Exact agreement with whole-class counts sa035:GC_mature_P14 
+             used   (Mb) gc trigger    (Mb)   max used   (Mb)
+Ncells    6301479  336.6    9735591   520.0    7493434  400.2
+Vcells 1050055555 8011.3 1793562687 13683.8 1254115595 9568.2
+Checked all six states, two independent checks per partition
+exit 0 at 2026-12-18T23:25:58Z

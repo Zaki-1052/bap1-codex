@@ -1,0 +1,38 @@
+Sat Dec 19 03:28:52 UTC 2026
+900ed36fa9357b1df5c1a2f89881be83bf0cb877a7c327165e86dc9a63f49236  earlier/esc_workers/conway_interleaved.py
+34db58befb823660d0cb5f8584ce802fe05ac747f7dfdb427bf17806be8cae5a  code/conway_interleaved.py
+927ffd72840f04ce4aec1934c653f78e5eb5c944009bb8dba8d08ad586a022e2  code/conway_capacity.py
+b246a3e7aa3f0149c0593b99ce16c32af8760f2e240b1f24aa474153d85433f4  results/conway_parallel_full_3_8.tsv
+--- earlier/esc_workers/conway_interleaved.py	2026-12-19 03:28:34.613534991 +0000
++++ code/conway_interleaved.py	2026-12-19 03:28:51.189765908 +0000
+@@ -15,6 +15,7 @@
+ import shutil
+ 
+ from conway_align import verified,process
++from conway_capacity import tested,workers
+ from conway_reads import (archive,trim,PROFILE,READ_DATA,BASE_DIR,SAMPLES,READS,log,
+                           directory,ranges,hash_file)
+ 
+@@ -95,6 +96,11 @@
+         log('next',PROFILE,current.step,current.run_accession,current.title)
+         assert LIST[current.step].run_accession==current.run_accession
+         plan=choose(current,shutil.disk_usage(BASE_DIR).free)
++        # The released extra worker can perform either the next preparation
++        # or a single extra mapping thread. It cannot perform both.
++        allocated=workers(threads,plan,work_for(current)[0]=='ready')
++        assert allocated in tested()
++        log('ESC step workers','ordinary',threads,'mapping',allocated,'additional staging',int(plan is not None))
+         if inspection:
+             # Only read existing records. Do not prepare any archive.
+             assert choose(current,0) is None
+@@ -106,8 +112,9 @@
+         if not released:
+             raise RuntimeError('Concurrent staging requested before the recorded release time')
+         if plan is None:
+-            process(current,threads,portion)
++            process(current,allocated,portion)
+         else:
++            assert allocated==threads
+             with ThreadPoolExecutor(max_workers=1) as pool:
+                 job=pool.submit(prepare,*plan)
+                 try:

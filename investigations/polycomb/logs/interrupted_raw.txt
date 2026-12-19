@@ -1,0 +1,97 @@
+Original raw driver tool 59082 exited 143 while in first mutant trim. Last write 14:47:48 UTC. Original inputs complete and verified. Disposable partial outputs inventoried below before removal and restart in chunks.
+/data2/codex/work/scratch/polycomb/me3/SRR37101546.trim.R1.fastq.gz 315572224 2026-12-18 14:47:48.232683107 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101546.trim.R2.fastq.gz 319967232 2026-12-18 14:47:48.248683477 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0001.trim1.fq.gz 130629630 2026-12-18 15:23:30.895865541 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0001.trim2.fq.gz 136221638 2026-12-18 15:23:30.907865803 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0002.trim1.fq.gz 130586648 2026-12-18 15:23:29.299830669 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0002.trim2.fq.gz 136206016 2026-12-18 15:23:29.307830843 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0003.trim1.fq.gz 77668352 2026-12-18 15:24:55.293689685 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0003.trim2.fq.gz 80670720 2026-12-18 15:24:55.321690283 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0004.trim1.fq.gz 76378112 2026-12-18 15:24:55.169687032 +0000
+/data2/codex/work/scratch/polycomb/me3/SRR37101550/0004.trim2.fq.gz 79310848 2026-12-18 15:24:55.197687631 +0000
+Second driver 35908 exited 143 after last write 15:24:55 during SRR37101550 trimming despite 75 s polling. Preserve raw FASTQ and committed SRR37101551 / SRR37101546. Resume in individual steps with logs/chunk_*.log.
+17:26 UTC. First external_read_1.log reported curl 18 after 152111746/778928408 bytes for SRR26115384 mate 2. HEAD returned HTTP 200 with Accept-Ranges: bytes and expected length at 17:27 UTC. Resume with existing size assertions and checksums.
+2026-12-18 18:53:25 UTC. Primary resumed a refreshed session. Prior agent listed Fatal error: application network permission was revoked. Both g6:259 and g6:908 reported 'cell belongs to a stale code-mode host generation' after restart, so no shell exit status is available. No active PTY sessions listed. Unfinished outputs stopped within 20 ms at 18:53:16 UTC. Sizes checked 18:53:33, 18:53:46 and 18:53:54. fuser on both log paths and all three incomplete products reported status 1 at 18:53:59. No completion JSON present. Resume one_chunk.sh and archive_step.sh only with prior inputs and checksums intact.
+Fri Dec 18 18:54:13 UTC 2026
+/data2/codex/work/scratch/polycomb/me3/SRR37101548/0009.bin 19054592 2026-12-18 18:53:16.615676320 +0000
+10048a892157f53a0e27a9c6083e7ab52e333fd6370c6dcaece65938bb6c05be  /data2/codex/work/scratch/polycomb/me3/SRR37101548/0009.bin
+/data2/codex/work/scratch/polycomb/quintuple/SRR26115386_selected_1.fastq 51242215 2026-12-18 18:53:16.635676704 +0000
+37c8107afb5db4de0915764de19ab85ca79d83c0ec4e583179e9e35aa363c43d  /data2/codex/work/scratch/polycomb/quintuple/SRR26115386_selected_1.fastq
+/data2/codex/work/scratch/polycomb/quintuple/SRR26115386_selected_2.fastq 51773066 2026-12-18 18:53:16.635676704 +0000
+9cfeba547e6ac3664012c6a735976fab84c9eab671aa2de80555f8844a4df902  /data2/codex/work/scratch/polycomb/quintuple/SRR26115386_selected_2.fastq
+Exit 143 during resumed step 1, at 2026-12-18T18:57:56Z. Check latest chunk log for status.
+g12:138 exit 143, incomplete SRR30339659 first 3M alignment
+2026-12-18T19:34:33Z
+/data2/codex/work/scratch/polycomb/parmar/SRR30339659/1.bin 7008256 2026-12-18 19:33:52.922390417 +0000
+ef5b59a54b8fae18523d39ac08164762f2ce84f2ed53dd9c30b1e2c9a4f67eef  /data2/codex/work/scratch/polycomb/parmar/SRR30339659/1.bin
+2dba4ed56c1c4b3c1b78986eb5a026ac2fc116caa6d43d14e637ec1bf53be231  /data2/codex/work/scratch/polycomb/parmar/SRR30339659/trim1.fastq.gz
+0f5ae560af1097022f0f560c2239c13d286f93b5c7946af865c5e21aa9044e9a  /data2/codex/work/scratch/polycomb/parmar/SRR30339659/trim2.fastq.gz
+c83855f021557e8fdff275700de5bf18946786af8b6df42a3f1ba2d91f88c0d2  /data2/codex/work/scratch/polycomb/parmar/SRR30339659/trim.json
+Parmar driver exit 143 at 2026-12-18T20:23:19Z, partial step retried.
+2026-12-18T20:27:40Z
+g12:328 exit 2 after analytical stage 3 (SRR13204623, fly offset 900000) returned 0 at 20:26:30. While this wrapper ran I inserted the authorized ac-release condition. The live bash interpreter then saw "conway_step.sh: line 20: unexpected EOF while looking for matching double quote". The complete script passes syntax on reread. No analytical file changed.
+fresh bash -n returned 0
+1
+/data2/codex/work/scratch/polycomb/conway/SRR13204623/fly_0.json 0 300000 3e78d6b7e8c8696050e14aec320439b8f09f42cb305ef9f9dba7e7b738cca96d 81864
+/data2/codex/work/scratch/polycomb/conway/SRR13204623/fly_300000.json 300000 600000 83496abb8a2fc4e1495fb6d3e638e891165304d76c63f471e1fa9a0102078eed 164292
+/data2/codex/work/scratch/polycomb/conway/SRR13204623/fly_900000.json 900000 600000 4e79a0bb56d69750f38da0df77263e3039c7123b08727918bd8d6279df86e4b6 162756
+Parmar driver exit 143 at 2026-12-18T21:54:29Z, partial step retried.
+Fri Dec 18 21:56:11 UTC 2026
+g12:639 exit 143, 2,370,699,264/5,280,540,324 bytes of cerebellum replicate 2. No corresponding completion proof. Use the original URL and continue after checking file size.
+/data2/codex/work/scratch/polycomb/takei/cerebellum_rep2.tar.gz 2370699264 2026-12-18 21:54:28.678197143 +0000
+fuser status 1
+Fri Dec 18 22:09:46 UTC 2026
+g12:683 exited 143 before read 2 completed. The previous resume transferred 2.3227 GB. Continue the original source until MD5 is verified.
+/data2/codex/work/scratch/polycomb/takei/cerebellum_rep2.tar.gz 4693377024 2026-12-18 22:09:01.240324733 +0000
+fuser status 1
+Fri Dec 18 23:00:06 UTC 2026
+g12:966 (me1_driver) returned 143 with no captured output. Logs show the submitted first call to fragment_quant.py me1. No sample outcome had appeared at inspection, ~3m46s after start.
+33675 2026-12-18 22:56:07.645875314 +0000 logs/me1_driver.log
+33209 2026-12-18 22:56:07.809878526 +0000 logs/me1_complete_fragment.log
+fuser exit 1
+total 115280
+-rw-rw-r-- 1 ubuntu ubuntu     451 Dec 18 21:32 SRR37101543.json
+-rw-rw-r-- 1 ubuntu ubuntu 2490072 Dec 18 21:32 SRR37101543.parquet
+-rw-rw-r-- 1 ubuntu ubuntu     452 Dec 18 21:32 SRR37101547.json
+-rw-rw-r-- 1 ubuntu ubuntu 2433260 Dec 18 21:32 SRR37101547.parquet
+Resuming with the same entry scripts at standard single-core priority. No original input was altered.
+Parmar driver exit 143 at 2026-12-18T23:20:11Z, partial step retried.
+Fri Dec 18 23:29:13 UTC 2026
+The g12:1049 original geometry command remained inside the global bipartite matching sweep for over ten minutes. No B or C table had been written. The connected-component implementation reproduced all 20,526 plotted points and 802 MA coordinates at the first 0.0015-point tolerance, see logs/me1_figure_components.log. After this exact solution the redundant, slower program was interrupted intentionally (session 82168, exit 130). The prior log is retained. No downstream requests had been submitted by that cell.
+The first verified 2-CPU parmar step was 70 at 23:27:52. Supplementary foreground work finished 23:28:33 and its outer cell closed. Returning the third allocated CPU to the normal series after removing only its temporary scheduling token. No biological result modified.
+Permit one supplemental worker after next stage confirms two CPUs
+PCA initial distance in points [0.706068 0.284603 0.505357 0.774383 0.224609 0.421937 0.772159 0.289879] heatmap rows [798, 798, 798, 798, 798, 798, 798, 798]
+PCA v2 distance in points [3.1e-05 3.2e-05 7.3e-05 2.1e-05 4.1e-05 1.2e-05 1.0e-05 6.2e-05] heatmap rows [802, 802, 802, 802, 802, 802, 802, 802]
+PCA v3 distance in points [0.352255 1.470149 1.391081 0.814479 2.126395 0.99967  0.451734 0.17145 ] heatmap rows [769, 769, 769, 769, 769, 769, 769, 769]
+Full ESC driver exit 143 at 2026-12-18T23:29:52Z, partial step retried.
+2026-12-19 00:10 UTC. marker_split_geo exited 1 (missing gene_bp field in marker_regions.intervals). This helper expects the length of each input span. At the transcript-part level this is the length of the disjoint segment, not the parent interval. Added that column, still verifying all sums against the original parent. Preserved the original implementation in earlier/marker_parts. No downstream assays had started.
+2026-12-19 00:24 UTC. me1_fit_verify exited 1 at the first adjusted within-gene regression. The verification code omitted the log of the retained block length, which me1_prediction.select computes dynamically. Added log(bp) to this independent R calculation before retesting. There was no change to the primary prediction or source tables. Original version under earlier/me1_verify/.
+2026-12-19 00:48 UTC. The 14 intron recounts passed. Step 15 exited 1 on re-verification because saved_info already included measurements and the five other verification values. Compute those six metrics into a new dictionary before merging, compare every value to the saved record when it exists, and rerun step 15. The per-sample files and reference labels are unchanged. Previous code under earlier/within_rna.
+2026-12-19 00:49 UTC. The first within_labels sensitivity exited 1 before any results. Of 1,469 expressed genes with internal blocks, 18 have just one and hence identical largest and smallest indices. The primary code detects ties and discards these. This separate label control now explicitly selects the 1,451 genes with two or more supported blocks and still requires distinct extrema for all assignments. Initial code under earlier/within_labels.
+2026-12-19 00:50 UTC. within_label_support reached the expected sample size and stopped when the balancing model requested first, last. These columns are constructed by within_orientation.run after the input loader. Recreated them before the verification. Both are zero for these internal blocks. No estimates from the failed run.
+2026-12-19 00:53 UTC. The first RNA sensitivity calculation wrote the annotation and leakage summary, then exited 1 because the delta helper was not imported. Added the explicit import of the contrast used in the main study. The original script and two earlier tables are saved in earlier/within_rna/.
+Depletion driver exit 143 at 2026-12-19T00:59:22Z, partial step retried.
+Parmar driver exit 143 at 2026-12-19T00:59:22Z, partial step retried.
+The interrupted Parmar and depleted-antigen stages at 00:59:22 restarted from uncommitted work. Parmar step 96 returned 0 after trim verification. Depletion step 12 returned 0 on re-extracting the unmatched 8,000,001–16,000,000 SRA section. The next depletion action after the group of five attempts through step 13 is the selected FASTQ digest verification, now step 14.
+2026-12-19 01:05 UTC. The first methyl_held_main produced its pooled and rotation estimates then stopped because the flank loader returns four fields including a pseudocount. I now require the fourth item to equal .25, verified all other calls already use four, and will compare pooled estimates from before and after. First script and partial products under earlier/methyl_disjoint/.
+2026-12-19 01:33 UTC. The initial independent R verification stopped on an incomplete key join to 25 kb RNA. Code/methyl_check_keys.R verified that exactly 119 of 4,752 numeric starts had formatted as scientific notation, whereas the measured table used decimal integers. All 4,752 match the exact chromosome and interval after integer conversion on both sides. All primary estimates used numeric interval keys and are unaffected. The initial R script is under earlier/methyl_validate/.
+Depletion driver exit 143 at 2026-12-19T02:26:47Z, partial step retried.
+Parmar driver exit 143 at 2026-12-19T02:33:39Z, partial step retried.
+Depletion driver exit 143 at 2026-12-19T02:33:39Z, partial step retried.
+At 02:49:08 UTC Dec 19, step 28 recovered the interrupted first 375,000 input pairs of SRR26115383 (323,223 autosomal). Step 29 recovered its exact following 125,000 starting at offset 375,000 (107,745 autosomal) under the shorter checkpoint rule at 02:55:37. The concurrent Parmar retry succeeded in step 116. The complete-library audits remain pending.
+The paired mapping driver g12:461 exited at stage 82 on Dec 19 03:05:08 UTC with "RuntimeError: protect disk during reference assessment". The guard was 57 GiB, 56.3 GiB available. Stage 81 and the last 716,052 pairs of SRR37101605 succeeded and retain their numerical proof. The primary expects new space within 10 minutes. Foreground run g12:1902 in the freed CPU slot starts at pair_verify_initial. No change to the guard.
+At 03:05:50 UTC position_scales exited 1 while building the first diagnostics row. Both the assigned library indices and selected difference were named "selected". The earlier/position_scales version had produced no estimates. The difference is now called selected_gap and the sample labels are unchanged. Other prepared scripts were checked for the collision.
+At 03:06:33 UTC position_scales_run exited 1 after the original and pure-log passes. Some rank-difference nominations lacked distinct extrema. The saved earlier/position_scales/with_names.py did not write point estimates. For the common comparison, rank once over the whole positive pool, exclude any gene with a complete tie in any selection, verify the ties to ten decimal places, and recalculate every metric on the shared genes. The new record will be in results/position_scales_ties.tsv.
+The 57 GiB guard for paired mapping was left unchanged. At 03:07:52 UTC after another project released space, I restarted the same mask wrapper using g12:1919 (identical to logs/mask_orchestration.txt). Step 83 completed SRR37101605 and step 84 verified the next source. The normal, mESC and Shipman drivers remained active. No coverage or settings changed. Position_scales_final completed successfully on 1,449 genes at 03:07:45 UTC, confirming one gene with zeros and one with ties in four assignments.
+Full ESC driver exit 143 at 2026-12-19T03:50:14Z, partial step retried.
+Mask driver exit 143 at 2026-12-19T04:08:05Z, partial step retried.
+At 03:58:14 UTC ESC step 105 completed the same 521,958-pair interval after the 143 exit at step 104. The total profile was committed in step 106. No prior fragment from the failed stage was accepted.
+At 04:09:50 UTC the independent R reconstruction of gene effects stopped at the first comparison against 716 unweighted genes because an unparenthesized !nominate in multiplication by a weight and division by a sum gave a unit weight instead of 1/716. The earlier/residue_gene_check version is preserved. Added explicit sums and parentheses after confirming the prior measured table recorded 0.0013966480446927 for a member and the same expression was absent elsewhere in the R programs. The original analysis was in Python and was not changed.
+The first alternate-index control comparison (depletion_subsample_verified) stopped at a strict agreement check for the no-island H3K27me3 reference. The maximum reported discrepancy was 0.00183575. The prior algorithm cast ChIP signal arrays to float64 before formation of quantile groupings. I restored this operation in both the partial and full-scope comparison scripts and retained the initial forms under earlier/shipman_rank/. The correction recovered every previous control comparison at the original tolerance, with a separate ranking diagnostic in logs/depletion_subsample_fixed.log. The experimental inputs and all reported biological conclusions were unchanged.
+The paired mapper retry at stage 90 verified all 779,809 pairs after the exit 143. Stage 91 recorded the 13th completed run and stopped the wrapper before any later source under the revised closeout instruction. The first four P12 and all eight adult runs, with original profiles and 20 whole-library depth trials, passed logs/mask_limited.log. The 13th verification is recorded with no unpaired contrast.
+At 04:30:38 UTC ESC step 111 exited 1 at "protect disk". The primary approved a floor above 51 GiB on already acquired material requiring at most 1 GiB extra. Alignment of a normal or mESC trimmed portion produces no more than 3 million × 12 bytes per fragment stream, with small additional verification files and temporary copies. I kept the old acquisition and extraction guards, lowering only the prepared alignment checks. The previous code and resulting hashes are in earlier/closeout/ and logs/closeout_storage.txt. During the low period I did not resume mESC. At 04:32:50 UTC, after new space, the original ESC driver restarted as g12:2179. Step 112 had 59,849,232,384 bytes free. The maximum collection was still 13.
+The three-mark figure initially failed checking the P11–12 raw mean against the adjusted genotype coefficient. The five animals per condition were not perfectly balanced over the RNA strata. Reconstructed the already used age-specific coefficient and plot means standardized to the common sample mixture. The raw points and model estimates are both retained. No scientific model changed. In the first inspected render (logs/three_mark_figure_fixed.log), the Panel A column headings were crowded. The replacement is logged in logs/three_mark_layout.log.
+At 04:56:14 UTC Dec 19, the additional source check stopped when pandas returned the plotting accessor rather than the filename in the 'plot' field of a Series. All 24 names agree under explicit column access. The archived methyl_export uses a namedtuple with no accessor. Only the new check was affected. The previous version is earlier/residue_sources/attribute.py and the rerun is in logs/residue_recount_checked.log.
+At 04:59:04 UTC Dec 19 the new check stopped after confirming every signal from the two K36 assays and the 16 raw H3K27me1/3 sources. I had coded the verification GC fraction at a 4,001 bp window. In models.inputs, gc and lnref are computed over the central 1,001 bp, while the fraction of masked reference positions and the primary histone signals use 4,001 bp. Across all 760 sites the maximum GC discrepancy is 0.23164 at 4,001 bp and <3e-8 at 1,001 bp. The original scientific analysis has no change. The previous check is preserved under earlier/residue_sources/gc_scale.py. Also explicitly match float32 storage of transformed marker averages before testing R weight estimation.
+At 05:29:12 UTC Dec 19, the first R analysis of the published Fig. 8C workbook stopped because exact equality differed in 1 of 47,968 re-exported values. The sole discrepancy in logs/parmar_roundtrip.txt was 2.22e-16 for Mis18bp1 RNA2. The new check keeps exact name agreement and requires every absolute discrepancy below 1e-12. All full-table associations use the originally exported numeric columns. The previous script is earlier/normal/normal_figure_equal.R.
+At 05:36:57 UTC Dec 19 the extra ESC comparison stopped because subset() resolved the requested population as an existing column of the same name. The explicit lookup in logs/ev_joint_diagnostic.txt returns all nine expected rows. There were no data written by the failed script. I checked other R uses of this comparison. The corrected calculation in logs/ev_joint_verified.log reproduced every crossed estimate and omission interval in both scopes and four fits. The prior script is earlier/normal/conway_ev_compare.R.

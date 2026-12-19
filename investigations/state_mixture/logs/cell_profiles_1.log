@@ -1,0 +1,136 @@
+2026-12-18T23:55:46Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   83G  92% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/cell_profiles.R 
+Warning messages:
+1: package ‘matrixStats’ was built under R version 4.4.3 
+2: package ‘Matrix’ was built under R version 4.4.3 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] Matrix_1.7-4                SummarizedExperiment_1.36.0
+ [3] Biobase_2.66.0              GenomicRanges_1.58.0       
+ [5] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+ [7] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+ [9] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+[11] data.table_1.17.8          
+
+loaded via a namespace (and not attached):
+ [1] R6_2.6.1                SparseArray_1.6.0       zlibbioc_1.52.0        
+ [4] lattice_0.22-7          abind_1.4-8             GenomeInfoDbData_1.2.13
+ [7] S4Arrays_1.6.0          XVector_0.46.0          UCSC.utils_1.2.0       
+[10] grid_4.4.2              DelayedArray_0.32.0     compiler_4.4.2         
+[13] httr_1.4.7              tools_4.4.2             crayon_1.5.3           
+[16] jsonlite_2.0.0         
+sa036:GC_mature_P63 4964 3 512 
+sa057:GC_mature_P63 5412 3 453 
+sa024:GCP_postnatal 1081 1 623 
+sa013:GCP_postnatal 1414 1 362 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6292290  336.1    9735591   520.0    8076154   431.4
+Vcells 1050504057 8014.8 1790259413 13658.6 1491812640 11381.7
+sa024:GC_diff_P4P7 873 7 581 
+sa013:GC_diff_P4P7 790 7 523 
+sa024:GC_mature_P4P7 1063 1 598 
+sa013:GC_mature_P4P7 1261 1 402 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6292661  336.1    9735591   520.0    8076154   431.4
+Vcells 1050573457 8015.3 1790259413 13658.6 1491812640 11381.7
+sa049:GCP_postnatal 484 1 338 
+sa056:GCP_postnatal 1433 1 633 
+sa049:GC_diff_P4P7 384 7 667 
+sa056:GC_diff_P4P7 903 7 694 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6292997  336.1    9735591   520.0    8076154   431.4
+Vcells 1053866339 8040.4 1790259413 13658.6 1491812640 11381.7
+sa049:GC_mature_P4P7 477 1 622 
+sa056:GC_mature_P4P7 1082 1 579 
+sa041:GC_diff_P14 866 7 541 
+sa035:GC_diff_P14 621 7 843 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6293333  336.2    9735591   520.0    8076154   431.4
+Vcells 1054459042 8044.9 1790259413 13658.6 1491812640 11381.7
+sa041:GC_mature_P14 2421 3 726 
+sa035:GC_mature_P14 1835 3 358 
+sa036:Interneuron_early 4 1 3082 
+sa057:Interneuron_early 11 1 584 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6293501  336.2    9735591   520.0    8076154   431.4
+Vcells 1050180550 8012.3 1790259413 13658.6 1491812640 11381.7
+sa036:Interneuron_late 157 1 743 
+sa057:Interneuron_late 203 1 610 
+sa036:Microglia 24 1 1371 
+sa057:Microglia 40 1 980 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6293585  336.2    9735591   520.0    8076154   431.4
+Vcells 1050417263 8014.1 1790259413 13658.6 1491812640 11381.7
+sa036:OPC 10 1 2775 
+sa057:OPC 29 1 1897 
+sa036:Oligodendrocyte 118 1 1166 
+sa057:Oligodendrocyte 278 1 645 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6293669  336.2    9735591   520.0    8076154   431.4
+Vcells 1050742321 8016.6 1790259413 13658.6 1491812640 11381.7
+sa036:PC 4 1 861 
+sa057:PC 6 1 1818 
+sa036:UBC_mature 17 1 1087 
+sa057:UBC_mature 33 1 1544 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6293753  336.2    9735591   520.0    8076154   431.4
+Vcells 1050557639 8015.2 1790259413 13658.6 1491812640 11381.7
+sa036:Vascular 10 1 1713 
+sa057:Vascular 31 1 1380 
+sa036:astro_Bergmann 26 1 1298 
+sa057:astro_Bergmann 91 1 915 
+             used   (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells    6293837  336.2    9735591   520.0    8076154   431.4
+Vcells 1050878031 8017.6 1790259413 13658.6 1491812640 11381.7
+sa036:astro_parenhymal 17 1 3413 
+sa057:astro_parenhymal 106 1 1515 
+Exact unweighted totals, anchor weights and sampled depth checks verified.
+exit 0 at 2026-12-19T00:00:00Z

@@ -1,0 +1,8 @@
+<!-- investigations/nanopore/nested_plan.md -->
+# Do the additional flanks in each score matter?
+
+01:44 UTC. The average difference between gain and loss survives separately omitting every immediate-flank family in [the matched analysis](results/context_exclusions.tsv). The two enzyme scores still capture simple features such as flanking base identities. Earlier studies found strand-sensitive composition in ESC 5hmC ([Yu et al.](https://doi.org/10.1016/j.cell.2012.04.027)) and unequal activity of murine Dnmt3a on opposite strands in vitro ([Lin et al.](https://pubmed.ncbi.nlm.nih.gov/11784849/)). Neither establishes that a particular biochemical preference predicts the observed orientation in this cerebellum.
+
+On chromosomes 5–19, re-use the other-mouse T/H and exact 8-mer match. Compare the difference of strand gaps between gains and losses among otherwise identical shorter sequences. For DNMT3A and DNMT3B, hold fixed every complete 6-mer and ask what the last two surrounding bases contribute. For TET, hold fixed the immediate 4-mer. An additional adjustment allows arbitrary main effects of each ordered pair of outer bases. Holding the interior constant this way removes part of a real enzyme preference. The estimates with outer-pair adjustment then ask whether the interior and the outer bases interact as expected. Include failed-call, noncall and depth differences in the same comparisons.
+
+I expect more evidence for DNMT3A differences between the two trajectories than for TET differences after adjustment. I have no strong expectation about effects within the same 6-mer, where little biochemical score variation could remain. Treat any result as an exploratory constraint on specificity.

@@ -1,0 +1,84 @@
+2026-12-18T23:30:40Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+d29a1a322a6f2694b0b826343dd9539f021a4a1c83d35ac59025f1e5c35e1e9c  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/diagnose.py 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 12
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+/data2/codex/research/investigations/state_mixture/code/feasible.py:19: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/state_mixture/code/diagnose.py", line 76, in <module>
+    run()
+  File "/data2/codex/research/investigations/state_mixture/code/diagnose.py", line 53, in run
+    gap,x = model.minimum()
+            ^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/state_mixture/code/feasible.py", line 104, in minimum
+    fit = self.sample(mid)
+          ^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/state_mixture/code/feasible.py", line 85, in sample
+    return lp(self.coefficients(slack),self.both,self.norm,allow_empty=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/state_mixture/code/feasible.py", line 24, in lp
+    raise RuntimeError(result.message)
+RuntimeError: The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+exit 1 at 2026-12-18T23:30:47Z

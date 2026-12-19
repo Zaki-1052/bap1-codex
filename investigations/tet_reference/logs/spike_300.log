@@ -1,0 +1,33 @@
+2026-12-18T20:41:30Z
+cwd /data2/codex
+run taskset -c 27 /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/spike.py SRR13665300 7000000 
+1b4c46e1f0ba6fb96342cba7b87ac4ec3ea5ae4e1047e9cb4c39e82fc019d106  research/investigations/tet_reference/code/spike.py
+SRR13665300 7000000 sequence  strand
+SQ1hmC    +          378
+          -          342
+SQ3hmC    +          511
+          -          513
+SQ6hmC    +          339
+          -          376
+SQC       +         1107
+          -         1177
+SQmC      +          240
+          -          354
+Name: reads, dtype: int64 start
+ 0     5169
+-1       67
+ 18      45
+-2       18
+ 1       13
+ 13       6
+-4        4
+-8        3
+-6        3
+ 14       2
+Name: reads, dtype: int64
+           n      C  n_high  C_high
+state                              
+5hmC    8060   7844    3734    3528
+5mC    29252  28252   13818   13016
+C      46384    717   41671     261
+exit 0 at 2026-12-18T20:42:24Z

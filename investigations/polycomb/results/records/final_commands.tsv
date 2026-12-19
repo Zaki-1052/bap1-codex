@@ -1,0 +1,445 @@
+step	normalized	status	exact_successes	examples	note
+check_tools_1_bam_pairs	g++ -std=c++17 -Wall -Wextra -O3 -I$MARINER/include $PC/code/bam_pairs.cpp -L$MARINER/lib -Wl,-rpath,$MARINER/lib -lhts -o $PCWORK/bam_pairs	direct	1	logs/compile_bam.log	
+check_tools_2_mask_pairs	g++ -std=c++17 -Wall -Wextra -O3 -I$MARINER/include $PC/code/mask_pairs.cpp -L$MARINER/lib -Wl,-rpath,$MARINER/lib -lhts -o $PCWORK/mask_pairs/mask_pairs	direct	1	logs/mask_compile.log	
+check_tools_3_conway_software	$PY -u $PC/code/conway_software.py	direct	1	logs/conway_software.log	
+check_tools_4_bowtie_setup	$PY -u $PC/code/bowtie_setup.py	direct	1	logs/bowtie_setup.log	
+check_tools_5_conway_pairs	g++ -std=c++17 -Wall -Wextra -O3 -I$MARINER/include $PC/code/conway_pairs.cpp -L$MARINER/lib -Wl,-rpath,$MARINER/lib -lhts -o $PCWORK/conway/tools/compact	direct	1	logs/conway_compile.log	
+check_prior_1_audit	$PY -u $PC/code/audit.py	direct	1	logs/audit_masks.log	
+check_prior_2_anchors	$PY -u $PC/code/anchors.py	direct	1	logs/anchors_preserve.log	
+check_prior_3_neighborhood	$PY -u $PC/code/neighborhood.py	direct	1	logs/neighborhood.log	
+check_prior_4_peak_support	$PY -u $PC/code/peak_support.py	direct	1	logs/support_verify.log	
+check_prior_5_provenance	$PY -u $PC/code/provenance.py	direct	1	logs/plot_provenance.log	
+check_prior_6_screen	$PY -u $PC/code/screen.py	direct	1	logs/screen.log	
+check_prior_7_legacy	$PY -u $PC/code/legacy.py	direct	1	logs/legacy_width.log	
+check_normal_1_get_ramesh	bash $PC/code/get_ramesh.sh	direct	1	logs/ramesh_supplement.log	
+check_normal_2_matlik_geo	bash $PC/code/matlik_geo.sh	direct	1	logs/matlik_meta.log	
+check_normal_3_matlik	$PY -u $PC/code/matlik.py	direct	1	logs/matlik_inspect.log	
+check_normal_4_matlik_tiles	$PY -u $PC/code/matlik_tiles.py	direct	1	logs/matlik_tiles.log	
+check_normal_5_external_sites	$PY -u $PC/code/external_sites.py published	direct	1	logs/ramesh_map.log	
+check_normal_6_external_sites	$PY -u $PC/code/external_sites.py harmonize	direct	1	logs/matlik_norm.log	
+check_training_1_models	$PY -u $PC/code/models.py training ridge	direct	2	logs/ridge_reduced.log	
+check_training_2_models	$PY -u $PC/code/models.py training tree	direct	1	logs/tree.log	
+check_training_3_branches	$PY -u $PC/code/branches.py training	direct	1	logs/branch_train.log	
+check_training_4_forecast	$PY -u $PC/code/forecast.py training	direct	1	logs/forecast_overlap.log	
+check_training_5_k36split	$PY -u $PC/code/k36split.py training	direct	1	logs/k36_split.log	
+check_training_6_gene_units	$PY -u $PC/code/gene_units.py prepare	direct	1	logs/gene_peak_sites.log	
+check_training_7_gene_units	$PY -u $PC/code/gene_units.py training	direct	1	logs/gene_training.log	
+check_training_8_extract_k36	$MARINER/bin/Rscript --vanilla $PC/code/extract_k36.R	direct	1	logs/k36me3_names.log	
+check_training_9_k36counts	$PY -u $PC/code/k36counts.py	direct	1	logs/k36_counts.log	
+check_training_10_count_validation	$PY -u $PC/code/count_validation.py training	direct	1	logs/k36scale_train.log	
+check_training_11_genes_link	$PY -u $PC/code/genes_link.py training	direct	1	logs/gene_link_support.log	
+check_training_12_interior	$PY -u $PC/code/interior.py	direct	1	logs/interior.log	
+check_training_13_scales	$PY -u $PC/code/scales.py training	direct	1	logs/scales_train.log	
+check_training_14_external_response	$PY -u $PC/code/external_response.py training	direct	1	logs/external_train.log	
+check_training_15_partners	$PY -u $PC/code/partners.py training --step build	direct	1	logs/contact_grid_build.log	
+check_training_16_partners	$PY -u $PC/code/partners.py training --step test	direct	1	logs/contact_grid_test.log	
+check_training_17_joint	$PY -u $PC/code/joint.py training	direct	1	logs/joint_train.log	
+check_training_18_validate	bash $PC/code/validate.sh holdout check_holdout	individual_retry	0	logs/holdout_reserved_joint.log|logs/holdout_reserved_split.log|logs/holdout_reserved_scales.log|logs/holdout_reserved_genes.log|logs/holdout_reserved_count_check.log|logs/holdout_reserved_historic_units.log|logs/holdout_reserved_external.log|logs/holdout_branches_supported.log|logs/holdout_reserved_forecast.log|logs/holdout_reserved_ridge.log|logs/holdout_reserved_tree.log|logs/holdout_reserved_contacts.log|logs/holdout_reserved_contacttest.log	The wrapper failed. All 13 steps have completions after the supported-only branches rerun. One context match remained unsupported.
+check_training_19_validate	bash $PC/code/validate.sh all check_combined	log_prefix	0	logs/pooled.log	Different log prefix or scheduling priority.
+check_training_20_events	$PY -u $PC/code/events.py	direct	1	logs/events.log	
+check_training_21_calibration	$PY -u $PC/code/calibration.py	direct	1	logs/calibration.log	
+check_training_22_plot_joint	$PY -u $PC/code/plot_joint.py	direct	2	logs/joint_completed.log	
+check_raw_p12_1_bam_sources	$PY -u $PC/code/bam_sources.py	direct	1	logs/bam_sources.log	
+check_raw_p12_2_fragment_quant	$PY -u $PC/code/fragment_quant.py early	direct	1	logs/raw_early.log	
+check_raw_p12_3_fragment_quant	$PY -u $PC/code/fragment_quant.py ring	direct	1	logs/raw_ring.log	
+check_raw_p12_4_raw_stats	$PY -u $PC/code/raw_stats.py early	direct	1	logs/early_contrasts.log	
+check_raw_p12_5_raw_stats	$PY -u $PC/code/raw_stats.py ring	direct	1	logs/ring_contrasts.log	
+check_raw_p12_6_precision_input	$PY -u $PC/code/precision_input.py early	direct	1	logs/precision_input_early.log	
+check_raw_p12_7_precision_models	$MARINER/bin/Rscript --vanilla $PC/code/precision_models.R early	direct	1	logs/precision_early.log	
+check_raw_p12_8_precision_summary	$PY -u $PC/code/precision_summary.py early	direct	1	logs/precision_summary_early.log	
+check_contacts_1_get_riegman	$PY -u $PC/code/get_riegman.py	direct	1	logs/riegman_archive.log	
+check_contacts_2_get_ramirez	bash $PC/code/get_ramirez.sh	direct	1	logs/ramirez.log	
+check_contacts_3_ramirez	$MARINER/bin/Rscript --vanilla $PC/code/ramirez.R	direct	1	logs/lift_ramirez_na.log	
+check_contacts_4_riegman	$PY -u $PC/code/riegman.py	direct	1	logs/riegman_ids.log	
+check_contacts_5_cage	$PY -u $PC/code/cage.py	direct	1	logs/cage.log	
+check_contacts_6_zic_contacts	$PY -u $PC/code/zic_contacts.py	direct	1	logs/zic_contacts.log	
+check_contacts_7_zic_rna	$PY -u $PC/code/zic_rna.py count	direct	1	logs/zic_rna_alias.log	
+check_contacts_8_zic_rna	$PY -u $PC/code/zic_rna.py summarize	direct	1	logs/zic_rna_summary.log	
+check_contacts_9_zic_locus	$PY -u $PC/code/zic_locus.py profiles	direct	1	logs/zic_profiles.log	
+check_contacts_10_zic_locus	$PY -u $PC/code/zic_locus.py atlas	direct	1	logs/zic_atlas.log	
+check_contacts_11_zic_locus	$PY -u $PC/code/zic_locus.py loops	direct	2	logs/zic_loop_current.log	
+check_contacts_12_zic_locus	$PY -u $PC/code/zic_locus.py abc	direct	1	logs/zic_abc.log	
+check_contacts_13_zic_sides	$PY -u $PC/code/zic_sides.py	direct	1	logs/zic_sides.log	
+check_contacts_14_zic_sites	$PY -u $PC/code/zic_sites.py	direct	1	logs/verified_zic_sites.log	
+check_contacts_15_pif_support	$PY -u $PC/code/pif_support.py	direct	1	logs/pif_support_coding.log	
+check_contacts_16_pif_frames	$PY -u $PC/code/pif_frames.py	direct	1	logs/pif_frames_support.log	
+check_contacts_17_pif_maps	$PY -u $PC/code/pif_maps.py training	direct	1	logs/pif_maps_train.log	
+check_contacts_18_pif_test	$PY -u $PC/code/pif_test.py training	direct	1	logs/pif_tests_train.log	
+check_contacts_19_pif_tail	$PY -u $PC/code/pif_tail.py training	direct	1	logs/pif_large_train.log	
+check_contacts_20_pif_compare	$PY -u $PC/code/pif_compare.py training	direct	1	logs/pif_direct_train.log	
+check_contacts_21_pif_validate	bash $PC/code/pif_validate.sh check_pif	log_prefix	0	logs/pif_reserved.log	Different log prefix or scheduling priority.
+check_contacts_22_pif_spread	$PY -u $PC/code/pif_spread.py	direct	1	logs/pif_spread_recheck.log	
+check_contacts_23_ring	$PY -u $PC/code/ring.py	direct	2	logs/verified_ring.log	
+check_contacts_24_ring_rates	$PY -u $PC/code/ring_rates.py	direct	1	logs/ring_rates.log	
+check_contacts_25_plot_zic	$PY -u $PC/code/plot_zic.py	direct	2	logs/zic_map_final.log	
+check_contacts_26_plot_joint	$PY -u $PC/code/plot_joint.py	direct	2	logs/joint_completed.log	
+check_reference_1_k36_metadata	$PY -u $PC/code/k36_metadata.py	direct	1	logs/k36_workbook.log	
+check_reference_2_k36_six	$PY -u $PC/code/k36_six.py	direct	1	logs/k36_six.log	
+check_reference_3_specificity_panel	$PY -u $PC/code/specificity_panel.py	direct	1	logs/specificity_panel.log	
+check_reference_4_specificity	$PY -u $PC/code/specificity.py	direct	1	logs/specificity_init_hold.log	
+check_reference_5_k36_geo	bash $PC/code/k36_geo.sh GSE279347	direct	1	logs/geo_k36.log	
+check_reference_6_k36_geo	bash $PC/code/k36_geo.sh GSE329815	direct	1	logs/geo_laas.log	
+check_reference_7_laas	$PY -u $PC/code/laas.py	direct	1	logs/laas_original.log	
+check_reference_8_keep_laas_ac	$PY -u $PC/code/keep_laas_ac.py	direct	1	logs/laas_original_files.log	
+check_reference_9_get_trap	bash $PC/code/get_trap.sh	direct	1	logs/matlik_trap.log	
+check_reference_10_laas_windows	$PY -u $PC/code/laas_windows.py	direct	1	logs/laas_windows_mus.log	
+check_reference_11_laas_compare	$PY -u $PC/code/laas_compare.py P21	direct	1	logs/laas_p21.log	
+check_reference_12_laas_compare	$PY -u $PC/code/laas_compare.py both	direct	1	logs/laas_pair.log	
+check_reference_13_laas_compare	$PY -u $PC/code/laas_compare.py all	direct	1	logs/verified_laas_compare.log	
+check_reference_14_laas_predict	$PY -u $PC/code/laas_predict.py	direct	1	logs/verified_laas_predict.log	
+check_reference_15_k36_sensitivity	$PY -u $PC/code/k36_sensitivity.py	direct	1	logs/verified_k36_sensitivity.log	
+check_reference_16_quiet_rna	$PY -u $PC/code/quiet_rna.py	direct	2	logs/quiet_rna_cast.log	
+check_reference_17_k36_uniform	$PY -u $PC/code/k36_uniform.py	direct	1	logs/uniform_select_recheck.log	
+check_reference_18_specificity_support	$PY -u $PC/code/specificity_support.py	direct	1	logs/specificity_strict.log	
+check_reference_19_plot_specificity	$PY -u $PC/code/plot_specificity.py	direct	1	logs/figure_assay_check.log	
+check_reference_20_extra_peaks	$PY -u $PC/code/extra_peaks.py	direct	2	logs/extra_library_gt.log	
+check_reference_21_early_history	$PY -u $PC/code/early_history.py	direct	1	logs/history_ac_sets.log	
+check_reference_22_input_agreement	$PY -u $PC/code/input_agreement.py	direct	1	logs/reference_inputs.log	
+check_reference_23_input_sources	$PY -u $PC/code/input_sources.py	direct	1	logs/reference_metadata.log	
+check_reference_24_regional_grid	$PY -u $PC/code/regional_grid.py	direct	1	logs/regional_coverage.log	
+check_reference_25_regional_measures	$PY -u $PC/code/regional_measures.py	direct	1	logs/regional_response.log	
+check_reference_26_regional_validation	$PY -u $PC/code/regional_validation.py	direct	1	logs/regional_age.log	
+check_reference_27_regional_match	$PY -u $PC/code/regional_match.py	direct	1	logs/regional_match.log	
+check_timing_1_age_scores	$PY -u $PC/code/age_scores.py	direct	1	logs/timing_scores.log	
+check_timing_2_age_interaction	$PY -u $PC/code/age_interaction.py plot	direct	1	logs/timing_plot.log	
+check_timing_3_age_scales	$PY -u $PC/code/age_scales.py controls	direct	1	logs/timing_scale_controls.log	
+check_timing_4_age_scales	$PY -u $PC/code/age_scales.py plot	direct	1	logs/timing_scale_plot.log	
+check_timing_5_side_response	$PY -u $PC/code/side_response.py	direct	1	logs/side_response.log	
+check_timing_6_side_counts	$PY -u $PC/code/side_counts.py early	direct	1	logs/side_early.log	
+check_timing_7_side_refit	$PY -u $PC/code/side_refit.py	direct	1	logs/side_refit.log	
+check_timing_8_side_inference	$PY -u $PC/code/side_inference.py plot	direct	1	logs/side_inference_plot.log	
+check_timing_9_window_rna	$PY -u $PC/code/window_rna.py count	direct	1	logs/window_rna_count.log	
+check_timing_10_side_dna	$PY -u $PC/code/side_dna.py data	direct	1	logs/side_dna_data.log	
+check_timing_11_side_dna	$PY -u $PC/code/side_dna.py test	direct	1	logs/side_dna_test.log	
+check_timing_12_side_noncg	$PY -u $PC/code/side_noncg.py pilot	direct	1	logs/side_nonCG_pilot.log	
+check_timing_13_side_noncg	$PY -u $PC/code/side_noncg.py combined	direct	1	logs/side_nonCG_combined.log	
+check_timing_14_side_dna_resample	$PY -u $PC/code/side_dna_resample.py	direct	1	logs/side_dna_genomic.log	
+check_timing_15_side_noncg_test	$PY -u $PC/code/side_noncg_test.py pilot	direct	1	logs/side_nonCG_analyze_pilot.log	
+check_timing_16_side_noncg_test	$PY -u $PC/code/side_noncg_test.py combined	direct	1	logs/side_nonCG_analyze_combined.log	
+check_timing_17_window_rna	$PY -u $PC/code/window_rna.py validation	direct	1	logs/window_rna_validation.log	
+check_timing_18_window_rna_test	$PY -u $PC/code/window_rna_test.py	direct	1	logs/rna_side_test.log	
+check_timing_19_side_adjusted	$PY -u $PC/code/side_adjusted.py	direct	1	logs/side_adjusted.log	
+check_timing_20_side_dna_resample	$PY -u $PC/code/side_dna_resample.py --extra	direct	1	logs/side_dna_adjusted.log	
+check_timing_21_side_noncg_test	$PY -u $PC/code/side_noncg_test.py pilot --extra	direct	1	logs/side_pilot_extra.log	
+check_timing_22_side_noncg_test	$PY -u $PC/code/side_noncg_test.py combined --extra	direct	1	logs/side_combined_extra.log	
+check_timing_23_window_rna_test	$PY -u $PC/code/window_rna_test.py --extra	direct	1	logs/rna_side_extra.log	
+check_timing_24_side_sites	$PY -u $PC/code/side_sites.py nominate	direct	1	logs/side_nomination.log	
+check_timing_25_side_sites	$PY -u $PC/code/side_sites.py plot	direct	1	logs/side_occurrence_plot.log	
+check_timing_26_conditional_shift	$PY -u $PC/code/conditional_shift.py plot	direct	1	logs/conditional_histones.log	
+check_timing_27_conditional_shift	$PY -u $PC/code/conditional_shift.py additional	direct	1	logs/conditional_dna.log	
+check_timing_28_plot_timing	$PY -u $PC/code/plot_timing.py plot	direct	2	logs/timing_layout.log	
+check_timing_29_plot_rings	$PY -u $PC/code/plot_rings.py	direct	3	logs/rings_percentile.log	
+check_timing_30_label_controls	$PY -u $PC/code/label_controls.py plot	direct	1	logs/label_plots.log	
+check_dna_1_dna_recount	$PY -u $PC/code/dna_recount.py	direct	1	logs/quant_recount.log	
+check_dna_2_dna_sensitivity	$PY -u $PC/code/dna_sensitivity.py	direct	1	logs/quant_sensitivity.log	
+check_genes_1_gene_timing	$PY -u $PC/code/gene_timing.py	direct	1	logs/gene_timing.log	
+check_genes_2_interior_six	$PY -u $PC/code/interior_six.py	direct	1	logs/location_interior.log	
+check_genes_3_gene_locations	$PY -u $PC/code/gene_locations.py	direct	2	logs/location_both.log	
+check_genes_4_gene_contrast	$PY -u $PC/code/gene_contrast.py	direct	2	logs/gene_cross_both.log	
+check_genes_5_plot_gene_effects	$PY -u $PC/code/plot_gene_effects.py	direct	2	logs/gene_effects_layout.log	
+check_genes_6_gene_fragments	$PY -u $PC/code/gene_fragments.py windows	direct	1	logs/gene_fragment_windows.log	
+check_genes_7_gene_fragments	$PY -u $PC/code/gene_fragments.py early	direct	1	logs/gene_fragment_early.log	
+check_genes_8_gene_sets	$PY -u $PC/code/gene_sets.py	direct	1	logs/me1_candidates_all.log	
+check_genes_9_gene_sets_check	$PY -u $PC/code/gene_sets_check.py	direct	1	logs/me1_bedtools.log	
+check_genes_10_gene_sets_masks	$PY -u $PC/code/gene_sets_masks.py	direct	1	logs/me1_masks.log	
+check_genes_11_coding_units	$PY -u $PC/code/coding_units.py	direct	1	logs/coding_units.log	
+check_genes_12_coding_counts	$PY -u $PC/code/coding_counts.py long	direct	1	logs/coding_long.log	
+check_genes_13_paper_examples	$PY -u $PC/code/paper_examples.py generate	direct	1	logs/paper_sites.log	
+check_genes_14_paper_examples	$PY -u $PC/code/paper_examples.py early	direct	1	logs/paper_early.log	
+check_genes_15_coding_counts	$PY -u $PC/code/coding_counts.py early	direct	1	logs/coding_early.log	
+check_genes_16_coding_models	$MARINER/bin/Rscript --vanilla $PC/code/coding_models.R early	direct	1	logs/coding_models_early.log	
+check_genes_17_coding_contrasts	$PY -u $PC/code/coding_contrasts.py early	direct	1	logs/coding_contrasts_early.log	
+check_genes_18_me1_preflight	$PY -u $PC/code/me1_preflight.py	direct	1	logs/me1_preflight.log	
+check_raw_adult_1_get_metadata	bash $PC/code/get_metadata.sh	direct	1	logs/metadata.log	
+check_raw_adult_2_public_me3	$PY -u $PC/code/public_me3.py --filter SRR37101551	completed_sample	0	logs/raw_adult.log	The first accession was complete before the unsplit multi-accession process ended. Other seven profiles used verified steps.
+check_raw_adult_3_one_chunk	$PY -u $PC/code/one_chunk.py	direct	65	logs/chunk_67.log	
+check_raw_adult_4_adult_stages	bash $PC/code/adult_stages.sh check_adult	log_prefix	0	logs/adult_driver.log	Different log prefix or scheduling priority.
+check_raw_adult_5_label_controls	$PY -u $PC/code/label_controls.py map30	direct	1	logs/label_raw.log	
+check_activation_1_marker_stages	bash $PC/code/marker_stages.sh ac check_ac	log_prefix	0	logs/ac_driver.log	Different log prefix or scheduling priority.
+check_activation_2_marker_stages	bash $PC/code/marker_stages.sh k4 check_k4	log_prefix	0	logs/k4_driver.log	Different log prefix or scheduling priority.
+check_activation_3_gene_marker_compare	$PY -u $PC/code/gene_marker_compare.py	direct	1	logs/gene_marker_compare.log	
+check_mask_design_1_k36_geo	bash $PC/code/k36_geo.sh GSE162739	direct	1	logs/conway_geo.log	
+check_mask_design_2_conway_geo	$PY -u $PC/code/conway_geo.py	direct	1	logs/conway_ena.log	
+check_mask_design_3_conway_sources	bash $PC/code/conway_sources.sh	direct	1	logs/conway_sources.log	
+check_mask_design_4_conway_manifest	$PY -u $PC/code/conway_manifest.py	direct	1	logs/conway_manifest.log	
+check_mask_design_5_conway_reference	$PY -u $PC/code/conway_reference.py	direct	1	logs/conway_reference.log	
+check_mask_design_6_reference_mask	$PY -u $PC/code/reference_mask.py	direct	1	logs/reference_mask.log	
+check_mask_design_7_mask_samples	$PY -u $PC/code/mask_samples.py	direct	1	logs/mask_roster.log	
+check_mask_design_8_mask_compare	env MM10_FULL_INDEX=$ASTRA_ROOT/work/reference_data/mm10_full/mm10 $PY -u $PC/code/mask_compare.py --indices	direct	1	logs/mask_indices.log	
+check_mask_design_9_mask_compare	$PY -u $PC/code/mask_compare.py --prepare-first	direct	2	logs/mask_first_trim.log	
+check_mask_design_10_mask_verify	$PY -u $PC/code/mask_verify.py	direct	1	logs/mask_verify.log	
+check_mask_design_11_mask_intervals	$PY -u $PC/code/mask_intervals.py	direct	1	logs/mask_intervals.log	
+check_mask_design_12_mask_pilot	$PY -u $PC/code/mask_pilot.py	direct	1	logs/mask_probe.log	
+check_mask_design_13_mask_effects	$PY -u $PC/code/mask_effects.py masks	direct	2	logs/weighted_reference_eligible.log	
+check_mask_design_14_visibility	$PY -u $PC/code/visibility.py	direct	1	logs/visibility.log	
+check_mask_design_15_visibility_events	$PY -u $PC/code/visibility_events.py	direct	1	logs/visibility_events.log	
+check_mask_design_16_visibility_quiet	$PY -u $PC/code/visibility_quiet.py	direct	1	logs/visibility_quiet.log	
+check_mask_reads_1_mask_compare	$PY -u $PC/code/mask_compare.py --threads 2 --portion 600000	direct	89	logs/mask_step_91.log	
+check_mask_reads_2_mask_quantify	$PY -u $PC/code/mask_quantify.py pilot	direct	1	logs/mask_counts_pilot.log	
+check_mask_reads_3_mask_effects	$PY -u $PC/code/mask_effects.py pilot	direct	1	logs/mask_effects_pilot.log	
+check_mask_reads_4_mask_quantify	$PY -u $PC/code/mask_quantify.py adult	direct	1	logs/mask_quantify_adult.log	
+check_mask_reads_5_mask_effects	$PY -u $PC/code/mask_effects.py adult	direct	1	logs/mask_effects_adult.log	
+check_groups_1_cross_groups	$PY -u $PC/code/cross_groups.py primary	direct	2	logs/cross_fit_primary.log	
+check_groups_2_cross_outcomes	$PY -u $PC/code/cross_outcomes.py primary	direct	1	logs/cross_apply_primary.log	
+check_groups_3_cross_groups	$PY -u $PC/code/cross_groups.py external	direct	1	logs/cross_fit_external.log	
+check_groups_4_cross_outcomes	$PY -u $PC/code/cross_outcomes.py external	direct	1	logs/cross_apply_external.log	
+check_groups_5_cross_groups	$PY -u $PC/code/cross_groups.py acetyl	direct	1	logs/cross_fit_acetyl.log	
+check_groups_6_cross_outcomes	$PY -u $PC/code/cross_outcomes.py acetyl	direct	1	logs/cross_apply_acetyl.log	
+check_groups_7_cross_groups	$PY -u $PC/code/cross_groups.py access	direct	1	logs/cross_fit_access.log	
+check_groups_8_cross_outcomes	$PY -u $PC/code/cross_outcomes.py access	direct	1	logs/cross_apply_access.log	
+check_groups_9_cross_groups	$PY -u $PC/code/cross_groups.py amount	direct	1	logs/cross_fit_amount.log	
+check_groups_10_cross_outcomes	$PY -u $PC/code/cross_outcomes.py amount	direct	1	logs/cross_apply_amount.log	
+check_groups_11_cross_verify	$PY -u $PC/code/cross_verify.py	direct	1	logs/cross_reconstruction.log	
+check_flat_1_flat_groups	$PY -u $PC/code/flat_groups.py all	direct	1	logs/flat_first.log	
+check_flat_2_flat_outcomes	$PY -u $PC/code/flat_outcomes.py all	direct	1	logs/flat_plot_test.log	
+check_flat_3_flat_counts	$PY -u $PC/code/flat_counts.py early	direct	1	logs/flat_raw_early.log	
+check_flat_4_flat_counts	$PY -u $PC/code/flat_counts.py adult	direct	1	logs/flat_raw_adult.log	
+check_flat_5_flat_outcomes	$PY -u $PC/code/flat_outcomes.py all --counts	direct	1	logs/flat_readout.log	
+check_flat_6_flat_groups	$PY -u $PC/code/flat_groups.py 0	direct	1	logs/flat_fold_0.log	
+check_flat_7_flat_groups	$PY -u $PC/code/flat_groups.py 1	direct	1	logs/flat_fold_1.log	
+check_flat_8_flat_groups	$PY -u $PC/code/flat_groups.py 2	direct	1	logs/flat_fold_2.log	
+check_flat_9_flat_groups	$PY -u $PC/code/flat_groups.py 3	direct	1	logs/flat_fold_3.log	
+check_flat_10_flat_groups	$PY -u $PC/code/flat_groups.py 4	direct	1	logs/flat_fold_4.log	
+check_flat_11_flat_groups	$PY -u $PC/code/flat_groups.py 5	direct	1	logs/flat_fold_5.log	
+check_flat_12_flat_groups	$PY -u $PC/code/flat_groups.py 6	direct	1	logs/flat_fold_6.log	
+check_flat_13_flat_groups	$PY -u $PC/code/flat_groups.py 7	direct	1	logs/flat_fold_7.log	
+check_flat_14_flat_outcomes	$PY -u $PC/code/flat_outcomes.py split --counts	direct	1	logs/flat_split_test.log	
+check_flat_15_plot_flat	$PY -u $PC/code/plot_flat.py	direct	2	logs/flat_plot_refined.log	
+check_parmar_1_parmar_sources	bash $PC/code/parmar_sources.sh	direct	2	logs/parmar_archive.log	
+check_parmar_2_parmar_metadata	$PY -u $PC/code/parmar_metadata.py metadata	direct	1	logs/parmar_metadata.log	
+check_parmar_3_parmar_metadata	$PY -u $PC/code/parmar_metadata.py probe	direct	1	logs/parmar_probe.log	
+check_parmar_4_parmar_test	$PY -u $PC/code/parmar_test.py	direct	1	logs/parmar_ranges.log	
+check_parmar_5_parmar_pilot	$PY -u $PC/code/parmar_pilot.py	direct	1	logs/parmar_pilot.log	
+check_parmar_6_parmar_skip	$PY -u $PC/code/parmar_skip.py	direct	1	logs/parmar_skip.log	
+check_parmar_7_parmar_supp	bash $PC/code/parmar_supp.sh	direct	1	logs/parmar_supp.log	
+check_parmar_8_parmar_figure	$PY -u $PC/code/parmar_figure.py	direct	2	logs/parmar_supp_unique.log	
+check_parmar_9_parmar_align	$PY -u $PC/code/parmar_align.py --threads 3	direct	101	logs/parmar_step_140.log	
+check_parmar_10_source_audit	$PY -u $PC/code/source_audit.py normal	direct	1	logs/normal_source_proof.log	
+check_parmar_11_marker_stages	bash $PC/code/marker_stages.sh normal check_normal	log_prefix	0	logs/normal_marker_stages.log	Different log prefix or scheduling priority.
+check_me1_1_marker_stages	bash $PC/code/marker_stages.sh me1 check_me1	log_prefix	0	logs/me1_second_driver.log	Different log prefix or scheduling priority.
+check_me1_2_coding_joint	$PY -u $PC/code/coding_joint.py joint	direct	1	logs/me1_cohort_joint.log	
+check_me1_3_me1_fingerprint	$PY -u $PC/code/me1_fingerprint.py	direct	1	logs/me1_proxy_matches.log	
+check_me1_4_me1_forecast	$PY -u $PC/code/me1_forecast.py me1	direct	1	logs/me1_prediction.log	
+check_me1_5_me1_condition	$PY -u $PC/code/me1_condition.py me1	direct	1	logs/me1_adjustment.log	
+check_me1_6_parmar_check	$PY -u $PC/code/parmar_check.py	direct	1	logs/normal_reference_agreement.log	
+check_me1_7_normal_thresholds	$PY -u $PC/code/normal_thresholds.py	direct	1	logs/normal_scale_counts.log	
+check_me1_8_normal_figure	$MARINER/bin/Rscript --vanilla $PC/code/normal_figure.R	direct	1	logs/normal_figure_check.log	
+check_me1_9_me1_size	$PY -u $PC/code/me1_size.py	direct	1	logs/me1_size_check.log	
+check_me1_design_1_dba_local	bash $PC/code/dba_local.sh $PC/code/dba_sources.R	direct	1	logs/dba_internal.log	
+check_me1_design_2_dba_local	bash $PC/code/dba_local.sh $PC/code/dba_selected.R	direct	1	logs/dba_software_checks.log	
+check_me1_design_3_figure_shapes	$PY -u $PC/code/figure_shapes.py	direct	1	logs/me1_vector_probe.log	
+check_me1_design_4_figure_points	$PY -u $PC/code/figure_points.py	direct	1	logs/me1_figure_components.log	
+check_me1_design_5_me1_variability	$MARINER/bin/Rscript --vanilla $PC/code/me1_variability.R coding	direct	1	logs/me1_design_coding.log	
+check_me1_design_6_me1_variability	$MARINER/bin/Rscript --vanilla $PC/code/me1_variability.R ref_raw	direct	1	logs/me1_design_ref.log	
+check_me1_design_7_me1_pca	$PY -u $PC/code/me1_pca.py	direct	1	logs/me1_pca_source.log	
+check_me1_design_8_me1_check	$PY -u $PC/code/me1_check.py coding	direct	1	logs/me1_coding_directions.log	
+check_me1_design_9_me1_check	$PY -u $PC/code/me1_check.py ref_raw	direct	1	logs/me1_ref_check.log	
+check_me1_design_10_figure_match	$PY -u $PC/code/figure_match.py	direct	1	logs/me1_final_geometry.log	
+check_me1_design_11_me1_proxy_contrasts	$PY -u $PC/code/me1_proxy_contrasts.py	direct	1	logs/me1_proxy_uncertainty.log	
+check_me1_design_12_me1_projection	$MARINER/bin/Rscript --vanilla $PC/code/me1_projection.R	direct	1	logs/me1_pca_reference.log	
+check_me1_design_13_me1_variability	$MARINER/bin/Rscript --vanilla $PC/code/me1_variability.R labels_depth	direct	1	logs/me1_genotype_depth.log	
+check_me1_design_14_me1_variability	$MARINER/bin/Rscript --vanilla $PC/code/me1_variability.R labels_TMM	direct	1	logs/me1_genotype_tmm.log	
+check_me1_design_15_dba_local	bash $PC/code/dba_local.sh $PC/code/me1_independent.R coding	direct	1	logs/me1_deseq_coding.log	
+check_me1_design_16_dba_local	bash $PC/code/dba_local.sh $PC/code/me1_independent.R ref_raw	direct	1	logs/me1_deseq_ref_raw.log	
+check_me1_design_17_plot_me1_design	$PY -u $PC/code/plot_me1_design.py	direct	2	logs/me1_design_visual.log	
+check_me1_design_18_figure_loci	$PY -u $PC/code/figure_loci.py	direct	1	logs/me1_exon_orientation.log	
+check_me1_design_19_figure_signals	$PY -u $PC/code/figure_signals.py	direct	1	logs/me1_panel_vectors.log	
+check_me1_design_20_figure_me3	$PY -u $PC/code/figure_me3.py	direct	1	logs/figure_me3_compare.log	
+check_me1_design_21_figure_me3_identity	$PY -u $PC/code/figure_me3_identity.py	direct	1	logs/me1_alias_me3.log	
+check_marker_context_1_marker_regions	$PY -u $PC/code/marker_regions.py	direct	1	logs/me1_fig_regions.log	
+check_marker_context_2_marker_consensus	$PY -u $PC/code/marker_consensus.py	direct	1	logs/me1_consensus_logic.log	
+check_marker_context_3_marker_filters	$PY -u $PC/code/marker_filters.py	direct	1	logs/me1_region_filters.log	
+check_marker_context_4_marker_recovery	$PY -u $PC/code/marker_recovery.py	direct	1	logs/me1_recovery_check.log	
+check_marker_context_5_marker_readouts	$PY -u $PC/code/marker_readouts.py calls	direct	2	logs/me1_recovered_peaks.log	
+check_marker_context_6_marker_readouts	$PY -u $PC/code/marker_readouts.py initial	direct	2	logs/me1_recovered_first.log	
+check_marker_context_7_marker_parts	$PY -u $PC/code/marker_parts.py regions	direct	1	logs/marker_split_regions.log	
+check_marker_context_8_marker_parts	$PY -u $PC/code/marker_parts.py ac	direct	1	logs/marker_split_ac.log	
+check_marker_context_9_marker_parts	$PY -u $PC/code/marker_parts.py adult	direct	1	logs/marker_split_adult.log	
+check_marker_context_10_marker_parts	$PY -u $PC/code/marker_parts.py me1	direct	1	logs/marker_split_me1.log	
+check_marker_context_11_marker_parts	$PY -u $PC/code/marker_parts.py k4	direct	1	logs/marker_split_k4.log	
+check_marker_context_12_marker_part_tests	$PY -u $PC/code/marker_part_tests.py initial	direct	1	logs/marker_split_compare.log	
+check_marker_context_13_marker_distribution	$PY -u $PC/code/marker_distribution.py initial	direct	1	logs/marker_mass_initial.log	
+check_marker_context_14_condition_counts	$PY -u $PC/code/condition_counts.py ac	direct	1	logs/me1_raw_conditional_ac.log	
+check_within_1_me1_blocks	$PY -u $PC/code/me1_blocks.py positions	direct	1	logs/me1_block_annotation.log	
+check_within_2_me1_blocks	$PY -u $PC/code/me1_blocks.py me1	direct	1	logs/me1_blocks_me1.log	
+check_within_3_me1_blocks	$PY -u $PC/code/me1_blocks.py adult	direct	1	logs/me1_blocks_adult.log	
+check_within_4_me1_blocks	$PY -u $PC/code/me1_blocks.py early	direct	1	logs/me1_blocks_early.log	
+check_within_5_me1_blocks	$PY -u $PC/code/me1_blocks.py ac	direct	1	logs/me1_blocks_ac.log	
+check_within_6_me1_within	$PY -u $PC/code/me1_within.py initial	direct	1	logs/me1_25kb_initial.log	
+check_within_7_me1_predictors	$PY -u $PC/code/me1_predictors.py basis	direct	1	logs/me1_controls_basis.log	
+check_within_8_me1_predictors	$PY -u $PC/code/me1_predictors.py initial	direct	1	logs/me1_controls_initial.log	
+check_within_9_me1_prediction	$PY -u $PC/code/me1_prediction.py initial	direct	1	logs/me1_predict_initial.log	
+check_within_10_paper_profile	$PY -u $PC/code/paper_profile.py initial	direct	1	logs/paper_profiles_first.log	
+check_within_11_me1_verify	$MARINER/bin/Rscript --vanilla $PC/code/me1_verify.R initial	direct	1	logs/me1_fit_recheck.log	
+check_within_12_within_orientation	$PY -u $PC/code/within_orientation.py initial	direct	1	logs/within_arms_initial.log	
+check_within_13_within_influence	$PY -u $PC/code/within_influence.py	direct	1	logs/within_influence.log	
+check_within_14_within_contribution	$PY -u $PC/code/within_contribution.py initial	direct	1	logs/within_contribution.log	
+check_within_15_within_mask	$PY -u $PC/code/within_mask.py adult	direct	1	logs/mask_within_adult.log	
+check_within_16_side_contribution	$PY -u $PC/code/side_contribution.py	direct	1	logs/side_contribution.log	
+check_within_17_side_redistribution	$PY -u $PC/code/side_redistribution.py	direct	1	logs/fixed_share_local.log	
+check_within_18_within_labels	$PY -u $PC/code/within_labels.py	direct	1	logs/within_label_extrema.log	
+check_within_19_within_adjusted	$PY -u $PC/code/within_adjusted.py initial	direct	1	logs/within_adjusted_initial.log	
+check_within_20_plot_methyl	$PY -u $PC/code/plot_methyl.py	direct	2	logs/methyl_gene_figure_v2.log	
+check_within_rna_1_within_rna_counts	$PY -u $PC/code/within_rna_counts.py build	direct	1	logs/within_rna_build.log	
+check_within_rna_2_within_rna_counts	$PY -u $PC/code/within_rna_counts.py step	direct	15	logs/within_rna_collect.log	
+check_within_rna_3_within_rna_test	$PY -u $PC/code/within_rna_test.py	direct	1	logs/within_rna_tests.log	
+check_within_rna_4_within_rna_sensitivity	$PY -u $PC/code/within_rna_sensitivity.py	direct	1	logs/within_rna_restricted.log	
+check_methyl_joint_1_methyl_groups	$PY -u $PC/code/methyl_groups.py median	direct	1	logs/methyl_groups_median.log	
+check_methyl_joint_2_methyl_readouts	$PY -u $PC/code/methyl_readouts.py median	direct	1	logs/methyl_response_median.log	
+check_methyl_joint_3_methyl_groups	$PY -u $PC/code/methyl_groups.py zero	direct	1	logs/methyl_groups_zero.log	
+check_methyl_joint_4_methyl_readouts	$PY -u $PC/code/methyl_readouts.py zero	direct	1	logs/methyl_response_zero.log	
+check_methyl_joint_5_methyl_disjoint	$PY -u $PC/code/methyl_disjoint.py main	direct	1	logs/methyl_disjoint_main.log	
+check_methyl_joint_6_methyl_disjoint_test	$PY -u $PC/code/methyl_disjoint_test.py main	direct	1	logs/methyl_held_recheck.log	
+check_methyl_joint_7_methyl_disjoint	$PY -u $PC/code/methyl_disjoint.py control_A	direct	1	logs/methyl_disjoint_control_A.log	
+check_methyl_joint_8_methyl_disjoint_test	$PY -u $PC/code/methyl_disjoint_test.py control_A	direct	1	logs/methyl_held_control_A.log	
+check_methyl_joint_9_methyl_disjoint	$PY -u $PC/code/methyl_disjoint.py control_B	direct	1	logs/methyl_disjoint_control_B.log	
+check_methyl_joint_10_methyl_disjoint_test	$PY -u $PC/code/methyl_disjoint_test.py control_B	direct	1	logs/methyl_held_control_B.log	
+check_methyl_joint_11_methyl_disjoint	$PY -u $PC/code/methyl_disjoint.py genes	direct	1	logs/methyl_disjoint_genes.log	
+check_methyl_joint_12_methyl_disjoint_test	$PY -u $PC/code/methyl_disjoint_test.py genes	direct	1	logs/methyl_held_genes.log	
+check_methyl_joint_13_methyl_keys	$PY -u $PC/code/methyl_keys.py	direct	1	logs/methyl_key_export.log	
+check_methyl_joint_14_methyl_age	$PY -u $PC/code/methyl_age.py	direct	1	logs/methyl_gene_ages.log	
+check_methyl_joint_15_plot_methyl_groups	$PY -u $PC/code/plot_methyl_groups.py	direct	1	logs/methyl_groups_chart.log	
+check_methyl_joint_16_methyl_export	$PY -u $PC/code/methyl_export.py	direct	1	logs/methyl_export.log	
+check_methyl_joint_17_methyl_flanks	$PY -u $PC/code/methyl_flanks.py	direct	1	logs/methyl_flank_export.log	
+check_methyl_joint_18_methyl_flank_counts	$PY -u $PC/code/methyl_flank_counts.py initial	direct	1	logs/methyl_flank_counts.log	
+check_methyl_joint_19_methyl_validate	$MARINER/bin/Rscript --vanilla $PC/code/methyl_validate.R	direct	1	logs/methyl_validation_exact.log	
+check_methyl_joint_20_methyl_occurrence	$PY -u $PC/code/methyl_occurrence.py	direct	1	logs/methyl_occurrence.log	
+check_methyl_joint_21_methyl_mask	$PY -u $PC/code/methyl_mask.py adult	direct	1	logs/methyl_mask_adult.log	
+check_methyl_tri_1_methyl_tri	$PY -u $PC/code/methyl_tri.py main library fit	direct	1	logs/tri_main_library_fit.log	
+check_methyl_tri_2_methyl_tri	$PY -u $PC/code/methyl_tri.py main library assess	direct	1	logs/tri_main_library_assess.log	
+check_methyl_tri_3_methyl_tri	$PY -u $PC/code/methyl_tri.py genes library fit	direct	1	logs/tri_genes_library_fit.log	
+check_methyl_tri_4_methyl_tri	$PY -u $PC/code/methyl_tri.py genes library assess	direct	1	logs/tri_genes_library_assess.log	
+check_methyl_tri_5_methyl_tri	$PY -u $PC/code/methyl_tri.py main public fit	direct	1	logs/tri_main_public_fit.log	
+check_methyl_tri_6_methyl_tri	$PY -u $PC/code/methyl_tri.py main public assess	direct	1	logs/tri_main_public_assess.log	
+check_methyl_tri_7_methyl_tri	$PY -u $PC/code/methyl_tri.py genes public fit	direct	1	logs/tri_genes_public_fit.log	
+check_methyl_tri_8_methyl_tri	$PY -u $PC/code/methyl_tri.py genes public assess	direct	1	logs/tri_genes_public_assess.log	
+check_methyl_tri_9_methyl_tri	$PY -u $PC/code/methyl_tri.py main component fit	direct	1	logs/tri_main_component_fit.log	
+check_methyl_tri_10_methyl_tri	$PY -u $PC/code/methyl_tri.py main component assess	direct	1	logs/tri_main_component_assess.log	
+check_methyl_tri_11_methyl_tri	$PY -u $PC/code/methyl_tri.py genes component fit	direct	1	logs/tri_genes_component_fit.log	
+check_methyl_tri_12_methyl_tri	$PY -u $PC/code/methyl_tri.py genes component assess	direct	1	logs/tri_genes_component_assess.log	
+check_methyl_tri_13_methyl_tri_checks	$PY -u $PC/code/methyl_tri_checks.py	direct	1	logs/tri_verified.log	
+check_position_checks_1_plot_redistribution	$PY -u $PC/code/plot_redistribution.py	direct	2	logs/redistribution_chart.log	
+check_position_checks_2_position_marks	$PY -u $PC/code/position_marks.py initial	direct	1	logs/local_marks_initial.log	
+check_position_checks_3_substrate	$PY -u $PC/code/substrate.py me1	direct	1	logs/substrate_bap.log	
+check_position_checks_4_tri_positions	$PY -u $PC/code/tri_positions.py	direct	1	logs/tri_position_arrays.log	
+check_position_checks_5_tri_within	$PY -u $PC/code/tri_within.py initial	direct	1	logs/tri_location_initial.log	
+check_position_checks_6_tri_prediction	$PY -u $PC/code/tri_prediction.py initial	direct	1	logs/tri_predictive_initial.log	
+check_position_checks_7_pair_shares	$PY -u $PC/code/pair_shares.py initial	direct	1	logs/pair_fraction_initial.log	
+check_position_checks_8_pair_verify	$MARINER/bin/Rscript --vanilla $PC/code/pair_verify.R initial	direct	1	logs/pair_verify_initial.log	
+check_position_checks_9_position_scales	$PY -u $PC/code/position_scales.py	direct	1	logs/position_scales_final.log	
+check_position_checks_10_residue_states	$PY -u $PC/code/residue_states.py initial	direct	1	logs/residue_initial.log	
+check_position_checks_11_residue_check	$MARINER/bin/Rscript --vanilla $PC/code/residue_check.R initial	direct	1	logs/residue_check_initial.log	
+check_position_checks_12_residue_genes	$PY -u $PC/code/residue_genes.py initial	direct	1	logs/residue_all_genes.log	
+check_position_checks_13_residue_gene_check	$MARINER/bin/Rscript --vanilla $PC/code/residue_gene_check.R initial	direct	1	logs/residue_gene_validation_fixed.log	
+check_position_checks_14_residue_rotations	$PY -u $PC/code/residue_rotations.py	direct	1	logs/residue_rotations.log	
+check_position_checks_15_residue_increment	$PY -u $PC/code/residue_increment.py	direct	1	logs/residue_addition.log	
+check_position_checks_16_residue_sources	$PY -u $PC/code/residue_sources.py	direct	1	logs/residue_sources_verified.log	
+check_position_checks_17_residue_refit	$MARINER/bin/Rscript --vanilla $PC/code/residue_refit.R	direct	2	logs/residue_source_refit.log	
+check_position_checks_18_plot_residue	$PY -u $PC/code/plot_residue.py	direct	2	logs/three_mark_layout.log	
+check_position_checks_19_k36_overlap	$PY -u $PC/code/k36_overlap.py	direct	1	logs/k36_overlap.log	
+check_position_checks_20_k36_profile_counts	$PY -u $PC/code/k36_profile_counts.py	direct	1	logs/k36_profile_formula.log	
+check_position_checks_21_k36_visibility	$PY -u $PC/code/k36_visibility.py	direct	1	logs/k36_visibility.log	
+check_position_checks_22_position_components	$PY -u $PC/code/position_components.py	direct	1	logs/position_components.log	
+check_position_checks_23_k36_metrics	$PY -u $PC/code/k36_metrics.py center	direct	1	logs/k36_center_metric.log	
+check_position_checks_24_k36_metrics	$PY -u $PC/code/k36_metrics.py flanks	direct	1	logs/k36_side_metric.log	
+check_position_checks_25_position_spacing	$PY -u $PC/code/position_spacing.py	direct	1	logs/position_spacing.log	
+check_position_checks_26_mask_subset	$PY -u $PC/code/mask_subset.py --profiles 13	direct	1	logs/mask_limited.log	
+check_position_checks_27_endpoint_mask	$PY -u $PC/code/endpoint_mask.py	direct	1	logs/paired_endpoint_audit.log	
+check_position_checks_28_endpoint_review	$MARINER/bin/Rscript --vanilla $PC/code/endpoint_review.R	direct	1	logs/paired_endpoint_model.log	
+check_history_1_me1_blocks	$PY -u $PC/code/me1_blocks.py normal	direct	1	logs/normal_blocks.log	
+check_history_2_normal_course	$PY -u $PC/code/normal_course.py	direct	1	logs/normal_course.log	
+check_history_3_normal_matched	$PY -u $PC/code/normal_matched.py	direct	1	logs/normal_matched.log	
+check_history_4_normal_verify	$MARINER/bin/Rscript --vanilla $PC/code/normal_verify.R	direct	1	logs/verify_normal_gene.log	
+check_history_5_normal_site_qc	$PY -u $PC/code/normal_site_qc.py	direct	1	logs/normal_site_reconstruction.log	
+check_history_6_normal_rows	$PY -u $PC/code/normal_rows.py	direct	1	logs/normal_workbook_rows.log	
+check_history_7_plot_normal_source	$PY -u $PC/code/plot_normal_source.py	direct	2	logs/source_figure_caption.log	
+check_history_8_plot_normal	$PY -u $PC/code/plot_normal.py	direct	1	logs/normal_plot.log	
+check_takei_1_takei_index	$PY -u $PC/code/takei_index.py	direct	1	logs/takei_pinned_index.log	
+check_takei_2_takei_sources	$PY -u $PC/code/takei_sources.py	direct	1	logs/takei_pinned_sources.log	
+check_takei_3_k36_geo	bash $PC/code/k36_geo.sh GSE248631	direct	1	logs/takei_geo.log	
+check_takei_4_takei_preview	$PY -u $PC/code/takei_preview.py	direct	1	logs/takei_preview.log	
+check_takei_5_takei_reference	$PY -u $PC/code/takei_reference.py	direct	1	logs/takei_reference.log	
+check_takei_6_takei_tiles	$PY -u $PC/code/takei_tiles.py	direct	1	logs/takei_tiles.log	
+check_takei_7_takei_association	$PY -u $PC/code/takei_association.py	direct	1	logs/takei_association_recheck.log	
+check_takei_8_takei_references	$PY -u $PC/code/takei_references.py	direct	1	logs/takei_signal_qc.log	
+check_takei_9_takei_sites	$PY -u $PC/code/takei_sites.py median	direct	1	logs/takei_site_median.log	
+check_takei_10_takei_genes	$PY -u $PC/code/takei_genes.py median	direct	1	logs/takei_genes_complete.log	
+check_takei_11_takei_predict	$PY -u $PC/code/takei_predict.py median	direct	1	logs/takei_median_predictions.log	
+check_takei_12_takei_sites	$PY -u $PC/code/takei_sites.py fraction	direct	1	logs/takei_site_fraction.log	
+check_takei_13_takei_genes	$PY -u $PC/code/takei_genes.py fraction	direct	1	logs/takei_gene_fraction.log	
+check_takei_14_takei_predict	$PY -u $PC/code/takei_predict.py fraction	direct	1	logs/takei_fraction_predictions.log	
+check_spatial_1_takei_archive	$PY -u $PC/code/takei_archive.py readme	direct	1	logs/takei_readme.log	
+check_spatial_2_takei_archive	$PY -u $PC/code/takei_archive.py rep1	direct	1	logs/takei_first_file.log	
+check_spatial_3_takei_probe	$PY -u $PC/code/takei_probe.py rep1	direct	1	logs/takei_first_fields.log	
+check_spatial_4_takei_spots	$PY -u $PC/code/takei_spots.py 1	direct	1	logs/takei_spots_first.log	
+check_spatial_5_takei_archive	$PY -u $PC/code/takei_archive.py rep2	direct	1	logs/takei_second_end.log	
+check_spatial_6_takei_probe	$PY -u $PC/code/takei_probe.py rep2	direct	1	logs/takei_second_fields.log	
+check_spatial_7_takei_spots	$PY -u $PC/code/takei_spots.py 2	direct	1	logs/takei_spots_second.log	
+check_spatial_8_takei_rebuild	$PY -u $PC/code/takei_rebuild.py both	direct	1	logs/takei_rebuild_full.log	
+check_spatial_9_takei_h5ad	$PY -u $PC/code/takei_h5ad.py	direct	1	logs/takei_mrna_file.log	
+check_spatial_10_takei_clusters	$PY -u $PC/code/takei_clusters.py	direct	1	logs/takei_clusters.log	
+check_spatial_11_takei_cluster_qc	$PY -u $PC/code/takei_cluster_qc.py	direct	1	logs/takei_mrna_qc.log	
+check_spatial_12_takei_granule_profiles	$PY -u $PC/code/takei_granule_profiles.py 1	direct	1	logs/takei_granule_first.log	
+check_spatial_13_takei_granule_profiles	$PY -u $PC/code/takei_granule_profiles.py 2	direct	1	logs/takei_granule_second.log	
+check_spatial_14_takei_granule_tests	$PY -u $PC/code/takei_granule_tests.py	direct	1	logs/takei_granule_shared.log	
+check_spatial_15_takei_thresholds	$PY -u $PC/code/takei_thresholds.py	direct	1	logs/takei_threshold_audit.log	
+check_spatial_16_takei_selected_spots	$PY -u $PC/code/takei_selected_spots.py	direct	1	logs/takei_read_rule.log	
+check_spatial_17_takei_conditional	$PY -u $PC/code/takei_conditional.py assigned	direct	1	logs/takei_stratified.log	
+check_spatial_18_takei_conditional	$PY -u $PC/code/takei_conditional.py all	direct	1	logs/takei_stratified_all.log	
+check_spatial_19_takei_paircheck	$PY -u $PC/code/takei_paircheck.py	direct	1	logs/takei_paircheck.log	
+check_spatial_20_takei_equal_depth	$PY -u $PC/code/takei_equal_depth.py sample	direct	1	logs/takei_cell_sampling.log	
+check_spatial_21_takei_equal_depth	$PY -u $PC/code/takei_equal_depth.py fit	direct	1	logs/takei_cell_test.log	
+check_shipman_1_k36_geo	bash $PC/code/k36_geo.sh GSE184894 GSE243566 GSE118785	direct	1	logs/geo_ko.log	
+check_shipman_2_k36_geo	bash $PC/code/k36_geo.sh GSE160266 GSE274367	direct	1	logs/geo_ko_pair.log	
+check_shipman_3_shipman_sources	bash $PC/code/shipman_sources.sh	direct	1	logs/shipman_sources.log	
+check_shipman_4_shipman	$PY -u $PC/code/shipman.py pilot	direct	1	logs/shipman_pilot.log	
+check_shipman_5_shipman	$PY -u $PC/code/shipman.py all	direct	1	logs/shipman_all.log	
+check_shipman_6_shipman_test	$PY -u $PC/code/shipman_test.py	direct	1	logs/verified_shipman_test.log	
+check_shipman_7_shipman_input	$PY -u $PC/code/shipman_input.py metadata	earlier_cli	0	logs/shipman_ena.log	Metadata was the only action in this earlier version.
+check_shipman_8_shipman_sra	bash $PC/code/shipman_sra.sh	direct	1	logs/shipman_sra.log	
+check_shipman_reads_1_shipman_input	$PY -u $PC/code/shipman_input.py step	direct	2	logs/external_read_3.log	
+check_shipman_reads_2_shipman_input	$PY -u $PC/code/shipman_input.py step	direct	2	logs/external_read_3.log	
+check_shipman_reads_3_shipman_archive	$PY -u $PC/code/shipman_archive.py verify	direct	1	logs/archive_verify.log	
+check_shipman_reads_4_shipman_archive	$PY -u $PC/code/shipman_archive.py step	direct	11	logs/archive_step_12.log	
+check_shipman_reads_5_shipman_recount	$PY -u $PC/code/shipman_recount.py	direct	1	logs/shipman_recount.log	
+check_shipman_reads_6_shipman_controls	$PY -u $PC/code/shipman_controls.py	direct	1	logs/shipman_adjusted.log	
+check_shipman_reads_7_shipman_full	$PY -u $PC/code/shipman_full.py	direct	36	logs/depletion_step_38.log	
+check_shipman_reads_8_shipman_subset	$PY -u $PC/code/shipman_subset.py	direct	1	logs/depletion_subsample_fixed.log	
+check_conway_pilot_1_conway_figures	bash $PC/code/conway_figures.sh	direct	1	logs/conway_figures.log	
+check_conway_pilot_2_conway_peaks	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_peaks.py	hard_default	0	logs/conway_peaks.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_3_conway_bins	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_bins.py	hard_default	0	logs/conway_bins.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_4_conway_reads	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_reads.py probe	hard_default	0	logs/conway_probe.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_5_conway_reads	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_reads.py sample	combined_stage	0	logs/conway_selected_check.log	Pilot preparation was executed inside the ENA cross-check. Serial instructions recreate that same selection before both uses.
+check_conway_pilot_6_conway_bowtie	bash $PC/code/conway_bowtie.sh	direct	1	logs/conway_bowtie.log	
+check_conway_pilot_7_conway_verify	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_verify.py	hard_default	0	logs/conway_verify.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_8_conway_test	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_test.py	hard_default	0	logs/conway_selected_check.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_9_conway_parallel_check	env CONWAY_REFERENCE=hard taskset -c 0 $PY -u $PC/code/conway_parallel_check.py	pinned_core	0	logs/conway_parallel_check.log	The pilot was pinned to a different single CPU. The hard pilot used the original default reference.
+check_conway_pilot_10_conway_reads	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_reads.py trim --index 0	hard_default	0	logs/conway_first_trim.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_11_conway_reads	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_reads.py trim --index 1	hard_default	0	logs/conway_second_trim.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_12_conway_read_probe	bash $PC/code/conway_read_probe.sh	direct	1	logs/conway_read_probe.log	
+check_conway_pilot_13_conway_read_comparison	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_read_comparison.py	hard_default	0	logs/conway_read_comparison.log	The two-profile pilot used the original default reference. The serial plan names it explicitly.
+check_conway_pilot_14_conway_align	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_align.py --threads 2 --portion 350000	staged_workers	0	logs/esc_step_1.log|logs/esc_step_5.log|logs/conway_parallel_check.log	The two pilot profiles used smaller or larger thread and block sizes. The parser layout test uses the same reads.
+check_conway_pilot_15_conway_counts	env CONWAY_REFERENCE=hard $PY -u $PC/code/conway_counts.py pilot	direct	1	logs/conway_hard_pilot.log	
+check_conway_pilot_16_conway_paths	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_paths.py	direct	1	logs/conway_full_paths.log	
+check_conway_pilot_17_conway_full_validation	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_full_validation.py	direct	1	logs/conway_full_validation.log	
+check_conway_pilot_18_conway_parallel_full	env CONWAY_REFERENCE=full taskset -c 0 $PY -u $PC/code/conway_parallel_full.py 2 4 5 6 7	pinned_core	0	logs/conway_parallel_unmasked.log	The pilot was pinned to a different single CPU. The hard pilot used the original default reference.
+check_conway_pilot_19_conway_extra_threads	env CONWAY_REFERENCE=full taskset -c 0 $PY -u $PC/code/conway_parallel_full.py 3 8	direct	1	logs/esc_additional_threads.log	
+check_conway_pilot_20_conway_capacity	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_capacity.py	direct	1	logs/esc_capacity_check.log	
+check_conway_reads_1_conway_align	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_align.py --threads 4 --portion 350000	staged_workers	0	logs/esc_full_step_1.log|logs/esc_full_step_12.log|logs/esc_full_step_116.log|logs/esc_capacity_check.log	The full-reference execution used variable threads and overlapping preparation. The serial plan fixes the number of alignment threads.
+check_conway_reads_2_conway_counts	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_counts.py pilot	direct	1	logs/conway_full_pilot.log	
+check_conway_reads_3_conway_reference_pair	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_reference_pair.py	direct	1	logs/conway_pair_check.log	
+check_conway_reads_4_conway_peak_visibility	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_peak_visibility.py	direct	1	logs/conway_peak_visibility.log	
+check_conway_test_1_conway_prepare	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_prepare.py	direct	1	logs/ev_preparation.log	
+check_conway_test_2_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py counts --profiles 14	direct	1	logs/ev_counts_14.log	
+check_conway_test_3_source_audit	env CONWAY_REFERENCE=full $PY -u $PC/code/source_audit.py ev	direct	1	logs/ev_source_check_14.log	
+check_conway_test_4_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py calibration	direct	1	logs/ev_scale_14.log	
+check_conway_test_5_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py model	direct	1	logs/ev_fit_14.log	
+check_conway_test_6_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py arms	direct	1	logs/ev_response_14.log	
+check_conway_test_7_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py windows	direct	1	logs/ev_recount_14.log	
+check_conway_test_8_conway_check	env CONWAY_REFERENCE=full $MARINER/bin/Rscript --vanilla $PC/code/conway_check.R ev	direct	1	logs/ev_independent_14.log	
+check_conway_test_9_conway_ev_compare	env CONWAY_REFERENCE=full $MARINER/bin/Rscript --vanilla $PC/code/conway_ev_compare.R	direct	1	logs/ev_joint_verified.log	
+check_conway_test_10_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py trim	direct	1	logs/ev_trim_14.log	
+check_conway_test_11_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py model --mode distinct	direct	1	logs/ev_unique.log	
+check_conway_test_12_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py model --width 25	direct	1	logs/ev_25kb.log	
+check_conway_test_13_conway_ev	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev.py model --width 100	direct	1	logs/ev_100kb.log	
+check_conway_test_14_conway_ev_mask	env CONWAY_REFERENCE=full $PY -u $PC/code/conway_ev_mask.py	direct	1	logs/ev_repeat_exclusion.log	

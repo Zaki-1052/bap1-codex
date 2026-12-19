@@ -1,0 +1,142 @@
+2026-12-18T14:29:02Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/screen.py 
+1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76  /data2/codex/research/investigations/polycomb/code/anchors.py
+dec7706b22fe63bc3139e59c75fe3a05a699ed154b3c8f756643c05c630c3f69  /data2/codex/research/investigations/polycomb/code/audit.py
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+5d096b0e75c0a8921841cc02e5c960307bd9e27dfd59ff3aed8e728c5dcb3095  /data2/codex/research/investigations/polycomb/code/get_ramesh.sh
+1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7  /data2/codex/research/investigations/polycomb/code/helpers.py
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80  /data2/codex/research/investigations/polycomb/code/neighborhood.py
+6c2e8432b656e3c50b74478307fa84480951838801374780949727fb0f2db2ff  /data2/codex/research/investigations/polycomb/code/papers.py
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08  /data2/codex/research/investigations/polycomb/code/screen.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+window            group     n   pos  bothpos  above1  below_n1  me3call  no_me3_hist  consensus_new  consensus_staylow  control  mutant  mean  median    p10   p90  split_r  split_rho
+ local         all_gain 13476 12276    11493    3454        29      716        12542            736              11806    1.037   1.687 0.650   0.559  0.027 1.472    0.904      0.876
+ local          gain_ac  4100  3906     3510     537         1       48         4092             44               4048    0.439   0.935 0.497   0.353  0.063 1.145    0.865      0.728
+ local     gain_ac_loss  2524  2442     2224     421         0       40         2521             37               2484    0.392   0.960 0.568   0.408  0.085 1.296    0.884      0.774
+ local   gain_ac_no_me3  4092  3900     3504     534         0       43         4092             44               4048    0.433   0.930 0.496   0.353  0.064 1.142    0.865      0.727
+ local   gain_ac_distal  2692  2540     2269     362         0       24         2691             24               2667    0.392   0.880 0.488   0.335  0.048 1.157    0.874      0.744
+ local gain_ac_promoter  1329  1289     1169     165         1       22         1323             18               1305    0.523   1.034 0.511   0.382  0.101 1.110    0.848      0.687
+ local       gain_paper  4184  3982     3576     592         1       62         4160             53               4107    0.460   0.968 0.508   0.360  0.062 1.197    0.873      0.742
+ local    gain_external  4790  4573     4172     776         0       80         4756             77               4679    0.510   1.053 0.543   0.406  0.076 1.223    0.866      0.771
+ local         ac_other  2604  2275     1690      36         5       11         2585              8               2577    0.473   0.670 0.197   0.156 -0.020 0.441    0.566      0.285
+ local          ac_loss   419   329      220       1         1        0          416              0                416    0.389   0.478 0.089   0.092 -0.071 0.262    0.333      0.092
+ local       no_ac_gain  9376  8370     7983    2917        28      668         8450            692               7758    1.298   2.016 0.718   0.678 -0.025 1.549    0.911      0.896
+ local  active_enh_gain  3898  3710     3458     880         1       39         3891             40               3851    0.520   1.153 0.633   0.525  0.087 1.355    0.874      0.832
+ local active_prom_gain  2075  2002     1832     366         0       60         2072             58               2014    0.559   1.139 0.580   0.414  0.099 1.320    0.888      0.760
+eligible 3962
+/data2/codex/research/investigations/polycomb/code/screen.py:84: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  z=rank.loc[rank.target.eq('me3_d')&rank.group.eq(name)&~rank.feature.str.contains('(^me3|^f_me3|_me3_mut|historic|focal_d|^e_me3_gain)')]
+all    feature    n    rho      r  meanlo  meanhi
+  k27me1_m 3962 -0.557 -0.502   0.974   0.155
+ k27me1_lm 3962 -0.557 -0.456   0.974   0.155
+f_k27me1_m 3962 -0.464 -0.389   0.777   0.221
+ k27me1_av 3962 -0.425 -0.405   0.861   0.170
+   e_me3_d 3962  0.413  0.446   0.294   1.025
+      ac_m 3962 -0.399 -0.376   0.851   0.245
+     ac_lm 3962 -0.398 -0.303   0.855   0.244
+f_k27me1_c 3962 -0.395 -0.321   0.748   0.280
+    f_ac_m 3962 -0.395 -0.319   0.733   0.230
+     ub_lm 3962  0.392  0.342   0.230   0.793
+      ub_m 3962  0.392  0.349   0.233   0.787
+  e_me3_ld 3962  0.392  0.359   0.299   0.877
+ e_me3_a_d 3962  0.377  0.424   0.294   1.001
+ e_me3_b_d 3962  0.370  0.398   0.324   0.993
+   share_m 3952 -0.361 -0.334   0.717   0.203
+     gst_m 3962  0.355  0.322   0.287   0.813
+/data2/codex/research/investigations/polycomb/code/screen.py:84: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  z=rank.loc[rank.target.eq('me3_d')&rank.group.eq(name)&~rank.feature.str.contains('(^me3|^f_me3|_me3_mut|historic|focal_d|^e_me3_gain)')]
+ac_loss    feature    n    rho      r  meanlo  meanhi
+  k27me1_m 2438 -0.589 -0.512   1.029   0.146
+ k27me1_lm 2438 -0.589 -0.469   1.029   0.146
+f_k27me1_m 2438 -0.484 -0.396   0.848   0.209
+ k27me1_av 2438 -0.474 -0.450   1.017   0.179
+f_k27me1_c 2438 -0.419 -0.333   0.899   0.345
+    f_ac_m 2438 -0.413 -0.337   0.827   0.259
+      z_lc 2438  0.413  0.384   0.354   1.065
+       z_c 2438  0.410  0.370   0.352   1.064
+ f_share_m 2435 -0.405 -0.355   0.807   0.218
+      ac_m 2438 -0.400 -0.351   0.901   0.292
+     ac_lm 2438 -0.399 -0.290   0.892   0.294
+      pc_m 2410 -0.395 -0.380   0.970   0.321
+   share_m 2435 -0.393 -0.380   0.923   0.257
+   e_me3_d 2438  0.390  0.446   0.360   1.167
+     e_z_c 2438  0.387  0.345   0.299   0.933
+    e_z_lc 2438  0.387  0.324   0.300   0.931
+/data2/codex/research/investigations/polycomb/code/screen.py:84: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  z=rank.loc[rank.target.eq('me3_d')&rank.group.eq(name)&~rank.feature.str.contains('(^me3|^f_me3|_me3_mut|historic|focal_d|^e_me3_gain)')]
+no_me3           feature    n    rho      r  meanlo  meanhi
+         k27me1_m 3954 -0.557 -0.502   0.972   0.155
+        k27me1_lm 3954 -0.557 -0.456   0.972   0.155
+       f_k27me1_m 3954 -0.464 -0.389   0.777   0.222
+        k27me1_av 3954 -0.424 -0.404   0.852   0.170
+          e_me3_d 3954  0.413  0.445   0.292   1.018
+             ac_m 3954 -0.398 -0.376   0.848   0.245
+            ac_lm 3954 -0.397 -0.303   0.852   0.243
+           f_ac_m 3954 -0.396 -0.321   0.734   0.231
+       f_k27me1_c 3954 -0.396 -0.322   0.748   0.280
+            ub_lm 3954  0.392  0.343   0.230   0.787
+             ub_m 3954  0.392  0.349   0.228   0.783
+         e_me3_ld 3954  0.391  0.358   0.299   0.870
+        e_me3_a_d 3954  0.377  0.422   0.294   0.997
+        e_me3_b_d 3954  0.370  0.398   0.322   0.989
+          share_m 3944 -0.360 -0.332   0.708   0.204
+rna_near_100_mean 3908 -0.354 -0.256   0.662   0.294
+/data2/codex/research/investigations/polycomb/code/screen.py:84: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  z=rank.loc[rank.target.eq('me3_d')&rank.group.eq(name)&~rank.feature.str.contains('(^me3|^f_me3|_me3_mut|historic|focal_d|^e_me3_gain)')]
+distal    feature    n    rho      r  meanlo  meanhi
+  k27me1_m 2608 -0.622 -0.535   0.937   0.126
+ k27me1_lm 2608 -0.622 -0.482   0.937   0.126
+f_k27me1_m 2608 -0.528 -0.438   0.775   0.133
+      ac_m 2608 -0.465 -0.414   0.857   0.209
+     ac_lm 2608 -0.464 -0.326   0.855   0.210
+ k27me1_av 2608 -0.458 -0.426   0.862   0.146
+    f_ac_m 2608 -0.446 -0.361   0.753   0.202
+     gst_m 2608  0.440  0.375   0.200   0.826
+    gst_lm 2608  0.440  0.332   0.200   0.832
+f_k27me1_c 2608 -0.434 -0.344   0.774   0.267
+ f_share_m 2607 -0.423 -0.355   0.698   0.153
+     ub_lm 2608  0.423  0.337   0.200   0.753
+      ub_m 2608  0.423  0.346   0.199   0.752
+    gst_ld 2608  0.408  0.318   0.352   0.865
+    f_mc_m 2607  0.407  0.328   0.230   0.688
+      z_lc 2608  0.406  0.345   0.259   0.849
+/data2/codex/research/investigations/polycomb/code/screen.py:84: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  z=rank.loc[rank.target.eq('me3_d')&rank.group.eq(name)&~rank.feature.str.contains('(^me3|^f_me3|_me3_mut|historic|focal_d|^e_me3_gain)')]
+promoter    feature    n    rho      r  meanlo  meanhi
+  k27me1_m 1281 -0.451 -0.451   1.024   0.230
+ k27me1_lm 1281 -0.451 -0.407   1.024   0.230
+   e_me3_d 1281  0.425  0.459   0.343   0.960
+  e_me3_ld 1281  0.410  0.418   0.336   0.897
+ e_me3_a_d 1281  0.409  0.454   0.306   0.971
+      ub_m 1281  0.381  0.390   0.272   0.891
+     ub_lm 1281  0.381  0.390   0.265   0.899
+ e_me3_b_d 1281  0.375  0.402   0.380   0.946
+     ub_ld 1281  0.350  0.427   0.341   0.962
+f_k27me1_m 1281 -0.348 -0.307   0.859   0.359
+ e_me3_a_m 1281  0.348  0.304   0.372   0.765
+ k27me1_av 1281 -0.346 -0.352   0.844   0.259
+   e_me3_m 1281  0.341  0.289   0.363   0.757
+   ring_lm 1281  0.340  0.426   0.430   1.051
+  e_me3_lm 1281  0.340  0.229   0.355   0.753
+    ring_m 1281  0.339  0.441   0.428   1.048
+remote     ac_d  atac_d  e_me3_c  hmc_d  ...  me3_c  me3_d  sum_d   ub_d
+a   b                                    ...                            
+3   5    -0.048  -0.094    0.032 -0.027  ...  0.274  0.716 -0.080  0.263
+6   10   -0.115  -0.124   -0.004  0.020  ...  0.253  0.595 -0.032  0.231
+11  20   -0.138  -0.125   -0.048 -0.003  ...  0.230  0.528 -0.062  0.167
+    50   -0.186  -0.243   -0.068  0.005  ...  0.197  0.505 -0.050  0.159
+21  50   -0.188  -0.225   -0.075  0.003  ...  0.176  0.453 -0.046  0.138
+51  100  -0.228  -0.236   -0.071 -0.013  ...  0.117  0.374 -0.014  0.135
+101 200  -0.257  -0.229   -0.069 -0.045  ...  0.053  0.322  0.068  0.163
+201 500  -0.220  -0.171   -0.125 -0.109  ... -0.055  0.244  0.085  0.165
+501 1000 -0.163  -0.087   -0.065 -0.086  ... -0.012  0.187  0.056  0.116
+
+[9 rows x 12 columns]
+exit 0 at 2026-12-18T14:29:29Z

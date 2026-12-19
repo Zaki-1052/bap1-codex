@@ -1,0 +1,231 @@
+# investigations/polycomb/logs/closing_queues.txt
+# Final phase plan for already active profiles only, Dec 19 04:47 UTC. Logs determine actual execution.
+async () => {
+    await eval(load('job'))('normal_marker_stages','env POLYCOMB_NICE=0 bash "$PC/code/marker_stages.sh" normal normal_complete')
+    let answer=await tools.exec_command({cmd:'source research/investigations/polycomb/code/env.sh; tail -4 "$PC/logs/normal_marker_stages.log"; grep -q "^exit 0 at " "$PC/logs/normal_marker_stages.log"'})
+    text(answer.output)
+    if(answer.exit_code===0) await eval(load('foreground'))(load('normal_main'))
+}
+async (phase,offset=0) => {
+ const arrays=load('escPlans'),plan=arrays[phase];
+ const prep='source research/investigations/polycomb/code/env.sh; ';
+ if(!plan)throw new Error('Unknown evaluation');
+ for(const [name,script,args] of plan.slice(offset)){
+    const program=script.endsWith(".R")?'"$MARINER/bin/Rscript" --vanilla "$PC/code/'+script+'"':'"$PY" -u "$PC/code/'+script+'.py"'
+    const cmd=prep+'bash "$PC/code/log.sh" '+name+' env CONWAY_REFERENCE=full '+program+' '+args
+    let run=await tools.exec_command({cmd,yield_time_ms:15000,max_output_tokens:250})
+    while(run.session_id)run=await tools.write_stdin({session_id:run.session_id,chars:"",yield_time_ms:45000,max_output_tokens:250})
+    const report=await tools.exec_command({cmd:prep+'tail -2 "$PC/logs/'+name+'.log"',max_output_tokens:120})
+    text({name,status:run.exit_code,out:report.output})
+    if(run.exit_code!==0 || !report.output.includes('exit 0 at '))break
+ }
+}
+{
+  "normal_main": [
+    [
+      "normal_reference_agreement",
+      "parmar_check"
+    ],
+    [
+      "normal_blocks",
+      "me1_blocks",
+      "normal"
+    ],
+    [
+      "normal_course",
+      "normal_course"
+    ],
+    [
+      "normal_matched",
+      "normal_matched"
+    ],
+    [
+      "verify_normal_gene",
+      "normal_verify",
+      "",
+      "R"
+    ],
+    [
+      "normal_plot",
+      "plot_normal"
+    ]
+  ],
+  "ev14": [
+    [
+      "ev_counts_14",
+      "conway_ev",
+      "counts --profiles 14"
+    ],
+    [
+      "ev_scale_14",
+      "conway_ev",
+      "calibration"
+    ],
+    [
+      "ev_fit_14",
+      "conway_ev",
+      "model"
+    ],
+    [
+      "ev_response_14",
+      "conway_ev",
+      "arms"
+    ],
+    [
+      "ev_recount_14",
+      "conway_ev",
+      "windows"
+    ],
+    [
+      "ev_independent_14",
+      "conway_check.R",
+      "ev"
+    ],
+    [
+      "ev_trim_14",
+      "conway_ev",
+      "trim"
+    ]
+  ],
+  "ev_sens": [
+    [
+      "ev_unique",
+      "conway_ev",
+      "model --mode distinct"
+    ],
+    [
+      "ev_25kb",
+      "conway_ev",
+      "model --width 25"
+    ],
+    [
+      "ev_100kb",
+      "conway_ev",
+      "model --width 100"
+    ]
+  ]
+}
+# Dec 19 04:57 UTC. Added the planned EV adapter sensitivity to the final local check on the same 14 files.
+[
+  [
+    "ev_unique",
+    "conway_ev",
+    "model --mode distinct"
+  ],
+  [
+    "ev_25kb",
+    "conway_ev",
+    "model --width 25"
+  ],
+  [
+    "ev_100kb",
+    "conway_ev",
+    "model --width 100"
+  ],
+  [
+    "ev_repeat_exclusion",
+    "conway_ev_mask",
+    ""
+  ]
+]
+# Dec 19 05:02 UTC. Final queues incorporate an extra archive and alignment provenance check for each study.
+{
+  "normal_main": [
+    [
+      "normal_source_proof",
+      "source_audit",
+      "normal"
+    ],
+    [
+      "normal_reference_agreement",
+      "parmar_check"
+    ],
+    [
+      "normal_blocks",
+      "me1_blocks",
+      "normal"
+    ],
+    [
+      "normal_course",
+      "normal_course"
+    ],
+    [
+      "normal_matched",
+      "normal_matched"
+    ],
+    [
+      "verify_normal_gene",
+      "normal_verify",
+      "",
+      "R"
+    ],
+    [
+      "normal_plot",
+      "plot_normal"
+    ]
+  ],
+  "ev14": [
+    [
+      "ev_counts_14",
+      "conway_ev",
+      "counts --profiles 14"
+    ],
+    [
+      "ev_source_check_14",
+      "source_audit",
+      "ev"
+    ],
+    [
+      "ev_scale_14",
+      "conway_ev",
+      "calibration"
+    ],
+    [
+      "ev_fit_14",
+      "conway_ev",
+      "model"
+    ],
+    [
+      "ev_response_14",
+      "conway_ev",
+      "arms"
+    ],
+    [
+      "ev_recount_14",
+      "conway_ev",
+      "windows"
+    ],
+    [
+      "ev_independent_14",
+      "conway_check.R",
+      "ev"
+    ],
+    [
+      "ev_trim_14",
+      "conway_ev",
+      "trim"
+    ]
+  ],
+  "ev_sens": [
+    [
+      "ev_unique",
+      "conway_ev",
+      "model --mode distinct"
+    ],
+    [
+      "ev_25kb",
+      "conway_ev",
+      "model --width 25"
+    ],
+    [
+      "ev_100kb",
+      "conway_ev",
+      "model --width 100"
+    ],
+    [
+      "ev_repeat_exclusion",
+      "conway_ev_mask",
+      ""
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/perturbation_rna/raw_joint_robustness.py", line 107, in <module>
+    main()
+  File "/data2/codex/research/investigations/perturbation_rna/raw_joint_robustness.py", line 95, in main
+    heldout_pearson=pearsonr(frame.bap1,pred).statistic))
+                    ^^^^^^^^
+NameError: name 'pearsonr' is not defined

@@ -1,0 +1,61 @@
+Sat Dec 19 01:10:53 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  952G   73G  93% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python match_orientation.py all 
+CBM2 reserved 11 sites 447075 records 160 s 40.44
+CBM2 reserved 12 sites 428891 records 320 s 39.61
+CBM2 reserved 21 sites 452003 records 480 s 42.26
+CBM2 reserved 22 sites 434838 records 640 s 29.88
+CBM2 all 11 sites 611236 records 840 s 56.18
+CBM2 all 12 sites 586549 records 1040 s 58.67
+CBM2 all 21 sites 616748 records 1240 s 72.15
+CBM2 all 22 sites 593329 records 1440 s 65.8
+CBM3 reserved 11 sites 447075 records 1600 s 47.24
+CBM3 reserved 12 sites 428891 records 1760 s 34.09
+CBM3 reserved 21 sites 452003 records 1920 s 43.16
+CBM3 reserved 22 sites 434838 records 2080 s 34.12
+CBM3 all 11 sites 611236 records 2280 s 51.53
+CBM3 all 12 sites 586549 records 2480 s 49.35
+CBM3 all 21 sites 616748 records 2680 s 50.88
+CBM3 all 22 sites 593329 records 2880 s 60.28
+metric                       matched  mean_T  mean_H  mean_other_T  mean_other_H  adjusted_A_T  adjusted_TM_T  marginal_A_T  marginal_TM_T  both_T  opposed_T  both_2_T  opposed_2_T  Astrong_T  Astrong_min_gap
+arm             method                                                                                                                                                                                          
+gain            motif       72039.25  62.724  16.766        62.724        16.766         4.682         -3.063         3.467         -0.718   5.248     10.776     4.815       14.180      9.084            0.497
+                other10     46737.75  40.983  14.196        39.005        15.357         3.904         -3.042         2.873         -1.065   4.209      9.385     2.950       14.503      7.617           -0.789
+                other5      30221.00  37.694  12.671        35.429        13.427         3.688         -2.840         2.739         -0.941   4.100      8.723     2.027       14.481      7.339           -0.850
+                self5       30221.00  35.429  13.427        37.694        12.671         3.503         -2.633         2.599         -0.838   3.901      8.209     2.480       14.621      6.995           -1.259
+                unmatched  368657.50  62.990  16.769        62.990        16.769         4.605         -2.997         3.460         -0.336   5.575     10.568     4.919       12.718      9.168            0.577
+gain_minus_loss motif           0.00  23.606  -2.347        23.606        -2.347         4.271          0.821         3.719          3.122   8.706      7.431     9.891        7.829     10.273            9.527
+                other10         0.00   2.681  -3.117         0.594        -0.949         3.443          0.282         3.022          2.210   7.152      6.393     7.227        8.947      8.417            7.760
+                other5          0.00   2.385  -2.495         0.171        -0.289         3.288         -0.059         2.871          1.815   6.676      6.207     6.260        9.551      8.062            7.553
+                self5           0.00   0.171  -0.289         2.385        -2.495         3.096          0.016         2.700          1.770   6.237      5.753     6.641        7.321      7.640            7.075
+                unmatched  296613.25  23.872  -2.344        23.872        -2.344         4.194          0.887         3.713          3.503   9.032      7.223     9.996        6.368     10.358            9.608
+loss            motif       72039.25  39.118  19.113        39.118        19.113         0.411         -3.884        -0.253         -3.840  -3.458      3.345    -5.077        6.350     -1.189           -9.030
+                other10     46737.75  38.302  17.314        38.411        16.306         0.462         -3.324        -0.149         -3.276  -2.943      2.991    -4.277        5.557     -0.800           -8.549
+                other5      30221.00  35.309  15.166        35.258        13.716         0.400         -2.782        -0.132         -2.757  -2.576      2.516    -4.233        4.929     -0.723           -8.404
+                self5       30221.00  35.258  13.716        35.309        15.166         0.407         -2.649        -0.101         -2.608  -2.335      2.456    -4.160        7.300     -0.645           -8.334
+                unmatched   72044.25  39.118  19.113        39.118        19.113         0.411         -3.884        -0.253         -3.839  -3.458      3.345    -5.077        6.350     -1.190           -9.031
+	Command being timed: "/data2/codex/work/environments/astra/bin/python match_orientation.py all"
+	User time (seconds): 407.47
+	System time (seconds): 87.19
+	Percent of CPU this job got: 62%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:16.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1413068
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 12964540
+	Voluntary context switches: 126
+	Involuntary context switches: 134325
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:24:09 UTC 2026

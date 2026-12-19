@@ -1,0 +1,333 @@
+2026-12-19T02:59:28.198041+00:00 ['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/data2/codex/work/environments/mariner_env', 'Rscript', '/data2/codex/research/investigations/perturbation_rna/fit_public.R', '/data2/codex/research/investigations/perturbation_rna', 'all', 'exon']
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+[1] "etv1"
+   contrast condition run_accession original_assay original_condition rep
+1      etv1   control   SRR39685815           FANS               ctrl   3
+2      etv1   control   SRR39685814           FANS               ctrl   4
+3      etv1   control   SRR39685813           FANS               ctrl   5
+4      etv1   control   SRR39685812           FANS               ctrl   6
+5      etv1   control   SRR39685817           FANS               ctrl   1
+6      etv1   control   SRR39685816           FANS               ctrl   2
+7      etv1 perturbed   SRR39685809           FANS               etv1   3
+8      etv1 perturbed   SRR39685808           FANS               etv1   4
+9      etv1 perturbed   SRR39685807           FANS               etv1   5
+10     etv1 perturbed   SRR39685806           FANS               etv1   6
+11     etv1 perturbed   SRR39685811           FANS               etv1   1
+12     etv1 perturbed   SRR39685810           FANS               etv1   2
+                                       reason
+1  published logCPM sample fingerprint (body)
+2  published logCPM sample fingerprint (body)
+3  published logCPM sample fingerprint (body)
+4  published logCPM sample fingerprint (body)
+5  published logCPM sample fingerprint (body)
+6  published logCPM sample fingerprint (body)
+7  published logCPM sample fingerprint (body)
+8  published logCPM sample fingerprint (body)
+9  published logCPM sample fingerprint (body)
+10 published logCPM sample fingerprint (body)
+11 published logCPM sample fingerprint (body)
+12 published logCPM sample fingerprint (body)
+[1] "genes tested 12794 all annotation genes 48440"
+[1] "LRT q<0.01 381 QL q<0.01 383"
+[1] "etv1_all12"
+     contrast condition run_accession original_assay original_condition rep
+13 etv1_all12   control   SRR39685817           FANS               ctrl   1
+14 etv1_all12   control   SRR39685816           FANS               ctrl   2
+15 etv1_all12   control   SRR39685815           FANS               ctrl   3
+16 etv1_all12   control   SRR39685814           FANS               ctrl   4
+17 etv1_all12   control   SRR39685813           FANS               ctrl   5
+18 etv1_all12   control   SRR39685812           FANS               ctrl   6
+19 etv1_all12   control   SRR39685796           FANS               ctrl   7
+20 etv1_all12   control   SRR39685797           FANS               ctrl   8
+21 etv1_all12   control   SRR39685798           FANS               ctrl   9
+22 etv1_all12   control   SRR39685799           FANS               ctrl  10
+23 etv1_all12   control   SRR39685805           FANS               ctrl  11
+24 etv1_all12   control   SRR39685794           FANS               ctrl  12
+25 etv1_all12 perturbed   SRR39685809           FANS               etv1   3
+26 etv1_all12 perturbed   SRR39685808           FANS               etv1   4
+27 etv1_all12 perturbed   SRR39685807           FANS               etv1   5
+28 etv1_all12 perturbed   SRR39685806           FANS               etv1   6
+29 etv1_all12 perturbed   SRR39685811           FANS               etv1   1
+30 etv1_all12 perturbed   SRR39685810           FANS               etv1   2
+                                        reason
+13 all twelve public FANS controls sensitivity
+14 all twelve public FANS controls sensitivity
+15 all twelve public FANS controls sensitivity
+16 all twelve public FANS controls sensitivity
+17 all twelve public FANS controls sensitivity
+18 all twelve public FANS controls sensitivity
+19 all twelve public FANS controls sensitivity
+20 all twelve public FANS controls sensitivity
+21 all twelve public FANS controls sensitivity
+22 all twelve public FANS controls sensitivity
+23 all twelve public FANS controls sensitivity
+24 all twelve public FANS controls sensitivity
+25 all twelve public FANS controls sensitivity
+26 all twelve public FANS controls sensitivity
+27 all twelve public FANS controls sensitivity
+28 all twelve public FANS controls sensitivity
+29 all twelve public FANS controls sensitivity
+30 all twelve public FANS controls sensitivity
+[1] "genes tested 13522 all annotation genes 48440"
+[1] "LRT q<0.01 563 QL q<0.01 550"
+[1] "top1_2b"
+   contrast condition run_accession original_assay original_condition rep
+31  top1_2b   control   SRR39685817           FANS               ctrl   1
+32  top1_2b   control   SRR39685816           FANS               ctrl   2
+33  top1_2b   control   SRR39685796           FANS               ctrl   7
+34  top1_2b   control   SRR39685797           FANS               ctrl   8
+35  top1_2b   control   SRR39685798           FANS               ctrl   9
+36  top1_2b   control   SRR39685799           FANS               ctrl  10
+37  top1_2b perturbed   SRR39685800           FANS            top1_2b   1
+38  top1_2b perturbed   SRR39685801           FANS            top1_2b   2
+39  top1_2b perturbed   SRR39685802           FANS            top1_2b   3
+40  top1_2b perturbed   SRR39685791           FANS            top1_2b   4
+41  top1_2b perturbed   SRR39685803           FANS            top1_2b   5
+42  top1_2b perturbed   SRR39685804           FANS            top1_2b   6
+                                                                                                                        reason
+31 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+32 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+33 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+34 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+35 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+36 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+37 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+38 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+39 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+40 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+41 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+42 published logCPM sample fingerprint (body); all 80 genome-wide pooled-coverage comparisons select the same six raw controls
+[1] "genes tested 12468 all annotation genes 48440"
+[1] "LRT q<0.01 30 QL q<0.01 27"
+[1] "top1_2b_all12"
+        contrast condition run_accession original_assay original_condition rep
+43 top1_2b_all12   control   SRR39685817           FANS               ctrl   1
+44 top1_2b_all12   control   SRR39685816           FANS               ctrl   2
+45 top1_2b_all12   control   SRR39685815           FANS               ctrl   3
+46 top1_2b_all12   control   SRR39685814           FANS               ctrl   4
+47 top1_2b_all12   control   SRR39685813           FANS               ctrl   5
+48 top1_2b_all12   control   SRR39685812           FANS               ctrl   6
+49 top1_2b_all12   control   SRR39685796           FANS               ctrl   7
+50 top1_2b_all12   control   SRR39685797           FANS               ctrl   8
+51 top1_2b_all12   control   SRR39685798           FANS               ctrl   9
+52 top1_2b_all12   control   SRR39685799           FANS               ctrl  10
+53 top1_2b_all12   control   SRR39685805           FANS               ctrl  11
+54 top1_2b_all12   control   SRR39685794           FANS               ctrl  12
+55 top1_2b_all12 perturbed   SRR39685800           FANS            top1_2b   1
+56 top1_2b_all12 perturbed   SRR39685801           FANS            top1_2b   2
+57 top1_2b_all12 perturbed   SRR39685802           FANS            top1_2b   3
+58 top1_2b_all12 perturbed   SRR39685791           FANS            top1_2b   4
+59 top1_2b_all12 perturbed   SRR39685803           FANS            top1_2b   5
+60 top1_2b_all12 perturbed   SRR39685804           FANS            top1_2b   6
+                                        reason
+43 all twelve public FANS controls sensitivity
+44 all twelve public FANS controls sensitivity
+45 all twelve public FANS controls sensitivity
+46 all twelve public FANS controls sensitivity
+47 all twelve public FANS controls sensitivity
+48 all twelve public FANS controls sensitivity
+49 all twelve public FANS controls sensitivity
+50 all twelve public FANS controls sensitivity
+51 all twelve public FANS controls sensitivity
+52 all twelve public FANS controls sensitivity
+53 all twelve public FANS controls sensitivity
+54 all twelve public FANS controls sensitivity
+55 all twelve public FANS controls sensitivity
+56 all twelve public FANS controls sensitivity
+57 all twelve public FANS controls sensitivity
+58 all twelve public FANS controls sensitivity
+59 all twelve public FANS controls sensitivity
+60 all twelve public FANS controls sensitivity
+[1] "genes tested 13336 all annotation genes 48440"
+[1] "LRT q<0.01 94 QL q<0.01 40"
+[1] "top1_2b_alt_fingerprint"
+                  contrast condition run_accession original_assay
+61 top1_2b_alt_fingerprint   control   SRR39685817           FANS
+62 top1_2b_alt_fingerprint   control   SRR39685814           FANS
+63 top1_2b_alt_fingerprint   control   SRR39685796           FANS
+64 top1_2b_alt_fingerprint   control   SRR39685797           FANS
+65 top1_2b_alt_fingerprint   control   SRR39685798           FANS
+66 top1_2b_alt_fingerprint   control   SRR39685799           FANS
+67 top1_2b_alt_fingerprint perturbed   SRR39685800           FANS
+68 top1_2b_alt_fingerprint perturbed   SRR39685801           FANS
+69 top1_2b_alt_fingerprint perturbed   SRR39685802           FANS
+70 top1_2b_alt_fingerprint perturbed   SRR39685791           FANS
+71 top1_2b_alt_fingerprint perturbed   SRR39685803           FANS
+72 top1_2b_alt_fingerprint perturbed   SRR39685804           FANS
+   original_condition rep
+61               ctrl   1
+62               ctrl   4
+63               ctrl   7
+64               ctrl   8
+65               ctrl   9
+66               ctrl  10
+67            top1_2b   1
+68            top1_2b   2
+69            top1_2b   3
+70            top1_2b   4
+71            top1_2b   5
+72            top1_2b   6
+                                                                      reason
+61 alternative smaller single-reported-transcript fingerprint control subset
+62 alternative smaller single-reported-transcript fingerprint control subset
+63 alternative smaller single-reported-transcript fingerprint control subset
+64 alternative smaller single-reported-transcript fingerprint control subset
+65 alternative smaller single-reported-transcript fingerprint control subset
+66 alternative smaller single-reported-transcript fingerprint control subset
+67 alternative smaller single-reported-transcript fingerprint control subset
+68 alternative smaller single-reported-transcript fingerprint control subset
+69 alternative smaller single-reported-transcript fingerprint control subset
+70 alternative smaller single-reported-transcript fingerprint control subset
+71 alternative smaller single-reported-transcript fingerprint control subset
+72 alternative smaller single-reported-transcript fingerprint control subset
+[1] "genes tested 12460 all annotation genes 48440"
+[1] "LRT q<0.01 32 QL q<0.01 42"
+[1] "top1_2b_metadata_last6"
+                 contrast condition run_accession original_assay
+73 top1_2b_metadata_last6   control   SRR39685796           FANS
+74 top1_2b_metadata_last6   control   SRR39685797           FANS
+75 top1_2b_metadata_last6   control   SRR39685798           FANS
+76 top1_2b_metadata_last6   control   SRR39685799           FANS
+77 top1_2b_metadata_last6   control   SRR39685805           FANS
+78 top1_2b_metadata_last6   control   SRR39685794           FANS
+79 top1_2b_metadata_last6 perturbed   SRR39685800           FANS
+80 top1_2b_metadata_last6 perturbed   SRR39685801           FANS
+81 top1_2b_metadata_last6 perturbed   SRR39685802           FANS
+82 top1_2b_metadata_last6 perturbed   SRR39685791           FANS
+83 top1_2b_metadata_last6 perturbed   SRR39685803           FANS
+84 top1_2b_metadata_last6 perturbed   SRR39685804           FANS
+   original_condition rep                                          reason
+73               ctrl   7 metadata-numbered last six controls sensitivity
+74               ctrl   8 metadata-numbered last six controls sensitivity
+75               ctrl   9 metadata-numbered last six controls sensitivity
+76               ctrl  10 metadata-numbered last six controls sensitivity
+77               ctrl  11 metadata-numbered last six controls sensitivity
+78               ctrl  12 metadata-numbered last six controls sensitivity
+79            top1_2b   1 metadata-numbered last six controls sensitivity
+80            top1_2b   2 metadata-numbered last six controls sensitivity
+81            top1_2b   3 metadata-numbered last six controls sensitivity
+82            top1_2b   4 metadata-numbered last six controls sensitivity
+83            top1_2b   5 metadata-numbered last six controls sensitivity
+84            top1_2b   6 metadata-numbered last six controls sensitivity
+[1] "genes tested 12564 all annotation genes 48440"
+[1] "LRT q<0.01 6 QL q<0.01 4"
+[1] "brd4"
+    contrast condition run_accession original_assay original_condition rep
+85      brd4   control   SRR39685792        TRAP_KD               ctrl   1
+86      brd4   control   SRR39685790        TRAP_KD               ctrl   2
+87      brd4   control   SRR39685788        TRAP_KD               ctrl   3
+88      brd4   control   SRR39685787        TRAP_KD               ctrl   4
+89      brd4   control   SRR39685786        TRAP_KD               ctrl   5
+90      brd4   control   SRR39685784        TRAP_KD               ctrl   6
+91      brd4   control   SRR39685783        TRAP_KD               ctrl   7
+92      brd4 perturbed   SRR39685780        TRAP_KD               brd4   1
+93      brd4 perturbed   SRR39685765        TRAP_KD               brd4   2
+94      brd4 perturbed   SRR39685778        TRAP_KD               brd4   3
+95      brd4 perturbed   SRR39685776        TRAP_KD               brd4   4
+96      brd4 perturbed   SRR39685775        TRAP_KD               brd4   5
+97      brd4 perturbed   SRR39685773        TRAP_KD               brd4   6
+98      brd4 perturbed   SRR39685772        TRAP_KD               brd4   7
+99      brd4 perturbed   SRR39685771        TRAP_KD               brd4   8
+100     brd4 perturbed   SRR39685789        TRAP_KD               brd4   9
+101     brd4 perturbed   SRR39685770        TRAP_KD               brd4  10
+102     brd4 perturbed   SRR39685769        TRAP_KD               brd4  11
+                                        reason
+85  published logCPM sample fingerprint (exon)
+86  published logCPM sample fingerprint (exon)
+87  published logCPM sample fingerprint (exon)
+88  published logCPM sample fingerprint (exon)
+89  published logCPM sample fingerprint (exon)
+90  published logCPM sample fingerprint (exon)
+91  published logCPM sample fingerprint (exon)
+92  published logCPM sample fingerprint (exon)
+93  published logCPM sample fingerprint (exon)
+94  published logCPM sample fingerprint (exon)
+95  published logCPM sample fingerprint (exon)
+96  published logCPM sample fingerprint (exon)
+97  published logCPM sample fingerprint (exon)
+98  published logCPM sample fingerprint (exon)
+99  published logCPM sample fingerprint (exon)
+100 published logCPM sample fingerprint (exon)
+101 published logCPM sample fingerprint (exon)
+102 published logCPM sample fingerprint (exon)
+[1] "genes tested 14779 all annotation genes 48440"
+[1] "LRT q<0.01 124 QL q<0.01 58"
+[1] "fans_top_ctrl_minus_etv1_ctrl"
+                         contrast condition run_accession original_assay
+103 fans_top_ctrl_minus_etv1_ctrl   control   SRR39685812           FANS
+104 fans_top_ctrl_minus_etv1_ctrl   control   SRR39685813           FANS
+105 fans_top_ctrl_minus_etv1_ctrl   control   SRR39685814           FANS
+106 fans_top_ctrl_minus_etv1_ctrl   control   SRR39685815           FANS
+107 fans_top_ctrl_minus_etv1_ctrl perturbed   SRR39685796           FANS
+108 fans_top_ctrl_minus_etv1_ctrl perturbed   SRR39685797           FANS
+109 fans_top_ctrl_minus_etv1_ctrl perturbed   SRR39685798           FANS
+110 fans_top_ctrl_minus_etv1_ctrl perturbed   SRR39685799           FANS
+    original_condition rep                               reason
+103               ctrl   6 control-set heterogeneity comparison
+104               ctrl   5 control-set heterogeneity comparison
+105               ctrl   4 control-set heterogeneity comparison
+106               ctrl   3 control-set heterogeneity comparison
+107               ctrl   7 control-set heterogeneity comparison
+108               ctrl   8 control-set heterogeneity comparison
+109               ctrl   9 control-set heterogeneity comparison
+110               ctrl  10 control-set heterogeneity comparison
+[1] "genes tested 12832 all annotation genes 48440"
+[1] "LRT q<0.01 77 QL q<0.01 69"
+[1] "slc8a1_all12"
+        contrast condition run_accession original_assay original_condition rep
+111 slc8a1_all12   control   SRR39685817           FANS               ctrl   1
+112 slc8a1_all12   control   SRR39685816           FANS               ctrl   2
+113 slc8a1_all12   control   SRR39685815           FANS               ctrl   3
+114 slc8a1_all12   control   SRR39685814           FANS               ctrl   4
+115 slc8a1_all12   control   SRR39685813           FANS               ctrl   5
+116 slc8a1_all12   control   SRR39685812           FANS               ctrl   6
+117 slc8a1_all12   control   SRR39685796           FANS               ctrl   7
+118 slc8a1_all12   control   SRR39685797           FANS               ctrl   8
+119 slc8a1_all12   control   SRR39685798           FANS               ctrl   9
+120 slc8a1_all12   control   SRR39685799           FANS               ctrl  10
+121 slc8a1_all12   control   SRR39685805           FANS               ctrl  11
+122 slc8a1_all12   control   SRR39685794           FANS               ctrl  12
+123 slc8a1_all12 perturbed   SRR39685795           FANS             slc8a1   1
+124 slc8a1_all12 perturbed   SRR39685793           FANS             slc8a1   2
+                                                            reason
+111 all FANS controls, exact experiment control subset unconfirmed
+112 all FANS controls, exact experiment control subset unconfirmed
+113 all FANS controls, exact experiment control subset unconfirmed
+114 all FANS controls, exact experiment control subset unconfirmed
+115 all FANS controls, exact experiment control subset unconfirmed
+116 all FANS controls, exact experiment control subset unconfirmed
+117 all FANS controls, exact experiment control subset unconfirmed
+118 all FANS controls, exact experiment control subset unconfirmed
+119 all FANS controls, exact experiment control subset unconfirmed
+120 all FANS controls, exact experiment control subset unconfirmed
+121 all FANS controls, exact experiment control subset unconfirmed
+122 all FANS controls, exact experiment control subset unconfirmed
+123 all FANS controls, exact experiment control subset unconfirmed
+124 all FANS controls, exact experiment control subset unconfirmed
+[1] "genes tested 14888 all annotation genes 48440"
+[1] "LRT q<0.01 150 QL q<0.01 55"
+2026-12-19T03:02:38.528890+00:00 exit 0

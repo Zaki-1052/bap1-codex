@@ -1,0 +1,133 @@
+2026-12-18T23:31:30Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/diagnose.py 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 12
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'fine_bg', 'markers': 'all'} rows 24
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states_bg', 'markers': 'all'} rows 36
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'mature', 'markers': 'all'} rows 48
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'granule', 'markers': 'all'} rows 60
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'no_rare', 'markers': 'all'} rows 72
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'specific'} rows 84
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'bright'} rows 96
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'distal'} rows 108
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'pair'} rows 120
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'no_similar'} rows 132
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'published'} rows 144
+tested {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 156
+tested {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 168
+tested {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 180
+tested {'mode': 'distant', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 192
+tested {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 204
+tested {'mode': 'main', 'assay': 'end_short', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 216
+tested {'mode': 'main', 'assay': 'end_long', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 228
+tested {'mode': 'main', 'assay': 'end_raw', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 240
+tested {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all'} rows 252
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 264
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'fine_bg', 'markers': 'all'} rows 276
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states_bg', 'markers': 'all'} rows 288
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'mature', 'markers': 'all'} rows 300
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'granule', 'markers': 'all'} rows 312
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'no_rare', 'markers': 'all'} rows 324
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'specific'} rows 336
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'bright'} rows 348
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'distal'} rows 360
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'pair'} rows 372
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'no_similar'} rows 384
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'published'} rows 396
+tested {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 408
+tested {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 420
+tested {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 432
+tested {'mode': 'distant', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 444
+tested {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 456
+tested {'mode': 'main', 'assay': 'end_short', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 468
+tested {'mode': 'main', 'assay': 'end_long', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 480
+tested {'mode': 'main', 'assay': 'end_raw', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 492
+tested {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all'} rows 504
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 516
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all'} rows 528
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states_bg', 'markers': 'all'} rows 540
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'mature', 'markers': 'all'} rows 552
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'granule', 'markers': 'all'} rows 564
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'no_rare', 'markers': 'all'} rows 576
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'specific'} rows 588
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'bright'} rows 600
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'distal'} rows 612
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'pair'} rows 624
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'no_similar'} rows 636
+tested {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'published'} rows 648
+tested {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 660
+tested {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 672
+tested {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 684
+tested {'mode': 'distant', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 696
+tested {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 708
+tested {'mode': 'main', 'assay': 'end_short', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 720
+tested {'mode': 'main', 'assay': 'end_long', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 732
+tested {'mode': 'main', 'assay': 'end_raw', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 744
+tested {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all'} rows 756
+absolute.tsv (252, 21)
+absolute_weights.tsv.gz (4680, 11)
+absolute_profiles.tsv.gz (18084, 22)
+arithmetic.tsv.gz (2460, 17)
+marker_feasibility.tsv (756, 20)
+  classes    markers  free_scale  error  log_rmse                   worst  P63mat  earlier  other  uniform
+   states        all       False  1.263     0.702   pair/P14mat_vs_P63mat   0.349    0.330  0.321      0.0
+   states        all        True  0.917     0.546          specific/Micro   0.464    0.347  0.190      0.0
+  fine_bg        all       False  1.248     0.697   pair/P07mat_vs_P63mat   0.360    0.325  0.315      0.0
+  fine_bg        all        True  0.907     0.540              similar/G2   0.426    0.385  0.189      0.0
+states_bg        all       False  1.263     0.702   pair/P14mat_vs_P63mat   0.349    0.330  0.321      0.0
+states_bg        all        True  0.917     0.547          specific/Micro   0.463    0.347  0.189      0.0
+   mature        all       False  1.322     0.583       specific/Bergmann   0.656    0.000  0.344      0.0
+   mature        all        True  0.941     0.647              similar/G2   0.810    0.000  0.190      0.0
+  granule        all       False  1.990     1.071   pair/P07mat_vs_P63mat   0.563    0.437  0.000      0.0
+  granule        all        True  1.788     1.097   pair/P07mat_vs_P63mat   0.595    0.405  0.000      0.0
+  no_rare        all       False  1.263     0.702       specific/Bergmann   0.349    0.329  0.322      0.0
+  no_rare        all        True  0.917     0.547          specific/Micro   0.463    0.347  0.189      0.0
+   states   specific       False  0.412     0.346        specific/IntLate   0.815    0.017  0.168      0.0
+   states   specific        True  0.245     0.198        specific/P14diff   0.826    0.006  0.168      0.0
+   states     bright       False  0.553     0.414          bright/P04diff   0.000    0.821  0.179      0.0
+   states     bright        True  0.442     0.238         bright/Purkinje   0.000    0.967  0.033      0.0
+   states     distal       False  0.401     0.343            distal/Astro   0.819    0.020  0.161      0.0
+   states     distal        True  0.215     0.169          distal/P14diff   0.820    0.007  0.173      0.0
+   states       pair       False  0.305     0.220   pair/P14mat_vs_P63mat   0.768    0.098  0.134      0.0
+   states       pair        True  0.299     0.228   pair/P07pro_vs_P07mat   0.811    0.093  0.096      0.0
+   states no_similar       False  0.806     0.495          specific/Astro   0.460    0.178  0.362      0.0
+   states no_similar        True  0.672     0.409          specific/Micro   0.610    0.236  0.153      0.0
+   states  published       False  0.070     0.063 published/GCP_postnatal   0.859    0.065  0.076      0.0
+   states  published        True  0.055     0.055 published/GCP_postnatal   0.687    0.026  0.286      0.0
+rule                        marginal   point  simultaneous
+classes assay     origin                                  
+fine_bg end       dominant    0.0000  0.1009           0.0
+                  free        0.0000  0.0880           0.0
+states  end       dominant    0.0310  0.1533           0.0
+                  free        0.0000  0.1383           0.0
+        end_dup   dominant    0.0362  0.1637           0.0
+                  free        0.0000  0.1472           0.0
+        end_long  dominant    0.0158  0.1622           0.0
+                  free        0.0000  0.1470           0.0
+        end_raw   dominant    0.0309  0.1533           0.0
+                  free        0.0000  0.1382           0.0
+        end_short dominant    0.0370  0.1487           0.0
+                  free        0.0015  0.1340           0.0
+        mid       dominant    0.0304  0.1540           0.0
+                  free        0.0000  0.1393           0.0
+exit 0 at 2026-12-18T23:34:13Z

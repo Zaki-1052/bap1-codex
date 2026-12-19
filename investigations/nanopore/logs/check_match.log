@@ -1,0 +1,61 @@
+Sat Dec 19 01:26:20 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  957G   68G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python check_match.py 
+CBM2 11 direct matches verified 2.8
+CBM2 12 direct matches verified 3.3
+CBM2 21 direct matches verified 2.4
+CBM2 22 direct matches verified 4.5
+CBM3 11 direct matches verified 4.3
+CBM3 12 direct matches verified 5.4
+CBM3 21 direct matches verified 4.1
+CBM3 22 direct matches verified 3.8
+                          base          n  effective  target_weight    T_hi    T_lo   T_gap  H_gap   T_gt   T_lt   T_eq   avg_T   avg_H  other_T  other_H  fail_gap
+subset  method  arm                                                                                                                                                
+Astrong other10 gain  87972.75  29653.375  17109.602      10911.250  48.539  40.922   7.617  4.398  0.668  0.289  0.043  44.731  15.673   42.924   17.012    -2.773
+                loss  16512.75  12804.000  11793.470      10911.250  41.730  42.530  -0.800  0.339  0.462  0.489  0.049  42.130  18.916   42.328   17.930    -3.434
+both    other10 gain  71268.25  23122.875  13578.579       8681.125  45.947  41.738   4.209  3.658  0.589  0.367  0.045  43.842  14.954   41.934   16.177    -2.804
+                loss  13606.75  10127.125   9358.319       8681.125  39.778  42.721  -2.943  0.056  0.390  0.563  0.047  41.249  18.218   41.371   17.126    -3.318
+        self5   gain  71268.25   9800.750   7266.860       5539.875  41.334  37.433   3.901  3.501  0.580  0.364  0.056  39.384  14.509   41.434   13.644    -3.047
+                loss  13606.75   6415.875   5943.569       5539.875  38.082  40.418  -2.335  0.798  0.398  0.548  0.055  39.250  14.814   39.258   16.347    -3.551
+        strict  gain  34294.00   8669.750   5903.520       4130.125  42.359  37.773   4.587  3.815  0.607  0.348  0.045  40.066  13.220   38.073   14.031     0.213
+                loss   7428.00   4900.250   4491.111       4130.125  36.683  38.143  -1.459  0.823  0.417  0.531  0.051  37.413  16.088   37.488   15.000     0.125
+opposed other10 gain  33162.00  10425.375   6584.193       4304.375  45.137  35.753   9.385  3.395  0.697  0.264  0.039  40.445  14.355   38.524   15.549     1.108
+                loss   6560.75   5083.875   4671.683       4304.375  39.277  36.286   2.991  0.551  0.579  0.381  0.040  37.782  17.521   37.938   16.499     0.534
+        self5   gain  33162.00   4421.375   3510.551       2765.750  38.783  30.574   8.209  3.416  0.680  0.273  0.047  34.678  13.584   36.896   12.760     0.772
+                loss   6560.75   3275.125   2998.820       2765.750  35.735  33.279   2.456  0.188  0.561  0.391  0.048  34.507  13.873   34.570   15.347     0.197
+        strict  gain  14837.00   3935.750   2836.850       2055.000  41.064  29.838  11.227  3.688  0.750  0.211  0.039  35.451  12.142   33.434   12.785     0.679
+                loss   3571.75   2535.125   2279.003       2055.000  34.946  30.219   4.727  1.722  0.641  0.315  0.044  32.583  14.735   32.757   13.720     0.643
+                   gap  fails_common_min  fails_common_max  fails_free_min  fails_free_max  all_excluded_common_min  all_excluded_common_max  all_excluded_free_min  all_excluded_free_max
+subset  method                                                                                                                                                                            
+Astrong other10  8.417             2.099            13.941          -7.391          23.431                    1.143                   14.240                -16.021                 31.404
+both    other10  7.152             0.858            12.716          -8.532          22.106                   -0.125                   13.127                -17.677                 30.679
+        self5    6.237            -1.144            13.029          -8.982          20.867                   -2.371                   13.737                -18.019                 29.385
+        strict   6.046             2.907             8.723          -1.835          13.466                    1.517                    9.699                -10.707                 21.923
+opposed other10  6.393             0.318            11.663          -9.602          21.582                   -0.658                   12.113                -18.914                 30.369
+        self5    5.753            -1.431            12.233          -9.827          20.629                   -2.702                   12.996                -19.197                 29.490
+        strict   6.500             3.347             9.124          -1.387          13.858                    1.874                   10.121                -10.789                 22.784
+	Command being timed: "/data2/codex/work/environments/astra/bin/python check_match.py"
+	User time (seconds): 20.67
+	System time (seconds): 1.49
+	Percent of CPU this job got: 50%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1386796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 86718
+	Voluntary context switches: 5
+	Involuntary context switches: 13850
+	Swaps: 0
+	File system inputs: 128
+	File system outputs: 144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:27:03 UTC 2026

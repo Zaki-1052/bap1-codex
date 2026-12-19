@@ -1,0 +1,60 @@
+Sat Dec 19 04:23:36 UTC 2026
+54c8c90398e5df6e1c703db8d857ee4e25cd3f228f23a07924a789ea600c52c9  earlier/closeout/mask_step.sh
+ad62860582bb45d14f81ca20c2286fbe966632321160541d709ce42f3437c105  code/mask_step.sh
+--- earlier/closeout/mask_step.sh	2026-12-19 04:17:11.011083803 +0000
++++ code/mask_step.sh	2026-12-19 04:17:35.759580747 +0000
+@@ -3,6 +3,11 @@
+ # One validated step. Run repeatedly only after the reference check, and stop on first nonzero exit.
+ set -euo pipefail
+ source "$(dirname "$0")/env.sh"
++# Closeout permits only completion of the current paired sample.
++if [[ -f "$PC/logs/closeout_limits.tsv" && -s "$PCWORK/mask_pairs/SRR37101506_complete.json" ]]; then
++    echo "Deferred after SRR37101506. No new source requested."
++    exit 0
++fi
+ threads=$1
+ portion=$2
+ key=1
+5e8be24d128fc2fa2aa88fbcf2fb498d72177514eca3c29c6f762345c43cf14c  earlier/closeout/conway_full_step.sh
+38d2872cca9072578d58ba0f29438841ac0af97243d98e8af75ba68a6faf14e5  code/conway_full_step.sh
+--- earlier/closeout/conway_full_step.sh	2026-12-19 04:17:11.011083803 +0000
++++ code/conway_full_step.sh	2026-12-19 04:17:37.855625726 +0000
+@@ -23,6 +23,11 @@
+         n=7
+     fi
+ fi
++# During closeout the paired series stops after its 13th completed profile.
++if [[ -f "$PC/logs/closeout_limits.tsv" && -s "$PCWORK/mask_pairs/SRR37101506_complete.json" ]]; then
++    n=4
++    if [[ -s "$PC/results/parmar_complete.tsv" ]]; then n=7; fi
++fi
+ idx=1
+ while [[ -e "$PC/logs/esc_full_step_$idx.log" ]]; do idx=$((idx+1)); done
+ file="$PC/logs/esc_full_step_$idx.log"
+219c152032fd5ca19e653e37f01a3631dfbf14e6ded9af1d3bf5e3e5f7f465c5  earlier/closeout/conway_collection.py
+4c6096ff91c059fea6caadea801003e207899d322e8349e3df942cc6488e5341  code/conway_collection.py
+--- earlier/closeout/conway_collection.py	2026-12-19 04:17:11.011083803 +0000
++++ code/conway_collection.py	2026-12-19 04:17:36.511596887 +0000
+@@ -25,11 +25,19 @@
+             assert previous<when
+         previous=when
+         assert GROUPS[int(r.maximum_profiles)][0]==r.collection
+-    return int(x.maximum_profiles.iat[-1])
++    upper=int(x.maximum_profiles.iat[-1])
++    closeout=HERE/'logs/closeout_limits.tsv'
++    if closeout.exists():
++        z=read(closeout)
++        assert z.mask_terminal.iat[-1]=='SRR37101506'
++        last=int(z.esc_maximum.iat[-1])
++        assert last in [12,13,14]
++        upper=min(upper,last)
++    return upper
+ 
+ 
+ def operation(step,limit):
+-    assert limit in GROUPS and 0<=step<61
++    assert limit in [12,13,14,*GROUPS] and 0<=step<61
+     if step>=limit:
+         return 'deferred'
+     if step+1>=limit:
+bebcb9da2b538a2e8f2709684d5deabab426e309f88bd55e29d5881db9fb2601  logs/closeout_limits.tsv

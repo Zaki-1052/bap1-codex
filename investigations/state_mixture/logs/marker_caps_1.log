@@ -1,0 +1,106 @@
+2026-12-19T00:06:31Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  944G   81G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+3f3f1902e20ff0ba1d8abf3323cad0ec9a14d2ad7a2b703432560e19a18f34de  code/anchor_matrix.R
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+f0c63200413cbbde585f15b264a2884a7b05af83725b4950866b68cac4d1b46d  code/cell_recheck.py
+5fa00631e21bf3891b7185c3b56bfb31407d3139e2743b3acded532a2c8d3a0f  code/certify.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+4f8651467ba49ff0621bfec6d17a04f92fbc0076d1fa3ae5e12993b6007482f7  code/distant.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+e827e61193718dc36d3a6d98cb3631a10c5b1db3af0378ceeb29ffe1173f0ca6  code/empirical.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+31d2ad7172533d988e2515f26ca1025667edff2948e21d05ae88a44d174e17a1  code/marker_caps.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+2215e21bb6ace3cb2fe2b4506515125965718583bf03629cc79154965a3b571d  code/precision.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+c50365f259b257a7b0fac994a9b5e524f11c4d226bab117f562e675de4a3877e  code/witness.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/marker_caps.py 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+{'train': 'F', 'ref': 'M', 'classes': 'states', 'log_cap': 1.5, 'slack': 0.0} True 0.37
+{'train': 'F', 'ref': 'M', 'classes': 'states', 'log_cap': 1.5, 'slack': 0.15} True 11.17
+{'train': 'F', 'ref': 'M', 'classes': 'states', 'log_cap': 2.0, 'slack': 0.0} True 27.34
+{'train': 'F', 'ref': 'M', 'classes': 'states', 'log_cap': 2.0, 'slack': 0.15} True 45.34
+{'train': 'F', 'ref': 'M', 'classes': 'states', 'log_cap': 3.0, 'slack': 0.0} True 65.31
+{'train': 'F', 'ref': 'M', 'classes': 'states', 'log_cap': 3.0, 'slack': 0.15} True 80.68
+{'train': 'F', 'ref': 'M', 'classes': 'fine_bg', 'log_cap': 1.5, 'slack': 0.0} True 94.33
+{'train': 'F', 'ref': 'M', 'classes': 'fine_bg', 'log_cap': 1.5, 'slack': 0.15} True 106.32
+{'train': 'F', 'ref': 'M', 'classes': 'fine_bg', 'log_cap': 2.0, 'slack': 0.0} True 118.99
+{'train': 'F', 'ref': 'M', 'classes': 'fine_bg', 'log_cap': 2.0, 'slack': 0.15} True 131.12
+{'train': 'F', 'ref': 'M', 'classes': 'fine_bg', 'log_cap': 3.0, 'slack': 0.0} True 143.9
+{'train': 'F', 'ref': 'M', 'classes': 'fine_bg', 'log_cap': 3.0, 'slack': 0.15} True 157.77
+{'train': 'M', 'ref': 'F', 'classes': 'states', 'log_cap': 1.5, 'slack': 0.0} True 169.85
+{'train': 'M', 'ref': 'F', 'classes': 'states', 'log_cap': 1.5, 'slack': 0.15} True 179.33
+{'train': 'M', 'ref': 'F', 'classes': 'states', 'log_cap': 2.0, 'slack': 0.0} True 193.99
+{'train': 'M', 'ref': 'F', 'classes': 'states', 'log_cap': 2.0, 'slack': 0.15} True 206.14
+{'train': 'M', 'ref': 'F', 'classes': 'states', 'log_cap': 3.0, 'slack': 0.0} True 220.57
+{'train': 'M', 'ref': 'F', 'classes': 'states', 'log_cap': 3.0, 'slack': 0.15} True 232.44
+{'train': 'M', 'ref': 'F', 'classes': 'fine_bg', 'log_cap': 1.5, 'slack': 0.0} True 243.35
+{'train': 'M', 'ref': 'F', 'classes': 'fine_bg', 'log_cap': 1.5, 'slack': 0.15} True 253.63
+{'train': 'M', 'ref': 'F', 'classes': 'fine_bg', 'log_cap': 2.0, 'slack': 0.0} True 264.01
+{'train': 'M', 'ref': 'F', 'classes': 'fine_bg', 'log_cap': 2.0, 'slack': 0.15} True 277.47
+{'train': 'M', 'ref': 'F', 'classes': 'fine_bg', 'log_cap': 3.0, 'slack': 0.0} True 288.82
+{'train': 'M', 'ref': 'F', 'classes': 'fine_bg', 'log_cap': 3.0, 'slack': 0.15} True 303.07
+level_compatibility.tsv (24, 6)
+level_weights.tsv (120, 13)
+level_predictions.tsv (72, 18)
+level_examples.tsv.gz (3092, 12)
+train ref classes  log_cap  slack   group  ctrl_high  ctrl_low  mut_high  mut_low  shift_max  attained  n_lp
+    F   M  states      2.0    0.0 earlier      0.737     0.000     0.865      0.0      0.240     0.236 131.0
+    F   M  states      2.0    0.0 P14diff      0.258     0.000     0.349      0.0      0.221     0.218  35.0
+    F   M  states      2.0    0.0  P14mat      0.701     0.000     0.731      0.0      0.295     0.291  87.0
+    F   M  states      2.0    0.0  P63mat      0.985     0.000     0.968      0.0        NaN       NaN   NaN
+    F   M  states      2.0    0.0   other      1.000     0.000     1.000      0.0        NaN       NaN   NaN
+    F   M fine_bg      2.0    0.0 earlier      0.931     0.000     1.000      0.0      0.332     0.328 183.0
+    F   M fine_bg      2.0    0.0 P14diff      0.327     0.000     0.449      0.0      0.413     0.411  15.0
+    F   M fine_bg      2.0    0.0  P14mat      0.908     0.000     0.963      0.0      0.485     0.482  41.0
+    F   M fine_bg      2.0    0.0  P63mat      0.986     0.000     0.974      0.0        NaN       NaN   NaN
+    F   M fine_bg      2.0    0.0   other      1.000     0.000     1.000      0.0        NaN       NaN   NaN
+    M   F  states      2.0    0.0 earlier      0.682     0.000     0.788      0.0      0.217     0.213 165.0
+    M   F  states      2.0    0.0 P14diff      0.245     0.000     0.334      0.0      0.196     0.192  31.0
+    M   F  states      2.0    0.0  P14mat      0.668     0.000     0.710      0.0      0.313     0.310  71.0
+    M   F  states      2.0    0.0  P63mat      0.981     0.000     0.966      0.0        NaN       NaN   NaN
+    M   F  states      2.0    0.0   other      0.995     0.002     1.000      0.0        NaN       NaN   NaN
+    M   F fine_bg      2.0    0.0 earlier      0.868     0.000     1.000      0.0      0.425     0.421 107.0
+    M   F fine_bg      2.0    0.0 P14diff      0.303     0.000     0.437      0.0      0.422     0.419  15.0
+    M   F fine_bg      2.0    0.0  P14mat      0.833     0.000     0.969      0.0      0.562     0.559  43.0
+    M   F fine_bg      2.0    0.0  P63mat      0.982     0.000     0.982      0.0        NaN       NaN   NaN
+    M   F fine_bg      2.0    0.0   other      0.995     0.000     1.000      0.0        NaN       NaN   NaN
+train ref classes  log_cap  slack    group comparison  effect    se     lo     hi  pred_min  pred_max  attained_min  attained_max  n_lp  residual_lower  residual_upper
+    F   M  states      2.0    0.0   R_gain    R_below   0.778 0.070  0.618  0.937    -0.213     0.536        -0.203         0.528    60           0.082           1.150
+    F   M  states      2.0    0.0   G_both  G_neither   0.385 0.027  0.323  0.446    -0.157     0.172        -0.147         0.162   134           0.152           0.603
+    F   M  states      2.0    0.0 L_acloss     L_rest  -0.463 0.036 -0.543 -0.382    -0.270     0.091        -0.260         0.082   146          -0.634          -0.113
+    F   M fine_bg      2.0    0.0   R_gain    R_below   0.778 0.070  0.618  0.937    -0.309     0.612        -0.301         0.603    64           0.006           1.247
+    F   M fine_bg      2.0    0.0   G_both  G_neither   0.385 0.027  0.323  0.446    -0.198     0.328        -0.188         0.318   152          -0.004           0.644
+    F   M fine_bg      2.0    0.0 L_acloss     L_rest  -0.463 0.036 -0.543 -0.382    -0.304     0.138        -0.294         0.128   136          -0.681          -0.079
+    M   F  states      2.0    0.0   R_gain    R_below   0.778 0.070  0.618  0.937    -0.229     0.438        -0.221         0.428    78           0.180           1.166
+    M   F  states      2.0    0.0   G_both  G_neither   0.385 0.027  0.323  0.446    -0.090     0.118        -0.081         0.109   122           0.206           0.537
+    M   F  states      2.0    0.0 L_acloss     L_rest  -0.463 0.036 -0.543 -0.382    -0.265     0.102        -0.256         0.092   164          -0.646          -0.117
+    M   F fine_bg      2.0    0.0   R_gain    R_below   0.778 0.070  0.618  0.937    -0.371     0.538        -0.362         0.529    76           0.080           1.308
+    M   F fine_bg      2.0    0.0   G_both  G_neither   0.385 0.027  0.323  0.446    -0.169     0.345        -0.160         0.335   138          -0.022           0.616
+    M   F fine_bg      2.0    0.0 L_acloss     L_rest  -0.463 0.036 -0.543 -0.382    -0.282     0.133        -0.272         0.123   162          -0.676          -0.100
+exit 0 at 2026-12-19T00:11:51Z

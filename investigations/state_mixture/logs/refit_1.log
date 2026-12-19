@@ -1,0 +1,76 @@
+2026-12-19T00:13:55Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  945G   80G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+3f3f1902e20ff0ba1d8abf3323cad0ec9a14d2ad7a2b703432560e19a18f34de  code/anchor_matrix.R
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+f0c63200413cbbde585f15b264a2884a7b05af83725b4950866b68cac4d1b46d  code/cell_recheck.py
+5fa00631e21bf3891b7185c3b56bfb31407d3139e2743b3acded532a2c8d3a0f  code/certify.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+4f8651467ba49ff0621bfec6d17a04f92fbc0076d1fa3ae5e12993b6007482f7  code/distant.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+e827e61193718dc36d3a6d98cb3631a10c5b1db3af0378ceeb29ffe1173f0ca6  code/empirical.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6461dfa0ebb80548d4e5fc524aa20d228b64c49a641e19300d22755cfa8a07de  code/figures.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+31d2ad7172533d988e2515f26ca1025667edff2948e21d05ae88a44d174e17a1  code/marker_caps.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+2215e21bb6ace3cb2fe2b4506515125965718583bf03629cc79154965a3b571d  code/precision.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+abcc7acb4e78b9cd0fb3bfdd84b82f00426b40211ba0830db6c6e6fdec4effb5  code/recurrence.py
+3e79dec0203dee82ab5166988e7ce8dea239e9758d33266254590b72c08650e6  code/refit.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+75a55aab40e03612d7643ee75d6af535091624b6864675b0357b0ee65a534860  code/scope.py
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+c50365f259b257a7b0fac994a9b5e524f11c4d226bab117f562e675de4a3877e  code/witness.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/refit.py 
+F R_gain 0.3326 0.2587 0.4817
+F G_both 0.3738 0.3428 0.3817
+F L_acloss -0.446 -0.4594 -0.4299
+F direct 0.149 0.1161 0.1729
+M R_gain 0.2021 0.1582 0.4834
+M G_both 0.3682 0.3444 0.3767
+M L_acloss -0.4417 -0.457 -0.4296
+M direct 0.149 0.1128 0.1713
+both R_gain 0.2689 0.2108 0.5128
+both G_both 0.369 0.3376 0.3775
+both L_acloss -0.4398 -0.4558 -0.4266
+refit_omissions.tsv.gz (220, 43)
+refit.tsv (11, 9)
+ring_influence.tsv.gz (1125, 13)
+F  group chrom    center nearest  distal  cre_order  cre_center  weight  without  change_on_removal  control_share  mutant_share train
+R_gain chr12  89553570   Nrxn3    True      56834    89553417  0.0824   0.6074             0.2748         0.3833        0.2552     F
+R_gain  chr7 129050691   Plpp4    True     226281   129050871  0.0093   0.2627            -0.0699         0.0183        0.0647     F
+R_gain  chr1 157684531  Sec16b    True      13082   157684507  0.0242   0.2796            -0.0530         0.0351        0.0699     F
+R_gain  chr3  70482942   Otol1    True     155277    70482711  0.0174   0.2972            -0.0354         0.0159        0.0398     F
+R_gain  chr8  78254778   Ttc29    True     235443    78254630  0.0137   0.2998            -0.0328         0.0495        0.0708     F
+M  group chrom    center nearest  distal  cre_order  cre_center  weight  without  change_on_removal  control_share  mutant_share train
+R_gain chr12  89553570   Nrxn3    True      56834    89553417  0.0929   0.4671             0.2650         0.4259        0.3115     M
+R_gain  chr7 129050691   Plpp4    True     226281   129050871  0.0056   0.1559            -0.0462         0.0108        0.0420     M
+R_gain  chr1 157684531  Sec16b    True      13082   157684507  0.0177   0.1569            -0.0452         0.0252        0.0553     M
+R_gain chr13  10236103   Chrm3    True      60919    10235914  0.0073   0.1800            -0.0222         0.0090        0.0241     M
+R_gain  chr3  70482942   Otol1    True     155277    70482711  0.0082   0.1833            -0.0188         0.0074        0.0202     M
+both  group chrom    center nearest  distal  cre_order  cre_center  weight  without  change_on_removal  control_share  mutant_share train
+R_gain chr12  89553570   Nrxn3    True      56834    89553417  0.0867   0.5356             0.2668         0.3978        0.2767  both
+R_gain  chr7 129050691   Plpp4    True     226281   129050871  0.0075   0.2101            -0.0587         0.0146        0.0539  both
+R_gain  chr3  70482942   Otol1    True     155277    70482711  0.0220   0.2212            -0.0477         0.0198        0.0516  both
+R_gain  chr1 157684531  Sec16b    True      13082   157684507  0.0189   0.2247            -0.0442         0.0270        0.0564  both
+R_gain chr16  43505622   Tigit   False      98067    43505706  0.0611   0.2894             0.0205         0.0471        0.0335  both
+exit 0 at 2026-12-19T00:14:28Z

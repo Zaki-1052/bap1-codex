@@ -1,0 +1,80 @@
+2026-12-18T14:53:07Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/extract_k36.R 
+1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76  /data2/codex/research/investigations/polycomb/code/anchors.py
+dec7706b22fe63bc3139e59c75fe3a05a699ed154b3c8f756643c05c630c3f69  /data2/codex/research/investigations/polycomb/code/audit.py
+e269ecf2719540979870de833c6a9ff29e0df6befed0f8950fa16ab8590c3afa  /data2/codex/research/investigations/polycomb/code/branches.py
+d1f705e751ee35d0ab4a780039fdbf63c482135585b85b822cac8b35d7258675  /data2/codex/research/investigations/polycomb/code/checkpoint_me3.py
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+e6ca856b1bd49af6757608b73e61bbd89512853b8885c2f0d82dbfd92cc1fab0  /data2/codex/research/investigations/polycomb/code/extract_k36.R
+cf046e84a26bc83ab3b6f6ca4190cdaac636e50f0318ffb1044de48fbb8a2f68  /data2/codex/research/investigations/polycomb/code/forecast.py
+f80348944543b0a483b2c6d200f38a030bf886919d2d2775b0929a2d411ff8e8  /data2/codex/research/investigations/polycomb/code/gene_units.py
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+5d096b0e75c0a8921841cc02e5c960307bd9e27dfd59ff3aed8e728c5dcb3095  /data2/codex/research/investigations/polycomb/code/get_ramesh.sh
+1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7  /data2/codex/research/investigations/polycomb/code/helpers.py
+1406dd2583762a7c4fa40ed84ea9441ec4b18287319671ef72a65e9f1556eb16  /data2/codex/research/investigations/polycomb/code/k36split.py
+c78e88d91addd36d84957ebd30e56235defe800a998c57df416c3409b12ff5d3  /data2/codex/research/investigations/polycomb/code/legacy.py
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+0ae2b482e79132f2bef23a2165af596866c54e8d9c973a1ca2066fd39f5d118e  /data2/codex/research/investigations/polycomb/code/matlik.py
+96390a290976ee5983937a9bf9fde7647beb1a00ee2ed8b1cf42cb71807f5dc1  /data2/codex/research/investigations/polycomb/code/matlik_geo.sh
+5faa93f970ae71d37a6ddb90bd968551a582ee9f5f5a6587f19e527b097b3ccc  /data2/codex/research/investigations/polycomb/code/matlik_tiles.py
+844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910  /data2/codex/research/investigations/polycomb/code/models.py
+e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80  /data2/codex/research/investigations/polycomb/code/neighborhood.py
+6c2e8432b656e3c50b74478307fa84480951838801374780949727fb0f2db2ff  /data2/codex/research/investigations/polycomb/code/papers.py
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08  /data2/codex/research/investigations/polycomb/code/screen.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+   SampleID   Factor Condition Replicate
+1  S14ctrl1 H3K36me3      ctrl         1
+2   S15mut1 H3K36me3       mut         1
+3  S16ctrl2 H3K36me3      ctrl         2
+4   S17mut2 H3K36me3       mut         2
+5  S18ctrl3 H3K36me3      ctrl         3
+6   S19mut3 H3K36me3       mut         3
+7  S20ctrl4 H3K36me3      ctrl         4
+8   S21mut4 H3K36me3       mut         4
+9  S22ctrl5 H3K36me3      ctrl         5
+10  S23mut5 H3K36me3       mut         5
+11 S24ctrl6 H3K36me3      ctrl         6
+12  S25mut6 H3K36me3       mut         6
+$lib.method
+[1] "full"
+
+$lib.sizes
+ [1] 11178339 10470038  9324292 10387242  8537243  8588142  9226711 10333922
+ [9] 11085493  9538722  8339709  7304734
+
+$norm.method
+[1] "lib"
+
+$norm.facs
+ [1] 1.1734291 1.0990763 0.9788034 1.0903849 0.8961841 0.9015272 0.9685600
+ [8] 1.0847878 1.1636828 1.0013128 0.8754483 0.7668033
+
+ [1] 0.8522031 0.9098549 1.0216556 0.9171073 1.1158421 1.1092289 1.0324606
+ [8] 0.9218393 0.8593407 0.9986889 1.1422719 1.3041153
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+exit 0 at 2026-12-18T14:53:11Z

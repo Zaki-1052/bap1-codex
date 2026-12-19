@@ -1,0 +1,79 @@
+2026-12-18T23:20:12Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  941G   83G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/audit.py 
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16
+pandas 2.3.3
+numpy 2.3.5
+pyarrow 20.0.0
+scipy 1.18.1
+matplotlib 3.11.2
+pysam 0.24.1
+Allowed CPUs [30, 31]
+inputs.tsv (41, 5)
+bulk.tsv (12, 16)
+chr1 18037 9324
+chr10 13152 6523
+chr11 17864 9013
+chr12 11476 6034
+chr13 11235 5896
+chr14 10575 5586
+chr15 10919 5658
+chr16 8933 4554
+chr17 10750 5357
+chr18 9055 4722
+chr19 7217 3709
+chr2 21224 11015
+chr3 13170 6943
+chr4 17842 8713
+chr5 17051 8068
+chr6 14160 7183
+chr7 16465 7998
+chr8 14216 7223
+chr9 14711 7284
+clean  clear  away 
+False  False  False      301
+              True      1631
+True   False  False    75517
+              True     50742
+       True   False    79770
+              True     50091
+dtype: int64
+elements.parquet (258052, 23) 35cf07353522fbc8bb1cfa1760fbd5c0ce376e684245121c0d1ba3adab2221b0
+states.tsv (38, 16)
+P63 omitted                    key_id  n
+      sa036:GC_mature_P14  2
+      sa057:astroblast_WM  1
+   sa057:GC_diff_prenatal  1
+   sa057:Interneuron_diff  1
+sa057:Progenitor_bipotent  2
+p63_omitted.tsv (5, 12)
+              n  smallest    signal
+state                              
+Astro       123        17    418483
+Bergmann    117        26    407825
+IntEarly     15         4     55132
+IntLate     360       157   1277430
+Micro        64        24    197131
+OPC          39        10    136176
+Oligo       396       118   1231210
+P04diff    1663       790   4778373
+P04mat     2324      1063   6726588
+P04pro     2495      1081   6963377
+P07diff    1287       384   4214403
+P07mat     1559       477   5304854
+P07pro     1917       484   6269062
+P14diff    1487       621   5718864
+P14mat     4256      1835  16560332
+P63mat    10376      4964  31706826
+Purkinje     10         4     29177
+UBC          50        17    181606
+Vascular     41        10    125495
+All checks passed.
+exit 0 at 2026-12-18T23:21:43Z

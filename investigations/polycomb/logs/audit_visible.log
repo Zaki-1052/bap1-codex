@@ -1,0 +1,32 @@
+2026-12-18T14:22:55Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/audit.py 
+dec7706b22fe63bc3139e59c75fe3a05a699ed154b3c8f756643c05c630c3f69  /data2/codex/research/investigations/polycomb/code/audit.py
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+5d096b0e75c0a8921841cc02e5c960307bd9e27dfd59ff3aed8e728c5dcb3095  /data2/codex/research/investigations/polycomb/code/get_ramesh.sh
+f04038273857c39b2e574de1fee0a044dbb62a6c2d2636d96e9de7cd4b0c68c6  /data2/codex/research/investigations/polycomb/code/helpers.py
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+track_fold Fold 0.925259173520213
+ctrl Conc_ctrl 0.781707223531464
+mut Conc_mut 0.8047990580405838
+same sign significant 1669 1669
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/polycomb/code/audit.py", line 51, in <module>
+    main()
+  File "/data2/codex/research/investigations/polycomb/code/audit.py", line 11, in main
+    z=db(which)
+      ^^^^^^^^^
+  File "/data2/codex/research/investigations/polycomb/code/helpers.py", line 44, in db
+    assert (x.end-x.start+1==x.width).all() and not x.duplicated(COLUMNS).any()
+            ^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'end'
+exit 1 at 2026-12-18T14:23:10Z

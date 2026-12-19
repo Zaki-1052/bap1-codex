@@ -1,0 +1,29 @@
+2026-12-19T05:38:50Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/adjacent.py 
+16a68ee5a473a6d8075dc902656f5f0b8863ebdb895292b314ef54a92de6bf42  research/investigations/long_genes/adjacent.py
+lab100 8e118af1e9756d3776960e4a880a7a0b6e5cebfdb1bb2302397a8e7bc60d2aec
+lab25 c858363c742ff4691fa8a0cbdb1ff2f39487c540e4fabfd91cf4af391a996105
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/long_genes/adjacent.py", line 97, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/long_genes/adjacent.py", line 56, in run
+    np.testing.assert_allclose(original.external,selected.external,atol=1.e-8)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-08
+
+Mismatched elements: 98 / 98 (100%)
+Max absolute difference among violations: 0.00871347
+Max relative difference among violations: 0.32272982
+ ACTUAL: array([ 0.010241, -0.0449  ,  0.003916, -0.032004,  0.034612,  0.002905,
+       -0.044512,  0.006842,  0.007795,  0.019007,  0.015739, -0.036217,
+        0.007463,  0.019912,  0.021162,  0.007981, -0.015134,  0.004432,...
+ DESIRED: array([ 0.010438, -0.043209,  0.004908, -0.033494,  0.034581,  0.003046,
+       -0.048629,  0.007845,  0.009293,  0.020859,  0.018186, -0.034488,
+        0.009108,  0.022077,  0.024774,  0.01067 , -0.015522,  0.005216,...
+exit 1 at 2026-12-19T05:39:06Z

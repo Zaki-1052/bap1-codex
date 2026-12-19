@@ -1,0 +1,22 @@
+2026-12-18T18:12:02Z
+cwd /data2/codex
+run bash research/investigations/tet_reference/code/longmatch.sh SRR13665299 SRR13665300 SRR13665291 SRR13665297 
+8bbac524e6fbc58bd5117064e462a35ab96523a88b3bd19636bdac8859d26abc  research/investigations/tet_reference/code/longmatch.sh
++ app=/data2/codex/work/scratch/tet_reference/longmatch
+++ dirname research/investigations/tet_reference/code/longmatch.sh
++ g++ -Wall -O3 -std=c++17 research/investigations/tet_reference/code/longmatch.cpp -lz -o /data2/codex/work/scratch/tet_reference/longmatch
++ files=()
++ for run in "$@"
++ files+=("$WORK/downloads/tet_reference/$run.prefix" "$WORK/retained/tet_reference/$run")
++ for run in "$@"
++ files+=("$WORK/downloads/tet_reference/$run.prefix" "$WORK/retained/tet_reference/$run")
++ for run in "$@"
++ files+=("$WORK/downloads/tet_reference/$run.prefix" "$WORK/retained/tet_reference/$run")
++ for run in "$@"
++ files+=("$WORK/downloads/tet_reference/$run.prefix" "$WORK/retained/tet_reference/$run")
++ /data2/codex/work/scratch/tet_reference/longmatch /data2/codex/work/reference_data/mm10.fa /data2/codex/work/downloads/tet_reference/SRR13665299.prefix /data2/codex/work/retained/tet_reference/SRR13665299 /data2/codex/work/downloads/tet_reference/SRR13665300.prefix /data2/codex/work/retained/tet_reference/SRR13665300 /data2/codex/work/downloads/tet_reference/SRR13665291.prefix /data2/codex/work/retained/tet_reference/SRR13665291 /data2/codex/work/downloads/tet_reference/SRR13665297.prefix /data2/codex/work/retained/tet_reference/SRR13665297
+/data2/codex/work/retained/tet_reference/SRR13665299 953116 hits verified 825636 strict
+/data2/codex/work/retained/tet_reference/SRR13665300 588959 hits verified 506582 strict
+/data2/codex/work/retained/tet_reference/SRR13665291 996960 hits verified 866268 strict
+/data2/codex/work/retained/tet_reference/SRR13665297 1048563 hits verified 937246 strict
+exit 0 at 2026-12-18T18:13:22Z

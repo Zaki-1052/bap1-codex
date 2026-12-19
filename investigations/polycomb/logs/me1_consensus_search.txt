@@ -1,0 +1,39 @@
+Fri Dec 18 23:12:18 UTC 2026
+Versions and possible shell sources
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/intersect/P51_K119ub_ctrl_intersect.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K119ub_ctrl.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K119ub_ctrl_v3.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/P12/P12_K119ub_ctrl.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/dev_DPA/261012_Milo_K119ub_ctrl_dev_diffbind_summits_400bp.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/rep_intersect.sh
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/condition_merge.sh
+Regions by assembly component
+K27ac_ctrl.bed 19463 19105
+chrX 358
+K27me3_ctrl.bed 15198 15091
+chrX 107
+K119ub_ctrl.bed 33265 32986
+chrX 272
+chrY 6
+chrM 1
+K119ub_ctrl_v3.bed 27956 27635
+chrX 320
+chrY 1
+Source names grouped by marker
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/230927_i_4_BAP1_P56_mut_H2AK119ub_S6_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/240103_index_1_BAP1_P68_ctrl_1_H2AK119ub_S10_L001_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/240103_index_2_BAP1_P68_mut_1_H2AK119ub_S11_L001_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/240725-index-1-BAP1-P51-ctrl-1-H2AK119ub_S1_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/240725-index-2-BAP1-P51-mut-1-H2AK119ub_S2_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/240725-index-3-BAP1-P51-ctrl-2-H2AK119ub_S3_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/240725-index-4-BAP1-P51-mut-2-H2AK119ub_S4_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/250514_index_33_Bap1_P60_ctrl1_H2AK119ub_S5_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/250514_index_34_Bap1_P60_mut1_H2AK119ub_S6_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/250514_index_35_Bap1_P60_ctrl2_H2AK119ub_S7_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/250514_index_36_Bap1_P60_mut2_H2AK119ub_S8_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+Related local scripts
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/rep_intersect.sh:19:# Sort all input BED files (required for multiinter + merge)
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/rep_intersect.sh:27:# Step 1: multiinter (genome partition with overlap counts)
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/rep_intersect.sh:28:bedtools multiinter -i "${sorted[@]}" > "${tmpdir}/multiinter.bed"
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/rep_intersect.sh:31:awk 'BEGIN{OFS="\t"} $4 >= 2 {print $1,$2,$3}' "${tmpdir}/multiinter.bed" \

@@ -1,0 +1,37 @@
+Sat Dec 19 01:23:12 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  954G   71G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python quality.py summary 
+metric              A_slope_T  A_slope_fail  TM_gap_H  TM_gap_T  TM_slope_H  TM_slope_T  TM_slope_fail  mass_share  mean_H  mean_T  palindrome_H
+background                                                                                                                                      
+all                     1.060        -0.835     2.346    -1.250       1.178      -1.111         -2.442      15.085  10.876  72.102         0.049
+lowT                    0.050        -2.203     0.201     0.141       0.107       0.067         -0.586      47.380   0.633   1.335         0.002
+matched_difference      1.314         0.255     5.168    -1.993       3.956      -1.787          0.433      25.046  22.132  -2.490        -0.085
+matched_highH           1.480        -0.396     5.924    -2.281       3.695      -1.964         -3.076      29.223  25.944  88.780         0.014
+matched_lowH            0.166        -0.652     0.756    -0.287      -0.260      -0.177         -3.509       4.177   3.813  91.270         0.099
+unmatched_highH         1.787        -0.504     5.458    -2.358       3.480      -2.263         -2.703      30.551  26.364  86.297         0.046
+unmatched_lowH          0.142        -0.625     0.744    -0.294      -0.230      -0.193         -3.503       4.067   3.735  91.837         0.102
+	Command being timed: "/data2/codex/work/environments/astra/bin/python quality.py summary"
+	User time (seconds): 2.46
+	System time (seconds): 0.18
+	Percent of CPU this job got: 47%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 193884
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 30415
+	Voluntary context switches: 3
+	Involuntary context switches: 272
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:23:17 UTC 2026

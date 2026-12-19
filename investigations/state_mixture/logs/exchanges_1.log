@@ -1,0 +1,73 @@
+2026-12-18T23:28:33Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   83G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/exchanges.py 
+single_exchange.tsv.gz (9720, 26)
+reference_ratios.tsv.gz (270, 39)
+                      a                       b   donor  effect     lo     hi  receiver_at_ten  full_exchange  q_point  q_min  q_max
+                 R_gain                 R_below  P07pro   0.786  0.628  0.945            0.382          1.812    0.247  0.184  0.321
+                 R_gain                 R_below P14diff   0.786  0.628  0.945            0.344          1.587    0.289  0.211  0.381
+                 R_gain                 R_below  P14mat   0.786  0.628  0.945            0.113          0.777      NaN  0.737  1.000
+                 R_gain                 R_below   Oligo   0.786  0.628  0.945            0.171          1.823    0.460  0.369  0.550
+                 G_both               G_neither  P07pro   0.390  0.329  0.452            0.056          0.225      NaN    NaN    NaN
+                 G_both               G_neither P14diff   0.390  0.329  0.452            0.062          0.307      NaN    NaN    NaN
+                 G_both               G_neither  P14mat   0.390  0.329  0.452            0.026          0.191      NaN    NaN    NaN
+                 G_both               G_neither   Oligo   0.390  0.329  0.452           -0.026         -0.152      NaN    NaN    NaN
+               L_acloss                  L_rest  P07pro  -0.465 -0.543 -0.387           -0.008         -0.495    0.991  0.961  1.000
+               L_acloss                  L_rest P14diff  -0.465 -0.543 -0.387           -0.006         -0.135      NaN    NaN    NaN
+               L_acloss                  L_rest  P14mat  -0.465 -0.543 -0.387            0.003          0.044      NaN    NaN    NaN
+               L_acloss                  L_rest   Oligo  -0.465 -0.543 -0.387           -0.016         -0.842    0.877  0.831  0.913
+                  G_all                   L_all  P07pro   0.143 -0.069  0.354            0.375          4.180    0.037  0.000  0.094
+                  G_all                   L_all P14diff   0.143 -0.069  0.354            0.237          2.321    0.060  0.000  0.151
+                  G_all                   L_all  P14mat   0.143 -0.069  0.354            0.083          0.812    0.172  0.000  0.431
+                  G_all                   L_all   Oligo   0.143 -0.069  0.354            0.249          3.240    0.057  0.000  0.142
+                 G_both                L_acloss  P07pro   0.812  0.587  1.037            0.426          4.741    0.199  0.141  0.259
+                 G_both                L_acloss P14diff   0.812  0.587  1.037            0.294          2.682    0.293  0.207  0.381
+                 G_both                L_acloss  P14mat   0.812  0.587  1.037            0.103          0.943    0.852  0.603  1.000
+                 G_both                L_acloss   Oligo   0.812  0.587  1.037            0.239          3.783    0.328  0.241  0.411
+  pair/P14mat_vs_P63mat   pair/P63mat_vs_P14mat  P07pro   0.471  0.269  0.673            0.665          3.850    0.067  0.036  0.101
+  pair/P14mat_vs_P63mat   pair/P63mat_vs_P14mat P14diff   0.471  0.269  0.673            1.226          5.082    0.030  0.016  0.046
+  pair/P14mat_vs_P63mat   pair/P63mat_vs_P14mat  P14mat   0.471  0.269  0.673            0.875          3.958    0.047  0.025  0.072
+  pair/P14mat_vs_P63mat   pair/P63mat_vs_P14mat   Oligo   0.471  0.269  0.673            0.107          1.389    0.411  0.244  0.563
+ pair/P14diff_vs_P63mat  pair/P63mat_vs_P14diff  P07pro   0.582  0.326  0.838            1.591          6.374    0.026  0.013  0.041
+ pair/P14diff_vs_P63mat  pair/P63mat_vs_P14diff P14diff   0.582  0.326  0.838            2.162          6.983    0.015  0.008  0.024
+ pair/P14diff_vs_P63mat  pair/P63mat_vs_P14diff  P14mat   0.582  0.326  0.838            0.982          3.888    0.052  0.027  0.081
+ pair/P14diff_vs_P63mat  pair/P63mat_vs_P14diff   Oligo   0.582  0.326  0.838            0.246          3.063    0.237  0.132  0.339
+ pair/P14diff_vs_P14mat  pair/P14mat_vs_P14diff  P07pro   0.229 -0.090  0.548            1.778          6.622    0.008  0.000  0.020
+ pair/P14diff_vs_P14mat  pair/P14mat_vs_P14diff P14diff   0.229 -0.090  0.548            1.996          6.397    0.006  0.000  0.016
+ pair/P14diff_vs_P14mat  pair/P14mat_vs_P14diff  P14mat   0.229 -0.090  0.548            0.393          2.002    0.055  0.000  0.148
+ pair/P14diff_vs_P14mat  pair/P14mat_vs_P14diff   Oligo   0.229 -0.090  0.548            0.249          3.553    0.092  0.000  0.218
+  pair/P07mat_vs_P14mat   pair/P14mat_vs_P07mat  P07pro   0.262 -0.115  0.639            1.301          5.630    0.014  0.000  0.040
+  pair/P07mat_vs_P14mat   pair/P14mat_vs_P07mat P14diff   0.262 -0.115  0.639            1.324          4.607    0.014  0.000  0.038
+  pair/P07mat_vs_P14mat   pair/P14mat_vs_P07mat  P14mat   0.262 -0.115  0.639            0.314          1.697    0.082  0.000  0.232
+  pair/P07mat_vs_P14mat   pair/P14mat_vs_P07mat   Oligo   0.262 -0.115  0.639            0.191          3.213    0.136  0.000  0.316
+  pair/P07mat_vs_P63mat   pair/P63mat_vs_P07mat  P07pro   0.562  0.277  0.848            1.434          5.932    0.030  0.013  0.049
+  pair/P07mat_vs_P63mat   pair/P63mat_vs_P07mat P14diff   0.562  0.277  0.848            1.857          5.987    0.019  0.009  0.032
+  pair/P07mat_vs_P63mat   pair/P63mat_vs_P07mat  P14mat   0.562  0.277  0.848            0.903          3.654    0.055  0.025  0.092
+  pair/P07mat_vs_P63mat   pair/P63mat_vs_P07mat   Oligo   0.562  0.277  0.848            0.212          3.082    0.260  0.130  0.381
+pair/P07diff_vs_P14diff pair/P14diff_vs_P07diff  P07pro   0.479  0.266  0.693            0.966          4.857    0.043  0.022  0.066
+pair/P07diff_vs_P14diff pair/P14diff_vs_P07diff P14diff   0.479  0.266  0.693            0.176          0.767    0.386  0.166  0.779
+pair/P07diff_vs_P14diff pair/P14diff_vs_P07diff  P14mat   0.479  0.266  0.693           -0.028         -0.193      NaN    NaN    NaN
+pair/P07diff_vs_P14diff pair/P14diff_vs_P07diff   Oligo   0.479  0.266  0.693            0.171          3.204    0.265  0.153  0.367
+  pair/P07pro_vs_P63mat   pair/P63mat_vs_P07pro  P07pro   0.519  0.294  0.743            2.446          8.531    0.011  0.006  0.016
+  pair/P07pro_vs_P63mat   pair/P63mat_vs_P07pro P14diff   0.519  0.294  0.743            1.617          5.168    0.022  0.011  0.034
+  pair/P07pro_vs_P63mat   pair/P63mat_vs_P07pro  P14mat   0.519  0.294  0.743            0.497          2.442    0.105  0.055  0.163
+  pair/P07pro_vs_P63mat   pair/P63mat_vs_P07pro   Oligo   0.519  0.294  0.743            0.637          5.588    0.079  0.043  0.119
+  pair/P07pro_vs_P07mat   pair/P07mat_vs_P07pro  P07pro   0.246  0.164  0.327            0.850          4.615    0.024  0.016  0.033
+  pair/P07pro_vs_P07mat   pair/P07mat_vs_P07pro P14diff   0.246  0.164  0.327            0.017          0.086      NaN    NaN    NaN
+  pair/P07pro_vs_P07mat   pair/P07mat_vs_P07pro  P14mat   0.246  0.164  0.327           -0.104         -0.761      NaN    NaN    NaN
+  pair/P07pro_vs_P07mat   pair/P07mat_vs_P07pro   Oligo   0.246  0.164  0.327            0.200          3.664    0.122  0.083  0.161
+exit 0 at 2026-12-18T23:28:41Z

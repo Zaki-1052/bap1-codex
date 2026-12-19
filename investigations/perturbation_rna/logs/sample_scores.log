@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 139, in <module>
+    main()
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 69, in main
+    counts, meta = library_inputs(stage)
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 43, in library_inputs
+    assert counts.notna().all().all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 139, in <module>
+    main()
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 69, in main
+    counts, meta = library_inputs(stage)
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 43, in library_inputs
+    assert counts.notna().all().all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 141, in <module>
+    main()
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 115, in main
+    row = evaluate(score, meta)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/perturbation_rna/sample_scores.py", line 50, in evaluate
+    df = meta.merge(values.rename("value").reset_index(names="sample"),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Series.reset_index() got an unexpected keyword argument 'names'

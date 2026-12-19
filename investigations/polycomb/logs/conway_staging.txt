@@ -1,0 +1,30 @@
+Sat Dec 19 02:15:36 UTC 2026
+d2877d331a9e82a790277644b1e85c0352383b9b89fd5c8cfccac95dc0d4933a  earlier/conway_staging/conway_full_step.sh
+7da9db224c61a7f46665d0319b5267ee9978c2ee3e0cbcf82598bac282e9d84e  code/conway_full_step.sh
+900ed36fa9357b1df5c1a2f89881be83bf0cb877a7c327165e86dc9a63f49236  code/conway_interleaved.py
+0b4732c1061014843c9215d4f884713e490adab817cbae5cf356b40722ca34cd  code/conway_align.py
+dea778c6e541029772d7ee28e74e4ea99ae9cfdf01287e2805e1410a3045e8ae  code/conway_reads.py
+3d6ba81f4341b9e1744a15852fec33d81bd9dbed150b67dc6b82e9017d533fd4  logs/conway_worker_release.tsv
+--- earlier/conway_staging/conway_full_step.sh	2026-12-18 22:56:46.974643889 +0000
++++ code/conway_full_step.sh	2026-12-19 02:15:35.861791119 +0000
+@@ -27,7 +27,16 @@
+ while [[ -e "$PC/logs/esc_full_step_$idx.log" ]]; do idx=$((idx+1)); done
+ file="$PC/logs/esc_full_step_$idx.log"
+ printf 'stage %s ' "$idx"
+-if bash "$PC/code/log.sh" "esc_full_step_$idx" env CONWAY_REFERENCE=full "$PY" -u "$PC/code/conway_align.py" --threads "$n" --portion "$portion"; then
++driver="$PC/code/conway_align.py"
++release="$PC/logs/conway_worker_release.tsv"
++if [[ -s "$release" && -s "$PC/logs/conway_lookahead_check.log" ]]; then
++    earliest=$(tail -n1 "$release" | cut -f1)
++    [[ -n "$earliest" ]]
++    if [[ ! "$(date -u +%FT%TZ)" < "$earliest" ]] && grep -q '^exit 0 at ' "$PC/logs/conway_lookahead_check.log"; then
++        driver="$PC/code/conway_interleaved.py"
++    fi
++fi
++if bash "$PC/code/log.sh" "esc_full_step_$idx" env CONWAY_REFERENCE=full "$PY" -u "$driver" --threads "$n" --portion "$portion"; then
+     tail -3 "$file" | head -2
+ else
+     code=$?
+2026-12-19T03:59:59Z unavailable
+2026-12-19T04:00:00Z may use worker
+2026-12-19T04:00:01Z may use worker

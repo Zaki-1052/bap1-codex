@@ -1,0 +1,21 @@
+Sat Dec 19 00:03:38 UTC 2026
+For the 25 kb within-gene and Fig. S5D fingerprint tests, reassign one Parmar core as soon as its next step confirms two threads. Other jobs use two ESC, two paired reference and one depletion core.
+logs/parmar_step_79.log
+The active step 79 trim uses one core, returns before any alignment, and the next step will use two.
+2026-12-19T00:01:48.373031+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/polycomb/parmar/SRR30339658/raw1.fastq -I /data2/codex/work/scratch/polycomb/parmar/SRR30339658/raw2.fastq -o /data2/codex/work/scratch/polycomb/parmar/SRR30339658/trim1.fastq.gz -O /data2/codex/work/scratch/polycomb/parmar/SRR30339658/trim2.fastq.gz --thread 1 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/polycomb/parmar/SRR30339658/fastp.json --html /data2/codex/work/scratch/polycomb/parmar/SRR30339658/fastp.html
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/polycomb/parmar/SRR30339658/raw1.fastq -I /data2/codex/work/scratch/polycomb/parmar/SRR30339658/raw2.fastq -o /data2/codex/work/scratch/polycomb/parmar/SRR30339658/trim1.fastq.gz -O /data2/codex/work/scratch/polycomb/parmar/SRR30339658/trim2.fastq.gz --thread 1 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/polycomb/parmar/SRR30339658/fastp.json --html /data2/codex/work/scratch/polycomb/parmar/SRR30339658/fastp.html 
+2026-12-19T00:03:50Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_align.py --threads 2 
+Sat Dec 19 00:14:52 UTC 2026
+2026-12-19T00:10:14Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_align.py --threads 2 
+exit 0 at 2026-12-19T00:14:41Z
+All temporary analytic stages ended. Releasing CPU for all subsequent Parmar calls.
+2026-12-19T00:16:24Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_align.py --threads 3 
+Sat Dec 19 00:24:10 UTC 2026
+2026-12-19T00:22:59.958152+00:00 curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 --continue-at - --output /data2/codex/work/scratch/polycomb/parmar/SRR30339660/SRR30339660.sra https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR30339660/SRR30339660
+One temporary check worker during this single transfer and pre-processing. Other assignments unchanged.

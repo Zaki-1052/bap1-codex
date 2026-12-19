@@ -1,0 +1,141 @@
+2026-12-18T23:40:54Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   83G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/bounds.py main both 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+0 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'marginal', 'slack': 0.05}
+  R_gain 0.778 0.008 0.302 152
+  G_both 0.385 -0.026 0.064 230
+  L_acloss -0.463 -0.174 0.01 138
+ exchange upper limits [('earlier', np.float64(0.141))]
+elapsed 21.6
+1 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.0}
+  R_gain 0.778 -0.114 0.44 152
+  G_both 0.385 -0.049 0.092 276
+  L_acloss -0.463 -0.242 0.05 218
+ exchange upper limits [('earlier', np.float64(0.23))]
+elapsed 46.9
+2 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.348 0.612 160
+  G_both 0.385 -0.099 0.135 338
+  L_acloss -0.463 -0.332 0.162 236
+  GD_both 0.399 -0.117 0.152 308
+  LD_acloss -0.482 -0.391 0.218 244
+  RD_gain 0.932 -0.471 0.739 206
+ exchange upper limits [('earlier', np.float64(0.407))]
+elapsed 86.3
+3 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.3}
+  R_gain 0.778 -0.542 0.731 180
+  G_both 0.385 -0.141 0.172 418
+  L_acloss -0.463 -0.4 0.252 272
+ exchange upper limits [('earlier', np.float64(0.532))]
+elapsed 101.4
+4 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'marginal', 'slack': 0.05}
+  R_gain 0.778 0.075 0.236 44
+  G_both 0.385 -0.003 0.056 134
+  L_acloss -0.463 -0.041 0.003 82
+ exchange upper limits [('earlier', np.float64(0.078)), ('P14diff', np.float64(0.02)), ('P14mat', np.float64(0.056)), ('early', np.float64(0.072)), ('other', np.float64(0.126))]
+elapsed 107.4
+5 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.0}
+  R_gain 0.778 -0.061 0.377 56
+  G_both 0.385 -0.037 0.086 238
+  L_acloss -0.463 -0.07 0.019 160
+ exchange upper limits [('earlier', np.float64(0.142)), ('P14diff', np.float64(0.061)), ('P14mat', np.float64(0.108)), ('early', np.float64(0.118)), ('other', np.float64(0.214))]
+elapsed 115.5
+6 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.186 0.532 104
+  G_both 0.385 -0.073 0.126 316
+  L_acloss -0.463 -0.105 0.04 322
+  GD_both 0.399 -0.079 0.141 320
+  LD_acloss -0.482 -0.097 0.034 308
+  RD_gain 0.932 -0.179 0.569 122
+ exchange upper limits [('earlier', np.float64(0.258)), ('P14diff', np.float64(0.124)), ('P14mat', np.float64(0.237)), ('early', np.float64(0.174)), ('other', np.float64(0.345))]
+elapsed 138.7
+7 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.3}
+  R_gain 0.778 -0.297 0.67 110
+  G_both 0.385 -0.096 0.159 392
+  L_acloss -0.463 -0.137 0.053 432
+ exchange upper limits [('earlier', np.float64(0.373)), ('P14diff', np.float64(0.167)), ('P14mat', np.float64(0.349)), ('early', np.float64(0.231)), ('other', np.float64(0.458))]
+elapsed 155.3
+8 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'marginal', 'slack': 0.05}
+  R_gain 0.778 -0.134 0.341 72
+  G_both 0.385 -0.063 0.185 200
+  L_acloss -0.463 -0.184 0.022 148
+ exchange upper limits [('earlier', np.float64(0.226))]
+elapsed 166.2
+9 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.0}
+  R_gain 0.778 -0.255 0.503 100
+  G_both 0.385 -0.154 0.265 252
+  L_acloss -0.463 -0.255 0.07 250
+ exchange upper limits [('earlier', np.float64(0.332))]
+elapsed 185.8
+10 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.463 0.71 174
+  G_both 0.385 -0.249 0.336 354
+  L_acloss -0.463 -0.341 0.183 328
+  GD_both 0.399 -0.34 0.422 300
+  LD_acloss -0.482 -0.401 0.221 306
+  RD_gain 0.932 -0.669 0.959 142
+ exchange upper limits [('earlier', np.float64(0.55))]
+elapsed 215.5
+11 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.3}
+  R_gain 0.778 -0.656 0.855 156
+  G_both 0.385 -0.312 0.385 442
+  L_acloss -0.463 -0.407 0.264 380
+ exchange upper limits [('earlier', np.float64(0.674))]
+elapsed 234.7
+12 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'marginal', 'slack': 0.05}
+  R_gain 0.778 -0.101 0.291 60
+  G_both 0.385 -0.024 0.183 184
+  L_acloss -0.463 -0.071 0.017 102
+ exchange upper limits [('earlier', np.float64(0.182)), ('P14diff', np.float64(0.106)), ('P14mat', np.float64(0.156)), ('early', np.float64(0.14)), ('other', np.float64(0.298))]
+elapsed 244.8
+13 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.0}
+  R_gain 0.778 -0.219 0.44 72
+  G_both 0.385 -0.113 0.251 264
+  L_acloss -0.463 -0.098 0.038 162
+ exchange upper limits [('earlier', np.float64(0.259)), ('P14diff', np.float64(0.168)), ('P14mat', np.float64(0.224)), ('early', np.float64(0.2)), ('other', np.float64(0.44))]
+elapsed 256.3
+14 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.336 0.612 108
+  G_both 0.385 -0.195 0.313 252
+  L_acloss -0.463 -0.129 0.059 318
+  GD_both 0.399 -0.255 0.392 262
+  LD_acloss -0.482 -0.128 0.067 342
+  RD_gain 0.932 -0.362 0.665 116
+ exchange upper limits [('earlier', np.float64(0.403)), ('P14diff', np.float64(0.236)), ('P14mat', np.float64(0.353)), ('early', np.float64(0.268)), ('other', np.float64(0.583))]
+elapsed 281.5
+15 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.3}
+  R_gain 0.778 -0.446 0.789 112
+  G_both 0.385 -0.218 0.345 350
+  L_acloss -0.463 -0.162 0.071 470
+ exchange upper limits [('earlier', np.float64(0.532)), ('P14diff', np.float64(0.297)), ('P14mat', np.float64(0.48)), ('early', np.float64(0.335)), ('other', np.float64(0.665))]
+elapsed 302.2
+bounds_main_both.tsv.gz (240, 21)
+feasible_main_both.tsv.gz (16, 13)
+prediction_pairs_main_both.tsv.gz (60, 24)
+shift_main_both.tsv.gz (96, 18)
+witness_main_both.tsv.gz (10410, 18)
+exit 0 at 2026-12-18T23:46:00Z

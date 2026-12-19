@@ -1,0 +1,43 @@
+2026-12-18T17:59:16Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/legacy.py 
+d95faf51f4d051a053a08d501e6de9794e1131ee0248eb665db238389e3a661a  research/investigations/tet_reference/code/legacy.py
+Autosomal remade mc_wt 19988 4.99999182299992e-07
+Autosomal remade mc_ko 19988 4.999964854999605e-07
+Autosomal remade hmc_ko 19988 4.999868960999399e-07
+Autosomal remade hmc_wt 19988 4.999464894997821e-07
+Autosomal remade ratio_ko 19988 4.994872805363926e-07
+Autosomal remade ratio_wt 19988 4.9995579010087e-07
+Coordinate differences True    20851
+Name: count, dtype: int64 -1       20843
+ 54          1
+ 28          1
+ 3359        1
+ 5555        1
+Name: count, dtype: int64  0       20844
+-2535        1
+-527         1
+ 8357        1
+-5250        1
+Name: count, dtype: int64
+Baseline floor inspection for matched genes
+original 20851 stored -1 14292 TK h positive 14077 TK h positive and total<.01 14076 WT zero positive h 5602
+summary exact equality relative loss -0.30673399999999995 -0.259673 0.21986842654842548
+autosomes_exact 19988 stored -1 13862 TK h positive 13674 TK h positive and total<.01 13674 WT zero positive h 5233
+          scope                      spec  total  measured   pos   neg  wt_zero  tk_zero  rel_equal_neg1  med_diff   med_rel  rho_abs   rho_rel
+       original             ratio_columns  20851     20851   523 14698     5632    19923           14292 -0.259673 -1.000000 0.219868 -0.011966
+       original             without_floor  20851     20623 10621  9998        4      692             688  0.002090  0.006570 0.112685  0.104371
+autosomes_exact             ratio_columns  19988     19988   484 14250     5256    19116           13862 -0.264290 -1.000000 0.216502 -0.017820
+autosomes_exact             without_floor  19988     19796 10066  9727        3      645             642  0.001173  0.003799 0.115797  0.110063
+autosomes_exact per_called_cytosine_floor  19988     19807 10061  9724       32      680             658  0.001121  0.003540 0.115851  0.110064
+autosomes_exact  WT_scaled_to_TKO_density  19988     19986   323 14377     5254    18750           13496 -0.259977 -1.000000 0.198503 -0.029757
+autosomes_exact            bp_floor_0.001  19988     19988  9522 10393       84     1694            1620 -0.002720 -0.008471 0.078565  0.123665
+autosomes_exact            bp_floor_0.002  19988     19988  8054 11749      202     4782            4597 -0.014465 -0.044926 0.059364  0.110693
+autosomes_exact            bp_floor_0.005  19988     19988  3535 15386     1082    13764           12697 -0.221803 -1.000000 0.230606  0.090883
+autosomes_exact             bp_floor_0.01  19988     19988   484 14250     5256    19116           13862 -0.264290 -1.000000 0.216502 -0.017820
+  age    records  off_ref      dyads       both  common_strands  common_dyads  both_common        m        h    h_one  at_vertex
+adult 36195549.0      0.0 19587133.0 16608416.0       6228514.0     5483732.0     744782.0 0.550286 0.220307 0.036216   0.314400
+   p0 28677171.0      0.0 17995111.0 10682060.0       6228514.0     5483732.0     744782.0 0.581497 0.186336 0.060113   0.515942
+   p7 36267115.0      0.0 19317780.0 16949335.0       6228514.0     5483732.0     744782.0 0.560894 0.189512 0.021585   0.298496
+  tko  9009655.0      0.0  7689020.0  1320635.0       6228514.0     5483732.0     744782.0 0.486831 0.210872 0.158583   0.803232
+exit 0 at 2026-12-18T17:59:21Z

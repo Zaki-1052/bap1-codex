@@ -1,0 +1,31 @@
+2026-12-18T17:52:11Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/grid.py 
+bdb8b39715ddf3cf90610266de9c8bda616f8555fb10bbd732aa621b627cc813  research/investigations/tet_reference/code/grid.py
+pyBigWig 0.3.30
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/tet_reference/code/grid.py", line 77, in <module>
+    qc,g=zip(*pool.map(pack,AUTO))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/grid.py", line 57, in pack
+    loc,q,i,ok=load(chrom,tracks(a),p)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/grid.py", line 24, in load
+    assert 0<=x[:,2].min()<=x[:,2].max()<=1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T17:52:33Z

@@ -1,0 +1,48 @@
+Sat Dec 19 02:11:06 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  953G   71G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python validate_rank.py 
+chr14 independently reconstructed, maximum aggregate error 1.4210854715202004e-13
+original 48 4.9 seconds
+random1 80 4.6 seconds
+random2 112 4.6 seconds
+                                       mass  contexts  residual
+group   folds    minimum n_orders                              
+both    original 5       10        3273.612   694.375     8.024
+                         120       3276.154   705.250     8.001
+                 20      120       1236.235   217.000     8.776
+        random1  5       120       3255.910   702.000     8.019
+                 20      120       1227.948   222.000     8.771
+        random2  5       120       3262.133   702.500     8.044
+                 20      120       1230.167   225.500     8.856
+opposed original 5       10        1658.675   318.750     7.564
+                         120       1658.377   323.000     7.648
+                 20      120        977.294   164.000     8.112
+        random1  5       120       1655.148   324.625     7.646
+                 20      120        957.380   163.500     8.096
+        random2  5       120       1653.643   324.750     7.659
+                 20      120        969.284   165.000     8.239
+	Command being timed: "/data2/codex/work/environments/astra/bin/python validate_rank.py"
+	User time (seconds): 15.67
+	System time (seconds): 1.39
+	Percent of CPU this job got: 50%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 894992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 128297
+	Voluntary context switches: 31
+	Involuntary context switches: 1671
+	Swaps: 0
+	File system inputs: 48
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 02:11:39 UTC 2026

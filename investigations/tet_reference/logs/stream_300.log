@@ -1,0 +1,53 @@
+2026-12-18T18:20:28Z
+cwd /data2/codex
+run bash research/investigations/tet_reference/code/decode.sh SRR13665300 classic 
+4dab7bfc2e1817faf592934240f7e558704d5a70265a09caf734caf3d7cdc5b4  research/investigations/tet_reference/code/decode.sh
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  938G   87G  92% /data2/codex/work
++ test -s /data2/codex/work/scratch/tet_reference/SRR13665300.sra
++ mkdir -p SRR13665300.calls
++ [[ classic == validate ]]
++ [[ classic == fast ]]
++ cmd=(fastq-dump --split-spot --skip-technical --stdout --readids "$archive")
++ date -u
+Fri Dec 18 18:20:28 UTC 2026
++ /data2/codex/work/scratch/tet_reference/full_map SRR13665300 76 131938644 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin SRR13665300.calls
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis fastq-dump --split-spot --skip-technical --stdout --readids /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+Loaded 34252436 unique CpG strand keys 1797618032
+Genome loaded 1797618081
+1797618153 5000000 spots, 370076 R1, 253325 R2 exact calls
+1797618222 10000000 spots, 736956 R1, 564528 R2 exact calls
+1797618290 15000000 spots, 1055925 R1, 849113 R2 exact calls
+1797618361 20000000 spots, 1411025 R1, 1132015 R2 exact calls
+1797618428 25000000 spots, 1750893 R1, 1441025 R2 exact calls
+1797618494 30000000 spots, 2290669 R1, 1918354 R2 exact calls
+1797618561 35000000 spots, 2823983 R1, 2395079 R2 exact calls
+1797618629 40000000 spots, 3361086 R1, 2874551 R2 exact calls
+1797618696 45000000 spots, 3888604 R1, 3351343 R2 exact calls
+1797618762 50000000 spots, 4396702 R1, 3830022 R2 exact calls
+1797618827 55000000 spots, 4938955 R1, 4306480 R2 exact calls
+1797618892 60000000 spots, 5484785 R1, 4780532 R2 exact calls
+1797618957 65000000 spots, 6029928 R1, 5253988 R2 exact calls
+1797619027 70000000 spots, 6571547 R1, 5724997 R2 exact calls
+1797619094 75000000 spots, 7070867 R1, 6199882 R2 exact calls
+1797619166 80000000 spots, 7606324 R1, 6682259 R2 exact calls
+1797619233 85000000 spots, 8154729 R1, 7172871 R2 exact calls
+1797619299 90000000 spots, 8703929 R1, 7656315 R2 exact calls
+1797619372 95000000 spots, 9250465 R1, 8140926 R2 exact calls
+1797619441 100000000 spots, 9794287 R1, 8630955 R2 exact calls
+1797619509 105000000 spots, 10327734 R1, 9122936 R2 exact calls
+1797619573 110000000 spots, 10873620 R1, 9601567 R2 exact calls
+1797619639 115000000 spots, 11416732 R1, 10078081 R2 exact calls
+1797619710 120000000 spots, 11958512 R1, 10555017 R2 exact calls
+1797619773 125000000 spots, 12497095 R1, 11024176 R2 exact calls
+1797619831 130000000 spots, 13030205 R1, 11495172 R2 exact calls
+Read 131938644 spots for /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+Written 131938644 spots for /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+SRR13665300 mate 1 131938644 spots 131910375 N-free 15337942 centered 13223368 exact 10033677 paired
+SRR13665300 mate 2 131938644 spots 131789107 N-free 13899604 centered 11679117 exact 9445652 paired
+
+real	30m25.928s
+user	27m40.157s
+sys	1m21.638s
+exit 0 at 2026-12-18T18:50:54Z

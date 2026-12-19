@@ -1,0 +1,122 @@
+Sat Dec 19 02:17:25 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  954G   71G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python sensitivity_table.py 
+dyad full set predictor         A     TM                     A     TM                     A     TM               
+outcome           T      H share_weighted      T      H share_weighted      T      H share_weighted
+group        stable stable         stable   gain   gain           gain   loss   loss           loss
+version                                                                                            
+full_context  1.410  0.839          1.650  5.835 -0.201          1.378  1.961 -2.682          1.357
+full_tile     1.464  0.922          1.666  5.775 -0.166          1.392  1.957 -2.722          1.424
+geometric     0.915  0.797          1.607  4.016 -0.558          1.202  0.918 -2.802          1.369
+limit_free    1.406  0.839          1.643  5.843 -0.196          1.376  1.959 -2.689          1.361
+lower_gc      1.422  0.848          1.646  5.832 -0.194          1.384  1.975 -2.686          1.367
+min1          1.418  0.793          1.585  5.819 -0.221          1.333  1.976 -2.679          1.361
+min10         1.378  0.963          1.842  5.922 -0.130          1.509  1.888 -2.623          1.462
+mod5          1.294  1.033          1.640  4.473  0.059          1.382  1.368 -1.963          1.720
+no_extra      1.458  0.860          1.690  5.908 -0.225          1.364  1.982 -2.764          1.338
+palindrome    1.365  0.519          1.438  5.027 -0.679          0.957  0.718 -3.446          0.422
+positive      1.420  0.946          1.646  5.492 -0.136          1.377  1.614 -2.548          1.381
+primary       1.413  0.841          1.646  5.832 -0.194          1.384  1.974 -2.685          1.367
+shifted      -0.030 -0.010         -0.039  0.059  0.071          0.014  0.090  0.163          0.071
+site_weights  1.329  0.766          1.654  5.925 -0.186          1.389  1.959 -2.592          1.392
+uninverted    1.413  0.841          1.647  5.830 -0.194          1.385  1.977 -2.687          1.364
+     version        outcome  value     lo     hi  dyads_min  dyads_max
+     primary              H -2.685 -2.820 -2.550      94188      98640
+     primary share_weighted  1.367  1.206  1.528      94188      98640
+    positive              H -2.548 -2.698 -2.398      81716      85916
+    positive share_weighted  1.381  1.234  1.528      81716      85916
+        min1              H -2.679 -2.816 -2.541     101912     106590
+        min1 share_weighted  1.361  1.206  1.516     101912     106590
+       min10              H -2.623 -2.797 -2.448      60505      63497
+       min10 share_weighted  1.462  1.304  1.620      60505      63497
+        mod5              H -1.963 -2.121 -1.805      54425      58152
+        mod5 share_weighted  1.720  1.553  1.887      54425      58152
+full_context              H -2.682 -2.816 -2.548      93348      97747
+full_context share_weighted  1.357  1.199  1.515      93348      97747
+   full_tile              H -2.722 -2.869 -2.575      48422      50737
+   full_tile share_weighted  1.424  1.256  1.592      48422      50737
+    lower_gc              H -2.686 -2.821 -2.551      94175      98631
+    lower_gc share_weighted  1.367  1.207  1.528      94175      98631
+     shifted              H  0.163  0.026  0.300      94188      98640
+     shifted share_weighted  0.071 -0.089  0.231      94188      98640
+site_weights              H -2.592 -2.714 -2.470      94188      98640
+site_weights share_weighted  1.392  1.243  1.540      94188      98640
+    no_extra              H -2.764 -2.900 -2.627      88357      92657
+    no_extra share_weighted  1.338  1.191  1.484      88357      92657
+  limit_free              H -2.689 -2.825 -2.554      93140      97514
+  limit_free share_weighted  1.361  1.204  1.517      93140      97514
+   geometric              H -2.802 -2.920 -2.684      94188      98640
+   geometric share_weighted  1.369  1.216  1.521      94188      98640
+  palindrome              H -3.446 -5.618 -1.274        318        359
+  palindrome share_weighted  0.422 -2.029  2.873        318        359
+  uninverted              H -2.687 -2.820 -2.553      94107      98545
+  uninverted share_weighted  1.364  1.204  1.523      94107      98545
+strand full set predictor         A     TM                     A     TM                     A     TM               
+outcome           T      H share_weighted      T      H share_weighted      T      H share_weighted
+group        stable stable         stable   gain   gain           gain   loss   loss           loss
+version                                                                                            
+full_context  0.444  1.133          1.646  4.692  1.046          3.274  0.513 -1.150          2.891
+full_tile     0.479  1.224          1.722  4.672  1.121          3.311  0.583 -1.130          3.034
+limit_free    0.496  1.112          1.614  5.104  1.068          3.266  0.630 -1.151          2.912
+lower_gc      0.443  1.131          1.636  4.684  1.054          3.277  0.506 -1.147          2.942
+min1          0.353  0.988          1.466  4.256  0.907          3.107  0.060 -1.261          2.844
+min10         0.523  1.503          2.159  5.162  1.206          3.682  0.845 -1.110          3.041
+mod5          0.439  1.241          1.664  4.510  1.313          3.322  0.453 -1.314          3.130
+no_extra      0.453  1.176          1.705  4.775  1.062          3.336  0.535 -1.155          2.996
+positive      0.464  1.190          1.656  4.709  1.094          3.286  0.509 -1.294          2.914
+primary       0.440  1.127          1.636  4.683  1.053          3.276  0.506 -1.147          2.942
+shifted      -0.039  0.002          0.002  0.052  0.077          0.049 -0.151  0.006          0.023
+site_weights  0.394  1.078          1.659  4.630  1.019          3.247  0.418 -1.063          2.968
+uninverted    0.440  1.128          1.637  4.683  1.051          3.275  0.507 -1.149          2.940
+     version        outcome  value     lo     hi  dyads_min  dyads_max
+     primary              H -1.147 -1.289 -1.005      94188      98640
+     primary share_weighted  2.942  2.700  3.183      94188      98640
+    positive              H -1.294 -1.451 -1.138      81716      85916
+    positive share_weighted  2.914  2.674  3.154      81716      85916
+        min1              H -1.261 -1.384 -1.139     101912     106590
+        min1 share_weighted  2.844  2.622  3.067     101912     106590
+       min10              H -1.110 -1.290 -0.930      60505      63497
+       min10 share_weighted  3.041  2.700  3.382      60505      63497
+        mod5              H -1.314 -1.550 -1.077      54425      58152
+        mod5 share_weighted  3.130  2.870  3.390      54425      58152
+full_context              H -1.150 -1.309 -0.992      93348      97747
+full_context share_weighted  2.891  2.630  3.152      93348      97747
+   full_tile              H -1.130 -1.308 -0.952      48422      50737
+   full_tile share_weighted  3.034  2.690  3.378      48422      50737
+    lower_gc              H -1.147 -1.289 -1.006      94175      98631
+    lower_gc share_weighted  2.942  2.701  3.183      94175      98631
+     shifted              H  0.006 -0.075  0.087      94188      98640
+     shifted share_weighted  0.023 -0.155  0.201      94188      98640
+site_weights              H -1.063 -1.210 -0.917      94188      98640
+site_weights share_weighted  2.968  2.755  3.181      94188      98640
+    no_extra              H -1.155 -1.302 -1.008      88357      92657
+    no_extra share_weighted  2.996  2.728  3.264      88357      92657
+  limit_free              H -1.151 -1.294 -1.009      93140      97514
+  limit_free share_weighted  2.912  2.667  3.157      93140      97514
+  uninverted              H -1.149 -1.291 -1.007      94107      98545
+  uninverted share_weighted  2.940  2.697  3.183      94107      98545
+	Command being timed: "/data2/codex/work/environments/astra/bin/python sensitivity_table.py"
+	User time (seconds): 2.50
+	System time (seconds): 0.18
+	Percent of CPU this job got: 67%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 170564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 51013
+	Voluntary context switches: 3
+	Involuntary context switches: 362
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 02:17:29 UTC 2026

@@ -1,0 +1,40 @@
+2026-12-18T18:07:56Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/lowdepth.py 
+714c1315d4d689e3b3800ceb543a15ba4301d1aef4b42c414f6f33f7b862d6ba  research/investigations/tet_reference/code/lowdepth.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/research/code/core/common.py:44: DtypeWarning: Columns (10,11,16,48,51) have mixed types. Specify dtype option on import or set low_memory=False.
+  return pd.read_csv(path, sep="\t", **kwargs)
+chr1 30453
+chr2 35086
+chr3 22347
+chr4 29235
+chr5 28872
+chr6 23589
+chr7 26664
+chr8 21916
+chr9 23878
+chr10 21489
+chr11 29625
+chr12 18690
+chr13 17685
+chr14 17194
+chr15 17775
+chr16 14967
+chr17 17927
+chr18 15095
+chr19 11986
+          group window   num  observed_h  observed_m  observed_s    wm    ws    tm    ts  wt_vertex  tk_vertex  b1o1  b1o2  b2o1  b2o2  b3o3  b5o5      n
+      long_both   gene   764        2.39        5.87        8.26 39.05 64.14 44.91 72.40      29.38      79.92  3.94  3.93  3.93  2.86  2.28  1.68 537.40
+   long_neither   gene   279        1.94        3.59        5.53 53.06 75.38 56.65 80.91      27.35      81.10  4.16  4.15  4.15  3.08  2.49  1.85 406.67
+            DMV   gene    43        6.69        3.08        9.77  2.83  7.53  5.90 17.30      56.30      82.81  2.20  2.20  2.20  1.87  1.64  1.35 194.21
+       pc_early   core 11460        4.22        4.31        8.53 27.96 47.25 32.28 55.78      28.83      74.18  5.10  5.09  5.09  3.76  3.04  2.26   4.49
+        pc_late   core 29469        8.98        9.02       17.99 21.87 42.92 30.89 60.91      22.60      70.96  5.35  5.34  5.34  3.99  3.25  2.44   2.52
+        pc_both   core 24545        3.30        2.03        5.33  8.50 16.72 10.53 22.05      57.44      84.00  2.52  2.52  2.52  1.94  1.62  1.25   9.28
+gc_late_pc_late   core   930       13.38       10.87       24.25 11.18 27.77 22.06 52.03      36.47      68.66  3.84  3.84  3.84  2.81  2.26  1.68   2.86
+       pc_early  flank 11460        3.32        3.75        7.07 44.68 69.50 48.43 76.58      22.23      76.37  4.88  4.88  4.88  3.54  2.83  2.07  14.44
+        pc_late  flank 29469        2.71        7.21        9.92 42.97 71.58 50.18 81.50      20.48      76.94  4.74  4.74  4.74  3.41  2.71  1.97   9.35
+        pc_both  flank 24545        3.17        3.88        7.05 32.97 53.53 36.85 60.58      33.02      78.54  4.25  4.25  4.25  3.10  2.49  1.83  17.03
+gc_late_pc_late  flank   930        7.74        7.50       15.24 23.90 48.93 31.40 64.17      26.50      74.23  4.23  4.23  4.23  3.02  2.40  1.74  13.28
+exit 0 at 2026-12-18T18:08:32Z

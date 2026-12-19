@@ -1,0 +1,95 @@
+Sat Dec 19 01:21:10 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  956G   68G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python quality.py all 
+chr1 {'chrom': 'chr1', 'highH': np.float64(82695.0), 'lowH': np.float64(65250.0), 'lowT': np.float64(32503.0), 'dyads': np.float64(482304.0)} 5.9
+chr2 {'chrom': 'chr2', 'highH': np.float64(96897.0), 'lowH': np.float64(69246.0), 'lowT': np.float64(45600.0), 'dyads': np.float64(558173.0)} 7.2
+chr3 {'chrom': 'chr3', 'highH': np.float64(56181.0), 'lowH': np.float64(60142.0), 'lowT': np.float64(27127.0), 'dyads': np.float64(376987.0)} 4.7
+chr4 {'chrom': 'chr4', 'highH': np.float64(93060.0), 'lowH': np.float64(50898.0), 'lowT': np.float64(37900.0), 'dyads': np.float64(474124.0)} 5.5
+chr5 {'chrom': 'chr5', 'highH': np.float64(94971.0), 'lowH': np.float64(63355.0), 'lowT': np.float64(39885.0), 'dyads': np.float64(516796.0)} 7.0
+chr6 {'chrom': 'chr6', 'highH': np.float64(66056.0), 'lowH': np.float64(52838.0), 'lowT': np.float64(28367.0), 'dyads': np.float64(391321.0)} 4.6
+chr7 {'chrom': 'chr7', 'highH': np.float64(69556.0), 'lowH': np.float64(53585.0), 'lowT': np.float64(41236.0), 'dyads': np.float64(420071.0)} 6.1
+chr8 {'chrom': 'chr8', 'highH': np.float64(71193.0), 'lowH': np.float64(54569.0), 'lowT': np.float64(30173.0), 'dyads': np.float64(415836.0)} 5.9
+chr9 {'chrom': 'chr9', 'highH': np.float64(76185.0), 'lowH': np.float64(46548.0), 'lowT': np.float64(30663.0), 'dyads': np.float64(399980.0)} 5.5
+chr10 {'chrom': 'chr10', 'highH': np.float64(70690.0), 'lowH': np.float64(55967.0), 'lowT': np.float64(28917.0), 'dyads': np.float64(408811.0)} 6.7
+chr11 {'chrom': 'chr11', 'highH': np.float64(90872.0), 'lowH': np.float64(49500.0), 'lowT': np.float64(48802.0), 'dyads': np.float64(482293.0)} 7.0
+chr12 {'chrom': 'chr12', 'highH': np.float64(56956.0), 'lowH': np.float64(42277.0), 'lowT': np.float64(22919.0), 'dyads': np.float64(322134.0)} 3.9
+chr13 {'chrom': 'chr13', 'highH': np.float64(52776.0), 'lowH': np.float64(53682.0), 'lowT': np.float64(25591.0), 'dyads': np.float64(347510.0)} 5.5
+chr14 {'chrom': 'chr14', 'highH': np.float64(48901.0), 'lowH': np.float64(42529.0), 'lowT': np.float64(20794.0), 'dyads': np.float64(299148.0)} 3.6
+chr15 {'chrom': 'chr15', 'highH': np.float64(60916.0), 'lowH': np.float64(39104.0), 'lowT': np.float64(23562.0), 'dyads': np.float64(319273.0)} 4.9
+chr16 {'chrom': 'chr16', 'highH': np.float64(45960.0), 'lowH': np.float64(34010.0), 'lowT': np.float64(16542.0), 'dyads': np.float64(250848.0)} 4.1
+chr17 {'chrom': 'chr17', 'highH': np.float64(61329.0), 'lowH': np.float64(38578.0), 'lowT': np.float64(27475.0), 'dyads': np.float64(327473.0)} 5.1
+chr18 {'chrom': 'chr18', 'highH': np.float64(49266.0), 'lowH': np.float64(34297.0), 'lowT': np.float64(17176.0), 'dyads': np.float64(258860.0)} 3.2
+chr19 {'chrom': 'chr19', 'highH': np.float64(33863.0), 'lowH': np.float64(31736.0), 'lowT': np.float64(20509.0), 'dyads': np.float64(224421.0)} 2.5
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+             ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+           ^^^^^^^^
+TypeError: unsupported operand type(s) for -: 'str' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nanopore/quality.py", line 148, in <module>
+    summarize()
+  File "/data2/codex/research/investigations/nanopore/quality.py", line 131, in summarize
+    stats['matched_difference']=stats['matched_highH']-stats['matched_lowH']
+                                ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/common.py", line 76, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/arraylike.py", line 194, in __sub__
+    return self._arith_method(other, operator.sub)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 7935, in _arith_method
+    new_data = self._dispatch_frame_op(other, op, axis=axis)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 7978, in _dispatch_frame_op
+    bm = self._mgr.operate_blockwise(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/managers.py", line 1530, in operate_blockwise
+    return operate_blockwise(self, other, array_op)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/ops.py", line 65, in operate_blockwise
+    res_values = array_op(lvals, rvals)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for -: 'str' and 'str'
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python quality.py all"
+	User time (seconds): 68.21
+	System time (seconds): 6.21
+	Percent of CPU this job got: 70%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:45.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1042436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 333182
+	Voluntary context switches: 12
+	Involuntary context switches: 12864
+	Swaps: 0
+	File system inputs: 936
+	File system outputs: 25288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

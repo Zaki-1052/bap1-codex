@@ -1,0 +1,65 @@
+Sat Dec 19 01:26:44 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  957G   68G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python odds.py summary 
+ length   group      role sample   channel  value     lo     hi  split_lo  split_hi  matched_min  count_gain_min  count_loss_min  shared_words_min  cross_pairs_min
+      8       A both_reps   mice    H_vs_M 1.0910 1.0764 1.1058    1.0849    1.0967        52415          279822           52415              2223          9441235
+      8       A both_reps   mice H_vs_nonH 1.2818 1.2650 1.2987    1.2778    1.2858        52415          279822           52415              2223          9441235
+      8       A both_reps   mice    T_vs_C 1.6535 1.6328 1.6746    1.6469    1.6591        52415          279822           52415              2223          9441235
+      8      TM both_reps   mice    H_vs_M 1.0966 1.0717 1.1221    1.0884    1.1041         7288           35021            7288               441           751767
+      8      TM both_reps   mice H_vs_nonH 1.3738 1.3479 1.4002    1.3694    1.3789         7288           35021            7288               441           751767
+      8      TM both_reps   mice    T_vs_C 1.3068 1.2775 1.3368    1.3021    1.3110         7288           35021            7288               441           751767
+      8    both both_reps   mice    H_vs_M 1.1088 1.0847 1.1334    1.1030    1.1165        17634           94989           17634               777          3199655
+      8    both both_reps   mice H_vs_nonH 1.4440 1.4181 1.4704    1.4372    1.4496        17634           94989           17634               777          3199655
+      8    both both_reps   mice    T_vs_C 1.7407 1.7010 1.7813    1.7353    1.7440        17634           94989           17634               777          3199655
+      8 opposed both_reps   mice    H_vs_M 1.0697 1.0442 1.0958    1.0669    1.0737         8629           44297            8629               361          1502255
+      8 opposed both_reps   mice H_vs_nonH 1.1095 1.0768 1.1432    1.1037    1.1133         8629           44297            8629               361          1502255
+      8 opposed both_reps   mice    T_vs_C 1.5188 1.4807 1.5578    1.5124    1.5293         8629           44297            8629               361          1502255
+     10       A both_reps   mice    H_vs_M 1.0885 1.0770 1.1001    1.0816    1.0967        51072          230867           51622             21467           711589
+     10       A both_reps   mice H_vs_nonH 1.2798 1.2640 1.2958    1.2749    1.2858        51072          230867           51622             21467           711589
+     10       A both_reps   mice    T_vs_C 1.6565 1.6337 1.6796    1.6505    1.6622        51072          230867           51622             21467           711589
+     10      TM both_reps   mice    H_vs_M 1.1065 1.0684 1.1459    1.0954    1.1175         6919           25655            7068              3705            54421
+     10      TM both_reps   mice H_vs_nonH 1.3821 1.3532 1.4117    1.3754    1.3891         6919           25655            7068              3705            54421
+     10      TM both_reps   mice    T_vs_C 1.2981 1.2621 1.3351    1.2881    1.3030         6919           25655            7068              3705            54421
+     10    both both_reps   mice    H_vs_M 1.1066 1.0820 1.1317    1.0987    1.1150        17139           77587           17348              7457           246169
+     10    both both_reps   mice H_vs_nonH 1.4466 1.4221 1.4715    1.4379    1.4540        17139           77587           17348              7457           246169
+     10    both both_reps   mice    T_vs_C 1.7423 1.7055 1.7800    1.7362    1.7486        17139           77587           17348              7457           246169
+     10 opposed both_reps   mice    H_vs_M 1.0644 1.0350 1.0947    1.0577    1.0715         8406           36524            8487              3455           112130
+     10 opposed both_reps   mice H_vs_nonH 1.1069 1.0708 1.1443    1.1027    1.1150         8406           36524            8487              3455           112130
+     10 opposed both_reps   mice    T_vs_C 1.5237 1.4810 1.5676    1.5185    1.5332         8406           36524            8487              3455           112130
+     12       A both_reps   mice    H_vs_M 1.0894 1.0704 1.1088    1.0858    1.0937        26955           48433           28374             24836            55481
+     12       A both_reps   mice H_vs_nonH 1.2904 1.2706 1.3106    1.2878    1.2937        26955           48433           28374             24836            55481
+     12       A both_reps   mice    T_vs_C 1.6791 1.6535 1.7051    1.6750    1.6831        26955           48433           28374             24836            55481
+     12      TM both_reps   mice    H_vs_M 1.0750 0.9701 1.1914    1.0704    1.0815         2771            3935            2914              2679             4162
+     12      TM both_reps   mice H_vs_nonH 1.3754 1.2605 1.5008    1.3553    1.3957         2771            3935            2914              2679             4162
+     12      TM both_reps   mice    T_vs_C 1.2298 1.1585 1.3055    1.2071    1.2599         2771            3935            2914              2679             4162
+     12    both both_reps   mice    H_vs_M 1.0998 1.0585 1.1426    1.0860    1.1153         8877           16636            9344              8156            20015
+     12    both both_reps   mice H_vs_nonH 1.4621 1.4213 1.5041    1.4458    1.4710         8877           16636            9344              8156            20015
+     12    both both_reps   mice    T_vs_C 1.7769 1.7318 1.8232    1.7647    1.7867         8877           16636            9344              8156            20015
+     12 opposed both_reps   mice    H_vs_M 1.0650 1.0053 1.1282    1.0561    1.0722         4519            7788            4754              4157             8733
+     12 opposed both_reps   mice H_vs_nonH 1.1251 1.0778 1.1744    1.1151    1.1336         4519            7788            4754              4157             8733
+     12 opposed both_reps   mice    T_vs_C 1.5509 1.4887 1.6157    1.5435    1.5560         4519            7788            4754              4157             8733
+	Command being timed: "/data2/codex/work/environments/astra/bin/python odds.py summary"
+	User time (seconds): 3.65
+	System time (seconds): 0.18
+	Percent of CPU this job got: 38%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 197092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33660
+	Voluntary context switches: 3
+	Involuntary context switches: 5135
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 88
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:26:54 UTC 2026

@@ -1,0 +1,30 @@
+Sat Dec 19 02:48:50 UTC 2026
+a0b3bb8157b2bd70bf3ae4f2347a949c76906000c21ebc1f5284c192c4a7b04f  earlier/pre_checks/conway_specificity.py
+f2b4dc4cf14cbf54753a2054617fa7b6bfb79d1b831946a676b8668411499d6b  code/conway_specificity.py
+--- earlier/pre_checks/conway_specificity.py	2026-12-19 02:48:49.543888481 +0000
++++ code/conway_specificity.py	2026-12-19 02:48:50.219897610 +0000
+@@ -18,13 +18,19 @@
+     first=panel.terms(a,'di')[1]
+     second=panel.terms(b,'di')[1]
+     assert first.shape==second.shape==(len(panel.d),2)
+-    primary=second-first
+-    exchanged=second[:,::-1]-first
+-    np.testing.assert_allclose(primary,panel.change(name,'di'),atol=1.e-8)
++    # Use the exact ratio calculation for the ranking in both pairings.
++    # The difference of logs agrees to roundoff, but with discrete counts
++    # floating-point ties at a quartile may otherwise split by formula.
++    primary=panel.change(name,'di')
++    a_raw=panel.counts(a,'di','cpm',.5)
++    b_raw=panel.counts(b,'di','cpm',.5)
++    exchanged=np.log2(b_raw[:,::-1]/a_raw)
++    np.testing.assert_allclose(primary,second-first,atol=1.e-8)
++    np.testing.assert_allclose(exchanged,second[:,::-1]-first,atol=1.e-8)
+     np.testing.assert_allclose(primary.mean(axis=1),exchanged.mean(axis=1),atol=1.e-8)
+     out={'actual':primary,'exchange':exchanged}
+-    for name,x,y in [('baseline_replicates',first,second),('perturbed_replicates',second,first)]:
+-        out[name]=np.column_stack([x[:,1]-x[:,0],y[:,1]-y[:,0]])
++    for key,x,y in [('baseline_replicates',a_raw,b_raw),('perturbed_replicates',b_raw,a_raw)]:
++        out[key]=np.log2(np.column_stack([x[:,1]/x[:,0],y[:,1]/y[:,0]]))
+     return out
+ 
+ 

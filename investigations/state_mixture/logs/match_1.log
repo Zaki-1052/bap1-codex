@@ -1,0 +1,111 @@
+2026-12-18T23:37:59Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  940G   85G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/match.py reference 
+Setup main 11 F M states reference none all
+reference_1 R_gain anchor 69.0 1322.0 gap 0.0 max training 0.0 test GC 0.189 effect 0.539 True
+reference_2 R_below anchor 306.0 3759.9 gap 0.0 max training 0.0 test GC 0.146 effect 0.002 True
+reference_3 G_both anchor 1092.0 15208.9 gap 0.0 max training 0.0 test GC 0.104 effect 0.166 True
+reference_4 G_neither anchor 11176.0 23726.1 gap 0.0 max training 0.0 test GC 0.155 effect -0.153 True
+reference_5 L_acloss anchor 893.0 362.4 gap 0.0 max training 0.0 test GC 0.231 effect -0.297 True
+reference_6 L_rest anchor 3125.0 752.0 gap 0.0 max training 0.0 test GC 0.211 effect 0.152 True
+reference_7 G_all anchor 17191.0 22084.9 gap 0.0 max training 0.0 test GC 0.141 effect -0.091 True
+reference_8 L_all anchor 4018.0 645.7 gap 0.0 max training 0.0 test GC 0.209 effect 0.045 True
+reference_9 R_gain R_below 46.4 170.1 gap 0.0 max training 0.0 test GC 0.192 effect 0.333 True
+reference_10 G_both G_neither 1041.3 10065.0 gap 0.0 max training 0.0 test GC 0.097 effect 0.374 True
+reference_11 L_acloss L_rest 852.5 2930.0 gap 0.0 max training 0.0 test GC 0.061 effect -0.446 True
+reference_12 RD_gain anchor 45.0 725.0 gap 0.0 max training 0.0 test GC 0.382 effect 0.644 True
+reference_13 GD_both anchor 650.0 12163.4 gap 0.0 max training 0.0 test GC 0.094 effect 0.146 True
+reference_14 LD_acloss anchor 545.0 345.8 gap 0.0 max training 0.0 test GC 0.198 effect -0.299 True
+reference_15 RD_gain RD_below 28.0 94.6 gap 0.0 max training 0.0 test GC 0.223 effect 0.34 True
+reference_16 GD_both GD_neither 609.2 6378.2 gap 0.0 max training 0.0 test GC 0.126 effect 0.361 True
+reference_17 LD_acloss LD_rest 523.6 1520.6 gap 0.0 max training 0.0 test GC 0.104 effect -0.464 True
+elapsed 6.2
+Setup main 11 M F states reference none all
+reference_18 R_gain anchor 69.0 2453.1 gap 0.0 max training 0.0 test GC 0.185 effect 0.535 True
+reference_19 R_below anchor 306.0 3186.9 gap 0.0 max training 0.0 test GC 0.09 effect 0.022 True
+reference_20 G_both anchor 1092.0 14070.4 gap 0.0 max training 0.0 test GC 0.165 effect 0.182 True
+reference_21 G_neither anchor 11176.0 21892.8 gap 0.0 max training 0.0 test GC 0.146 effect -0.144 True
+reference_22 L_acloss anchor 893.0 382.6 gap 0.0 max training 0.0 test GC 0.127 effect -0.334 True
+reference_23 L_rest anchor 3125.0 864.7 gap 0.0 max training 0.0 test GC 0.141 effect 0.128 True
+reference_24 G_all anchor 17191.0 20716.5 gap 0.0 max training 0.0 test GC 0.151 effect -0.079 True
+reference_25 L_all anchor 4018.0 723.9 gap 0.0 max training 0.0 test GC 0.127 effect 0.019 True
+reference_26 R_gain R_below 41.4 161.5 gap 0.0 max training 0.0 test GC 0.227 effect 0.202 True
+reference_27 G_both G_neither 1044.5 10214.3 gap 0.0 max training 0.0 test GC 0.102 effect 0.368 True
+reference_28 L_acloss L_rest 850.6 2949.5 gap 0.0 max training 0.0 test GC 0.09 effect -0.442 True
+reference_29 RD_gain anchor 45.0 953.6 gap 0.0 max training 0.0 test GC 0.235 effect 0.64 True
+reference_30 GD_both anchor 650.0 11108.2 gap 0.0 max training 0.0 test GC 0.144 effect 0.167 True
+reference_31 LD_acloss anchor 545.0 380.8 gap 0.0 max training 0.0 test GC 0.154 effect -0.345 True
+reference_32 RD_gain RD_below 26.0 85.0 gap 0.0 max training 0.0 test GC 0.248 effect 0.258 True
+reference_33 GD_both GD_neither 614.0 6563.3 gap 0.0 max training 0.0 test GC 0.144 effect 0.361 True
+reference_34 LD_acloss LD_rest 521.1 1512.3 gap 0.0 max training 0.0 test GC 0.081 effect -0.457 True
+elapsed 12.3
+Setup main 11 both both states reference none all
+reference_35 R_gain anchor 69.0 1583.9 gap 0.0 max training 0.0 test GC 0.0 effect 0.534 True
+reference_36 R_below anchor 306.0 3224.3 gap 0.0 max training 0.0 test GC 0.0 effect 0.014 True
+reference_37 G_both anchor 1092.0 13187.9 gap 0.0 max training 0.0 test GC 0.0 effect 0.165 True
+reference_38 G_neither anchor 11176.0 21711.3 gap 0.0 max training 0.0 test GC 0.0 effect -0.149 True
+reference_39 L_acloss anchor 893.0 322.8 gap 0.0 max training 0.0 test GC 0.0 effect -0.323 True
+reference_40 L_rest anchor 3125.0 772.4 gap 0.0 max training 0.0 test GC 0.0 effect 0.135 True
+reference_41 G_all anchor 17191.0 20257.8 gap 0.0 max training 0.0 test GC 0.0 effect -0.087 True
+reference_42 L_all anchor 4018.0 643.3 gap 0.0 max training 0.0 test GC 0.0 effect 0.026 True
+reference_43 R_gain R_below 42.2 169.2 gap 0.0 max training 0.0 test GC 0.0 effect 0.269 True
+reference_44 G_both G_neither 1041.7 10047.4 gap 0.0 max training 0.0 test GC 0.0 effect 0.369 True
+reference_45 L_acloss L_rest 848.4 2928.7 gap 0.0 max training 0.0 test GC 0.0 effect -0.44 True
+reference_46 RD_gain anchor 45.0 665.6 gap 0.0 max training 0.0 test GC 0.0 effect 0.649 True
+reference_47 GD_both anchor 650.0 10333.6 gap 0.0 max training 0.0 test GC 0.0 effect 0.149 True
+reference_48 LD_acloss anchor 545.0 313.2 gap 0.0 max training 0.0 test GC 0.0 effect -0.332 True
+reference_49 RD_gain RD_below 26.7 89.9 gap 0.0 max training 0.0 test GC 0.0 effect 0.297 True
+reference_50 GD_both GD_neither 610.9 6457.5 gap 0.0 max training 0.0 test GC 0.0 effect 0.355 True
+reference_51 LD_acloss LD_rest 519.9 1507.4 gap 0.0 max training 0.0 test GC 0.0 effect -0.458 True
+elapsed 30.6
+Setup main 11 both both fine reference none all
+reference_52 R_gain anchor 69.0 1545.0 gap 0.0 max training 0.0 test GC 0.0 effect 0.522 True
+reference_53 R_below anchor 306.0 3275.7 gap 0.0 max training 0.0 test GC 0.0 effect 0.015 True
+reference_54 G_both anchor 1092.0 10931.2 gap 0.0 max training 0.0 test GC 0.0 effect 0.155 True
+reference_55 G_neither anchor 11176.0 19358.8 gap 0.0 max training 0.0 test GC 0.0 effect -0.146 True
+reference_56 L_acloss anchor 893.0 347.5 gap 0.0 max training 0.0 test GC 0.0 effect -0.334 True
+reference_57 L_rest anchor 3125.0 760.9 gap 0.0 max training 0.0 test GC 0.0 effect 0.113 True
+reference_58 G_all anchor 17191.0 18243.9 gap 0.0 max training 0.0 test GC 0.0 effect -0.086 True
+reference_59 L_all anchor 4018.0 631.8 gap 0.0 max training 0.0 test GC 0.0 effect 0.008 True
+reference_60 R_gain R_below 46.9 133.9 gap 0.0 max training 0.0 test GC 0.0 effect 0.42 True
+reference_61 G_both G_neither 1023.5 9889.0 gap 0.0 max training 0.0 test GC 0.0 effect 0.359 True
+reference_62 L_acloss L_rest 840.6 2890.1 gap 0.0 max training 0.0 test GC 0.0 effect -0.434 True
+elapsed 38.0
+Setup main 11 both both states context none all
+reference_63 R_gain anchor 69.0 848.4 gap 0.0001 max training 0.0 test GC 0.0 effect 0.47 True
+reference_64 R_below anchor 306.0 3071.6 gap 0.0 max training 0.0 test GC 0.0 effect -0.031 True
+reference_65 G_both anchor 1092.0 2700.5 gap 0.0001 max training 0.001 test GC 0.001 effect 0.13 True
+reference_66 G_neither anchor 11176.0 9702.0 gap 0.0001 max training 0.0 test GC 0.0 effect -0.139 True
+reference_67 L_acloss anchor 893.0 382.7 gap 0.0001 max training 0.001 test GC 0.001 effect -0.287 True
+reference_68 L_rest anchor 3125.0 744.6 gap 0.0 max training 0.0 test GC 0.0 effect 0.125 True
+reference_69 G_all anchor 17191.0 8396.5 gap 0.0001 max training 0.0 test GC 0.0 effect -0.084 True
+reference_70 L_all anchor 4018.0 672.2 gap 0.0 max training 0.0 test GC 0.0 effect 0.027 True
+reference_71 R_gain R_below 41.8 128.7 gap 0.0 max training 0.0 test GC 0.0 effect 0.357 True
+reference_72 G_both G_neither 863.7 8933.3 gap 0.0 max training 0.0 test GC 0.0 effect 0.301 True
+reference_73 L_acloss L_rest 764.2 2710.1 gap 0.0 max training 0.0 test GC 0.0 effect -0.445 True
+elapsed 48.4
+match_reference.tsv.gz (158, 57)
+match_reference_balance.tsv.gz (1629, 6)
+match_reference_profiles.tsv.gz (4526, 6)
+match_reference_libraries.tsv.gz (316, 15)
+match_reference_weights.parquet (1581851, 4) 328d9a772c3e1b65ac2b5c066920fef382add175e894700aecfe217c7b0a4a1f
+exit 0 at 2026-12-18T23:38:54Z

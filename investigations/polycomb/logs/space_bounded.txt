@@ -1,0 +1,151 @@
+# investigations/polycomb/logs/space_bounded.txt
+Sat Dec 19 01:48:32 UTC 2026
+Filesystem         1B-blocks          Used   Available Use% Mounted on
+/dev/nvme1n1   1099243065344 1035407319040 63835746304  95% /data2/codex/research
+64beb2b32989e8365a11572411657fc42c240658cd8f41e5d718de7acc3edbcc  earlier/space_bounded/conway_align.py
+10ac55750c38b35dab10b3b00d4107951f77063cfd1518b2fab69a50e943c88c  earlier/space_bounded/conway_reads.py
+b29ab614207d9cf58b196bb6526c2cd37e916c90da2339e77143f7153731a7f0  earlier/space_bounded/parmar_align.py
+Preceding steps and digests
+parmar_step_106
+64beb2b32989e8365a11572411657fc42c240658cd8f41e5d718de7acc3edbcc  /data2/codex/research/investigations/polycomb/code/conway_align.py
+10ac55750c38b35dab10b3b00d4107951f77063cfd1518b2fab69a50e943c88c  /data2/codex/research/investigations/polycomb/code/conway_reads.py
+b29ab614207d9cf58b196bb6526c2cd37e916c90da2339e77143f7153731a7f0  /data2/codex/research/investigations/polycomb/code/parmar_align.py
+esc_full_step_85
+64beb2b32989e8365a11572411657fc42c240658cd8f41e5d718de7acc3edbcc  /data2/codex/research/investigations/polycomb/code/conway_align.py
+10ac55750c38b35dab10b3b00d4107951f77063cfd1518b2fab69a50e943c88c  /data2/codex/research/investigations/polycomb/code/conway_reads.py
+b29ab614207d9cf58b196bb6526c2cd37e916c90da2339e77143f7153731a7f0  /data2/codex/research/investigations/polycomb/code/parmar_align.py
+Sat Dec 19 01:48:52 UTC 2026
+Filesystem         1B-blocks          Used   Available Use% Mounted on
+/dev/nvme1n1   1099243065344 1035809562624 63433502720  95% /data2/codex/research
+6c5e194832e532d224d467329520b2563d3bbd688975b7e637dd726767fcd4b9  code/parmar_align.py
+--- earlier/space_bounded/parmar_align.py	2026-12-18 22:18:54.383087238 +0000
++++ code/parmar_align.py	2026-12-19 01:48:50.170012759 +0000
+@@ -180,7 +180,11 @@
+             summary.append(z)
+             continue
+         folder,path=resolve(r)
+-        if shutil.disk_usage(folder).free<59*1024**3:raise RuntimeError('disk space')
++        # A complete 3M-pair extraction plus trimmed mates uses less than 3 GiB.
++        # The archive download itself has a separate, larger space requirement.
++        free=shutil.disk_usage(folder).free
++        log('normal step free bytes',free)
++        if free<54*1024**3:raise RuntimeError('disk space')
+         proof=folder/'source.json'
+         if not proof.exists():
+             fetch(r)
+dea778c6e541029772d7ee28e74e4ea99ae9cfdf01287e2805e1410a3045e8ae  code/conway_reads.py
+--- earlier/space_bounded/conway_reads.py	2026-12-18 20:57:20.195509404 +0000
++++ code/conway_reads.py	2026-12-19 01:48:51.426034068 +0000
+@@ -48,7 +48,7 @@
+         old=json.loads(proof.read_text())
+         assert old['md5']==r.md5 and old['size']==path.stat().st_size==r.bytes and old['mtime']==path.stat().st_mtime_ns
+         return path
+-    if shutil.disk_usage(q).free<r.bytes+61*1024**3:raise RuntimeError('protect space')
++    if shutil.disk_usage(q).free<r.bytes+(58 if PROFILE=='full' else 61)*1024**3:raise RuntimeError('protect space')
+     for i in range(4):
+         if path.exists() and path.stat().st_size==r.bytes:break
+         if path.exists():assert path.stat().st_size<r.bytes
+@@ -105,6 +105,9 @@
+                         assert sep.startswith(b'+') and len(seq)==len(qual)>1 and qual.endswith(b'\n')
+                         handle.write(b'@'+ident+b'/'+mate+b'\n'+seq+b'+\n'+qual)
+                         bases+=len(seq)-1
++                        # Bound raw + trimmed mates even for unexpected read lengths.
++                        # The archive averages about 100 bases per spot, both mates.
++                        if bases>400_000_000:raise ValueError('Unexpected total selected sequence length')
+                         if len(seq)<=53:lengths[len(seq)-1]+=1
+                     n+=1
+             if src.readline():raise RuntimeError('extra spots')
+@@ -127,7 +130,7 @@
+         report=json.loads(proof.read_text())
+         assert report['md5']==r.md5 and report['ranges']==ranges(r) and report['trimmed']==[hash_file(f) for f in out]
+         return out,report
+-    if shutil.disk_usage(dest).free<62*1024**3:raise RuntimeError('protect space')
++    if shutil.disk_usage(dest).free<(57 if PROFILE=='full' else 62)*1024**3:raise RuntimeError('protect space')
+     inp,data=selected(r)
+     cmd=[BIN/'fastp','-i',inp[0],'-I',inp[1],'-o',out[0],'-O',out[1],'--thread','1',
+          '--detect_adapter_for_pe','--trim_poly_g','--length_required','20','--json',dest/'fastp.json','--html',dest/'fastp.html']
+0b4732c1061014843c9215d4f884713e490adab817cbae5cf356b40722ca34cd  code/conway_align.py
+--- earlier/space_bounded/conway_align.py	2026-12-18 22:56:46.974643889 +0000
++++ code/conway_align.py	2026-12-19 01:48:50.790023277 +0000
+@@ -168,7 +168,11 @@
+     for read in [folder/'trim1.fq',folder/'trim2.fq']:read.unlink()
+ 
+ def process(r,threads,portion):
+-    if shutil.disk_usage(BASE_DIR).free<60*1024**3:raise RuntimeError('protect disk')
++    # Only compact alignment records are written here. Acquiring an archive
++    # and selecting its mate pairs have stricter space checks in conway_reads.
++    free=shutil.disk_usage(BASE_DIR).free
++    log('ESC step free bytes',free)
++    if free<(55 if PROFILE=='full' else 60)*1024**3:raise RuntimeError('protect disk')
+     if not (READ_DATA/(r.run_accession+'_trim.json')).exists():
+         if not (directory(r)/'source.json').exists():archive(r)
+         else:trim(r)
+Source archive sizing and average bases per paired spot among the requested ESC runs
+1 SRR13204623 0.0975078 99.7693
+2 SRR14552224 0.966413 102
+3 SRR14552225 0.815728 102
+4 SRR13204627 3.9374 99.7561
+5 SRR14552222 0.636803 102
+6 SRR13204631 0.904864 99.7506
+7 SRR14552223 0.925545 102
+8 SRR13204624 0.140908 99.7218
+9 SRR14552194 1.06065 102
+10 SRR14552195 1.24035 102
+11 SRR13204628 2.78844 99.6738
+12 SRR14552192 1.15466 102
+13 SRR13204632 0.842208 99.711
+14 SRR14552193 0.913689 102
+15 SRR13204599 0.168044 99.9838
+16 SRR13204605 2.68645 99.9802
+17 SRR13204608 0.718457 99.8457
+18 SRR13204602 0.144534 99.9595
+19 SRR13204614 0.895187 99.9479
+20 SRR13204600 0.124214 99.9871
+21 SRR13204606 3.05461 99.9802
+22 SRR13204609 0.703959 99.8394
+23 SRR13204603 0.143885 99.9456
+24 SRR13204615 1.07707 99.9567
+25 SRR13204601 0.139009 99.986
+26 SRR13204607 2.78029 99.9812
+27 SRR13204610 0.704566 99.9043
+28 SRR13204604 0.139064 99.9635
+29 SRR13204616 0.927429 99.9579
+30 SRR13204625 0.10615 99.8221
+31 SRR14552205 0.965935 102
+32 SRR14552206 0.81931 102
+33 SRR13204629 2.19875 99.7604
+34 SRR14552203 0.959005 102
+35 SRR13204633 0.633814 99.7342
+36 SRR14552204 1.0089 102
+37 SRR13204626 0.139008 99.7767
+38 SRR14552183 0.935987 102
+39 SRR14552184 0.777892 102
+40 SRR13204630 2.46567 99.7564
+41 SRR14552181 1.17015 102
+42 SRR13204634 0.89519 99.6246
+43 SRR14552182 1.01773 102
+44 SRR13204647 0.15545 99.878
+45 SRR13204649 1.91378 99.9038
+46 SRR13204651 0.878709 99.8673
+47 SRR13204648 0.154904 99.938
+48 SRR13204650 2.52189 99.889
+49 SRR13204652 0.875842 99.8831
+50 SRR14552234 0.591677 102
+51 SRR14552218 1.5445 102
+52 SRR14552219 1.64037 102
+53 SRR14552233 0.462012 102
+54 SRR14552216 1.92085 102
+55 SRR14552217 1.49729 102
+56 SRR14552235 0.580153 102
+57 SRR14552214 1.64028 102
+58 SRR14552215 2.31049 102
+59 SRR14552231 0.494015 102
+60 SRR14552212 1.6015 102
+61 SRR14552213 1.48379 102
+
+At 01:48 UTC Dec 19, primary authorized reducing normal per-step guard to 54 GiB given <4 GiB additional allocation and ESC conditional on bounded transient sizes. The SRA archive acquisition check is unchanged for the normal profile. An uncompressed 3M-spot normal block requires at most 6M x 236 bytes <1.32 GiB, and at most the same plus minor gzip overhead if completely incompressible after trimming. Temporary paired-fragment records and their combined 3M copies use less than 0.12 GiB. Completed blocks are already included in the next space check. The last combined Parquet (<51M x 9 bytes uncompressed columns) can be created within that bound.
+In the full ESC profile, the next archive can only launch with at least 58 GiB left after its requested size. Selection requires at least 57 GiB free, and 2M spots x about 102 bases from the archive. Add a validation of max. 400M bases in the selected set, yielding <0.83 GiB for mates including short headers and qualities, and <1.7 GiB raw + trimmed. Alignment checkpoints require 55 GiB free and write at most 2M x 12 B per species (<0.05 GiB combined). The nominal thread and stage ordering and mapper conventions are unchanged.
+
+
+The normal step 107 and ESC step 86 logs both carry the new code digests, with disk checks 67,666,923,520 B and 67,764,117,504 B. There was no failed acquisition under the prior guards at the transition.
+

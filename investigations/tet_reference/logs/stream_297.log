@@ -1,0 +1,76 @@
+2026-12-18T20:00:23Z
+cwd /data2/codex
+run bash /data2/codex/research/investigations/tet_reference/code/decode.sh SRR13665297 
+0b1ae26be2f9b869ac6441ae8f69950dfbf84465cddd201b9921d1eed7b40ffe  /data2/codex/research/investigations/tet_reference/code/decode.sh
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  933G   92G  92% /data2/codex/work
++ test -s /data2/codex/work/scratch/tet_reference/SRR13665297.sra
++ mkdir -p SRR13665297.calls
++ [[ fast == validate ]]
++ cmd=(vdb-dump "$archive" -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading)
++ date -u
+Fri Dec 18 20:00:23 UTC 2026
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump /data2/codex/work/scratch/tet_reference/SRR13665297.sra -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading
++ /data2/codex/work/scratch/tet_reference/full_vdb SRR13665297 76 230448280 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin SRR13665297.calls
+Loaded 34252436 unique CpG strand keys 1797624028
+Genome loaded 1797624076
+1797624110 5000000 spots, 667548 R1, 610993 R2 exact calls
+1797624124 7000000 spots, 937246 R1, 851777 R2 exact calls
+1797624144 10000000 spots, 1344719 R1, 1218350 R2 exact calls
+1797624178 15000000 spots, 2015748 R1, 1822234 R2 exact calls
+1797624211 20000000 spots, 2695155 R1, 2455144 R2 exact calls
+1797624244 25000000 spots, 3379254 R1, 3103390 R2 exact calls
+1797624278 30000000 spots, 4053347 R1, 3720897 R2 exact calls
+1797624311 35000000 spots, 4740250 R1, 4350060 R2 exact calls
+1797624345 40000000 spots, 5424528 R1, 4959639 R2 exact calls
+1797624377 45000000 spots, 6100381 R1, 5596263 R2 exact calls
+1797624411 50000000 spots, 6782266 R1, 6249216 R2 exact calls
+1797624444 55000000 spots, 7461863 R1, 6886927 R2 exact calls
+1797624479 60000000 spots, 8151436 R1, 7534981 R2 exact calls
+1797624513 65000000 spots, 8853613 R1, 8187998 R2 exact calls
+1797624546 70000000 spots, 9554661 R1, 8841907 R2 exact calls
+1797624580 75000000 spots, 10257418 R1, 9476434 R2 exact calls
+1797624614 80000000 spots, 10826141 R1, 9953232 R2 exact calls
+1797624648 85000000 spots, 11348541 R1, 10427609 R2 exact calls
+1797624681 90000000 spots, 11849395 R1, 10838169 R2 exact calls
+1797624714 95000000 spots, 12391047 R1, 11289212 R2 exact calls
+1797624748 100000000 spots, 12962710 R1, 11736665 R2 exact calls
+1797624783 105000000 spots, 13526367 R1, 12259044 R2 exact calls
+1797624817 110000000 spots, 14072281 R1, 12735163 R2 exact calls
+1797624850 115000000 spots, 14614181 R1, 13154399 R2 exact calls
+1797624884 120000000 spots, 15187450 R1, 13645846 R2 exact calls
+1797624917 125000000 spots, 15733734 R1, 14031276 R2 exact calls
+1797624950 130000000 spots, 16299507 R1, 14482124 R2 exact calls
+1797624985 135000000 spots, 16867893 R1, 14921635 R2 exact calls
+1797625020 140000000 spots, 17432170 R1, 15401358 R2 exact calls
+1797625054 145000000 spots, 17969517 R1, 15828000 R2 exact calls
+1797625089 150000000 spots, 18539958 R1, 16278025 R2 exact calls
+1797625126 155000000 spots, 19105398 R1, 16486564 R2 exact calls
+1797625163 160000000 spots, 19642980 R1, 16795927 R2 exact calls
+1797625201 165000000 spots, 20198723 R1, 17248435 R2 exact calls
+1797625238 170000000 spots, 20721140 R1, 17715884 R2 exact calls
+1797625275 175000000 spots, 21210499 R1, 18142385 R2 exact calls
+1797625310 180000000 spots, 21770291 R1, 18643212 R2 exact calls
+1797625346 185000000 spots, 22347248 R1, 19127619 R2 exact calls
+1797625383 190000000 spots, 22755241 R1, 19419241 R2 exact calls
+1797625417 195000000 spots, 23314974 R1, 19823070 R2 exact calls
+1797625453 200000000 spots, 23892579 R1, 20326677 R2 exact calls
+1797625489 205000000 spots, 24397056 R1, 20762021 R2 exact calls
+1797625524 210000000 spots, 24932660 R1, 21235928 R2 exact calls
+1797625560 215000000 spots, 25510481 R1, 21655180 R2 exact calls
+1797625594 220000000 spots, 26077949 R1, 22062672 R2 exact calls
+1797625628 225000000 spots, 26547977 R1, 22447917 R2 exact calls
+1797625663 230000000 spots, 27136123 R1, 22861113 R2 exact calls
+SRR13665297 mate 1 230448280 spots 230347110 N-free 30907267 centered 27187957 exact 23313443 paired
+SRR13665297 mate 2 230448280 spots 230409558 N-free 26597103 centered 22906611 exact 20914639 paired
+
+real	27m24.641s
+user	25m37.044s
+sys	2m0.231s
++ du -sh SRR13665297.calls
+383M	SRR13665297.calls
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  930G   94G  91% /data2/codex/work
+exit 0 at 2026-12-18T20:27:47Z

@@ -1,0 +1,54 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+[1] "etv1_provisional"
+           contrast condition run_accession original_assay original_condition
+1  etv1_provisional   control   SRR39685815           FANS               ctrl
+2  etv1_provisional   control   SRR39685814           FANS               ctrl
+3  etv1_provisional   control   SRR39685813           FANS               ctrl
+4  etv1_provisional   control   SRR39685812           FANS               ctrl
+5  etv1_provisional   control   SRR39685817           FANS               ctrl
+6  etv1_provisional   control   SRR39685816           FANS               ctrl
+7  etv1_provisional perturbed   SRR39685809           FANS               etv1
+8  etv1_provisional perturbed   SRR39685808           FANS               etv1
+9  etv1_provisional perturbed   SRR39685807           FANS               etv1
+10 etv1_provisional perturbed   SRR39685806           FANS               etv1
+11 etv1_provisional perturbed   SRR39685811           FANS               etv1
+12 etv1_provisional perturbed   SRR39685810           FANS               etv1
+   rep                                     reason nominal_replicate
+1    3 published logCPM sample fingerprint (body)                 3
+2    4 published logCPM sample fingerprint (body)                 4
+3    5 published logCPM sample fingerprint (body)                 5
+4    6 published logCPM sample fingerprint (body)                 6
+5    1 published logCPM sample fingerprint (body)                 1
+6    2 published logCPM sample fingerprint (body)                 2
+7    3 published logCPM sample fingerprint (body)                 3
+8    4 published logCPM sample fingerprint (body)                 4
+9    5 published logCPM sample fingerprint (body)                 5
+10   6 published logCPM sample fingerprint (body)                 6
+11   1 published logCPM sample fingerprint (body)                 1
+12   2 published logCPM sample fingerprint (body)                 2
+[1] "genes tested 5333 all annotation genes 6908"
+[1] "LRT q<0.01 459 QL q<0.01 374"

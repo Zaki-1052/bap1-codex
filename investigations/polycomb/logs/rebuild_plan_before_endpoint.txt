@@ -1,0 +1,443 @@
+check_tools_1_bam_pairs g++ -std=c++17 -Wall -Wextra -O3 -I/data2/codex/work/environments/mariner_env/include /data2/codex/research/investigations/polycomb/code/bam_pairs.cpp -L/data2/codex/work/environments/mariner_env/lib -Wl\,-rpath\,/data2/codex/work/environments/mariner_env/lib -lhts -o /data2/codex/work/retained/polycomb/bam_pairs 
+check_tools_2_mask_pairs g++ -std=c++17 -Wall -Wextra -O3 -I/data2/codex/work/environments/mariner_env/include /data2/codex/research/investigations/polycomb/code/mask_pairs.cpp -L/data2/codex/work/environments/mariner_env/lib -Wl\,-rpath\,/data2/codex/work/environments/mariner_env/lib -lhts -o /data2/codex/work/retained/polycomb/mask_pairs/mask_pairs 
+check_tools_3_conway_software /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_software.py 
+check_tools_4_bowtie_setup /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/bowtie_setup.py 
+check_tools_5_conway_pairs g++ -std=c++17 -Wall -Wextra -O3 -I/data2/codex/work/environments/mariner_env/include /data2/codex/research/investigations/polycomb/code/conway_pairs.cpp -L/data2/codex/work/environments/mariner_env/lib -Wl\,-rpath\,/data2/codex/work/environments/mariner_env/lib -lhts -o /data2/codex/work/retained/polycomb/conway/tools/compact 
+check_prior_1_audit /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/audit.py 
+check_prior_2_anchors /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/anchors.py 
+check_prior_3_neighborhood /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/neighborhood.py 
+check_prior_4_peak_support /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/peak_support.py 
+check_prior_5_provenance /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/provenance.py 
+check_prior_6_screen /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/screen.py 
+check_prior_7_legacy /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/legacy.py 
+check_normal_1_get_ramesh bash /data2/codex/research/investigations/polycomb/code/get_ramesh.sh 
+check_normal_2_matlik_geo bash /data2/codex/research/investigations/polycomb/code/matlik_geo.sh 
+check_normal_3_matlik /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/matlik.py 
+check_normal_4_matlik_tiles /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/matlik_tiles.py 
+check_normal_5_external_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/external_sites.py published 
+check_normal_6_external_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/external_sites.py harmonize 
+check_training_1_models /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/models.py training ridge 
+check_training_2_models /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/models.py training tree 
+check_training_3_branches /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/branches.py training 
+check_training_4_forecast /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/forecast.py training 
+check_training_5_k36split /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36split.py training 
+check_training_6_gene_units /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_units.py prepare 
+check_training_7_gene_units /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_units.py training 
+check_training_8_extract_k36 /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/extract_k36.R 
+check_training_9_k36counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36counts.py 
+check_training_10_count_validation /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/count_validation.py training 
+check_training_11_genes_link /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/genes_link.py training 
+check_training_12_interior /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/interior.py 
+check_training_13_scales /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/scales.py training 
+check_training_14_external_response /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/external_response.py training 
+check_training_15_partners /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/partners.py training --step build 
+check_training_16_partners /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/partners.py training --step test 
+check_training_17_joint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/joint.py training 
+check_training_18_validate bash /data2/codex/research/investigations/polycomb/code/validate.sh holdout check_holdout 
+check_training_19_validate bash /data2/codex/research/investigations/polycomb/code/validate.sh all check_combined 
+check_training_20_events /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/events.py 
+check_training_21_calibration /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/calibration.py 
+check_training_22_plot_joint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_joint.py 
+check_raw_p12_1_bam_sources /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/bam_sources.py 
+check_raw_p12_2_fragment_quant /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/fragment_quant.py early 
+check_raw_p12_3_fragment_quant /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/fragment_quant.py ring 
+check_raw_p12_4_raw_stats /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/raw_stats.py early 
+check_raw_p12_5_raw_stats /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/raw_stats.py ring 
+check_raw_p12_6_precision_input /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/precision_input.py early 
+check_raw_p12_7_precision_models /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/precision_models.R early 
+check_raw_p12_8_precision_summary /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/precision_summary.py early 
+check_contacts_1_get_riegman /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/get_riegman.py 
+check_contacts_2_get_ramirez bash /data2/codex/research/investigations/polycomb/code/get_ramirez.sh 
+check_contacts_3_ramirez /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/ramirez.R 
+check_contacts_4_riegman /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/riegman.py 
+check_contacts_5_cage /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cage.py 
+check_contacts_6_zic_contacts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_contacts.py 
+check_contacts_7_zic_rna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_rna.py count 
+check_contacts_8_zic_rna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_rna.py summarize 
+check_contacts_9_zic_locus /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_locus.py profiles 
+check_contacts_10_zic_locus /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_locus.py atlas 
+check_contacts_11_zic_locus /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_locus.py loops 
+check_contacts_12_zic_locus /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_locus.py abc 
+check_contacts_13_zic_sides /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_sides.py 
+check_contacts_14_zic_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/zic_sites.py 
+check_contacts_15_pif_support /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_support.py 
+check_contacts_16_pif_frames /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_frames.py 
+check_contacts_17_pif_maps /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_maps.py training 
+check_contacts_18_pif_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_test.py training 
+check_contacts_19_pif_tail /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_tail.py training 
+check_contacts_20_pif_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_compare.py training 
+check_contacts_21_pif_validate bash /data2/codex/research/investigations/polycomb/code/pif_validate.sh check_pif 
+check_contacts_22_pif_spread /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pif_spread.py 
+check_contacts_23_ring /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/ring.py 
+check_contacts_24_ring_rates /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/ring_rates.py 
+check_contacts_25_plot_zic /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_zic.py 
+check_contacts_26_plot_joint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_joint.py 
+check_reference_1_k36_metadata /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_metadata.py 
+check_reference_2_k36_six /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_six.py 
+check_reference_3_specificity_panel /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/specificity_panel.py 
+check_reference_4_specificity /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/specificity.py 
+check_reference_5_k36_geo bash /data2/codex/research/investigations/polycomb/code/k36_geo.sh GSE279347 
+check_reference_6_k36_geo bash /data2/codex/research/investigations/polycomb/code/k36_geo.sh GSE329815 
+check_reference_7_laas /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/laas.py 
+check_reference_8_keep_laas_ac /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/keep_laas_ac.py 
+check_reference_9_get_trap bash /data2/codex/research/investigations/polycomb/code/get_trap.sh 
+check_reference_10_laas_windows /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/laas_windows.py 
+check_reference_11_laas_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/laas_compare.py P21 
+check_reference_12_laas_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/laas_compare.py both 
+check_reference_13_laas_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/laas_compare.py all 
+check_reference_14_laas_predict /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/laas_predict.py 
+check_reference_15_k36_sensitivity /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_sensitivity.py 
+check_reference_16_quiet_rna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/quiet_rna.py 
+check_reference_17_k36_uniform /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_uniform.py 
+check_reference_18_specificity_support /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/specificity_support.py 
+check_reference_19_plot_specificity /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_specificity.py 
+check_reference_20_extra_peaks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/extra_peaks.py 
+check_reference_21_early_history /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/early_history.py 
+check_reference_22_input_agreement /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/input_agreement.py 
+check_reference_23_input_sources /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/input_sources.py 
+check_reference_24_regional_grid /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/regional_grid.py 
+check_reference_25_regional_measures /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/regional_measures.py 
+check_reference_26_regional_validation /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/regional_validation.py 
+check_reference_27_regional_match /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/regional_match.py 
+check_timing_1_age_scores /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/age_scores.py 
+check_timing_2_age_interaction /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/age_interaction.py plot 
+check_timing_3_age_scales /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/age_scales.py controls 
+check_timing_4_age_scales /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/age_scales.py plot 
+check_timing_5_side_response /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_response.py 
+check_timing_6_side_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_counts.py early 
+check_timing_7_side_refit /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_refit.py 
+check_timing_8_side_inference /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_inference.py plot 
+check_timing_9_window_rna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/window_rna.py count 
+check_timing_10_side_dna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_dna.py data 
+check_timing_11_side_dna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_dna.py test 
+check_timing_12_side_noncg /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_noncg.py pilot 
+check_timing_13_side_noncg /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_noncg.py combined 
+check_timing_14_side_dna_resample /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_dna_resample.py 
+check_timing_15_side_noncg_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_noncg_test.py pilot 
+check_timing_16_side_noncg_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_noncg_test.py combined 
+check_timing_17_window_rna /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/window_rna.py validation 
+check_timing_18_window_rna_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/window_rna_test.py 
+check_timing_19_side_adjusted /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_adjusted.py 
+check_timing_20_side_dna_resample /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_dna_resample.py --extra 
+check_timing_21_side_noncg_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_noncg_test.py pilot --extra 
+check_timing_22_side_noncg_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_noncg_test.py combined --extra 
+check_timing_23_window_rna_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/window_rna_test.py --extra 
+check_timing_24_side_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_sites.py nominate 
+check_timing_25_side_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_sites.py plot 
+check_timing_26_conditional_shift /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conditional_shift.py plot 
+check_timing_27_conditional_shift /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conditional_shift.py additional 
+check_timing_28_plot_timing /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_timing.py plot 
+check_timing_29_plot_rings /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_rings.py 
+check_timing_30_label_controls /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/label_controls.py plot 
+check_dna_1_dna_recount /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/dna_recount.py 
+check_dna_2_dna_sensitivity /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/dna_sensitivity.py 
+check_genes_1_gene_timing /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_timing.py 
+check_genes_2_interior_six /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/interior_six.py 
+check_genes_3_gene_locations /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_locations.py 
+check_genes_4_gene_contrast /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_contrast.py 
+check_genes_5_plot_gene_effects /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_gene_effects.py 
+check_genes_6_gene_fragments /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_fragments.py windows 
+check_genes_7_gene_fragments /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_fragments.py early 
+check_genes_8_gene_sets /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_sets.py 
+check_genes_9_gene_sets_check /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_sets_check.py 
+check_genes_10_gene_sets_masks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_sets_masks.py 
+check_genes_11_coding_units /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/coding_units.py 
+check_genes_12_coding_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/coding_counts.py long 
+check_genes_13_paper_examples /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/paper_examples.py generate 
+check_genes_14_paper_examples /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/paper_examples.py early 
+check_genes_15_coding_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/coding_counts.py early 
+check_genes_16_coding_models /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/coding_models.R early 
+check_genes_17_coding_contrasts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/coding_contrasts.py early 
+check_genes_18_me1_preflight /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_preflight.py 
+check_raw_adult_1_get_metadata bash /data2/codex/research/investigations/polycomb/code/get_metadata.sh 
+check_raw_adult_2_public_me3 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/public_me3.py --filter SRR37101551 
+check_raw_adult_3_one_chunk /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/one_chunk.py 
+  Repeat until finished
+check_raw_adult_4_adult_stages bash /data2/codex/research/investigations/polycomb/code/adult_stages.sh check_adult 
+check_raw_adult_5_label_controls /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/label_controls.py map30 
+check_activation_1_marker_stages bash /data2/codex/research/investigations/polycomb/code/marker_stages.sh ac check_ac 
+check_activation_2_marker_stages bash /data2/codex/research/investigations/polycomb/code/marker_stages.sh k4 check_k4 
+check_activation_3_gene_marker_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/gene_marker_compare.py 
+check_mask_design_1_k36_geo bash /data2/codex/research/investigations/polycomb/code/k36_geo.sh GSE162739 
+check_mask_design_2_conway_geo /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_geo.py 
+check_mask_design_3_conway_sources bash /data2/codex/research/investigations/polycomb/code/conway_sources.sh 
+check_mask_design_4_conway_manifest /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_manifest.py 
+check_mask_design_5_conway_reference /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_reference.py 
+check_mask_design_6_reference_mask /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/reference_mask.py 
+check_mask_design_7_mask_samples /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_samples.py 
+check_mask_design_8_mask_compare env MM10_FULL_INDEX=/data2/codex/work/reference_data/mm10_full/mm10 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_compare.py --indices 
+check_mask_design_9_mask_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_compare.py --prepare-first 
+  Repeat until finished
+check_mask_design_10_mask_verify /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_verify.py 
+check_mask_design_11_mask_intervals /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_intervals.py 
+check_mask_design_12_mask_pilot /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_pilot.py 
+check_mask_design_13_mask_effects /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_effects.py masks 
+check_mask_design_14_visibility /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/visibility.py 
+check_mask_design_15_visibility_events /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/visibility_events.py 
+check_mask_design_16_visibility_quiet /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/visibility_quiet.py 
+check_mask_reads_1_mask_compare /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_compare.py --threads 2 --portion 600000 
+  Repeat through SRR37101506
+check_mask_reads_2_mask_quantify /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_quantify.py pilot 
+check_mask_reads_3_mask_effects /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_effects.py pilot 
+check_mask_reads_4_mask_quantify /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_quantify.py adult 
+check_mask_reads_5_mask_effects /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_effects.py adult 
+check_groups_1_cross_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_groups.py primary 
+check_groups_2_cross_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_outcomes.py primary 
+check_groups_3_cross_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_groups.py external 
+check_groups_4_cross_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_outcomes.py external 
+check_groups_5_cross_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_groups.py acetyl 
+check_groups_6_cross_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_outcomes.py acetyl 
+check_groups_7_cross_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_groups.py access 
+check_groups_8_cross_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_outcomes.py access 
+check_groups_9_cross_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_groups.py amount 
+check_groups_10_cross_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_outcomes.py amount 
+check_groups_11_cross_verify /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/cross_verify.py 
+check_flat_1_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py all 
+check_flat_2_flat_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_outcomes.py all 
+check_flat_3_flat_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_counts.py early 
+check_flat_4_flat_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_counts.py adult 
+check_flat_5_flat_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_outcomes.py all --counts 
+check_flat_6_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 0 
+check_flat_7_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 1 
+check_flat_8_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 2 
+check_flat_9_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 3 
+check_flat_10_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 4 
+check_flat_11_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 5 
+check_flat_12_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 6 
+check_flat_13_flat_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_groups.py 7 
+check_flat_14_flat_outcomes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/flat_outcomes.py split --counts 
+check_flat_15_plot_flat /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_flat.py 
+check_parmar_1_parmar_sources bash /data2/codex/research/investigations/polycomb/code/parmar_sources.sh 
+check_parmar_2_parmar_metadata /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_metadata.py metadata 
+check_parmar_3_parmar_metadata /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_metadata.py probe 
+check_parmar_4_parmar_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_test.py 
+check_parmar_5_parmar_pilot /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_pilot.py 
+check_parmar_6_parmar_skip /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_skip.py 
+check_parmar_7_parmar_supp bash /data2/codex/research/investigations/polycomb/code/parmar_supp.sh 
+check_parmar_8_parmar_figure /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_figure.py 
+check_parmar_9_parmar_align /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_align.py --threads 3 
+  Repeat until finished
+check_parmar_10_source_audit /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/source_audit.py normal 
+check_parmar_11_marker_stages bash /data2/codex/research/investigations/polycomb/code/marker_stages.sh normal check_normal 
+check_me1_1_marker_stages bash /data2/codex/research/investigations/polycomb/code/marker_stages.sh me1 check_me1 
+check_me1_2_coding_joint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/coding_joint.py joint 
+check_me1_3_me1_fingerprint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_fingerprint.py 
+check_me1_4_me1_forecast /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_forecast.py me1 
+check_me1_5_me1_condition /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_condition.py me1 
+check_me1_6_parmar_check /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/parmar_check.py 
+check_me1_7_me1_size /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_size.py 
+check_me1_design_1_figure_shapes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_shapes.py 
+check_me1_design_2_figure_points /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_points.py 
+check_me1_design_3_me1_variability /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/me1_variability.R coding 
+check_me1_design_4_me1_variability /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/me1_variability.R ref_raw 
+check_me1_design_5_me1_pca /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_pca.py 
+check_me1_design_6_me1_check /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_check.py coding 
+check_me1_design_7_me1_check /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_check.py ref_raw 
+check_me1_design_8_figure_match /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_match.py 
+check_me1_design_9_me1_proxy_contrasts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_proxy_contrasts.py 
+check_me1_design_10_me1_projection /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/me1_projection.R 
+check_me1_design_11_me1_variability /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/me1_variability.R labels_depth 
+check_me1_design_12_me1_variability /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/me1_variability.R labels_TMM 
+check_me1_design_13_dba_local bash /data2/codex/research/investigations/polycomb/code/dba_local.sh /data2/codex/research/investigations/polycomb/code/me1_independent.R coding 
+check_me1_design_14_dba_local bash /data2/codex/research/investigations/polycomb/code/dba_local.sh /data2/codex/research/investigations/polycomb/code/me1_independent.R ref_raw 
+check_me1_design_15_plot_me1_design /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_me1_design.py 
+check_me1_design_16_figure_loci /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_loci.py 
+check_me1_design_17_figure_signals /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_signals.py 
+check_me1_design_18_figure_me3 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_me3.py 
+check_me1_design_19_figure_me3_identity /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/figure_me3_identity.py 
+check_marker_context_1_marker_regions /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_regions.py 
+check_marker_context_2_marker_consensus /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_consensus.py 
+check_marker_context_3_marker_filters /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_filters.py 
+check_marker_context_4_marker_recovery /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_recovery.py 
+check_marker_context_5_marker_readouts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_readouts.py calls 
+check_marker_context_6_marker_readouts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_readouts.py initial 
+check_marker_context_7_marker_parts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_parts.py regions 
+check_marker_context_8_marker_parts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_parts.py ac 
+check_marker_context_9_marker_parts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_parts.py adult 
+check_marker_context_10_marker_parts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_parts.py me1 
+check_marker_context_11_marker_parts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_parts.py k4 
+check_marker_context_12_marker_part_tests /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_part_tests.py initial 
+check_marker_context_13_marker_distribution /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/marker_distribution.py initial 
+check_marker_context_14_condition_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/condition_counts.py ac 
+check_within_1_me1_blocks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_blocks.py positions 
+check_within_2_me1_blocks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_blocks.py me1 
+check_within_3_me1_blocks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_blocks.py adult 
+check_within_4_me1_blocks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_blocks.py early 
+check_within_5_me1_blocks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_blocks.py ac 
+check_within_6_me1_within /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_within.py initial 
+check_within_7_me1_predictors /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_predictors.py basis 
+check_within_8_me1_predictors /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_predictors.py initial 
+check_within_9_me1_prediction /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_prediction.py initial 
+check_within_10_paper_profile /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/paper_profile.py initial 
+check_within_11_me1_verify /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/me1_verify.R initial 
+check_within_12_within_orientation /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_orientation.py initial 
+check_within_13_within_influence /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_influence.py 
+check_within_14_within_contribution /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_contribution.py initial 
+check_within_15_within_mask /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_mask.py adult 
+check_within_16_side_contribution /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_contribution.py 
+check_within_17_side_redistribution /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/side_redistribution.py 
+check_within_18_within_labels /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_labels.py 
+check_within_19_within_adjusted /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_adjusted.py initial 
+check_within_20_plot_methyl /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_methyl.py 
+check_within_rna_1_within_rna_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_rna_counts.py build 
+check_within_rna_2_within_rna_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_rna_counts.py step 
+  Repeat until finished
+check_within_rna_3_within_rna_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_rna_test.py 
+check_within_rna_4_within_rna_sensitivity /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/within_rna_sensitivity.py 
+check_methyl_joint_1_methyl_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_groups.py median 
+check_methyl_joint_2_methyl_readouts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_readouts.py median 
+check_methyl_joint_3_methyl_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_groups.py zero 
+check_methyl_joint_4_methyl_readouts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_readouts.py zero 
+check_methyl_joint_5_methyl_disjoint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint.py main 
+check_methyl_joint_6_methyl_disjoint_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint_test.py main 
+check_methyl_joint_7_methyl_disjoint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint.py control_A 
+check_methyl_joint_8_methyl_disjoint_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint_test.py control_A 
+check_methyl_joint_9_methyl_disjoint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint.py control_B 
+check_methyl_joint_10_methyl_disjoint_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint_test.py control_B 
+check_methyl_joint_11_methyl_disjoint /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint.py genes 
+check_methyl_joint_12_methyl_disjoint_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_disjoint_test.py genes 
+check_methyl_joint_13_methyl_keys /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_keys.py 
+check_methyl_joint_14_methyl_age /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_age.py 
+check_methyl_joint_15_plot_methyl_groups /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_methyl_groups.py 
+check_methyl_joint_16_methyl_export /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_export.py 
+check_methyl_joint_17_methyl_flanks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_flanks.py 
+check_methyl_joint_18_methyl_flank_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_flank_counts.py initial 
+check_methyl_joint_19_methyl_validate /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/methyl_validate.R 
+check_methyl_joint_20_methyl_occurrence /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_occurrence.py 
+check_methyl_joint_21_methyl_mask /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_mask.py adult 
+check_methyl_tri_1_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py main library fit 
+check_methyl_tri_2_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py main library assess 
+check_methyl_tri_3_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py genes library fit 
+check_methyl_tri_4_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py genes library assess 
+check_methyl_tri_5_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py main public fit 
+check_methyl_tri_6_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py main public assess 
+check_methyl_tri_7_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py genes public fit 
+check_methyl_tri_8_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py genes public assess 
+check_methyl_tri_9_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py main component fit 
+check_methyl_tri_10_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py main component assess 
+check_methyl_tri_11_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py genes component fit 
+check_methyl_tri_12_methyl_tri /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri.py genes component assess 
+check_methyl_tri_13_methyl_tri_checks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/methyl_tri_checks.py 
+check_position_checks_1_plot_redistribution /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_redistribution.py 
+check_position_checks_2_position_marks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/position_marks.py initial 
+check_position_checks_3_substrate /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/substrate.py me1 
+check_position_checks_4_tri_positions /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/tri_positions.py 
+check_position_checks_5_tri_within /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/tri_within.py initial 
+check_position_checks_6_tri_prediction /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/tri_prediction.py initial 
+check_position_checks_7_pair_shares /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/pair_shares.py initial 
+check_position_checks_8_pair_verify /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/pair_verify.R initial 
+check_position_checks_9_position_scales /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/position_scales.py 
+check_position_checks_10_residue_states /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/residue_states.py initial 
+check_position_checks_11_residue_check /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/residue_check.R initial 
+check_position_checks_12_residue_genes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/residue_genes.py initial 
+check_position_checks_13_residue_gene_check /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/residue_gene_check.R initial 
+check_position_checks_14_residue_rotations /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/residue_rotations.py 
+check_position_checks_15_residue_increment /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/residue_increment.py 
+check_position_checks_16_residue_sources /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/residue_sources.py 
+check_position_checks_17_residue_refit /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/residue_refit.R 
+check_position_checks_18_plot_residue /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_residue.py 
+check_position_checks_19_k36_overlap /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_overlap.py 
+check_position_checks_20_k36_profile_counts /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_profile_counts.py 
+check_position_checks_21_k36_visibility /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_visibility.py 
+check_position_checks_22_position_components /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/position_components.py 
+check_position_checks_23_k36_metrics /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_metrics.py center 
+check_position_checks_24_k36_metrics /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36_metrics.py flanks 
+check_position_checks_25_position_spacing /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/position_spacing.py 
+check_position_checks_26_mask_subset /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/mask_subset.py --profiles 13 
+check_history_1_me1_blocks /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/me1_blocks.py normal 
+check_history_2_normal_course /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/normal_course.py 
+check_history_3_normal_matched /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/normal_matched.py 
+check_history_4_normal_verify /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/normal_verify.R 
+check_history_5_plot_normal /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/plot_normal.py 
+check_takei_1_takei_index /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_index.py 
+check_takei_2_takei_sources /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_sources.py 
+check_takei_3_k36_geo bash /data2/codex/research/investigations/polycomb/code/k36_geo.sh GSE248631 
+check_takei_4_takei_preview /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_preview.py 
+check_takei_5_takei_reference /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_reference.py 
+check_takei_6_takei_tiles /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_tiles.py 
+check_takei_7_takei_association /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_association.py 
+check_takei_8_takei_references /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_references.py 
+check_takei_9_takei_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_sites.py median 
+check_takei_10_takei_genes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_genes.py median 
+check_takei_11_takei_predict /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_predict.py median 
+check_takei_12_takei_sites /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_sites.py fraction 
+check_takei_13_takei_genes /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_genes.py fraction 
+check_takei_14_takei_predict /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_predict.py fraction 
+check_spatial_1_takei_archive /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_archive.py readme 
+check_spatial_2_takei_archive /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_archive.py rep1 
+check_spatial_3_takei_probe /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_probe.py rep1 
+check_spatial_4_takei_spots /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_spots.py 1 
+check_spatial_5_takei_archive /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_archive.py rep2 
+check_spatial_6_takei_probe /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_probe.py rep2 
+check_spatial_7_takei_spots /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_spots.py 2 
+check_spatial_8_takei_rebuild /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_rebuild.py both 
+check_spatial_9_takei_h5ad /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_h5ad.py 
+check_spatial_10_takei_clusters /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_clusters.py 
+check_spatial_11_takei_cluster_qc /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_cluster_qc.py 
+check_spatial_12_takei_granule_profiles /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_granule_profiles.py 1 
+check_spatial_13_takei_granule_profiles /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_granule_profiles.py 2 
+check_spatial_14_takei_granule_tests /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_granule_tests.py 
+check_spatial_15_takei_thresholds /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_thresholds.py 
+check_spatial_16_takei_selected_spots /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_selected_spots.py 
+check_spatial_17_takei_conditional /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_conditional.py assigned 
+check_spatial_18_takei_conditional /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_conditional.py all 
+check_spatial_19_takei_paircheck /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_paircheck.py 
+check_spatial_20_takei_equal_depth /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_equal_depth.py sample 
+check_spatial_21_takei_equal_depth /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/takei_equal_depth.py fit 
+check_shipman_1_k36_geo bash /data2/codex/research/investigations/polycomb/code/k36_geo.sh GSE184894 GSE243566 GSE118785 
+check_shipman_2_k36_geo bash /data2/codex/research/investigations/polycomb/code/k36_geo.sh GSE160266 GSE274367 
+check_shipman_3_shipman_sources bash /data2/codex/research/investigations/polycomb/code/shipman_sources.sh 
+check_shipman_4_shipman /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman.py pilot 
+check_shipman_5_shipman /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman.py all 
+check_shipman_6_shipman_test /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_test.py 
+check_shipman_7_shipman_input /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_input.py metadata 
+check_shipman_8_shipman_sra bash /data2/codex/research/investigations/polycomb/code/shipman_sra.sh 
+check_shipman_reads_1_shipman_input /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_input.py step 
+check_shipman_reads_2_shipman_input /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_input.py step 
+check_shipman_reads_3_shipman_archive /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_archive.py verify 
+check_shipman_reads_4_shipman_archive /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_archive.py step 
+  Repeat until finished
+check_shipman_reads_5_shipman_recount /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_recount.py 
+check_shipman_reads_6_shipman_controls /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_controls.py 
+check_shipman_reads_7_shipman_full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_full.py 
+  Repeat through SRR26115383
+check_shipman_reads_8_shipman_subset /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/shipman_subset.py 
+check_conway_pilot_1_conway_figures bash /data2/codex/research/investigations/polycomb/code/conway_figures.sh 
+check_conway_pilot_2_conway_peaks env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_peaks.py 
+check_conway_pilot_3_conway_bins env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_bins.py 
+check_conway_pilot_4_conway_reads env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_reads.py probe 
+check_conway_pilot_5_conway_reads env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_reads.py sample 
+check_conway_pilot_6_conway_bowtie bash /data2/codex/research/investigations/polycomb/code/conway_bowtie.sh 
+check_conway_pilot_7_conway_verify env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_verify.py 
+check_conway_pilot_8_conway_test env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_test.py 
+check_conway_pilot_9_conway_parallel_check env CONWAY_REFERENCE=hard taskset -c 0 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_parallel_check.py 
+check_conway_pilot_10_conway_reads env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_reads.py trim --index 0 
+check_conway_pilot_11_conway_reads env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_reads.py trim --index 1 
+check_conway_pilot_12_conway_read_probe bash /data2/codex/research/investigations/polycomb/code/conway_read_probe.sh 
+check_conway_pilot_13_conway_read_comparison env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_read_comparison.py 
+check_conway_pilot_14_conway_align env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_align.py --threads 2 --portion 350000 
+  Repeat until the first two samples have completion records
+check_conway_pilot_15_conway_counts env CONWAY_REFERENCE=hard /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_counts.py pilot 
+check_conway_pilot_16_conway_paths env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_paths.py 
+check_conway_pilot_17_conway_full_validation env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_full_validation.py 
+check_conway_pilot_18_conway_parallel_full env CONWAY_REFERENCE=full taskset -c 0 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_parallel_full.py 2 4 5 6 7 
+check_conway_pilot_19_conway_extra_threads env CONWAY_REFERENCE=full taskset -c 0 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_parallel_full.py 3 8 
+check_conway_pilot_20_conway_capacity env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_capacity.py 
+check_conway_reads_1_conway_align env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_align.py --threads 4 --portion 350000 
+  Repeat through SRR14552193
+check_conway_reads_2_conway_counts env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_counts.py pilot 
+check_conway_reads_3_conway_reference_pair env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_reference_pair.py 
+check_conway_reads_4_conway_peak_visibility env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_peak_visibility.py 
+check_conway_test_1_conway_prepare env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_prepare.py 
+check_conway_test_2_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py counts --profiles 14 
+check_conway_test_3_source_audit env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/source_audit.py ev 
+check_conway_test_4_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py calibration 
+check_conway_test_5_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py model 
+check_conway_test_6_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py arms 
+check_conway_test_7_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py windows 
+check_conway_test_8_conway_check env CONWAY_REFERENCE=full /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla /data2/codex/research/investigations/polycomb/code/conway_check.R ev 
+check_conway_test_9_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py trim 
+check_conway_test_10_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py model --mode distinct 
+check_conway_test_11_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py model --width 25 
+check_conway_test_12_conway_ev env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev.py model --width 100 
+check_conway_test_13_conway_ev_mask env CONWAY_REFERENCE=full /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/conway_ev_mask.py 

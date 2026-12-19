@@ -1,0 +1,97 @@
+2026-12-18T23:52:43Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/age_direct.py 
+age_overlap.tsv (10, 20)
+train region        kind  n_first  overlap  opposite  weight_corr  effect     lo    hi
+    F    all conditional    20036     9789      6938       -0.217   0.126  0.077 0.175
+    F    all     rank500     1000      436         0        0.436   0.030 -0.025 0.085
+    F    all   published      276      161         0        0.507   0.081 -0.085 0.248
+    F distal conditional    13576     6514      4567       -0.209   0.204  0.145 0.263
+    F distal     rank500     1000      451         0        0.451   0.023 -0.042 0.088
+    M    all conditional    20036     9884      7056       -0.230   0.190  0.167 0.213
+    M    all     rank500     1000      440         0        0.440   0.139  0.076 0.202
+    M    all   published      276      161         0        0.507   0.081 -0.085 0.248
+    M distal conditional    13576     6637      4698       -0.221   0.276  0.237 0.314
+    M distal     rank500     1000      475         0        0.475   0.102  0.012 0.191
+age_disjoint.tsv (12, 54)
+age_disjoint_libraries.tsv (8, 16)
+age_disjoint_weights.parquet (8, 8) 0cd1410bb3556bb889d356879f539d17d948b5944c626b2c45d1d6e5bf470dd1
+F P04P07diff
+F P04diff
+F P07diff
+F P04vsP07
+F P04P07mat
+M P04P07diff
+M P04diff
+M P07diff
+M P04vsP07
+M P04P07mat
+age_direct.tsv.gz (94, 66)
+age_direct_libraries.tsv.gz (94, 14)
+age_direct_comparisons.tsv (24, 16)
+age_direct_profiles.tsv.gz (2728, 6)
+age_direct_weights.parquet (44, 5) 4004b1e9136d97515d2fa62ae58a3896b7a39e6657d46234ad7817d3353d35a4
+train      group         region    rule bulk_test    ess_a     ess_b  test_direct  test_span_other_gc  test_early5  test_late5  effect     lo     hi  ctrl_mean  permutations
+    F P04P07diff           main    main       all 3294.222  5089.124        1.173               0.086        0.039      -0.037   0.149  0.107  0.191      0.190             2
+    F P04P07diff           main    main      July 3464.920  5029.839        1.177               0.081        0.039      -0.037   0.146  0.118  0.173      0.057             2
+    F P04P07diff           main    main     March 3534.194  4992.564        1.173               0.080        0.039      -0.037   0.128  0.053  0.203     -0.013             2
+    F P04P07diff           main  floor1       all 4374.022  4919.004        0.742               0.083        0.021      -0.020   0.066  0.048  0.083      0.088             2
+    F P04P07diff           main tails10       all 1448.213  1344.100        1.847               0.143        0.059      -0.069   0.302  0.249  0.355      0.248             2
+    F P04P07diff           main tails33       all 8742.870 10798.956        0.684               0.061        0.020      -0.018   0.053  0.031  0.075      0.077             2
+    F P04P07diff           main  no_sum       all 3148.391  5702.957        1.188               0.105        0.034      -0.042   0.138  0.090  0.186      0.263             2
+    F P04P07diff         distal    main       all 2303.823  3423.342        1.525               0.090        0.058      -0.061   0.181  0.137  0.226      0.224             2
+    F P04P07diff         distal    main      July 2279.631  3465.834        1.530               0.076        0.060      -0.061   0.176  0.172  0.181      0.100             2
+    F P04P07diff         distal    main     March 2312.968  3448.925        1.530               0.074        0.060      -0.060   0.176  0.092  0.259     -0.041             2
+    F P04P07diff    independent    main       all 2548.350  3562.474        1.066               0.095        0.033      -0.031   0.088  0.056  0.121      0.174             2
+    F P04P07diff  distance_20kb    main       all 1933.492  2918.804        1.206               0.112        0.052      -0.046   0.114  0.048  0.180      0.291             4
+    F P04P07diff       isolated    main       all 2359.826  2442.217        1.492               0.129        0.063      -0.072   0.175  0.129  0.220      0.215             2
+    F P04P07diff visible_buffer    main       all 2717.571  4080.139        1.213               0.073        0.040      -0.038   0.123  0.087  0.159      0.167             2
+    F    P04diff           main    main       all 3808.409  4415.837        0.982               0.340        0.023      -0.035   0.093  0.063  0.123      0.102             2
+    F    P07diff           main    main       all 5326.563  4741.979        0.766               0.179        0.009      -0.034   0.059  0.031  0.086      0.124             2
+    F   P04vsP07           main    main       all 9340.952  9356.008        0.083               0.078        0.012       0.007  -0.001 -0.013  0.011     -0.002           354
+    F  P04P07mat           main    main       all 1074.653  1999.530        1.275               0.312        0.059      -0.028  -0.048 -0.088 -0.007     -0.375             4
+    M P04P07diff           main    main       all 2996.721  4451.086        1.243               0.073        0.043      -0.041   0.149  0.110  0.188      0.113             2
+    M P04P07diff           main    main      July 3304.341  4153.893        1.248               0.082        0.044      -0.041   0.131  0.082  0.181      0.065             2
+    M P04P07diff           main    main     March 3281.287  4049.699        1.249               0.085        0.044      -0.041   0.120  0.065  0.176     -0.015             2
+    M P04P07diff           main  floor1       all 3777.672  4862.738        0.823               0.041        0.024      -0.023   0.060  0.034  0.086      0.110             2
+    M P04P07diff           main tails10       all 1039.037  1540.892        1.895               0.141        0.078      -0.080   0.304  0.247  0.362      0.205             2
+    M P04P07diff           main tails33       all 7881.576 10238.354        0.767               0.035        0.023      -0.022   0.069  0.043  0.095      0.085             2
+    M P04P07diff           main  no_sum       all 2977.425  5281.932        1.290               0.094        0.031      -0.056   0.153  0.112  0.193      0.143             2
+    M P04P07diff         distal    main       all 2150.051  3109.416        1.534               0.103        0.066      -0.068   0.187  0.150  0.224      0.186             2
+    M P04P07diff         distal    main      July 2200.399  3000.663        1.541               0.114        0.069      -0.066   0.172  0.132  0.212      0.103             2
+    M P04P07diff         distal    main     March 2215.130  2945.994        1.539               0.114        0.070      -0.066   0.171  0.096  0.246     -0.036             2
+    M P04P07diff    independent    main       all 2186.666  3290.109        1.150               0.072        0.037      -0.037   0.172  0.129  0.214      0.160             2
+    M P04P07diff  distance_20kb    main       all 1923.788  2837.891        1.235               0.075        0.054      -0.056   0.066  0.029  0.103      0.164             4
+    M P04P07diff       isolated    main       all 2491.142  2366.213        1.519               0.120        0.076      -0.079   0.189  0.154  0.223      0.180             2
+    M P04P07diff visible_buffer    main       all 2580.727  3706.871        1.221               0.058        0.042      -0.042   0.165  0.125  0.206      0.157             2
+    M    P04diff           main    main       all 4516.794  4769.813        0.805               0.199        0.009      -0.040   0.087  0.061  0.113      0.153             2
+    M    P07diff           main    main       all 3056.087  4556.230        0.957               0.320        0.022      -0.038   0.064  0.021  0.107      0.020             4
+    M   P04vsP07           main    main       all 9031.245  9178.013        0.064               0.098       -0.007      -0.010   0.004 -0.008  0.016      0.030           180
+    M  P04P07mat           main    main       all 1236.295  1854.583        1.266               0.338        0.069      -0.021  -0.029 -0.081  0.024     -0.300           102
+exit 0 at 2026-12-18T23:53:21Z

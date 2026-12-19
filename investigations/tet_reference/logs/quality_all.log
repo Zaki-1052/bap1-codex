@@ -1,0 +1,39 @@
+2026-12-18T21:40:56Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/tet_reference/code/quality_summary.py 
+f067b452735f0c078009c97390046243665595a514182641fdb9e4a162fdb9d9  /data2/codex/research/investigations/tet_reference/code/quality_summary.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+ENA and original check SRR13665299 825636
+ENA and original check SRR13665300 506582
+ENA and original check SRR13665291 866268
+ENA and original check SRR13665297 937246
+        run label     group window dedup   n_all  C_all   n_Q20  C_Q20  p_C_all  p_C_Q20  retain_C  retain_T  shift_pp
+SRR13665299  tkOx autosomes    all  none 1047384 443935  825636 250712   0.4239   0.3037    0.5647    0.9527  -12.0192
+SRR13665299  tkOx autosomes    all first  883961 370420  716718 224109   0.4190   0.3127    0.6050    0.9592  -10.6358
+SRR13665300  tkBs autosomes    all  none  771924 600162  506582 342820   0.7775   0.6767    0.5712    0.9534  -10.0757
+SRR13665300  tkBs autosomes    all first  714627 553798  478927 325184   0.7749   0.6790    0.5872    0.9559   -9.5962
+SRR13665291  wtOx autosomes    all  none  898975 432856  866268 415915   0.4815   0.4801    0.9609    0.9662   -0.1377
+SRR13665291  wtOx autosomes    all first  876653 418171  845366 402023   0.4770   0.4756    0.9614    0.9670   -0.1448
+SRR13665297  wtBs autosomes    all  none  973227 698772  937246 670898   0.7180   0.7158    0.9601    0.9705   -0.2176
+SRR13665297  wtBs autosomes    all first  945430 676059  911371 649711   0.7151   0.7129    0.9610    0.9714   -0.2187
+SRR13665292 wt2Ox autosomes    all  none 1029943 547086 1024851 543897   0.5312   0.5307    0.9942    0.9961   -0.0472
+SRR13665292 wt2Ox autosomes    all first  992552 519546  987698 516525   0.5234   0.5230    0.9942    0.9961   -0.0486
+SRR13665298 wt2Bs autosomes    all  none 1078642 769086 1068734 761466   0.7130   0.7125    0.9901    0.9926   -0.0520
+SRR13665298 wt2Bs autosomes    all first 1049481 744734 1039872 737363   0.7096   0.7091    0.9901    0.9927   -0.0531
+label                    tkBs   tkOx  wt2Bs  wt2Ox  wtBs  wtOx
+group           window                                        
+autosomes       all     -9.60 -10.64  -0.05  -0.05 -0.22 -0.14
+frank_late      core   -12.79  -7.97  -0.02   0.00 -0.54  0.08
+                flank  -10.05 -11.35  -0.01  -0.07 -0.29 -0.26
+gc_late_pc_late core   -13.90  -6.87   0.28   0.05 -0.76 -0.47
+                flank  -12.87  -7.96  -0.09  -0.10 -0.64 -0.15
+long_both       gene   -10.30 -10.04  -0.06  -0.03 -0.27 -0.17
+long_neither    gene    -8.11 -10.93  -0.01  -0.06 -0.21 -0.22
+pc_both         core    -3.05  -0.85  -0.02  -0.01 -0.09  0.03
+                flank  -12.21  -6.13  -0.06  -0.06 -0.25 -0.08
+pc_early        core   -11.03  -4.40  -0.03   0.00 -0.29 -0.08
+                flank  -11.76  -9.24  -0.08  -0.03 -0.14 -0.08
+pc_late         core   -12.28  -9.00  -0.03  -0.05 -0.35 -0.04
+                flank  -10.00 -10.64  -0.07  -0.04 -0.26 -0.13
+exit 0 at 2026-12-18T21:41:27Z

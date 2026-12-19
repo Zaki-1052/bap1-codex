@@ -1,0 +1,18 @@
+2026-12-18T18:03:17Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/genes.py 
+545bf2baa35bd3dab8eba898d9df9a49b17e7754afbdd707cbcc809d9be00758  research/investigations/tet_reference/code/genes.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/tet_reference/code/genes.py", line 135, in <module>
+    results=[summarize(g,s,gene_groups(g),'primary')]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/genes.py", line 65, in summarize
+    samples=intervals(a.assign(chrom=g.chrom))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/spatial.py", line 29, in intervals
+    assert (den>0).all()
+           ^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T18:03:24Z

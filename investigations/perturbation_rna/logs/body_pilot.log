@@ -1,0 +1,20 @@
+2026-12-18T17:53:07.655730+00:00 SRR39685817 verified decode; STAR with BAM
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/perturbation_rna/align_body.py", line 209, in <module>
+    done+=1
+^^^^^^
+  File "/data2/codex/research/investigations/perturbation_rna/align_body.py", line 202, in main
+    for row in sorted(fans.itertuples(index=False),key=order):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/perturbation_rna/align_body.py", line 156, in align_one
+    verify_star_checkpoint(output,state)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/perturbation_rna/align_body.py", line 71, in run_star
+    (star_output/filename).replace(output/filename)
+  File "/data2/codex/work/environments/astra/lib/python3.12/pathlib.py", line 1376, in replace
+    os.replace(self, target)
+OSError: [Errno 18] Invalid cross-device link: '/data2/codex/work/scratch/perturbation_rna/SRR39685817/star_output/Log.out' -> '/data2/codex/research/investigations/perturbation_rna/results/star_body_repeat/SRR39685817/Log.out'
+2026-12-18T18:01:30.791022+00:00 SRR39685817 count body
+2026-12-18T18:01:56.703676+00:00 SRR39685817 count exons
+2026-12-18T18:02:22.419045+00:00 SRR39685817 count matched reference intronic deciles
+2026-12-18T18:04:42.725746+00:00 SRR39685817 gene body and matched intronic deciles complete {'body': 12877840, 'exons': 5065900, 'intronic_deciles_sense': 6435794, 'intronic_deciles_opposite': 108954} {'n_intronic_body_subset_check': 6908, 'exon_log_count_pearson': np.float64(0.9994192228180153), 'exon_total_ratio': np.float64(1.0043473675111598), 'intronic_decile_sense': 6435794, 'intronic_decile_opposite': 108954, 'intronic_decile_soft_clipped': 1293659, 'intronic_decile_insertion': 5763, 'intronic_decile_overlap': 11015, 'intronic_decile_no_clip_or_insertion': 5137080}

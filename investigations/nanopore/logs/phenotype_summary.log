@@ -1,0 +1,78 @@
+Sat Dec 19 01:24:42 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  955G   70G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python response_summary.py phenotype 
+phenotype primary gain {'version': 'primary', 'group': 'gain', 'dyads_min': np.int64(492361), 'dyads_max': np.int64(518108), 'tiles_min': np.int64(74416), 'tiles_max': np.int64(78359)}
+phenotype primary loss {'version': 'primary', 'group': 'loss', 'dyads_min': np.int64(94188), 'dyads_max': np.int64(98640), 'tiles_min': np.int64(14272), 'tiles_max': np.int64(15023)}
+phenotype primary gain_both {'version': 'primary', 'group': 'gain_both', 'dyads_min': np.int64(25924), 'dyads_max': np.int64(27121), 'tiles_min': np.int64(3062), 'tiles_max': np.int64(3195)}
+phenotype primary gain_neither {'version': 'primary', 'group': 'gain_neither', 'dyads_min': np.int64(339603), 'dyads_max': np.int64(358101), 'tiles_min': np.int64(53560), 'tiles_max': np.int64(56500)}
+phenotype primary gain_ac_loss {'version': 'primary', 'group': 'gain_ac_loss', 'dyads_min': np.int64(44144), 'dyads_max': np.int64(45026), 'tiles_min': np.int64(6749), 'tiles_max': np.int64(6866)}
+phenotype primary gain_ac {'version': 'primary', 'group': 'gain_ac', 'dyads_min': np.int64(69625), 'dyads_max': np.int64(73647), 'tiles_min': np.int64(9680), 'tiles_max': np.int64(10230)}
+phenotype primary loss_ac {'version': 'primary', 'group': 'loss_ac', 'dyads_min': np.int64(14205), 'dyads_max': np.int64(15157), 'tiles_min': np.int64(2115), 'tiles_max': np.int64(2265)}
+phenotype primary loss_ac_loss {'version': 'primary', 'group': 'loss_ac_loss', 'dyads_min': np.int64(18023), 'dyads_max': np.int64(18641), 'tiles_min': np.int64(2778), 'tiles_max': np.int64(2895)}
+phenotype strict gain {'version': 'strict', 'group': 'gain', 'dyads_min': np.int64(229522), 'dyads_max': np.int64(241490), 'tiles_min': np.int64(57509), 'tiles_max': np.int64(60372)}
+phenotype strict loss {'version': 'strict', 'group': 'loss', 'dyads_min': np.int64(51361), 'dyads_max': np.int64(53473), 'tiles_min': np.int64(11922), 'tiles_max': np.int64(12518)}
+phenotype strict gain_both {'version': 'strict', 'group': 'gain_both', 'dyads_min': np.int64(11557), 'dyads_max': np.int64(12042), 'tiles_min': np.int64(2519), 'tiles_max': np.int64(2613)}
+phenotype strict gain_neither {'version': 'strict', 'group': 'gain_neither', 'dyads_min': np.int64(159603), 'dyads_max': np.int64(168461), 'tiles_min': np.int64(40991), 'tiles_max': np.int64(43106)}
+phenotype strict gain_ac_loss {'version': 'strict', 'group': 'gain_ac_loss', 'dyads_min': np.int64(21629), 'dyads_max': np.int64(22107), 'tiles_min': np.int64(5370), 'tiles_max': np.int64(5460)}
+phenotype strict gain_ac {'version': 'strict', 'group': 'gain_ac', 'dyads_min': np.int64(30860), 'dyads_max': np.int64(32857), 'tiles_min': np.int64(7522), 'tiles_max': np.int64(7959)}
+phenotype strict loss_ac {'version': 'strict', 'group': 'loss_ac', 'dyads_min': np.int64(7629), 'dyads_max': np.int64(8130), 'tiles_min': np.int64(1797), 'tiles_max': np.int64(1919)}
+phenotype strict loss_ac_loss {'version': 'strict', 'group': 'loss_ac_loss', 'dyads_min': np.int64(9948), 'dyads_max': np.int64(10231), 'tiles_min': np.int64(2286), 'tiles_max': np.int64(2376)}
+outcome                         H_adult  total_P12  total_adult  total_interaction  total_normal
+version group        variable                                                                   
+primary gain         A_align     0.0109     0.0223       0.3158             0.2935        0.1108
+                     TET_align  -0.0045    -0.0027       0.0507             0.0534       -0.1435
+        gain_ac      A_align     0.0863    -0.0190       0.4997             0.5187        0.0952
+                     TET_align   0.0141    -0.0219       0.0645             0.0864       -0.1367
+        gain_ac_loss A_align    -0.1073    -0.0040      -0.0104            -0.0064        0.0536
+                     TET_align  -0.0493     0.0107       0.0280             0.0174       -0.1988
+        gain_both    A_align     0.0569    -0.0315       0.4963             0.5278        0.1234
+                     TET_align   0.0306    -0.0246       0.0478             0.0724       -0.1214
+        gain_neither A_align    -0.0001     0.0286       0.2727             0.2441        0.1150
+                     TET_align  -0.0101    -0.0056       0.0343             0.0399       -0.1436
+        loss         A_align    -0.0165     0.0116       0.0297             0.0181        0.1006
+                     TET_align   0.0345     0.0101       0.0778             0.0677       -0.1676
+        loss_ac      A_align    -0.0469     0.1048      -0.1064            -0.2112        0.1737
+                     TET_align   0.0137    -0.0174      -0.0613            -0.0438       -0.0928
+        loss_ac_loss A_align    -0.0195     0.0125       0.1015             0.0891        0.1429
+                     TET_align  -0.0898    -0.0316       0.0527             0.0843       -0.1400
+strict  gain         A_align     0.0180     0.0107       0.3781             0.3674        0.1106
+                     TET_align  -0.0378     0.0174       0.0416             0.0243       -0.0962
+        gain_ac      A_align     0.1208    -0.0888       0.6805             0.7694        0.0709
+                     TET_align  -0.0613    -0.0969       0.0379             0.1348       -0.1248
+        gain_ac_loss A_align    -0.1160     0.0456      -0.0059            -0.0515        0.0991
+                     TET_align  -0.1105     0.1003       0.0103            -0.0899       -0.1320
+        gain_both    A_align     0.1209    -0.0239       0.6251             0.6490        0.0718
+                     TET_align  -0.1445    -0.0081      -0.0102            -0.0021       -0.0429
+        gain_neither A_align     0.0016     0.0150       0.3103             0.2953        0.1197
+                     TET_align  -0.0382     0.0115       0.0158             0.0043       -0.0982
+        loss         A_align    -0.0078     0.0011       0.1072             0.1061       -0.0694
+                     TET_align   0.0258     0.0728       0.1260             0.0532       -0.1523
+        loss_ac      A_align    -0.0941     0.1414      -0.0847            -0.2261       -0.0306
+                     TET_align   0.0549    -0.0339      -0.1289            -0.0949       -0.2087
+        loss_ac_loss A_align    -0.0442    -0.2219       0.1563             0.3783       -0.0762
+                     TET_align  -0.1008    -0.0154       0.2342             0.2497       -0.2157
+	Command being timed: "/data2/codex/work/environments/astra/bin/python response_summary.py phenotype"
+	User time (seconds): 27.78
+	System time (seconds): 0.76
+	Percent of CPU this job got: 49%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:57.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 372296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 181561
+	Voluntary context switches: 11
+	Involuntary context switches: 3926
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:25:39 UTC 2026

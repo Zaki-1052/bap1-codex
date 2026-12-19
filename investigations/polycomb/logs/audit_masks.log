@@ -1,0 +1,105 @@
+2026-12-18T14:24:29Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/audit.py 
+dec7706b22fe63bc3139e59c75fe3a05a699ed154b3c8f756643c05c630c3f69  /data2/codex/research/investigations/polycomb/code/audit.py
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+5d096b0e75c0a8921841cc02e5c960307bd9e27dfd59ff3aed8e728c5dcb3095  /data2/codex/research/investigations/polycomb/code/get_ramesh.sh
+1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7  /data2/codex/research/investigations/polycomb/code/helpers.py
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+track_fold Fold 0.925259173520213
+ctrl Conc_ctrl 0.781707223531464
+mut Conc_mut 0.8047990580405838
+same sign significant 1669 1669
+source                        pop     n  gain  loss  above0  below0    median       q10      q90
+ me3ac                        all 18138  1617    71   14329    3809  0.235571 -0.130338 0.942309
+ me3ac                  autosomes 17817  1599    70   14056    3761  0.234944 -0.131638 0.943155
+ me3ac         unmasked_autosomes 17747  1594    70   13993    3754  0.234715 -0.131666 0.945357
+ me3ac  clean_with_ub_gain_summit  4961  1252    19    4480     481  0.470153  0.007410 1.873931
+ me3ac  clean_with_ub_loss_summit   535     2    11     365     170  0.129412 -0.258462 0.510582
+ me3ac clean_with_ub_other_summit  3588   178    29    2800     788  0.217537 -0.141338 0.694968
+  acac                        all 18287  1728  6160    7341   10946 -0.078324 -1.257816 0.293232
+  acac                  autosomes 17956  1709  6086    7168   10788 -0.080885 -1.260117 0.295101
+  acac         unmasked_autosomes 17886  1707  6063    7150   10736 -0.080568 -1.260700 0.295520
+atacac                        all 18287   634  1376   10673    7614  0.019134 -0.228158 0.155980
+atacac                  autosomes 17956   619  1358   10436    7520  0.018581 -0.229175 0.155360
+atacac         unmasked_autosomes 17886   619  1355   10403    7483  0.018660 -0.229512 0.155360
+ dbme3                        all 17609  1373  1563    6509   11100 -0.065504 -0.545641 0.452240
+ dbme3                  autosomes 17488  1371  1554    6479   11009 -0.065042 -0.546103 0.453863
+ dbme3         unmasked_autosomes 17408  1359  1546    6439   10969 -0.065256 -0.545958 0.451612
+source       compare  query   ref  bed_start_plus  exact  overlap
+ me3ac     normal_ac  17817 18320               0      0    17817
+ me3ac     normal_ac  17817 18320              -1  17817    17817
+ me3ac     normal_ac  17817 18320               1      0    17817
+ me3ac        P60_ac  17817 13434               0     14    11941
+ me3ac        P60_ac  17817 13434              -1     55    11941
+ me3ac        P60_ac  17817 13434               1      7    11941
+ me3ac        epi_ac  17817 19105               0     33    15896
+ me3ac        epi_ac  17817 19105              -1     98    15896
+ me3ac        epi_ac  17817 19105               1     19    15896
+ me3ac  epi_ac_union  17817 25552               0     34    16838
+ me3ac  epi_ac_union  17817 25552              -1     90    16838
+ me3ac  epi_ac_union  17817 25552               1     27    16838
+  acac     normal_ac  17956 18320               0      0    17956
+  acac     normal_ac  17956 18320              -1  17956    17956
+  acac     normal_ac  17956 18320               1      0    17956
+  acac        P60_ac  17956 13434               0     15    12004
+  acac        P60_ac  17956 13434              -1     55    12004
+  acac        P60_ac  17956 13434               1      7    12004
+  acac        epi_ac  17956 19105               0     33    16020
+  acac        epi_ac  17956 19105              -1     99    16020
+  acac        epi_ac  17956 19105               1     19    16020
+  acac  epi_ac_union  17956 25552               0     34    16969
+  acac  epi_ac_union  17956 25552              -1     91    16969
+  acac  epi_ac_union  17956 25552               1     27    16969
+atacac     normal_ac  17956 18320               0      0    17956
+atacac     normal_ac  17956 18320              -1  17956    17956
+atacac     normal_ac  17956 18320               1      0    17956
+atacac        P60_ac  17956 13434               0     15    12004
+atacac        P60_ac  17956 13434              -1     55    12004
+atacac        P60_ac  17956 13434               1      7    12004
+atacac        epi_ac  17956 19105               0     33    16020
+atacac        epi_ac  17956 19105              -1     99    16020
+atacac        epi_ac  17956 19105               1     19    16020
+atacac  epi_ac_union  17956 25552               0     34    16969
+atacac  epi_ac_union  17956 25552              -1     91    16969
+atacac  epi_ac_union  17956 25552               1     27    16969
+ dbme3    normal_me3  17488 15369               0      0    12697
+ dbme3    normal_me3  17488 15369              -1      0    12697
+ dbme3    normal_me3  17488 15369               1      0    12697
+ dbme3       P60_me3  17488 13823               0      0    10856
+ dbme3       P60_me3  17488 13823              -1      0    10856
+ dbme3       P60_me3  17488 13823               1      0    10855
+ dbme3       epi_me3  17488 15091               0      0    13123
+ dbme3       epi_me3  17488 15091              -1      0    13123
+ dbme3       epi_me3  17488 15091               1      0    13123
+ dbme3 epi_me3_union  17488 18352               0      0    16352
+ dbme3 epi_me3_union  17488 18352              -1      0    16352
+ dbme3 epi_me3_union  17488 18352               1      0    16351
+                                                                                                              path                                                           sha256
+                                      /data2/codex/repos/mariner_hi-c/abc/reference/gencode.vM25.annotation.gtf.gz e6c9704cb5832b8a1c71431ecac9ea30057377c72cdc9a12dc5d0405ab066d5a
+      /data2/codex/repos/mariner_hi-c/biomodal/downstream/modality/mm10/gencode.vM25.mouse.genes.annotation.bed.gz b27227a56408e8c9b49bf1cccb9ca6760424c049e523c038c71d391822bb5a28
+/data2/codex/repos/mariner_hi-c/biomodal/downstream/modality/mm10/gencode.vM25.mouse.cpg_islands.annotation.bed.gz 3d445e3be82da1859d79c0b7ca08237aa6c1895563368be9d9d849ef78da4229
+                                                                  /data2/rs_256/hic/Homer_ref/P13_compartments.txt aaccc968186849f7f2156a9d314913b17db93cd55e04b47fc44bd56690c7d72f
+                                                                /data2/rs_256/hic/Homer_ref/adult_compartments.txt 6943db9003c67b65903f23c37edb79d1a9a076d5f556e133f253c9fdf1599ece
+                                      /data2/codex/repos/mariner_hi-c/peaks/intersect/P60_K27ac_ctrl_intersect.bed d3e678d056d63aa5b78aaf0525d21c16c421b737bbda5f1f9777ce7c66f4aec4
+                                              /data2/codex/repos/mariner_hi-c/peaks/atac_seq/consensus_control.bed 09afa69c8cfb73626daec33014d22694aade1f4cb3941ace8a36f341437477c6
+                                                                    /data2/codex/repos/mariner_hi-c/peaks/CTCF.bed 2087eb1508d8a8a36f5c260b4f69d512fb9c94acb7ad87d3a8a9cfb3183cad29
+                                                        /data2/codex/repos/mariner_hi-c/peaks/ctcf_motifs_mm10.bed f4abcffd28d007a1edddaa81430c4d63788368d1e649a470d0df9c9711101ff4
+                                  /data/rs_256/genomewide_plots/251230-Challana-EmissionState12-activeenhancer.bed c4a974d1371b42705aedebc8d8993d9640d3aea3f0e85f32b5101cf6a0f2452a
+                                  /data/rs_256/genomewide_plots/251230-Challana-EmissionState12-activepromoter.bed fe659e931c72c65c014cbdfdc10ab5dc60ac790a91a335863e5866e98b426865
+                                         /data/rs_256/genomewide_plots/251230-Challana-EmissionState3-bivalent.bed eccfbfcc0a2958765cdaf0875e8db7f1f24bf39ee2ce3e5ee3692c22e2938c23
+                       /data/rs_256/genomewide_plots/251230-Challana-EmissionState2-facultativeheterochromatin.bed 22b91aa560c8b099910f11db7dda7918225d2fb698783ffa65b763cf65d3723c
+                                                   /data2/codex/repos/mariner_hi-c/tads/cre_artifact_blacklist.bed c999669bad42952d1a7a6b098941f3ca729593f4d28475ffda02f8f4b2adc176
+                                           /data2/codex/repos/mariner_hi-c/abc/reference/mm10_merged_blacklist.bed e9db5baccb2d1cf3bc1faf743af2cddde496892bfa41dc9fbe2cde9b977c909c
+                     /data2/codex/repos/mariner_hi-c/peaks/diffbind/K119ub_diffbind_results_summit_appended_ap.txt d27408e6660819093b5f25d8a5326259cc9d3563f822bc6b62029c5908e724cc
+               /data2/codex/repos/mariner_hi-c/peaks/diffbind/ATAC_allATAC_diffbind_results_summit_appended_ap.txt dbff44066bf79d27e6e67ab532a5057098208390a3ef9689f53f7012647621f1
+                     /data2/codex/repos/mariner_hi-c/peaks/diffbind/K27me3_diffbind_results_summit_appended_ap.txt 37e9afead979efcbbdf5fd7179ad9531eb8f9103eb33225bb2364b8085da5ff1
+                      /data2/codex/repos/mariner_hi-c/peaks/diffbind/K27ac_diffbind_results_summit_appended_ap.txt 5fe95f4538ccbf4770d412b8b9bad042912a5909a1f0d90e5d6ef4d2fadd5362
+/data2/rs_256/workdir/DPA/fin_forfigures/260929_adult_Ring1B_3rep/260929_adult_Ring1B_3rep_diffbind_results_ap.txt f31c7a732cab73efa9782550b137924bc0768ddd62f2742f1e773dc6efc7f5c9
+exit 0 at 2026-12-18T14:24:45Z

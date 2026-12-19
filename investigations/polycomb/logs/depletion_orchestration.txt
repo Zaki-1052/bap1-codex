@@ -1,0 +1,10 @@
+# investigations/polycomb/logs/depletion_orchestration.txt
+# Allow one foreground core and one driver only.
+let failed=0; for(let step=1;step<=130;step++){
+const cmd='source research/investigations/polycomb/code/env.sh; bash "$PC/code/depletion_step.sh"'
+let x=await tools.exec_command({cmd,yield_time_ms:30000,max_output_tokens:300}),s=x.output
+while(x.session_id){x=await tools.write_stdin({session_id:x.session_id,chars:"",yield_time_ms:45000,max_output_tokens:300});s+=x.output}
+store("depletion_last",{step,exit:x.exit_code,output:s.slice(-400)})
+if(x.exit_code===143 && failed<2){failed++;await tools.exec_command({cmd:"printf 'Depletion driver exit 143 at %s, partial step retried.\\n' \"$(date -u +%FT%TZ)\" >> research/investigations/polycomb/logs/interrupted_raw.txt"});continue}
+if(x.exit_code!==0||s.includes("finished")||!s.includes("more")){text({step,exit:x.exit_code,output:s.slice(-700)});break}
+failed=0}

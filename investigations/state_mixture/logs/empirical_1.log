@@ -1,0 +1,106 @@
+2026-12-18T23:58:10Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   82G  92% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+5fa00631e21bf3891b7185c3b56bfb31407d3139e2743b3acded532a2c8d3a0f  code/certify.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+e827e61193718dc36d3a6d98cb3631a10c5b1db3af0378ceeb29ffe1173f0ca6  code/empirical.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/empirical.py 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+control_exchange.tsv.gz (1458, 15)
+control_limits.tsv (324, 9)
+control_predictions.tsv (270, 13)
+control_feasibility.tsv (54, 7)
+bulk_test                      a   donor  effect  q_point  q_min  q_max
+      all pair/P14diff_vs_P63mat P14diff   0.568    0.034  0.016  0.055
+      all pair/P14diff_vs_P63mat  P14mat   0.568    0.133  0.064  0.215
+      all  pair/P14mat_vs_P63mat P14diff   0.465    0.048  0.025  0.074
+      all  pair/P14mat_vs_P63mat  P14mat   0.465    0.080  0.041  0.124
+      all                 R_gain P14diff   0.778    0.167  0.123  0.216
+      all                 R_gain  P14mat   0.778    0.443  0.329  0.573
+      all                 G_both P14diff   0.385    0.579  0.418  0.801
+      all                 G_both  P14mat   0.385      NaN  0.798  1.000
+      all               L_acloss P14diff  -0.463      NaN    NaN    NaN
+      all               L_acloss  P14mat  -0.463      NaN    NaN    NaN
+      all                 G_both P14diff   0.790    0.234  0.155  0.320
+      all                 G_both  P14mat   0.790    0.794  0.498  1.000
+    March pair/P14diff_vs_P63mat P14diff   0.387    0.019  0.000  0.055
+    March pair/P14diff_vs_P63mat  P14mat   0.387    0.073  0.000  0.212
+    March  pair/P14mat_vs_P63mat P14diff   0.290    0.026  0.000  0.062
+    March  pair/P14mat_vs_P63mat  P14mat   0.290    0.042  0.000  0.104
+    March                 R_gain P14diff   0.629    0.109  0.060  0.169
+    March                 R_gain  P14mat   0.629    0.282  0.157  0.434
+    March                 G_both P14diff   0.378    0.439  0.220  0.868
+    March                 G_both  P14mat   0.378    0.845  0.437  1.000
+    March               L_acloss P14diff  -0.423      NaN  0.931  1.000
+    March               L_acloss  P14mat  -0.423      NaN    NaN    NaN
+    March                 G_both P14diff   0.641    0.155  0.037  0.299
+    March                 G_both  P14mat   0.641    0.455  0.100  0.973
+     July pair/P14diff_vs_P63mat P14diff   0.771    0.055  0.044  0.067
+     July pair/P14diff_vs_P63mat  P14mat   0.771    0.220  0.176  0.268
+     July  pair/P14mat_vs_P63mat P14diff   0.653    0.078  0.051  0.108
+     July  pair/P14mat_vs_P63mat  P14mat   0.653    0.131  0.086  0.180
+     July                 R_gain P14diff   0.941    0.249  0.198  0.307
+     July                 R_gain  P14mat   0.941    0.686  0.549  0.841
+     July                 G_both P14diff   0.400    0.748  0.440  1.000
+     July                 G_both  P14mat   0.400      NaN  0.825  1.000
+     July               L_acloss P14diff  -0.506      NaN    NaN    NaN
+     July               L_acloss  P14mat  -0.506      NaN    NaN    NaN
+     July                 G_both P14diff   0.971    0.341  0.283  0.401
+     July                 G_both  P14mat   0.971      NaN    NaN    NaN
+goal             P14diff  P14mat  earlier  early  noncontrol  other
+train bulk_test                                                    
+F     July         0.077   0.321    0.340  0.121       0.383  0.253
+      March        0.125   0.285    0.320  0.216       0.407  0.372
+      all          0.066   0.131    0.159  0.084       0.199  0.139
+M     July         0.085   0.308    0.337  0.105       0.348  0.252
+      March        0.107   0.229    0.260  0.207       0.402  0.386
+      all          0.059   0.124    0.156  0.082       0.191  0.158
+both  July         0.085   0.336    0.348  0.122       0.380  0.235
+      March        0.111   0.256    0.287  0.217       0.356  0.348
+      all          0.061   0.129    0.143  0.084       0.187  0.132
+train    group comparison  effect     lo     hi  pred_min  pred_max
+    F   R_gain    R_below   0.778  0.618  0.937     0.075     0.689
+    F   G_both  G_neither   0.385  0.323  0.446     0.005     0.169
+    F L_acloss     L_rest  -0.463 -0.543 -0.382    -0.050    -0.003
+    F    G_all      L_all   0.127 -0.104  0.358     0.031     0.572
+    F   G_both   L_acloss   0.790  0.547  1.033     0.052     0.700
+    M   R_gain    R_below   0.778  0.618  0.937     0.081     0.623
+    M   G_both  G_neither   0.385  0.323  0.446     0.011     0.146
+    M L_acloss     L_rest  -0.463 -0.543 -0.382    -0.051    -0.001
+    M    G_all      L_all   0.127 -0.104  0.358     0.033     0.519
+    M   G_both   L_acloss   0.790  0.547  1.033     0.050     0.632
+ both   R_gain    R_below   0.778  0.618  0.937     0.081     0.649
+ both   G_both  G_neither   0.385  0.323  0.446     0.012     0.146
+ both L_acloss     L_rest  -0.463 -0.543 -0.382    -0.041    -0.002
+ both    G_all      L_all   0.127 -0.104  0.358     0.034     0.532
+ both   G_both   L_acloss   0.790  0.547  1.033     0.052     0.649
+exit 0 at 2026-12-18T23:58:44Z

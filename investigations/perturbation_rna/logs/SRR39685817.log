@@ -1,0 +1,44 @@
+curl --fail --silent --show-error --location --retry 2 --retry-connrefused --connect-timeout 30 --continue-at - --max-time 3600 --speed-limit 200000 --speed-time 60 --output /data2/codex/work/scratch/perturbation_rna/SRR39685817/ena_R1.fastq.gz https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/017/SRR39685817/SRR39685817_1.fastq.gz
+curl --fail --silent --show-error --location --retry 2 --retry-connrefused --connect-timeout 30 --continue-at - --max-time 3600 --speed-limit 200000 --speed-time 60 --output /data2/codex/work/scratch/perturbation_rna/SRR39685817/ena_R2.fastq.gz https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/017/SRR39685817/SRR39685817_2.fastq.gz
+curl --fail --silent --show-error --location --retry 2 --retry-connrefused --connect-timeout 30 --continue-at - --max-time 3600 --speed-limit 200000 --speed-time 60 --output /data2/codex/work/scratch/perturbation_rna/SRR39685817/SRR39685817.sra https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39685817/SRR39685817
+SRR39685817.sra 759209698 7f3f16ee76c18805a00be3413549bad5
+2026-12-18T17:04:58 vdb-validate.3.4.1 info: Database 'SRR39685817.sra' metadata: md5 ok
+2026-12-18T17:04:58 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-18T17:04:58 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-18T17:04:58 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-18T17:04:59 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-18T17:04:59 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-12-18T17:04:59 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-12-18T17:04:59 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok
+2026-12-18T17:04:59 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-18T17:04:59 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-18T17:05:00 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-18T17:05:00 vdb-validate.3.4.1 info: Database 'SRR39685817.sra' is consistent
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis fastq-dump --split-spot --skip-technical --stdout --readids /data2/codex/work/scratch/perturbation_rna/SRR39685817/SRR39685817.sra
+SRR39685817.sra 759209698 7f3f16ee76c18805a00be3413549bad5
+2026-12-18T17:08:49 vdb-validate.3.4.1 info: Database 'SRR39685817.sra' metadata: md5 ok
+2026-12-18T17:08:49 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-18T17:08:49 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-18T17:08:50 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-18T17:08:51 vdb-validate.3.4.1 info: Database 'SRR39685817.sra' is consistent
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fasterq-dump', '/data2/codex/work/scratch/perturbation_rna/SRR39685817/SRR39685817.sra', '--split-spot', '--stdout', '--seq-defline', '@$ac.$si/$ri', '--qual-defline', '+', '--skip-technical', '--threads', '2', '--temp', '/data2/codex/work/scratch/perturbation_rna/SRR39685817', '--disk-limit', '9663676416', '--disk-limit-tmp', '9663676416']
+spots read      : 24,631,633
+reads read      : 49,263,266
+reads written   : 49,263,266
+{'pairs': 24631633, 'bases_R1': 899691339, 'Q30_R1': 0.928463, 'lengths_R1': {'35': 2664518, '36': 6350046, '37': 15617069}, 'bases_R2': 900341457, 'Q30_R2': 0.920344, 'lengths_R2': {'35': 2671082, '36': 5686800, '37': 16273751}}
+{'pairs_checked': 10000, 'lengths_R1': [35, 36, 37], 'lengths_R2': [35, 36, 37], 'Q30_R1': 0.930576544021025, 'Q30_R2': 0.9204932205430132}
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis STAR --runThreadN 4 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685817/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685817/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/research/investigations/perturbation_rna/results/star/SRR39685817/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685817/STAR_tmp --clip5pNbases 0 0 --outSAMtype None --quantMode GeneCounts
+	STAR --runThreadN 4 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685817/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685817/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/research/investigations/perturbation_rna/results/star/SRR39685817/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685817/STAR_tmp --clip5pNbases 0 0 --outSAMtype None --quantMode GeneCounts
+	STAR version: 2.7.9a   compiled: 2021-05-04T09:43:56-0400 vega:/home/dobin/data/STAR/STARcode/STAR.master/source
+Dec 18 17:11:23 ..... started STAR run
+Dec 18 17:11:23 ..... loading genome
+Dec 18 17:12:37 ..... started mapping
+Dec 18 17:18:09 ..... finished mapping
+Dec 18 17:18:11 ..... finished successfully

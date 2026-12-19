@@ -1,0 +1,132 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+[1] "P14_vs_P7_all"
+       sample stage  state     donor    sex     assay batches n_nuclei
+35 sample_035    P7 all_GC 060218 F1 female 10x 3' v2   SN032     1657
+40 sample_040    P7 all_GC 060218 M2   male 10x 3' v2   SN025     2367
+11 sample_011   P14 all_GC 200515 F5 female 10x 3' v2   SN069     2225
+16 sample_016   P14 all_GC 200515 M6   male 10x 3' v2   SN063     2526
+   total_counts group
+35      1578631   low
+40      2385319   low
+11      2596763  high
+16      2018481  high
+[1] "P14_vs_P7_defined"
+       sample stage      state     donor    sex     assay batches n_nuclei
+37 sample_037    P7 GC_defined 060218 F1 female 10x 3' v2   SN032       31
+42 sample_042    P7 GC_defined 060218 M2   male 10x 3' v2   SN025       50
+13 sample_013   P14 GC_defined 200515 F5 female 10x 3' v2   SN069     1796
+17 sample_017   P14 GC_defined 200515 M6   male 10x 3' v2   SN063     2130
+   total_counts group
+37        34132   low
+42        52154   low
+13      2203048  high
+17      1727532  high
+[1] "P14_vs_P7_diff2"
+       sample stage     state     donor    sex     assay batches n_nuclei
+39 sample_039    P7 GC_diff_2 060218 F1 female 10x 3' v2   SN032      858
+44 sample_044    P7 GC_diff_2 060218 M2   male 10x 3' v2   SN025     1218
+15 sample_015   P14 GC_diff_2 200515 F5 female 10x 3' v2   SN069      302
+19 sample_019   P14 GC_diff_2 200515 M6   male 10x 3' v2   SN063      354
+   total_counts group
+39       934880   low
+44      1343984   low
+15       275630  high
+19       259102  high
+[1] "adult_vs_P14_defined"
+       sample           stage      state     donor    sex     assay batches
+13 sample_013             P14 GC_defined 200515 F5 female 10x 3' v2   SN069
+17 sample_017             P14 GC_defined 200515 M6   male 10x 3' v2   SN063
+46 sample_046 adult (9 weeks) GC_defined 150119 F1 female 10x 3' v2   SN099
+48 sample_048 adult (9 weeks) GC_defined 260319 M2   male 10x 3' v3   SN150
+   n_nuclei total_counts group
+13     1796      2203048   low
+17     2130      1727532   low
+46     2969      2444298  high
+48     5137     14787980  high
+[1] "adult_vs_P14_all"
+       sample           stage  state     donor    sex     assay batches
+11 sample_011             P14 all_GC 200515 F5 female 10x 3' v2   SN069
+16 sample_016             P14 all_GC 200515 M6   male 10x 3' v2   SN063
+45 sample_045 adult (9 weeks) all_GC 150119 F1 female 10x 3' v2   SN099
+47 sample_047 adult (9 weeks) all_GC 260319 M2   male 10x 3' v3   SN150
+   n_nuclei total_counts group
+11     2225      2596763   low
+16     2526      2018481   low
+45     2969      2444298  high
+47     5137     14787980  high
+[1] "P14_defined_vs_diff2"
+       sample stage      state     donor    sex     assay batches n_nuclei
+15 sample_015   P14  GC_diff_2 200515 F5 female 10x 3' v2   SN069      302
+19 sample_019   P14  GC_diff_2 200515 M6   male 10x 3' v2   SN063      354
+13 sample_013   P14 GC_defined 200515 F5 female 10x 3' v2   SN069     1796
+17 sample_017   P14 GC_defined 200515 M6   male 10x 3' v2   SN063     2130
+   total_counts group
+15       275630   low
+19       259102   low
+13      2203048  high
+17      1727532  high
+[1] "P7_diff2_vs_GCP"
+       sample stage     state     donor    sex     assay batches n_nuclei
+36 sample_036    P7       GCP 060218 F1 female 10x 3' v2   SN032      543
+41 sample_041    P7       GCP 060218 M2   male 10x 3' v2   SN025      787
+39 sample_039    P7 GC_diff_2 060218 F1 female 10x 3' v2   SN032      858
+44 sample_044    P7 GC_diff_2 060218 M2   male 10x 3' v2   SN025     1218
+   total_counts group
+36       433753   low
+41       730511   low
+39       934880  high
+44      1343984  high
+[1] "P4_diff2_vs_GCP"
+       sample stage     state     donor    sex     assay     batches n_nuclei
+21 sample_021    P4       GCP 080618 F4 female 10x 3' v2       SN043      323
+26 sample_026    P4       GCP 080618 M2   male 10x 3' v2 SN038;SN039      852
+31 sample_031    P4       GCP 080618 M3   male 10x 3' v2       SN044      274
+24 sample_024    P4 GC_diff_2 080618 F4 female 10x 3' v2       SN043      517
+29 sample_029    P4 GC_diff_2 080618 M2   male 10x 3' v2 SN038;SN039     1194
+34 sample_034    P4 GC_diff_2 080618 M3   male 10x 3' v2       SN044      507
+   total_counts group
+21       224971   low
+26       667474   low
+31       186919   low
+24       432929  high
+29      1076352  high
+34       398270  high
+[1] "P4_diff2_vs_diff1"
+       sample stage     state     donor    sex     assay     batches n_nuclei
+23 sample_023    P4 GC_diff_1 080618 F4 female 10x 3' v2       SN043      137
+28 sample_028    P4 GC_diff_1 080618 M2   male 10x 3' v2 SN038;SN039      344
+33 sample_033    P4 GC_diff_1 080618 M3   male 10x 3' v2       SN044      128
+24 sample_024    P4 GC_diff_2 080618 F4 female 10x 3' v2       SN043      517
+29 sample_029    P4 GC_diff_2 080618 M2   male 10x 3' v2 SN038;SN039     1194
+34 sample_034    P4 GC_diff_2 080618 M3   male 10x 3' v2       SN044      507
+   total_counts group
+23        92434   low
+28       251029   low
+33        84725   low
+24       432929  high
+29      1076352  high
+34       398270  high

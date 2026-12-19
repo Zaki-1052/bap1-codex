@@ -1,0 +1,36 @@
+Fri Dec 18 22:56:46 UTC 2026
+Earlier attempt to atomically replace from work/scratch/polycomb failed with OSError 18 (Invalid cross-device link). The unchanged original still matches both saved copies.
+--- earlier/conway_workers/conway_align.py	2026-12-18 20:57:20.215509917 +0000
++++ code/conway_align.py	2026-12-18 22:56:46.974643889 +0000
+@@ -206,7 +206,7 @@
+     return None,True
+ 
+ def run(threads,portion):
+-    assert 1<=threads<=4 and 100000<=portion<=2000000
++    assert 1<=threads<=(7 if PROFILE=='full' else 4) and 100000<=portion<=2000000
+     r,complete=verified()
+     if complete:return True
+     if PROFILE=='hard' and r.step>=2:
+--- earlier/conway_workers/conway_full_step.sh	2026-12-18 20:58:36.741446876 +0000
++++ code/conway_full_step.sh	2026-12-18 22:56:46.974643889 +0000
+@@ -13,6 +13,15 @@
+ if [[ -s "$PC/results/raw_me3_summary.tsv" ]]; then
+     n=2
+     if [[ -s "$PC/results/parmar_complete.tsv" || -s "$PC/results/mask_h3k27_complete.tsv" ]]; then n=4; fi
++    # Only after BOTH former read jobs have produced their full tables can the ESC
++    # alignment expand to seven workers. Leave one core for downstream calculations.
++    if [[ -s "$PC/results/parmar_complete.tsv" && -s "$PC/results/mask_h3k27_complete.tsv" &&
++          -s "$PC/results/conway_parallel_full_2_4_5_6_7.tsv" ]]; then
++        [[ $(wc -l < "$PC/results/parmar_complete.tsv") == 5 ]]
++        [[ $(wc -l < "$PC/results/mask_h3k27_complete.tsv") == 17 ]]
++        [[ $(wc -l < "$PC/results/conway_parallel_full_2_4_5_6_7.tsv") == 11 ]]
++        n=7
++    fi
+ fi
+ idx=1
+ while [[ -e "$PC/logs/esc_full_step_$idx.log" ]]; do idx=$((idx+1)); done
+Both old files were saved. Both new files passed syntax checks before atomic replacement. No read, alignment or filtering option changes except the number of threads after both prior studies complete.
+11 results/conway_parallel_full_2_4_5_6_7.tsv
+2026-12-18T22:55:59.154028+00:00 verified {'species': 'mouse', 'offset': 2147, 'number': 2853, 'threads': 7, 'mapped': 1931, 'suppressed': 466, 'unaligned': 456, 'disagree_tlen': 0, 'sha': '315ebf88cd140ba47aa288a0b470aaf19ed8aac633d104038fb845a5a67f5877'}
+mouse 7 exact agreement 4208 peak RSS KiB 3701080
+exit 0 at 2026-12-18T22:55:59Z

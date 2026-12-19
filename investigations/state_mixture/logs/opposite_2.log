@@ -1,0 +1,101 @@
+2026-12-19T00:18:22Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  944G   81G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+3f3f1902e20ff0ba1d8abf3323cad0ec9a14d2ad7a2b703432560e19a18f34de  code/anchor_matrix.R
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+f0c63200413cbbde585f15b264a2884a7b05af83725b4950866b68cac4d1b46d  code/cell_recheck.py
+5fa00631e21bf3891b7185c3b56bfb31407d3139e2743b3acded532a2c8d3a0f  code/certify.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+ace56f56e8a332dc32dc2d8a6defdd1988c1f028870ae4778ec2cbe99c4ce033  code/crossed.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+4f8651467ba49ff0621bfec6d17a04f92fbc0076d1fa3ae5e12993b6007482f7  code/distant.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+e827e61193718dc36d3a6d98cb3631a10c5b1db3af0378ceeb29ffe1173f0ca6  code/empirical.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6461dfa0ebb80548d4e5fc524aa20d228b64c49a641e19300d22755cfa8a07de  code/figures.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+31d2ad7172533d988e2515f26ca1025667edff2948e21d05ae88a44d174e17a1  code/marker_caps.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+446b9e6c148550cb5abee25a858b5476d16c613b8d7391a48aedc2d32667eafb  code/opposite.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+2215e21bb6ace3cb2fe2b4506515125965718583bf03629cc79154965a3b571d  code/precision.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+abcc7acb4e78b9cd0fb3bfdd84b82f00426b40211ba0830db6c6e6fdec4effb5  code/recurrence.py
+3e79dec0203dee82ab5166988e7ce8dea239e9758d33266254590b72c08650e6  code/refit.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+75a55aab40e03612d7643ee75d6af535091624b6864675b0357b0ee65a534860  code/scope.py
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+c50365f259b257a7b0fac994a9b5e524f11c4d226bab117f562e675de4a3877e  code/witness.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/opposite.py 
+/data2/codex/work/retained/state_mixture/cell_profiles.f8 684789d4228eb261bcf3b6d5a6e9382909d555a8f57451ca185c3d93608c4e3c 82
+Sparse extra profiles with zero aggregate signal {'mode': 'main', 'split': '11', 'distal': False, 'disjoint': False, 'ref': 'F', 'n_a': 69, 'n_b': 1769} ['earlier_P0_GC_mature_P4P7']
+Sparse extra profiles with zero aggregate signal {'mode': 'main', 'split': '11', 'distal': True, 'disjoint': False, 'ref': 'F', 'n_a': 49, 'n_b': 1130} ['earlier_P0_GC_mature_P4P7']
+Sparse extra profiles with zero aggregate signal {'mode': 'main', 'split': '22', 'distal': True, 'disjoint': False, 'ref': 'F', 'n_a': 51, 'n_b': 1148} ['earlier_P0_GC_mature_P4P7']
+Sparse extra profiles with zero aggregate signal {'mode': 'buffer', 'split': '11', 'distal': False, 'disjoint': False, 'ref': 'F', 'n_a': 53, 'n_b': 1490} ['earlier_P0_GC_mature_P4P7']
+Sparse extra profiles with zero aggregate signal {'mode': 'buffer', 'split': '11', 'distal': True, 'disjoint': False, 'ref': 'F', 'n_a': 37, 'n_b': 954} ['earlier_P0_GC_mature_P4P7']
+Sparse extra profiles with zero aggregate signal {'mode': 'buffer', 'split': '22', 'distal': True, 'disjoint': False, 'ref': 'F', 'n_a': 38, 'n_b': 961} ['earlier_P0_GC_mature_P4P7']
+opposite.tsv (192, 23)
+opposite_libraries.tsv (192, 17)
+opposite_profiles.tsv.gz (3394, 16)
+opposite_reference.tsv (96, 17)
+opposite_chromosomes.tsv (57, 16)
+split  distal  disjoint  n_a  n_b  effect    lo    hi  march  july  chr_lo  chr_hi
+   11   False     False   69 1769   0.732 0.549 0.915  0.742 0.722   0.538   0.926
+   11   False      True   60 1736   0.849 0.679 1.020  0.794 0.905   0.642   1.056
+   11    True     False   49 1130   0.750 0.544 0.955  0.795 0.705   0.458   1.042
+   11    True      True   41 1110   0.910 0.718 1.102  0.903 0.917   0.632   1.188
+   22   False     False   72 1794   0.603 0.436 0.769  0.599 0.606   0.411   0.794
+   22   False      True   63 1758   0.680 0.529 0.831  0.616 0.744   0.443   0.917
+   22    True     False   51 1148   0.578 0.402 0.753  0.592 0.563   0.259   0.897
+   22    True      True   43 1127   0.703 0.540 0.865  0.671 0.734   0.341   1.065
+mode split  distal  disjoint  ref  n_a  n_b  early_max_a  early_min_b  early_max  early_min  single_max  n_earlier_opposed  n_all  broad_max  max_floor50  max_floor70
+main    11   False     False    F   69 1769        0.863        1.207     -0.483     -2.905       0.074                  8     31      0.074        0.756        0.466
+main    11   False     False    M   69 1769        0.886        1.082     -0.288     -2.715       0.191                  8     31      0.191        0.844        0.553
+main    11   False     False both   69 1769        0.875        1.145     -0.388     -2.788       0.075                  8     31      0.075        0.758        0.458
+main    11   False      True    F   60 1736        0.921        1.206     -0.389     -2.589       0.538                  8     31      0.538        1.128        0.875
+main    11   False      True    M   60 1736        0.914        1.081     -0.242     -2.466       0.649                  8     31      0.649        1.197        0.960
+main    11   False      True both   60 1736        0.918        1.144     -0.318     -2.510       0.589                  8     31      0.589        1.158        0.916
+main    11    True     False    F   49 1130        0.870        1.259     -0.534     -3.182       0.050                  8     31      0.058        0.843        0.491
+main    11    True     False    M   49 1130        0.893        1.137     -0.348     -2.933       0.347                  8     31      0.347        0.980        0.702
+main    11    True     False both   49 1130        0.881        1.198     -0.444     -3.040       0.087                  8     31      0.087        0.746        0.462
+main    11    True      True    F   41 1110        0.925        1.258     -0.443     -2.952       0.593                  8     31      0.593        1.330        1.008
+main    11    True      True    M   41 1110        0.946        1.134     -0.262     -2.772       0.555                  8     31      0.555        1.060        0.847
+main    11    True      True both   41 1110        0.935        1.196     -0.356     -2.853       0.546                  8     31      0.546        1.065        0.851
+opposite_source.tsv (32, 23)
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+opposite_bounds.tsv (16, 9)
+train reference classes   origin  slack  measured  upper  attained  n_lp
+    F         M  states     free   0.00    0.7268 0.5031    0.4989    31
+    F         M  states     free   0.15    0.7268 0.8276    0.8231    33
+    F         M  states dominant   0.00    0.7268 0.1255    0.1212    37
+    F         M  states dominant   0.15    0.7268 0.1751    0.1703   113
+    F         M fine_bg     free   0.00    0.7268 0.5438    0.5392    47
+    F         M fine_bg     free   0.15    0.7268 0.8365    0.8322    41
+    F         M fine_bg dominant   0.00    0.7268 0.3115    0.3070    67
+    F         M fine_bg dominant   0.15    0.7268 0.3669    0.3620   117
+    M         F  states     free   0.00    0.7268 0.5089    0.5049    29
+    M         F  states     free   0.15    0.7268 0.8158    0.8113    31
+    M         F  states dominant   0.00    0.7268 0.1020    0.0972    37
+    M         F  states dominant   0.15    0.7268 0.1752    0.1705    71
+    M         F fine_bg     free   0.00    0.7268 0.5238    0.5192    49
+    M         F fine_bg     free   0.15    0.7268 0.8165    0.8119    39
+    M         F fine_bg dominant   0.00    0.7268 0.2338    0.2292    51
+    M         F fine_bg dominant   0.15    0.7268 0.2880    0.2830    73
+exit 0 at 2026-12-19T00:22:25Z

@@ -1,0 +1,70 @@
+2026-12-18T23:43:53Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   82G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/heldout.py 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+matched_range.tsv (192, 24)
+matched_marker_limits.tsv (192, 21)
+      fit_id    group  effect     lo     hi  span_all  span_pure  span_half  max_floor  max_floor_interval low_class high_class
+ reference_9   R_gain   0.333  0.204  0.461     1.689      0.192      0.744      0.850               0.986  Vascular        UBC
+reference_10   G_both   0.374  0.307  0.441     0.455      0.097      0.334      0.367               0.580  Bergmann   IntEarly
+reference_11 L_acloss  -0.446 -0.524 -0.368     0.456      0.061      0.326      0.048               0.368  Purkinje   Vascular
+reference_26   R_gain   0.202  0.081  0.323     2.072      0.227      0.893      1.000               1.000  IntEarly   Vascular
+reference_27   G_both   0.368  0.304  0.432     0.392      0.102      0.279      0.129               0.407       OPC   Purkinje
+reference_28 L_acloss  -0.442 -0.518 -0.366     0.429      0.090      0.340        NaN               0.393  IntEarly   Purkinje
+   control_9   R_gain   0.398  0.274  0.522     1.614      0.182      0.759      0.796               0.910  Vascular   Purkinje
+  control_10   G_both   0.319  0.234  0.405     0.410      0.073      0.289      0.404               0.643  Bergmann   IntEarly
+  control_11 L_acloss  -0.477 -0.530 -0.423     0.388      0.090      0.290        NaN                 NaN  Purkinje      Astro
+  control_20   R_gain   0.248  0.103  0.393     1.727      0.147      0.840      0.910               1.000  Vascular        UBC
+  control_21   G_both   0.298  0.194  0.401     0.394      0.074      0.278      0.437               0.719  Bergmann   IntEarly
+  control_22 L_acloss  -0.408 -0.574 -0.242     0.361      0.089      0.270        NaN               0.602  Purkinje      Astro
+  control_31   R_gain   0.437  0.347  0.526     1.671      0.205      0.739      0.700               0.768  IntEarly   Vascular
+  control_32   G_both   0.318  0.235  0.400     0.414      0.082      0.284      0.388               0.645       OPC        UBC
+  control_33 L_acloss  -0.481 -0.534 -0.427     0.437      0.100      0.349        NaN               0.081  IntEarly   Purkinje
+  control_42   R_gain   0.213  0.080  0.345     1.672      0.180      0.766      0.930               1.000  IntEarly   Vascular
+  control_43   G_both   0.304  0.199  0.408     0.418      0.086      0.285      0.440               0.739       OPC        UBC
+  control_44 L_acloss  -0.417 -0.587 -0.247     0.418      0.095      0.335      0.011               0.760  IntEarly   Purkinje
+      fit_id    group  arithmetic  arithmetic_lo  arithmetic_hi  pred_min  pred_max
+ reference_9   R_gain       0.329          0.204          0.455    -1.689     1.689
+reference_10   G_both       0.362          0.292          0.432    -0.455     0.455
+reference_11 L_acloss      -0.445         -0.526         -0.365    -0.456     0.456
+reference_26   R_gain       0.199          0.079          0.319    -2.072     2.072
+reference_27   G_both       0.357          0.291          0.424    -0.392     0.392
+reference_28 L_acloss      -0.441         -0.520         -0.362    -0.429     0.429
+   control_9   R_gain       0.395          0.268          0.523    -1.614     1.614
+  control_10   G_both       0.319          0.233          0.405    -0.410     0.410
+  control_11 L_acloss      -0.476         -0.531         -0.422    -0.388     0.388
+  control_20   R_gain       0.251          0.109          0.392    -1.727     1.727
+  control_21   G_both       0.293          0.187          0.398    -0.394     0.394
+  control_22 L_acloss      -0.407         -0.572         -0.242    -0.361     0.361
+  control_31   R_gain       0.435          0.345          0.525    -1.671     1.671
+  control_32   G_both       0.317          0.234          0.401    -0.414     0.414
+  control_33 L_acloss      -0.480         -0.535         -0.426    -0.437     0.437
+  control_42   R_gain       0.215          0.088          0.342    -1.672     1.672
+  control_43   G_both       0.299          0.192          0.406    -0.418     0.418
+  control_44 L_acloss      -0.416         -0.583         -0.248    -0.418     0.418
+exit 0 at 2026-12-18T23:44:19Z

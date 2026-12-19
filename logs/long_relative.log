@@ -1,0 +1,63 @@
+2026-12-19T05:34:21Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/relative.py 
+9a9c85c2dee1c98f011ed5d30c97317a8fdddb0fc27321cd0565734309ae8c63  research/investigations/long_genes/relative.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+input /data2/codex/research/investigations/rna/tables/adult_te_size_factors.tsv b0ac5fe952c51d2260770773fe081f5ecbf0e2641ddd105561928210abec6221
+input /data2/codex/research/investigations/long_genes/results/lab100_genes.tsv.gz 1878589a8fd1a8c973164e302b4a97835eb8d5f4cfb6b8d17ba5586f62119584
+input /data2/codex/research/investigations/long_genes/results/gradient_genes.tsv.gz 1010b156a511b2306f9af5fbbff90cb74950696ed6e6a7b5e6877df2634671a6
+input /data2/codex/research/investigations/long_genes/results/intron_pairs_sense.tsv.gz 95a1c5979533fd2c5ddb93101cba8cb436ea1dd7e87c7b3077343909b2d97777
+input /data2/codex/research/investigations/long_genes/results/junction_counts.tsv.gz 68f4c54c3a4246512e81af0b750b5ea7eae8c0911c3f0ed527093d02e4e89fe7
+input /data2/codex/research/investigations/rna/tables/adult_te_genes.tsv 4d2271c942551833e01abdb56e74b230ae5519fb133ce8c05ba2f7e1a4f343fc
+input /data2/codex/research/investigations/rna/tables/salmon_adult_adjusted_normalized_counts.tsv fd8678974e9db1d42589f308eb67f2eddf4ec98b58b6cb5052e630bba541b4c3
+input /data2/codex/research/investigations/long_genes/results/intron_pairs_no_clip_or_insertion.tsv.gz de80f2d693cd8933834c02031bfa38338352be493e75d0bab7ac34121938baef
+input /data2/codex/research/investigations/long_genes/results/intervals.tsv.gz b5615826ec41a9bbfe8b75a51a1231a7524b53fb20baf4eb071fc499c798a463
+input /data2/codex/research/investigations/long_genes/results/lab100_assays.tsv 0c23eb48b3510acd4c8d678916edac038f6f8751019cb2111c324582789508e1
+input /data2/codex/research/investigations/long_genes/results/intervals.tsv.gz b5615826ec41a9bbfe8b75a51a1231a7524b53fb20baf4eb071fc499c798a463
+main 10 0.5 1219
+main 25 0.5 1080
+main 50 0.5 921
+all_positive 10 0.0 1217
+offset2 10 2.0 1219
+common_splice 10 0.5 333
+plain 10 0.5 1164
+no_blacklist 10 0.5 1044
+         kind  cut  offset   control target                metric    n     sd  delta      lo     hi  genomic_lo  genomic_hi  min_pair  max_pair  n_pos
+         main   10     0.5      none  share intron_minus_junction 1219 2.2812 0.0573  0.0262 0.0884      0.0430      0.0715    0.0232    0.0949      7
+         main   10     0.5  geometry  share intron_minus_junction 1219 2.2207 0.0632  0.0354 0.0909      0.0491      0.0772    0.0275    0.0953      7
+         main   10     0.5  external  share intron_minus_junction 1218 1.6907 0.0324  0.0192 0.0456      0.0172      0.0475    0.0069    0.0439      7
+         main   10     0.5 abundance  share intron_minus_junction 1218 1.6875 0.0331  0.0193 0.0470      0.0179      0.0484    0.0064    0.0487      7
+         main   10     0.5     state  share intron_minus_junction 1218 1.6370 0.0308  0.0167 0.0449      0.0154      0.0462    0.0062    0.0463      7
+         main   10     0.5   B1_hold  share intron_minus_junction 1218 1.6873 0.0301  0.0172 0.0430      0.0151      0.0451    0.0039    0.0403      7
+         main   10     0.5   B2_hold  share intron_minus_junction 1218 1.6579 0.0332  0.0216 0.0448      0.0178      0.0486    0.0077    0.0424      7
+         main   25     0.5      none  share intron_minus_junction 1080 2.2285 0.0414  0.0188 0.0639      0.0304      0.0524    0.0148    0.0566      7
+         main   25     0.5  external  share intron_minus_junction 1079 1.7086 0.0262  0.0155 0.0369      0.0138      0.0386    0.0041    0.0377      7
+         main   25     0.5 abundance  share intron_minus_junction 1079 1.6991 0.0271  0.0158 0.0384      0.0147      0.0395    0.0039    0.0393      7
+         main   50     0.5      none  share intron_minus_junction  921 2.1952 0.0440  0.0213 0.0666      0.0320      0.0559    0.0116    0.0572      7
+         main   50     0.5  external  share intron_minus_junction  920 1.7220 0.0241  0.0136 0.0345      0.0119      0.0363    0.0017    0.0322      7
+         main   50     0.5 abundance  share intron_minus_junction  920 1.7081 0.0241  0.0127 0.0356      0.0117      0.0366   -0.0016    0.0331      6
+ all_positive   10     0.0      none  share intron_minus_junction 1217 2.2804 0.0541  0.0220 0.0862      0.0395      0.0686    0.0201    0.0922      7
+ all_positive   10     0.0  external  share intron_minus_junction 1216 1.6913 0.0303  0.0172 0.0433      0.0148      0.0458    0.0066    0.0427      7
+ all_positive   10     0.0 abundance  share intron_minus_junction 1216 1.6881 0.0310  0.0170 0.0449      0.0153      0.0467    0.0059    0.0475      7
+      offset2   10     2.0      none  share intron_minus_junction 1219 2.2812 0.0651  0.0373 0.0928      0.0508      0.0793    0.0355    0.0973      7
+      offset2   10     2.0  external  share intron_minus_junction 1218 1.6907 0.0386  0.0254 0.0518      0.0239      0.0533    0.0128    0.0497      7
+      offset2   10     2.0 abundance  share intron_minus_junction 1218 1.6875 0.0394  0.0259 0.0530      0.0246      0.0543    0.0128    0.0537      7
+common_splice   10     0.5      none  share intron_minus_junction  333 2.2633 0.0296 -0.0038 0.0629     -0.0008      0.0600   -0.0027    0.0815      6
+common_splice   10     0.5  external  share intron_minus_junction  333 1.7610 0.0136 -0.0075 0.0348     -0.0163      0.0436   -0.0063    0.0579      5
+common_splice   10     0.5 abundance  share intron_minus_junction  333 1.7560 0.0147 -0.0038 0.0332     -0.0164      0.0458   -0.0040    0.0536      6
+        plain   10     0.5      none  share intron_minus_junction 1164 2.2644 0.0541  0.0223 0.0860      0.0368      0.0714    0.0177    0.0853      7
+        plain   10     0.5  external  share intron_minus_junction 1163 1.7143 0.0287  0.0122 0.0452      0.0126      0.0449    0.0035    0.0516      7
+        plain   10     0.5 abundance  share intron_minus_junction 1163 1.7078 0.0295  0.0119 0.0470      0.0133      0.0456    0.0021    0.0543      7
+ no_blacklist   10     0.5      none  share intron_minus_junction 1044 2.2851 0.0570  0.0314 0.0826      0.0404      0.0736    0.0262    0.0888      7
+ no_blacklist   10     0.5  external  share intron_minus_junction 1043 1.7347 0.0331  0.0213 0.0449      0.0172      0.0491    0.0099    0.0441      7
+ no_blacklist   10     0.5 abundance  share intron_minus_junction 1043 1.7295 0.0341  0.0216 0.0467      0.0179      0.0504    0.0102    0.0500      7
+metric    exon  intron  intron_minus_exon  intron_minus_junction  intron_minus_salmon  junction  salmon
+target                                                                                                 
+PC1     0.2045  0.2470             0.0425                 0.0504               0.0397    0.1966  0.2072
+ac      0.2612  0.3022             0.0409                 0.0492               0.0346    0.2529  0.2676
+enh     0.2031  0.2450             0.0419                 0.0471               0.0421    0.1979  0.2029
+gene    0.1250  0.1599             0.0349                 0.0325               0.0314    0.1274  0.1285
+share   0.1716  0.2192             0.0476                 0.0573               0.0484    0.1619  0.1708
+total  -0.1226 -0.1418            -0.0192                -0.0273              -0.0144   -0.1146 -0.1274
+exit 0 at 2026-12-19T05:34:44Z

@@ -1,0 +1,21 @@
+2026-12-18T19:59:38Z
+cwd /data2/codex
+run bash /data2/codex/research/investigations/tet_reference/code/decode.sh SRR13665297 validate 
+0b1ae26be2f9b869ac6441ae8f69950dfbf84465cddd201b9921d1eed7b40ffe  /data2/codex/research/investigations/tet_reference/code/decode.sh
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  936G   89G  92% /data2/codex/work
++ test -s /data2/codex/work/scratch/tet_reference/SRR13665297.sra
++ mkdir -p SRR13665297.calls
++ [[ validate == validate ]]
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-validate /data2/codex/work/scratch/tet_reference/SRR13665297.sra
+2026-12-18T19:59:45 vdb-validate.3.4.1 info: Database 'SRR13665297.sra' metadata: md5 ok
+2026-12-18T19:59:45 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-18T19:59:45 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-18T19:59:59 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-12-18T20:00:22 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-18T20:00:22 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-18T20:00:23 vdb-validate.3.4.1 info: Database '/data2/codex/work/scratch/tet_reference/SRR13665297.sra' contains only unaligned reads
+2026-12-18T20:00:23 vdb-validate.3.4.1 info: Database 'SRR13665297.sra' is consistent
++ exit
+exit 0 at 2026-12-18T20:00:23Z

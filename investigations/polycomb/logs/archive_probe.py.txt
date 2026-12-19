@@ -1,0 +1,56 @@
+# investigations/polycomb/code/shipman_archive.py
+"""Verify a more reliable public SRA mirror against the serialized ENA sample."""
+from shipman_input import *
+from xml.etree import ElementTree
+
+WORKING=SCRATCH/'sra-cli'
+TOOLKIT=os.environ.get('TE_ANALYSIS','/home/ubuntu/miniconda3/envs/te_analysis')
+WORKING.mkdir(exist_ok=True)
+
+def route(r):
+    item=STUDY/'shipman_sra.xml'
+    matches=[x for x in ElementTree.parse(item).iter('RUN') if x.get('accession')==r.accession]
+    assert len(matches)==1 and int(matches[0].get('total_spots'))==r.reads
+    assert int(matches[0].get('total_bases'))==r.bases
+    name=r.accession
+    source=[f for f in matches[0].iter('SRAFile') if f.get('semantic_name')=='SRA Normalized']
+    assert len(source)==1 and source[0].get('cluster')=='public' and source[0].get('filename')==name
+    obj=source[0]
+    url=obj.get('url')
+    assert url==f'https://sra-pub-run-odp.s3.amazonaws.com/sra/{name}/{name}'
+    return url,int(obj.get('size')),obj.get('md5')
+
+def get(r):
+    url,n,md5=route(r)
+    if shutil.disk_usage(WORKING).free<n+60*1024**3:raise RuntimeError('protect free space')
+    path=WORKING/(r.accession+'.sra')
+    for j in range(4):
+        if path.exists() and path.stat().st_size==n:break
+        cmd=['curl','--fail','--location','--silent','--show-error','--retry','3','--connect-timeout','30',
+                '--max-time','900','--continue-at','-','--output',path,url]
+        status=subprocess.run(cmdline(cmd)).returncode
+        if status==0:break
+        if status not in (18,28,56) or j==3:raise subprocess.CalledProcessError(status,cmd)
+        log('interrupted transfer',status,path)
+    with path.open('rb') as h:
+        actual=hashlib.file_digest(h,'md5').hexdigest()
+    log(path,path.stat().st_size,actual)
+    assert path.stat().st_size==n and md5==actual
+    return path
+
+def tool(path,*args):
+    env=os.environ.copy()
+    env['HOME']=str(WORKING)
+    env['NCBI_SETTINGS']=str(WORKING/'user-settings.mkfg')
+    cmd=['conda','run','--prefix',TOOLKIT,'--no-capture-output','vdb-dump',str(path),'--disable-multithreading',*args]
+    return cmdline(cmd),env
+
+def inspect():
+    r=next(read(TAB/'shipman_read_sources.tsv').itertuples(index=False))
+    path=get(r)
+    for args in [('--rows','1-3','--format','fastq1'),('--rows','1-3','--format','tab','--columns','READ_LEN,READ_TYPE,READ_FILTER')]:
+        cmd,env=tool(path,*args)
+        report=subprocess.run(cmd,env=env,cwd=WORKING,check=True,stdout=subprocess.PIPE)
+        print(report.stdout.decode())
+
+if __name__=='__main__':inspect()

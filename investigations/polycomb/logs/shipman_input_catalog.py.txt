@@ -1,0 +1,48 @@
+# investigations/polycomb/code/shipman_input.py
+"""Verify the high/low residual profile against same-line input DNA from public reads."""
+from checkpoint_me3 import BIN, INDEX, SOURCE as PARSER_SOURCE, PACK, DT, METRICS, log, cmdline
+from helpers import *
+import argparse, re, requests, json, hashlib, gzip, shutil, subprocess, io, pysam, sys
+
+STUDY=RET/'assay_controls'
+DEST=SCRATCH/'quintuple'
+DEST.mkdir(exist_ok=True)
+GEO=RET/'specificity/GSE243566_gsm.txt'
+SEED=774105
+TARGET=1500000
+def info():
+    rows=[]
+    for entry in GEO.read_text().split('^SAMPLE = ')[1:]:
+        fields=entry.splitlines()
+        gsm=fields[0];title=fields[1].split(' = ')[1]
+        query=re.fullmatch('C3H10T1-2_NSD123_SETD2_ASH1L_QuiKO_(input|H3K36me3)_rep([123])',title)
+        if query is None:continue
+        assert 'genotype: NSD1/2/3 SETD2 ASH1L quintuple knock-out' in entry
+        if query[1]=='input':assert 'chip antibody: none' in entry
+        else:assert 'H3K36me3 (Active Motif, 61101)' in entry
+        assert 'Assembly: mm10' in entry
+        biosample=re.search(r'!Sample_relation = BioSample: .+/(SAMN\d+)',entry)[1]
+        experiment=re.search(r'!Sample_relation = SRA: .+?term=(SRX\d+)',entry)[1]
+        cols=['run_accession','experiment_accession','sample_accession','read_count','base_count','library_layout','library_strategy','library_source','fastq_ftp','fastq_md5','fastq_bytes']
+        src='https://www.ebi.ac.uk/ena/portal/api/filereport'
+        x=requests.get(src,params={'accession':experiment,'result':'read_run','format':'tsv','fields':','.join(cols)},timeout=(20,90))
+        log(x.url,x.status_code)
+        x.raise_for_status()
+        y=pd.read_csv(io.StringIO(x.text),sep='\t')
+        assert len(y)==1 and y.columns.to_list()==cols
+        r=y.iloc[0]
+        assert r.experiment_accession==experiment and r.sample_accession==biosample
+        assert r.library_layout=='PAIRED' and r.library_source=='GENOMIC' and r.library_strategy=='ChIP-Seq'
+        log(gsm,title,r.run_accession,r.read_count,r.base_count,r.fastq_bytes)
+        urls=r.fastq_ftp.split(';')
+        assert len(urls)==2 and r.read_count>TARGET
+        data=dict(gsm=gsm,title=title,mark=query[1],rep=int(query[2]),metadata=x.url,experiment=experiment,
+                  biosample=biosample,accession=r.run_accession,reads=r.read_count,bases=r.base_count)
+        for i,(path,md5,n) in enumerate(zip(urls,r.fastq_md5.split(';'),r.fastq_bytes.split(';'),strict=True),1):
+            assert path.startswith('ftp.sra.ebi.ac.uk/') and path.endswith(f'{r.run_accession}_{i}.fastq.gz')
+            data.update({f'url{i}':'https://'+path,f'md5{i}':md5,f'size{i}':int(n)})
+        rows.append(data)
+    d=pd.DataFrame(rows).sort_values(['rep','mark'],ascending=[True,False])
+    assert len(d)==6 and d.accession.is_unique
+    write(d,TAB/'shipman_read_sources.tsv')
+if __name__=='__main__':info()

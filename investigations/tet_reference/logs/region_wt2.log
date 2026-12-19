@@ -1,0 +1,38 @@
+2026-12-18T21:35:04Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/tet_reference/code/same_regions.py --control WT2 
+cf6c24aa79f116b8d18acc5c6f3ab45f84186805ceced05979dcadff64ff7131  /data2/codex/research/investigations/tet_reference/code/same_regions.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/research/code/core/common.py:44: DtypeWarning: Columns (10,11,16,48,51) have mixed types. Specify dtype option on import or set low_memory=False.
+  return pd.read_csv(path, sep="\t", **kwargs)
+chr1 356806 [6161, 6312, 14610]
+chr2 401565 [8626, 8484, 18836]
+chr3 274461 [4436, 4571, 10549]
+chr4 341550 [7479, 7353, 16162]
+chr5 351011 [7295, 7154, 15892]
+chr6 286507 [5049, 4973, 11488]
+chr7 324397 [7698, 7594, 15673]
+chr8 293040 [5646, 5495, 12083]
+chr9 287574 [5685, 5810, 12980]
+chr10 267491 [4841, 4900, 10993]
+chr11 341979 [8602, 8838, 18061]
+chr12 235274 [4099, 4207, 9601]
+chr13 239046 [3728, 3733, 8858]
+chr14 216959 [3652, 3613, 8454]
+chr15 222610 [4537, 4397, 9711]
+chr16 179473 [3086, 3085, 7273]
+chr17 221654 [4784, 4727, 10164]
+chr18 174700 [3129, 3108, 7571]
+chr19 147074 [3155, 3114, 6479]
+term                                     ba_h  pub_h  raw_clip  raw_h  raw_m  raw_s
+support  group                  window                                             
+matched4 long_both              gene    -1.24   2.61      1.94   2.10   2.81   4.90
+         pc_early               core    -0.67   3.81      1.95   0.56   3.84   4.40
+                                flank   -0.47   3.46      1.47   1.19   3.84   5.03
+                                spatial -0.19   0.35      0.48  -0.63  -0.00  -0.63
+         pc_late                core    -0.75   8.96      6.08   5.57   7.10  12.67
+                                flank   -0.79   4.25      2.35   2.87   4.60   7.47
+                                spatial  0.04   4.71      3.73   2.70   2.50   5.20
+         pc_late_minus_pc_early spatial  0.23   4.37      3.25   3.33   2.50   5.83
+exit 0 at 2026-12-18T21:35:55Z

@@ -1,0 +1,46 @@
+2026-12-18T21:35:55Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/tet_reference/code/same_regions.py 
+cf6c24aa79f116b8d18acc5c6f3ab45f84186805ceced05979dcadff64ff7131  /data2/codex/research/investigations/tet_reference/code/same_regions.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/research/code/core/common.py:44: DtypeWarning: Columns (10,11,16,48,51) have mixed types. Specify dtype option on import or set low_memory=False.
+  return pd.read_csv(path, sep="\t", **kwargs)
+chr1 356806 [4459, 8991, 4621, 8552, 12938, 16978]
+chr2 401565 [6189, 12063, 6319, 11308, 16884, 21406]
+chr3 274461 [3186, 6466, 3372, 6232, 9223, 12499]
+chr4 341550 [5459, 10470, 5459, 9850, 14584, 18170]
+chr5 351011 [5255, 10243, 5173, 9532, 14232, 17815]
+chr6 286507 [3663, 7144, 3668, 6641, 10124, 13387]
+chr7 324397 [5771, 10386, 5727, 9827, 14348, 17284]
+chr8 293040 [4095, 7854, 4032, 7300, 10779, 13694]
+chr9 287574 [4088, 8121, 4306, 7744, 11591, 14704]
+chr10 267491 [3530, 6954, 3645, 6658, 9776, 12635]
+chr11 341979 [6415, 11724, 6574, 11411, 16425, 19907]
+chr12 235274 [2960, 5874, 3122, 5660, 8539, 11012]
+chr13 239046 [2722, 5412, 2767, 5142, 7779, 10359]
+chr14 216959 [2653, 5240, 2695, 4892, 7490, 9790]
+chr15 222610 [3334, 6275, 3248, 5849, 8664, 10924]
+chr16 179473 [2327, 4421, 2286, 4162, 6402, 8410]
+chr17 221654 [3454, 6643, 3487, 6255, 9152, 11416]
+chr18 174700 [2238, 4596, 2298, 4259, 6686, 8831]
+chr19 147074 [2284, 4259, 2369, 4010, 5857, 7304]
+term                                     ba_h  pub_h  raw_clip  raw_h  raw_m  raw_s
+support  group                  window                                             
+matched6 long_both              gene    -1.17   2.54      1.22   0.45   4.62   5.07
+         pc_early               core    -0.70   3.54      1.90   0.04   3.60   3.64
+                                flank   -0.59   3.68      1.08  -0.10   3.91   3.81
+                                spatial -0.11  -0.14      0.82   0.14  -0.31  -0.16
+         pc_late                core    -0.75   8.56      6.46   3.53  11.10  14.63
+                                flank   -0.75   4.18      1.92   1.41   6.89   8.30
+                                spatial  0.00   4.38      4.53   2.12   4.21   6.33
+         pc_late_minus_pc_early spatial  0.11   4.51      3.71   1.98   4.52   6.49
+pooled   long_both              gene    -1.32   2.37      1.70  -0.03   5.68   5.66
+         pc_early               core    -0.72   4.22      3.50   0.73   4.12   4.85
+                                flank   -0.44   3.42      2.03  -0.28   4.52   4.23
+                                spatial -0.28   0.80      1.47   1.02  -0.40   0.62
+         pc_late                core    -0.79   8.95      8.38   4.63  10.43  15.06
+                                flank   -0.82   3.56      1.81  -0.45   8.40   7.95
+                                spatial  0.03   5.39      6.57   5.08   2.03   7.11
+         pc_late_minus_pc_early spatial  0.30   4.58      5.10   4.07   2.43   6.50
+exit 0 at 2026-12-18T21:37:03Z

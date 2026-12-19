@@ -1,0 +1,60 @@
+{
+  "parts": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006"
+  ],
+  "summary": {
+    "fastp_version": "1.0.1",
+    "sequencing": "paired end (101 cycles + 101 cycles)",
+    "before_filtering": {
+      "total_reads": 26405302,
+      "total_bases": 2666935502,
+      "q20_bases": 2623291476,
+      "q30_bases": 2547100396,
+      "q20_rate": 0.983635,
+      "q30_rate": 0.955066,
+      "read1_mean_length": 101,
+      "read2_mean_length": 101,
+      "gc_content": 0.4401
+    },
+    "after_filtering": {
+      "total_reads": 26007736,
+      "total_bases": 2556754279,
+      "q20_bases": 2527637668,
+      "q30_bases": 2466558148,
+      "q20_rate": 0.988612,
+      "q30_rate": 0.964722,
+      "read1_mean_length": 98,
+      "read2_mean_length": 98,
+      "gc_content": 0.435184
+    }
+  },
+  "files": {
+    "0001.trim1.fq.gz": "5185306dc83bf545546a8a896666da5aaee8c574026907774bd2a5b9cc28727c",
+    "0001.trim2.fq.gz": "07e6e22907bd9f460b8fcf841f79554a58932504bd85fa293f9039e557a4d1e4",
+    "0002.trim1.fq.gz": "3c11224fdd5a0ff4c25577a5579e6d86d46a58c41022b6cdd92341a675912ed0",
+    "0002.trim2.fq.gz": "037ee74cc3b1bcd84a1a164d8f52aad7bae1594ec5c940eb400ac41a6be80c1d",
+    "0003.trim1.fq.gz": "7b0b809867a018fbf4092b51d1498d830d09167920dc5edf02bb609e7be308c8",
+    "0003.trim2.fq.gz": "3eebad4a511ed4220e136b702b953b2c0fad65c71a3d4b874127422a7de93301",
+    "0004.trim1.fq.gz": "f2fbf244c3f89222c859c6ec84391b5ae07b8a1c333430246365fe703b2db2d1",
+    "0004.trim2.fq.gz": "cc99467abb858260457154eefc99e4eaca37ab844b5ec3b8380fb8fe6f67e01f",
+    "0005.trim1.fq.gz": "85d1324e7ade0bb4e540f2a2b5048fcb11a4de4967b8a9852bf5d6b4315a2ba1",
+    "0005.trim2.fq.gz": "4cc81e71ab66bbf253c230fef2e44fec7950090aaddb24fda0ae4077419dea88",
+    "0006.trim1.fq.gz": "c1038cf6d61a997833a6dc74941545a2ab6b6740f0b4b2a8130d6431a7edc0ce",
+    "0006.trim2.fq.gz": "6a63eadd109859becb508601ce37122c026b54af7d91dbc6dff78c7b9512dc44"
+  },
+  "filtering": {
+    "passed_filter_reads": 26007736,
+    "low_quality_reads": 235792,
+    "too_many_N_reads": 594,
+    "too_short_reads": 161180,
+    "too_long_reads": 0
+  },
+  "duplication": {
+    "rate": 0.0876844
+  }
+}

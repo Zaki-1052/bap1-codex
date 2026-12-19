@@ -1,0 +1,189 @@
+STAR version=2.7.9a
+STAR compilation time,server,dir=2021-05-04T09:43:56-0400 vega:/home/dobin/data/STAR/STARcode/STAR.master/source
+##### Command Line:
+STAR --runThreadN 5 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/work/scratch/perturbation_rna/SRR39685813/star_output/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp --clip5pNbases 0 0 --outSAMtype BAM Unsorted --outSAMunmapped None --outSAMattributes NH HI AS nM --outBAMcompression 1 --quantMode GeneCounts
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 /data2/codex/work/scratch/perturbation_rna/SRR39685813/star_output/
+outTmpDir                         /data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp
+###### All USER parameters from Command Line:
+runThreadN                    5     ~RE-DEFINED
+genomeDir                     /data2/rs_256/rnaseq/mouse/index     ~RE-DEFINED
+genomeLoad                    NoSharedMemory     ~RE-DEFINED
+readFilesIn                   /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz   /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz        ~RE-DEFINED
+readFilesCommand              zcat        ~RE-DEFINED
+outFileNamePrefix             /data2/codex/work/scratch/perturbation_rna/SRR39685813/star_output/     ~RE-DEFINED
+outTmpDir                     /data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp     ~RE-DEFINED
+clip5pNbases                  0   0        ~RE-DEFINED
+outSAMtype                    BAM   Unsorted        ~RE-DEFINED
+outSAMunmapped                None        ~RE-DEFINED
+outSAMattributes              NH   HI   AS   nM        ~RE-DEFINED
+outBAMcompression             1     ~RE-DEFINED
+quantMode                     GeneCounts        ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        5
+genomeDir                         /data2/rs_256/rnaseq/mouse/index
+genomeLoad                        NoSharedMemory
+readFilesIn                       /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz   /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz   
+readFilesCommand                  zcat   
+outFileNamePrefix                 /data2/codex/work/scratch/perturbation_rna/SRR39685813/star_output/
+outTmpDir                         /data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp
+outSAMtype                        BAM   Unsorted   
+outSAMattributes                  NH   HI   AS   nM   
+outSAMunmapped                    None   
+outBAMcompression                 1
+clip5pNbases                      0   0   
+quantMode                         GeneCounts   
+
+-------------------------------
+##### Final effective command line:
+STAR   --runThreadN 5   --genomeDir /data2/rs_256/rnaseq/mouse/index   --genomeLoad NoSharedMemory   --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz   /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz      --readFilesCommand zcat      --outFileNamePrefix /data2/codex/work/scratch/perturbation_rna/SRR39685813/star_output/   --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp   --outSAMtype BAM   Unsorted      --outSAMattributes NH   HI   AS   nM      --outSAMunmapped None      --outBAMcompression 1   --clip5pNbases 0   0      --quantMode GeneCounts   
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rw-rw-r-- 1 ubuntu ubuntu 571809868 Dec 18 20:05 /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz
+
+   readsCommandsFile:
+exec > "/data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp/tmp.fifo.read1"
+echo FILE 0
+zcat      "/data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz"
+
+
+   Input read files for mate 2 :
+-rw-rw-r-- 1 ubuntu ubuntu 573152925 Dec 18 20:05 /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz
+
+   readsCommandsFile:
+exec > "/data2/codex/work/scratch/perturbation_rna/SRR39685813/STAR_tmp/tmp.fifo.read2"
+echo FILE 0
+zcat      "/data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz"
+
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+Reading genome generation parameters:
+### STAR   --runMode genomeGenerate      --runThreadN 15   --genomeDir /home/ubuntu/rnaseq/index/   --genomeFastaFiles /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.fa      --sjdbGTFfile /home/ubuntu/rnaseq/gencode.vM10.annotation.gtf   --sjdbOverhang 101
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.fa        ~RE-DEFINED
+genomeSAindexNbases           14     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  101     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   /home/ubuntu/rnaseq/gencode.vM10.annotation.gtf     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               2794286753   12416029885        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 66
+1	chr1	195471971	0
+2	chr10	130694993	195559424
+3	chr11	122082543	326369280
+4	chr12	120129022	448528384
+5	chr13	120421639	568852480
+6	chr14	124902244	689438720
+7	chr15	104043685	814481408
+8	chr16	98207768	918552576
+9	chr17	94987271	1016856576
+10	chr18	90702639	1112014848
+11	chr19	61431566	1202978816
+12	chr1_GL456210_random	169725	1264582656
+13	chr1_GL456211_random	241735	1264844800
+14	chr1_GL456212_random	153618	1265106944
+15	chr1_GL456213_random	39340	1265369088
+16	chr1_GL456221_random	206961	1265631232
+17	chr2	182113224	1265893376
+18	chr3	160039680	1448083456
+19	chr4	156508116	1608253440
+20	chr4_GL456216_random	66673	1765015552
+21	chr4_GL456350_random	227966	1765277696
+22	chr4_JH584292_random	14945	1765539840
+23	chr4_JH584293_random	207968	1765801984
+24	chr4_JH584294_random	191905	1766064128
+25	chr4_JH584295_random	1976	1766326272
+26	chr5	151834684	1766588416
+27	chr5_GL456354_random	195993	1918631936
+28	chr5_JH584296_random	199368	1918894080
+29	chr5_JH584297_random	205776	1919156224
+30	chr5_JH584298_random	184189	1919418368
+31	chr5_JH584299_random	953012	1919680512
+32	chr6	149736546	1920729088
+33	chr7	145441459	2070675456
+34	chr7_GL456219_random	175968	2216165376
+35	chr8	129401213	2216427520
+36	chr9	124595110	2345926656
+37	chrM	16299	2470707200
+38	chrUn_GL456239	40056	2470969344
+39	chrUn_GL456359	22974	2471231488
+40	chrUn_GL456360	31704	2471493632
+41	chrUn_GL456366	47073	2471755776
+42	chrUn_GL456367	42057	2472017920
+43	chrUn_GL456368	20208	2472280064
+44	chrUn_GL456370	26764	2472542208
+45	chrUn_GL456372	28664	2472804352
+46	chrUn_GL456378	31602	2473066496
+47	chrUn_GL456379	72385	2473328640
+48	chrUn_GL456381	25871	2473590784
+49	chrUn_GL456382	23158	2473852928
+50	chrUn_GL456383	38659	2474115072
+51	chrUn_GL456385	35240	2474377216
+52	chrUn_GL456387	24685	2474639360
+53	chrUn_GL456389	28772	2474901504
+54	chrUn_GL456390	24668	2475163648
+55	chrUn_GL456392	23629	2475425792
+56	chrUn_GL456393	55711	2475687936
+57	chrUn_GL456394	24323	2475950080
+58	chrUn_GL456396	21240	2476212224
+59	chrUn_JH584304	114452	2476474368
+60	chrX	171031299	2476736512
+61	chrX_GL456233_random	336933	2647916544
+62	chrY	91744698	2648440832
+63	chrY_JH584300_random	182347	2740191232
+64	chrY_JH584301_random	259875	2740453376
+65	chrY_JH584302_random	155838	2740715520
+66	chrY_JH584303_random	158099	2740977664
+--sjdbOverhang = 101 taken from the generated genome
+Started loading the genome: Fri Dec 18 20:06:06 2026
+
+Genome: size given as a parameter = 2794286753
+SA: size given as a parameter = 12416029885
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=14  nSAi=357913940
+nGenome=2794286753;  nSAbyte=12416029885
+GstrandBit=32   SA number of indices=3009946638
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 2794286753 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 2794286753 bytes
+SA file size: 12416029885 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 12416029885 bytes
+Loading SAindex ... done: 1565873619 bytes
+Finished loading the genome: Fri Dec 18 20:06:18 2026
+
+Processing splice junctions database sjdbN=261315,   pGe.sjdbOverhang=101 
+alignIntronMax=alignMatesGapMax=0, the max intron size will be approximately determined by (2^winBinNbits)*winAnchorDistNbins=589824
+Created thread # 1
+Created thread # 2
+Created thread # 3
+Created thread # 4
+Starting to map file # 0
+mate 1:   /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R1.fastq.gz
+mate 2:   /data2/codex/work/scratch/perturbation_rna/SRR39685813/sra_R2.fastq.gz
+Thread #1 end of input stream, nextChar=-1
+Completed: thread #0
+Completed: thread #2
+Completed: thread #4
+Completed: thread #3
+Completed: thread #1
+Joined thread # 1
+Joined thread # 2
+Joined thread # 3
+Joined thread # 4
+ALL DONE!

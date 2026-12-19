@@ -1,0 +1,74 @@
+Sat Dec 19 01:42:39 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  958G   67G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python moments.py support 
+chr1 min1 100 17.02 seconds
+chr1 min10 200 7.27 seconds
+chr1 mod5 300 11.18 seconds
+chr1 full_context 400 13.86 seconds
+chr1 full_tile 500 8.66 seconds
+chr1 lower_gc 600 15.69 seconds
+chr1 done {'chrom': 'chr1', 'n': 600, 'bytes': 872597, 'sha256': 'bb70fbef5209b03937f63edf2e8ed187443e4292b2c1c2677853bfe7d3e84288', 'index': 'a78f571e79036db6046b0fb6500df4fd4925e673dde444cc501946a10c5efc59'} 79.6
+chr2 min1 100 17.21 seconds
+chr2 min10 200 8.51 seconds
+chr2 mod5 300 11.08 seconds
+chr2 full_context 400 16.43 seconds
+chr2 full_tile 500 6.58 seconds
+chr2 lower_gc 600 13.47 seconds
+chr2 done {'chrom': 'chr2', 'n': 600, 'bytes': 872395, 'sha256': '68cad6dc9d047c9ff38f6f1c753243a769f027f136d9f4f5591428087786899f', 'index': '8f2d1634b092a63a37c8a0c50887df0e4f31c661ccbab8162713b65179fe0a84'} 78.7
+chr3 min1 100 10.44 seconds
+chr3 min10 200 6.07 seconds
+chr3 mod5 300 10.93 seconds
+chr3 full_context 400 11.83 seconds
+chr3 full_tile 500 5.54 seconds
+chr3 lower_gc 600 11.72 seconds
+chr3 done {'chrom': 'chr3', 'n': 600, 'bytes': 872339, 'sha256': 'c8dd8782d08a08025ec2eb16bcd77e6eacdcaecaf8a949f83c74bddbadb805d3', 'index': 'e2bae43fd6037ad985ecfc173425072c5fe867492466571acee7d96e7b29b046'} 60.4
+chr4 min1 100 15.91 seconds
+chr4 min10 200 6.53 seconds
+chr4 mod5 300 12.01 seconds
+chr4 full_context 400 13.56 seconds
+chr4 full_tile 500 6.42 seconds
+chr4 lower_gc 600 14.79 seconds
+chr4 done {'chrom': 'chr4', 'n': 600, 'bytes': 872626, 'sha256': 'c6382a7a908a58fab5a4360fdad09e3d4fec3abc4f6fc033f6d1d0db604c915c', 'index': '84b6fa7d80ae2c265479402e6440ac8e5083159018f243fcb0bc2a1699da368c'} 74.4
+chr5 min1 100 20.55 seconds
+chr5 min10 200 9.75 seconds
+chr5 mod5 300 15.65 seconds
+chr5 full_context 400 23.34 seconds
+chr5 full_tile 500 6.61 seconds
+chr5 lower_gc 600 18.5 seconds
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/nanopore/moments.py", line 187, in <module>
+    run(parser.parse_args().stage)
+  File "/data2/codex/research/investigations/nanopore/moments.py", line 172, in run
+    out.append(save(chrom,stage,names,stats))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nanopore/moments.py", line 144, in save
+    guard(20*2**20)
+    ^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/nanopore/fetch.py", line 29, in disk
+    raise RuntimeError(f'guarded download, {free} free, {needed} expected')
+RuntimeError: guarded download, 63053889536 free, 20971520 expected
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python moments.py support"
+	User time (seconds): 215.84
+	System time (seconds): 24.26
+	Percent of CPU this job got: 60%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:35.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1110692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2158115
+	Voluntary context switches: 131
+	Involuntary context switches: 116222
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 7192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

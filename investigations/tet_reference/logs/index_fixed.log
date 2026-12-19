@@ -1,0 +1,63 @@
+2026-12-18T17:54:51Z
+cwd /data2/codex
+run bash research/investigations/tet_reference/code/index.sh research/investigations/tet_reference/code/map40.cpp 
+23d6092a63b522b5e09999bdc5f622a38a575cfaab1611a0f5bb1925d1c155f2  research/investigations/tet_reference/code/index.sh
+7f5ed1cb36b981f8ba4103ec935c346a1dcbac0b371f7a769c3e4cb2fc818ffe  research/investigations/tet_reference/code/map40.cpp
++ bin=/data2/codex/work/scratch/tet_reference/map40
++ head -n 1 /data2/codex/work/reference_data/mm10.fa
+>chr1
++ g++ --version
+g++ (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+++ dirname research/investigations/tet_reference/code/index.sh
++ g++ -std=c++17 -Wall -O3 research/investigations/tet_reference/code/map40.cpp -lz -o /data2/codex/work/scratch/tet_reference/map40
++ /data2/codex/work/scratch/tet_reference/map40 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin
+pass 0 >chr1 195471971
+pass 0 >chr2 182113224
+pass 0 >chr3 160039680
+pass 0 >chr4 156508116
+pass 0 >chr5 151834684
+pass 0 >chr6 149736546
+pass 0 >chr7 145441459
+pass 0 >chr8 129401213
+pass 0 >chr9 124595110
+pass 0 >chr10 130694993
+pass 0 >chr11 122082543
+pass 0 >chr12 120129022
+pass 0 >chr13 120421639
+pass 0 >chr14 124902244
+pass 0 >chr15 104043685
+pass 0 >chr16 98207768
+pass 0 >chr17 94987271
+pass 0 >chr18 90702639
+pass 0 >chr19 61431566
+pass 0 >chrX 171031299
+pass 0 >chrY 91744698
+pass 0 >chrM 16299
+pass 1 >chr1 195471971
+pass 1 >chr2 182113224
+pass 1 >chr3 160039680
+pass 1 >chr4 156508116
+pass 1 >chr5 151834684
+pass 1 >chr6 149736546
+pass 1 >chr7 145441459
+pass 1 >chr8 129401213
+pass 1 >chr9 124595110
+pass 1 >chr10 130694993
+pass 1 >chr11 122082543
+pass 1 >chr12 120129022
+pass 1 >chr13 120421639
+pass 1 >chr14 124902244
+pass 1 >chr15 104043685
+pass 1 >chr16 98207768
+pass 1 >chr17 94987271
+pass 1 >chr18 90702639
+pass 1 >chr19 61431566
+pass 1 >chrX 171031299
+pass 1 >chrY 91744698
+pass 1 >chrM 16299
+34252436 unique autosomal strand positions
+exit 0 at 2026-12-18T17:58:49Z

@@ -1,0 +1,34 @@
+2026-12-19T00:33:55Z
+# work/scratch/state_mixture/delta_check.py
+from common import *
+before=Path(os.environ['TMPDIR'])/'before_fix'
+changed=[]
+for path in sorted(before.glob('*.tsv*')):
+    v=readtab(path)
+    y=readtab(OUT/path.name)
+    if v.equals(y):
+        print(path.name,len(v),'identical table')
+        continue
+    assert path.name=='opposite_reference.tsv'
+    assert v.drop(columns='n_earlier_opposed').equals(y.drop(columns='n_earlier_opposed'))
+    use=v.n_earlier_opposed.ne(y.n_earlier_opposed)
+    diff=v[use].copy().assign(new=y.loc[use,'n_earlier_opposed'])
+    print('Original and corrected sensitivity summaries')
+    print(diff[['mode','split','distal','disjoint','ref','n_earlier_opposed','new']].to_string())
+    assert use.sum()==2 and (diff.n_earlier_opposed==1).all() and (diff.new==8).all()
+    changed.append(path.name)
+assert len(changed)==1
+print('Only two earlier-profile counts in alternate sensitivity rows changed.')
+opposite.tsv 192 identical table
+opposite_bounds.tsv 16 identical table
+opposite_chromosomes.tsv 57 identical table
+opposite_leverage.tsv.gz 3704 identical table
+opposite_libraries.tsv 192 identical table
+opposite_profiles.tsv.gz 3394 identical table
+Original and corrected sensitivity summaries
+      mode  split  distal  disjoint ref  n_earlier_opposed  new
+21    main     22    True      True   F                  1    8
+69  buffer     22    True      True   F                  1    8
+opposite_source.tsv 32 identical table
+Only two earlier-profile counts in alternate sensitivity rows changed.
+exit 0

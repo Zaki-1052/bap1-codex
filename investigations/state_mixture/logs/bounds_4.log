@@ -1,0 +1,159 @@
+2026-12-18T23:44:19Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/bounds.py sensitivity F 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+0 {'mode': 'main', 'assay': 'end', 'split': '22', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.54 -0.455 0.693 80
+  G_both 0.359 -0.289 0.307 126
+  L_acloss -0.446 -0.348 0.235 178
+elapsed 10.5
+1 {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.813 -0.791 0.932 60
+  G_both 0.371 -0.234 0.26 144
+  L_acloss -0.473 -0.41 0.306 172
+elapsed 18.1
+2 {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.766 -0.523 0.665 92
+  G_both 0.419 -0.148 0.178 182
+  L_acloss -0.449 -0.341 0.207 162
+elapsed 23.5
+3 {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.885 -0.637 0.784 76
+  G_both 0.387 -0.21 0.232 146
+  L_acloss -0.466 -0.335 0.224 154
+elapsed 29.0
+4 {'mode': 'distant', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.67 0.846 92
+  G_both 0.385 -0.274 0.298 128
+  L_acloss -0.463 -0.385 0.262 144
+elapsed 33.9
+5 {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.799 -0.745 0.885 74
+  G_both 0.399 -0.273 0.284 132
+  L_acloss -0.473 -0.371 0.237 166
+elapsed 38.9
+6 {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.785 -0.703 0.837 74
+  G_both 0.388 -0.259 0.279 132
+  L_acloss -0.464 -0.357 0.225 182
+elapsed 44.4
+7 {'mode': 'main', 'assay': 'end_short', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.786 -0.612 0.769 80
+  G_both 0.388 -0.235 0.261 122
+  L_acloss -0.452 -0.346 0.208 174
+elapsed 49.3
+8 {'mode': 'main', 'assay': 'end_long', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.762 -0.868 0.992 68
+  G_both 0.379 -0.304 0.31 150
+  L_acloss -0.484 -0.392 0.278 174
+elapsed 54.4
+9 {'mode': 'main', 'assay': 'end_raw', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.776 -0.701 0.837 76
+  G_both 0.384 -0.259 0.279 132
+  L_acloss -0.463 -0.357 0.227 182
+elapsed 60.2
+10 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'specific', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.624 0.819 124
+  G_both 0.385 -0.246 0.287 242
+  L_acloss -0.463 -0.435 0.256 250
+elapsed 66.0
+11 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'distal', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.584 0.759 112
+  G_both 0.385 -0.256 0.3 212
+  L_acloss -0.463 -0.434 0.272 248
+elapsed 74.7
+12 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'bright', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -1.496 1.738 86
+  G_both 0.385 -0.439 0.458 314
+  L_acloss -0.463 -0.601 0.474 336
+elapsed 85.0
+13 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'no_similar', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.695 0.832 72
+  G_both 0.385 -0.263 0.276 128
+  L_acloss -0.463 -0.356 0.224 180
+elapsed 93.5
+14 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'pair', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -1.321 1.655 106
+  G_both 0.385 -0.444 0.451 370
+  L_acloss -0.463 -0.663 0.561 226
+elapsed 100.5
+15 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'published', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -1.565 1.69 290
+  G_both 0.385 -0.574 0.585 748
+  L_acloss -0.463 -0.858 0.834 354
+elapsed 113.9
+16 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'mature', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.688 0.784 44
+  G_both 0.385 -0.205 0.238 146
+  L_acloss -0.463 -0.303 0.212 144
+elapsed 118.6
+17 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'granule', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.19 0.534 68
+  G_both 0.385 -0.072 0.117 160
+  L_acloss -0.463 -0.264 0.134 130
+elapsed 121.8
+18 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states_bg', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.704 0.852 88
+  G_both 0.385 -0.341 0.417 158
+  L_acloss -0.463 -0.382 0.273 158
+elapsed 128.0
+19 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'no_rare', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.658 0.807 68
+  G_both 0.385 -0.126 0.15 174
+  L_acloss -0.463 -0.345 0.202 152
+elapsed 133.1
+20 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'fine', 'markers': 'all', 'origin': 'free', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.703 0.854 80
+  G_both 0.385 -0.261 0.28 136
+  L_acloss -0.463 -0.373 0.238 178
+elapsed 138.5
+21 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'pure', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.012 0.382 84
+  G_both 0.385 -0.022 0.083 146
+  L_acloss -0.463 -0.045 0.018 126
+elapsed 142.8
+22 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'half', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.373 0.758 68
+  G_both 0.385 -0.205 0.255 146
+  L_acloss -0.463 -0.21 0.093 166
+elapsed 149.1
+23 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'adult', 'fixed': False, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.699 0.836 50
+  G_both 0.385 -0.26 0.239 142
+  L_acloss -0.463 -0.333 0.212 174
+elapsed 155.7
+24 {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free', 'fixed': True, 'rule': 'simultaneous', 'slack': 0.15}
+  R_gain 0.778 -0.692 0.829 68
+  G_both 0.385 -0.228 0.264 90
+  L_acloss -0.463 -0.319 0.22 184
+elapsed 161.6
+bounds_sensitivity_F.tsv.gz (375, 21)
+feasible_sensitivity_F.tsv.gz (25, 13)
+prediction_pairs_sensitivity_F.tsv.gz (75, 24)
+witness_sensitivity_F.tsv.gz (10419, 18)
+exit 0 at 2026-12-18T23:47:05Z

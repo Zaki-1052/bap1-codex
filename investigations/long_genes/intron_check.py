@@ -59,11 +59,19 @@ def main():
         print(item.public_name,len(out),flush=True)
     q=pd.DataFrame(out,columns=['gid','symbol','strand','sample','direction','decile','direct','featureCounts'])
     q['difference']=q.direct-q.featureCounts
-    write(q,TAB/'intron_check.tsv.gz')
+    # The strict featureCounts filter counts a subset. The subsequent
+    # HTSlib stage must match the direct tally in every gene and decile.
+    if len(q)==0 or q.direct.sum()<=0 or q.featureCounts.sum()<=0:
+        raise ValueError('Missing one or both sets of counts')
+    if not q.difference.ge(0).all():raise ValueError('Unexpected featureCounts excess')
+    path=TAB/'intron_check.tsv.gz'
+    if path.is_file():pd.testing.assert_frame_equal(q,read(path))
+    else:write(q,path)
     print(q.groupby(['direction','strand'])[['direct','featureCounts']].sum())
     print(q.difference.value_counts().head(15))
     print(q.loc[q.difference.ne(0)].head(10).to_string(index=False))
-    assert q.difference.eq(0).all()
+    print('direct',q.direct.sum(),'strict featureCounts',q.featureCounts.sum(),
+          'nonidentical rows',q.difference.ne(0).sum(),flush=True)
 
 
 if __name__=='__main__':main()

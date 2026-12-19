@@ -1,0 +1,55 @@
+2026-12-18T23:55:33Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/cell_design.py 
+anchor_order.tsv (50091, 1)
+common_support.tsv (107, 10)
+cell_balance.tsv (82, 14)
+cell_contributions.tsv.gz (28579, 20)
+            key_id   state Sex       rule  present  total     ess  max_weight  mean_time  sd_time     depth   tsse  doublets   nuc
+sa013:GC_diff_P4P7 P04diff   M      equal      790    790 790.000       0.001      0.255    0.062 15303.791  9.217     2.695 0.697
+sa013:GC_diff_P4P7 P04diff   M       time      789    790 604.969       0.005      0.269    0.067 14634.034  9.088     2.377 0.701
+sa013:GC_diff_P4P7 P04diff   M time_depth      732    790 319.520       0.011      0.259    0.065 19713.758  9.046     6.424 0.687
+sa024:GC_diff_P4P7 P04diff   F      equal      873    873 873.000       0.001      0.250    0.067 25261.905  8.575     2.130 0.556
+sa024:GC_diff_P4P7 P04diff   F       time      873    873 751.036       0.003      0.268    0.067 24616.614  8.578     1.989 0.559
+sa024:GC_diff_P4P7 P04diff   F time_depth      800    873 435.973       0.009      0.259    0.065 21801.568  8.733     0.927 0.561
+ sa035:GC_diff_P14 P14diff   M      equal      621    621 621.000       0.002      0.405    0.110 27427.388  9.494     1.960 0.790
+ sa035:GC_diff_P14 P14diff   M       time      242    621 188.273       0.006      0.269    0.068 25999.252 10.247     1.235 0.799
+ sa035:GC_diff_P14 P14diff   M time_depth      165    621 102.322       0.014      0.258    0.067 21836.580 10.638     0.429 0.822
+ sa041:GC_diff_P14 P14diff   F      equal      866    866 866.000       0.001      0.392    0.113 18567.548 10.616     2.145 1.208
+ sa041:GC_diff_P14 P14diff   F       time      359    866 293.866       0.004      0.270    0.068 16863.174 10.447     0.878 1.303
+ sa041:GC_diff_P14 P14diff   F time_depth      299    866 162.904       0.010      0.260    0.067 20688.515  9.947     1.206 1.217
+sa049:GC_diff_P4P7 P07diff   F      equal      384    384 384.000       0.003      0.254    0.073 30112.776  9.095     2.386 0.827
+sa049:GC_diff_P4P7 P07diff   F       time      378    384 298.598       0.009      0.269    0.068 29971.255  9.045     2.149 0.837
+sa049:GC_diff_P4P7 P07diff   F time_depth      337    384 113.875       0.022      0.260    0.066 22804.539  9.336     0.921 0.842
+sa056:GC_diff_P4P7 P07diff   M      equal      903    903 903.000       0.001      0.251    0.063 19959.720  9.518     2.274 0.797
+sa056:GC_diff_P4P7 P07diff   M       time      902    903 753.453       0.003      0.269    0.067 19373.759  9.561     2.042 0.805
+sa056:GC_diff_P4P7 P07diff   M time_depth      853    903 564.613       0.006      0.258    0.066 20937.291  9.463     2.882 0.799
+exit 0 at 2026-12-18T23:55:46Z

@@ -1,0 +1,52 @@
+2026-12-18T21:12:33Z
+cwd /data2/codex
+run bash /data2/codex/research/investigations/tet_reference/code/decode.sh SRR13665292 
+0b1ae26be2f9b869ac6441ae8f69950dfbf84465cddd201b9921d1eed7b40ffe  /data2/codex/research/investigations/tet_reference/code/decode.sh
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  940G   85G  92% /data2/codex/work
++ test -s /data2/codex/work/scratch/tet_reference/SRR13665292.sra
++ mkdir -p SRR13665292.calls
++ [[ fast == validate ]]
++ cmd=(vdb-dump "$archive" -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading)
++ date -u
+Fri Dec 18 21:12:33 UTC 2026
++ /data2/codex/work/scratch/tet_reference/full_vdb SRR13665292 151 110143627 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin SRR13665292.calls
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump /data2/codex/work/scratch/tet_reference/SRR13665292.sra -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading
+Loaded 34252436 unique CpG strand keys 1797628357
+Genome loaded 1797628404
+1797628457 5000000 spots, 732093 R1, 748829 R2 exact calls
+1797628479 7000000 spots, 1024851 R1, 1048249 R2 exact calls
+1797628511 10000000 spots, 1464277 R1, 1494846 R2 exact calls
+1797628567 15000000 spots, 2198361 R1, 2239221 R2 exact calls
+1797628621 20000000 spots, 2929320 R1, 2979993 R2 exact calls
+1797628673 25000000 spots, 3660661 R1, 3718302 R2 exact calls
+1797628726 30000000 spots, 4389805 R1, 4458092 R2 exact calls
+1797628780 35000000 spots, 5123181 R1, 5206429 R2 exact calls
+1797628837 40000000 spots, 5855403 R1, 5952911 R2 exact calls
+1797628889 45000000 spots, 6586988 R1, 6696278 R2 exact calls
+1797628941 50000000 spots, 7316127 R1, 7434768 R2 exact calls
+1797628993 55000000 spots, 8047492 R1, 8168036 R2 exact calls
+1797629045 60000000 spots, 8779009 R1, 8920639 R2 exact calls
+1797629099 65000000 spots, 9507324 R1, 9662771 R2 exact calls
+1797629152 70000000 spots, 10236892 R1, 10288076 R2 exact calls
+1797629205 75000000 spots, 10962298 R1, 10990660 R2 exact calls
+1797629261 80000000 spots, 11695728 R1, 11739139 R2 exact calls
+1797629314 85000000 spots, 12427696 R1, 12493392 R2 exact calls
+1797629367 90000000 spots, 13082238 R1, 13152473 R2 exact calls
+1797629422 95000000 spots, 13708009 R1, 13744432 R2 exact calls
+1797629476 100000000 spots, 14425416 R1, 14458865 R2 exact calls
+1797629529 105000000 spots, 15134387 R1, 15187781 R2 exact calls
+1797629582 110000000 spots, 15862101 R1, 15931297 R2 exact calls
+SRR13665292 mate 1 110143627 spots 109906610 N-free 17752467 centered 15882982 exact 14205940 paired
+SRR13665292 mate 2 110143627 spots 109572564 N-free 18065487 centered 15951975 exact 14842523 paired
+
+real	20m30.935s
+user	18m48.639s
+sys	1m32.629s
++ du -sh SRR13665292.calls
+243M	SRR13665292.calls
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   83G  92% /data2/codex/work
+exit 0 at 2026-12-18T21:33:04Z

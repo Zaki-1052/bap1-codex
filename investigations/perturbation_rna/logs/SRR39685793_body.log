@@ -1,0 +1,69 @@
+reused verified decoded FASTQs {'archive_md5': 'a2b31cdfc3f8260e5f0d003d8dea412b', 'full_qc': {'pairs': 17655076, 'bases_R1': 644787843, 'bases_R2': 645103975, 'q30_bases_R1': 583425767, 'q30_bases_R2': 571429631, 'lengths_R1': {'35': 1880915, '36': 4688139, '37': 11086022}, 'lengths_R2': {'35': 1927010, '36': 4279817, '37': 11448249}, 'Q30_R1': 0.90483369581768, 'Q30_R2': 0.8857946209368808, 'chunks': [{'archive_md5': 'a2b31cdfc3f8260e5f0d003d8dea412b', 'first': 1, 'last': 5000000, 'qc': {'pairs': 5000000, 'bases_R1': 182605004, 'q30_bases_R1': 165316376, 'Q30_R1': 0.905322, 'lengths_R1': {'35': 532921, '36': 1329154, '37': 3137925}, 'bases_R2': 182697248, 'q30_bases_R2': 162043975, 'Q30_R2': 0.886954, 'lengths_R2': {'35': 545790, '36': 1211172, '37': 3243038}}, 'hashes': {'spots_1_5000000_R1.fastq.gz': 'c1ae8549a21a7d9e45610f374ed3771c65fb5f0fbf07315f9decce367b9d679b', 'spots_1_5000000_R2.fastq.gz': '590098325fd9c92bbedade6ce84a99af3f87cf6e3470686c4261f5d3f40ea9cf'}}, {'archive_md5': 'a2b31cdfc3f8260e5f0d003d8dea412b', 'first': 5000001, 'last': 10000000, 'qc': {'pairs': 5000000, 'bases_R1': 182608642, 'q30_bases_R1': 165313798, 'Q30_R1': 0.90529, 'lengths_R1': {'35': 532298, '36': 1326762, '37': 3140940}, 'bases_R2': 182696916, 'q30_bases_R2': 162104717, 'Q30_R2': 0.887288, 'lengths_R2': {'35': 544844, '36': 1213396, '37': 3241760}}, 'hashes': {'spots_5000001_10000000_R1.fastq.gz': '67a7d440e1f91fa7150a55c52a5680b437330cd83cc5f619021e5d9f84ebffd0', 'spots_5000001_10000000_R2.fastq.gz': '66b15276b88d89111e2f1779d070e6ac146972bd4d02c39de5fab3fe2113674c'}}, {'archive_md5': 'a2b31cdfc3f8260e5f0d003d8dea412b', 'first': 10000001, 'last': 15000000, 'qc': {'pairs': 5000000, 'bases_R1': 182606648, 'q30_bases_R1': 165091962, 'Q30_R1': 0.904085, 'lengths_R1': {'35': 533030, '36': 1327292, '37': 3139678}, 'bases_R2': 182697341, 'q30_bases_R2': 161582454, 'Q30_R2': 0.884427, 'lengths_R2': {'35': 545864, '36': 1210931, '37': 3243205}}, 'hashes': {'spots_10000001_15000000_R1.fastq.gz': '45bdffdc4b4a27462752cbee0c66b159085482249c8a1d9925b587cfdc2b252e', 'spots_10000001_15000000_R2.fastq.gz': '9a77ee14e09df6cd52d6e0053b93cb133dbb3ae12b85caabe643b31bcab9e14b'}}, {'archive_md5': 'a2b31cdfc3f8260e5f0d003d8dea412b', 'first': 15000001, 'last': 17655076, 'qc': {'pairs': 2655076, 'bases_R1': 96967549, 'q30_bases_R1': 87703631, 'Q30_R1': 0.904464, 'lengths_R1': {'35': 282666, '36': 704931, '37': 1667479}, 'bases_R2': 97012470, 'q30_bases_R2': 85698485, 'Q30_R2': 0.883376, 'lengths_R2': {'35': 290512, '36': 644318, '37': 1720246}}, 'hashes': {'spots_15000001_17655076_R1.fastq.gz': 'bdfb0faadae0fb357785fb2e05dc1638bbadc9a0ec45afbb5ec17918e9374e23', 'spots_15000001_17655076_R2.fastq.gz': 'b3a251b582400c7440e18f4fa10ead13a194aa83aab53f5f2ae9ab2488f75bef'}}]}, 'decoder': 'legacy_chunks', 'hashes': {'sra_R1.fastq.gz': '08f4425745b2129a1842a74ba1a97e0dc13a1052cd9872f46585498e526fccea', 'sra_R2.fastq.gz': '3bb91512def37fdc9f055763f3baab31c9bff66e0ddff2702f808d59e95d32af'}}
+{'pairs_checked': 10000, 'lengths_R1': [35, 36, 37], 'lengths_R2': [35, 36, 37], 'Q30_R1': 0.9040849462924985, 'Q30_R2': 0.8844519361538524}
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis STAR --runThreadN 5 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685793/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685793/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/work/scratch/perturbation_rna/SRR39685793/star_output/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685793/STAR_tmp --clip5pNbases 0 0 --outSAMtype BAM Unsorted --outSAMunmapped None --outSAMattributes NH HI AS nM --outBAMcompression 1 --quantMode GeneCounts
+	STAR --runThreadN 5 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685793/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685793/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/work/scratch/perturbation_rna/SRR39685793/star_output/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685793/STAR_tmp --clip5pNbases 0 0 --outSAMtype BAM Unsorted --outSAMunmapped None --outSAMattributes NH HI AS nM --outBAMcompression 1 --quantMode GeneCounts
+	STAR version: 2.7.9a   compiled: 2021-05-04T09:43:56-0400 vega:/home/dobin/data/STAR/STARcode/STAR.master/source
+Dec 18 23:28:41 ..... started STAR run
+Dec 18 23:28:41 ..... loading genome
+Dec 18 23:28:54 ..... started mapping
+Dec 18 23:33:11 ..... finished mapping
+Dec 18 23:33:13 ..... finished successfully
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/cleave featureCounts -F SAF -a /data2/codex/research/investigations/perturbation_rna/results/body_annotation/gene_body.saf -o /data2/codex/research/investigations/perturbation_rna/results/body_counts/SRR39685793/body.tsv -p --countReadPairs -B --primary -s 2 -Q 10 -T 5 --tmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685793 /data2/codex/work/scratch/perturbation_rna/SRR39685793/Aligned.out.bam
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                                                                            ||
+||                           Aligned.out.bam                                  ||
+||                                                                            ||
+||             Output file : body.tsv                                         ||
+||                 Summary : body.tsv.summary                                 ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : gene_body.saf (SAF)                              ||
+||      Dir for temp files : /data2/codex/work/scratch/perturbation_rna/S ... ||
+||                                                                            ||
+||                 Threads : 5                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+||     Multiple alignments : primary alignment only                           ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file gene_body.saf ...                                     ||
+||    Features : 48440                                                        ||
+||    Meta-features : 48440                                                   ||
+||    Chromosomes/contigs : 22                                                ||
+||                                                                            ||
+|| Process BAM file Aligned.out.bam...                                        ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10654297                                             ||
+||    Successfully assigned alignments : 9205557 (86.4%)                      ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/data2/codex/research/i  ||
+|| nvestigations/perturbation_rna/results/body_counts/SRR39685793/body.tsv.s  ||
+|| ummary"                                                                    ||
+||                                                                            ||
+\\============================================================================//
+
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis samtools sort -@ 4 -m 1536M -l 1 -T /data2/codex/work/scratch/perturbation_rna/SRR39685793/sort_tmp -o /data2/codex/work/scratch/perturbation_rna/SRR39685793/coordinate.bam /data2/codex/work/scratch/perturbation_rna/SRR39685793/Aligned.out.bam
+[bam_sort_core] merging from 0 files and 4 in-memory blocks...
+/data2/codex/work/retained/long_genes/intron_pairs /data2/codex/work/retained/long_genes/intron.saf /data2/codex/work/scratch/perturbation_rna/SRR39685793/coordinate.bam
+21308594	21308594	10456087	5047567

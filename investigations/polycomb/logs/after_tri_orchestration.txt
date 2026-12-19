@@ -1,0 +1,43 @@
+# investigations/polycomb/logs/after_tri_orchestration.txt
+# One sequential computation with its own worker. Stop on a nonzero return.
+async (jobs) => {for(const [label,script,args='',kind='py'] of jobs){
+    const cmd='source research/investigations/polycomb/code/env.sh; bash "$PC/code/log.sh" '+label+' '+(kind==='R' ? '"$MARINER/bin/Rscript" --vanilla "$PC/code/'+script+'.R" ' : '"$PY" -u "$PC/code/'+script+'.py" ')+args
+    let x=await tools.exec_command({cmd,yield_time_ms:15000,max_output_tokens:250})
+    while(x.session_id){x=await tools.write_stdin({session_id:x.session_id,chars:"",yield_time_ms:30000,max_output_tokens:250})}
+    text({label,exit:x.exit_code,output:x.output})
+    if(x.exit_code!==0)break
+}}
+[
+  [
+    "tri_verified",
+    "methyl_tri_checks"
+  ],
+  [
+    "position_chart",
+    "plot_redistribution"
+  ],
+  [
+    "local_marks_initial",
+    "position_marks",
+    "initial"
+  ],
+  [
+    "substrate_bap",
+    "substrate",
+    "me1"
+  ],
+  [
+    "tri_position_arrays",
+    "tri_positions"
+  ],
+  [
+    "tri_location_initial",
+    "tri_within",
+    "initial"
+  ],
+  [
+    "tri_predictive_initial",
+    "tri_prediction",
+    "initial"
+  ]
+]

@@ -1,0 +1,14 @@
+2026-12-18T18:32:36Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/array_heldout.py 
+59d666d020d97d2df496054d0113e301f7f3930ef551ff0b75a8efed14b2fa64  research/investigations/tet_reference/code/array_heldout.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/tet_reference/code/array_heldout.py", line 72, in <module>
+    comparison(d,assays(d))
+  File "/data2/codex/research/investigations/tet_reference/code/array_heldout.py", line 29, in comparison
+    assert not set(link[link.half==0].chip)&set(link[link.half==1].chip)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T18:32:40Z

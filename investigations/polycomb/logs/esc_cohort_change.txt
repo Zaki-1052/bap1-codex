@@ -1,0 +1,55 @@
+Sat Dec 19 03:31:30 UTC 2026
+34db58befb823660d0cb5f8584ce802fe05ac747f7dfdb427bf17806be8cae5a  earlier/esc_limits/conway_interleaved.py
+001a267cfaa838d4bec80bdba087bedabb8e0d7303354c14954785de42ed9478  code/conway_interleaved.py
+--- earlier/esc_limits/conway_interleaved.py	2026-12-19 03:31:00.711645111 +0000
++++ code/conway_interleaved.py	2026-12-19 03:31:29.248075073 +0000
+@@ -16,6 +16,7 @@
+ 
+ from conway_align import verified,process
+ from conway_capacity import tested,workers
++from conway_collection import LIMIT,authorized,operation
+ from conway_reads import (archive,trim,PROFILE,READ_DATA,BASE_DIR,SAMPLES,READS,log,
+                           directory,ranges,hash_file)
+ 
+@@ -95,7 +96,14 @@
+             return True
+         log('next',PROFILE,current.step,current.run_accession,current.title)
+         assert LIST[current.step].run_accession==current.run_accession
+-        plan=choose(current,shutil.disk_usage(BASE_DIR).free)
++        limit=authorized()
++        action=operation(current.step,limit)
++        log('Current ESC collection limit',limit,'manifest',hash_file(LIMIT),'mode',action)
++        if action=='deferred':
++            log('Collection boundary reached. No source was requested.',limit)
++            return 'deferred'
++        plan=choose(current,shutil.disk_usage(BASE_DIR).free) if action=='eligible' else None
++        assert plan is None or plan[0].step<limit
+         # The released extra worker can perform either the next preparation
+         # or a single extra mapping thread. It cannot perform both.
+         allocated=workers(threads,plan,work_for(current)[0]=='ready')
+@@ -132,4 +140,7 @@
+     a=p.parse_args()
+     finished=run(a.threads,a.portion,a.check)
+     if not a.check:
+-        print('finished' if finished else 'more',flush=True)
++        if finished=='deferred':
++            print('deferred at collection boundary',flush=True)
++        else:
++            print('finished' if finished else 'more',flush=True)
+7da9db224c61a7f46665d0319b5267ee9978c2ee3e0cbcf82598bac282e9d84e  earlier/esc_limits/conway_full_step.sh
+5e8be24d128fc2fa2aa88fbcf2fb498d72177514eca3c29c6f762345c43cf14c  code/conway_full_step.sh
+--- earlier/esc_limits/conway_full_step.sh	2026-12-19 03:31:28.596065191 +0000
++++ code/conway_full_step.sh	2026-12-19 03:31:30.000086472 +0000
+@@ -36,6 +36,10 @@
+         driver="$PC/code/conway_interleaved.py"
+     fi
+ fi
++if [[ -f "$PC/logs/conway_collection_limits.tsv" && $driver != "$PC/code/conway_interleaved.py" ]]; then
++    echo "The collection-limited operation needs the tested staging wrapper." >&2
++    exit 2
++fi
+ if bash "$PC/code/log.sh" "esc_full_step_$idx" env CONWAY_REFERENCE=full "$PY" -u "$driver" --threads "$n" --portion "$portion"; then
+     tail -3 "$file" | head -2
+ else
+219c152032fd5ca19e653e37f01a3631dfbf14e6ded9af1d3bf5e3e5f7f465c5  code/conway_collection.py
+063b990501a91bdb7354110c59429c8ad19b012474e9fdc0c6edffaa81c9aa92  logs/conway_collection_limits.tsv

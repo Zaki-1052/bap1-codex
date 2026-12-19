@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/local_rna/tile_cases.py", line 163, in <module>
+    s=candidates()
+      ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/local_rna/tile_cases.py", line 32, in candidates
+    d['selection']=np.select([a.loc[d.index],b.loc[d.index],c.loc[d.index]],
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 879, in select
+    raise TypeError(msg) from None
+TypeError: Choicelist and default value do not have a common dtype: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.StrDType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes._PyLongDType'>)

@@ -1,0 +1,203 @@
+2026-12-18T23:46:25Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/paired_lp.py primary 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+F M main 11 end states free simultaneous three extra 0.0 elapsed 0.3
+F M main 11 end states free simultaneous fifteen extra 0.0 elapsed 0.3
+F M main 11 end states free simultaneous joint extra 0.0157 elapsed 1.1
+F M main 11 end states free simultaneous markers extra 0.0 elapsed 1.1
+F M main 11 end states free simultaneous matched extra 0.0246 elapsed 1.3
+F M main 11 end states free simultaneous matched_age extra 0.0334 elapsed 1.4
+F M main 11 end states free simultaneous all extra 0.0669 elapsed 2.1
+F M main 11 end states free marginal three extra 0.0 elapsed 2.2
+F M main 11 end states free marginal fifteen extra 0.0 elapsed 2.2
+F M main 11 end states free marginal joint extra 0.1284 elapsed 3.0
+F M main 11 end states free marginal markers extra 0.0 elapsed 3.0
+F M main 11 end states free marginal matched extra 0.0484 elapsed 3.1
+F M main 11 end states free marginal matched_age extra 0.0484 elapsed 3.3
+F M main 11 end states free marginal all extra 0.1769 elapsed 4.1
+F M main 11 end states majority simultaneous three extra 0.0 elapsed 4.2
+F M main 11 end states majority simultaneous fifteen extra 0.0 elapsed 4.2
+F M main 11 end states majority simultaneous joint extra 0.0592 elapsed 5.0
+F M main 11 end states majority simultaneous markers extra 0.0 elapsed 5.0
+F M main 11 end states majority simultaneous matched extra 0.1182 elapsed 5.2
+F M main 11 end states majority simultaneous matched_age extra 0.1266 elapsed 5.3
+F M main 11 end states majority simultaneous all extra 0.1208 elapsed 6.6
+F M main 11 end states majority marginal three extra 0.0 elapsed 6.7
+F M main 11 end states majority marginal fifteen extra 0.0529 elapsed 7.0
+F M main 11 end states majority marginal joint extra 0.1685 elapsed 7.9
+F M main 11 end states majority marginal markers extra 0.0 elapsed 7.9
+F M main 11 end states majority marginal matched extra 0.1407 elapsed 8.1
+F M main 11 end states majority marginal matched_age extra 0.1407 elapsed 8.2
+F M main 11 end states majority marginal all extra 0.232 elapsed 9.1
+F M main 11 end states dominant simultaneous three extra 0.0 elapsed 9.2
+F M main 11 end states dominant simultaneous fifteen extra 0.056 elapsed 9.5
+F M main 11 end states dominant simultaneous joint extra 0.188 elapsed 10.2
+F M main 11 end states dominant simultaneous markers extra 0.0 elapsed 10.3
+F M main 11 end states dominant simultaneous matched extra 0.0853 elapsed 10.4
+F M main 11 end states dominant simultaneous matched_age extra 0.0936 elapsed 10.6
+F M main 11 end states dominant simultaneous all extra 0.209 elapsed 11.4
+F M main 11 end states dominant marginal three extra 0.016 elapsed 11.7
+F M main 11 end states dominant marginal fifteen extra 0.1426 elapsed 12.0
+F M main 11 end states dominant marginal joint extra 0.3015 elapsed 12.8
+F M main 11 end states dominant marginal markers extra 0.0323 elapsed 13.7
+F M main 11 end states dominant marginal matched extra 0.1081 elapsed 13.8
+F M main 11 end states dominant marginal matched_age extra 0.1081 elapsed 14.0
+F M main 11 end states dominant marginal all extra 0.3195 elapsed 14.9
+F M main 11 end fine_bg free simultaneous three extra 0.0 elapsed 15.0
+F M main 11 end fine_bg free simultaneous fifteen extra 0.0 elapsed 15.1
+F M main 11 end fine_bg free simultaneous joint extra 0.0088 elapsed 16.6
+F M main 11 end fine_bg free simultaneous markers extra 0.0 elapsed 16.6
+F M main 11 end fine_bg free simultaneous matched extra 0.0101 elapsed 16.9
+F M main 11 end fine_bg free simultaneous matched_age extra 0.0189 elapsed 17.1
+F M main 11 end fine_bg free simultaneous all extra 0.0535 elapsed 18.7
+F M main 11 end fine_bg free marginal three extra 0.0 elapsed 18.8
+F M main 11 end fine_bg free marginal fifteen extra 0.0 elapsed 18.8
+F M main 11 end fine_bg free marginal joint extra 0.1158 elapsed 20.4
+F M main 11 end fine_bg free marginal markers extra 0.0 elapsed 20.5
+F M main 11 end fine_bg free marginal matched extra 0.0343 elapsed 20.7
+F M main 11 end fine_bg free marginal matched_age extra 0.0338 elapsed 20.9
+F M main 11 end fine_bg free marginal all extra 0.1647 elapsed 22.6
+F M main 11 end fine_bg majority simultaneous three extra 0.0 elapsed 22.7
+F M main 11 end fine_bg majority simultaneous fifteen extra 0.0 elapsed 22.7
+F M main 11 end fine_bg majority simultaneous joint extra 0.0352 elapsed 24.5
+F M main 11 end fine_bg majority simultaneous markers extra 0.0 elapsed 24.6
+F M main 11 end fine_bg majority simultaneous matched extra 0.1037 elapsed 24.9
+F M main 11 end fine_bg majority simultaneous matched_age extra 0.1112 elapsed 25.1
+F M main 11 end fine_bg majority simultaneous all extra 0.1028 elapsed 27.4
+F M main 11 end fine_bg majority marginal three extra 0.0 elapsed 27.5
+F M main 11 end fine_bg majority marginal fifteen extra 0.0423 elapsed 28.1
+F M main 11 end fine_bg majority marginal joint extra 0.1487 elapsed 30.1
+F M main 11 end fine_bg majority marginal markers extra 0.0 elapsed 30.3
+F M main 11 end fine_bg majority marginal matched extra 0.127 elapsed 30.6
+F M main 11 end fine_bg majority marginal matched_age extra 0.1253 elapsed 31.0
+F M main 11 end fine_bg majority marginal all extra 0.2148 elapsed 32.9
+F M main 11 end fine_bg dominant simultaneous three extra 0.0 elapsed 33.0
+F M main 11 end fine_bg dominant simultaneous fifteen extra 0.0331 elapsed 33.6
+F M main 11 end fine_bg dominant simultaneous joint extra 0.1433 elapsed 35.6
+F M main 11 end fine_bg dominant simultaneous markers extra 0.0 elapsed 35.7
+F M main 11 end fine_bg dominant simultaneous matched extra 0.0686 elapsed 36.0
+F M main 11 end fine_bg dominant simultaneous matched_age extra 0.0774 elapsed 36.2
+F M main 11 end fine_bg dominant simultaneous all extra 0.1731 elapsed 38.2
+F M main 11 end fine_bg dominant marginal three extra 0.0 elapsed 38.3
+F M main 11 end fine_bg dominant marginal fifteen extra 0.1204 elapsed 39.0
+F M main 11 end fine_bg dominant marginal joint extra 0.253 elapsed 40.9
+F M main 11 end fine_bg dominant marginal markers extra 0.0 elapsed 41.1
+F M main 11 end fine_bg dominant marginal matched extra 0.0914 elapsed 41.3
+F M main 11 end fine_bg dominant marginal matched_age extra 0.0914 elapsed 41.7
+F M main 11 end fine_bg dominant marginal all extra 0.2816 elapsed 45.6
+M F main 11 end states free simultaneous three extra 0.0 elapsed 45.8
+M F main 11 end states free simultaneous fifteen extra 0.0 elapsed 45.8
+M F main 11 end states free simultaneous joint extra 0.0 elapsed 45.9
+M F main 11 end states free simultaneous markers extra 0.0 elapsed 46.0
+M F main 11 end states free simultaneous matched extra 0.0279 elapsed 46.3
+M F main 11 end states free simultaneous matched_age extra 0.0131 elapsed 46.6
+M F main 11 end states free simultaneous all extra 0.0688 elapsed 48.0
+M F main 11 end states free marginal three extra 0.0 elapsed 48.2
+M F main 11 end states free marginal fifteen extra 0.0 elapsed 48.2
+M F main 11 end states free marginal joint extra 0.1265 elapsed 49.7
+M F main 11 end states free marginal markers extra 0.0 elapsed 49.7
+M F main 11 end states free marginal matched extra 0.0505 elapsed 50.0
+M F main 11 end states free marginal matched_age extra 0.0266 elapsed 50.3
+M F main 11 end states free marginal all extra 0.1701 elapsed 51.8
+M F main 11 end states majority simultaneous three extra 0.0 elapsed 52.0
+M F main 11 end states majority simultaneous fifteen extra 0.0 elapsed 52.0
+M F main 11 end states majority simultaneous joint extra 0.0374 elapsed 53.6
+M F main 11 end states majority simultaneous markers extra 0.0 elapsed 53.7
+M F main 11 end states majority simultaneous matched extra 0.1067 elapsed 54.0
+M F main 11 end states majority simultaneous matched_age extra 0.1041 elapsed 54.4
+M F main 11 end states majority simultaneous all extra 0.1276 elapsed 56.1
+M F main 11 end states majority marginal three extra 0.0 elapsed 56.3
+M F main 11 end states majority marginal fifteen extra 0.0459 elapsed 56.9
+M F main 11 end states majority marginal joint extra 0.1624 elapsed 58.5
+M F main 11 end states majority marginal markers extra 0.0 elapsed 58.6
+M F main 11 end states majority marginal matched extra 0.1298 elapsed 59.0
+M F main 11 end states majority marginal matched_age extra 0.1176 elapsed 59.3
+M F main 11 end states majority marginal all extra 0.2308 elapsed 61.0
+M F main 11 end states dominant simultaneous three extra 0.0 elapsed 61.2
+M F main 11 end states dominant simultaneous fifteen extra 0.0395 elapsed 61.8
+M F main 11 end states dominant simultaneous joint extra 0.1838 elapsed 63.5
+M F main 11 end states dominant simultaneous markers extra 0.0 elapsed 63.6
+M F main 11 end states dominant simultaneous matched extra 0.081 elapsed 64.0
+M F main 11 end states dominant simultaneous matched_age extra 0.0174 elapsed 64.2
+M F main 11 end states dominant simultaneous all extra 0.1995 elapsed 66.0
+M F main 11 end states dominant marginal three extra 0.0 elapsed 66.1
+M F main 11 end states dominant marginal fifteen extra 0.1402 elapsed 66.8
+M F main 11 end states dominant marginal joint extra 0.2996 elapsed 68.4
+M F main 11 end states dominant marginal markers extra 0.0199 elapsed 70.0
+M F main 11 end states dominant marginal matched extra 0.105 elapsed 70.3
+M F main 11 end states dominant marginal matched_age extra 0.0318 elapsed 70.6
+M F main 11 end states dominant marginal all extra 0.3076 elapsed 72.1
+M F main 11 end fine_bg free simultaneous three extra 0.0 elapsed 72.2
+M F main 11 end fine_bg free simultaneous fifteen extra 0.0 elapsed 72.2
+M F main 11 end fine_bg free simultaneous joint extra 0.0 elapsed 72.3
+M F main 11 end fine_bg free simultaneous markers extra 0.0 elapsed 72.4
+M F main 11 end fine_bg free simultaneous matched extra 0.0078 elapsed 72.6
+M F main 11 end fine_bg free simultaneous matched_age extra 0.0 elapsed 72.6
+M F main 11 end fine_bg free simultaneous all extra 0.0585 elapsed 74.3
+M F main 11 end fine_bg free marginal three extra 0.0 elapsed 74.4
+M F main 11 end fine_bg free marginal fifteen extra 0.0 elapsed 74.4
+M F main 11 end fine_bg free marginal joint extra 0.1081 elapsed 76.0
+M F main 11 end fine_bg free marginal markers extra 0.0 elapsed 76.1
+M F main 11 end fine_bg free marginal matched extra 0.0301 elapsed 76.3
+M F main 11 end fine_bg free marginal matched_age extra 0.0074 elapsed 76.5
+M F main 11 end fine_bg free marginal all extra 0.1574 elapsed 78.2
+M F main 11 end fine_bg majority simultaneous three extra 0.0 elapsed 78.3
+M F main 11 end fine_bg majority simultaneous fifteen extra 0.0 elapsed 78.4
+M F main 11 end fine_bg majority simultaneous joint extra 0.0206 elapsed 80.3
+M F main 11 end fine_bg majority simultaneous markers extra 0.0 elapsed 80.5
+M F main 11 end fine_bg majority simultaneous matched extra 0.0815 elapsed 80.8
+M F main 11 end fine_bg majority simultaneous matched_age extra 0.0836 elapsed 81.0
+M F main 11 end fine_bg majority simultaneous all extra 0.1081 elapsed 83.3
+M F main 11 end fine_bg majority marginal three extra 0.0 elapsed 83.4
+M F main 11 end fine_bg majority marginal fifteen extra 0.0331 elapsed 84.1
+M F main 11 end fine_bg majority marginal joint extra 0.1509 elapsed 86.1
+M F main 11 end fine_bg majority marginal markers extra 0.0 elapsed 86.2
+M F main 11 end fine_bg majority marginal matched extra 0.1041 elapsed 86.5
+M F main 11 end fine_bg majority marginal matched_age extra 0.0971 elapsed 86.7
+M F main 11 end fine_bg majority marginal all extra 0.2182 elapsed 88.8
+M F main 11 end fine_bg dominant simultaneous three extra 0.0 elapsed 88.9
+M F main 11 end fine_bg dominant simultaneous fifteen extra 0.0146 elapsed 89.5
+M F main 11 end fine_bg dominant simultaneous joint extra 0.1551 elapsed 91.5
+M F main 11 end fine_bg dominant simultaneous markers extra 0.0 elapsed 91.6
+M F main 11 end fine_bg dominant simultaneous matched extra 0.0523 elapsed 91.9
+M F main 11 end fine_bg dominant simultaneous matched_age extra 0.0 elapsed 91.9
+M F main 11 end fine_bg dominant simultaneous all extra 0.1731 elapsed 93.9
+M F main 11 end fine_bg dominant marginal three extra 0.0 elapsed 94.0
+M F main 11 end fine_bg dominant marginal fifteen extra 0.1095 elapsed 94.6
+M F main 11 end fine_bg dominant marginal joint extra 0.2786 elapsed 96.9
+M F main 11 end fine_bg dominant marginal markers extra 0.0 elapsed 97.0
+M F main 11 end fine_bg dominant marginal matched extra 0.0762 elapsed 97.3
+M F main 11 end fine_bg dominant marginal matched_age extra 0.0074 elapsed 97.5
+M F main 11 end fine_bg dominant marginal all extra 0.2858 elapsed 99.8
+paired_primary.tsv (168, 17)
+paired_primary_proof.tsv.gz (2190, 11)
+paired_primary_observations.tsv.gz (4152, 15)
+paired_primary_outer.tsv.gz (2392, 12)
+exit 0 at 2026-12-18T23:48:08Z

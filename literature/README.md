@@ -81,3 +81,15 @@ The [variant study](../investigations/variant/README.md) relates to Cole's inter
 ## Sequence, enzyme and reference controls
 
 [Primary sources and assessment](sequence.md) cover DNMT and TET sequence preferences, independent measures of 5hmCG and strand asymmetry, EM-seq controls, the NSD1 perturbation and the manufacturer and genome browser sources for GRCm38 patch coverage.
+
+## Nuclear RNA over long genes
+
+[RNA and chromatin report](../investigations/long_genes/README.md) · [Introns, junctions and DNA](../investigations/long_genes/relative.md) · [Indexed references](long_transcription.tsv).
+
+[Fursova et al., Genes & Development 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8091973/) examined Pol II with its different phosphorylation states after Bap1 loss in embryonic stem cells. In Fig. 3 the promoter Ser5P reduction exceeded the decrease in total polymerase. The gene-body Ser2P decrease was comparable to that of total polymerase. This supports an early-transcription hypothesis in that system. The RNA ratios here do not measure those states. [King et al., Nature 2013](https://doi.org/10.1038/nature12504) observed a length-dependent change in start-region vs body Pol II with topoisomerase inhibition in cultured neurons, with lower signal across the long gene bodies in Fig. 3b. Even impaired entry into elongation can reduce signal throughout a body. A near-zero distal change relative to proximal signal cannot rule this out.
+
+[Boxer et al., Molecular Cell 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6982532/) compared last and first introns, unspliced RNA and elongation rates under MeCP2 perturbation (Fig. 5 and Fig. S4). They directly measured the displacement of a transcription wave in mouse forebrain at a subset of long genes. That measurement can distinguish changes in velocity better than a nuclear RNA profile. Neither their genotype nor tissue reproduces the Bap1 experiment. For our mapping the [STAR manual, section on splice junctions](https://github.com/alexdobin/STAR/blob/master/extras/doc-latex/STARmanual.tex#L2329-L2358) specifies one-based intronic boundaries, strand, support from uniquely mapped reads and output filters. I confirmed sample-level counts from the original BAM files at selected loci.
+
+## The chemical states of the two strands
+
+[Reference enzyme measurements and opposing explanations](../reviews/strand_biology/literature.md), [references with figures and identifiers](../reviews/strand_biology/references.tsv), [primary biochemical controls](../reviews/strand_biology/enzymes.md), [literature-based predictions tested in the lab data](../investigations/evoc_strands/specificity.md) and [remaining limitations](../reviews/strand_biology/tests.md). These include the distinction between a population strand difference and the joint states read on individual duplexes. The same-age [independent reprocessing](../investigations/nanopore/README.md) of marginal positions does not reconstruct the original duplex calls.

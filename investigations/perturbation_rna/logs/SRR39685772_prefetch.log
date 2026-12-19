@@ -1,0 +1,74 @@
+curl --fail --silent --show-error --location --retry 2 --retry-connrefused --connect-timeout 30 --continue-at - --max-time 3600 --speed-limit 200000 --speed-time 60 --output /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39685772/SRR39685772
+SRR39685772.sra 1020405115 55386115bf4851fcda9b591f5fa329ba
+2026-12-19T01:32:04 vdb-validate.3.4.1 info: Database 'SRR39685772.sra' metadata: md5 ok
+2026-12-19T01:32:04 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-19T01:32:04 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-19T01:32:05 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-19T01:32:08 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-19T01:32:08 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok
+2026-12-19T01:32:08 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-19T01:32:08 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-19T01:32:08 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-19T01:32:08 vdb-validate.3.4.1 info: Database 'SRR39685772.sra' is consistent
+Decoding legacy spot range 1 5000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '1', '--maxSpotId', '5000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177735986, 'Q30_R1': 0.960735, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174677882, 'Q30_R2': 0.944205, 'lengths_R2': {'37': 5000000}}
+Verified legacy range 1 5000000 {'spots_1_5000000_R1.fastq.gz': '978de356d214c8e170195dad74d587065a7b5c384344d0fd08424216ee794d48', 'spots_1_5000000_R2.fastq.gz': '12d81f91639616f12ffad3a3fb9621d37cd05518ae6e1e6a6b05b6785f1df799'}
+Decoding legacy spot range 5000001 10000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '5000001', '--maxSpotId', '10000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177806793, 'Q30_R1': 0.961118, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174578152, 'Q30_R2': 0.943666, 'lengths_R2': {'37': 5000000}}
+Verified legacy range 5000001 10000000 {'spots_5000001_10000000_R1.fastq.gz': '51686eb89e699fe41010632e29618c5cd735d0e01e2618164800355c280f5e44', 'spots_5000001_10000000_R2.fastq.gz': 'a3469a2d07dc86d068f6934385acc92109e78018a998dcc9e4a1fe54fbeae390'}
+Decoding legacy spot range 10000001 15000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '10000001', '--maxSpotId', '15000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 178017004, 'Q30_R1': 0.962254, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174384280, 'Q30_R2': 0.942618, 'lengths_R2': {'37': 5000000}}
+Verified legacy range 10000001 15000000 {'spots_10000001_15000000_R1.fastq.gz': '782b6ffcebe5c179b2c3ee9f5969afa157efc6d99555d05ca99c528bdab3dd78', 'spots_10000001_15000000_R2.fastq.gz': '0b9e82ff2d0dbf47e5b9c130c39e7f7768afdaf49d2cc7c3cde3e770608191a3'}
+Decoding legacy spot range 15000001 20000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '15000001', '--maxSpotId', '20000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177819628, 'Q30_R1': 0.961187, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174459940, 'Q30_R2': 0.943027, 'lengths_R2': {'37': 5000000}}
+Verified legacy range 15000001 20000000 {'spots_15000001_20000000_R1.fastq.gz': '4e3d1a52d397fc68c109b9b8f243bad8533c62b4cde77a8e17cb81787be8fb09', 'spots_15000001_20000000_R2.fastq.gz': '1e17b7f10496c103b8d9f0d6ab03eb0a07359f2df2de456e82f6038b79a98e8c'}
+Decoding legacy spot range 20000001 25000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '20000001', '--maxSpotId', '25000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177542970, 'Q30_R1': 0.959692, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174505835, 'Q30_R2': 0.943275, 'lengths_R2': {'37': 5000000}}
+Verified legacy range 20000001 25000000 {'spots_20000001_25000000_R1.fastq.gz': '7332b5fd6f7706e6eea19c4841b004cec8fc5c914300a956d967a8d3cc649179', 'spots_20000001_25000000_R2.fastq.gz': 'd6f869d271d09fba933489872bbb356487a89304ee9d601f2de19ca972fdbb0a'}
+Decoding legacy spot range 25000001 30000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '25000001', '--maxSpotId', '30000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+SRR39685772.sra 1020405115 55386115bf4851fcda9b591f5fa329ba
+2026-12-19T01:43:09 vdb-validate.3.4.1 info: Database 'SRR39685772.sra' metadata: md5 ok
+2026-12-19T01:43:09 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-19T01:43:09 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-19T01:43:10 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-19T01:43:13 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-19T01:43:13 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok
+2026-12-19T01:43:13 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-19T01:43:13 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-19T01:43:13 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-19T01:43:13 vdb-validate.3.4.1 info: Database 'SRR39685772.sra' is consistent
+Reused verified legacy spot range 1 5000000
+Reused verified legacy spot range 5000001 10000000
+Reused verified legacy spot range 10000001 15000000
+Reused verified legacy spot range 15000001 20000000
+Reused verified legacy spot range 20000001 25000000
+Decoding legacy spot range 25000001 30000000
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '25000001', '--maxSpotId', '30000000', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 5000000 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177780526, 'Q30_R1': 0.960976, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174346972, 'Q30_R2': 0.942416, 'lengths_R2': {'37': 5000000}}
+Verified legacy range 25000001 30000000 {'spots_25000001_30000000_R1.fastq.gz': '20e4055a530e8e20f44c4ade5d966c7de2cb99ef2df28bf6c1f593d61cfd7852', 'spots_25000001_30000000_R2.fastq.gz': '95cebfc3f7bc662db00b843b722f5ba0b31692c75b05da65200c503cdb53ff84'}
+Decoding legacy spot range 30000001 34939232
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '30000001', '--maxSpotId', '34939232', '/data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra']
+Read 4939232 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+Written 4939232 spots for /data2/codex/work/scratch/perturbation_rna/SRR39685772/SRR39685772.sra
+{'pairs': 4939232, 'bases_R1': 182751584, 'q30_bases_R1': 175767813, 'Q30_R1': 0.961785, 'lengths_R1': {'37': 4939232}, 'bases_R2': 182751584, 'q30_bases_R2': 172281058, 'Q30_R2': 0.942706, 'lengths_R2': {'37': 4939232}}
+Verified legacy range 30000001 34939232 {'spots_30000001_34939232_R1.fastq.gz': '0cf5ffceba2790d693bc41cc00e0cc6ca8c25f64bdd623268743d2a027f6c14e', 'spots_30000001_34939232_R2.fastq.gz': 'f52cdbf7f6b5773fb577d57853358477767414b095d2e3762baa9dde56a698df'}
+Combined verified legacy spot ranges 7 34939232 2585503168
+validated decode {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'full_qc': {'pairs': 34939232, 'bases_R1': 1292751584, 'bases_R2': 1292751584, 'q30_bases_R1': 1242470720, 'q30_bases_R2': 1219234119, 'lengths_R1': {'37': 34939232}, 'lengths_R2': {'37': 34939232}, 'Q30_R1': 0.9611055483340255, 'Q30_R2': 0.9431310192074768, 'chunks': [{'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 1, 'last': 5000000, 'qc': {'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177735986, 'Q30_R1': 0.960735, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174677882, 'Q30_R2': 0.944205, 'lengths_R2': {'37': 5000000}}, 'hashes': {'spots_1_5000000_R1.fastq.gz': '978de356d214c8e170195dad74d587065a7b5c384344d0fd08424216ee794d48', 'spots_1_5000000_R2.fastq.gz': '12d81f91639616f12ffad3a3fb9621d37cd05518ae6e1e6a6b05b6785f1df799'}}, {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 5000001, 'last': 10000000, 'qc': {'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177806793, 'Q30_R1': 0.961118, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174578152, 'Q30_R2': 0.943666, 'lengths_R2': {'37': 5000000}}, 'hashes': {'spots_5000001_10000000_R1.fastq.gz': '51686eb89e699fe41010632e29618c5cd735d0e01e2618164800355c280f5e44', 'spots_5000001_10000000_R2.fastq.gz': 'a3469a2d07dc86d068f6934385acc92109e78018a998dcc9e4a1fe54fbeae390'}}, {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 10000001, 'last': 15000000, 'qc': {'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 178017004, 'Q30_R1': 0.962254, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174384280, 'Q30_R2': 0.942618, 'lengths_R2': {'37': 5000000}}, 'hashes': {'spots_10000001_15000000_R1.fastq.gz': '782b6ffcebe5c179b2c3ee9f5969afa157efc6d99555d05ca99c528bdab3dd78', 'spots_10000001_15000000_R2.fastq.gz': '0b9e82ff2d0dbf47e5b9c130c39e7f7768afdaf49d2cc7c3cde3e770608191a3'}}, {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 15000001, 'last': 20000000, 'qc': {'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177819628, 'Q30_R1': 0.961187, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174459940, 'Q30_R2': 0.943027, 'lengths_R2': {'37': 5000000}}, 'hashes': {'spots_15000001_20000000_R1.fastq.gz': '4e3d1a52d397fc68c109b9b8f243bad8533c62b4cde77a8e17cb81787be8fb09', 'spots_15000001_20000000_R2.fastq.gz': '1e17b7f10496c103b8d9f0d6ab03eb0a07359f2df2de456e82f6038b79a98e8c'}}, {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 20000001, 'last': 25000000, 'qc': {'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177542970, 'Q30_R1': 0.959692, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174505835, 'Q30_R2': 0.943275, 'lengths_R2': {'37': 5000000}}, 'hashes': {'spots_20000001_25000000_R1.fastq.gz': '7332b5fd6f7706e6eea19c4841b004cec8fc5c914300a956d967a8d3cc649179', 'spots_20000001_25000000_R2.fastq.gz': 'd6f869d271d09fba933489872bbb356487a89304ee9d601f2de19ca972fdbb0a'}}, {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 25000001, 'last': 30000000, 'qc': {'pairs': 5000000, 'bases_R1': 185000000, 'q30_bases_R1': 177780526, 'Q30_R1': 0.960976, 'lengths_R1': {'37': 5000000}, 'bases_R2': 185000000, 'q30_bases_R2': 174346972, 'Q30_R2': 0.942416, 'lengths_R2': {'37': 5000000}}, 'hashes': {'spots_25000001_30000000_R1.fastq.gz': '20e4055a530e8e20f44c4ade5d966c7de2cb99ef2df28bf6c1f593d61cfd7852', 'spots_25000001_30000000_R2.fastq.gz': '95cebfc3f7bc662db00b843b722f5ba0b31692c75b05da65200c503cdb53ff84'}}, {'archive_md5': '55386115bf4851fcda9b591f5fa329ba', 'first': 30000001, 'last': 34939232, 'qc': {'pairs': 4939232, 'bases_R1': 182751584, 'q30_bases_R1': 175767813, 'Q30_R1': 0.961785, 'lengths_R1': {'37': 4939232}, 'bases_R2': 182751584, 'q30_bases_R2': 172281058, 'Q30_R2': 0.942706, 'lengths_R2': {'37': 4939232}}, 'hashes': {'spots_30000001_34939232_R1.fastq.gz': '0cf5ffceba2790d693bc41cc00e0cc6ca8c25f64bdd623268743d2a027f6c14e', 'spots_30000001_34939232_R2.fastq.gz': 'f52cdbf7f6b5773fb577d57853358477767414b095d2e3762baa9dde56a698df'}}]}, 'decoder': 'legacy_chunks', 'hashes': {'sra_R1.fastq.gz': '1eea627e9915be2562ca98273034a52df562b0ab37d986e827352db25b11cd0d', 'sra_R2.fastq.gz': 'ba788bf00004183543e140784272990dea5d76b29f367f3a67913a31e0094309'}}

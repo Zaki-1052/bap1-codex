@@ -1,0 +1,54 @@
+Sat Dec 19 01:30:55 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  958G   67G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python response_summary.py exact_words 
+exact_words exact gain {'version': 'exact', 'group': 'gain', 'dyads_min': np.int64(492361), 'dyads_max': np.int64(518108), 'tiles_min': np.int64(74416), 'tiles_max': np.int64(78359)}
+exact_words exact loss {'version': 'exact', 'group': 'loss', 'dyads_min': np.int64(94188), 'dyads_max': np.int64(98640), 'tiles_min': np.int64(14272), 'tiles_max': np.int64(15023)}
+exact_words exact gain_both {'version': 'exact', 'group': 'gain_both', 'dyads_min': np.int64(25924), 'dyads_max': np.int64(27121), 'tiles_min': np.int64(3062), 'tiles_max': np.int64(3195)}
+exact_words exact gain_neither {'version': 'exact', 'group': 'gain_neither', 'dyads_min': np.int64(339603), 'dyads_max': np.int64(358101), 'tiles_min': np.int64(53560), 'tiles_max': np.int64(56500)}
+exact_words exact gain_ac_loss {'version': 'exact', 'group': 'gain_ac_loss', 'dyads_min': np.int64(44144), 'dyads_max': np.int64(45026), 'tiles_min': np.int64(6749), 'tiles_max': np.int64(6866)}
+exact_words exact gain_ac {'version': 'exact', 'group': 'gain_ac', 'dyads_min': np.int64(69625), 'dyads_max': np.int64(73647), 'tiles_min': np.int64(9680), 'tiles_max': np.int64(10230)}
+exact_words exact loss_ac {'version': 'exact', 'group': 'loss_ac', 'dyads_min': np.int64(14205), 'dyads_max': np.int64(15157), 'tiles_min': np.int64(2115), 'tiles_max': np.int64(2265)}
+exact_words exact loss_ac_loss {'version': 'exact', 'group': 'loss_ac_loss', 'dyads_min': np.int64(18023), 'dyads_max': np.int64(18641), 'tiles_min': np.int64(2778), 'tiles_max': np.int64(2895)}
+outcome                         H_adult  total_P12  total_adult  total_interaction  total_normal
+version group        variable                                                                   
+exact   gain         A_align     0.0083     0.0313       0.2899             0.2586        0.2369
+                     TET_align   0.0011     0.0017       0.0442             0.0425       -0.0699
+        gain_ac      A_align     0.0775    -0.0015       0.4553             0.4568        0.2392
+                     TET_align  -0.0004    -0.0173       0.0447             0.0620       -0.0652
+        gain_ac_loss A_align    -0.1181     0.0246      -0.0218            -0.0464        0.1567
+                     TET_align  -0.0232    -0.0071       0.0289             0.0360       -0.1216
+        gain_both    A_align     0.0679    -0.0045       0.5210             0.5256        0.2337
+                     TET_align  -0.0015    -0.0482       0.0712             0.1194       -0.1136
+        gain_neither A_align    -0.0064     0.0359       0.2436             0.2077        0.2434
+                     TET_align  -0.0041    -0.0020       0.0228             0.0249       -0.0669
+        loss         A_align    -0.0236     0.0149       0.0463             0.0313        0.1688
+                     TET_align   0.0522     0.0234       0.1248             0.1014       -0.1315
+        loss_ac      A_align    -0.0859     0.1789      -0.1169            -0.2959        0.2940
+                     TET_align   0.0031    -0.0198       0.0255             0.0452       -0.1136
+        loss_ac_loss A_align    -0.1310     0.0769       0.1315             0.0547        0.1631
+                     TET_align  -0.0022     0.0599       0.1894             0.1295       -0.2141
+	Command being timed: "/data2/codex/work/environments/astra/bin/python response_summary.py exact_words"
+	User time (seconds): 2.83
+	System time (seconds): 0.14
+	Percent of CPU this job got: 48%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 196892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 31529
+	Voluntary context switches: 3
+	Involuntary context switches: 257
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:31:01 UTC 2026

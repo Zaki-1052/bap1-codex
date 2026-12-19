@@ -1,0 +1,16 @@
+2026-12-18T20:48:18Z
+cwd /data2/codex
+run taskset -c 27 bash research/investigations/tet_reference/code/quality.sh SRR13665291 
+13bda16979cbef04a3a0372a39b4ecf4d4edc0841b098507dd27f8db58116f6a  research/investigations/tet_reference/code/quality.sh
++ tmp=/data2/codex/work/scratch/tet_reference
++ dest=/data2/codex/work/retained/tet_reference
++ tool=/data2/codex/work/scratch/tet_reference/quality
++ ulimit -c 0
++ run=SRR13665291
++ out=/data2/codex/work/retained/tet_reference/SRR13665291.qual
++ [[ SRR13665291 == SRR13665298 ]]
++ [[ SRR13665291 == SRR13665292 ]]
++ /data2/codex/work/scratch/tet_reference/quality /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/reference_data/mm10.fa /data2/codex/work/downloads/tet_reference/SRR13665291.prefix /data2/codex/work/retained/tet_reference/SRR13665291.qual.tmp
+all exact 898975, passed Q20 866268
++ mv /data2/codex/work/retained/tet_reference/SRR13665291.qual.tmp /data2/codex/work/retained/tet_reference/SRR13665291.qual
+exit 0 at 2026-12-18T20:49:08Z

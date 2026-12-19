@@ -1,0 +1,22 @@
+2026-12-18T21:14:27Z
+cwd /data2/codex
+run taskset -c 27 bash research/investigations/tet_reference/code/quality.sh SRR13665292 
+13bda16979cbef04a3a0372a39b4ecf4d4edc0841b098507dd27f8db58116f6a  research/investigations/tet_reference/code/quality.sh
++ tmp=/data2/codex/work/scratch/tet_reference
++ dest=/data2/codex/work/retained/tet_reference
++ tool=/data2/codex/work/scratch/tet_reference/quality
++ ulimit -c 0
++ run=SRR13665292
++ out=/data2/codex/work/retained/tet_reference/SRR13665292.qual
++ [[ SRR13665292 == SRR13665298 ]]
++ [[ SRR13665292 == SRR13665292 ]]
++ cd /data2/codex/work/scratch/tet_reference
++ export TMPDIR=/data2/codex/work/scratch/tet_reference NCBI_SETTINGS=/data2/codex/work/scratch/tet_reference/ncbi_settings HOME=/data2/codex/work/scratch/tet_reference
++ TMPDIR=/data2/codex/work/scratch/tet_reference
++ NCBI_SETTINGS=/data2/codex/work/scratch/tet_reference/ncbi_settings
++ HOME=/data2/codex/work/scratch/tet_reference
++ /data2/codex/work/scratch/tet_reference/quality /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/reference_data/mm10.fa vdb /data2/codex/work/retained/tet_reference/SRR13665292.qual.tmp
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump /data2/codex/work/scratch/tet_reference/SRR13665292.sra -R 1-7000000 -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading
+all exact 1029943, passed Q20 1024851
++ mv /data2/codex/work/retained/tet_reference/SRR13665292.qual.tmp /data2/codex/work/retained/tet_reference/SRR13665292.qual
+exit 0 at 2026-12-18T21:16:01Z

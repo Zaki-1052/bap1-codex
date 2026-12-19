@@ -1,0 +1,114 @@
+2026-12-18T23:25:59Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/panels.py 
+Context main anchor 50091
+Context wide anchor 50091
+Context buffer anchor 40261
+Context partial anchor 62294
+Context distant anchor 37808
+support.tsv (240, 13)
+source_mapping.parquet (993605, 9) 4ba728db302792da6aea7e49538f923e376292c558b3a797c44f28e00fec0423
+panels.parquet (1430, 16) 751240011e0217bce8bbb5e0e511d3e3cebad8fcd9b546aec6387ddf5b7ccc8f
+mode split       name source  total  any_atlas  visible  excluded_many  number  total_25kb  element_25kb  near_tss  max_dist
+main    11      G_all  tiles  83834      30581    17200              9   17191       26572         10967      1093       250
+main    11     G_both  tiles   3259       1695     1092              0    1092        2347           953        63       250
+main    11  G_neither  tiles  61478      20952    11184              8   11176       23401          8036       710       250
+main    11   G_acloss  tiles   7158       3105     1769              0    1769        4011          1375       107       250
+main    11     G_rest  tiles  76676      27476    15431              9   15422       25383         10106       986       250
+main    11     GD_all  tiles  56805      19933    11076              5   11071       21651          7921         2       250
+main    11    GD_both  tiles   1958       1030      650              0     650        1466           585         0       250
+main    11 GD_neither  tiles  42588      13931     7360              5    7355       18932          5763         2       250
+main    11  GD_acloss  tiles   4789       2015     1130              0    1130        2922           935         0       250
+main    11    GD_rest  tiles  52016      17918     9946              5    9941       20592          7266         2       250
+main    11      L_all  tiles  16318       7548     4020              2    4018        7702          2868       339       250
+main    11     L_both  tiles    333        130       69              0      69         297            68         1       250
+main    11  L_neither  tiles  12756       6040     3177              1    3176        6432          2301       310       250
+main    11   L_acloss  tiles   3043       1716      893              0     893        2124           783        64       250
+main    11     L_rest  tiles  13275       5832     3127              2    3125        6142          2180       275       250
+main    11     LD_all  tiles   9691       4306     2162              2    2160        5381          1739         0       250
+main    11    LD_both  tiles    230         90       49              0      49         207            48         0       250
+main    11 LD_neither  tiles   7335       3343     1635              1    1634        4356          1321         0       250
+main    11  LD_acloss  tiles   1905       1091      545              0     545        1462           498         0       250
+main    11    LD_rest  tiles   7786       3215     1617              2    1615        4173          1269         0       250
+main    11     R_gain   ring    144         86       69              0      69         143            69         1       250
+main    11    R_below   ring    557        387      306              0     306         542           304        24       250
+main    11    RD_gain   ring    100         59       45              0      45          99            45         0       250
+main    11   RD_below   ring    317        255      203              0     203         313           201         0       250
+F zero state-group totals 2
+M zero state-group totals 0
+both zero state-group totals 0
+normal.tsv.gz (4290, 41)
+libraries.tsv.gz (8580, 16)
+effects.tsv.gz (8580, 35)
+contrasts.tsv.gz (1500, 26)
+      name  number  ctrl_relative  mut_relative  effect     lo     hi  march   july  permutations
+     G_all   17191          0.295         0.299   0.021 -0.169  0.210 -0.107  0.148           328
+    G_both    1092          0.293         0.370   0.335  0.159  0.512  0.198  0.472             6
+ G_neither   11176          0.292         0.281  -0.055 -0.253  0.142 -0.182  0.072           238
+  G_acloss    1769          0.361         0.298  -0.279 -0.422 -0.137 -0.363 -0.195             2
+    G_rest   15422          0.288         0.300   0.059 -0.139  0.258 -0.074  0.193           216
+    GD_all   11071          0.280         0.283   0.014 -0.176  0.204 -0.115  0.143           352
+   GD_both     650          0.294         0.373   0.341  0.181  0.502  0.208  0.474             4
+GD_neither    7355          0.273         0.262  -0.060 -0.260  0.141 -0.189  0.070           224
+ GD_acloss    1130          0.341         0.282  -0.275 -0.423 -0.127 -0.369 -0.182             2
+   GD_rest    9941          0.273         0.283   0.051 -0.147  0.249 -0.082  0.184           230
+     L_all    4018          1.544         1.419  -0.122 -0.218 -0.026 -0.131 -0.114            12
+    L_both      69          0.752         1.028   0.452  0.299  0.606  0.378  0.526             2
+ L_neither    3176          1.690         1.512  -0.160 -0.258 -0.063 -0.162 -0.158             2
+  L_acloss     893          1.860         1.336  -0.477 -0.598 -0.356 -0.455 -0.499             2
+    L_rest    3125          1.454         1.442  -0.012 -0.106  0.083 -0.031  0.008           314
+    LD_all    2160          1.670         1.528  -0.128 -0.227 -0.030 -0.132 -0.124            12
+   LD_both      49          0.722         1.003   0.474  0.309  0.639  0.426  0.523             2
+LD_neither    1634          1.835         1.617  -0.182 -0.283 -0.082 -0.179 -0.186             2
+ LD_acloss     545          1.936         1.382  -0.486 -0.609 -0.363 -0.462 -0.510             2
+   LD_rest    1615          1.580         1.576  -0.003 -0.100  0.094 -0.017  0.011           380
+    R_gain      69          0.303         0.518   0.775  0.642  0.908  0.628  0.921             2
+   R_below     306          2.016         2.000  -0.012 -0.102  0.079 -0.002 -0.022           304
+   RD_gain      45          0.351         0.652   0.893  0.747  1.039  0.754  1.032             2
+  RD_below     203          2.422         2.345  -0.047 -0.142  0.048 -0.039 -0.054           112
+     kind                                   name   arm    n1    n2  effect     lo     hi  march   july  permutations
+   target                        R_gain__R_below fixed    69   306   0.786  0.628  0.945  0.630  0.943             2
+   target                      RD_gain__RD_below fixed    45   203   0.940  0.787  1.093  0.794  1.086             2
+   target                      G_both__G_neither fixed  1092 11176   0.390  0.329  0.452  0.380  0.400             2
+   target                    GD_both__GD_neither fixed   650  7355   0.401  0.335  0.467  0.398  0.404             2
+   target                       L_acloss__L_rest fixed   893  3125  -0.465 -0.543 -0.387 -0.423 -0.507             2
+   target                     LD_acloss__LD_rest fixed   545  1615  -0.483 -0.565 -0.401 -0.445 -0.521             2
+   target                           G_all__L_all fixed 17191  4018   0.143 -0.069  0.354  0.024  0.262            66
+   target                       G_both__L_acloss fixed  1092   893   0.812  0.587  1.037  0.653  0.971             2
+   target                       G_acloss__G_rest fixed  1769 15422  -0.339 -0.446 -0.232 -0.289 -0.388             2
+   target                      L_both__L_neither fixed    69  3176   0.613  0.506  0.720  0.541  0.685             2
+     pair     P14mat_vs_P63mat__P63mat_vs_P14mat     F   500   500   0.471  0.269  0.673  0.292  0.650             4
+     pair   P14diff_vs_P63mat__P63mat_vs_P14diff     F   500   500   0.582  0.326  0.838  0.395  0.769             4
+     pair   P14diff_vs_P14mat__P14mat_vs_P14diff     F   500   500   0.229 -0.090  0.548  0.075  0.383            50
+     pair     P07mat_vs_P14mat__P14mat_vs_P07mat     F   500   500   0.262 -0.115  0.639  0.112  0.411            62
+     pair     P07mat_vs_P63mat__P63mat_vs_P07mat     F   500   500   0.562  0.277  0.848  0.362  0.763             4
+     pair P07diff_vs_P14diff__P14diff_vs_P07diff     F   500   500   0.479  0.266  0.693  0.391  0.567             2
+     pair     P07pro_vs_P63mat__P63mat_vs_P07pro     F   500   500   0.519  0.294  0.743  0.359  0.678             2
+     pair     P07pro_vs_P07mat__P07mat_vs_P07pro     F   500   500   0.246  0.164  0.327  0.232  0.259             2
+     pair     P14mat_vs_P63mat__P63mat_vs_P14mat     M   500   500   0.428  0.249  0.607  0.259  0.598             2
+     pair   P14diff_vs_P63mat__P63mat_vs_P14diff     M   500   500   0.510  0.255  0.765  0.306  0.713             4
+     pair   P14diff_vs_P14mat__P14mat_vs_P14diff     M   500   500   0.173 -0.125  0.472  0.044  0.302            90
+     pair     P07mat_vs_P14mat__P14mat_vs_P07mat     M   500   500   0.211 -0.213  0.635  0.040  0.382           114
+     pair     P07mat_vs_P63mat__P63mat_vs_P07mat     M   500   500   0.595  0.320  0.870  0.380  0.810             4
+     pair P07diff_vs_P14diff__P14diff_vs_P07diff     M   500   500   0.416  0.231  0.601  0.344  0.488             2
+     pair     P07pro_vs_P63mat__P63mat_vs_P07pro     M   500   500   0.484  0.254  0.713  0.326  0.641             2
+     pair     P07pro_vs_P07mat__P07mat_vs_P07pro     M   500   500   0.195  0.113  0.277  0.167  0.224             2
+published           GC_mature_P63__GC_mature_P14 fixed   161   119   0.058 -0.047  0.163  0.142 -0.025           102
+published             GC_mature_P63__GC_diff_P14 fixed   161   260  -0.244 -0.439 -0.049 -0.094 -0.394            12
+published          GC_mature_P14__GC_mature_P4P7 fixed   119   177  -0.343 -0.492 -0.194 -0.251 -0.435             2
+published              GC_diff_P14__GC_diff_P4P7 fixed   260   115  -0.081 -0.248  0.085 -0.091 -0.071           118
+published          GC_mature_P4P7__GCP_postnatal fixed   177   141   0.103 -0.168  0.374  0.173  0.033           138
+published           GC_mature_P63__GCP_postnatal fixed   161   141  -0.182 -0.647  0.282  0.063 -0.428           156
+exit 0 at 2026-12-18T23:26:43Z

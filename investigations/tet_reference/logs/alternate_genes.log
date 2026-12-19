@@ -1,0 +1,18 @@
+2026-12-18T21:44:04Z
+cwd /data2/codex
+run taskset -c 27 /data2/codex/work/environments/astra/bin/python research/investigations/tet_reference/code/alternate_genes.py 
+5a20b8f628b455bc501001661bf468c9a1d16e085c5d4311c1b38c7168c4f45c  research/investigations/tet_reference/code/alternate_genes.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+overlap 34 42
+term                    h      m      s   test  train
+control       fold                                   
+WT1_matched4  0    -0.691  1.143  0.452 -1.914 -2.997
+              1    -0.109 -0.263 -0.372 -2.212 -3.144
+WT2_matched4  0    -1.968  2.664  0.696 -1.914 -2.997
+              1    -1.244  0.999 -0.245 -2.212 -3.144
+both_matched6 0    -1.681  2.530  0.849 -1.914 -2.997
+              1     0.239 -0.007  0.232 -2.212 -3.144
+both_pooled   0    -1.045  1.285  0.240 -1.914 -2.997
+              1    -0.961  0.474 -0.487 -2.212 -3.144
+exit 0 at 2026-12-18T21:44:17Z

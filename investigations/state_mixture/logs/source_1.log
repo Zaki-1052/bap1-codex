@@ -1,0 +1,60 @@
+2026-12-18T23:26:44Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  941G   83G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/source.py 
+source_effects.tsv.gz (2880, 22)
+source_libraries.tsv.gz (2880, 22)
+     name        subset     n  control_count_share  effect     lo     hi
+    G_all           all 83834                1.000  -0.062 -0.358  0.235
+    G_all       matched 17191                0.369   0.014 -0.186  0.214
+    G_all     unmatched 66643                0.631  -0.105 -0.460  0.249
+    G_all   no_near_cre 53253                0.451  -0.141 -0.559  0.278
+    G_all near_excluded 13390                0.180  -0.014 -0.211  0.184
+   G_both           all  3259                1.000   0.280  0.066  0.495
+   G_both       matched  1092                0.457   0.336  0.158  0.514
+   G_both     unmatched  2167                0.543   0.233 -0.013  0.478
+   G_both   no_near_cre  1564                0.358   0.184 -0.117  0.484
+   G_both near_excluded   603                0.186   0.327  0.183  0.471
+G_neither           all 61478                1.000  -0.129 -0.442  0.184
+G_neither       matched 11176                0.350  -0.062 -0.271  0.148
+G_neither     unmatched 50302                0.650  -0.164 -0.535  0.207
+G_neither   no_near_cre 40526                0.468  -0.192 -0.628  0.244
+G_neither near_excluded  9776                0.182  -0.087 -0.294  0.120
+    L_all           all 16318                1.000  -0.127 -0.215 -0.039
+    L_all       matched  4018                0.491  -0.123 -0.217 -0.029
+    L_all     unmatched 12300                0.509  -0.131 -0.217 -0.044
+    L_all   no_near_cre  8770                0.269  -0.120 -0.220 -0.020
+    L_all near_excluded  3530                0.241  -0.141 -0.232 -0.051
+ L_acloss           all  3043                1.000  -0.485 -0.596 -0.374
+ L_acloss       matched   893                0.493  -0.482 -0.601 -0.364
+ L_acloss     unmatched  2150                0.507  -0.487 -0.592 -0.382
+ L_acloss   no_near_cre  1327                0.225  -0.471 -0.581 -0.360
+ L_acloss near_excluded   823                0.282  -0.501 -0.610 -0.392
+   L_rest           all 13275                1.000  -0.015 -0.105  0.074
+   L_rest       matched  3125                0.490  -0.011 -0.104  0.082
+   L_rest     unmatched 10150                0.510  -0.019 -0.111  0.073
+   L_rest   no_near_cre  7443                0.284  -0.032 -0.139  0.076
+   L_rest near_excluded  2707                0.226  -0.003 -0.095  0.090
+   R_gain           all   144                1.000   0.667  0.546  0.787
+   R_gain       matched    69                0.649   0.609  0.498  0.719
+   R_gain     unmatched    75                0.351   0.772  0.609  0.936
+   R_gain   no_near_cre    58                0.224   0.684  0.463  0.904
+   R_gain near_excluded    17                0.127   0.917  0.777  1.056
+  R_below           all   557                1.000  -0.016 -0.096  0.065
+  R_below       matched   306                0.706  -0.006 -0.094  0.081
+  R_below     unmatched   251                0.294  -0.038 -0.108  0.032
+  R_below   no_near_cre   170                0.068   0.091 -0.006  0.187
+  R_below near_excluded    81                0.226  -0.077 -0.161  0.008
+zero count library 0
+exit 0 at 2026-12-18T23:27:27Z

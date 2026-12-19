@@ -1,0 +1,38 @@
+2026-12-18T18:19:31Z
+cwd /data2/codex
+run bash research/investigations/tet_reference/code/decode.sh SRR13665300 fast 
+4dab7bfc2e1817faf592934240f7e558704d5a70265a09caf734caf3d7cdc5b4  research/investigations/tet_reference/code/decode.sh
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  945G   79G  93% /data2/codex/work
++ test -s /data2/codex/work/scratch/tet_reference/SRR13665300.sra
++ mkdir -p SRR13665300.calls
++ [[ fast == validate ]]
++ [[ fast == fast ]]
++ cmd=(fasterq-dump "$archive" --split-spot --stdout --seq-defline '@$ac.$si/$ri' --qual-defline '+' --skip-technical --threads 2 --temp "$root" --disk-limit 4294967296 --disk-limit-tmp 4294967296)
++ date -u
+Fri Dec 18 18:19:31 UTC 2026
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis fasterq-dump /data2/codex/work/scratch/tet_reference/SRR13665300.sra --split-spot --stdout --seq-defline '@$ac.$si/$ri' --qual-defline + --skip-technical --threads 2 --temp /data2/codex/work/scratch/tet_reference --disk-limit 4294967296 --disk-limit-tmp 4294967296
++ /data2/codex/work/scratch/tet_reference/full_map SRR13665300 76 131938644 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin SRR13665300.calls
+Loaded 34252436 unique CpG strand keys 1797617974
+disk-limit exeeded!
+to see limits: re-run with '-x' option.
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/data2/codex/work/scratch/tet_reference/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+ERROR conda.cli.main_run:execute(47): `conda run fasterq-dump /data2/codex/work/scratch/tet_reference/SRR13665300.sra --split-spot --stdout --seq-defline @$ac.$si/$ri --qual-defline + --skip-technical --threads 2 --temp /data2/codex/work/scratch/tet_reference --disk-limit 4294967296 --disk-limit-tmp 4294967296` failed. (See above for error)
+Genome loaded 1797618025
+full_map: research/investigations/tet_reference/code/full_map.cpp:51: void Read::get(int, int, uint64_t, const string&): Assertion `fgets(h,sizeof h,stdin)&&fgets(seq,sizeof seq,stdin)&&fgets(plus,sizeof plus,stdin)&&fgets(q,sizeof q,stdin)' failed.
+research/investigations/tet_reference/code/decode.sh: line 26:    31 Exit 3                  "${env_prefix[@]}" "${cmd[@]}"
+        32 Aborted                 (core dumped) | "$root/full_map" "$run" "$cycles" "$spots" "$WORK/reference_data/mm10.fa" "$WORK/retained/tet_reference/unique40.bin" "$run.calls"
+
+real	0m55.086s
+user	0m48.501s
+sys	0m11.728s
+exit 134 at 2026-12-18T18:20:26Z

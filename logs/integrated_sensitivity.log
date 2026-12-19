@@ -1,0 +1,26 @@
+2026-12-19T05:54:02Z
+cwd /data2/codex
+run env JOBLIB_MULTIPROCESSING=0 /data2/codex/work/environments/astra/bin/python -u research/reviews/integrated/sampling.py 
+e99558d2b37e4ca68af0daf30bfd42969ae389aff0e7e74fd409eefaecd63bd1  research/reviews/integrated/sampling.py
+                                   observed    span  excess  minimum_variation
+mature mode   model      profiles                                             
+7      common full       10           4.351   8.529  -4.177              0.516
+              normal     10          11.134  10.818   0.316              1.030
+       core   calibrated 10          13.204   9.928   3.276              1.334
+       ub     rise       10          15.034   7.273   7.761              2.108
+12     common full       10           2.468  20.392 -17.924              0.116
+                         15           2.468  21.768 -19.300              0.114
+              normal     10           9.883  17.039  -7.156              0.586
+                         15           9.883  17.039  -7.156              0.586
+       core   calibrated 10          11.873  13.777  -1.904              0.869
+                         15          11.873  13.777  -1.904              0.869
+       ub     rise       10          13.805  17.037  -3.232              0.828
+                         15          13.805  24.507 -10.703              0.567
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/integrated/sampling.py", line 104, in <module>
+    results()
+  File "/data2/codex/research/reviews/integrated/sampling.py", line 44, in results
+    for key,e in product(PAIRS,[1,2]):
+                 ^^^^^^^
+NameError: name 'product' is not defined
+exit 1 at 2026-12-19T05:54:32Z

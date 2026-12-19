@@ -1,0 +1,86 @@
+2026-12-18T18:08:07Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/transfer.py 
+5a810c181abdd3dcf253367842208919875459d349936c64656edd7e17651f6e  research/investigations/tet_reference/code/transfer.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+assay                       AK    EK   Hxd    KO
+group             n                             
+Brd               1172   -1.67  0.10 -1.52 -1.52
+DMV               357    -0.36 -0.40 -1.16 -1.08
+Etv               747    -0.13  0.35 -1.40 -1.25
+Etv_up            1653    0.35  0.15 -1.46 -1.55
+Hox               270     0.03  0.03  0.56  0.10
+all               95350  -0.78  0.07 -1.56 -1.76
+all_sites         178687 -0.47  0.13 -1.33 -1.54
+atac_gain_core    2721   -0.90 -0.16 -0.02  0.07
+atac_gain_flank   5187    0.07  0.21 -0.76 -0.79
+atac_loss_core    629     3.60 -0.01 -0.93 -0.61
+atac_loss_flank   1648   -1.32  0.00 -1.66 -1.94
+frank_early_core  750    -1.03  0.11 -0.87 -0.65
+frank_early_flank 1703   -0.08  0.34 -1.65 -1.70
+frank_late_core   739     1.31 -0.29 -0.83 -0.54
+frank_late_flank  2091   -1.49  0.13 -1.93 -2.11
+gc_early_core     722     0.62  0.05 -1.13 -0.95
+gc_early_flank    1615   -0.58  0.15 -1.39 -1.47
+gc_expressed      62559  -1.11  0.04 -1.73 -1.92
+gc_late_core      911     1.82 -0.61 -1.15 -0.70
+gc_late_flank     2433    0.58  0.06 -1.46 -1.42
+long              30211  -0.71  0.09 -1.64 -1.73
+long_both         13023  -1.20 -0.01 -1.78 -1.86
+long_gc           11170  -0.64  0.12 -1.57 -1.66
+long_neither      3791    0.49  0.31 -1.45 -1.54
+long_pc           705     0.65  0.28 -1.56 -1.74
+other             22697  -0.88  0.07 -1.72 -1.82
+pc_both_core      12640  -0.28 -0.03 -0.17 -0.13
+pc_both_flank     23093  -0.46  0.15 -0.82 -0.91
+pc_early_core     3134   -0.64  0.09 -0.57 -0.62
+pc_early_flank    9708   -0.57  0.12 -1.29 -1.40
+pc_expressed      34783  -1.20  0.03 -1.79 -2.00
+pc_late_core      3451   -0.51 -0.06 -1.62 -1.60
+pc_late_flank     13101  -0.72  0.14 -1.74 -1.95
+shared_active     31876  -1.29  0.02 -1.83 -2.04
+shorter           43342  -0.83  0.06 -1.61 -1.86
+shorter_both      14552  -1.38  0.04 -1.89 -2.17
+shorter_gc        11479  -1.09  0.04 -1.69 -1.89
+shorter_neither   11120  -0.12  0.10 -1.29 -1.55
+shorter_pc        1305   -0.34 -0.02 -1.34 -1.51
+assay                                            AK     EK    Hxd     KO
+subset    test_fold train_score match n_each                            
+all       0         AK          full  35438  -1.778 -0.283 -0.033 -0.262
+                                h     35719  -1.863 -0.263 -0.047 -0.321
+                                none  35737  -3.140 -0.349 -0.126 -0.194
+                    Hxd         full  35438  -0.029  0.027 -1.967 -2.071
+                                h     35719  -0.124  0.085 -2.503 -2.853
+                                none  35737  -0.278  0.204 -3.243 -4.121
+                    KO          full  35438  -0.301 -0.014 -1.832 -2.797
+                                h     35719  -0.387  0.093 -2.500 -3.708
+                                none  35737  -0.539  0.217 -3.200 -4.989
+          1         AK          full  35430  -1.653 -0.264  0.115 -0.170
+                                h     35720  -1.749 -0.277  0.115 -0.158
+                                none  35737  -2.988 -0.365 -0.077 -0.206
+                    Hxd         full  35430  -0.191 -0.063 -1.991 -2.162
+                                h     35720  -0.322  0.062 -2.609 -3.004
+                                none  35737  -0.438  0.133 -3.334 -3.922
+                    KO          full  35430  -0.194 -0.003 -1.788 -2.699
+                                h     35720  -0.320  0.078 -2.441 -3.622
+                                none  35737  -0.381  0.147 -3.219 -4.639
+long_both 0         AK          full  2368   -2.989 -0.107 -0.040 -0.281
+                                h     2587   -3.072 -0.030 -0.215 -0.529
+                                none  2604   -5.150 -0.131 -0.250 -0.448
+                    Hxd         full  2368    0.143  0.113 -1.507 -1.549
+                                h     2587   -0.114  0.233 -1.913 -2.328
+                                none  2604   -0.665  0.353 -2.671 -3.680
+                    KO          full  2368    0.006 -0.197 -1.489 -2.739
+                                h     2587   -0.133  0.069 -2.117 -3.818
+                                none  2604   -0.519  0.088 -2.892 -5.297
+          1         AK          full  2373   -2.866 -0.361  0.182 -0.072
+                                h     2587   -2.909 -0.380  0.171 -0.045
+                                none  2604   -4.805 -0.391  0.043 -0.083
+                    Hxd         full  2373   -0.385 -0.329 -1.590 -1.707
+                                h     2587   -0.649 -0.094 -2.147 -2.640
+                                none  2604   -0.680  0.004 -2.801 -3.785
+                    KO          full  2373   -0.379 -0.067 -1.420 -2.678
+                                h     2587   -0.830  0.075 -1.999 -3.657
+                                none  2604   -0.556  0.134 -2.623 -4.853
+exit 0 at 2026-12-18T18:08:28Z

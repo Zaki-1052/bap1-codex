@@ -1,0 +1,15 @@
+2026-12-18T18:24:13Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/decoder_match.py SRR13665300 
+338db7755551620fae2b3053482194ee51fb07297899ff5ead56ce35a141005a  research/investigations/tet_reference/code/decoder_match.py
+Fri Dec 18 18:24:15 2026 vdb ['vdb-dump', '/data2/codex/work/scratch/tet_reference/SRR13665300.sra', '-R', '1-25000', '-T', 'SEQUENCE', '-f', 'tab', '-I', '-C', 'READ,(INSDC:quality:text:phred_33)QUALITY', '--output-buffer-size', '8388608', '--disable-multithreading']
+Fri Dec 18 18:24:34 2026 fastq ['fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '1', '--maxSpotId', '25000', '/data2/codex/work/scratch/tet_reference/SRR13665300.sra']
+Read 25000 spots for /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+Written 25000 spots for /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+1 25000 ['a1028bf9c72ce4ff7763b8fd187caaa1f645beea06d94893144093e8f9c66ad7', 'a1028bf9c72ce4ff7763b8fd187caaa1f645beea06d94893144093e8f9c66ad7']
+Fri Dec 18 18:24:53 2026 vdb ['vdb-dump', '/data2/codex/work/scratch/tet_reference/SRR13665300.sra', '-R', '131913645-131938644', '-T', 'SEQUENCE', '-f', 'tab', '-I', '-C', 'READ,(INSDC:quality:text:phred_33)QUALITY', '--output-buffer-size', '8388608', '--disable-multithreading']
+Fri Dec 18 18:25:12 2026 fastq ['fastq-dump', '--split-spot', '--skip-technical', '--stdout', '--readids', '--minSpotId', '131913645', '--maxSpotId', '131938644', '/data2/codex/work/scratch/tet_reference/SRR13665300.sra']
+Read 25000 spots for /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+Written 25000 spots for /data2/codex/work/scratch/tet_reference/SRR13665300.sra
+131913645 131938644 ['2bb6a8d5c1eb1d8a31661a1bf18836156fc709c997012496fc565c28852e4ab3', '2bb6a8d5c1eb1d8a31661a1bf18836156fc709c997012496fc565c28852e4ab3']
+exit 0 at 2026-12-18T18:25:32Z

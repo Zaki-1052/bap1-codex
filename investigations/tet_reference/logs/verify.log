@@ -1,0 +1,13 @@
+2026-12-18T18:13:55Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/verify.py 
+edafa9a39dbbd394eb49e399d50e5f524235ed237e9e3a92661be2b89e701e4b  research/investigations/tet_reference/code/verify.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/tet_reference/code/verify.py", line 56, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/verify.py", line 44, in main
+    assert err<1e-5,(err,row,lab)
+           ^^^^^^^^
+AssertionError: (np.float64(33.333324640989304), np.int64(96849), 'core')
+exit 1 at 2026-12-18T18:14:01Z

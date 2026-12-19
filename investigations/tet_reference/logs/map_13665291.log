@@ -1,0 +1,19 @@
+2026-12-18T18:10:16Z
+cwd /data2/codex
+run bash research/investigations/tet_reference/code/mapreads.sh 7000000 SRR13665291 
+9a86fe83df7e64f55e0ba6124c40ac7989c7e1c17cfdedaf02960bd5f026c95a  research/investigations/tet_reference/code/mapreads.sh
++ idx=/data2/codex/work/retained/tet_reference/unique40.bin
++ bin=/data2/codex/work/scratch/tet_reference/map40
++ n=7000000
++ shift
++ for run in "$@"
++ file=/data2/codex/work/downloads/tet_reference/SRR13665291.prefix
++ out=/data2/codex/work/retained/tet_reference/SRR13665291.calls
++ test -s /data2/codex/work/downloads/tet_reference/SRR13665291.prefix
++ sha256sum /data2/codex/work/downloads/tet_reference/SRR13665291.prefix /data2/codex/work/scratch/tet_reference/map40
+a57d28d9c6407088793bd1fabf1da496e9601d62a16bc0d6e6a2d916a028e6c9  /data2/codex/work/downloads/tet_reference/SRR13665291.prefix
+c231f0170430969f94cd6ae687150e5cc2b8caa1832b137a269fadc61d6f2841  /data2/codex/work/scratch/tet_reference/map40
++ /data2/codex/work/scratch/tet_reference/map40 /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/downloads/tet_reference/SRR13665291.prefix /data2/codex/work/retained/tet_reference/SRR13665291.calls.tmp 7000000
+/data2/codex/work/downloads/tet_reference/SRR13665291.prefix reads 7000000 hits 996960 first 954873 C 454225
++ mv /data2/codex/work/retained/tet_reference/SRR13665291.calls.tmp /data2/codex/work/retained/tet_reference/SRR13665291.calls
+exit 0 at 2026-12-18T18:10:37Z

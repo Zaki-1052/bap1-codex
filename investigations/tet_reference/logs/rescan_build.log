@@ -1,0 +1,10 @@
+2026-12-18T21:35:03Z
+cwd /data2/codex
+run g++ -O3 -std=c++17 -Wall -DTET_QC_RESCAN /data2/codex/research/investigations/tet_reference/code/full_map.cpp -lz -o /data2/codex/work/scratch/tet_reference/full_qual 
+20b086c8759748ac63cc38126f362cd0fc1fc58784ffdf4623329534876c6b46  /data2/codex/research/investigations/tet_reference/code/full_map.cpp
+In file included from /data2/codex/research/investigations/tet_reference/code/full_map.cpp:5:0:
+/data2/codex/research/investigations/tet_reference/code/map40.cpp: In function ‘int prefix_audit_main(int, char**)’:
+/data2/codex/research/investigations/tet_reference/code/map40.cpp:125:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+exit 0 at 2026-12-18T21:35:06Z

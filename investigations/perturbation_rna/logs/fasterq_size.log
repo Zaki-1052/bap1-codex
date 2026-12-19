@@ -1,0 +1,351 @@
+cursor-cache : 5,242,880 bytes
+buf-size     : 1,048,576 bytes
+mem-limit    : 52,428,800 bytes
+threads      : 2
+scratch-path : '/data2/codex/work/scratch/perturbation_rna/SRR39685817/fasterq.tmp.ip-172-31-13-165.703/'
+total ram    : 132,132,376,576 bytes
+output-format: FASTQ split spot
+check-mode   : only
+output-file  : '-'
+output-dir   : '.'
+output       : ''
+append-mode  : 'NO'
+stdout-mode  : 'YES'
+seq-defline  : '@$ac.$si/$ri'
+qual-defline  : '+'
+only-unaligned : 'NO'
+only-aligned   : 'NO'
+accession     : 'SRR39685817'
+accession-path: 'SRR39685817.sra'
+est. output          : 4,979,437,040 bytes
+disk-limit input     : 9 bytes
+disk-limit-tmp input : 9 bytes
+disk-limit (OS)      : 0 bytes
+disk-limit-tmp (OS)  : 101,702,225,920 bytes
+out/tmp on same fs   : 'YES'
+
+SRR39685817 is local
+... has a size of 759,209,698 bytes
+... is SRA-db
+... SEQ has NAME column = YES
+... SEQ has SPOT_GROUP column = YES
+... SEQ has READ_TYPE column = YES
+... SEQ has QUALITY column = YES
+... SEQ has READ column = YES
+... uses 'SEQUENCE' as sequence-table
+SEQ.first_row = 1
+SEQ.row_count = 24,631,633
+SEQ.spot_count = 24,631,633
+SEQ.total_base_count = 1,800,032,796
+SEQ.bio_base_count = 1,800,032,796
+SEQ.avg_name_len = 39
+SEQ.avg_spot_group_len = 6
+SEQ.avg_bio_reads_per_spot = 2
+SEQ.avg_tech_reads_per_spot = 0
+ALIGN.first_row = 0
+ALIGN.row_count = 0
+ALIGN.spot_count = 0
+ALIGN.total_base_count = 0
+ALIGN.bio_base_count = 0
+
+disk-limit exeeded!
+
+=============================================================
+An error occurred during processing.
+If the problem persists, you may consider sending the following XML document
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+<Report>
+ <Run>
+  <Date>
+   <Start value="Fri Dec 18 2026 5:07:36 PM"/>
+   <End value="Fri Dec 18 2026 5:07:37 PM"/>
+  </Date>
+  <Home name="HOME" value="/home/ubuntu"/>
+  <Cwd>/data2/codex/work/scratch/perturbation_rna/SRR39685817</Cwd>
+  <CommandLine argc="20">
+   <Arg index="0" value="fasterq-dump"/>
+   <Arg index="1" value="SRR39685817.sra"/>
+   <Arg index="2" value="--split-spot"/>
+   <Arg index="3" value="--stdout"/>
+   <Arg index="4" value="--seq-defline"/>
+   <Arg index="5" value="@$ac.$si/$ri"/>
+   <Arg index="6" value="--qual-defline"/>
+   <Arg index="7" value="+"/>
+   <Arg index="8" value="--skip-technical"/>
+   <Arg index="9" value="--threads"/>
+   <Arg index="10" value="2"/>
+   <Arg index="11" value="--temp"/>
+   <Arg index="12" value="."/>
+   <Arg index="13" value="--disk-limit"/>
+   <Arg index="14" value="9GB"/>
+   <Arg index="15" value="--disk-limit-tmp"/>
+   <Arg index="16" value="9GB"/>
+   <Arg index="17" value="--size-check"/>
+   <Arg index="18" value="only"/>
+   <Arg index="19" value="--details"/>
+  </CommandLine>
+  <Result rc="RC(rcVDB,rcNoTarg,rcConstructing,rcParam,rcTooBig)"/>
+  <User admin="false"/>
+ </Run>
+ <Configuration>
+  <Files count="4">
+   <File name="/data2/codex/work/scratch/perturbation_rna/ncbi_settings"/>
+   <File name="/home/ubuntu/miniconda3/envs/te_analysis/bin/ncbi/certs.kfg"/>
+   <File name="/home/ubuntu/miniconda3/envs/te_analysis/bin/ncbi/default.kfg"/>
+   <File name="/home/ubuntu/miniconda3/envs/te_analysis/bin/ncbi/vdb-copy.kfg"/>
+  </Files>
+  <refseq state="not found"/>
+  <krypto state="pwfile: not found"/>
+  <sra>
+   <quality_type>raw_scores</quality_type>
+  </sra>
+  <Config>  
+  <ConfigurationFiles>
+/data2/codex/work/scratch/perturbation_rna/ncbi_settings
+/home/ubuntu/miniconda3/envs/te_analysis/bin/ncbi/certs.kfg
+/home/ubuntu/miniconda3/envs/te_analysis/bin/ncbi/default.kfg
+/home/ubuntu/miniconda3/envs/te_analysis/bin/ncbi/vdb-copy.kfg
+    </ConfigurationFiles>
+    <APPNAME>"fasterq-dump"</APPNAME>
+    <APPPATH>"/data2/codex/work/scratch/perturbation_rna/SRR39685817/"</APPPATH>
+    <BUILD>"RELEASE"</BUILD>
+    <HOME>"/home/ubuntu"</HOME>
+    <HOST>"x86_64-conda-linux-gnu"</HOST>
+    <LIBS>
+      <GUID>"82a67529-64eb-4de8-8267-90408abe6031"</GUID>
+    </LIBS>
+    <NCBI_HOME>"/home/ubuntu/.ncbi"</NCBI_HOME>
+    <NCBI_SETTINGS>"/data2/codex/work/scratch/perturbation_rna/ncbi_settings"</NCBI_SETTINGS>
+    <OS>"linux"</OS>
+    <PWD>"/data2/codex/work/scratch/perturbation_rna/SRR39685817"</PWD>
+    <USER>"ubuntu"</USER>
+    <VDBCOPY>
+      <DO_NOT_REDACT>"CS_KEY,FLOW_CHARS,KEY_SEQUENCE,LINKER_SEQUENCE"</DO_NOT_REDACT>
+      <META>
+        <IGNORE>"col,.seq,STATS,BASE_COUNT,HUFFMAN_TREE_POS,HUFFMAN_TREE_POS_SIZE,HUFFMAN_TREE_PRB,HUFFMAN_TREE_PRB_SIZE,HUFFMAN_TREE_SIG,HUFFMAN_TREE_SIG_SIZE,MSC454_CLIP_QUALITY_LEFT,MSC454_CLIP_QUALITY_RIGHT,MSC454_FLOW_CHARS,MSC454_KEY_SEQUENCE,NREADS,NUMBER_POS_CHANNELS,NUMBER_PRB_CHANNELS_1,NUMBER_PRB_COLUMNS,NUMBER_SIG_CHANNELS,PLATFORM,READ_0,READ_1,SPOT_COUNT"</IGNORE>
+      </META>
+      <NCBI_SRA_ABI_tbl_v1_1>
+        <schema>"sra/abi.vschema"</schema>
+        <tab>"NCBI:SRA:ABI:tbl:v2"</tab>
+      </NCBI_SRA_ABI_tbl_v1_1>
+      <NCBI_SRA_Illumina_tbl_v0a_1>
+        <schema>"sra/illumina.vschema"</schema>
+        <tab>"NCBI:SRA:Illumina:tbl:phred:v2"</tab>
+      </NCBI_SRA_Illumina_tbl_v0a_1>
+      <NCBI_SRA__454__tbl_v0_1>
+        <schema>"sra/454.vschema"</schema>
+        <tab>"NCBI:SRA:_454_:tbl:v2"</tab>
+      </NCBI_SRA__454__tbl_v0_1>
+      <READ_FILTER_COL_NAME>"READ_FILTER"</READ_FILTER_COL_NAME>
+      <REDACTABLE_TYPES>"INSDC:color:text,INSDC:x2cs:bin,INSDC:2cs:bin,INSDC:2cs:packed,INSDC:dna:text,INSDC:4na:bin,INSDC:4na:packed,INSDC:x2na:bin,INSDC:2na:bin,INSDC:2na:packed,NCBI:SRA:pos16,INSDC:quality:phred,INSDC:quality:log_odds,NCBI:qual4,INSDC:position:one,INSDC:position:zero,NCBI:fsamp4,NCBI:isamp1"</REDACTABLE_TYPES>
+      <REDACTVALUE>
+        <INSDC_color_text>
+          <VALUE>"'.'"</VALUE>
+        </INSDC_color_text>
+        <INSDC_dna_text>
+          <VALUE>"'N'"</VALUE>
+        </INSDC_dna_text>
+        <NCBI_qual4>
+          <VALUE>"-6"</VALUE>
+        </NCBI_qual4>
+        <TYPES>"INSDC_color_text,INSDC_dna_text,NCBI_qual4"</TYPES>
+      </REDACTVALUE>
+      <SCORE>
+        <INSDC_2cs_bin>"2"</INSDC_2cs_bin>
+        <INSDC_2cs_packed>"2"</INSDC_2cs_packed>
+        <INSDC_2na_bin>"2"</INSDC_2na_bin>
+        <INSDC_2na_packed>"2"</INSDC_2na_packed>
+        <INSDC_SRA_read_type>"1"</INSDC_SRA_read_type>
+        <INSDC_quality_log_odds>"1"</INSDC_quality_log_odds>
+        <INSDC_quality_phred>"1"</INSDC_quality_phred>
+        <INSDC_x2cs_bin>"1"</INSDC_x2cs_bin>
+        <INSDC_x2na_bin>"1"</INSDC_x2na_bin>
+      </SCORE>
+      <_454_>
+        <schema>"sra/454.vschema"</schema>
+        <tab>"NCBI:SRA:_454_:tbl:v2"</tab>
+      </_454_>
+      <_ABSOLID_>
+        <schema>"sra/abi.vschema"</schema>
+        <tab>"NCBI:SRA:ABI:tbl:v2"</tab>
+      </_ABSOLID_>
+      <_ILLUMINA_>
+        <schema>"sra/illumina.vschema"</schema>
+        <tab>"NCBI:SRA:Illumina:tbl:phred:v2"</tab>
+      </_ILLUMINA_>
+    </VDBCOPY>
+    <VDB_CONFIG></VDB_CONFIG>
+    <VDB_ROOT></VDB_ROOT>
+    <config>
+      <default>"true"</default>
+    </config>
+    <kfg>
+      <arch>
+        <bits>"64"</bits>
+        <name>"ip-172-31-13-165"</name>
+      </arch>
+      <dir>"/data2/codex/work/scratch/perturbation_rna"</dir>
+      <name>"ncbi_settings"</name>
+    </kfg>
+    <libs>
+      <cloud>
+        <report_instance_identity>"false"</report_instance_identity>
+      </cloud>
+    </libs>
+    <repository>
+      <remote>
+        <main>
+          <SDL.2>
+            <resolver-cgi>"https://locate.ncbi.nlm.nih.gov/sdl/2/retrieve"</resolver-cgi>
+          </SDL.2>
+        </main>
+        <protected>
+          <SDL.2>
+            <resolver-cgi>"https://locate.ncbi.nlm.nih.gov/sdl/2/retrieve"</resolver-cgi>
+          </SDL.2>
+        </protected>
+      </remote>
+      <user>
+        <ad>
+          <disabled></disabled>
+          <public>
+            <apps>
+              <file>
+                <volumes>
+                  <flat></flat>
+                  <flatAd>"."</flatAd>
+                </volumes>
+              </file>
+              <refseq>
+                <volumes>
+                  <refseqAd>"."</refseqAd>
+                </volumes>
+              </refseq>
+              <sra>
+                <volumes>
+                  <sraAd>"."</sraAd>
+                </volumes>
+              </sra>
+              <sraPileup>
+                <volumes>
+                  <ad>"."</ad>
+                </volumes>
+              </sraPileup>
+              <sraRealign>
+                <volumes>
+                  <ad>"."</ad>
+                </volumes>
+              </sraRealign>
+              <wgs>
+                <volumes>
+                  <wgsAd>"."</wgsAd>
+                </volumes>
+              </wgs>
+            </apps>
+            <root>"."</root>
+          </public>
+        </ad>
+        <main>
+          <public>
+            <apps>
+              <file>
+                <volumes>
+                  <flat>"files"</flat>
+                </volumes>
+              </file>
+              <nakmer>
+                <volumes>
+                  <nakmerFlat>"nannot"</nakmerFlat>
+                </volumes>
+              </nakmer>
+              <nannot>
+                <volumes>
+                  <nannotFlat>"nannot"</nannotFlat>
+                </volumes>
+              </nannot>
+              <refseq>
+                <volumes>
+                  <refseq>"refseq"</refseq>
+                </volumes>
+              </refseq>
+              <sra>
+                <volumes>
+                  <sraFlat>"sra"</sraFlat>
+                </volumes>
+              </sra>
+              <sraPileup>
+                <volumes>
+                  <withExtFlat>"sra"</withExtFlat>
+                </volumes>
+              </sraPileup>
+              <sraRealign>
+                <volumes>
+                  <withExtFlat>"sra"</withExtFlat>
+                </volumes>
+              </sraRealign>
+              <wgs>
+                <volumes>
+                  <wgsFlat>"wgs"</wgsFlat>
+                </volumes>
+              </wgs>
+            </apps>
+          </public>
+        </main>
+      </user>
+    </repository>
+    <sra>
+      <quality_type>"raw_scores"</quality_type>
+    </sra>
+    <strings>
+      <sdl>"https://locate.ncbi.nlm.nih.gov/sdl/2/retrieve"</sdl>
+    </strings>
+    <tls>
+      <ca.crt>
+        <ncbi1>"-----BEGIN CERTIFICATE-----\x0D\x0AMIIDrzCCApegAwIBAgIQCDvgVpBCRrGhdWrJWZHHSjANBgkqhkiG9w0BAQUFADBh\x0D\x0AMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3\x0D\x0Ad3cuZGlnaWNlcnQuY29tMSAwHgYDVQQDExdEaWdpQ2VydCBHbG9iYWwgUm9vdCBD\x0D\x0AQTAeFw0wNjExMTAwMDAwMDBaFw0zMTExMTAwMDAwMDBaMGExCzAJBgNVBAYTAlVT\x0D\x0AMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxGTAXBgNVBAsTEHd3dy5kaWdpY2VydC5j\x0D\x0Ab20xIDAeBgNVBAMTF0RpZ2lDZXJ0IEdsb2JhbCBSb290IENBMIIBIjANBgkqhkiG\x0D\x0A9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4jvhEXLeqKTTo1eqUKKPC3eQyaKl7hLOllsB\x0D\x0ACSDMAZOnTjC3U/dDxGkAV53ijSLdhwZAAIEJzs4bg7/fzTtxRuLWZscFs3YnFo97\x0D\x0Anh6Vfe63SKMI2tavegw5BmV/Sl0fvBf4q77uKNd0f3p4mVmFaG5cIzJLv07A6Fpt\x0D\x0A43C/dxC//AH2hdmoRBBYMql1GNXRor5H4idq9Joz+EkIYIvUX7Q6hL+hqkpMfT7P\x0D\x0AT19sdl6gSzeRntwi5m3OFBqOasv+zbMUZBfHWymeMr/y7vrTC0LUq7dBMtoM1O/4\x0D\x0AgdW7jVg/tRvoSSiicNoxBN33shbyTApOB6jtSj1etX+jkMOvJwIDAQABo2MwYTAO\x0D\x0ABgNVHQ8BAf8EBAMCAYYwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQUA95QNVbR\x0D\x0ATLtm8KPiGxvDl7I90VUwHwYDVR0jBBgwFoAUA95QNVbRTLtm8KPiGxvDl7I90VUw\x0D\x0ADQYJKoZIhvcNAQEFBQADggEBAMucN6pIExIK+t1EnE9SsPTfrgT1eXkIoyQY/Esr\x0D\x0AhMAtudXH/vTBH1jLuG2cenTnmCmrEbXjcKChzUyImZOMkXDiqw8cvpOp/2PV5Adg\x0D\x0A06O/nVsJ8dWO41P0jmP6P6fbtGbfYmbW0W5BjfIttep3Sp+dWOIrWcBAI+0tKIJF\x0D\x0APnlUkiaY4IBIqDfv8NZ5YBberOgOzW6sRBc4L0na4UU+Krk2U886UAb3LujEV0ls\x0D\x0AYSEY1QSteDwsOoBrp+uvFRTp2InBuThs4pFsiv9kuXclVzDAGySj4dzp30d8tbQk\x0D\x0ACAUw7C29C79Fv1C5qfPrmAESrciIxpg0X40KPMbp1ZWVbd4wOTAeBggrBgEFBQcD\x0D\x0ABAYIKwYBBQUHAwEGCCsGAQUFBwMDDBdEaWdpQ2VydCBHbG9iYWwgUm9vdCBDQQ==\x0D\x0A-----END CERTIFICATE-----\x0D\x0A"</ncbi1>
+        <ncbi2>"-----BEGIN CERTIFICATE-----\x0D\x0AMIIDxTCCAq2gAwIBAgIQAqxcJmoLQJuPC3nyrkYldzANBgkqhkiG9w0BAQUFADBs\x0D\x0AMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3\x0D\x0Ad3cuZGlnaWNlcnQuY29tMSswKQYDVQQDEyJEaWdpQ2VydCBIaWdoIEFzc3VyYW5j\x0D\x0AZSBFViBSb290IENBMB4XDTA2MTExMDAwMDAwMFoXDTMxMTExMDAwMDAwMFowbDEL\x0D\x0AMAkGA1UEBhMCVVMxFTATBgNVBAoTDERpZ2lDZXJ0IEluYzEZMBcGA1UECxMQd3d3\x0D\x0ALmRpZ2ljZXJ0LmNvbTErMCkGA1UEAxMiRGlnaUNlcnQgSGlnaCBBc3N1cmFuY2Ug\x0D\x0ARVYgUm9vdCBDQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMbM5XPm\x0D\x0A+9S75S0tMqbf5YE/yc0lSbZxKsPVlDRnogocsF9ppkCxxLeyj9CYpKlBWTrT3JTW\x0D\x0APNt0OKRKzE0lgvdKpVMSOO7zSW1xkX5jtqumX8OkhPhPYlG++MXs2ziS4wblCJEM\x0D\x0AxChBVfvLWokVfnHoNb9Ncgk9vjo4UFt3MRuNs8ckRZqnrG0AFFoEt7oT61EKmEFB\x0D\x0AIk5lYYeBQVCmeVyJ3hlKV9Uu5l0cUyx+mM0aBhakaHPQNAQTXKFx01p8VdteZOE3\x0D\x0AhzBWBOURtCmAEvF5OYiiAhF8J2a3iLd48soKqDirCmTCv2ZdlYTBoSUeh10aUAsg\x0D\x0AEsxBu24LUTi4S8sCAwEAAaNjMGEwDgYDVR0PAQH/BAQDAgGGMA8GA1UdEwEB/wQF\x0D\x0AMAMBAf8wHQYDVR0OBBYEFLE+w2kD+L9HAdSYJhoIAu9jZCvDMB8GA1UdIwQYMBaA\x0D\x0AFLE+w2kD+L9HAdSYJhoIAu9jZCvDMA0GCSqGSIb3DQEBBQUAA4IBAQAcGgaX3Nec\x0D\x0AnzyIZgYIVyHbIUf4KmeqvxgydkAQV8GK83rZEWWONfqe/EW1ntlMMUu4kehDLI6z\x0D\x0AeM7b41N5cdblIZQB2lWHmiRk9opmzN6cN82oNLFpmyPInngiK3BD41VHMWEZ71jF\x0D\x0AhS9OMPagMRYjyOfiZRYzy78aG6A9+MpeizGLYAiJLQwGXFK3xPkKmNEVX58Svnw2\x0D\x0AYzi9RKR/5CYrCsSXaQ3pjOLAEFe4yHYSkVXySGnYvCoCWw9E1CAx2/S6cCZdkGCe\x0D\x0AvEsXCS+0yx5DaMkHJ8HSXPfqIbloEpw8nL+e/IBcm2PN7EeqJSdnoDfzAIJ9VNep\x0D\x0A+OkuE6N36B9KMEQwHgYIKwYBBQUHAwQGCCsGAQUFBwMBBggrBgEFBQcDAwwiRGln\x0D\x0AaUNlcnQgSGlnaCBBc3N1cmFuY2UgRVYgUm9vdCBDQQ==\x0D\x0A-----END CERTIFICATE-----\x0D\x0A"</ncbi2>
+      </ca.crt>
+    </tls>
+    <tools>
+      <ascp>
+        <max_rate>"450m"</max_rate>
+      </ascp>
+    </tools>
+    <vdb>
+      <lib>
+        <paths>
+          <kfg>"/home/ubuntu/miniconda3/envs/te_analysis/bin"</kfg>
+        </paths>
+      </lib>
+      <schema>
+        <version>"2"</version>
+      </schema>
+    </vdb>
+  </Config>
+  <RemoteAccess available="true"/>
+  <CurrentProtectedRepository found="false"/>
+ </Configuration>
+ <Object path="/data2/codex/work/scratch/perturbation_rna/SRR39685817/SRR39685817.sra" type="database" fs_type="archive" size="759209698">
+  <Dependencies>
+   <List count="0" missing="0">
+   </List>
+  </Dependencies>
+ </Object>
+ <SOFTWARE>
+  <VDBLibrary vers="3.4.1"/>
+  <Build static="true">
+   <Module name=""/>
+  </Build>
+  <Tool date="Mar 23 2026" name="fasterq-dump" vers="3.4.1">
+   <Binary path="/home/ubuntu/miniconda3/envs/te_analysis/bin/fasterq-dump" type="alias" md5="57060c7f8027dea2f4c4ee550d6f3c88">
+    <Alias resolved="sratools.3.4.1"/>
+   </Binary>
+  </Tool>
+ </SOFTWARE>
+ <Env>
+ </Env>
+</Report>
+
+fasterq-dump quit with error code 3
+ERROR conda.cli.main_run:execute(47): `conda run fasterq-dump SRR39685817.sra --split-spot --stdout --seq-defline @$ac.$si/$ri --qual-defline + --skip-technical --threads 2 --temp . --disk-limit 9GB --disk-limit-tmp 9GB --size-check only --details` failed. (See above for error)

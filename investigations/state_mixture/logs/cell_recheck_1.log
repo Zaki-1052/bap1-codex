@@ -1,0 +1,99 @@
+2026-12-19T00:00:04Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  943G   82G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+f0c63200413cbbde585f15b264a2884a7b05af83725b4950866b68cac4d1b46d  code/cell_recheck.py
+5fa00631e21bf3891b7185c3b56bfb31407d3139e2743b3acded532a2c8d3a0f  code/certify.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+e827e61193718dc36d3a6d98cb3631a10c5b1db3af0378ceeb29ffe1173f0ca6  code/empirical.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/cell_recheck.py 
+/data2/codex/work/retained/state_mixture/cell_profiles.f8 684789d4228eb261bcf3b6d5a6e9382909d555a8f57451ca185c3d93608c4e3c 82
+train test       mode  direct  early_shift  late_shift  span_other_gc
+    F    M      equal   1.171        0.591      -0.580          0.080
+    F    M       time   0.804        0.550      -0.254          0.080
+    F    M     coarse   0.811        0.550      -0.261          0.080
+    F    M      depth   1.175        0.593      -0.583          0.080
+    F    M time_depth   0.756        0.553      -0.203          0.080
+    M    F      equal   1.228        0.623      -0.605          0.076
+    M    F       time   0.854        0.591      -0.263          0.076
+    M    F     coarse   0.859        0.599      -0.260          0.076
+    M    F      depth   1.251        0.637      -0.614          0.076
+    M    F time_depth   0.871        0.656      -0.215          0.076
+    fit_id train test       mode bulk_test    ess_a    ess_b  chosen_direct  heldout_direct  heldout_span_other_gc  P14diff_low_minus_high  effect     lo    hi  ctrl_mean
+ nucleus_1     F    M      equal       all 3366.596 5238.424          1.881           1.113                  0.070                   0.420   0.136  0.094 0.177      0.167
+ nucleus_2     F    M      equal      July 3481.865 5196.528          1.884           1.111                  0.071                   0.421   0.131  0.114 0.148      0.058
+ nucleus_3     F    M      equal     March 3569.306 5136.792          1.884           1.108                  0.070                   0.417   0.122  0.045 0.200     -0.019
+ nucleus_4     F    M       time       all 6339.241 6128.405          2.084           0.613                  0.046                   0.299   0.038  0.018 0.058      0.021
+ nucleus_5     F    M       time      July 6336.729 6129.313          2.083           0.612                  0.047                   0.299   0.031  0.016 0.046      0.012
+ nucleus_6     F    M       time     March 6343.578 6120.223          2.084           0.612                  0.047                   0.299   0.047  0.003 0.090     -0.010
+ nucleus_7     F    M     coarse       all 6404.365 6214.238          2.038           0.633                  0.043                   0.297   0.026  0.007 0.046      0.017
+ nucleus_8     F    M      depth       all 4581.351 5914.765          2.088           1.084                  0.081                   0.211   0.144  0.111 0.177      0.138
+ nucleus_9     F    M time_depth       all 8093.675 7992.402          2.396           0.500                  0.022                   0.118   0.031  0.007 0.054      0.053
+nucleus_10     F    M time_depth      July 8097.202 7985.391          2.396           0.501                  0.022                   0.118   0.010 -0.011 0.031      0.069
+nucleus_11     F    M time_depth     March 8108.896 7969.973          2.396           0.501                  0.023                   0.119   0.049  0.020 0.078     -0.043
+nucleus_12     M    F      equal       all 3303.478 4843.697          1.985           1.188                  0.075                   0.663   0.118  0.081 0.155      0.114
+nucleus_13     M    F      equal      July 3604.769 4568.623          1.995           1.196                  0.085                   0.667   0.102  0.056 0.148      0.061
+nucleus_14     M    F      equal     March 3601.302 4448.710          1.998           1.198                  0.087                   0.664   0.097  0.045 0.149     -0.015
+nucleus_15     M    F       time       all 6325.905 5210.071          2.103           0.618                  0.075                   0.271   0.064  0.047 0.080     -0.003
+nucleus_16     M    F       time      July 6359.750 5127.879          2.102           0.621                  0.074                   0.271   0.052  0.031 0.073      0.032
+nucleus_17     M    F       time     March 6364.465 5183.093          2.103           0.621                  0.074                   0.271   0.058  0.030 0.086     -0.018
+nucleus_18     M    F     coarse       all 6448.178 4928.728          2.094           0.630                  0.072                   0.279   0.058  0.039 0.077      0.001
+nucleus_19     M    F      depth       all 4085.846 5010.752          2.121           1.078                  0.079                   0.695   0.129  0.094 0.163      0.009
+nucleus_20     M    F time_depth       all 4263.791 5014.796          2.458           0.566                  0.086                   0.381   0.083  0.063 0.103     -0.072
+nucleus_21     M    F time_depth      July 4291.296 4945.710          2.457           0.566                  0.083                   0.381   0.071  0.049 0.094      0.014
+nucleus_22     M    F time_depth     March 4300.453 4966.370          2.458           0.566                  0.083                   0.380   0.071  0.037 0.104     -0.010
+cell_transfer.tsv (10, 17)
+cell_reselection.tsv (22, 78)
+cell_reselection_profiles.tsv.gz (1254, 6)
+cell_reselection_libraries.tsv (22, 13)
+cell_reselection_weights.parquet (22, 5) 0d4ca47c58acd41e667036d2617a55e173698081f7a576021f85b4fcaf2f771e
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+cell_model.tsv (16, 12)
+cell_model_proof.tsv.gz (364, 6)
+cell_model_ratios.tsv.gz (848, 10)
+cell_model_outer.tsv.gz (251, 7)
+cell_model_projection.tsv (8, 26)
+train test       mode   origin  extra_lo  extra_hi
+    F    M      equal     free     0.060     0.060
+    F    M      equal dominant     0.207     0.207
+    F    M       time     free     0.060     0.061
+    F    M       time dominant     0.207     0.207
+    F    M time_depth     free     0.060     0.061
+    F    M time_depth dominant     0.207     0.207
+    F    M   expanded     free     0.059     0.059
+    F    M   expanded dominant     0.194     0.195
+    M    F      equal     free     0.065     0.065
+    M    F      equal dominant     0.201     0.202
+    M    F       time     free     0.063     0.064
+    M    F       time dominant     0.201     0.202
+    M    F time_depth     free     0.063     0.063
+    M    F time_depth dominant     0.201     0.202
+    M    F   expanded     free     0.059     0.060
+    M    F   expanded dominant     0.168     0.169
+exit 0 at 2026-12-19T00:00:57Z

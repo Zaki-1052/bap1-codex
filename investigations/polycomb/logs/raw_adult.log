@@ -1,0 +1,118 @@
+2026-12-18T14:21:01Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/public_me3.py 
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+2026-12-18T14:21:02.234525+00:00 pysam 0.24.1 numpy 2.3.5 pandas 2.3.3 pyarrow 20.0.0
+fastp 1.0.1
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-18T14:21:05.411879+00:00 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.1.bt2 73dd9030509230c5ce5b6ba1b882e6eb1746cb69c9c7505957994efa96d3fae6
+2026-12-18T14:21:07.540474+00:00 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.2.bt2 26c463a87ce717ce8b5c3aa0c54bc37fe3d1aaf69b9d3ccb5a7181ffedd0d853
+2026-12-18T14:21:07.745840+00:00 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.3.bt2 2a47c6e691e5fad98d5b60562b69a19bd2150331a938637e2e524dca37259214
+2026-12-18T14:21:09.815201+00:00 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.4.bt2 5c55d946e40375c0a3d2f72d54ec1d5936040a5b81adfdc515adf4f6273a854c
+2026-12-18T14:21:12.955533+00:00 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.rev.1.bt2 710519656a05f15304096799ea43177b4f5205c6c9d10be6eae65444038a61c0
+2026-12-18T14:21:15.036772+00:00 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.rev.2.bt2 29bfeb8c1bdb8840be89c689e4509fa719fcdc8b144e48127c2d07b5c392c7f9
+2026-12-18T14:21:15.037955+00:00 start H3K27me3LateCtrl1 SRR37101551 12713548
+2026-12-18T14:21:15.038048+00:00 curl --fail --location --silent --show-error --retry 4 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/polycomb/me3/SRR37101551.R1.fastq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101551/H3K27me3LateCtrl1R1.fastq.gz.1
+2026-12-18T14:21:38.569101+00:00 SRR37101551.R1.fastq.gz 625197011 736f29e0af24f8350fd6adf60a6d3810
+2026-12-18T14:21:38.569276+00:00 curl --fail --location --silent --show-error --retry 4 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/polycomb/me3/SRR37101551.R2.fastq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101551/H3K27me3LateCtrl1R2.fastq.gz.1
+2026-12-18T14:22:02.761930+00:00 SRR37101551.R2.fastq.gz 639207422 0c42f54485ead373276eb8bafc0b34c1
+2026-12-18T14:22:02.762588+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/polycomb/me3/SRR37101551.R1.fastq.gz -I /data2/codex/work/scratch/polycomb/me3/SRR37101551.R2.fastq.gz -o /data2/codex/work/scratch/polycomb/me3/SRR37101551.trim.R1.fastq.gz -O /data2/codex/work/scratch/polycomb/me3/SRR37101551.trim.R2.fastq.gz --thread 2 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/polycomb/me3/SRR37101551.fastp.json --html /data2/codex/work/scratch/polycomb/me3/SRR37101551.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 12713548
+total bases: 1284068348
+Q20 bases: 1267812993(98.7341%)
+Q30 bases: 1236546497(96.2991%)
+Q40 bases: 1236546497(96.2991%)
+
+Read2 before filtering:
+total reads: 12713548
+total bases: 1284068348
+Q20 bases: 1260075521(98.1315%)
+Q30 bases: 1218166142(94.8677%)
+Q40 bases: 1218166142(94.8677%)
+
+Read1 after filtering:
+total reads: 12505595
+total bases: 1244944538
+Q20 bases: 1232913326(99.0336%)
+Q30 bases: 1206739499(96.9312%)
+Q40 bases: 1206739499(96.9312%)
+
+Read2 after filtering:
+total reads: 12505595
+total bases: 1244729650
+Q20 bases: 1228357890(98.6847%)
+Q30 bases: 1194322439(95.9503%)
+Q40 bases: 1194322439(95.9503%)
+
+Filtering result:
+reads passed filter: 25011190
+reads failed due to low quality: 224630
+reads failed due to too many N: 624
+reads failed due to too short: 190652
+reads with adapter trimmed: 1345937
+bases trimmed due to adapters: 38003452
+
+Duplication rate: 8.5597%
+
+Insert size peak (evaluated by paired-end reads): 171
+
+JSON report: /data2/codex/work/scratch/polycomb/me3/SRR37101551.fastp.json
+HTML report: /data2/codex/work/scratch/polycomb/me3/SRR37101551.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/polycomb/me3/SRR37101551.R1.fastq.gz -I /data2/codex/work/scratch/polycomb/me3/SRR37101551.R2.fastq.gz -o /data2/codex/work/scratch/polycomb/me3/SRR37101551.trim.R1.fastq.gz -O /data2/codex/work/scratch/polycomb/me3/SRR37101551.trim.R2.fastq.gz --thread 2 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/polycomb/me3/SRR37101551.fastp.json --html /data2/codex/work/scratch/polycomb/me3/SRR37101551.html 
+fastp v1.0.1, time used: 180 seconds
+2026-12-18T14:25:02.133910+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/polycomb/me3/SRR37101551.trim.R1.fastq.gz -2 /data2/codex/work/scratch/polycomb/me3/SRR37101551.trim.R2.fastq.gz
+12505595 reads; of these:
+  12505595 (100.00%) were paired; of these:
+    6055349 (48.42%) aligned concordantly 0 times
+    6158564 (49.25%) aligned concordantly exactly 1 time
+    291682 (2.33%) aligned concordantly >1 times
+    ----
+    6055349 pairs aligned concordantly 0 times; of these:
+      215658 (3.56%) aligned discordantly 1 time
+    ----
+    5839691 pairs aligned 0 times concordantly or discordantly; of these:
+      11679382 mates make up the pairs; of these:
+        9723031 (83.25%) aligned 0 times
+        1856858 (15.90%) aligned exactly 1 time
+        99493 (0.85%) aligned >1 times
+61.13% overall alignment rate
+2026-12-18T14:44:42.309478+00:00 SRR37101551 alignment exit 0
+2026-12-18T14:44:43.465400+00:00 {'accession': 'SRR37101551', 'label': 'H3K27me3LateCtrl1', 'input_pairs': 12713548, 'hash': 'f870699e58cf5645d6e48fd2a74ca8fb26b8c94aed4fb7fb232eb4a6a8da7e8d', 'bytes': 24068324, 'all_pairs': 12505595, 'proper': 6450246, 'autosomes': 6300295, 'sex_x': 139177, 'sex_y': 8486, 'mapq30': 6063331, 'median_span': 183.0}
+2026-12-18T14:44:43.672236+00:00 SRR37101551 removed verified disposable reads and working reports
+2026-12-18T14:44:43.672437+00:00 start H3K27me3LateMut1 SRR37101546 13202651
+2026-12-18T14:44:43.672552+00:00 curl --fail --location --silent --show-error --retry 4 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/polycomb/me3/SRR37101546.R1.fastq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101546/H3K27me3LateMut1R1.fastq.gz.1
+2026-12-18T14:45:09.065545+00:00 SRR37101546.R1.fastq.gz 649029272 16ef1e37b5b9d303a52642102182da0f
+2026-12-18T14:45:09.065779+00:00 curl --fail --location --silent --show-error --retry 4 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/polycomb/me3/SRR37101546.R2.fastq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101546/H3K27me3LateMut1R2.fastq.gz.1
+2026-12-18T14:45:39.841574+00:00 SRR37101546.R2.fastq.gz 660863238 581563d3123d893490368044d8925b73
+2026-12-18T14:45:39.842357+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/polycomb/me3/SRR37101546.R1.fastq.gz -I /data2/codex/work/scratch/polycomb/me3/SRR37101546.R2.fastq.gz -o /data2/codex/work/scratch/polycomb/me3/SRR37101546.trim.R1.fastq.gz -O /data2/codex/work/scratch/polycomb/me3/SRR37101546.trim.R2.fastq.gz --thread 2 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/polycomb/me3/SRR37101546.fastp.json --html /data2/codex/work/scratch/polycomb/me3/SRR37101546.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+

@@ -1,0 +1,9 @@
+# investigations/polycomb/logs/archive_orchestration.txt
+# g6:908 ran this loop after finishing the window_rna.py count and validation stages.
+# The RNA libraries and archive comparison do not depend on one another.
+let n=0;let retry=0;while(n++<16){
+let x=await tools.exec_command({cmd:'bash research/investigations/polycomb/code/archive_step.sh',yield_time_ms:30000,max_output_tokens:200})
+let msg=x.output;while(x.session_id){x=await tools.write_stdin({session_id:x.session_id,chars:'',yield_time_ms:45000,max_output_tokens:310});msg+=x.output}
+if(x.exit_code===143&&retry++<2){await tools.exec_command({cmd:`echo "Archive comparator shell stopped with 143 at $(date -u +%FT%TZ), step ${n}." >> research/investigations/polycomb/logs/interrupted_raw.txt`});continue}
+if(x.exit_code!==0||msg.includes("finished")||!msg.includes("more")){text({n,status:x.exit_code,msg:msg.slice(-1000)});break}
+retry=0}

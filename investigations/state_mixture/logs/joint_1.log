@@ -1,0 +1,171 @@
+2026-12-18T23:42:26Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  941G   84G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/joint.py 
+HiGHS 1 12 0 {'threads': 1, 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08}
+/data2/codex/research/investigations/state_mixture/code/feasible.py:33: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  result = linprog(fun,A_ub=a,b_ub=np.zeros(len(a)),A_eq=g[None,:],b_eq=[1],
+Verified known profile recovery and independent analytic extrema.
+postnatal_extra_states.tsv (86, 13)
+postnatal_extra_profiles.tsv.gz (4290, 45)
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0289381010776
+time 1.0
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'dominant'} 19 min signal 0.0289381010776
+time 2.5
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free'} 29 min signal 0.0257540679936
+time 3.9
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant'} 29 min signal 0.0257540679936
+time 4.9
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'earlier', 'markers': 'all', 'origin': 'free'} 36 min signal 0.0257540679936
+time 6.2
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'earlier', 'markers': 'all', 'origin': 'dominant'} 36 min signal 0.0257540679936
+time 7.4
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'postnatal', 'markers': 'all', 'origin': 'free'} 72 min signal 0.0257540679936
+time 9.2
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'postnatal', 'markers': 'all', 'origin': 'dominant'} 72 min signal 0.0257540679936
+time 10.9
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'observed', 'markers': 'all', 'origin': 'observed'} 20 min signal 0.0289381010776
+time 12.2
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'each_library', 'markers': 'all', 'origin': 'free'} 143 min signal 0.0
+time 15.1
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'each_library', 'markers': 'all', 'origin': 'dominant'} 143 min signal 0.0
+time 18.4
+dictionary {'mode': 'main', 'assay': 'end', 'split': '22', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0289381010776
+time 18.4
+dictionary {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0300309771127
+time 18.4
+dictionary {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0289381010776
+time 18.4
+dictionary {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0303758007688
+time 18.5
+dictionary {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0289381010776
+time 18.5
+dictionary {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'F', 'reference': 'M', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0289381010776
+time 18.5
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0271858106146
+time 19.4
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'dominant'} 19 min signal 0.0271858106146
+time 20.6
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free'} 29 min signal 0.0264671179854
+time 21.7
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant'} 29 min signal 0.0264671179854
+time 23.0
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'earlier', 'markers': 'all', 'origin': 'free'} 36 min signal 0.0
+time 24.3
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'earlier', 'markers': 'all', 'origin': 'dominant'} 36 min signal 0.0
+time 25.6
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'postnatal', 'markers': 'all', 'origin': 'free'} 72 min signal 0.0
+time 27.4
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'postnatal', 'markers': 'all', 'origin': 'dominant'} 72 min signal 0.0
+time 29.0
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'observed', 'markers': 'all', 'origin': 'observed'} 20 min signal 0.0271858106146
+time 30.3
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'each_library', 'markers': 'all', 'origin': 'free'} 143 min signal 0.0
+time 33.0
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'each_library', 'markers': 'all', 'origin': 'dominant'} 143 min signal 0.0
+time 35.8
+dictionary {'mode': 'main', 'assay': 'end', 'split': '22', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0271858106146
+time 35.9
+dictionary {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0261946807478
+time 35.9
+dictionary {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0271858106146
+time 35.9
+dictionary {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0253179963718
+time 36.1
+dictionary {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0271858106146
+time 36.2
+dictionary {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'M', 'reference': 'F', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0271858106146
+time 36.2
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0409741478381
+time 37.0
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'dominant'} 19 min signal 0.0409741478381
+time 38.2
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'free'} 29 min signal 0.0372180360499
+time 39.2
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'fine_bg', 'markers': 'all', 'origin': 'dominant'} 29 min signal 0.0372180360499
+time 40.3
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'earlier', 'markers': 'all', 'origin': 'free'} 36 min signal 0.0372180360499
+time 41.5
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'earlier', 'markers': 'all', 'origin': 'dominant'} 36 min signal 0.0372180360499
+time 42.5
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'postnatal', 'markers': 'all', 'origin': 'free'} 72 min signal 0.0372180360499
+time 44.3
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'postnatal', 'markers': 'all', 'origin': 'dominant'} 72 min signal 0.0372180360499
+time 45.9
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'observed', 'markers': 'all', 'origin': 'observed'} 20 min signal 0.0409741478381
+time 47.0
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'each_library', 'markers': 'all', 'origin': 'free'} 143 min signal 0.0
+time 49.9
+dictionary {'mode': 'main', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'each_library', 'markers': 'all', 'origin': 'dominant'} 143 min signal 0.0
+time 52.9
+dictionary {'mode': 'main', 'assay': 'end', 'split': '22', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0409741478381
+time 52.9
+dictionary {'mode': 'buffer', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0399904189198
+time 52.9
+dictionary {'mode': 'wide', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0409741478381
+time 53.2
+dictionary {'mode': 'partial', 'assay': 'end', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0396513245049
+time 53.6
+dictionary {'mode': 'main', 'assay': 'mid', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0409741478381
+time 53.6
+dictionary {'mode': 'main', 'assay': 'end_dup', 'split': '11', 'train': 'both', 'reference': 'both', 'classes': 'states', 'markers': 'all', 'origin': 'free'} 19 min signal 0.0409741478381
+time 53.7
+joint.tsv.gz (333, 21)
+joint_weights.tsv.gz (3954, 14)
+joint_mature_limits.tsv.gz (180, 14)
+scope                         joint  marker     six
+train classes      origin                          
+F     each_library dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      earlier      dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      fine_bg      dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      observed     observed  0.0000     0.0  0.0222
+      postnatal    dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      states       dominant  0.0344     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+M     each_library dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      earlier      dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      fine_bg      dominant  0.0113     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      observed     observed  0.0000     0.0  0.0188
+      postnatal    dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      states       dominant  0.0277     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+both  each_library dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      earlier      dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      fine_bg      dominant  0.0187     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      observed     observed  0.0000     0.0  0.0213
+      postnatal    dominant  0.0000     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+      states       dominant  0.0642     0.0  0.0000
+                   free      0.0000     0.0  0.0000
+exit 0 at 2026-12-18T23:43:31Z

@@ -1,0 +1,46 @@
+2026-12-19T05:51:20Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/integrated/pool_checks.py 
+e3bda91ddcfdcee9639edf496de7c91a9cf7bbed3341b389d2a66cd46bcf6141  research/reviews/integrated/pool_checks.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+                  term       F1       F2       M1       M2    value       lo       hi  min_drop  max_drop       B1       B2
+         calibrated_KR  -9.3071  -8.5706  -9.1300  -8.0203  -8.7570  -9.6845  -7.8295   -9.0026   -8.5736  -9.2186  -8.2955
+         calibrated_Ac   4.6040   4.6936   3.5971   4.9614   4.4641   3.5132   5.4149    4.2983    4.7530   4.1006   4.8275
+calibrated_KR_minus_Ac -13.9112 -13.2643 -12.7271 -12.9817 -13.2211 -14.0321 -12.4100  -13.3857  -12.9910 -13.3192 -13.1230
+ chromatin_KR_minus_Ac  -5.4287  -4.6907  -4.2378  -4.5757  -4.7332  -5.5319  -3.9346   -4.8984   -4.5014  -4.8333  -4.6332
+  local_ub_KR_minus_Ac -15.8298 -14.3039 -14.6070 -14.8470 -14.8969 -15.9478 -13.8460  -15.0946  -14.5860 -15.2184 -14.5754
+          evoc_slope_T  -1.4254  -1.5450  -1.4776  -1.5751  -1.5058  -1.6129  -1.3986   -1.5326   -1.4827  -1.4515  -1.5601
+          evoc_slope_M  -0.9181  -1.0701  -0.9065  -1.0945  -0.9973  -1.1545  -0.8402   -1.0276   -0.9649  -0.9123  -1.0823
+          evoc_slope_H  -0.4929  -0.4640  -0.5699  -0.4806  -0.5019  -0.5765  -0.4272   -0.5145   -0.4792  -0.5314  -0.4723
+            em_slope_T  -1.4297  -1.5058  -1.5242  -1.4748  -1.4836  -1.5494  -1.4178   -1.5016   -1.4701  -1.4769  -1.4903
+independent random sample 59098 CpGs 57745 windows
+none F1 ['F2', 'M2'] assignments 2
+none F2 ['F1', 'M1'] assignments 4
+none M1 ['F2', 'M2'] assignments 6
+none M2 ['F1', 'M1'] assignments 8
+F1 F2 ['M1', 'M2'] assignments 10
+F1 M1 ['F2', 'M2'] assignments 12
+F1 M2 ['F2', 'M1'] assignments 14
+F2 F1 ['M1', 'M2'] assignments 16
+F2 M1 ['F1', 'M2'] assignments 18
+F2 M2 ['F1', 'M1'] assignments 20
+M1 F1 ['F2', 'M2'] assignments 22
+M1 F2 ['F1', 'M2'] assignments 24
+M1 M2 ['F1', 'F2'] assignments 26
+M2 F1 ['F2', 'M1'] assignments 28
+M2 F2 ['F1', 'M1'] assignments 30
+M2 M1 ['F1', 'F2'] assignments 32
+B1 F2 ['M2'] assignments 34
+B1 M2 ['F2'] assignments 36
+B2 F1 ['M1'] assignments 38
+B2 M1 ['F1'] assignments 40
+exclude  normal_gain    KR_T   Ac_T   diff_T  diff_C_T  diff_C_H        n1  coef_1_T  coef_1_M  coef_1_H  coef_1_EM  coef_3_T  coef_3_EM
+     B1   83792.7500 -9.1186 6.0919 -15.2105   -0.3186   -1.8819 3243.5000   -1.7193   -0.7747   -0.9341    -1.4816   -1.6561    -1.4786
+     B2   88178.5000 -9.9588 5.5728 -15.5316    0.0147   -1.9162 3337.0000   -1.7114   -1.0334   -0.6786    -1.6133   -1.8201    -1.6351
+     F1   82416.0000 -9.4408 5.4766 -14.9174   -0.0628   -1.2486 3178.3333   -1.6861   -0.8017   -0.8807    -1.5875   -1.6491    -1.5009
+     F2   83361.6667 -9.6785 5.3657 -15.0442   -0.0598   -1.2222 3202.6667   -1.6092   -0.7698   -0.8456    -1.5616   -1.7285    -1.5831
+     M1   81789.3333 -9.5090 5.5943 -15.1034   -0.0919   -1.2415 3148.6667   -1.5452   -0.7059   -0.8205    -1.4521   -1.7155    -1.5511
+     M2   83122.6667 -9.8455 5.3710 -15.2165    0.0012   -1.2789 3168.6667   -1.6033   -0.9418   -0.6526    -1.5316   -1.7364    -1.5003
+   none   82637.7500 -9.5925 5.4256 -15.0180   -0.0586   -1.2323 3184.5000   -1.6039   -0.7782   -0.8226    -1.5006   -1.6937    -1.4955
+exit 0 at 2026-12-19T05:52:31Z

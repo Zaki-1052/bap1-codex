@@ -1,0 +1,64 @@
+2026-12-19T05:32:26Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/components.py 
+a25808f7b0deedcd9ae33ec301eaf809b1c4bf00d000bd0853b69d5fd5df4936  research/investigations/long_genes/components.py
+input /data2/codex/research/investigations/rna/tables/adult_te_size_factors.tsv b0ac5fe952c51d2260770773fe081f5ecbf0e2641ddd105561928210abec6221
+input /data2/codex/research/investigations/long_genes/results/lab100_genes.tsv.gz 1878589a8fd1a8c973164e302b4a97835eb8d5f4cfb6b8d17ba5586f62119584
+input /data2/codex/research/investigations/long_genes/results/gradient_genes.tsv.gz 1010b156a511b2306f9af5fbbff90cb74950696ed6e6a7b5e6877df2634671a6
+input /data2/codex/research/investigations/long_genes/results/intron_pairs_sense.tsv.gz 95a1c5979533fd2c5ddb93101cba8cb436ea1dd7e87c7b3077343909b2d97777
+input /data2/codex/research/investigations/long_genes/results/junction_counts.tsv.gz 68f4c54c3a4246512e81af0b750b5ea7eae8c0911c3f0ed527093d02e4e89fe7
+input /data2/codex/research/investigations/rna/tables/adult_te_genes.tsv 4d2271c942551833e01abdb56e74b230ae5519fb133ce8c05ba2f7e1a4f343fc
+input /data2/codex/research/investigations/rna/tables/salmon_adult_adjusted_normalized_counts.tsv fd8678974e9db1d42589f308eb67f2eddf4ec98b58b6cb5052e630bba541b4c3
+input /data2/codex/research/investigations/long_genes/results/intron_pairs_no_clip_or_insertion.tsv.gz de80f2d693cd8933834c02031bfa38338352be493e75d0bab7ac34121938baef
+input /data2/codex/research/investigations/long_genes/results/intervals.tsv.gz b5615826ec41a9bbfe8b75a51a1231a7524b53fb20baf4eb071fc499c798a463
+input /data2/codex/research/investigations/long_genes/results/lab100_assays.tsv 0c23eb48b3510acd4c8d678916edac038f6f8751019cb2111c324582789508e1
+counts main 10 1379 1219
+equal depth               min    median       max
+kind                                 
+pearson  0.073466  0.093177  0.106365
+rank     0.116148  0.137303  0.155939
+intron deeper 1176 1219
+counts main 25 1218 1080
+counts main 50 1028 921
+counts universal 10 387 333
+counts plain 10 1317 1164
+counts no_mask 10 1181 1044
+measure                                         exon  intron  intron_minus_exon  intron_minus_junction  intron_minus_salmon  junction  salmon
+specification read_cut n    method                                                                                                           
+main          10       1219 pair_partial         NaN   0.357                NaN                    NaN                  NaN    -0.078     NaN
+                            rank               0.401   0.501              0.100                  0.156                0.124     0.345   0.377
+                            scaled_covariance  0.490   0.541              0.052                  0.069                0.058     0.472   0.483
+              25       1080 pair_partial         NaN   0.302                NaN                    NaN                  NaN    -0.045     NaN
+                            rank               0.407   0.493              0.086                  0.123                0.092     0.371   0.401
+                            scaled_covariance  0.485   0.530              0.045                  0.049                0.045     0.481   0.485
+              50       921  pair_partial         NaN   0.324                NaN                    NaN                  NaN    -0.083     NaN
+                            rank               0.433   0.533              0.100                  0.140                0.124     0.394   0.409
+                            scaled_covariance  0.487   0.544              0.057                  0.063                0.072     0.480   0.472
+no_mask       10       1044 pair_partial         NaN   0.371                NaN                    NaN                  NaN    -0.088     NaN
+                            rank               0.409   0.507              0.098                  0.159                0.113     0.348   0.394
+                            scaled_covariance  0.495   0.550              0.055                  0.077                0.056     0.473   0.494
+plain         10       1164 pair_partial         NaN   0.276                NaN                    NaN                  NaN     0.037     NaN
+                            rank               0.411   0.450              0.039                  0.093                0.057     0.357   0.393
+                            scaled_covariance  0.501   0.537              0.036                  0.051                0.046     0.486   0.491
+universal     10       333  pair_partial         NaN   0.267                NaN                    NaN                  NaN     0.010     NaN
+                            rank               0.433   0.552              0.118                  0.193                0.128     0.359   0.423
+                            scaled_covariance  0.450   0.493              0.043                  0.029                0.043     0.464   0.450
+measure                                exon  intron  intron_minus_exon  intron_minus_junction  intron_minus_salmon  junction  salmon
+control       n    method                                                                                                           
+abundance     1219 pair_partial         NaN   0.354                NaN                    NaN                  NaN     0.049     NaN
+                   pearson            0.624   0.646              0.021                  0.067                0.034     0.579   0.612
+                   rank               0.627   0.675              0.048                  0.113                0.066     0.562   0.609
+                   scaled_covariance  0.649   0.659              0.010                  0.013               -0.001     0.646   0.660
+average_state 1218 pair_partial         NaN   0.333                NaN                    NaN                  NaN     0.073     NaN
+                   pearson            0.605   0.616              0.011                  0.063                0.023     0.553   0.593
+                   rank               0.659   0.678              0.019                  0.096                0.050     0.582   0.628
+                   scaled_covariance  0.634   0.632             -0.001                  0.003               -0.018     0.630   0.650
+none          1219 pair_partial         NaN   0.357                NaN                    NaN                  NaN    -0.078     NaN
+                   pearson            0.472   0.529              0.058                  0.105                0.080     0.425   0.449
+                   rank               0.401   0.501              0.100                  0.156                0.124     0.345   0.377
+                   scaled_covariance  0.490   0.541              0.052                  0.069                0.058     0.472   0.483
+normal        1218 pair_partial         NaN   0.310                NaN                    NaN                  NaN     0.079     NaN
+                   pearson            0.604   0.611              0.007                  0.053                0.019     0.558   0.592
+                   rank               0.628   0.644              0.016                  0.076                0.040     0.567   0.604
+                   scaled_covariance  0.630   0.626             -0.005                 -0.003               -0.018     0.628   0.643
+exit 0 at 2026-12-19T05:33:04Z

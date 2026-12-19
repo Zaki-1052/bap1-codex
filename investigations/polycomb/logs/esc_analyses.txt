@@ -1,0 +1,733 @@
+# investigations/polycomb/logs/esc_analyses.txt
+# Execution plan for after 29, 43 or 61 fully validated profiles, then width and read sensitivities.
+# Each invocation requires the corresponding per-profile acquisition proofs.
+# Completed executions, any changes and exit codes are recorded separately.
+async (phase,offset=0) => {
+ const arrays=load('escPlans'),plan=arrays[phase];
+ const prep='source research/investigations/polycomb/code/env.sh; ';
+ if(!plan)throw new Error('Unknown evaluation');
+ for(const [name,script,args] of plan.slice(offset)){
+    const cmd=prep+'bash "$PC/code/log.sh" '+name+' env CONWAY_REFERENCE=full "$PY" -u "$PC/code/'+script+'.py" '+args
+    let run=await tools.exec_command({cmd,yield_time_ms:15000,max_output_tokens:250})
+    while(run.session_id)run=await tools.write_stdin({session_id:run.session_id,chars:"",yield_time_ms:45000,max_output_tokens:250})
+    const report=await tools.exec_command({cmd:prep+'tail -2 "$PC/logs/'+name+'.log"',max_output_tokens:120})
+    text({name,status:run.exit_code,out:report.output})
+    if(run.exit_code!==0 || !report.output.includes('exit 0 at '))break
+ }
+}
+{
+  "first": [
+    [
+      "esc_first_counts",
+      "conway_counts",
+      "first"
+    ],
+    [
+      "esc_first_matrix",
+      "conway_matrix",
+      "first"
+    ],
+    [
+      "esc_first_contrasts",
+      "conway_contrasts",
+      "first 50 all"
+    ],
+    [
+      "esc_first_rates",
+      "conway_rates",
+      "first"
+    ],
+    [
+      "esc_first_specificity",
+      "conway_specificity",
+      "first"
+    ],
+    [
+      "esc_first_trim",
+      "conway_trim",
+      "first"
+    ]
+  ],
+  "rescue": [
+    [
+      "esc_rescue_counts",
+      "conway_counts",
+      "rescue"
+    ],
+    [
+      "esc_rescue_matrix",
+      "conway_matrix",
+      "rescue"
+    ],
+    [
+      "esc_rescue_contrasts",
+      "conway_contrasts",
+      "rescue 50 all"
+    ],
+    [
+      "esc_rescue_rates",
+      "conway_rates",
+      "rescue"
+    ],
+    [
+      "esc_rescue_specificity",
+      "conway_specificity",
+      "rescue"
+    ],
+    [
+      "esc_rescue_trim",
+      "conway_trim",
+      "rescue"
+    ]
+  ],
+  "all": [
+    [
+      "esc_all_counts",
+      "conway_counts",
+      "all"
+    ],
+    [
+      "esc_all_matrix",
+      "conway_matrix",
+      "all"
+    ],
+    [
+      "esc_all_contrasts",
+      "conway_contrasts",
+      "all 50 all"
+    ],
+    [
+      "esc_all_rates",
+      "conway_rates",
+      "all"
+    ],
+    [
+      "esc_all_specificity",
+      "conway_specificity",
+      "all"
+    ],
+    [
+      "esc_all_trim",
+      "conway_trim",
+      "all"
+    ]
+  ],
+  "sensitivity": [
+    [
+      "esc_all_5_all",
+      "conway_contrasts",
+      "all 5 all"
+    ],
+    [
+      "esc_all_25_all",
+      "conway_contrasts",
+      "all 25 all"
+    ],
+    [
+      "esc_all_100_all",
+      "conway_contrasts",
+      "all 100 all"
+    ],
+    [
+      "esc_all_50_distinct",
+      "conway_contrasts",
+      "all 50 distinct"
+    ],
+    [
+      "esc_all_50_half_A",
+      "conway_contrasts",
+      "all 50 half_A"
+    ],
+    [
+      "esc_all_50_half_B",
+      "conway_contrasts",
+      "all 50 half_B"
+    ]
+  ]
+}
+# Supplementary verification on 29- and 61-library panels, after the comparison stages.
+# This replaces the previous queue, no stage has yet been run.
+async (phase,offset=0) => {
+ const arrays=load('escPlans'),plan=arrays[phase];
+ const prep='source research/investigations/polycomb/code/env.sh; ';
+ if(!plan)throw new Error('Unknown evaluation');
+ for(const [name,script,args] of plan.slice(offset)){
+    const program=script.endsWith(".R")?'"$MARINER/bin/Rscript" --vanilla "$PC/code/'+script+'"':'"$PY" -u "$PC/code/'+script+'.py"'
+    const cmd=prep+'bash "$PC/code/log.sh" '+name+' env CONWAY_REFERENCE=full '+program+' '+args
+    let run=await tools.exec_command({cmd,yield_time_ms:15000,max_output_tokens:250})
+    while(run.session_id)run=await tools.write_stdin({session_id:run.session_id,chars:"",yield_time_ms:45000,max_output_tokens:250})
+    const report=await tools.exec_command({cmd:prep+'tail -2 "$PC/logs/'+name+'.log"',max_output_tokens:120})
+    text({name,status:run.exit_code,out:report.output})
+    if(run.exit_code!==0 || !report.output.includes('exit 0 at '))break
+ }
+}
+{
+  "first": [
+    [
+      "esc_first_counts",
+      "conway_counts",
+      "first"
+    ],
+    [
+      "esc_first_matrix",
+      "conway_matrix",
+      "first"
+    ],
+    [
+      "esc_first_contrasts",
+      "conway_contrasts",
+      "first 50 all"
+    ],
+    [
+      "esc_first_rates",
+      "conway_rates",
+      "first"
+    ],
+    [
+      "esc_first_specificity",
+      "conway_specificity",
+      "first"
+    ],
+    [
+      "esc_first_trim",
+      "conway_trim",
+      "first"
+    ],
+    [
+      "esc_first_raw_windows",
+      "conway_windows",
+      "first"
+    ],
+    [
+      "esc_first_R_validation",
+      "conway_check.R",
+      "first"
+    ]
+  ],
+  "rescue": [
+    [
+      "esc_rescue_counts",
+      "conway_counts",
+      "rescue"
+    ],
+    [
+      "esc_rescue_matrix",
+      "conway_matrix",
+      "rescue"
+    ],
+    [
+      "esc_rescue_contrasts",
+      "conway_contrasts",
+      "rescue 50 all"
+    ],
+    [
+      "esc_rescue_rates",
+      "conway_rates",
+      "rescue"
+    ],
+    [
+      "esc_rescue_specificity",
+      "conway_specificity",
+      "rescue"
+    ],
+    [
+      "esc_rescue_trim",
+      "conway_trim",
+      "rescue"
+    ]
+  ],
+  "all": [
+    [
+      "esc_all_counts",
+      "conway_counts",
+      "all"
+    ],
+    [
+      "esc_all_matrix",
+      "conway_matrix",
+      "all"
+    ],
+    [
+      "esc_all_contrasts",
+      "conway_contrasts",
+      "all 50 all"
+    ],
+    [
+      "esc_all_rates",
+      "conway_rates",
+      "all"
+    ],
+    [
+      "esc_all_specificity",
+      "conway_specificity",
+      "all"
+    ],
+    [
+      "esc_all_trim",
+      "conway_trim",
+      "all"
+    ],
+    [
+      "esc_all_raw_windows",
+      "conway_windows",
+      "all"
+    ],
+    [
+      "esc_all_R_validation",
+      "conway_check.R",
+      "all"
+    ]
+  ],
+  "sensitivity": [
+    [
+      "esc_all_5_all",
+      "conway_contrasts",
+      "all 5 all"
+    ],
+    [
+      "esc_all_25_all",
+      "conway_contrasts",
+      "all 25 all"
+    ],
+    [
+      "esc_all_100_all",
+      "conway_contrasts",
+      "all 100 all"
+    ],
+    [
+      "esc_all_50_distinct",
+      "conway_contrasts",
+      "all 50 distinct"
+    ],
+    [
+      "esc_all_50_half_A",
+      "conway_contrasts",
+      "all 50 half_A"
+    ],
+    [
+      "esc_all_50_half_B",
+      "conway_contrasts",
+      "all 50 half_B"
+    ]
+  ]
+}
+# Adds the calibrated genotype comparisons in each matched group and supported event counts.
+# Supersedes the previous queue. No downstream analysis has yet begun.
+{
+  "first": [
+    [
+      "esc_first_counts",
+      "conway_counts",
+      "first"
+    ],
+    [
+      "esc_first_matrix",
+      "conway_matrix",
+      "first"
+    ],
+    [
+      "esc_first_contrasts",
+      "conway_contrasts",
+      "first 50 all"
+    ],
+    [
+      "esc_first_rates",
+      "conway_rates",
+      "first"
+    ],
+    [
+      "esc_first_specificity",
+      "conway_specificity",
+      "first"
+    ],
+    [
+      "esc_first_trim",
+      "conway_trim",
+      "first"
+    ],
+    [
+      "esc_first_arm_effects",
+      "conway_arm_response",
+      "first"
+    ],
+    [
+      "esc_first_raw_windows",
+      "conway_windows",
+      "first"
+    ],
+    [
+      "esc_first_R_validation",
+      "conway_check.R",
+      "first"
+    ]
+  ],
+  "rescue": [
+    [
+      "esc_rescue_counts",
+      "conway_counts",
+      "rescue"
+    ],
+    [
+      "esc_rescue_matrix",
+      "conway_matrix",
+      "rescue"
+    ],
+    [
+      "esc_rescue_contrasts",
+      "conway_contrasts",
+      "rescue 50 all"
+    ],
+    [
+      "esc_rescue_rates",
+      "conway_rates",
+      "rescue"
+    ],
+    [
+      "esc_rescue_specificity",
+      "conway_specificity",
+      "rescue"
+    ],
+    [
+      "esc_rescue_trim",
+      "conway_trim",
+      "rescue"
+    ],
+    [
+      "esc_rescue_arm_effects",
+      "conway_arm_response",
+      "rescue"
+    ]
+  ],
+  "all": [
+    [
+      "esc_all_counts",
+      "conway_counts",
+      "all"
+    ],
+    [
+      "esc_all_matrix",
+      "conway_matrix",
+      "all"
+    ],
+    [
+      "esc_all_contrasts",
+      "conway_contrasts",
+      "all 50 all"
+    ],
+    [
+      "esc_all_rates",
+      "conway_rates",
+      "all"
+    ],
+    [
+      "esc_all_specificity",
+      "conway_specificity",
+      "all"
+    ],
+    [
+      "esc_all_trim",
+      "conway_trim",
+      "all"
+    ],
+    [
+      "esc_all_arm_effects",
+      "conway_arm_response",
+      "all"
+    ],
+    [
+      "esc_all_raw_windows",
+      "conway_windows",
+      "all"
+    ],
+    [
+      "esc_all_R_validation",
+      "conway_check.R",
+      "all"
+    ]
+  ],
+  "sensitivity": [
+    [
+      "esc_all_5_all",
+      "conway_contrasts",
+      "all 5 all"
+    ],
+    [
+      "esc_all_25_all",
+      "conway_contrasts",
+      "all 25 all"
+    ],
+    [
+      "esc_all_100_all",
+      "conway_contrasts",
+      "all 100 all"
+    ],
+    [
+      "esc_all_50_distinct",
+      "conway_contrasts",
+      "all 50 distinct"
+    ],
+    [
+      "esc_all_50_half_A",
+      "conway_contrasts",
+      "all 50 half_A"
+    ],
+    [
+      "esc_all_50_half_B",
+      "conway_contrasts",
+      "all 50 half_B"
+    ]
+  ]
+}
+# Alternate terminal groups added after primary's timing instruction.
+# Use the labels for the actual final group only. No second phase has yet been entered.
+{
+  "aj": [
+    [
+      "esc_aj_counts",
+      "conway_aj",
+      "counts"
+    ],
+    [
+      "esc_aj_matrix",
+      "conway_aj",
+      "matrix"
+    ],
+    [
+      "esc_aj_contrast",
+      "conway_aj",
+      "contrast"
+    ],
+    [
+      "esc_aj_rates",
+      "conway_aj",
+      "rates"
+    ],
+    [
+      "esc_aj_specificity",
+      "conway_aj",
+      "specificity"
+    ],
+    [
+      "esc_aj_trim",
+      "conway_aj",
+      "trim"
+    ],
+    [
+      "esc_aj_arm_response",
+      "conway_aj",
+      "arm_response"
+    ],
+    [
+      "esc_aj_windows",
+      "conway_aj",
+      "windows"
+    ],
+    [
+      "esc_aj_R_validation",
+      "conway_check.R",
+      "aj"
+    ]
+  ],
+  "aj_sensitivity": [
+    [
+      "esc_aj_5",
+      "conway_aj",
+      "contrast --width 5"
+    ],
+    [
+      "esc_aj_25",
+      "conway_aj",
+      "contrast --width 25"
+    ],
+    [
+      "esc_aj_100",
+      "conway_aj",
+      "contrast --width 100"
+    ],
+    [
+      "esc_aj_distinct",
+      "conway_aj",
+      "contrast --mode distinct"
+    ],
+    [
+      "esc_aj_half_A",
+      "conway_aj",
+      "contrast --mode half_A"
+    ],
+    [
+      "esc_aj_half_B",
+      "conway_aj",
+      "contrast --mode half_B"
+    ]
+  ],
+  "rescue_verification": [
+    [
+      "esc_rescue_raw_windows",
+      "conway_windows",
+      "rescue"
+    ],
+    [
+      "esc_rescue_R_validation",
+      "conway_check.R",
+      "rescue"
+    ]
+  ],
+  "first_sensitivity": [
+    [
+      "esc_first_5_all",
+      "conway_contrasts",
+      "first 5 all"
+    ],
+    [
+      "esc_first_25_all",
+      "conway_contrasts",
+      "first 25 all"
+    ],
+    [
+      "esc_first_100_all",
+      "conway_contrasts",
+      "first 100 all"
+    ],
+    [
+      "esc_first_50_distinct",
+      "conway_contrasts",
+      "first 50 distinct"
+    ],
+    [
+      "esc_first_50_half_A",
+      "conway_contrasts",
+      "first 50 half_A"
+    ],
+    [
+      "esc_first_50_half_B",
+      "conway_contrasts",
+      "first 50 half_B"
+    ]
+  ],
+  "rescue_sensitivity": [
+    [
+      "esc_rescue_5_all",
+      "conway_contrasts",
+      "rescue 5 all"
+    ],
+    [
+      "esc_rescue_25_all",
+      "conway_contrasts",
+      "rescue 25 all"
+    ],
+    [
+      "esc_rescue_100_all",
+      "conway_contrasts",
+      "rescue 100 all"
+    ],
+    [
+      "esc_rescue_50_distinct",
+      "conway_contrasts",
+      "rescue 50 distinct"
+    ],
+    [
+      "esc_rescue_50_half_A",
+      "conway_contrasts",
+      "rescue 50 half_A"
+    ],
+    [
+      "esc_rescue_50_half_B",
+      "conway_contrasts",
+      "rescue 50 half_B"
+    ]
+  ]
+}
+# Closeout queues, only E14 EV scope after stop decision. Use either 13 or 14 exact profiles.
+{
+  "ev13": [
+    [
+      "ev_counts_13",
+      "conway_ev",
+      "counts --profiles 13"
+    ],
+    [
+      "ev_scale_13",
+      "conway_ev",
+      "calibration"
+    ],
+    [
+      "ev_fit_13",
+      "conway_ev",
+      "model"
+    ],
+    [
+      "ev_response_13",
+      "conway_ev",
+      "arms"
+    ],
+    [
+      "ev_recount_13",
+      "conway_ev",
+      "windows"
+    ],
+    [
+      "ev_independent_13",
+      "conway_check.R",
+      "ev"
+    ],
+    [
+      "ev_trim_13",
+      "conway_ev",
+      "trim"
+    ]
+  ],
+  "ev14": [
+    [
+      "ev_counts_14",
+      "conway_ev",
+      "counts --profiles 14"
+    ],
+    [
+      "ev_scale_14",
+      "conway_ev",
+      "calibration"
+    ],
+    [
+      "ev_fit_14",
+      "conway_ev",
+      "model"
+    ],
+    [
+      "ev_response_14",
+      "conway_ev",
+      "arms"
+    ],
+    [
+      "ev_recount_14",
+      "conway_ev",
+      "windows"
+    ],
+    [
+      "ev_independent_14",
+      "conway_check.R",
+      "ev"
+    ],
+    [
+      "ev_trim_14",
+      "conway_ev",
+      "trim"
+    ]
+  ],
+  "ev_sens": [
+    [
+      "ev_unique",
+      "conway_ev",
+      "model --mode distinct"
+    ],
+    [
+      "ev_25kb",
+      "conway_ev",
+      "model --width 25"
+    ],
+    [
+      "ev_100kb",
+      "conway_ev",
+      "model --width 100"
+    ]
+  ]
+}

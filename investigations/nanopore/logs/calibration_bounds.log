@@ -1,0 +1,59 @@
+Sat Dec 19 02:00:55 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  959G   66G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python calibration_bounds.py 
+100 synthetic confusion matrices passed the two affine identities
+reference checks {'all': (np.float64(0.5577492407890567), np.float64(0.2401091021581599)), 'highGC': (np.float64(1.1439380630193807), np.float64(0.6338252690490304)), 'lowerGC': (np.float64(0.5426488772135467), np.float64(0.2299668799933157))}
+  kind                          quantity    value       lo       hi  split_lo  split_hi
+  dyad                    observed_H_gap  -6.6134  -6.8937  -6.3330   -6.6984   -6.5550
+  dyad                    observed_T_gap -14.3811 -14.8951 -13.8671  -14.4589  -14.2362
+  dyad                observed_share_gap   0.9286   0.6171   1.2401    0.7163    1.1109
+  dyad                    lambda_to_zero   0.4599   0.4505   0.4693    0.4543    0.4652
+  dyad           minimum_false_T_to_zero   1.8805   1.2884   2.4726    1.4495    2.2552
+  dyad           all_share_cross_product  14.8809   9.9399  19.8219   11.3120   17.9633
+  dyad     all_worst_share_cross_product  10.3129   5.4473  15.1785    6.7900   13.3705
+  dyad             all_amount_expression  -6.4866  -6.7630  -6.2102   -6.5715   -6.4278
+  dyad        highGC_share_cross_product  13.0955   8.2416  17.9494    9.5877   16.1275
+  dyad  highGC_worst_share_cross_product   5.7595   1.0236  10.4955    2.3257    8.7518
+  dyad          highGC_amount_expression  -6.5442  -6.8224  -6.2660   -6.6292   -6.4857
+  dyad       lowerGC_share_cross_product  14.9269   9.9837  19.8702   11.3564   18.0106
+  dyad lowerGC_worst_share_cross_product  10.4302   5.5613  15.2992    6.9050   13.4895
+  dyad         lowerGC_amount_expression  -6.4851  -6.7615  -6.2087   -6.5700   -6.4264
+strand                    observed_H_gap  -1.6242  -1.9497  -1.2988   -1.7003   -1.5643
+strand                    observed_T_gap  -5.8102  -6.1632  -5.4571   -5.8890   -5.7307
+strand                observed_share_gap   2.8504   2.4268   3.2741    2.6103    3.0526
+strand                    lambda_to_zero   0.2795   0.2366   0.3224    0.2656    0.2964
+strand           minimum_false_T_to_zero  11.3946   9.7444  13.0447   10.5673   12.1070
+strand           all_share_cross_product  47.2762  39.3975  55.1549   42.1706   51.8158
+strand     all_worst_share_cross_product  45.4307  37.5018  53.3596   40.3503   49.9452
+strand             all_amount_expression  -1.5730  -1.8958  -1.2502   -1.6498   -1.5124
+strand        highGC_share_cross_product  45.9408  38.1571  53.7244   40.9111   50.4142
+strand  highGC_worst_share_cross_product  42.9769  35.1116  50.8422   37.9878   47.4101
+strand          highGC_amount_expression  -1.5963  -1.9203  -1.2723   -1.6728   -1.5360
+strand       lowerGC_share_cross_product  47.3106  39.4295  55.1918   42.2031   51.8519
+strand lowerGC_worst_share_cross_product  45.4939  37.5633  53.4244   40.4112   50.0105
+strand         lowerGC_amount_expression  -1.5724  -1.8952  -1.2497   -1.6492   -1.5118
+	Command being timed: "/data2/codex/work/environments/astra/bin/python calibration_bounds.py"
+	User time (seconds): 2.78
+	System time (seconds): 0.18
+	Percent of CPU this job got: 43%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 207128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36632
+	Voluntary context switches: 7
+	Involuntary context switches: 567
+	Swaps: 0
+	File system inputs: 5696
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 02:01:02 UTC 2026

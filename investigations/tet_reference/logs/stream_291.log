@@ -1,0 +1,67 @@
+2026-12-18T19:29:51Z
+cwd /data2/codex
+run bash /data2/codex/research/investigations/tet_reference/code/decode.sh SRR13665291 
+0b1ae26be2f9b869ac6441ae8f69950dfbf84465cddd201b9921d1eed7b40ffe  /data2/codex/research/investigations/tet_reference/code/decode.sh
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  936G   89G  92% /data2/codex/work
++ test -s /data2/codex/work/scratch/tet_reference/SRR13665291.sra
++ mkdir -p SRR13665291.calls
++ [[ fast == validate ]]
++ cmd=(vdb-dump "$archive" -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading)
++ date -u
+Fri Dec 18 19:29:51 UTC 2026
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump /data2/codex/work/scratch/tet_reference/SRR13665291.sra -T SEQUENCE -f tab -I -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading
++ /data2/codex/work/scratch/tet_reference/full_vdb SRR13665291 76 188164247 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin SRR13665291.calls
+Loaded 34252436 unique CpG strand keys 1797622197
+Genome loaded 1797622258
+1797622293 5000000 spots, 617684 R1, 560101 R2 exact calls
+1797622307 7000000 spots, 866268 R1, 777534 R2 exact calls
+1797622328 10000000 spots, 1236983 R1, 1122854 R2 exact calls
+1797622364 15000000 spots, 1863970 R1, 1707281 R2 exact calls
+1797622399 20000000 spots, 2488956 R1, 2270371 R2 exact calls
+1797622435 25000000 spots, 3110278 R1, 2839976 R2 exact calls
+1797622469 30000000 spots, 3734127 R1, 3424918 R2 exact calls
+1797622502 35000000 spots, 4376905 R1, 4018093 R2 exact calls
+1797622537 40000000 spots, 5027104 R1, 4605982 R2 exact calls
+1797622571 45000000 spots, 5600616 R1, 5097374 R2 exact calls
+1797622605 50000000 spots, 6091729 R1, 5535183 R2 exact calls
+1797622638 55000000 spots, 6561820 R1, 5928575 R2 exact calls
+1797622670 60000000 spots, 7052955 R1, 6365877 R2 exact calls
+1797622703 65000000 spots, 7552174 R1, 6822335 R2 exact calls
+1797622736 70000000 spots, 8069448 R1, 7293726 R2 exact calls
+1797622770 75000000 spots, 8570907 R1, 7725384 R2 exact calls
+1797622804 80000000 spots, 9066244 R1, 8155296 R2 exact calls
+1797622841 85000000 spots, 9580771 R1, 8611675 R2 exact calls
+1797622878 90000000 spots, 10097067 R1, 9082258 R2 exact calls
+1797622914 95000000 spots, 10599385 R1, 9538624 R2 exact calls
+1797622949 100000000 spots, 11085662 R1, 9970926 R2 exact calls
+1797622983 105000000 spots, 11568713 R1, 10383457 R2 exact calls
+1797623018 110000000 spots, 12077920 R1, 10843253 R2 exact calls
+1797623053 115000000 spots, 12582317 R1, 11287345 R2 exact calls
+1797623088 120000000 spots, 13067571 R1, 11707533 R2 exact calls
+1797623122 125000000 spots, 13588381 R1, 12183534 R2 exact calls
+1797623154 130000000 spots, 14105667 R1, 12657719 R2 exact calls
+1797623187 135000000 spots, 14580835 R1, 13065963 R2 exact calls
+1797623221 140000000 spots, 15093470 R1, 13529762 R2 exact calls
+1797623256 145000000 spots, 15623672 R1, 14009477 R2 exact calls
+1797623289 150000000 spots, 16145795 R1, 14458996 R2 exact calls
+1797623323 155000000 spots, 16654463 R1, 14900575 R2 exact calls
+1797623356 160000000 spots, 17133480 R1, 15304368 R2 exact calls
+1797623389 165000000 spots, 17650868 R1, 15767906 R2 exact calls
+1797623422 170000000 spots, 18158565 R1, 16220071 R2 exact calls
+1797623455 175000000 spots, 18675982 R1, 16673523 R2 exact calls
+1797623488 180000000 spots, 19191838 R1, 17122601 R2 exact calls
+1797623522 185000000 spots, 19716463 R1, 17588209 R2 exact calls
+SRR13665291 mate 1 188164247 spots 188088776 N-free 23070663 centered 20037227 exact 16363270 paired
+SRR13665291 mate 2 188164247 spots 188038132 N-free 21046657 centered 17869333 exact 15799703 paired
+
+real	22m39.340s
+user	21m12.525s
+sys	1m42.926s
++ du -sh SRR13665291.calls
+290M	SRR13665291.calls
++ df -h .
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  935G   90G  92% /data2/codex/work
+exit 0 at 2026-12-18T19:52:30Z

@@ -1,0 +1,68 @@
+2026-12-18T17:57:43Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/panels.py 
+5c73f6ba92d3c0685bfb2d685ab41999d5ebee9dca4665654df4f3d491a39706  research/investigations/tet_reference/code/panels.py
+bioframe 0.8.0
+RNA input (33454, 10) GSM5070935    922
+GSM5070936    922
+GSM5070937    922
+GSM5070938    922
+GSM5070939    922
+GSM5070940    922
+GSM5070973    796
+GSM5070974    796
+GSM5070975    796
+GSM5070976    796
+dtype: int64 GSM5070935     2776248.0
+GSM5070936    16747513.0
+GSM5070937     4159003.0
+GSM5070938     4174171.0
+GSM5070939     4130774.0
+GSM5070940     3069020.0
+GSM5070973     6053739.0
+GSM5070974     3098714.0
+GSM5070975     3656499.0
+GSM5070976     3606425.0
+dtype: float64
+            GSM5070935  GSM5070936  ...  GSM5070975  GSM5070976
+GSM5070935        1.00        0.89  ...        0.62        0.63
+GSM5070936        0.89        1.00  ...        0.66        0.67
+GSM5070937        0.88        0.92  ...        0.69        0.70
+GSM5070938        0.88        0.92  ...        0.67        0.68
+GSM5070939        0.63        0.67  ...        0.89        0.91
+GSM5070940        0.62        0.66  ...        0.88        0.90
+GSM5070973        0.62        0.66  ...        0.87        0.88
+GSM5070974        0.63        0.67  ...        0.89        0.90
+GSM5070975        0.62        0.66  ...        1.00        0.90
+GSM5070976        0.63        0.67  ...        0.90        1.00
+
+[10 rows x 10 columns]
+published vs deposited fold changes 0.5788563788731113 1268 1230
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/tet_reference/code/panels.py", line 114, in <module>
+    write(genes(),O/'gene_regions.tsv.gz')
+          ^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/panels.py", line 45, in genes
+    g=g.merge(expressed(),on='name',how='left',validate='one_to_one')
+              ^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/panels.py", line 37, in expressed
+    print(out.loc[['Tet1','Tet2','Tet3','Calb1','Gpr63','Grid2','Fbxw11','Maco1']].to_string())
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1192, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1421, in _getitem_axis
+    return self._getitem_iterable(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1361, in _getitem_iterable
+    keyarr, indexer = self._get_listlike_indexer(key, axis)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1559, in _get_listlike_indexer
+    keyarr, indexer = ax._get_indexer_strict(key, axis_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Maco1'] not in index"
+exit 1 at 2026-12-18T17:57:49Z

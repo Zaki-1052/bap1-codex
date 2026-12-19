@@ -1,0 +1,46 @@
+2026-12-18T21:40:29Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/tet_reference/code/chemistry.py --control WT2 
+33e5f832091df2caa8613d421c8463e9824df67dabffafaea759e01f534fb95f  /data2/codex/research/investigations/tet_reference/code/chemistry.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+sample         run assay     key state  n_positions  reads  bases  kept_C     rate
+    TK SRR13665300    BS quality  5hmC           20   5337   3734    3528 0.944831
+    TK SRR13665300    BS quality   5mC           75   5337  13818   13016 0.941960
+    TK SRR13665300    BS quality     C           62   5337  41671     261 0.006263
+    TK SRR13665299    Ox quality  5hmC           20   2342   1800      58 0.032222
+    TK SRR13665299    Ox quality   5mC           67   2342   5514    5256 0.953210
+    TK SRR13665299    Ox quality     C           61   2342  20867     137 0.006565
+   WT2 SRR13665298    BS quality  5hmC           20 126725 147121  143107 0.972716
+   WT2 SRR13665298    BS quality   5mC           75 126725 811072  788153 0.971742
+   WT2 SRR13665298    BS quality     C           62 126725 817792    3871 0.004733
+   WT2 SRR13665292    Ox quality  5hmC           20 120732  94915    3950 0.041616
+   WT2 SRR13665292    Ox quality   5mC           75 120732 796064  775564 0.974248
+   WT2 SRR13665292    Ox quality     C           62 120732 803271    4092 0.005094
+correction                       all  none  quality  quality_cg  quality_minus  quality_per_site  quality_plus
+mode     group         window                                                                                 
+r1       early_low_CGI body     0.20  0.10     0.11        0.05           0.10              0.03          0.12
+         long_both     body     1.58  1.05     1.76        2.04           1.91              3.41          1.58
+         pc_early      core     2.61  2.17     2.62        2.67           2.66              3.19          2.57
+                       flank    3.66  3.05     3.78        3.99           3.91              5.10          3.63
+                       spatial -1.05 -0.88    -1.16       -1.32          -1.25             -1.90         -1.06
+         pc_late       core     7.35  6.33     7.52        7.76           7.67              9.15          7.34
+                       flank    1.60  0.92     1.88        2.28           2.08              4.18          1.64
+                       spatial  5.75  5.41     5.65        5.48           5.58              4.97          5.71
+r1_or_r2 early_low_CGI body     0.25  0.15     0.16        0.11           0.16              0.09          0.17
+         long_both     body     2.79  2.10     3.01        3.34           3.19              4.94          2.80
+         pc_early      core     1.01  0.56     1.15        1.38           1.28              2.55          1.00
+                       flank    1.84  1.19     2.11        2.52           2.33              4.35          1.86
+                       spatial -0.83 -0.63    -0.96       -1.14          -1.05             -1.81         -0.86
+         pc_late       core     6.58  5.57     6.78        7.04           6.93              8.53          6.60
+                       flank    3.79  2.87     4.11        4.57           4.35              6.71          3.84
+                       spatial  2.80  2.70     2.67        2.47           2.58              1.82          2.76
+r2       early_low_CGI body     0.50  0.37     0.41        0.35           0.40              0.34          0.42
+         long_both     body     3.03  2.36     3.22        3.52           3.38              4.97          3.03
+         pc_early      core    -0.74 -0.91    -0.71       -0.59          -0.63              0.03         -0.80
+                       flank    2.72  2.16     2.86        3.10           3.00              4.29          2.70
+                       spatial -3.46 -3.07    -3.57       -3.69          -3.63             -4.26         -3.49
+         pc_late       core     3.14  2.43     3.32        3.59           3.46              4.97          3.15
+                       flank    3.74  2.89     4.02        4.42           4.23              6.32          3.78
+                       spatial -0.60 -0.46    -0.70       -0.83          -0.76             -1.35         -0.64
+exit 0 at 2026-12-18T21:40:40Z

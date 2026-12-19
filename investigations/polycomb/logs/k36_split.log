@@ -1,0 +1,57 @@
+2026-12-18T14:43:30Z
+cwd /data2/codex
+run nice -n 10 /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/k36split.py training 
+1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76  /data2/codex/research/investigations/polycomb/code/anchors.py
+dec7706b22fe63bc3139e59c75fe3a05a699ed154b3c8f756643c05c630c3f69  /data2/codex/research/investigations/polycomb/code/audit.py
+e269ecf2719540979870de833c6a9ff29e0df6befed0f8950fa16ab8590c3afa  /data2/codex/research/investigations/polycomb/code/branches.py
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+cf046e84a26bc83ab3b6f6ca4190cdaac636e50f0318ffb1044de48fbb8a2f68  /data2/codex/research/investigations/polycomb/code/forecast.py
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+5d096b0e75c0a8921841cc02e5c960307bd9e27dfd59ff3aed8e728c5dcb3095  /data2/codex/research/investigations/polycomb/code/get_ramesh.sh
+1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7  /data2/codex/research/investigations/polycomb/code/helpers.py
+1406dd2583762a7c4fa40ed84ea9441ec4b18287319671ef72a65e9f1556eb16  /data2/codex/research/investigations/polycomb/code/k36split.py
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+0ae2b482e79132f2bef23a2165af596866c54e8d9c973a1ca2066fd39f5d118e  /data2/codex/research/investigations/polycomb/code/matlik.py
+96390a290976ee5983937a9bf9fde7647beb1a00ee2ed8b1cf42cb71807f5dc1  /data2/codex/research/investigations/polycomb/code/matlik_geo.sh
+5faa93f970ae71d37a6ddb90bd968551a582ee9f5f5a6587f19e527b097b3ccc  /data2/codex/research/investigations/polycomb/code/matlik_tiles.py
+844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910  /data2/codex/research/investigations/polycomb/code/models.py
+e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80  /data2/codex/research/investigations/polycomb/code/neighborhood.py
+6c2e8432b656e3c50b74478307fa84480951838801374780949727fb0f2db2ff  /data2/codex/research/investigations/polycomb/code/papers.py
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08  /data2/codex/research/investigations/polycomb/code/screen.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+selection k36me2 3907
+selection k36me3 3907
+outcome            focal_d  hmc_d  k36me2_d  k36me3_d  me3_d   pc_d  rna_test  rna_test_c  sum_d  validation
+mark   mode                                                                                                 
+k36me2 expression   -0.180  0.003     0.517    -0.095 -0.232  0.042    -0.230      -0.006  0.001       0.399
+       loc          -0.269  0.003     0.558    -0.092 -0.364  0.061    -0.189       0.094  0.003       0.450
+       region       -0.187  0.001     0.423    -0.042 -0.187 -0.000    -0.089       0.014 -0.004       0.279
+k36me3 expression    0.064  0.001    -0.085     0.305  0.064  0.008     0.134       0.010 -0.002       0.134
+       loc           0.067  0.001    -0.084     0.313  0.069  0.007     0.111       0.217 -0.002       0.142
+       region        0.060  0.000    -0.037     0.270  0.060  0.000     0.047       0.001 -0.001       0.093
+  mark       mode           metric    endpoint              scale  estimate  lower  upper  pairs  minimum  maximum
+k36me2        loc            local    H3K27me3 log2_high_over_low    -0.990 -1.351 -0.629      4   -1.207   -0.786
+k36me2        loc local_over_flank    H3K27me3 log2_high_over_low    -0.844 -1.160 -0.527      4   -1.059   -0.661
+k36me2        loc             held nuclear_RNA     delta_log2_cpm    -0.189 -0.228 -0.151      4   -0.216   -0.160
+k36me2 expression            local    H3K27me3 log2_high_over_low    -0.857 -1.230 -0.485      4   -1.126   -0.635
+k36me2 expression local_over_flank    H3K27me3 log2_high_over_low    -0.693 -1.008 -0.379      4   -0.926   -0.486
+k36me2 expression             held nuclear_RNA     delta_log2_cpm    -0.230 -0.273 -0.186      4   -0.267   -0.205
+k36me2     region            local    H3K27me3 log2_high_over_low    -0.709 -1.052 -0.366      4   -0.966   -0.514
+k36me2     region local_over_flank    H3K27me3 log2_high_over_low    -0.745 -1.046 -0.445      4   -0.964   -0.556
+k36me2     region             held nuclear_RNA     delta_log2_cpm    -0.089 -0.110 -0.067      4   -0.105   -0.075
+k36me3        loc            local    H3K27me3 log2_high_over_low     0.356  0.136  0.576      4    0.184    0.484
+k36me3        loc local_over_flank    H3K27me3 log2_high_over_low     0.333  0.142  0.524      4    0.178    0.435
+k36me3        loc             held nuclear_RNA     delta_log2_cpm     0.111  0.082  0.140      4    0.089    0.133
+k36me3 expression            local    H3K27me3 log2_high_over_low     0.334  0.127  0.540      4    0.176    0.456
+k36me3 expression local_over_flank    H3K27me3 log2_high_over_low     0.299  0.108  0.490      4    0.147    0.402
+k36me3 expression             held nuclear_RNA     delta_log2_cpm     0.134  0.098  0.171      4    0.106    0.161
+k36me3     region            local    H3K27me3 log2_high_over_low     0.286  0.104  0.467      4    0.141    0.387
+k36me3     region local_over_flank    H3K27me3 log2_high_over_low     0.254  0.047  0.460      4    0.084    0.361
+k36me3     region             held nuclear_RNA     delta_log2_cpm     0.047  0.026  0.068      4    0.028    0.056
+exit 0 at 2026-12-18T14:44:01Z

@@ -1,0 +1,15 @@
+# investigations/polycomb/logs/chunk_orchestration.txt
+# Executed via functions.exec, cell g6:259. A single active copy only.
+# Handles individual shell evictions by explicit retry after the session returns 143.
+# Use functions.wait on the active cell to verify whether it is still running.
+let retry=0,step=0;while(step<115){
+let x=await tools.exec_command({cmd:"bash research/investigations/polycomb/code/one_chunk.sh",yield_time_ms:30000,max_output_tokens:180})
+let s=x.output
+store("rawLive",{session:x.session_id,step,active:true})
+while(x.session_id){x=await tools.write_stdin({session_id:x.session_id,chars:"",yield_time_ms:45000,max_output_tokens:150});s+=x.output}
+step++
+store("rawLive",{step,exit:x.exit_code,output:s.slice(-260),active:true})
+if(x.exit_code===143&&retry<2){retry++;await tools.exec_command({cmd:`printf 'Exit 143 during bounded step ${step}, at %s. Check latest chunk log for status.\\n' "$(date -u +%FT%TZ)" >> research/investigations/polycomb/logs/interrupted_raw.txt`});continue}
+if(x.exit_code!==0||s.includes('finished')){text({step,exit:x.exit_code,output:s.slice(-500)});store("rawLive",{step,exit:x.exit_code,active:false});break}
+if(!s.includes('more')){text({step,unexpected:s});break}
+retry=0}

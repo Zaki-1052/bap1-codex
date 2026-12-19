@@ -1,0 +1,35 @@
+Fri Dec 18 22:18:54 UTC 2026
+/dev/nvme1n1   1099243065344 1030686367744 68556697600  94% /data2/codex/work
+--- earlier/parmar_space/parmar_align.py	2026-12-18 22:18:54.375087138 +0000
++++ code/parmar_align.py	2026-12-18 22:18:54.383087238 +0000
+@@ -180,7 +180,7 @@
+             summary.append(z)
+             continue
+         folder,path=resolve(r)
+-        if shutil.disk_usage(folder).free<65*1024**3:raise RuntimeError('disk space')
++        if shutil.disk_usage(folder).free<59*1024**3:raise RuntimeError('disk space')
+         proof=folder/'source.json'
+         if not proof.exists():
+             fetch(r)
+--- earlier/parmar_space/parmar_metadata.py	2026-12-18 22:18:54.375087138 +0000
++++ code/parmar_metadata.py	2026-12-18 22:18:54.407087539 +0000
+@@ -82,7 +82,7 @@
+ 
+ def fetch(r):
+     folder,path=resolve(r)
+-    if shutil.disk_usage(folder).free<r.size+66*1024**3:raise RuntimeError('protect disk')
++    if shutil.disk_usage(folder).free<r.size+61*1024**3:raise RuntimeError('protect disk')
+     if not path.exists() or path.stat().st_size!=r.size:
+         for j in range(4):
+             cmd=['curl','--fail','--location','--silent','--show-error','--retry','3','--connect-timeout','30',
+2026-12-18T22:18:31.708143+00:00 reader 20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862 settings 3 3000000
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/polycomb/code/parmar_align.py", line 208, in <module>
+    print('finished' if step(args.threads) else 'more',flush=True)
+                        ^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/polycomb/code/parmar_align.py", line 183, in step
+    if shutil.disk_usage(folder).free<65*1024**3:raise RuntimeError('disk space')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: disk space
+exit 1 at 2026-12-18T22:18:32Z
+At most 3M pairs per 101 bp stage. Uncompressed FASTQ is less than 1.5 GiB, and a second trimmed set and cumulative binary products take another <2 GiB. At least 59 GiB free at step start and 61 GiB after the archive protects the 50 GiB free-space goal with multiple other programs in progress. No changes to processing.

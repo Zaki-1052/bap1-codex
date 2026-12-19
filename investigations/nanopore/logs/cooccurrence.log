@@ -1,0 +1,61 @@
+Sat Dec 19 01:46:33 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  961G   64G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python cooccurrence.py all 
+chr1 148 7.06
+chr2 296 4.93
+chr3 444 4.72
+chr4 592 6.96
+chr5 740 6.97
+chr6 888 4.82
+chr7 1036 3.92
+chr8 1184 4.29
+chr9 1332 4.27
+chr10 1480 4.49
+chr11 1628 5.89
+chr12 1776 4.42
+chr13 1924 6.28
+chr14 2072 4.99
+chr15 2220 4.12
+chr16 2368 3.71
+chr17 2516 5.71
+chr18 2664 4.85
+chr19 2812 5.4
+metric                     CBM2_H_higher_S_lower  CBM2_H_lower_S_higher  CBM3_H_higher_S_lower  CBM3_H_lower_S_higher  both_H_higher_S_lower  both_H_lower_S_higher
+group  score      min_mod                                                                                                                                          
+gain   TM         1                        3.028                  5.594                  3.251                  6.173                  0.356                  1.082
+                  5                        2.967                  5.274                  3.163                  5.675                  0.334                  0.938
+       shifted_TM 1                        4.598                  4.462                  4.972                  4.615                  0.697                  0.646
+                  5                        4.430                  4.263                  4.773                  4.361                  0.663                  0.608
+loss   TM         1                        3.205                 12.541                  3.585                 14.759                  0.534                  3.470
+                  5                        3.114                 13.547                  3.454                 16.351                  0.578                  4.010
+       shifted_TM 1                        6.734                  6.985                  6.887                  7.647                  1.059                  1.161
+                  5                        7.239                  6.980                  7.298                  8.227                  1.050                  1.327
+stable TM         1                        0.620                  1.431                  0.649                  1.502                  0.030                  0.167
+                  5                        0.557                  1.286                  0.576                  1.341                  0.023                  0.139
+       shifted_TM 1                        1.087                  1.064                  1.133                  1.134                  0.079                  0.079
+                  5                        0.983                  0.969                  1.008                  1.020                  0.064                  0.068
+	Command being timed: "/data2/codex/work/environments/astra/bin/python cooccurrence.py all"
+	User time (seconds): 62.27
+	System time (seconds): 5.35
+	Percent of CPU this job got: 64%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:44.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 802296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 216750
+	Voluntary context switches: 29
+	Involuntary context switches: 8771
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 01:48:17 UTC 2026

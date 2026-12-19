@@ -1,0 +1,121 @@
+Sat Dec 19 02:17:21 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  954G   71G  94% /data2/codex/work
+Command: /data2/codex/work/environments/astra/bin/python reporting.py 
+       group   stage  base_tiles_min  base_tiles_max  base_dyads_min  base_dyads_max  tiles2_min  tiles2_max  dyads2_min  dyads2_max  tile_pct_min  tile_pct_max  dyad_pct_min  dyad_pct_max
+         all primary         1486012         1486012        11838557        11838557     1154295     1154295     7276363     7276363          77.7          77.7          61.5          61.5
+        gain primary           80315           84860          629684          665444       74416       78359      492361      518108          92.3          92.7          77.9          78.2
+     gain_ac primary           10080           10670           85539           90624        9680       10230       69625       73647          95.9          96.1          81.3          81.4
+gain_ac_loss primary            7114            7250           54534           55806        6749        6866       44144       45026          94.4          94.9          80.7          80.9
+   gain_both primary            3158            3295           31397           32866        3062        3195       25924       27121          96.9          97.0          82.5          82.6
+gain_neither primary           58692           62213          445054          471923       53560       56500      339603      358101          90.8          91.3          75.9          76.3
+        loss primary           15601           16400          122622          128379       14272       15023       94188       98640          91.3          91.7          76.8          77.0
+     loss_ac primary            2241            2395           17595           18839        2115        2265       14205       15157          94.3          94.7          80.5          81.2
+loss_ac_loss primary            2952            3075           22911           23762        2778        2895       18023       18641          93.8          94.2          78.3          78.7
+      stable primary          877403          911693         7312421         7570486      648654      674164     4174991     4330632          73.9          74.0          57.1          57.2
+replicates (2142, 10)
+sample                            CBM2   CBM3   mice  tech_2_1  tech_2_2  tech_3_1  tech_3_2
+group  predictor outcome                                                                    
+gain   A         H               1.365  1.365  1.365     1.375     1.358     1.342     1.382
+                 T               4.703  4.663  4.683     4.640     4.777     4.708     4.624
+                 share_weighted  0.116  0.106  0.111     0.184     0.097     0.092     0.145
+       TM        H               1.037  1.069  1.053     1.069     1.010     0.962     1.174
+                 T              -3.030 -3.068 -3.049    -3.044    -3.021    -3.053    -3.080
+                 share_weighted  3.254  3.298  3.276     3.330     3.242     3.129     3.516
+loss   A         H               0.075  0.131  0.103     0.017     0.123     0.105     0.134
+                 T               0.495  0.517  0.506     0.423     0.570     0.536     0.479
+                 share_weighted -0.509 -0.429 -0.469    -0.552    -0.458    -0.521    -0.404
+       TM        H              -1.153 -1.142 -1.147    -1.140    -1.157    -1.166    -1.118
+                 T              -4.064 -3.997 -4.030    -4.118    -4.001    -4.041    -3.956
+                 share_weighted  2.976  2.907  2.942     3.317     3.026     2.962     3.091
+stable A         H              -0.200 -0.207 -0.204    -0.193    -0.207    -0.212    -0.204
+                 T               0.440  0.440  0.440     0.424     0.456     0.460     0.422
+                 share_weighted -0.387 -0.396 -0.391    -0.371    -0.395    -0.403    -0.385
+       TM        H               1.102  1.152  1.127     1.181     1.035     1.083     1.221
+                 T              -0.664 -0.672 -0.668    -0.682    -0.647    -0.682    -0.661
+                 share_weighted  1.604  1.668  1.636     1.708     1.522     1.586     1.755
+preference_comparison (510, 10)
+endpoint_key (48, 9)
+tissue  width   kind reference                  arm   metric  value     lo     hi  split_lo  split_hi
+cortex      5   dyad      gain loss_minus_reference   h_late  0.705  0.663  0.748     0.543     0.865
+cortex      5   dyad      gain loss_minus_reference TM_ACE_H -0.460 -0.579 -0.342    -0.505    -0.428
+cortex      5 strand      gain loss_minus_reference TM_ACE_H  0.340  0.167  0.513     0.299     0.382
+cortex      5   dyad    stable loss_minus_reference   h_late  0.569  0.537  0.601    -0.017     1.157
+cortex      5   dyad    stable loss_minus_reference TM_ACE_H -0.432 -0.551 -0.312    -0.469    -0.402
+cortex      5 strand    stable loss_minus_reference TM_ACE_H -0.356 -0.505 -0.206    -0.426    -0.287
+    tissue  width   kind reference                  arm        metric  value     lo     hi  split_lo  split_hi
+cerebellum      5   dyad      gain loss_minus_reference        h_late  1.169  1.091  1.246    -0.183     2.506
+cerebellum      5   dyad      gain loss_minus_reference TM_nanopore_H -2.091 -2.288 -1.895    -2.139    -2.044
+cerebellum      5 strand      gain loss_minus_reference TM_nanopore_H -1.150 -1.361 -0.938    -1.240    -1.074
+cerebellum      5   dyad    stable loss_minus_reference        h_late  0.241  0.191  0.291    -0.428     0.917
+cerebellum      5   dyad    stable loss_minus_reference TM_nanopore_H -1.972 -2.145 -1.798    -1.999    -1.944
+cerebellum      5 strand    stable loss_minus_reference TM_nanopore_H -1.812 -1.979 -1.644    -1.852    -1.790
+response_key (384, 9)
+sex                         F             M       
+adult_held                  1      2      1      2
+group        variable                             
+gain         A_align    0.318  0.336  0.303  0.307
+             TET_align  0.046  0.068  0.035  0.054
+gain_ac      A_align    0.408  0.559  0.499  0.532
+             TET_align  0.002  0.105 -0.029  0.180
+gain_ac_loss A_align   -0.042  0.055 -0.067  0.012
+             TET_align -0.043 -0.038  0.211 -0.019
+gain_both    A_align    0.409  0.443  0.590  0.544
+             TET_align -0.063  0.114 -0.043  0.183
+gain_neither A_align    0.281  0.298  0.257  0.254
+             TET_align  0.047  0.035  0.012  0.042
+loss         A_align    0.085  0.012 -0.045  0.066
+             TET_align  0.095  0.104  0.033  0.080
+loss_ac      A_align    0.110 -0.144 -0.376 -0.016
+             TET_align -0.189 -0.106 -0.099  0.149
+loss_ac_loss A_align   -0.007  0.176  0.093  0.145
+             TET_align  0.120  0.159 -0.151  0.083
+       group       model   value      lo     hi  split_lo  split_hi
+        gain      screen  0.1451  0.1254 0.1647    0.1255    0.1690
+        gain     quality  0.1597  0.1392 0.1801    0.1411    0.1810
+        loss      screen  0.0187  0.0035 0.0338    0.0143    0.0249
+        loss     quality -0.0004 -0.0075 0.0066   -0.0033    0.0036
+   gain_both      screen  0.1831  0.0772 0.2890    0.1436    0.2263
+   gain_both     quality  0.2704  0.1405 0.4002    0.2652    0.2785
+loss_ac_loss      screen  0.0288 -0.0140 0.0716   -0.0205    0.0872
+loss_ac_loss     quality -0.0111 -0.0395 0.0174   -0.0291    0.0085
+        gain   magnitude  0.0339  0.0258 0.0421    0.0235    0.0451
+        gain specificity  0.0178  0.0114 0.0242    0.0139    0.0207
+        loss   magnitude -0.0030 -0.0078 0.0019   -0.0039   -0.0015
+        loss specificity -0.0072 -0.0183 0.0038   -0.0109   -0.0025
+   gain_both   magnitude  0.0576 -0.0137 0.1288    0.0339    0.0875
+   gain_both specificity  0.0198 -0.0416 0.0812   -0.0079    0.0530
+loss_ac_loss   magnitude -0.0079 -0.0377 0.0219   -0.0144   -0.0031
+loss_ac_loss specificity -0.0064 -0.0386 0.0259   -0.0234    0.0124
+direct_response (64, 8)
+sample   spec        group       unit metric  value     lo    hi  split_lo  split_hi
+  mice    T10         gain difference  adult  1.322  0.859 1.784     1.005     1.676
+  mice    T10    gain_both difference  adult  2.353  1.024 3.683     1.976     2.649
+  mice    T10 loss_ac_loss difference  adult  0.107 -3.198 3.412    -0.627     1.298
+  mice within         gain difference  adult  1.186  0.951 1.421     1.062     1.301
+  mice within    gain_both difference  adult  1.645  0.743 2.547     1.484     1.867
+  mice within loss_ac_loss difference  adult  1.298 -0.481 3.077     0.985     1.583
+	Command being timed: "/data2/codex/work/environments/astra/bin/python reporting.py"
+	User time (seconds): 1.74
+	System time (seconds): 0.15
+	Percent of CPU this job got: 50%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 174200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39793
+	Voluntary context switches: 7
+	Involuntary context switches: 162
+	Swaps: 0
+	File system inputs: 344
+	File system outputs: 672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sat Dec 19 02:17:25 UTC 2026

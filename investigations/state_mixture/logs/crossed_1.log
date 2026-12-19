@@ -1,0 +1,93 @@
+2026-12-19T00:17:50Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  946G   79G  93% /data2/codex/work
+f5531af767f05578bcdf03e42d992ffad5e1406c69ede704c62cf2f71b163bd1  code/age.py
+7850888cb912bfc6e0d814a1d5688eb93f660fd7026be648160292ae88b17a08  code/age_direct.py
+3f3f1902e20ff0ba1d8abf3323cad0ec9a14d2ad7a2b703432560e19a18f34de  code/anchor_matrix.R
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+a4503085177c6da244fe3a86bd1709e8b0fda5582215ceb4d93e2342236624dd  code/calibration.py
+5fe97dc214ffec0a927e28c1619b72e59ee69b06e67e6c5e87c9ba028023c100  code/cell_design.py
+4180510a25f6eb54ecae15ed5f9fd5cd2fb3969da8ccba6e3826584c10f844b8  code/cell_profiles.R
+f0c63200413cbbde585f15b264a2884a7b05af83725b4950866b68cac4d1b46d  code/cell_recheck.py
+5fa00631e21bf3891b7185c3b56bfb31407d3139e2743b3acded532a2c8d3a0f  code/certify.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+ace56f56e8a332dc32dc2d8a6defdd1988c1f028870ae4778ec2cbe99c4ce033  code/crossed.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+4f8651467ba49ff0621bfec6d17a04f92fbc0076d1fa3ae5e12993b6007482f7  code/distant.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+e827e61193718dc36d3a6d98cb3631a10c5b1db3af0378ceeb29ffe1173f0ca6  code/empirical.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6461dfa0ebb80548d4e5fc524aa20d228b64c49a641e19300d22755cfa8a07de  code/figures.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+b44c693849b332a2a1a803b6b5fb2b6c359df81a00b28b399459fde3f6cfb961  code/heldout.py
+af1ad856a2cdcab25ad914acb472202489b2ff36fd36083fb7d1be7d2fd3e669  code/joint.py
+31d2ad7172533d988e2515f26ca1025667edff2948e21d05ae88a44d174e17a1  code/marker_caps.py
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+b348110b4acf0eeb4f8e810defba70db048104b914c96b99b9677de657a06cc3  code/opposite.py
+52c8cce5210659c9c28bbf7f0f9b03ec64db017ca87fa7ed4fcf5031d4839d55  code/paired_lp.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+2215e21bb6ace3cb2fe2b4506515125965718583bf03629cc79154965a3b571d  code/precision.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+abcc7acb4e78b9cd0fb3bfdd84b82f00426b40211ba0830db6c6e6fdec4effb5  code/recurrence.py
+3e79dec0203dee82ab5166988e7ce8dea239e9758d33266254590b72c08650e6  code/refit.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+75a55aab40e03612d7643ee75d6af535091624b6864675b0357b0ee65a534860  code/scope.py
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+c50365f259b257a7b0fac994a9b5e524f11c4d226bab117f562e675de4a3877e  code/witness.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/crossed.py 
+cross_1 11 False none both none [1059. 1736.   60.  884.] 0.017 True
+cross_2 11 False states F none [ 50.9 408.1  25.8  50.2] 0.09 True
+cross_3 11 False states M none [ 74.8 348.4  27.8  67. ] 0.113 True
+cross_4 11 False states both none [ 62.2 358.3  27.9  53.1] 0.097 True
+cross_5 11 True none both none [ 630. 1110.   41.  537.] 0.024 True
+cross_6 11 True states F none [ 16.5 185.5  10.1  21.1] 0.208 False
+cross_7 11 True states M none [ 18.4 177.2  13.4  45.2] 0.159 False
+cross_8 11 True states both none [ 13.8 158.6  11.   28.4] 0.212 False
+cross_9 22 False none both none [1034. 1758.   63.  878.] 0.016 True
+cross_10 22 False states F none [ 57.1 551.5  34.6  42.4] 0.091 True
+cross_11 22 False states M none [ 87.5 393.5  39.5  61.1] 0.063 True
+cross_12 22 False states both none [ 67.4 403.   38.3  45.1] 0.078 True
+cross_13 22 True none both none [ 612. 1127.   43.  525.] 0.023 True
+cross_14 22 True states F none [ 18.6 196.4  13.8  35.6] 0.155 False
+cross_15 22 True states M none [ 23.2 188.7  17.3  35.1] 0.135 True
+cross_16 22 True states both none [ 21.3 173.2  15.7  29.4] 0.114 True
+cross_17 11 False granule F none [ 55.6 508.6  29.7  49.7] 0.088 True
+cross_18 11 False context F none [ 26.7 257.1  15.8  27.7] 0.128 True
+cross_19 11 False control F March [ 20.  119.4  12.7  23.7] 0.142 False
+cross_20 11 False control F July [ 23.4 154.5  16.1  24.3] 0.118 True
+cross_21 11 False granule M none [ 88.1 573.1  29.7  64.8] 0.12 True
+cross_22 11 False context M none [ 30.8 147.8  19.1  46.4] 0.111 True
+cross_23 11 False control M March [ 14.9 102.3  14.8  31.4] 0.139 False
+cross_24 11 False control M July [ 21.  105.2  18.3  36.3] 0.112 True
+cross_25 11 False granule both none [ 74.3 536.   29.8  49.4] 0.097 True
+cross_26 11 False context both none [ 28.5 197.9  17.6  37.8] 0.116 True
+cross_27 11 False control both March [ 23.  113.2  13.1  21.4] 0.159 False
+cross_28 11 False control both July [ 26.3 130.   15.7  24.7] 0.143 True
+crossed_fits.tsv (28, 13)
+crossed_support.tsv (112, 6)
+crossed_weights.parquet (112, 8) e1477bd030bda44105325c4e449132c076c6db60162a435504bd24a89c954e75
+crossed_normal.tsv.gz (224, 22)
+crossed_ranges.tsv (336, 6)
+crossed_libraries.tsv (112, 14)
+crossed.tsv.gz (252, 30)
+contrast                 GA_vs_LA  GB_vs_GA  GB_vs_LA  GB_vs_LB  LB_vs_GA  LB_vs_LA  histone_mean  history_mean  interaction
+method  train bulk_test                                                                                                     
+control F     July          0.086     0.603     0.689    -0.352     0.956     1.042         0.822        -0.133       -0.438
+              March         0.237     0.493     0.730    -0.259     0.751     0.989         0.741        -0.011       -0.496
+        M     July          0.253     0.570     0.823    -0.216     0.786     1.040         0.805         0.019       -0.470
+              March         0.213     0.602     0.815    -0.168     0.770     0.983         0.792         0.022       -0.380
+        both  July          0.107     0.586     0.693    -0.305     0.891     0.998         0.792        -0.099       -0.412
+              March         0.166     0.619     0.785    -0.250     0.869     1.035         0.827        -0.042       -0.416
+none    both  all           0.200     0.630     0.829    -0.220     0.849     1.049         0.839        -0.010       -0.419
+states  F     all           0.165     0.479     0.644    -0.212     0.691     0.857         0.668        -0.024       -0.378
+        M     all           0.347     0.457     0.805    -0.136     0.594     0.941         0.699         0.106       -0.484
+        both  all           0.217     0.446     0.664    -0.163     0.610     0.827         0.637         0.027       -0.381
+exit 0 at 2026-12-19T00:18:51Z

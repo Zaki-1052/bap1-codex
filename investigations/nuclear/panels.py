@@ -4,7 +4,10 @@ from sources import *
 from regions import clean
 import bioframe as bf
 
-LABDOMAIN=L/'hic/cool/megaenhancer_report/results'
+# The lab reorganized the shared tree after the original analysis. Keep
+# the original 171 regions pinned even when the project is relocated.
+LABDOMAIN=Path(os.environ.get('MEGAENHANCER_RESULTS',L/'hic/cool/exploratory/megaenhancer_report/results'))
+EXPECTED_MEGA='1873006e84619973b75b618b5e0b9706a977a1fc22cdbf1c05215c8a33272b31'
 INPUTS={}
 def file(name):
     p=one(PUB,name)
@@ -177,6 +180,7 @@ def main():
     s=check_coords(s)
     bedfile=LABDOMAIN/'enh_domains_mega.bed'
     INPUTS[str(bedfile)]=hash_file(bedfile)
+    assert INPUTS[str(bedfile)]==EXPECTED_MEGA
     lab=check_coords(read(bedfile,header=None,names=COLUMNS+['locus']))
     assert len(lab)==171
     panels={'enh':e,'gene':g,'ac':ac,'etv_ac':kd,'hgd':s,'lab':lab}

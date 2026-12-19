@@ -1,0 +1,63 @@
+2026-12-18T14:47:01Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/polycomb/code/legacy.py 
+1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76  /data2/codex/research/investigations/polycomb/code/anchors.py
+dec7706b22fe63bc3139e59c75fe3a05a699ed154b3c8f756643c05c630c3f69  /data2/codex/research/investigations/polycomb/code/audit.py
+e269ecf2719540979870de833c6a9ff29e0df6befed0f8950fa16ab8590c3afa  /data2/codex/research/investigations/polycomb/code/branches.py
+cf2fca9c42d6cdaa0e2a9d9756a4b6ba72c4950d4b7a8d26529b783bcc71b5b8  /data2/codex/research/investigations/polycomb/code/env.sh
+cf046e84a26bc83ab3b6f6ca4190cdaac636e50f0318ffb1044de48fbb8a2f68  /data2/codex/research/investigations/polycomb/code/forecast.py
+ad39f7995b3133f7205c38c2b5b3c34e91cf4e392a4e5744aeb41b44c424234c  /data2/codex/research/investigations/polycomb/code/get_metadata.sh
+5d096b0e75c0a8921841cc02e5c960307bd9e27dfd59ff3aed8e728c5dcb3095  /data2/codex/research/investigations/polycomb/code/get_ramesh.sh
+1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7  /data2/codex/research/investigations/polycomb/code/helpers.py
+1406dd2583762a7c4fa40ed84ea9441ec4b18287319671ef72a65e9f1556eb16  /data2/codex/research/investigations/polycomb/code/k36split.py
+48f64659637bf1f4eb4b5c397cb6bbe1ec60984ff2cec7a4bf96a58ef1f35c16  /data2/codex/research/investigations/polycomb/code/legacy.py
+b65b214400a71bde484156301d14569c5b7be91235131e84b2f97c5a789d6abc  /data2/codex/research/investigations/polycomb/code/log.sh
+0ae2b482e79132f2bef23a2165af596866c54e8d9c973a1ca2066fd39f5d118e  /data2/codex/research/investigations/polycomb/code/matlik.py
+96390a290976ee5983937a9bf9fde7647beb1a00ee2ed8b1cf42cb71807f5dc1  /data2/codex/research/investigations/polycomb/code/matlik_geo.sh
+5faa93f970ae71d37a6ddb90bd968551a582ee9f5f5a6587f19e527b097b3ccc  /data2/codex/research/investigations/polycomb/code/matlik_tiles.py
+844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910  /data2/codex/research/investigations/polycomb/code/models.py
+e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80  /data2/codex/research/investigations/polycomb/code/neighborhood.py
+6c2e8432b656e3c50b74478307fa84480951838801374780949727fb0f2db2ff  /data2/codex/research/investigations/polycomb/code/papers.py
+4b7b7eef9893b3fc4b64ada1ae132f286173fc6bf01bfd923783be74243f5ba0  /data2/codex/research/investigations/polycomb/code/public_me3.py
+44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08  /data2/codex/research/investigations/polycomb/code/screen.py
+acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464  /data2/codex/research/code/core/common.py
+9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c  /data2/codex/research/code/core/measure.py
+6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd  /data2/codex/research/code/core/regions.py
+77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e  /data2/codex/research/code/core/track_catalog.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+recover matrix max error 5.551115123125783e-16
+             mc_diff  hmc_diff  delta_ratio  me3_fold  me2_fold  k119ub_fold  k27me3_fold  k27ac_fold  atac_fold
+mc_diff        20915     20915        20915     10301      2178         8714         4180        8492      14496
+hmc_diff       20915     20915        20915     10301      2178         8714         4180        8492      14496
+delta_ratio    20915     20915        20915     10301      2178         8714         4180        8492      14496
+me3_fold       10301     10301        10301     10301      1517         6098         3027        6354       9410
+me2_fold        2178      2178         2178      1517      2178         1922         1046        1495       2141
+k119ub_fold     8714      8714         8714      6098      1922         8714         3649        5091       8363
+k27me3_fold     4180      4180         4180      3027      1046         3649         4180        1463       3780
+k27ac_fold      8492      8492         8492      6354      1495         5091         1463        8492       8340
+atac_fold      14496     14496        14496      9410      2141         8363         3780        8340      14496
+complete 483 hyper 227 max deviation 1.0116702364726393e-08
+hyper 7513 me2_up              428
+me3_up              117
+k119ub_up          1779
+me2_observed        991
+me3_observed       5286
+k119ub_observed    3412
+dtype: int64
+order_me3first
+none          5498
+K119ub        1478
+K119ub+me2     268
+me2            152
+me3             84
+K119ub+me3      33
+Name: count, dtype: int64
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/polycomb/code/legacy.py", line 136, in <module>
+    main()
+  File "/data2/codex/research/investigations/polycomb/code/legacy.py", line 78, in main
+    assert p.width.eq(401).all()
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T14:47:07Z

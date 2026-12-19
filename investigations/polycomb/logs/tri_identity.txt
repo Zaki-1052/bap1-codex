@@ -1,0 +1,23 @@
+# investigations/polycomb/logs/tri_identity.txt
+Sat Dec 19 01:51:13 UTC 2026
+92c3fef5595f28f5d016459db90ec767277fff69371e9c0ef964d7319c05dbd8  /data2/codex/research/investigations/polycomb/code/methyl_tri.py
+Clean shared rounded P21 windows 4752 of 4752
+92c3fef5595f28f5d016459db90ec767277fff69371e9c0ef964d7319c05dbd8  earlier/tri_identity/methyl_tri.py
+7f3ad85df4358ad308ac55424b2e822a557f29df7753476c5f1e2a0a9403ce70  code/methyl_tri.py
+--- earlier/tri_identity/methyl_tri.py	2026-12-19 01:15:53.660991673 +0000
++++ code/methyl_tri.py	2026-12-19 01:51:12.852442113 +0000
+@@ -273,6 +273,14 @@
+             if name not in arms:
+                 print('No supported reference for',kind,name,flush=True)
+                 continue
++            if kind=='public_subset' and name=='original' and np.max(np.abs(w-arms[name]))<1.e-12:
++                # Complete public coverage leaves exactly the original weights.
++                # The change is identically zero. Fitting a residual-variance
++                # model to numerical roundoff would imply spurious uncertainty.
++                np.testing.assert_allclose(w,arms[name],atol=1.e-12,rtol=0)
++                print('All public positions present. Same weights as original. Maximum difference',
++                      np.max(np.abs(w-arms[name])),flush=True)
++                continue
+             differences.extend(paired_change(d,arms,outcomes,kind,name,draw))
+         print('Readout',program,kind,len(records),flush=True)
+     z=pd.DataFrame(groups)

@@ -1,0 +1,52 @@
+2026-12-19T05:35:16Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/long_genes/check_components.R 
+c2931c1a45e7834e8decb9c3753c27a2776021b78b11e0d46bcd9378d794a863  research/investigations/long_genes/check_components.R
+                                                model    n              term
+1                                                none 1219              rank
+2                                                none 1219           pearson
+3                                                none 1219 scaled_covariance
+relevel(factor(libs$condition), "ctrl")mut       none 1219             slope
+2.5 %                                            none 1219               low
+97.5 %                                           none 1219              high
+11                                             normal 1218              rank
+12                                             normal 1218           pearson
+13                                             normal 1218 scaled_covariance
+relevel(factor(libs$condition), "ctrl")mut1 abundance 1218             slope
+2.5 %1                                      abundance 1218               low
+97.5 %1                                     abundance 1218              high
+                                                   value       source
+1                                            0.156272814  0.156272814
+2                                            0.104729874  0.104729874
+3                                            0.069066638  0.069066638
+relevel(factor(libs$condition), "ctrl")mut   0.057264492  0.057264492
+2.5 %                                        0.026178512  0.026178512
+97.5 %                                       0.088350472  0.088350472
+11                                           0.076401923  0.076401923
+12                                           0.053293002  0.053293002
+13                                          -0.002623515 -0.002623515
+relevel(factor(libs$condition), "ctrl")mut1  0.033145984  0.033145984
+2.5 %1                                       0.019304418  0.019304418
+97.5 %1                                      0.046987550  0.046987550
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+exit 0 at 2026-12-19T05:35:25Z

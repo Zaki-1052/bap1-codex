@@ -1,0 +1,168 @@
+# investigations/polycomb/logs/methyl_tri_orchestration.txt
+# The individual R checks, disjoint frequencies and K36me3 sensitivity share one foreground CPU.
+async (jobs) => {for(const [label,script,args='',kind='py'] of jobs){
+    const cmd='source research/investigations/polycomb/code/env.sh; bash "$PC/code/log.sh" '+label+' '+(kind==='R' ? '"$MARINER/bin/Rscript" --vanilla "$PC/code/'+script+'.R" ' : '"$PY" -u "$PC/code/'+script+'.py" ')+args
+    let x=await tools.exec_command({cmd,yield_time_ms:15000,max_output_tokens:250})
+    while(x.session_id){x=await tools.write_stdin({session_id:x.session_id,chars:"",yield_time_ms:30000,max_output_tokens:250})}
+    text({label,exit:x.exit_code,output:x.output})
+    if(x.exit_code!==0)break
+}}
+[
+  [
+    "methyl_groups_chart",
+    "plot_methyl_groups"
+  ],
+  [
+    "methyl_validate_R",
+    "methyl_validate",
+    "",
+    "R"
+  ],
+  [
+    "methyl_occurrence",
+    "methyl_occurrence"
+  ],
+  [
+    "tri_main_library_fit",
+    "methyl_tri",
+    "main library fit"
+  ],
+  [
+    "tri_main_library_assess",
+    "methyl_tri",
+    "main library assess"
+  ],
+  [
+    "tri_genes_library_fit",
+    "methyl_tri",
+    "genes library fit"
+  ],
+  [
+    "tri_genes_library_assess",
+    "methyl_tri",
+    "genes library assess"
+  ],
+  [
+    "tri_main_public_fit",
+    "methyl_tri",
+    "main public fit"
+  ],
+  [
+    "tri_main_public_assess",
+    "methyl_tri",
+    "main public assess"
+  ],
+  [
+    "tri_genes_public_fit",
+    "methyl_tri",
+    "genes public fit"
+  ],
+  [
+    "tri_genes_public_assess",
+    "methyl_tri",
+    "genes public assess"
+  ],
+  [
+    "tri_main_component_fit",
+    "methyl_tri",
+    "main component fit"
+  ],
+  [
+    "tri_main_component_assess",
+    "methyl_tri",
+    "main component assess"
+  ],
+  [
+    "tri_genes_component_fit",
+    "methyl_tri",
+    "genes component fit"
+  ],
+  [
+    "tri_genes_component_assess",
+    "methyl_tri",
+    "genes component assess"
+  ]
+]
+
+The final queue adds the independent paired H3K27me3 reference control for the exact same 4,752 and 760 groups before the tri analyses. This is load('tri_queue').
+[
+  [
+    "methyl_groups_chart",
+    "plot_methyl_groups"
+  ],
+  [
+    "methyl_validate_R",
+    "methyl_validate",
+    "",
+    "R"
+  ],
+  [
+    "methyl_occurrence",
+    "methyl_occurrence"
+  ],
+  [
+    "methyl_mask_adult",
+    "methyl_mask",
+    "adult"
+  ],
+  [
+    "tri_main_library_fit",
+    "methyl_tri",
+    "main library fit"
+  ],
+  [
+    "tri_main_library_assess",
+    "methyl_tri",
+    "main library assess"
+  ],
+  [
+    "tri_genes_library_fit",
+    "methyl_tri",
+    "genes library fit"
+  ],
+  [
+    "tri_genes_library_assess",
+    "methyl_tri",
+    "genes library assess"
+  ],
+  [
+    "tri_main_public_fit",
+    "methyl_tri",
+    "main public fit"
+  ],
+  [
+    "tri_main_public_assess",
+    "methyl_tri",
+    "main public assess"
+  ],
+  [
+    "tri_genes_public_fit",
+    "methyl_tri",
+    "genes public fit"
+  ],
+  [
+    "tri_genes_public_assess",
+    "methyl_tri",
+    "genes public assess"
+  ],
+  [
+    "tri_main_component_fit",
+    "methyl_tri",
+    "main component fit"
+  ],
+  [
+    "tri_main_component_assess",
+    "methyl_tri",
+    "main component assess"
+  ],
+  [
+    "tri_genes_component_fit",
+    "methyl_tri",
+    "genes component fit"
+  ],
+  [
+    "tri_genes_component_assess",
+    "methyl_tri",
+    "genes component assess"
+  ]
+]

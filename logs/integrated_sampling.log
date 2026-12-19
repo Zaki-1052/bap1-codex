@@ -1,0 +1,45 @@
+2026-12-19T05:54:41Z
+cwd /data2/codex
+run env JOBLIB_MULTIPROCESSING=0 /data2/codex/work/environments/astra/bin/python -u research/reviews/integrated/sampling.py 
+176847f358ca66eee77304dc117eed82378bc26b391b1235c9f57497bb785ad6  research/reviews/integrated/sampling.py
+                                   observed    span  excess  minimum_variation
+mature mode   model      profiles                                             
+7      common full       10           4.351   8.529  -4.177              0.516
+              normal     10          11.134  10.818   0.316              1.030
+       core   calibrated 10          13.204   9.928   3.276              1.334
+       ub     rise       10          15.034   7.273   7.761              2.108
+12     common full       10           2.468  20.392 -17.924              0.116
+                         15           2.468  21.768 -19.300              0.114
+              normal     10           9.883  17.039  -7.156              0.586
+                         15           9.883  17.039  -7.156              0.586
+       core   calibrated 10          11.873  13.777  -1.904              0.869
+                         15          11.873  13.777  -1.904              0.869
+       ub     rise       10          13.805  17.037  -3.232              0.828
+                         15          13.805  24.507 -10.703              0.567
+              sample      term   value      lo      hi
+              target         T -1.5073 -1.5937 -1.4208
+              target         M -0.9993 -1.0986 -0.9000
+              target         H -0.5023 -0.5718 -0.4329
+              target M_minus_H -0.4969 -0.6460 -0.3479
+             uniform         T -1.6039 -1.9579 -1.2499
+             uniform         M -0.7782 -1.2912 -0.2653
+             uniform         H -0.8226 -1.2166 -0.4285
+             uniform M_minus_H  0.0443 -0.7890  0.8777
+         target_only         T -1.5081 -1.5944 -1.4219
+         target_only         M -1.0009 -1.1014 -0.9005
+         target_only         H -0.5020 -0.5735 -0.4305
+         target_only M_minus_H -0.4990 -0.6517 -0.3463
+        uniform_only         T -1.6603 -2.0407 -1.2800
+        uniform_only         M -0.7991 -1.2609 -0.3372
+        uniform_only         H -0.8740 -1.2825 -0.4655
+        uniform_only M_minus_H  0.0749 -0.7054  0.8553
+uniform_minus_target         T -0.0966 -0.4282  0.2350
+uniform_minus_target         M  0.2210 -0.3095  0.7516
+uniform_minus_target         H -0.3202 -0.7541  0.1136
+uniform_minus_target M_minus_H  0.5413 -0.3612  1.4437
+ disjoint_difference         T -0.1522 -0.5105  0.2061
+ disjoint_difference         M  0.2019 -0.2822  0.6859
+ disjoint_difference         H -0.3720 -0.8178  0.0737
+ disjoint_difference M_minus_H  0.5739 -0.2816  1.4294
+partitions of the main sampled sites {'count': 30.0, 'mean': -0.4980736523301953, 'std': 0.378615279081504, 'min': -1.2843501592305344, '25%': -0.6907482294262912, '50%': -0.5053064484655816, '75%': -0.3189947651025683, 'max': 0.43917450247659473} 3 H at least as large as M
+exit 0 at 2026-12-19T05:55:56Z

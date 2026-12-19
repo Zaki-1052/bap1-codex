@@ -1,0 +1,24 @@
+2026-12-18T18:41:38Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/tet_reference/code/pair_genes.py 
+22abe2a7f119fcfcbdee59c837b16a55e4b02b7bf5dfae0cf4a7a8165f096f7b  research/investigations/tet_reference/code/pair_genes.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+             pair        id        start          end  log_length  log_density    log_gc    log_pc       wt_m       wt_h       p7_m       p7_h        a_m        a_h        e_m       e_h     train      test  train_pc   test_pc
+tail                                                                                                                                                                                                                             
+strong_loss  49.5  10433.75  73521537.24  73713461.23   12.066559    -6.064145  4.929395  3.884256  41.270257  25.679139  44.863364  21.275669  56.168612  16.325318  63.025572  6.043285 -3.322195 -2.417174  1.930346  1.365989
+weak_loss    49.5  10123.74  65104481.38  65319462.82   12.125715    -6.064786  4.879037  3.927380  40.281481  25.372335  43.427223  20.902991  55.510165  15.854674  61.252921  6.097979 -0.325600 -0.503132  2.233958  2.173713
+               before     after  reference_sd
+log_length  -0.205764 -0.106297      0.556519
+log_density -0.117530  0.001397      0.458866
+log_gc       0.208083  0.047876      1.051831
+log_pc      -0.042696 -0.041975      1.027367
+wt_m         0.173922  0.084650     11.680783
+wt_h         0.308682  0.070217      4.369384
+p7_m         0.264369  0.129234     11.112697
+p7_h         0.109823  0.099369      3.750465
+a_m          0.182643  0.056648     11.623540
+a_h          0.253141  0.079417      5.926213
+e_m          0.461869  0.198914      8.911638
+e_h         -0.031865 -0.029898      1.829348
+exit 0 at 2026-12-18T18:41:47Z

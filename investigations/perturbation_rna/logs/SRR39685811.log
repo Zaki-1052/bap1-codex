@@ -1,0 +1,29 @@
+curl --fail --silent --show-error --location --retry 2 --retry-connrefused --connect-timeout 30 --continue-at - --max-time 3600 --speed-limit 200000 --speed-time 60 --output /data2/codex/work/scratch/perturbation_rna/SRR39685811/SRR39685811.sra https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39685811/SRR39685811
+SRR39685811.sra 720988151 f0ac71f15b04b03ca76576607e906bad
+2026-12-18T17:19:06 vdb-validate.3.4.1 info: Database 'SRR39685811.sra' metadata: md5 ok
+2026-12-18T17:19:06 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-18T17:19:06 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-18T17:19:06 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-18T17:19:07 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-18T17:19:08 vdb-validate.3.4.1 info: Database 'SRR39685811.sra' is consistent
+['/home/ubuntu/miniconda3/bin/conda', 'run', '--no-capture-output', '--prefix', '/home/ubuntu/miniconda3/envs/te_analysis', 'fasterq-dump', '/data2/codex/work/scratch/perturbation_rna/SRR39685811/SRR39685811.sra', '--split-spot', '--stdout', '--seq-defline', '@$ac.$si/$ri', '--qual-defline', '+', '--skip-technical', '--threads', '2', '--temp', '/data2/codex/work/scratch/perturbation_rna/SRR39685811', '--disk-limit', '9663676416', '--disk-limit-tmp', '9663676416']
+spots read      : 23,503,776
+reads read      : 47,007,552
+reads written   : 47,007,552
+{'pairs': 23503776, 'bases_R1': 858545073, 'Q30_R1': 0.929694, 'lengths_R1': {'35': 2524454, '36': 6045731, '37': 14933591}, 'bases_R2': 859151596, 'Q30_R2': 0.925247, 'lengths_R2': {'35': 2535984, '36': 5416148, '37': 15551644}}
+validated decode {'archive_md5': 'f0ac71f15b04b03ca76576607e906bad', 'full_qc': {'pairs': 23503776, 'bases_R1': 858545073, 'Q30_R1': 0.929694, 'lengths_R1': {'35': 2524454, '36': 6045731, '37': 14933591}, 'bases_R2': 859151596, 'Q30_R2': 0.925247, 'lengths_R2': {'35': 2535984, '36': 5416148, '37': 15551644}}, 'hashes': {'sra_R1.fastq.gz': '492024f258bab6db38e7027feacf9722a30f8929425aeb4db0da007ebafc60b6', 'sra_R2.fastq.gz': 'a376ef57434811f149e5fa3f7ff3b2dad539160d557d18832923d175f0794495'}}
+{'pairs_checked': 10000, 'lengths_R1': [35, 36, 37], 'lengths_R2': [35, 36, 37], 'Q30_R1': 0.933191725814266, 'Q30_R2': 0.9264142941184519}
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis STAR --runThreadN 4 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685811/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685811/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/research/investigations/perturbation_rna/results/star/SRR39685811/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685811/STAR_tmp --clip5pNbases 0 0 --outSAMtype None --quantMode GeneCounts
+	STAR --runThreadN 4 --genomeDir /data2/rs_256/rnaseq/mouse/index --genomeLoad NoSharedMemory --readFilesIn /data2/codex/work/scratch/perturbation_rna/SRR39685811/sra_R1.fastq.gz /data2/codex/work/scratch/perturbation_rna/SRR39685811/sra_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /data2/codex/research/investigations/perturbation_rna/results/star/SRR39685811/ --outTmpDir /data2/codex/work/scratch/perturbation_rna/SRR39685811/STAR_tmp --clip5pNbases 0 0 --outSAMtype None --quantMode GeneCounts
+	STAR version: 2.7.9a   compiled: 2021-05-04T09:43:56-0400 vega:/home/dobin/data/STAR/STARcode/STAR.master/source
+Dec 18 17:22:08 ..... started STAR run
+Dec 18 17:22:08 ..... loading genome
+Dec 18 17:22:22 ..... started mapping
+Dec 18 17:28:01 ..... finished mapping
+Dec 18 17:28:02 ..... finished successfully

@@ -1,0 +1,56 @@
+# investigations/polycomb/logs/depletion_offsets.txt
+Sat Dec 19 02:34:29 UTC 2026
+logs/depletion_step_26.log:9902c0685e44742649a3870c87aafb8a29c48977a95e805c75091a88c4fbc8b3  /data2/codex/research/investigations/polycomb/code/shipman_full.py
+logs/depletion_step_27.log:9902c0685e44742649a3870c87aafb8a29c48977a95e805c75091a88c4fbc8b3  /data2/codex/research/investigations/polycomb/code/shipman_full.py
+logs/depletion_step_28.log:9902c0685e44742649a3870c87aafb8a29c48977a95e805c75091a88c4fbc8b3  /data2/codex/research/investigations/polycomb/code/shipman_full.py
+9902c0685e44742649a3870c87aafb8a29c48977a95e805c75091a88c4fbc8b3  earlier/depletion_offsets/shipman_full.py
+Depletion driver exit 143 at 2026-12-19T00:59:22Z, partial step retried.
+Depletion driver exit 143 at 2026-12-19T02:26:47Z, partial step retried.
+Depletion driver exit 143 at 2026-12-19T02:33:39Z, partial step retried.
+Sat Dec 19 02:34:31 UTC 2026
+f3e02a297a675deeeec7fe5a25d3e1d78d7791329fa1c3b7c1488638baa7622f  code/shipman_full.py
+--- earlier/depletion_offsets/shipman_full.py	2026-12-18 22:09:21.528720982 +0000
++++ code/shipman_full.py	2026-12-19 02:34:30.636873845 +0000
+@@ -19,7 +19,10 @@
+ FULL.mkdir(exist_ok=True)
+ CACHE.mkdir(exist_ok=True)
+ BATCH=8000000
+-PORTION=375000
++# First two libraries and previously verified offsets used 375,000 pairs.
++# Continue from the actual prior end, with smaller subsequent checkpoints.
++PORTION=125000
++PRIOR_PORTION=375000
+ 
+ 
+ def selection(r):
+@@ -128,20 +131,24 @@
+ 
+ def aligned(r,folder,full):
+     parts=[];status={k:0 for k in METRICS}
+-    for offset in range(0,TARGET,PORTION):
+-        n=min(TARGET-offset,PORTION)
++    offset=0
++    while offset<TARGET:
+         q=folder/f'{offset}.json'
+         if not q.is_file():
+-            align(r,folder,offset,n,full)
++            align(r,folder,offset,min(TARGET-offset,PORTION),full)
+             return
+         data=json.loads(q.read_text())
+-        assert data['offset']==offset and data['all_pairs']==n and data['reference']==str(full)
+-        assert data['reader']==hash_file(PACK)
++        n=data['all_pairs']
++        assert n in [PORTION,PRIOR_PORTION] and 0<n<=TARGET-offset
++        assert data['offset']==offset and data['reference']==str(full)
++        assert data['reader']==hash_file(PACK) and data['file']==f'{offset}.bin'
+         p=folder/data['file']
+-        assert hash_file(p)==data['sha']
++        assert hash_file(p)==data['sha'] and p.stat().st_size==data['autosomes']*DT.itemsize
+         for key in METRICS:
+             status[key]+=data[key]
+         parts.append(p)
++        offset+=n
++    assert offset==TARGET and status['all_pairs']==TARGET
+     q=FULL/(r.accession+'_pairs.bin')
+     with q.open('wb') as h:
+         for p in parts:

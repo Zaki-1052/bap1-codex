@@ -1,0 +1,42 @@
+2026-12-18T23:21:48Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  941G   84G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/count.py 
+ATACctrl1 unique 22913404 min_span 25 elapsed seconds 8.8
+ATACctrl2 unique 24753352 min_span 25 elapsed seconds 21.6
+ATACctrl3 unique 11819831 min_span 25 elapsed seconds 25.8
+ATACctrl4 unique 9259268 min_span 25 elapsed seconds 30.9
+ATACctrl5 unique 8338283 min_span 25 elapsed seconds 34.8
+ATACctrl6 unique 9903232 min_span 25 elapsed seconds 42.5
+ATACmut1 unique 30567555 min_span 25 elapsed seconds 59.4
+ATACmut2 unique 15434114 min_span 25 elapsed seconds 65.2
+ATACmut3 unique 10847798 min_span 25 elapsed seconds 71.3
+ATACmut4 unique 9037701 min_span 25 elapsed seconds 75.7
+ATACmut5 unique 8899197 min_span 25 elapsed seconds 80.6
+ATACmut6 unique 9222079 min_span 25 elapsed seconds 85.9
+count_checks.tsv (228, 9)
+Exact midpoint pool agreement at 131550 windows. Max log shift error 1.1278564926442414e-07
+elements_end.parquet (258052, 13) f6c2b5801fd5e661e9c21bf26612f92de5071b744f67f9a87d8b1aa7e807406d
+elements_end_dup.parquet (258052, 13) 29ba75354504495b1abcec74c2f4f50031cb7ea8d6c55a26745cdb1398804f9f
+elements_mid.parquet (258052, 13) 0506edff8a127febea5a8d4232740338c2876a1fa685d822da0521d2a33fddb8
+elements_end_short.parquet (258052, 13) 4186b2a63915e5091b7ebadc6a92fb219814352ee8bea8bbeb898ac91068c06b
+elements_end_long.parquet (258052, 13) e0ba041a984e46827b1495f2a4f7e6a4cfc10e228450bcac46793df8028552ce
+elements_end_raw.parquet (258052, 13) 9db0711f42c10f16f484142d971e01e4eb8ca12706983a4dfcc5d307a46d2f6c
+ring_end.parquet (2751, 13) 8864d9eb03febf74a2f6b0e20e1179931402ac8dc425da1b5ae9e586f809db7c
+ring_mid.parquet (2751, 13) 8beff29d60c510dea406658bfa7e90505be2faca3aa108690f10772c7dd5a63e
+ring_kb_end.parquet (2751, 13) 11d8215b8898de2a768d631f46ef37ce80009e327e2abe4eb58f686fd21baff0
+ring_kb_mid.parquet (2751, 13) 911055c32bbb9dbdabcd8820854622b193260fbc804abe36915b21c667024e63
+tiles_end.parquet (131550, 13) 7579fdb52c56e6d544d866c6df19c4244685ce1e8d20f56c9241606082a07811
+tiles_mid.parquet (131550, 13) 3e9de268151b0067b10dd98cee7f1d8ab8daab46687226697e5a397f8ae6abd7
+tiles_kb_end.parquet (131550, 13) 824aca8be608b5474d12e5552019edaf9c7094aca1fc8bd8869e652d8b2ce430
+tiles_kb_mid.parquet (131550, 13) cdebba1cfd90b72c888729f75107c39f0226137e0a411ee7fe4283b3d8caf505
+Complete 89.9
+exit 0 at 2026-12-18T23:23:21Z

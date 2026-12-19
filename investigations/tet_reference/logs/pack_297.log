@@ -1,0 +1,17 @@
+2026-12-18T20:27:47Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/investigations/tet_reference/code/full_counts.py SRR13665297 
+1f959171e560c295efd3ac531b4c06da747dd6f0eb98fcba10ac4f054464b9a7  /data2/codex/research/investigations/tet_reference/code/full_counts.py
+Fri Dec 18 20:27:59 2026 chr1 3486235 3039534 6892688
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/tet_reference/code/full_counts.py", line 58, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/full_counts.py", line 47, in main
+    rows,stats,lengths=zip(*[pack(ch,run) for ch in AUTO])
+                             ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/full_counts.py", line 31, in pack
+    assert counts.max()<65535 and counts.sum()==use.sum()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T20:28:04Z

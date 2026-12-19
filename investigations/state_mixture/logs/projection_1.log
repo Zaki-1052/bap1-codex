@@ -1,0 +1,132 @@
+2026-12-18T23:39:55Z
+pwd=/data2/codex/research/investigations/state_mixture  work=/data2/codex/work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  942G   83G  92% /data2/codex/work
+84a2fb3a16f7be9a8a69aa1d7fa1d342143be9ec345f334f2e5d91cc79fdd886  code/audit.py
+c530f1babe86f84cd723b35281a278e12a008825fde8dbd989d416b976b4f9c1  code/bounds.py
+ef1f2b0aefe50588070e8c55bf88b9c8127329c58ddb4c0682ffc99c5e2e8ad1  code/common.py
+099f3e4132db840db120b023073ae60784061a372d948087d9dae509a0acebd1  code/count.py
+4b62a11fffcd9f1180899e431716ab3b43685abf6c1deb5b281df73808bda783  code/diagnose.py
+ef06fe488fc55253a3244967da86a9ab4d97d6de89d7d8259fab223fa3ac3e41  code/effects.py
+6255ae4bcb53363b999cc5a13dea804b50908d19e99667d2343c0c2990d2e999  code/environment.sh
+0e6e619f903f10b50eb1069ca23480fbb3040f3bcef182384544516ce1e995fb  code/exchanges.py
+2110658c6cac954d27226b691325c6bf73d0384e5942452c44ca725bcf5b67ed  code/feasible.py
+6a9c5e1f8b801d8c7e0357cd48d13fc28547a90b4f8603b496e2a6e0c9796316  code/fine.R
+de68a4c854977ebce7b6951fcfc4bd15ca561adab3cb1718f84a8ed48dd4b3f0  code/match.py
+c255d134488cce3c18c12ec8670066c87405f7f0a66ce51c7d05b4e04d27c658  code/model.py
+6872d8397970f4b532b256ca60c1cd5714c80d18a8e654300ef6246432015212  code/panels.py
+34cd411ca64cb331e3f5b70f75d2e00a7733085f2f313a197bbf5c9b7d8cde87  code/projection.py
+387ce588e9d504a583dbb27d1ae387182686ef50f859bab81a875a40cbb4a080  code/run.sh
+d5895f5da673d2d78bad57a1d011a16458c0e52bf7a7c0a419acaa63c75b55da  code/source.py
+734e795e78eb7f994c2a5b61fb1c91db113eb4a1069fe39600e6fc1d2e94fca6  code/weighting.py
+stage script(s) current at launch
+/data2/codex/work/environments/astra/bin/python -u code/projection.py 
+main end anchor
+Independent residual check whole states
+Independent residual check away states
+Independent residual check G_both states
+Independent residual check L_acloss states
+main end_dup anchor
+main mid anchor
+main end_short anchor
+main end_long anchor
+main end_raw anchor
+main end panel
+partial end anchor
+buffer end anchor
+projection.tsv (144, 33)
+projection_chromosomes.tsv.gz (1140, 19)
+              group       basis  rank      n  control_fraction  total  in_span  fraction  predicted_MJ  predicted_JM  leave_library_min  leave_library_max  perm_residual  resid_min_omit
+              whole    adult_gc     1 129861            0.7501 0.1312  -0.0006   -0.0049       -0.0100       -0.2488            -0.0785             0.0537              4          0.1300
+              whole      mature    11 129861            0.7638 0.1312   0.0096    0.0730        0.0529       -0.1684             0.0066             0.1432              4          0.1202
+              whole P14_and_P63     3 129861            0.7578 0.1312   0.0007    0.0054       -0.0007       -0.2385            -0.0677             0.0646              4          0.1287
+              whole     granule     9 129861            0.7731 0.1312   0.0050    0.0378        0.0100       -0.1968            -0.0334             0.0995              4          0.1246
+              whole      states    19 129861            0.7832 0.1312   0.0117    0.0893        0.0606       -0.1535             0.0212             0.1597              4          0.1181
+              whole        fine    28 129861            0.7865 0.1312   0.0136    0.1037        0.0790       -0.1467             0.0367             0.1723              4          0.1162
+              whole      strata   799 129861            0.8769 0.1312   0.0207    0.1580        0.1310       -0.2072             0.0701             0.2574              4             NaN
+               away      states    19  50091            0.7966 0.0728  -0.0003   -0.0039       -0.1524       -0.4020            -0.1686             0.0767              4          0.0699
+               away      strata   799  50091            0.8785 0.0728   0.0077    0.1061       -0.0413       -0.4864            -0.0921             0.2068              4             NaN
+proximal_to_targets      states    19  79770            0.7753 0.1676   0.0201    0.1200        0.1252       -0.0888             0.0740             0.1931              4          0.1450
+proximal_to_targets      strata   799  79770            0.8774 0.1676   0.0314    0.1872        0.1963       -0.1266             0.1267             0.2854              4             NaN
+             distal      states    19  89402            0.7495 0.1362   0.0195    0.1429        0.1858        0.0197             0.0968             0.2161              4          0.1142
+             distal      strata   399  89402            0.8529 0.1362   0.0266    0.1956        0.2391        0.0051             0.1338             0.2885              4             NaN
+              G_all      states    19  17191            0.6553 0.0116   0.0014    0.1216        0.0025        0.1724             0.0882             0.1633              4          0.0094
+             G_both      states    19   1092            0.6125 0.0227   0.0068    0.2978        0.2328        0.3212             0.2774             0.3235              4          0.0136
+          G_neither      states    19  11176            0.6540 0.0086   0.0015    0.1800        0.0422        0.2278             0.1451             0.2394              4          0.0060
+              L_all      states    19   4018            0.7714 0.3849   0.0449    0.1166        0.1524        0.0146             0.0638             0.1931              4          0.3190
+           L_acloss      states    19    893            0.7772 0.6887   0.2966    0.4307        0.5576        0.2220             0.3950             0.4809              4          0.3512
+             L_rest      states    19   3125            0.7755 0.2403   0.0122    0.0506        0.0434       -0.0245             0.0043             0.1182              4          0.2117
+projection_transfer.tsv (1140, 9)
+train test      contrast  fraction
+    F    M        P04pro     0.905
+    F    M       P04diff     0.883
+    F    M        P04mat     0.856
+    F    M        P07pro     0.942
+    F    M       P07diff     0.920
+    F    M        P07mat     0.906
+    F    M       P14diff     0.873
+    F    M        P14mat     0.705
+    F    M      IntEarly     0.356
+    F    M       IntLate     0.802
+    F    M         Micro     0.638
+    F    M           OPC     0.548
+    F    M         Oligo     0.881
+    F    M      Purkinje     0.246
+    F    M           UBC     0.292
+    F    M      Vascular     0.473
+    F    M      Bergmann     0.762
+    F    M         Astro     0.747
+    F    M pooled_others     0.910
+    M    F        P04pro     0.940
+    M    F       P04diff     0.923
+    M    F        P04mat     0.909
+    M    F        P07pro     0.928
+    M    F       P07diff     0.905
+    M    F        P07mat     0.890
+    M    F       P14diff     0.877
+    M    F        P14mat     0.751
+    M    F      IntEarly     0.205
+    M    F       IntLate     0.805
+    M    F         Micro     0.634
+    M    F           OPC     0.450
+    M    F         Oligo     0.877
+    M    F      Purkinje     0.180
+    M    F           UBC     0.225
+    M    F      Vascular     0.342
+    M    F      Bergmann     0.704
+    M    F         Astro     0.650
+    M    F pooled_others     0.906
+projection_calibrated.tsv (270, 18)
+                                n  fraction  smallest  largest   ctrl
+group               prior                                            
+G_all               0.25    17191     0.120     0.074    0.175  0.956
+                    1.00    17191     0.127     0.079    0.183  0.889
+                    inf     17191     0.120     0.075    0.180  0.655
+G_both              0.25     1092     0.407     0.376    0.452  0.940
+                    1.00     1092     0.388     0.364    0.428  0.857
+                    inf      1092     0.297     0.269    0.330  0.612
+G_neither           0.25    11176     0.249     0.205    0.275  0.956
+                    1.00    11176     0.243     0.196    0.277  0.889
+                    inf     11176     0.179     0.135    0.232  0.654
+L_acloss            0.25      893     0.574     0.519    0.609  1.000
+                    1.00      893     0.563     0.506    0.598  0.995
+                    inf       893     0.430     0.379    0.472  0.777
+L_all               0.25     4018     0.165     0.136    0.191  1.000
+                    1.00     4018     0.160     0.131    0.185  0.995
+                    inf      4018     0.117     0.084    0.142  0.771
+L_rest              0.25     3125     0.107     0.092    0.128  1.000
+                    1.00     3125     0.101     0.085    0.122  0.995
+                    inf      3125     0.051     0.029    0.064  0.775
+away                0.25    50091     0.003    -0.175    0.146  1.007
+                    1.00    50091     0.010    -0.161    0.153  1.003
+                    inf     50091    -0.007    -0.088    0.086  0.797
+distal              0.25    89402     0.198     0.168    0.217  1.000
+                    1.00    89402     0.201     0.169    0.221  0.990
+                    inf     89402     0.143     0.101    0.179  0.749
+proximal_to_targets 0.25    79770     0.171     0.141    0.205  1.004
+                    1.00    79770     0.174     0.142    0.209  0.999
+                    inf     79770     0.120     0.071    0.157  0.775
+whole               0.25   129861     0.131     0.092    0.187  1.005
+                    1.00   129861     0.136     0.100    0.193  1.001
+                    inf    129861     0.090     0.031    0.132  0.783
+exit 0 at 2026-12-18T23:40:53Z
