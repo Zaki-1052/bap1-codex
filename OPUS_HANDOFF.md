@@ -1,46 +1,48 @@
 # Opus 5.5 overnight handoff
 
-**Status: IN PROGRESS (analysis stopped 14:32 per Fable; final handoff DM ~19:00–20:00 UTC).** Last update 2026-12-19 14:33 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
+**Status: IN PROGRESS. Current and last goal: settle open items, then audit code and past analyses (Zara, ~15:55 UTC).** Last update 2026-12-19 16:10 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
 
 ## Takeover reconciliation (09:54 UTC)
 
 - Astra's last commit `d125803` at 08:45:26 UTC; investigation and audit marked complete; no Astra computation running.
-- Astra's STATUS.md, CONTINUATION.md and memory/MEMORY.md untouched. One pointer line added at the top of research/README.md; one line in literature/README.md. Opus tests: `memory/hypotheses.md`, section "Opus 5.5 overnight continuation" (O1–O5).
+- Astra's STATUS.md, CONTINUATION.md and memory/MEMORY.md untouched. One pointer line added at the top of research/README.md; one line in literature/README.md. Opus tests: `memory/hypotheses.md`, section "Opus 5.5 overnight continuation" (O1–O5, then audit entries).
 
-## Current question and state
+## Zara's latest instruction (verbatim in `memory/opus_instructions.md`)
 
-**O1. Where does the H2AK119ub go after Bap1 loss?** with O2 (temporal order), O3 (compartment axis), O4 (background bound) and O5 (IgG background shape). Analysis stopped; no new questions (Fable). Entry points: `OPUS_REPORT.md`, `investigations/ub_composition/README.md`, `.../REPRODUCE.md`, figures `.../figures/ub_composition_main.pdf` and `polycomb_classes.pdf`, advice log `reviews/opus_fable/README.md`.
+~15:55 UTC in the primary conversation: usage is not a constraint; **no attribution trailer on commits**; Slack questions need no answer (forwarded to Cole); "settle all the open questions youre currently pursuing and the immediate important backlog", then audit existing code (hers and Opus's), examine past analyses for logic and mistakes, and correct anything that interferes with current results or interpretations. Record the audit as the last goal. Final Slack DM goes out when the audit closes (told Zara; she may ask for a noon checkpoint).
+
+## Current work
+
+1. **Settle (data on EC2):** Ctrl3 genotype from genomic coverage over floxed Bap1 exons 6–12; non-B6 blocks from known strain SNPs; provenance of the 2023 IgG tracks and of the 6 v 6 volcano tracks (disk search). Closed as "needs lab": per-nucleus totals; RING1B limiting pool vs weak IP.
+2. **Audit (last goal):** plan and register in `reviews/opus_audit/README.md`. Priority: (a) propagate the percentile offset to every rnorm-normalized mark and every consumer of those tracks; (b) blind re-derivation of single-implementation Opus numbers; (c) logic check of the H3K27me3 +1.14 vs +0.48 contrast (matching on acetylation, density, width); (d) fresh fact-check of OPUS_REPORT.md; (e) upstream inputs (bam_fragments.py, dedup/MAPQ, control peak sets, Astra parquets, PC1); (f) lab and Astra code not covered by Astra's closing audit that feeds a current claim.
 
 ## What changed since Astra's audit (details in OPUS_REPORT.md)
 
-1. Lab percentile rule (identical p99 within each mark's plotted tracks) and depth scale disagree by genotype-dependent factors: ub −0.276, H3K27ac +0.155, H3K27me3 +0.236 (date-paired). Lab heatmap matrices (Fig 1I/1L type) use these tracks; Methods say volcanoes used the same normalization. Neither scale is per nucleus.
-2. Larger share of ub at active elements (+0.33), graded by control H3K27ac (+0.08→+0.46 held-out); nucleosomal; half present at P12; no evidence of precedence over ac loss.
-3. Scale-free: H3K27me3 share rises more at active sites gaining ub (+1.14) than without (+0.48), 4/4 pairs, incl. 2 cross-animal pairs. Domain share falls (−0.24) but per-nucleus loss not shown (ESC calibrated counterexample). ub domain specificity depends on comparator (−0.38 to +0.21); background models reduce to the per-nucleus scale (O4, O5; IgG background near territory-shaped). Hox: ub and RING1B shares down, H3K27me3 unchanged, no Hox RNA.
+1. Lab percentile rule (identical p99 within each mark's plotted tracks) and depth scale disagree by genotype-dependent factors: ub −0.276, H3K27ac +0.155, H3K27me3 +0.236 (date-paired). Neither scale is per nucleus.
+2. Larger share of ub at active elements (+0.33), graded by control H3K27ac (+0.08→+0.46 held-out); nucleosomal; about half present at P12; no evidence of precedence over ac loss.
+3. Scale-free: H3K27me3 share rises more at active sites gaining ub (+1.14) than without (+0.48), 4/4 pairs. Domain share falls (−0.24) but per-nucleus loss not shown. ub domain specificity depends on comparator; background models reduce to the per-nucleus scale. Hox: ub and RING1B shares down, H3K27me3 unchanged, no Hox RNA.
 4. Reproducible ub-specific megabase pattern; no independent regional link to RNA.
 5. Absolute scale unknown; E. coli carry-over fails as calibration.
-6. Novelty: F1 principle known (Lovén, Egan, Reske); F2 graded form not found; F3 redistribution known in ESC (Conway); Hox uncoupling not found.
 
-## Advice availability
+## Model provenance
 
-Fable 5.2 answered all eight primary consultations. The ESC-control subagent reported its own advisor call rate-limited.
+Session log: 736 assistant turns on `claude-opus-5-5`; 16 turns between 14:52 and 15:23 UTC ran on `claude-opus-4-8` (waits, one Slack read, a link check, a figure view; no analysis or edits). Advisor: Fable 5.2 (eight consultations before the audit).
 
 ## Unresolved objections
 
-- Per-nucleus totals (ub, H3K27me3) decide domain specificity once comparators are fixed; IgG gives background shape only. Two 2023 IgG tracks of unconfirmed provenance (maybe CDH1 project); ask Zara.
-- Per-nucleus totals for ub and H3K27me3; best first experiment: MS or quantitative blots on the same nuclei.
-- RING1B: limiting pool vs weaker mutant IP.
+- Per-nucleus totals (ub, H3K27me3) decide domain specificity; best experiment: MS or quantitative blots on the same nuclei. IgG gives background shape only.
+- RING1B: limiting pool vs weaker mutant IP (needs lab).
 - Megabase loss tail in poorly mappable DNA.
-- Which track version fed the 6v6 volcanoes; Ctrl3 genotype (both asked 12:51).
-- Red team's unconfirmed segregating non-B6 blocks.
+- Red team's unconfirmed segregating non-B6 blocks (being settled).
 
 ## Running jobs
 
-None. Eleven delegated agents finished: verify, sensitivity, esc_control, lab_trace, specific, other_assays, spike, opus_redteam, opus_factcheck, opus_freshread, literature.
+None at 16:10 UTC. Eleven delegated agents finished before the audit (verify, sensitivity, esc_control, lab_trace, specific, other_assays, spike, opus_redteam, opus_factcheck, opus_freshread, literature).
 
 ## Slack
 
-Destination verified 10:00 UTC (threads `1797595986.735489`, `1797673741.719239`). Sent 10:53 question `1797677606.794169`; 12:51 correction in that thread `1797684676.293359` (delivered, verified). No replies at 13:53. Final DM must include: summary, evidence links, rerun guide, objections, no active jobs, next test, claim for review, disclosure of the literature agent's queries naming PI/institution and the two subagent `pkill` incidents, a correction that an IgG control gives background shape but not amount (12:51 note said it would settle it), and a question on the provenance of the 2023 IgG ctrl/mut tracks.
+Destination verified 10:00 UTC. Sent 10:53 question `1797677606.794169`; 12:51 correction in that thread `1797684676.293359`. No replies at 15:55 (Zara forwarded them to Cole; no answer needed). Final DM, when the audit closes, must include: summary, evidence links, rerun guide, objections, active jobs, next test, claim for review, audit outcomes, disclosure of the literature agent's queries naming PI/institution and the two subagent `pkill` incidents, correction that an IgG control gives background shape not amount, the 2023 IgG provenance result, and the 4.8 turns.
 
 ## Last completed step / next action
 
-Completed: Fable consultations 7–8 fixes, O4 bound, O5 IgG shape, background checks, report/README/register/figure updated (14:32). Next: check Slack at intervals; ~19:00 final Fable check; mark COMPLETE; send handoff DM.
+Completed: instruction recorded, memory saved, plan drafted with Fable (16:05). Next: create audit register, commit, launch settle tasks and audit wave 1.
