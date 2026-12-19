@@ -35,7 +35,8 @@ All checks here come after the outcomes they check were seen. They look for defe
 
 - **Wave 1** (workflow `wf_1114ba55-18d`, launched 16:11 UTC): 14 auditor units, each followed by an adversarial verifier. Output folders: `offset_marks/`, `offset_consumers/`, `gst_scale/`, `rederive_offsets_background/`, `rederive_me3_compartment/`, `me3_matching/`, `factcheck/`, `code_main/`, `code_delegates_1/`, `code_delegates_2/`, `upstream/`, `coverage_matrix/`, `provenance/`, `snp_blocks/`. A first launch as separate background agents (16:07) was stopped within two minutes when the Workflow tool became available; its partial files are in `work/scratch/opus_audit_aborted_first_launch/`.
 - **Wave 2** (workflow `wf_c13ee81b-e2b`, launched 16:20 UTC): `ring1b_propagation/`, `genotype_sweep_chromatin/`, `genotype_sweep_dna_hic_rna/`, each with a verifier. Prompted by the RING1B result in [settle_ctrl3](settle_ctrl3/README.md).
-- **Wave 3** (planned): audits of the uncovered lab and Astra units listed by `coverage_matrix/`.
+- **Wave 3** (workflow `wf_a5ae2057-db2`, launched 19:35 UTC), after the [PI's answers](../../memory/pi_notes.md): `igg_new/` (O5 redone with the IgG negative controls Cole supplied), `parmar_method/` (does the Parmar et al. 2025 method behind Figure 1J/1M inherit the percentile offset?), and the **normalization stretch goal**: `norm_literature/` (sourced review of normalization when global amounts may change, with retrospective and prospective designs) and `norm_compare/` (nine retrospective normalizations on the adult data, benchmarked against the fly-calibrated ESC Bap1-KO data). Each has a verifier.
+- **Wave 4** (planned): audits of the uncovered lab and Astra units listed by `coverage_matrix/`.
 
 ## Register of findings
 

@@ -1,6 +1,6 @@
 # Opus 5.5 overnight handoff
 
-**Status: IN PROGRESS. Current and last goal: settle open items, then audit code and past analyses (Zara, ~15:55 UTC).** Last update 2026-12-19 16:10 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
+**Status: IN PROGRESS. Current and last goal: settle open items, then audit code and past analyses (Zara, ~15:55 UTC).** Last update 2026-12-19 19:37 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
 
 ## Takeover reconciliation (09:54 UTC)
 
@@ -39,7 +39,13 @@ Session log: 736 assistant turns on `claude-opus-5-5`; 16 turns between 14:52 an
 
 - Workflow `wf_1114ba55-18d` (task `wjt558w93`): audit wave 1, 14 units + verifiers → `reviews/opus_audit/<unit>/`.
 - Workflow `wf_c13ee81b-e2b` (task `w8xdh8fls`): wave 2, RING1B propagation and genotype sweeps over all modalities.
+- Workflow `wf_a5ae2057-db2` (task `w0m8b0u3t`): wave 3, new IgG controls, Parmar method behind Fig 1J/1M, normalization stretch goal (literature + nine retrospective methods benchmarked on ESC spike-in data).
+- Agents paused during a usage limit ~17:00–19:20 UTC and resumed.
 - Earlier: eleven delegated agents finished before the audit; a first wave-1 launch as plain agents was stopped at 16:09 (partials in `work/scratch/opus_audit_aborted_first_launch/`).
+
+## PI answers (19:25 UTC, `memory/pi_notes.md`)
+
+RING1B: use 260810 pairs only (conflicts with genomic check: 260810 mut idx2, idx4 not deleted; told Zara 19:35). Ctrl3 Cre+ Bap1-intact (accepted; S1 closed). Fig 1J/1M use Parmar 2025 method (checking). E. coli not a calibrator; nuclei lyse unevenly. IgG bigwigs in `repos/new/igv/`. Stretch goal: data-driven normalization.
 
 ## Audit results so far
 
