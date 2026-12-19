@@ -129,7 +129,7 @@ All CUT&RUN numbers are log2 mutant/control of a **share of each library's reads
 - "Consistent with H2AK119ub-dependent PRC2 recruitment" as an H2AK119ub-specific reading (see 9).
 - RING1B loss at Hox and domains as a Bap1 effect.
   - Raw values (Hox −0.66, domains −0.42) mix two signal-fraction groups: −0.08 in pairs 1–2 vs −0.77 in pairs 3–4.
-  - Scaled Hox is −0.43 on the 260810 pairs, but per mutant −0.27 and −0.35 (similar in size to the leave-one-out control scatter −0.25, +0.33, −0.12) and −0.65 for mut3. A null of three pairings cannot judge it, so a RING1B loss at Hox is not established.
+  - Scaled Hox is −0.43 on the 260810 pairs, but averaged over the three controls per mutant −0.27 and −0.35 (similar in size to the leave-one-out control scatter −0.25, +0.33, −0.12) and −0.65 for mut3. A null of three pairings cannot judge it, so a RING1B loss at Hox is not established.
   - Scaled ub-down (−0.24) is borderline.
 - At Hox, H2AK119ub share still falls on every date (−0.63; P12 −0.44). Against their own ±250 kb surroundings HoxA (4/4 dates) and HoxB (3/4) still fall. H3K27me3 share is unchanged (−0.07) and Hox genes stay silent. The "Hox uncoupling" therefore rests on H2AK119ub alone.
 - P12 H3K27me3 "weak-IP pattern; every bound class falls". Active sites and other ub peaks rise in all pairs.
