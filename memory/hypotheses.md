@@ -673,3 +673,10 @@ All units checked existing results after their outcomes were known. Numbers comp
   - P12 H3K27me3 −0.531 (A −0.551, B −0.493).
   No sign changes.
 - The 12:57 sentence that P12 H3K27me3 libraries "show the weak-IP pattern: quiet +0.20, every bound class down" is withdrawn. Active sites and other H2AK119ub peaks rise in all four pairs, and quiet chromatin rises on one date only.
+
+**Closing revisions (23:05 UTC), after the final fact-check** ([final_factcheck](../reviews/opus_audit/final_factcheck/README.md)):
+- A7 and A9: the parmar_method, atac_counts and hic_outside_note verifiers finished (21:02, 21:52, 21:57). The Fig 7H correction is the verifier's: the adult RING1B⁺ trans loss is real but smaller, with pooled ΣO/E −0.35 vs published −0.51 and median −0.34 to −0.40 vs −0.66. The "56–58% held out" figure belonged to a different, P13-selected population.
+- A8: the young MeCP2-GST bound is P13 ≤ about 8–13% of adult on the library-size scale (not 10–14%). P12 cannot be tested alone.
+- A10: genotype-associated chr8 windows span 33–71 Mb, with the tightly Cre-linked core at about 47.5–69 Mb. The RNA test is underpowered (OR 1.62, CI 0.77–3.08), not a null. snp_blocks is verified.
+- A21: the adult H2AK119ub scale spans −0.28 to +0.38 for methods that do not rely on background bounds, and +0.65 with them. norm_compare is verified.
+- All units and verifiers are finished. No verifier refuted a finding. The report and summary were revised accordingly (69 verified replacements).
