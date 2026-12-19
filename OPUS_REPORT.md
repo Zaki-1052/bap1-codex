@@ -192,8 +192,17 @@ The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five r
 
 ## Advice and process
 
-- **Fable 5.2** was consulted at takeover, after the first numbers, after the O3 results, after the red team, and before finalizing. Each consultation and my response are summarized in [reviews/opus_fable/README.md](reviews/opus_fable/README.md); the advisor tool keeps no transcript on disk. Its corrections withdrew three of my statements: "ESC prediction failed", "the non-gaining genome moves as a block" and "the percentile scale is least compatible with the E. coli estimate". It also reframed domain specificity as unresolved and asked for the intergenic-only map.
+- **Fable 5.2** was consulted seven times: at takeover, after the first numbers, after O3, after the red team, twice during consolidation, and on whether to run another test. [Advice log](reviews/opus_fable/README.md); the advisor tool keeps no transcript on disk. Its corrections withdrew five of my statements:
+  - "ESC prediction failed";
+  - "the non-gaining genome moves as a block";
+  - "the percentile scale is least compatible with the E. coli estimate";
+  - "not the diffuse ESC spread";
+  - "the lab scale hides the H3K27me3 domain loss".
+
+  It also reframed domain specificity as unresolved and asked for the intergenic-only map, the peak-selection check and the scale-free H3K27me3 comparison.
 - **The red-team agent** withdrew two supporting arguments: "matched in quiet chromatin" and the immunoblot clause.
 - **The fact-check agent** found mislabelled ranges and a misdescribed covariate set. My refit downgraded the map–RNA association.
 - **A fresh-reader agent** read the report cold and then checked it against the evidence ([review](reviews/opus_freshread/README.md)). It warned that the report could read as "the lab's scale is wrong, depth is right" when neither scale is per nucleus. It caught a mislabelled panel B and proposed the first experiment, a per-nucleus ratio measured in the same nuclei. Its ten rewordings are applied.
-- **Delegated folders.** Nine agents' folders are under [investigations/ub_composition/](investigations/ub_composition/) and [reviews/](reviews/). The ESC-control agent reported that its own advisor call was rate-limited.
+- **Literature agent** ([novelty note](literature/opus_novelty.md)). Two of its web queries included the PI's surname and "UC San Diego" with general topic words. No lab data or unpublished text was sent.
+- **Process incidents.** Two subagents used broad `pkill` patterns, at about 10:19 and 13:00 UTC. Neither matched a running process of mine, and every replayed step exited 0. I moved one agent's scratch files while it was still running; it re-pointed to byte-identical copies.
+- **Delegated folders.** Eleven agents' folders are under [investigations/ub_composition/](investigations/ub_composition/) and [reviews/](reviews/). The ESC-control agent reported that its own advisor call was rate-limited.
