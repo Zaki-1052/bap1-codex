@@ -4,7 +4,7 @@
 
 - **All four antibodies fail the pre-stated gate.** In every library, signal sits at about 1× readable territory in every chromatin class, like the cerebellar IgG.
 - **The method is sound.** The same code applied to three good 260810 RING1B control tracks recovers their known enrichment.
-- **What it means for the lab.** These 16 tracks should not be used as PRC2 or PRC1 occupancy data. The lab may already know whether this run failed; if not, the IPs need repeating.
+- **What it means for the lab.** This agrees with Cole's instruction to use only the 260810 RING1B data, and extends it to the EZH2, SUZ12 and JARID2 tracks from the same run. These 16 tracks should not be used as PRC2 or PRC1 occupancy data. No genotype contrast was computed, so the PRC2 question stays open.
 
 Analysis by Opus 5.5 after the closing audit, 23:06–23:13 UTC, December 19, 2026. This is entry A22 in [hypotheses](../../memory/hypotheses.md).
 
@@ -76,9 +76,9 @@ Enrichment over readable territory:
 ## Interpretation and limits
 
 - **What failed.** At this enrichment, the specific signal is a few percent of each library at most. The tracks are dominated by background.
-- **Possible causes.** The data cannot tell apart antibody failure, digestion or input problems, a labelling problem, or tracks that are not what their names say.
+- **Possible causes.** The data cannot tell apart antibody failure, digestion or input problems, a protocol variant the lab has already set aside, low abundance of these proteins on chromatin in adult granule neurons (EZH2 and JARID2 in particular may be low in postmitotic neurons), a labelling problem, or tracks that are not what their names say.
 - **H2AK119ub-dependent PRC2 recruitment stays untested** in these cerebellar data. The A3 conclusion is unchanged: two partly separable associations, H3K27me3 gain with H2AK119ub gain and with H3K27ac loss.
-- **What would test it.** A repeat of PRC2 CUT&RUN (JARID2 and SUZ12 at minimum) with an IgG per genotype and the DNA-quantified spike-in design ([norm_literature/review.md](../../reviews/opus_audit/norm_literature/review.md) §6). Before quantifying, check enrichment over territory in H3K27me3 domains, as here.
+- **What would test it, if the lab wants this question answered.** A PRC2 CUT&RUN (JARID2 and SUZ12 at minimum) with an IgG per genotype and the DNA-quantified spike-in design ([norm_literature/review.md](../../reviews/opus_audit/norm_literature/review.md) §6). Before quantifying, check enrichment over territory in H3K27me3 domains, as here.
 
 ## Rerun
 

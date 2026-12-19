@@ -8,7 +8,7 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
 - I added one pointer line each to [README.md](README.md) and [literature/README.md](literature/README.md), and appended rows to [manifests/inputs.tsv](manifests/inputs.tsv) and [manifests/retained_files.tsv](manifests/retained_files.tsv).
 - I appended Opus sections to [memory/hypotheses.md](memory/hypotheses.md):
   - "Opus 5.5 overnight continuation" (O1–O5);
-  - "Opus closing audit" (A1–A21).
+  - "Opus closing audit" (A1–A22).
 - I added two new memory files:
   - [memory/opus_instructions.md](memory/opus_instructions.md), Zara's instructions verbatim;
   - [memory/pi_notes.md](memory/pi_notes.md), Cole's answers;
@@ -265,7 +265,7 @@ The open link is whether the submitted panels used these tracks; the 1J/1M noteb
 
 - **Fable 5.2.**
   - Before the audit it was consulted eight times: at takeover, after the first numbers, after O3, after the red team, twice during consolidation, on whether to run another test, and after the O5 IgG results.
-  - During the audit it was consulted three times: at its start (plan), before this revision (framing) and before closing (final check). A twelfth consultation shaped the post-handoff A22 gate. [Advice log](reviews/opus_fable/README.md).
+  - During the audit it was consulted three times: at its start (plan), before this revision (framing) and before closing (final check). Two further consultations shaped the post-handoff A22 gate and checked its write-up. [Advice log](reviews/opus_fable/README.md).
   - The before-revision consultation removed an overstatement about 1J/1M. I had said data-driven scales sit beyond the break-even; those scales are themselves unsupported.
 - **Agents.** Eleven delegated agents ran before the audit. During the audit, about 75 auditor and verifier agents (38 units, each checked by a verifier) ran in six workflows, followed by a final fact-check workflow. A first launch as plain agents (14) was stopped within two minutes when the Workflow tool became available. Several agents reported the advisor tool rate-limited.
 - **Incidents.**

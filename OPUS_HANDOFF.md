@@ -1,8 +1,8 @@
 # Opus 5.5 overnight handoff
 
-**Status: COMPLETE (23:17 UTC, December 19, 2026).** Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. No jobs running. No further work scheduled.
+**Status: COMPLETE (December 19, 2026; time of the last commit).** Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. No jobs running. No further work scheduled.
 
-**Post-handoff extension, 23:06–23:17 UTC (closed).**
+**Post-handoff extension, 23:06–23:16 UTC (closed).**
 - **A22.** The unused 260522 PRC2/PRC1 panel (EZH2, SUZ12, JARID2, RING1B; 16 tracks) fails the pre-stated IP-quality gate: about 1× territory in every class, like IgG. The same code on 260810 RING1B controls recovers 23–28× bivalent enrichment. No genotype contrast was computed, so H2AK119ub-dependent PRC2 recruitment stays untested ([prc2_panel](investigations/prc2_panel/README.md); [hypotheses A22](memory/hypotheses.md)).
 - **Loose ends fixed.** The RING1B panel of `other_assays/figures/class_shares.png` is now drawn on the 260810 pairs (old version in `figures/superseded/`). The `lab_trace/` and `sensitivity/` READMEs have read-first banners pointing to the superseded-statements table.
 
@@ -11,10 +11,10 @@
 - **[OPUS_REPORT.md](OPUS_REPORT.md).** Findings sorted by how they survive (every scale / scale-dependent / withdrawn / unknown), plus what the closing audit found in the lab's and Astra's analyses.
 - **[reviews/opus_audit/SUMMARY.md](reviews/opus_audit/SUMMARY.md).** Readable audit summary for the lab, organized by manuscript and panel. The evidence register with verification status is [reviews/opus_audit/README.md](reviews/opus_audit/README.md).
 - **Other records:**
-  - [memory/hypotheses.md](memory/hypotheses.md), sections "Opus 5.5 overnight continuation" (O1–O5) and "Opus closing audit" (A1–A21, revisions);
+  - [memory/hypotheses.md](memory/hypotheses.md), sections "Opus 5.5 overnight continuation" (O1–O5) and "Opus closing audit" (A1–A22, revisions);
   - [memory/opus_instructions.md](memory/opus_instructions.md), Zara's instructions verbatim;
   - [memory/pi_notes.md](memory/pi_notes.md), Cole's answers;
-  - [reviews/opus_fable/README.md](reviews/opus_fable/README.md), Fable consultations 1–12.
+  - [reviews/opus_fable/README.md](reviews/opus_fable/README.md), Fable consultations 1–13.
 - **Rerun:** [investigations/ub_composition/REPRODUCE.md](investigations/ub_composition/REPRODUCE.md), and the code, logs and results inside each audit unit folder.
 
 ## What changed since Astra's audit
@@ -92,12 +92,12 @@ Destination verified at 10:00 UTC. Sent:
 | 21:25 | `/data/fastq` notice | `1797715509.064979` |
 | 23:01 | Correction to the 21:25 notice, in its thread | `1797721286.737989` |
 | 23:04 | Final handoff, new message (delivery verified by read-back) | `1797721460.017269` |
-| ~23:20 | A22 addendum, in the thread of the final handoff | recorded in the commit after sending |
+| 23:17 | A22 addendum with four clarifications to the final DM (1L region set, RING1B gain scale-dependent, ESC depth 0%, one Cre range), in the thread of the final handoff; read back | `1797722271.462949` |
 
 Zara forwarded the first two to Cole; his answers are in `memory/pi_notes.md`.
 
 ## Last completed step / next useful action
 
-Completed: closing audit (all units and verifiers finished; no verifier refuted a finding), report and summary revised with 69 verified fact-check replacements, Fable check 11, handoff complete.
+Completed: closing audit (all units and verifiers finished; no verifier refuted a finding), report and summary revised with 69 verified fact-check replacements, Fable checks 11–13, handoff complete.
 
 Next useful test: a per-nucleus measurement of H2AK119ub/H2A and H3K27me3/H3 in the same adult nuclei preparations. Before any manuscript figure is finalised, the lab should also check the sample records listed above.
