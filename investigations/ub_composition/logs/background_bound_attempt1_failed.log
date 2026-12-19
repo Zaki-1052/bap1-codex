@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ub_composition/code/background_bound.py", line 37, in <module>
+    "min": e.min(), "p0.5": np.quantile(e, 0.005), "p1": np.quantile(e, 0.01), "p5": np.quantile(e, 0.05), "median": np.median(e)})
+           ^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/_methods.py", line 47, in _amin
+    return umr_minimum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation minimum which has no identity

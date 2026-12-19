@@ -26,13 +26,22 @@ All CUT&RUN numbers below are log2 mutant/control of a **share of each library's
    - The gain holds in every fragment-length class and extends 1–2 kb beyond accessible summits, which argues against non-specific cutting of open chromatin.
    - Cell autonomy cannot be tested: almost every element draws its accessibility mainly from granule nuclei. H3K27me1, measured in other animals, also rises with acetylation inside element bodies, but not in the surrounding kilobases.
    - At P12, at the about 3,650 elements selected for the adult pattern, the gain is 0.42–0.48 and the H3K27ac loss −0.38 to −0.45 across splits. Held-out adult values are 0.83–1.13 and −1.02 to −1.59. The two fractions (about 46% and 33%) were not compared statistically, and two ages from different animals cannot order events within cells.
-3. **H3K27me3 share clearly falls in Polycomb domains. For H2AK119ub the answer depends on the comparator.**
-   - **H3K27me3.** In adult mutants the share of H3K27me3 reads in its own domains falls from about 34% to 29%: log2 −0.24, per pair −0.25, −0.29, −0.09 and −0.32, over three collection dates.
-     - The fall holds against unmarked chromatin (−0.29), after signal-fraction scaling (−0.21), and with region sets not called from the compared libraries: −0.32 with the lab's 2022 peak regions and −0.34 with P12 control peaks. Mutant-defined peaks, which would bias toward mutants, give −0.17.
-     - The share rises at sites gaining H2AK119ub (+0.56) and at active sites (+0.64). It rises more at active sites that also gain H2AK119ub (+1.14) than at those without an H2AK119ub call (+0.48). This is consistent with, though not a test of, H2AK119ub-dependent PRC2 recruitment.
-     - The domain fall is not concentrated in domains that lose H2AK119ub. Its contrast with unmarked chromatin resembles the ESC Bap1-KO value (−0.52, −0.25).
-     - On the lab's percentile scale it nearly disappears (−0.04).
-     - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view on the depth scale, the robustness checks, and the finding that the lab's scale hides the domain fall.
+3. **H3K27me3 share rises most where H2AK119ub rises. Whether Polycomb domains lose H3K27me3 or H2AK119ub per nucleus is unknown.**
+   - **The scale-free result.** Within the same adult H3K27me3 libraries, active sites that gain H2AK119ub gain more H3K27me3 share than active sites without an H2AK119ub call, in all four pairs:
+
+     | Pair | Active sites gaining H2AK119ub | Active sites without a call |
+     |---|---:|---:|
+     | 1 | +1.08 | +0.31 |
+     | 2 | +1.33 | +0.94 |
+     | 3 | +1.14 | +0.25 |
+     | 4 | +0.99 | +0.40 |
+
+     Pairs 3 and 4 were collected on 2025-04-01, which shares no date with any H2AK119ub library, so there the H2AK119ub gains were defined in other animals. This is consistent with, though not a test of, H2AK119ub-dependent PRC2 recruitment ([pair table](investigations/ub_composition/other_assays/results/class_overlay_pair_effects.tsv)).
+   - **H3K27me3 share in its own domains** falls from about 34% to 29% of reads: log2 −0.24, per pair −0.25, −0.29, −0.09 and −0.32, over three dates. Against unmarked chromatin it is −0.29, and −0.21 after signal-fraction scaling. The fall holds with region sets not called from these libraries: −0.32 with the 2022 peaks, −0.34 with P12 control peaks, and −0.17 with mutant-defined peaks.
+     - A share fall of this size does not show a per-nucleus loss. In Conway et al.'s ESC libraries the domain share fell −0.58 and −0.36 while the fly-calibrated domain level changed −0.12 and +0.23 ([esc_control](investigations/ub_composition/esc_control/README.md)).
+     - The depth scale (−0.25) and the lab's percentile scale (−0.04) disagree. The percentile scale is anchored on domain peaks, and may be the closer of the two for this mark.
+     - The fall is not concentrated in domains that lose H2AK119ub.
+     - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view, the cross-animal comparison in pairs 3 and 4, and the robustness checks.
    - **H2AK119ub.** In controls 49% of H2AK119ub reads lie in unmarked chromatin. Whether those reads are signal or background decides whether H3K27me3 domains lose H2AK119ub specifically. Domains minus each comparator:
 
      | Comparator | Domains minus comparator |
@@ -46,7 +55,7 @@ All CUT&RUN numbers below are log2 mutant/control of a **share of each library's
      | Local ±250 kb surround | +0.08 to +0.16 |
      | Unmarked reads treated as background | −0.57 |
 
-     The ESC value of −0.44 (Conway et al.'s Bap1-KO) uses the same comparator on which the cerebellum gives −0.001.
+     The ESC value of −0.44 (Conway et al.'s Bap1-KO) uses the same comparator on which the cerebellum gives −0.001. An upper bound on uniform background from the least-enriched well-mapped megabases is 40–60% of control reads ([O4](memory/hypotheses.md)). That is too loose to exclude the background reading.
    - **Hox clusters.** H2AK119ub share falls on every adult date (−0.63) and already at P12 (−0.45). Against their own ±250 kb surroundings only HoxA and HoxB still fall. RING1B falls −0.66 raw, mostly a library-wide loss of RING1B enrichment; beyond that loss it is −0.34. H3K27me3 share at Hox is unchanged (−0.07). Only two Hox genes are detected in nuclear RNA, at low, unchanged counts.
    - **RING1B.** Its share changes follow each class's enrichment in controls. A limiting PRC1 pool and a weaker mutant immunoprecipitation both predict that pattern. After scaling, gained H2AK119ub sites gain RING1B (+0.40, 4/4 pairs), consistent with the manuscript's Figure S2E.
 4. **Unmarked chromatin has a reproducible, H2AK119ub-specific megabase pattern.**
@@ -101,9 +110,10 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 | Quiet chromatin with distance from activity | +0.36 (5–10 kb) → −0.29 (>500 kb) | Strongly supported, relative |
 | 1 Mb quiet map | Between dates r 0.91–0.96; intergenic-only 0.92–0.96; residual after density 0.89–0.97 | Strongly supported; loss tail mappability-sensitive |
 | Intergenic map vs RNA, genes without own gained peak | −0.05 (SE 0.05) | No independent regional association |
-| Adult H3K27me3: domains / ub-up sites / active / quiet | −0.24 / +0.56 / +0.64 / +0.06 (domain loss −0.29 vs quiet, −0.21 scaled; 4 pairs, 3 dates) | Supported under both nulls and with independent region sets (−0.32, −0.34; mutant-defined −0.17) |
+| Adult H3K27me3 share: domains / ub-up sites / active / quiet | −0.24 / +0.56 / +0.64 / +0.06 (domains −0.29 vs quiet, −0.21 scaled; 4 pairs, 3 dates) | Share changes robust to nulls and region sets; per-nucleus change unknown (ESC shares fall at flat calibrated levels) |
+| Adult H3K27me3 share, active sites gaining H2AK119ub vs without a call | +1.14 vs +0.48 (4/4 pairs; 2025-04-01 pairs +1.14/+0.99 vs +0.25/+0.40) | Scale-free; cross-animal in 2 pairs |
 | H2AK119ub domains minus comparator | −0.57 to +0.21 by comparator and null | Unresolved |
-| Hox, H2AK119ub / RING1B / H3K27me3 (adult shares) | −0.63 / −0.66 / −0.07 | Supported as shares |
+| Hox, H2AK119ub / RING1B / H3K27me3 (adult shares) | −0.63 / −0.66 (−0.34 scaled) / −0.07 | Supported as shares |
 | RING1B after signal-fraction scaling: domains / Hox / ub-down / ub-up | −0.05 / −0.34 / −0.20 / +0.40 | Hox, down and up 4/4 pairs; two of four mutant libraries carry most of the raw difference |
 | E. coli calibration, H2AK119ub / H3K27me1 | +0.23 (CI −0.08, +0.53) / −0.29, −0.30 | Fails as calibration |
 | P12 share of adult ub gain / ac loss at canonical elements | 46% / 33% | Supported, two ages only |
@@ -124,22 +134,22 @@ Methods, tables, every check and the agents' reports are in [the investigation R
   | H3K27me3 at its own domains | −0.04 | −0.25 |
   | H3K27ac at active sites | −0.04 | −0.23 |
 
-  Directions mostly survive. The H3K27me3 domain loss is largely hidden on the lab scale.
-* **PRC1 and PRC2.** RING1B is consistent with a limiting PRC1 pool but cannot distinguish it from a weaker mutant immunoprecipitation. The clearest class-level change is H3K27me3 leaving Polycomb domains, with gains at sites gaining H2AK119ub. At Hox, H3K27me3 is retained while RING1B and H2AK119ub fall.
+  Directions mostly survive. For H3K27me3 at its own domains the two scales disagree (−0.25 depth, −0.04 lab), and neither is per nucleus.
+* **PRC1 and PRC2.** RING1B is consistent with a limiting PRC1 pool but cannot distinguish it from a weaker mutant immunoprecipitation. The clearest scale-free result is that H3K27me3 share rises most at active sites gaining H2AK119ub. Whether domains lose H3K27me3 per nucleus is unknown. At Hox, H3K27me3 share is unchanged while RING1B and H2AK119ub shares fall.
 * **What survives.**
   - H2AK119ub moves toward active elements in proportion to their activity, and H3K27ac falls at the same elements; both changes are present by P12.
-  - H3K27me3 leaves Polycomb domains and rises at sites gaining H2AK119ub.
+  - H3K27me3 share rises most at active sites that gain H2AK119ub.
   - The Hox clusters lose H2AK119ub and RING1B but keep H3K27me3.
 
 ## What is new relative to the literature
 
-A delegated scan opened 40 sources; see [literature/opus_novelty.md](literature/opus_novelty.md) for queries, access levels and citations.
+The closest prior work is the lab's own manuscript. Beyond it, a delegated scan consulted 42 sources and opened 40, 15 of them in full ([literature/opus_novelty.md](literature/opus_novelty.md), with queries and the access level of each citation). I opened Fursova et al. 2021 myself and reanalysed Conway et al. 2021's data; I did not open the other sources.
 
 | Finding | Status |
 |---|---|
-| **1. Normalization** | The principle is established. Any relative normalization treats its reference set as unchanged, so a change in that set reappears as matching gains and losses elsewhere (Lovén et al. 2012; Egan et al. 2016; Reske et al. 2020). New here is the demonstration on these Bap1 data and on the lab's 99th-percentile scaling. |
-| **2. Gain scaled to activity** | Gains of H2AK119ub at active enhancers and promoters after BAP1 loss are already reported, categorically, in cell lines and ESCs (Wang et al. 2018; Campagne et al. 2019; Kolovos et al. 2020) and for the Bap1 cerebellum in a UCSD dissertation abstract. No source reported a gain graded by H3K27ac level and extending over kilobases. Calibrated ESC evidence is split. Fursova et al. 2021 found smaller increases in transcribed states. In Conway et al.'s fly-calibrated libraries, reanalysed here ([esc_control](investigations/ub_composition/esc_control/README.md)), active sites rose most: ×4.4–4.6, against ×2.6–3.3 in quiet chromatin. Until it is calibrated, the neuronal result should be stated as a change in relative share. |
-| **3. H3K27me3 and Hox** | H3K27me3 moving from Polycomb-high loci toward low-level sites after BAP1 loss is shown in ESCs and depends on PRC2.2 (Conway et al. 2021). The neuronal, in vivo version extends it. No report was found of BAP1 loss removing H2AK119ub and RING1B at the Hox clusters while H3K27me3 and silencing persist. Conway's ESC HOXA data go the other way. The pattern resembles Polycomb repression maintained without H2Aub (Pengelly et al. 2015; Illingworth et al. 2015). |
+| **1. Normalization** | The principle is established: any relative normalization treats its reference set as unchanged, so a change in that set reappears as matching gains and losses elsewhere (Lovén et al. 2012; Egan et al. 2016; Reske et al. 2020). New here is the demonstration on these Bap1 data and on the lab's 99th-percentile scaling. |
+| **2. Gain scaled to activity** | The manuscript already reports the categorical gain at active euchromatic sites (Figure 1G–I), as do cell-line and ESC studies (Wang et al. 2018; Campagne et al. 2019; Kolovos et al. 2020). A UCSD dissertation abstract, seen only as a search snippet, probably describes the same lab's work. No source reported a gain graded by H3K27ac level and extending over kilobases. Calibrated ESC evidence is split: Fursova et al. 2021 found smaller increases in transcribed states, while Conway et al.'s fly-calibrated libraries, reanalysed here, show active sites rising most (×4.4–4.6 against ×2.6–3.3 in quiet chromatin). Until it is calibrated, the neuronal result should be stated as a change in relative share. |
+| **3. H3K27me3 and Hox** | H3K27me3 moving from Polycomb-high loci toward low-level sites after BAP1 loss is shown in ESCs and depends on PRC2.2 (Conway et al. 2021). The manuscript's Figure S2A already shows H2AK119ub and RING1B loss at Hox, with H3K27me3 tracks. Added here: quantification as shares, the P12 H2AK119ub loss, unchanged adult H3K27me3 share and absent Hox RNA. No report was found of BAP1 loss removing H2AK119ub and RING1B at Hox while H3K27me3 and silencing persist. Conway's ESC HOXA data go the other way, and the pattern resembles Polycomb repression maintained without H2Aub (Pengelly et al. 2015; Illingworth et al. 2015). |
 
 ## The manuscript's defence of its scale, answered with the measurements here
 
@@ -151,7 +161,7 @@ The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five r
 | Total H2Aub was unchanged on the immunoblot. | One unquantified blot cannot resolve a 17–26% difference. It also does not favour any particular normalization. ([red team](reviews/opus_redteam/README.md)) |
 | A single genome-wide factor cannot produce concordant, locus-specific changes. | True for contrasts between loci within one library. But a single factor moves the genotype difference of every class by the same amount. On the H2AK119ub scale every class without gains turns negative, including chromatin with no mark. The sign of a class-level change can depend on the scale: H3K27me3 at its own domains is −0.25 relative to depth and −0.04 on the lab scale. |
 | DiffBind on unnormalized BAMs recovered the same directions. | DiffBind's default library-size normalization is the depth scale used here. On it, H3K27me3-only domains (−0.165) and quiet chromatin (−0.164) fall alike. The down set is selected on decrease. Held out, a same-size bottom tail measures −0.35 beyond the block, versus −0.57 for the same-size tail of quiet windows. ([specific](investigations/ub_composition/specific/README.md)) |
-| Loci that lost H2Aub also lost Ring1B (S2C); H2Aub decreases coincided with H3K27me3 decreases and H3K27ac increases (4M). | Supported at the Hox clusters and DiffBind-down sites: RING1B −0.34 and −0.20 after signal-fraction scaling, 4/4 pairs. Not supported for H3K27me3-only domains as a class (−0.05). Adult H3K27me3 is lost from domains under both nulls, consistent with 4M. |
+| Loci that lost H2Aub also lost Ring1B (S2C); H2Aub decreases coincided with H3K27me3 decreases and H3K27ac increases (4M). | Supported at the Hox clusters and DiffBind-down sites: RING1B −0.34 and −0.20 after signal-fraction scaling, 4/4 pairs. Not supported for H3K27me3-only domains as a class (−0.05). Adult H3K27me3 share falls in domains under both nulls, consistent with 4M, although a per-nucleus loss is not established. |
 
 ## Assessment of Astra's main claims (my judgment; not tested by new analysis)
 

@@ -10,7 +10,7 @@ Inputs are listed in [../../manifests/inputs.tsv](../../manifests/inputs.tsv). T
 - the lab's hard-masked mm10 FASTA and the plotted tracks under `/data/rs_256/genomewide_plots/`;
 - Astra's oriented PC1 table `work/retained/contacts/pc1_bins.parquet`.
 
-Run from this folder with `P=/data2/codex/work/environments/astra/bin/python` and `export MPLCONFIGDIR=/data2/codex/work/cache/mpl`.
+Scripts use absolute paths under `/data2/codex/`, so a rerun on another machine needs those paths edited (inputs and the output folder). An export with `git archive` would write into this tree. Run from this folder with `P=/data2/codex/work/environments/astra/bin/python` and `export MPLCONFIGDIR=/data2/codex/work/cache/mpl`.
 
 ```bash
 # 1. Class labels (about 30 s) and class shares per library
@@ -40,8 +40,9 @@ $P -B code/figure_main.py
 $P -B code/me3_selection_check.py
 $P -B code/figure_polycomb.py
 $P -B code/hox_snr_check.py
-# 9. Megabase map refit with the gene's own peak term
+# 9. Megabase map refit with the gene's own peak term; uniform-background bound (O4)
 $P -B code/map_intergenic_rna_own.py
+for t in 0.45 0.55 0.65; do $P -B code/background_bound.py $t; done
 ```
 
 Each delegated folder (`verify/`, `sensitivity/`, `esc_control/`, `lab_trace/`, `specific/`, `other_assays/`, `spike/`) has its own README with rerun commands, failed attempts and checks. The red-team review is in [../../reviews/opus_redteam/](../../reviews/opus_redteam/README.md). Logs for every primary step are in [logs/](logs/).
