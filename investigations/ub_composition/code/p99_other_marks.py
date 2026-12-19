@@ -2,7 +2,11 @@
 """Were the plotted H3K27ac, H3K27me3 and ATAC tracks made with the same percentile rule as H2AK119ub?
 Lab rule (backup_backupnormalization.r): 50 bp bins on chr1-19+X, drop bins zero in all libraries of the set,
 drop the manual mask, 99th percentile per library. Equal p99 across a mark's tracks indicates the rule was
-applied. Also reports date-paired mutant/control total-signal offsets (readable autosomes, label array)."""
+applied. Also reports date-paired mutant/control total-signal offsets (readable autosomes, label array).
+Audit fixes (December 19, 2026, reviews/opus_audit/rederive_offsets_background, code_main): totals are now
+summed in float64 (float32 row sums shifted H3K27ac offsets by up to 0.005 log2), and plotted H3K27me3 tracks
+1 and 2 are mapped to public libraries 2 and 1 (both genotypes; verified by chr19 profiles), which corrects
+two date labels. Earlier outputs: results/superseded/p99_other_marks*.float32_swapped.tsv."""
 import glob, re
 import numpy as np, pandas as pd, pyBigWig
 CH = [f"chr{i}" for i in range(1, 20)] + ["chrX"]
@@ -30,6 +34,8 @@ for mark, pat, pub in [("H2AK119ub", "H2AK119ub{g}{i}.bw", "H2AK119ubLate{G}{i}"
     for g in (["Ctrl", "Mut"] if mark in ("H2AK119ub", "H3K27ac") else ["ctrl", "mut"]):
         for f in sorted(glob.glob(f"/data/rs_256/genomewide_plots/{pat.format(g=g, i='[0-9]')}")):
             i = re.search(r"(\d+)\.bw$", f).group(1)
+            if mark == "H3K27me3":
+                i = {"1": "2", "2": "1"}.get(i, i)  # plotted track 1/2 = public library 2/1
             G = "Ctrl" if g.lower() == "ctrl" else "Mut"
             name = pub.format(G=G, g=g, i=i)
             files.append((f, "ctrl" if g.lower() == "ctrl" else "mut", META.loc[name, "collection_date"] if name in META.index else "NA", name))
@@ -48,7 +54,7 @@ for mark, pat, pub in [("H2AK119ub", "H2AK119ub{g}{i}.bw", "H2AK119ubLate{G}{i}"
         if c != "chrX":
             lab = z[f"lab_{c}"]
             rd = lab[:n] < 7 if lab.size >= n else np.r_[lab < 7, np.zeros(n - lab.size, bool)]
-            tots += M[:, :rd.size][:, rd].sum(axis=1) * BIN
+            tots += M[:, :rd.size][:, rd].astype(np.float64).sum(axis=1) * BIN
     for k, (f, g, d, name) in enumerate(files):
         rows.append({"mark": mark, "track": f.split("/")[-1], "public_name": name, "genotype": g, "date": d,
                      "p99_labbins": float(np.quantile(np.concatenate(vals[k]), 0.99)), "readable_total": tots[k]})
