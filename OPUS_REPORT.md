@@ -25,7 +25,7 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
    - **H3K27me3.** In adult mutants it leaves its own domains in all four pairs, −0.24 log2 (5 points of library share). There are three collection dates, and one pair is −0.01.
      - The loss holds under both null models: −0.29 against quiet chromatin and −0.21 after signal-fraction scaling.
      - It holds with region sets not called from the compared libraries: −0.32 with the lab's 2022 peak regions and −0.34 with P12 control peaks. Even mutant-defined peaks, which would bias toward mutants, give −0.17.
-     - The gains are at sites gaining H2AK119ub (+0.56) and at active sites (+0.64), as H2AK119ub-dependent PRC2 recruitment would predict.
+     - The gains are at sites gaining H2AK119ub (+0.56) and at active sites (+0.64). Active sites that also gain H2AK119ub gain more H3K27me3 (+1.14) than active sites without an H2AK119ub call (+0.48), as H2AK119ub-dependent PRC2 recruitment would predict. The domain loss is not concentrated in domains that lose H2AK119ub.
      - The domain-minus-quiet contrast resembles the ESC Bap1-KO value (−0.52, −0.25). A flat quiet share cannot exclude a per-nucleus rise in quiet chromatin.
      - On the lab's percentile scale the domain loss nearly disappears (−0.04).
      - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view on the depth scale, the robustness checks, and the finding that the lab's scale hides the domain loss.
