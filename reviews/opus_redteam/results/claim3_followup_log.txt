@@ -1,0 +1,19 @@
+amplitude slopes: {'2023-09-27': np.float64(1.236), '2024-01-03': np.float64(0.98), '2024-07-25': np.float64(0.789), '2025-05-14': np.float64(0.93)}
+                                     partition  is_sex              maps  r_pairing1  r_pairing2  mean_r
+2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14   False               raw      -0.293       0.288  -0.003
+2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14   False amplitude-removed      -0.495      -0.052  -0.273
+2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14   False               raw      -0.569      -0.288  -0.429
+2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14   False amplitude-removed      -0.504       0.052  -0.226
+2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25    True               raw       0.569       0.293   0.431
+2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25    True amplitude-removed       0.504       0.495   0.499
+amplitude-removed female-minus-male map sd 0.144; mean ub map sd 0.314
+female-low: chr14:42(-0.84), chr12:22(-0.80), chr5:94(-0.66), chr7:10(-0.60), chr12:23(-0.54), chr12:19(-0.47), chr4:147(-0.46), chr7:19(-0.43), chr12:18(-0.42), chr5:145(-0.42)
+female-high: chr6:63(+0.37), chr6:64(+0.37), chr3:150(+0.37), chr1:47(+0.37), chr14:112(+0.38), chr15:14(+0.38), chr8:6(+0.39), chr18:71(+0.39), chr15:17(+0.42), chr18:18(+0.42)
+whole-bin maps: r(MAPQ>=30 readable, any MAPQ) = 0.993; r(whole-bin MAPQ>=30, quiet map) = 0.945
+20 most negative quiet-map bins: quiet -0.747, whole-bin q30 -0.861, any-MAPQ -0.786; 20 most positive: quiet +1.030, q30 +0.927, anyq +0.918
+100 most negative quiet-map bins: quiet -0.642, whole-bin q30 -0.734, any-MAPQ -0.712; 100 most positive: quiet +0.727, q30 +0.669, anyq +0.666
+MAPQ<30 decile 1: n=235, mean ub +0.069, r(ub,ac)=-0.333, r(ub,me1)=-0.539
+MAPQ<30 decile 5: n=235, mean ub -0.078, r(ub,ac)=-0.177, r(ub,me1)=-0.478
+MAPQ<30 decile 9: n=234, mean ub -0.218, r(ub,ac)=+0.139, r(ub,me1)=-0.290
+MAPQ<30 decile 10: n=235, mean ub -0.248, r(ub,ac)=+0.095, r(ub,me1)=-0.399
+100 most negative ub bins: ac map -0.194 (genome sd 0.243), me1 +0.044, k4 -0.001; ac map mean at matched-MAPQ<30 bins (deciles 9-10, not in tail) -0.055

@@ -1,0 +1,36 @@
+        mark                                      quantity                                         detail   value
+0  H2AK119ub  same-date same-genotype replicate difference  2024-07-25 ctrl H2AK119ubCtrl3-H2AK119ubCtrl4  0.6529
+1  H2AK119ub  same-date same-genotype replicate difference     2024-07-25 mut H2AK119ubMut3-H2AK119ubMut4  0.6652
+2  H2AK119ub  same-date same-genotype replicate difference  2025-05-14 ctrl H2AK119ubCtrl5-H2AK119ubCtrl6 -0.0030
+3  H2AK119ub  same-date same-genotype replicate difference     2025-05-14 mut H2AK119ubMut5-H2AK119ubMut6 -0.5443
+4  H2AK119ub        replicate SD from same-date duplicates                            k=4 duplicate pairs  0.3816
+5   H3K27me1  same-date same-genotype replicate difference    2024-08-12 ctrl H3K27me1Ctrl1-H3K27me1Ctrl2  0.1736
+6   H3K27me1  same-date same-genotype replicate difference       2024-08-12 mut H3K27me1Mut1-H3K27me1Mut2  0.1921
+7   H3K27me1  same-date same-genotype replicate difference    2024-10-25 ctrl H3K27me1Ctrl3-H3K27me1Ctrl4 -0.3547
+8   H3K27me1  same-date same-genotype replicate difference       2024-10-25 mut H3K27me1Mut3-H3K27me1Mut4 -0.2624
+9   H3K27me1        replicate SD from same-date duplicates                            k=4 duplicate pairs  0.1809
+         mark                                              variant  n    mean      sd      lo      hi   ratio  ratio_lo  ratio_hi       p
+0   H2AK119ub                    suffix pairs, raw pairs (primary)  6  0.2501  0.2417 -0.0036  0.5037  1.1893    0.9975    1.4179  0.0522
+1   H2AK119ub                       suffix pairs, unique fragments  6  0.2151  0.1899  0.0159  0.4144  1.1608    1.0111    1.3328  0.0391
+2   H2AK119ub                                     leave out pair 1  5  0.3033  0.2276  0.0207  0.5858  1.2340    1.0145    1.5009  0.0407
+3   H2AK119ub                                     leave out pair 2  5  0.2367  0.2677 -0.0957  0.5691  1.1783    0.9358    1.4836  0.1192
+4   H2AK119ub                                     leave out pair 3  5  0.2168  0.2544 -0.0991  0.5326  1.1621    0.9336    1.4466  0.1294
+5   H2AK119ub                                     leave out pair 4  5  0.2143  0.2519 -0.0984  0.5271  1.1602    0.9341    1.4410  0.1298
+6   H2AK119ub                                     leave out pair 5  5  0.2105  0.2476 -0.0969  0.5180  1.1571    0.9351    1.4319  0.1300
+7   H2AK119ub                                     leave out pair 6  5  0.3188  0.1939  0.0781  0.5595  1.2473    1.0556    1.4738  0.0213
+8   H2AK119ub                  drop pair 3 (Ctrl3 carries Cre DNA)  5  0.2168  0.2544 -0.0991  0.5326  1.1621    0.9336    1.4466  0.1294
+9   H2AK119ub                           date means, Ctrl3 excluded  4  0.1436  0.1401 -0.0793  0.3665  1.1046    0.9465    1.2892  0.1328
+10  H2AK119ub  suffix pairs, excluding low-E. coli date 2025-05-14  4  0.2866  0.2078 -0.0441  0.6173  1.2197    0.9699    1.5340  0.0703
+11   H3K27me1                    suffix pairs, raw pairs (primary)  4 -0.2952  0.0386 -0.3567 -0.2338  0.8149    0.7810    0.8504  0.0006
+12   H3K27me1                       suffix pairs, unique fragments  4 -0.2712  0.0614 -0.3689 -0.1734  0.8287    0.7744    0.8868  0.0031
+13   H3K27me1                                     leave out pair 1  3 -0.2932  0.0470 -0.4100 -0.1763  0.8161    0.7526    0.8850  0.0085
+14   H3K27me1                                     leave out pair 2  3 -0.2994  0.0462 -0.4141 -0.1846  0.8126    0.7505    0.8799  0.0078
+15   H3K27me1                                     leave out pair 3  3 -0.2788  0.0248 -0.3404 -0.2171  0.8243    0.7898    0.8603  0.0026
+16   H3K27me1                                     leave out pair 4  3 -0.3096  0.0317 -0.3883 -0.2308  0.8069    0.7640    0.8521  0.0035
+        mark                         model  genotype_log2      se  df      lo      hi   ratio  ratio_lo  ratio_hi       p  resid_sd
+0  H2AK119ub  log2 ~ date + genotype (OLS)         0.2501  0.1766   7 -0.1676  0.6678  1.1893    0.8903    1.5886  0.1998    0.3060
+1   H3K27me1  log2 ~ date + genotype (OLS)        -0.2952  0.1144   5 -0.5893 -0.0012  0.8149    0.6647    0.9992  0.0494    0.1618
+           set  within_date_spearman_rho       p
+0  ub+me1 (20)                    0.0556  0.8158
+1      ub (12)                    0.0699  0.8290
+2      me1 (8)                    0.0952  0.8225

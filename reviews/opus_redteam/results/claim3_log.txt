@@ -1,0 +1,74 @@
+libraries {('H2AK119ubLate', 'ctrl'): 6, ('H2AK119ubLate', 'mut'): 6, ('H3K27acLate', 'ctrl'): 5, ('H3K27acLate', 'mut'): 5, ('H3K27me1Late', 'ctrl'): 4, ('H3K27me1Late', 'mut'): 4, ('H3K4me3', 'ctrl'): 4, ('H3K4me3', 'mut'): 3}
+reproduction 2023-09-27: r=1.0000 max|diff|=0.0000 n=2343
+reproduction 2024-01-03: r=1.0000 max|diff|=0.0000 n=2343
+reproduction 2024-07-25: r=1.0000 max|diff|=0.0000 n=2343
+reproduction 2025-05-14: r=1.0000 max|diff|=0.0000 n=2343
+ub date sexes {'2023-09-27': ['female'], '2024-01-03': ['male'], '2024-07-25': ['male'], '2025-05-14': ['female']}
+genome-wide sd of mean ub map 0.315
+Cre haplotype block 30-43: n=13 mean=+0.142 (z=+0.45 per-bin sd units), per-date means 2023-09-27:+0.161, 2024-01-03:+0.061, 2024-07-25:+0.184, 2025-05-14:+0.162
+chr8 43-49: n=7 mean=-0.035 (z=-0.11 per-bin sd units), per-date means 2023-09-27:-0.015, 2024-01-03:-0.069, 2024-07-25:-0.028, 2025-05-14:-0.028
+Cre insertion 49 Mb bin: n=1 mean=-0.109 (z=-0.35 per-bin sd units), per-date means 2023-09-27:-0.082, 2024-01-03:-0.219, 2024-07-25:-0.078, 2025-05-14:-0.058
+chr8 50-60: n=11 mean=+0.072 (z=+0.23 per-bin sd units), per-date means 2023-09-27:+0.126, 2024-01-03:-0.008, 2024-07-25:+0.066, 2025-05-14:+0.103
+chr8 20-29: n=9 mean=-0.088 (z=-0.28 per-bin sd units), per-date means 2023-09-27:-0.191, 2024-01-03:-0.047, 2024-07-25:-0.039, 2025-05-14:-0.074
+chr14 26-36 (Bap1 ~31): n=11 mean=+0.007 (z=+0.02 per-bin sd units), per-date means 2023-09-27:-0.006, 2024-01-03:+0.004, 2024-07-25:+0.027, 2025-05-14:+0.003
+         a          b  r_all  r_drop_chr8_chr14  same_sex
+2023-09-27 2024-01-03  0.910              0.912     False
+2023-09-27 2024-07-25  0.912              0.912     False
+2023-09-27 2025-05-14  0.964              0.964      True
+2024-01-03 2024-07-25  0.959              0.961      True
+2024-01-03 2025-05-14  0.941              0.942     False
+2024-07-25 2025-05-14  0.946              0.946     False
+variance share of chromosome means in the mean ub map: 0.077
+chromosome means: chr1:+0.009, chr2:-0.079, chr3:-0.036, chr4:-0.106, chr5:-0.082, chr6:-0.048, chr7:-0.291, chr8:-0.070, chr9:-0.160, chr10:+0.005, chr11:-0.248, chr12:-0.146, chr13:-0.119, chr14:-0.013, chr15:-0.065, chr16:-0.021, chr17:-0.251, chr18:-0.000, chr19:-0.121
+within-chromosome map r, 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25: 0.948
+within-chromosome map r, 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14: 0.978
+within-chromosome map r, 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14: 0.977
+female dates ['2023-09-27', '2025-05-14'] male dates ['2024-01-03', '2024-07-25']
+sex-difference maps, disjoint pairings: r(F1-M1, F2-M2)=0.569; r(F1-M2, F2-M1)=0.293
+  non-sex partition ('2023-09-27', '2024-01-03') vs ('2024-07-25', '2025-05-14'): r=-0.293
+  non-sex partition ('2023-09-27', '2024-07-25') vs ('2024-01-03', '2025-05-14'): r=-0.569
+sd of female-minus-male map 0.117 vs sd of genotype map 0.314
+most female-low bins: chr14:42(-0.69), chr12:22(-0.68), chr5:94(-0.59), chr7:10(-0.53), chr12:23(-0.47), chr12:19(-0.44), chr12:18(-0.42), chr4:147(-0.41)
+most female-high bins: chr6:62(+0.27), chr8:6(+0.27), chr1:49(+0.27), chr6:64(+0.28), chr1:68(+0.30), chr10:65(+0.30), chr6:63(+0.32), chr15:17(+0.36)
+r(sex-difference map, genotype mean map) = 0.405
+Spearman(ub map, pooled MAPQ<30 fraction) = -0.288
+between-date r of genotype log2 ratio of MAPQ<30 fraction (CNV/mappability proxy): 2023-09~2024-01:0.22, 2023-09~2024-07:0.05, 2023-09~2025-05:0.23, 2024-01~2024-07:0.21, 2024-01~2025-05:0.24, 2024-07~2025-05:0.31
+r(mean CNV proxy, ub map) = -0.236
+extreme 20 loss / 20 gain bins, mean percentile of other marks (0.5 = typical):
+  ac: loss bins 0.27, gain bins 0.51
+  me1: loss bins 0.54, gain bins 0.13
+  k4: loss bins 0.60, gain bins 0.64
+  lowq_frac: loss bins 0.94, gain bins 0.38
+  cnv_proxy: loss bins 0.60, gain bins 0.31
+      date  slope_on_loo_mean  active_effect  quiet_effect  me3_only
+2023-09-27              1.236          0.153        -0.138    -0.102
+2024-01-03              0.980          0.515        -0.204    -0.245
+2024-07-25              0.789          0.368        -0.174    -0.161
+2025-05-14              0.930          0.282        -0.140    -0.150
+               pair_a                   features  R2_a  R2_b  r_resid  resid_sd
+2023-09-27+2024-01-03               ctrl_ub only 0.310 0.282    0.971     0.265
+2023-09-27+2024-01-03             +k4 background 0.461 0.410    0.968     0.237
+2023-09-27+2024-01-03        +k4 +lowq +readable 0.504 0.451    0.965     0.228
+2023-09-27+2024-01-03 +all marks +lowq +readable 0.563 0.510    0.963     0.214
+2023-09-27+2024-07-25               ctrl_ub only 0.309 0.285    0.971     0.265
+2023-09-27+2024-07-25             +k4 background 0.467 0.408    0.969     0.237
+2023-09-27+2024-07-25        +k4 +lowq +readable 0.508 0.452    0.967     0.228
+2023-09-27+2024-07-25 +all marks +lowq +readable 0.567 0.512    0.964     0.214
+2023-09-27+2025-05-14               ctrl_ub only 0.297 0.288    0.924     0.268
+2023-09-27+2025-05-14             +k4 background 0.496 0.378    0.948     0.238
+2023-09-27+2025-05-14        +k4 +lowq +readable 0.538 0.419    0.945     0.229
+2023-09-27+2025-05-14 +all marks +lowq +readable 0.586 0.490    0.942     0.216
+library genome-wide mismatch rates (q>=30, trimmed): H2AK119ubLateCtrl2:0.18/kb, H2AK119ubLateCtrl3:0.11/kb, H2AK119ubLateCtrl4:0.11/kb, H2AK119ubLateCtrl5:0.12/kb, H2AK119ubLateCtrl6:0.13/kb, H2AK119ubLateMut1:0.10/kb, H2AK119ubLateMut2:0.17/kb, H2AK119ubLateMut4:0.12/kb, H2AK119ubLateMut5:0.15/kb, H2AK119ubLateMut6:0.14/kb, H3K27acLateCtrl1:0.16/kb, H3K27acLateMut1:0.15/kb, H3K27me1LateCtrl1:0.22/kb, H3K27me1LateCtrl2:0.22/kb, H3K27me1LateCtrl3:0.13/kb, H3K27me1LateCtrl4:0.15/kb, H3K27me1LateMut1:0.22/kb, H3K27me1LateMut2:0.20/kb, H3K27me1LateMut3:0.17/kb, H3K27me3LateCtrl1:0.17/kb, H3K27me3LateMut1:0.16/kb
+mismatch genotype difference per Mb: sd 0.233 per kb (autosomes)
+  Cre haplotype block 30-43: diff excess +1.945/kb (mut +4.108, ctrl +2.164), log2 O/E mut/ctrl +0.741, n=13
+  chr8 43-49: diff excess +0.350/kb (mut +0.451, ctrl +0.101), log2 O/E mut/ctrl +1.062, n=7
+  chr8 50-60: diff excess +0.586/kb (mut +0.578, ctrl -0.008), log2 O/E mut/ctrl +2.144, n=11
+  chr8 20-29: diff excess -0.181/kb (mut +0.199, ctrl +0.380), log2 O/E mut/ctrl -0.627, n=10
+  chr14 26-36 (Bap1): diff excess -0.005/kb (mut -0.067, ctrl -0.062), log2 O/E mut/ctrl -0.053, n=11
+  chr7 0-30 (Vmn/Olfr): diff excess -0.005/kb (mut -0.080, ctrl -0.074), log2 O/E mut/ctrl +0.004, n=23
+  chr2 85-92 (Olfr): diff excess -0.003/kb (mut -0.061, ctrl -0.058), log2 O/E mut/ctrl +0.002, n=8
+  chr4 59-62 (Mup): diff excess +0.064/kb (mut +0.101, ctrl +0.037), log2 O/E mut/ctrl -0.446, n=3
+largest mutant-excess Mb bins: chr8:65(+1.20), chr8:70(+1.29), chr8:71(+1.33), chr8:69(+1.33), chr8:37(+1.41), chr8:68(+1.46), chr8:38(+2.21), chr8:33(+2.43), chr8:42(+2.57), chr8:40(+2.77), chr8:41(+2.82), chr8:35(+2.83), chr8:34(+2.84), chr8:36(+2.85), chr8:39(+3.13)
+largest control-excess Mb bins: chr14:98(-2.41), chr14:86(-2.26), chr14:95(-2.08), chr14:93(-1.70), chr14:91(-1.32), chr14:94(-1.26), chr14:87(-0.99), chr8:30(-0.89), chr14:92(-0.84), chr14:68(-0.84)
+chr8:30-43 Mb observed/expected mismatches per library: H2AK119ubLateCtrl2:19.09, H2AK119ubLateCtrl3:25.52, H2AK119ubLateCtrl4:34.14, H2AK119ubLateCtrl5:0.38, H2AK119ubLateCtrl6:0.53, H2AK119ubLateMut1:27.87, H2AK119ubLateMut2:42.78, H2AK119ubLateMut4:25.58, H2AK119ubLateMut5:20.33, H2AK119ubLateMut6:21.90, H3K27acLateCtrl1:22.36, H3K27acLateMut1:45.55, H3K27me1LateCtrl1:16.50, H3K27me1LateCtrl2:16.33, H3K27me1LateCtrl3:1.27, H3K27me1LateCtrl4:23.09, H3K27me1LateMut1:13.79, H3K27me1LateMut2:15.33, H3K27me1LateMut3:42.30, H3K27me3LateCtrl1:20.02, H3K27me3LateMut1:42.58
+r(mismatch genotype difference, ub map) over 2331 Mb bins = -0.023; excluding chr8 -0.009
