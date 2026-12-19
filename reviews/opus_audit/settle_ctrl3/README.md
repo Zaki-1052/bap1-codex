@@ -41,3 +41,10 @@ This explains an observation already in the record. The [other_assays report](..
 ## Question for the lab
 
 What are the recorded Bap1 and Cre genotypes of the animals behind `260810_index_2` and `260810_index_4` (RING1B "mut") and behind H2AK119ubLateCtrl3 / H3K27me3LateCtrl2 (2024-07-25)?
+
+## Revision after the PI's answers (19:30 UTC)
+
+Cole's answers, relayed by Zara, are in [memory/pi_notes.md](../../../memory/pi_notes.md).
+
+- **Ctrl3.** Cole: "H2AK119ubLateCtrl3 is a cre positive, bap1 intact control." The Cre marker agrees. Its core retention of 0.51 (0.28–0.85) is the lowest of about 30 control libraries tested here, and one value at that level among 30 is not enough to overrule the record. **The "probably heterozygous" reading above is withdrawn.** Ctrl3 is treated as a Cre-positive, Bap1-intact control, and S1 in the register is closed.
+- **RING1B.** Cole: "the ring1b from 260810 are good (3 control-mutant pairs) and can be used, ignore all the other ring1b data." This conflicts with the genomic data. In 260810, the mutant libraries `index_2` and `index_4` keep the floxed Bap1 exon 6–12 DNA, and `index_6` does not. The 260430 mutant, which Cole says to ignore, does not keep it. A ratio of genomic DNA cannot be produced by a weak IP. Reported to Zara at about 19:30 UTC, pending the wave-2 verifier.

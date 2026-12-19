@@ -41,7 +41,7 @@ All checks here come after the outcomes they check were seen. They look for defe
 
 | # | Unit | Finding | Effect | Verification | Action |
 |---|---|---|---|---|---|
-| S1 | settle_ctrl3 | H2AK119ubLateCtrl3 has one recombined Bap1 allele (retention 0.51, 0.28–0.85) and a mutant-level Cre marker | Control group mixes Cre− and Cre+ heterozygous animals; small dilution of genotype effects | Primary Opus; exact intervals | Ask lab for genotype; note in report |
-| S2 | settle_ctrl3 | RING1B Ring1Bmut1 (260810_index_2) and Ring1Bmut2 (260810_index_4) show no Bap1 deletion; Ring1Bmut3 and the 260430 mutant do | Every RING1B genotype contrast averages two non-deleted "mutants"; explains why two libraries carried the difference | Primary Opus; within-pair odds ratios; wave 2 verifier pending | Restate RING1B results by pair; trace lab and Astra uses (wave 2) |
+| S1 | settle_ctrl3 | H2AK119ubLateCtrl3 retention 0.51 (0.28–0.85), mutant-level Cre marker | **Closed 19:30.** Cole: Cre-positive, Bap1-intact control. One low value among ~30 controls does not overrule the record; "heterozygous" withdrawn | Primary Opus; PI record | Treat as Cre+ intact control |
+| S2 | settle_ctrl3 | RING1B Ring1Bmut1 (260810_index_2) and Ring1Bmut2 (260810_index_4) show no Bap1 deletion; Ring1Bmut3 and the 260430 mutant do | Every RING1B genotype contrast averages two non-deleted "mutants"; explains why two libraries carried the difference. **Conflicts with Cole's note** (use the three 260810 pairs, ignore 260430) | Primary Opus; within-pair odds ratios; wave 2 verifier pending | Reported to Zara 19:3x UTC; restate RING1B results by pair; trace lab and Astra uses (wave 2) |
 
 Filled in as units return. Each entry: unit, defect, evidence, effect on a reported number, verification, action.
