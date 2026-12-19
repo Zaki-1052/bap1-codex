@@ -1,0 +1,64 @@
+#!/usr/bin/env Rscript
+# ============================================================================
+# 261206  TAD permutation CORRECTION (dated 2026-12-06).
+#
+# Why this run exists: every earlier differential-TAD bed (260720, 261026,
+# 261101) was chr1/chr2-DEFICIENT (chr3-19 only) and used a wrongly-merged
+# TAD_all. All TAD permutations were therefore invalid and are recomputed here
+# from the paper's Fig1 LIVE inclusion volcano (chr1-19; n=4709; up=955,
+# down=182, invariant=3572; rule padj<0.05 & |ΔIR|>=0.1). Each TAD's region is
+# the WHOLE DOMAIN. TAD beds load with apply_mask=FALSE (keep whole domains; a
+# domain that merely clips a gap/blacklist sliver is not dropped wholesale --
+# safe because the paired sets are themselves masked). Beds staged by
+# stage_tads.py; TAD_* are un-merged so the universe N = TAD count.
+#
+# Panels (both label-shuffle, rhyper, 1e6):
+#   A) HM/ATAC/DEG in TADs & compartments  (supersedes 261101_HM_in_TAD_cmpt)
+#        per mark: A={mark_up,mark_down}, U=mark_consensus; DEG: U=DEG_all;
+#        B = TAD_{up,down,invariant} + {A_cmpt,B_cmpt,PC1_up,PC1_down};
+#        run twice: fullpeak (10kb-capped) + summit (400bp).
+#   B) TADs in compartments  (supersedes 260720/Fig1_TAD_in_cmpt)
+#        A = TAD_{up,down,invariant}, B = compartments, U = TAD_all (N=4709).
+# ============================================================================
+HERE <- "/data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix"
+BEDS <- file.path(HERE, "beds")
+source("/data2/rs_256/workdir/overlap/label_shuffle.R")
+# TAD beds unmasked (whole domains); everything else masked on load.
+bed <- function(n) read_bed_mm10(file.path(BEDS, paste0(n, ".bed")), apply_mask = !grepl("^TAD", n))
+gl  <- function(v) setNames(lapply(v, bed), v)
+LS  <- 1000000L
+
+MARKS <- c("K27ac","K27me3","K119ub","ATAC")
+CMPT  <- c("A_cmpt","B_cmpt","PC1_up","PC1_down")
+TADt  <- c("TAD_up","TAD_down","TAD_invariant")
+TARG  <- c(TADt, CMPT)
+
+## ---- Panel A: HM/ATAC/DEG in TADs & compartments -------------------------
+run_mode <- function(mode) {              # mode = "" (fullpeak) or "_summit"
+  tag <- if (nzchar(mode)) "summit" else "fullpeak"
+  cat(sprintf("\n######## PANEL A  MODE = %s ########\n", tag))
+  Bt <- gl(TARG)
+  rows <- list()
+  for (mk in MARKS) {
+    A <- gl(paste0(mk, c("_up","_down"), mode)); names(A) <- paste0(mk, c("_up","_down"))
+    cat(sprintf("== [%s] %s in TAD/cmpt (universe=%s_consensus)\n", tag, mk, mk))
+    rows[[mk]] <- ls_test(A, Bt, bed(paste0(mk, "_consensus")), ntimes = LS)
+  }
+  cat(sprintf("== [%s] DEG in TAD/cmpt (universe=DEG_all, gene-body)\n", tag))
+  rows[["DEG"]] <- ls_test(gl(c("DEG_up","DEG_down")), Bt, bed("DEG_all"), ntimes = LS)
+  master <- do.call(rbind, rows)
+  out <- file.path(HERE, paste0("HM_in_TAD_cmpt_", tag))
+  save_ls_results(master, out, paste0("HM_in_TAD_cmpt_", tag))
+  invisible(master)
+}
+run_mode("")
+run_mode("_summit")
+
+## ---- Panel B: TADs in compartments ---------------------------------------
+cat("\n######## PANEL B  TADs in compartments ########\n")
+U <- bed("TAD_all")
+cat(sprintf("== TAD_in_cmpt (universe=TAD_all, N=%d, ntimes=%d)\n", length(U), LS))
+tabB <- ls_test(gl(TADt), gl(CMPT), U, ntimes = LS)
+save_ls_results(tabB, file.path(HERE, "TAD_in_cmpt"), "TAD_in_cmpt")
+
+cat("\n261206 TAD correction complete (Panel A fullpeak+summit; Panel B TAD-in-cmpt).\n")

@@ -1,0 +1,15 @@
+2026-12-19T08:20:41Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/paper/geometry.py --prepare 
+d05f2bb053f2941494112cb39a52aa1354ad17ea51836c9f7da4958af4c29b03  research/paper/geometry.py
+Traceback (most recent call last):
+  File "/data2/codex/research/paper/geometry.py", line 156, in <module>
+    calculate(args.out)
+  File "/data2/codex/research/paper/geometry.py", line 119, in calculate
+    for shape, z in shapes(all_rows):
+                    ^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/paper/geometry.py", line 89, in shapes
+    assert (summit.end - summit.start == 401).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T08:20:44Z

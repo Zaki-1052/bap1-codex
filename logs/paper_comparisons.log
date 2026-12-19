@@ -1,0 +1,23 @@
+2026-12-19T08:34:51Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/paper/comparisons.py 
+15ce113f0a098b50c00db0b99ba8fcb4c13244cd7ac876a1411d76dbd855da7b  research/paper/comparisons.py
+Traceback (most recent call last):
+  File "/data2/codex/research/paper/comparisons.py", line 190, in <module>
+    frame=assemble()
+          ^^^^^^^^^^
+  File "/data2/codex/research/paper/comparisons.py", line 34, in assemble
+    y = indexed(pd.read_table(EARLY/"estimates.tsv").assign(panel="S1F"), STATS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/paper/comparisons.py", line 24, in indexed
+    return d.rename(columns=RENAMES).set_index(KEY, verify_integrity=True)[cols]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4119, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['others'] not in index"
+exit 1 at 2026-12-19T08:34:52Z

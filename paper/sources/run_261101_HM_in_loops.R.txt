@@ -1,0 +1,97 @@
+#!/usr/bin/env Rscript
+# ============================================================================
+# 261101  HM-in-loops SPATIAL -- NEW capped-fullpeak HM in diffHic 3x3 loops.
+#
+# Query  : 8 HM differential sets (K27ac/K27me3/H2AK119ub/ATAC up & down),
+#          capped fullpeak (summit-anchored 10 kb cap; ATAC uncapped).
+# Target : loops {up, down, invariant}  (diffHic 3x3, merged anchors).
+# NULL   : each query randomized WITHIN THE POOLED HM SPACE = union of the four
+#          adult mark consensus footprints (minus mask), passed AS THE GENOME.
+#          Statistic = numOverlaps count.once=TRUE (width-robust). Checkpointed
+#          per query (perq/*.csv), resumable; perm reused across the 3 loop targets.
+# autosomes-only; 250123 blacklist + gaps + chr6/8 artifact mask applied on load.
+#
+# Usage: Rscript run_261101_HM_in_loops.R [ntimes] [cores] [mode]
+#   mode = fullpeak (default) | summit (400 bp sensitivity track)
+# ============================================================================
+suppressWarnings(suppressMessages({
+  args  <- commandArgs(trailingOnly = TRUE)
+  NT    <- if (length(args) >= 1) as.integer(args[1]) else 10000L
+  CORES <- if (length(args) >= 2) as.integer(args[2]) else 16L
+  MODE  <- if (length(args) >= 3) args[3] else "fullpeak"
+}))
+HERE <- "/data2/rs_256/workdir/overlap/runs/261101_HM_in_loops"
+source("/data2/rs_256/workdir/overlap/regioneReloaded.R")
+suppressPackageStartupMessages({ library(regioneR); library(parallel); library(reshape2); library(ggplot2) })
+
+BDIR <- file.path(HERE, "beds")
+SUF  <- if (MODE == "summit") "_summit" else ""
+OUT  <- file.path(HERE, paste0("spatial_", MODE)); PERQ <- file.path(OUT, "perq")
+dir.create(PERQ, showWarnings = FALSE, recursive = TRUE)
+
+SETS  <- c("K27ac_up","K27ac_down","K27me3_up","K27me3_down","K119ub_up","K119ub_down","ATAC_up","ATAC_down")
+LOOPS <- c("loops_up","loops_down","loops_invariant")
+CONS  <- c("K27ac_consensus","K27me3_consensus","K119ub_consensus","ATAC_consensus")
+
+ALL  <- setNames(lapply(SETS,  function(s) read_bed_mm10(file.path(BDIR, paste0(s, SUF, ".bed")))), SETS)
+TGT  <- setNames(lapply(LOOPS, function(s) read_bed_mm10(file.path(BDIR, paste0(s, ".bed")))), LOOPS)
+# pooled HM space = union of the 4 mark consensus footprints, minus the mask already applied on load
+HMSPACE <- reduce(do.call(c, lapply(CONS, function(s) read_bed_mm10(file.path(BDIR, paste0(s, ".bed"))))))
+GDF <- data.frame(chr = as.character(seqnames(HMSPACE)), start = start(HMSPACE), end = end(HMSPACE))
+cat(sprintf("HM space (pooled 4-mark consensus): %.1f Mb\n", sum(as.numeric(width(HMSPACE)))/1e6))
+CLIP <- 10
+stars <- function(p) ifelse(is.na(p),"", ifelse(p<1e-3,"***", ifelse(p<1e-2,"**", ifelse(p<0.05,"*",""))))
+
+run_query <- function(qn, ntimes, cores, seed = 42L) {
+  out_csv <- file.path(PERQ, paste0(qn, ".csv"))
+  if (file.exists(out_csv)) { cat(sprintf("  [skip] %s (cached)\n", qn)); return(read.csv(out_csv, stringsAsFactors = FALSE)) }
+  A <- ALL[[qn]]
+  obs <- vapply(TGT, function(B) numOverlaps(A, B, count.once = TRUE), numeric(1))
+  base <- ntimes %/% cores; rem <- ntimes %% cores
+  chunks <- rep(base, cores) + c(rep(1L, rem), rep(0L, cores - rem)); chunks <- chunks[chunks > 0]
+  set.seed(seed); wseeds <- sample.int(.Machine$integer.max, length(chunks))
+  t0 <- Sys.time()
+  parts <- mclapply(seq_along(chunks), function(ci) {
+    set.seed(wseeds[ci]); m <- matrix(0, chunks[ci], length(TGT))
+    for (i in seq_len(chunks[ci])) {
+      r <- randomizeRegions(A, genome = GDF)
+      m[i, ] <- vapply(TGT, function(B) numOverlaps(r, B, count.once = TRUE), numeric(1))
+    }
+    m
+  }, mc.cores = cores, mc.set.seed = TRUE)
+  if (any(vapply(parts, function(x) inherits(x,"try-error") || !is.matrix(x), logical(1))))
+    stop(sprintf("query %s: worker failure", qn))
+  nd <- do.call(rbind, parts)
+  mu <- colMeans(nd); sdv <- apply(nd, 2, sd)
+  z  <- ifelse(sdv > 0, (obs - mu) / sdv, 0)
+  p_perm <- vapply(seq_along(TGT), function(j)
+    min(1, (2 * min(sum(nd[, j] >= obs[j]), sum(nd[, j] <= obs[j])) + 1) / (ntimes + 1)), numeric(1))
+  log2OE <- ifelse(obs == 0, -CLIP, ifelse(mu > 0, pmax(-CLIP, pmin(CLIP, log2(obs / mu))), NA))
+  es <- pair_effect_sizes(setNames(list(A), qn), TGT, universe = HMSPACE)
+  df <- data.frame(QuerySet = qn, TargetSet = names(TGT), n_query = length(A),
+                   observed = obs, null_mean = round(mu, 3), null_sd = round(sdv, 3),
+                   z = round(z, 3), p_perm = p_perm, log2OE_perm = round(log2OE, 4), stringsAsFactors = FALSE)
+  df <- merge(df, es, by = c("QuerySet","TargetSet")); df <- df[match(names(TGT), df$TargetSet), ]
+  write.csv(df, out_csv, row.names = FALSE)
+  cat(sprintf("  [done] %-12s ntimes=%d in %s\n", qn, ntimes, format(round(difftime(Sys.time(), t0), 1))))
+  df
+}
+
+cat(sprintf("=== HM-in-loops SPATIAL (count.once=TRUE): mode=%s ntimes=%d cores=%d ===\n", MODE, NT, CORES))
+G0 <- Sys.time()
+master <- do.call(rbind, lapply(SETS, run_query, ntimes = NT, cores = CORES))
+master$padj <- p.adjust(master$p_perm, method = "BH")
+PFX <- paste0("HM_in_loops_", MODE)
+write.csv(master, file.path(OUT, paste0(PFX, "_combined.csv")), row.names = FALSE)
+plt <- master; plt$QuerySet <- factor(plt$QuerySet, levels = rev(SETS)); plt$TargetSet <- factor(plt$TargetSet, levels = LOOPS)
+plt$lab <- paste0(sprintf("%+.1f", plt$log2OR), stars(plt$padj))
+lim <- max(1e-3, quantile(abs(plt$log2OR), 0.98, na.rm = TRUE))
+p <- ggplot(plt, aes(TargetSet, QuerySet, fill = log2OR)) +
+  geom_tile(color="grey90", linewidth=0.3) + geom_text(aes(label=lab), size=3.0) +
+  scale_fill_gradient2(low="#2166ac", mid="white", high="#b2182b", midpoint=0, limits=c(-lim,lim), oob=scales::squish, name="log2 OR") +
+  labs(title=sprintf("HM-in-loops spatial (%s, count.once); diffHic 3x3 loops", MODE),
+       subtitle="query randomized within pooled 4-mark HM space; ntimes=1e4; *padj<.05 **<.01 ***<.001", x="loop target", y="HM set") +
+  theme_minimal(base_size=10) + theme(axis.text.x=element_text(angle=40, hjust=1))
+ggsave(file.path(OUT, paste0(PFX, "_log2OR_heatmap.pdf")), p, width=6, height=7)
+cat(sprintf("\nDONE %s: %d pairs, %d sig in %s -> %s/\n", MODE, nrow(master), sum(master$padj<0.05, na.rm=TRUE),
+            format(round(difftime(Sys.time(), G0), 1)), OUT))

@@ -1,0 +1,29 @@
+2026-12-19T08:23:04Z
+cwd /data2/codex
+run env -u R_LIBS_SITE -u R_LIBS_USER conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript --vanilla research/paper/check.R research/paper/sources 
+ee55c8920386c12afed68cbe8fe632d0c499afb429ecb204da4eacb311438d72  research/paper/check.R
+R R version 4.4.2 (2024-10-31) GenomicRanges 1.58.0 regioneR 1.38.0 
+ATAC gains 9037 universe 46987 zero overlap 2562 identical ranges 2881 
+K119ub gains 16412 universe 39161 zero overlap 1735 identical ranges 5453 
+K27ac gains 4994 universe 25552 zero overlap 1 identical ranges 4954 
+loops gains 5152 universe 19327 zero overlap 3 identical ranges 2944 
+Pooled 76172 intervals spanning 181479731 bases.
+Before randomization 4994 query regions, 570 touch gained anchors, 4965 inside pooled space.
+       [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9] [,10] [,11] [,12]
+total  4994 4994 4994 4994 4994 4994 4994 4994 4994  4994  4994  4994
+whole   122  130  116  113  121  126  115  110  120   118   119   134
+touch   599  605  623  624  624  627  642  655  600   608   647   673
+masked  238  264  224  202  256  257  237  275  235   290   246   225
+hits    260  224  241  221  236  250  251  245  229   237   259   276
+ total  whole  touch masked   hits 
+ 59928   1444   7527   2949   2929 
+The archived call does not enforce the requested footprint.
+four_all condition_on_chromosome=FALSE n=4965 hits=570 expected=798.79861874 model_95pct=749-850
+four_all condition_on_chromosome=TRUE n=4965 hits=570 expected=784.42301152 model_95pct=735-835
+four_common condition_on_chromosome=FALSE n=4963 hits=569 expected=798.33349299 model_95pct=748-849
+four_common condition_on_chromosome=TRUE n=4963 hits=569 expected=783.82687472 model_95pct=734-834
+ac_common condition_on_chromosome=FALSE n=4963 hits=569 expected=409.15247355 model_95pct=372-448
+ac_common condition_on_chromosome=TRUE n=4963 hits=569 expected=413.27909098 model_95pct=376-452
+Done. Model ranges describe placements of these widths, not variation across animals.
+
+exit 0 at 2026-12-19T08:24:29Z

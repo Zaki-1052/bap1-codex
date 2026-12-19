@@ -1,0 +1,18 @@
+2026-12-19T08:33:03Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/paper/live.py 
+b4901ccab7f85adec26864441f64e8ecb8efe9a9cccad92973c835e6cb3fbd6e  research/paper/live.py
+Content revision hic/cool/paper/Figure2_active_cis_loops/README.md 8c0f82f3adb5 to d55689833387
+Content revision hic/cool/paper/Figure2_active_cis_loops/Figure2_plot.ipynb d926e569c6cf to 2ebad7930bdc
+Content revision hic/cool/paper/Figure2_active_cis_loops/scripts/stage_fig2_data.py ad47ad73c028 to 4291ba02445c
+Content revision hic/cool/paper/Supplementary/S1_data_quality_compartments/stage_s1_data.py cb6cfc4061a8 to 29a44de0b16f
+Content revision hic/cool/paper/METHODS_hic_analysis.docx 6a8a92c0d51b to b4576f156cf1
+Rechecked 54 files. 49 identical digests, 4 new paths.
+Traceback (most recent call last):
+  File "/data2/codex/research/paper/live.py", line 122, in <module>
+    check_source()
+  File "/data2/codex/research/paper/live.py", line 70, in check_source
+    assert " | ".join(extract(el) for el in row.iter(ns+"tc")) in old
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T08:33:03Z

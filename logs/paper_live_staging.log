@@ -1,0 +1,48 @@
+2026-12-19T08:33:23Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/paper/live.py 
+941867ca659d642e2d90f7ee3322ea1d96f25e3601aae7867ee9d2cbba5be17d  research/paper/live.py
+Content revision hic/cool/paper/Figure2_active_cis_loops/README.md 8c0f82f3adb5 to d55689833387
+Content revision hic/cool/paper/Figure2_active_cis_loops/Figure2_plot.ipynb d926e569c6cf to 2ebad7930bdc
+Content revision hic/cool/paper/Figure2_active_cis_loops/scripts/stage_fig2_data.py ad47ad73c028 to 4291ba02445c
+Content revision hic/cool/paper/Supplementary/S1_data_quality_compartments/stage_s1_data.py cb6cfc4061a8 to 29a44de0b16f
+Content revision hic/cool/paper/METHODS_hic_analysis.docx 6a8a92c0d51b to b4576f156cf1
+Rechecked 54 files. 49 identical digests, 4 new paths.
+Enrichment paragraph and every Methods table row verified, Fig 2E source cells unchanged.
+All 10,233 labels agree in 4G. Numerical maximum absolute differences {'Fold': 4.440892098500626e-16, 'FDR': 1.6543612251060553e-24, 'PC1_ctrl': 4.440892098500626e-16}
+wrote F1C_overlap_enrichment.csv (68 cells, 2 n.s.)
+       row           col  log2OR    padj
+H2Aub down        PC1 up  0.0020 0.98054
+  RNA down B compartment  0.0069 1.00000
+A: {'non_significant': 29699, 'up_in_mutant': 4835, 'down_in_mutant': 3519} total 38053
+C, F: copied
+E: 42 cells, 4 n.s.
+         row             col    log2OR     padj
+      RNA up      loops down -0.302500 0.071956
+      RNA up loops invariant -0.051400 0.870077
+    RNA down        loops up -0.006600 0.976084
+H3K27ac down        loops up -1.548808 0.255274
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+  adult: 93492 -> 93326 bins after autosome + artifact + 250123 mask (dropped 166)
+A/B/C adult: 93326 bins, sig up 19622, down 26753
+  P13: 93533 -> 93366 bins after autosome + artifact + 250123 mask (dropped 167)
+A/B/C P13: 93366 bins, sig up 15732, down 17449
+D/E adult: PC1=89% PC2=4%
+D/E P13: PC1=77% PC2=12%
+F: 32 cells, 7 n.s.
+done
+                           name     n  byte_identical                                                           sha256
+     F1C_overlap_enrichment.csv    68            True a88a23f9b31dc9e60b42853369d6b868326d40d198fb44bc2b20dc8a8c106678
+           F2A_loop_volcano.csv 38053            True f14f807731081347f270c832977da9152023945ba50a74d15ae4311d7f4e9915
+F2C_anchor_type_composition.csv     8            True 7e8635573710fb7678a73db0f37dd4a1ff97be4d08ebbc9939ff987d645fdca8
+     F2E_overlap_enrichment.csv    42            True 8dd905f8f2ec8bbeae65f594205e7b9f0f15e7b4c397e661cdbf82c5ab40b48e
+     F2F_loop_fate_by_class.csv     5            True 39b6e5c43a5b72bf334671c9d363e5230ff60721cb956f5cad3f54a835aeada5
+        S1_overlap_cmpt_P13.csv    32            True 020c66ba51738c706af3d9d28811b06aac29b35e5206d79088c99dcd9bd72556
+            S1_pc1_diff_P13.csv 93366            True 276870d427d3b9f6bfebdcf79457db8909269519495e45a52b66e367e66e0a17
+          S1_pc1_diff_adult.csv 93326            True 0c099065736adf8aa8954c47dbf516c0ba454a5a199e8d4944e1a964e96ee866
+                 S1_pca_P13.csv     6           False 9cdeb133158ed0e527b9d2b769d44802a2fc484fe7f35816d60ad7af55742de0
+               S1_pca_adult.csv     6           False 7360cfc2d339022328a59aabc2ffe9684dcab02d6afbb423795e6ca89b3cd03c
+            S1_pca_variance.csv     2            True 503efda9a72312725e0519d79fec3bea5bd8a47e9d3af1b5af6f8c7136b932d5
+PASS all three overlap tables with original unmodified staging code, copies removed.
+exit 0 at 2026-12-19T08:33:31Z

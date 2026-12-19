@@ -1,0 +1,39 @@
+cell 8 (0-based)
+## E · Enrichment of differential sets at differential loops
+Source: `results/F2E_overlap_enrichment.csv`, built by `scripts/stage_fig2_data.py` from the overlap runs:
+- marks × loops: `261101_HM_in_loops/spatial_fullpeak` (spatial randomization within the pooled HM space, 1e4 perms)
+- RNA × loops: `261101_HM_in_loops/DEG_in_loops` (label-shuffle, universe = tested genes)
+- compartments × loops: `261026_loops_diffhic3x3/Fig1_loop_in_cmpt` (label-shuffle; query = loop anchors, shown transposed)
+
+Colour = log₂ odds ratio (clipped ±3). Dot area = % of the query set in the region. Pink = padj ≥ 0.05.
+*The canonical E is formatted locally. This render is a data-faithful reference.*
+
+cell 9 (0-based)
+E = pd.read_csv(RESULTS/"F2E_overlap_enrichment.csv")
+print(E[~E.sig][["row","col","log2OR","padj"]].to_string(index=False))
+CMAP, VMAX, PINK = plt.get_cmap("RdBu_r"), 3.0, "#f4c7c9"
+size = lambda pct: 2.6 * pct + 4
+def draw(ax, d):
+    for _, c in d.iterrows():
+        ax.add_patch(Rectangle((c.col_j-.5, c.row_i-.5), 1, 1, fc="white" if c.sig else PINK, ec="k", lw=.6))
+        v = np.clip(c.log2OR, -VMAX, VMAX) if np.isfinite(c.log2OR) else 0
+        ax.scatter(c.col_j, c.row_i, s=size(c.pct_in_region), c=[CMAP((v+VMAX)/(2*VMAX))], ec="#555", lw=.3, zorder=3)
+    ax.set_xlim(-.5, 2.5); ax.set_ylim(d.row_i.max()+.5, -.5); ax.set_aspect("equal")
+    for sp in ax.spines.values(): sp.set_visible(False)
+    ax.tick_params(length=0)
+    r = d.drop_duplicates("row_i").sort_values("row_i"); ax.set_yticks(r.row_i); ax.set_yticklabels(r.row)
+top, bot = E[E.block == "marks"], E[E.block == "compartments"]
+fig = plt.figure(figsize=(COL1*0.78, COL1*1.25))
+axT = fig.add_axes([.34, .35, .38, .55]); axB = fig.add_axes([.34, .05, .38, .22])
+draw(axT, top); draw(axB, bot); axB.set_xticks([])
+cols = top.drop_duplicates("col_j").sort_values("col_j")
+axT.set_xticks(cols.col_j); axT.set_xticklabels(cols.col, rotation=45, ha="left"); axT.xaxis.tick_top()
+cax = fig.add_axes([.78, .62, .03, .2])
+cb = fig.colorbar(plt.cm.ScalarMappable(cmap=CMAP, norm=plt.Normalize(-VMAX, VMAX)), cax=cax, ticks=[-3, 0, 3])
+cb.set_label("log₂ odds ratio"); cb.outline.set_linewidth(.5)
+fig.legend([Rectangle((0, 0), 1, 1, fc=PINK, ec="k", lw=.6)], ["not significant"], loc="upper left",
+           bbox_to_anchor=(.74, .59), frameon=False, handlelength=1.2, fontsize=6.5)
+fig.legend([Line2D([], [], marker="o", ls="", mfc="#bbb", mec="#555", mew=.3, ms=np.sqrt(size(p))) for p in (10, 30, 60)],
+           ["10", "30", "60"], title="% of set\nin region", loc="upper left", bbox_to_anchor=(.74, .53),
+           frameon=False, labelspacing=1.0, handletextpad=.8, fontsize=6.5, title_fontsize=6.5)
+save(fig, "F2E_overlap_enrichment"); check_editable("F2E_overlap_enrichment")

@@ -1,0 +1,25 @@
+cell 9 (0-based)
+Fd = pd.read_csv(RESULTS / "S1_overlap_cmpt_P13.csv")
+rows = ["PC1 down", "PC1 up", "B compartment", "A compartment"]
+cols = ["H3K27ac up", "H3K27ac down", "H3K27me3 up", "H3K27me3 down", "H2Aub up", "H2Aub down", "RNA up", "RNA down"]
+import matplotlib.cm as cm; from matplotlib.colors import Normalize
+norm = Normalize(-3, 3); cmap = plt.get_cmap("RdBu_r")
+fig, ax = plt.subplots(figsize=(6.6, 3.4))
+for _, r in Fd.iterrows():
+    j = cols.index(r["query"]); i = rows.index(r.region)
+    if not r.sig:
+        ax.add_patch(Rectangle((j-.5, i-.5), 1, 1, facecolor="#f7d9d9", edgecolor="none", zorder=0))
+    size = 40 + 9 * r.pct_in_region   # area ~ % of set in region
+    ax.scatter(j, i, s=size, c=[cmap(norm(np.clip(r.log2OR, -3, 3)))], edgecolor="#555", lw=.5, zorder=3)
+ax.set_xticks(range(len(cols))); ax.set_xticklabels(cols, rotation=90, fontsize=7.5)
+ax.set_yticks(range(len(rows))); ax.set_yticklabels(rows, fontsize=8)
+ax.set_xlim(-.6, len(cols)-.4); ax.set_ylim(len(rows)-.4, -.6)
+for sp in ax.spines.values(): sp.set_visible(False)
+ax.tick_params(length=0)
+sm = cm.ScalarMappable(norm=norm, cmap=cmap); sm.set_array([])
+cb = fig.colorbar(sm, ax=ax, fraction=.04, pad=.02); cb.set_label("log₂ odds ratio", fontsize=8)
+for pc in (5, 25, 50):
+    ax.scatter([], [], s=40+9*pc, c="#bbb", edgecolor="#555", lw=.5, label=f"{pc}%")
+ax.legend(title="% of set in region", loc="center left", bbox_to_anchor=(1.18, .5), fontsize=7, title_fontsize=7, frameon=False)
+fig.tight_layout(); save(fig, "S1_overlap_cmpt_P13", figdir=FIGURES); STEMS.append("S1_overlap_cmpt_P13")
+print("F n.s. cells:", Fd[~Fd.sig][["region","query"]].values.tolist())

@@ -1,0 +1,86 @@
+#!/usr/bin/env Rscript
+# ============================================================================
+# 261026 loop permutation reruns on diffHic 3x3 calls. Self-contained: all beds
+# in ./beds (loops_* = merged anchors of diffhic_3x3_loops_{adult,P13}.tsv).
+# Supersedes the loop panels in runs/260720_Fig1_HM_in_structure.
+#
+# Engines (identical to the original Fig1 design):
+#   label-shuffle (hypergeometric rhyper, 1e6): loop/DEG in compartments/TADs
+#   spatial randomize (regioneR permTest, 1e4, within the FULL-PEAK HM space):
+#       adult HM summit peaks in loops  (HM_space_consensus, 164.7 Mb, full peaks)
+#
+# P13 HM-in-loops is LABEL-SHUFFLE, not spatial: the P13 HM DiffBind data is
+# 400 bp summit windows only (no full-peak P13 HM space exists), so a spatial
+# randomize would be degenerate. Universe = pooled P13 HM summit peaks. Flagged
+# in the output name (_labelshuffle) so it is not mistaken for the adult null.
+# ============================================================================
+HERE <- "/data2/rs_256/workdir/overlap/runs/261026_loops_diffhic3x3"
+BEDS <- file.path(HERE, "beds")
+source("/data2/rs_256/workdir/overlap/label_shuffle.R")
+suppressPackageStartupMessages({ library(parallel); library(regioneR); library(ggplot2); library(scales) })
+bed <- function(n) read_bed_mm10(file.path(BEDS, paste0(n, ".bed")))
+gl  <- function(v) setNames(lapply(v, bed), v)
+LS <- 1000000L; NT_SP <- 10000L; CORES <- 16L
+
+CMPT <- c("A_cmpt","B_cmpt","PC1_up","PC1_down"); TADt <- c("TAD_up","TAD_down","TAD_invariant")
+LOOPt <- c("loops_up","loops_down","loops_invariant")
+CMPT_P13 <- c("A_cmpt_P13","B_cmpt_P13","PC1_up_P13","PC1_down_P13")
+LOOPt_P13 <- c("loops_P13_up","loops_P13_down","loops_P13_invariant")
+
+# ---- label-shuffle runs ----
+ls_runs <- list(
+  Fig1_DEG_in_structure            = list(A=c("DEG_up","DEG_down"), B=c(CMPT,TADt,LOOPt), U="DEG_all"),
+  Fig1_loop_in_cmpt                = list(A=LOOPt,     B=CMPT,       U="loops_all"),
+  Fig1_loop_in_tad                 = list(A=LOOPt,     B=TADt,       U="loops_all"),
+  Fig1_P13_loop_in_cmpt            = list(A=LOOPt_P13, B=CMPT_P13,   U="loops_P13_all"))
+# NOTE: P13 HM-in-loops intentionally omitted — P13 HM DiffBind data is 400bp
+# summits only (no full-peak P13 HM space), so the adult full-peak spatial null
+# cannot be reproduced; not run rather than run with a mismatched/degenerate null.
+for (title in names(ls_runs)) {
+  cfg <- ls_runs[[title]]
+  cat(sprintf("=== [label-shuffle] %s (universe=%s, ntimes=%d)\n", title, cfg$U, LS))
+  tab <- ls_test(gl(cfg$A), gl(cfg$B), bed(cfg$U), ntimes = LS)
+  save_ls_results(tab, file.path(HERE, title), title)
+}
+
+# ---- spatial adult HM summits in loops, within the FULL-PEAK HM space ----
+HM_SPACE <- reduce(GenomicRanges::setdiff(reduce(bed("HM_space_consensus")), MASK_MM10))
+randInHM <- function(A, ...) regioneR::randomizeRegions(A, genome = HM_SPACE, mask = NULL)
+MARKS <- c("K27me3","K27ac","K119ub","ATAC")
+A_hm <- gl(as.vector(t(outer(MARKS, c("_up","_down"), paste0)))); B_lp <- gl(LOOPt)
+grid <- expand.grid(a = names(A_hm), b = names(B_lp), stringsAsFactors = FALSE)
+cat(sprintf("=== [spatial] Fig1_HM_in_loops: HM space %.1f Mb (full peaks), %d pairs, ntimes=%d, %d cores\n",
+            sum(as.numeric(width(HM_SPACE)))/1e6, nrow(grid), NT_SP, CORES))
+set.seed(42)
+rows <- mclapply(seq_len(nrow(grid)), function(i) {
+  a <- grid$a[i]; b <- grid$b[i]
+  pt <- regioneR::permTest(A = A_hm[[a]], B = B_lp[[b]], randomize.function = randInHM,
+                           evaluate.function = numOverlaps, count.once = TRUE,
+                           ntimes = NT_SP, mc.cores = 1, verbose = FALSE)
+  ov <- pt$numOverlaps
+  data.frame(QuerySet=a, TargetSet=b, observed=ov$observed, mean_perm=mean(ov$permuted),
+             sd_perm=sd(ov$permuted), z=ov$zscore, p_perm=ov$pval, stringsAsFactors=FALSE)
+}, mc.cores = CORES)
+tab <- do.call(rbind, rows)
+tab$log2OE_perm <- ifelse(tab$observed==0 | tab$mean_perm==0, NA, round(log2(tab$observed/tab$mean_perm),4))
+tab$padj <- p.adjust(tab$p_perm, method="BH")
+es <- tryCatch(pair_effect_sizes(A_hm, B_lp, universe=HM_SPACE), error=function(e) NULL)
+if (!is.null(es)) tab <- merge(tab, es[,c("QuerySet","TargetSet","log2FE","log2OR","jaccard")],
+                               by=c("QuerySet","TargetSet"), all.x=TRUE)
+tab <- tab[order(tab$padj, -abs(tab$z)), ]
+out <- file.path(HERE, "Fig1_HM_in_loops"); dir.create(out, showWarnings=FALSE, recursive=TRUE)
+write.csv(tab, file.path(out,"Fig1_HM_in_loops_combined_results.csv"), row.names=FALSE)
+write.csv(tab[tab$padj<0.05,], file.path(out,"Fig1_HM_in_loops_significant_results.csv"), row.names=FALSE)
+tab$lab <- paste0(sprintf("%+.2f", tab$log2OE_perm), stars(tab$padj))
+lim <- max(0.2, quantile(abs(tab$log2OE_perm), 0.98, na.rm=TRUE))
+p <- ggplot(tab, aes(TargetSet, QuerySet, fill=log2OE_perm)) +
+  geom_tile(color="white", linewidth=0.4) + geom_text(aes(label=lab), size=2.9) +
+  scale_fill_gradient2(low="#2166ac", mid="white", high="#b2182b", midpoint=0,
+                       limits=c(-lim,lim), oob=scales::squish, name="log2 O/E") +
+  labs(title="Fig1_HM_in_loops (spatial, within full-peak HM space; diffHic 3x3 loops)",
+       subtitle=sprintf("regioneR permTest ntimes=%d; * padj<.05 ** <.01 *** <.001", NT_SP),
+       x="loop target", y="HM peaks (up/down)") +
+  theme_minimal(base_size=11) + theme(axis.text.x=element_text(angle=40, hjust=1))
+ggsave(file.path(out,"Fig1_HM_in_loops_log2OE_heatmap.pdf"), p, width=6, height=5)
+cat(sprintf("Fig1_HM_in_loops: %d pairs, %d sig\n", nrow(tab), sum(tab$padj<0.05)))
+cat("261026 loop reruns complete.\n")

@@ -1,0 +1,12 @@
+--- a/Supplementary/S1_data_quality_compartments/stage_s1_data.py
++++ b/Supplementary/S1_data_quality_compartments/stage_s1_data.py
+@@ -44,7 +44,8 @@
+             reps.append(f"{'WT' if grp=='ctrl' else 'KO'}_M{m}"); cols.append(hit[0])
+     X = df[cols].apply(pd.to_numeric, errors="coerce").dropna(axis=0)   # bins finite in all 6 reps
+     M = X.T.values; M = M - M.mean(0, keepdims=True)                    # centre per bin
+-    pca = PCA(n_components=2, svd_solver="full").fit(M)   # exact SVD: byte-stable output (auto picked the randomized solver); pcs = pca.transform(M)
++    pca = PCA(n_components=2, svd_solver="full").fit(M)   # exact SVD: byte-stable output (auto picked the randomized solver)
++    pcs = pca.transform(M)
+     ev = pca.explained_variance_ratio_ * 100
+     pd.DataFrame(pcs, index=reps, columns=["PC1", "PC2"]).to_csv(RES / f"S1_pca_{tp}.csv")
+     var_rows.append(dict(tp=tp, PC1_var=round(ev[0], 1), PC2_var=round(ev[1], 1)))

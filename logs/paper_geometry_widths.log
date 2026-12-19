@@ -1,0 +1,31 @@
+2026-12-19T08:21:06Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/paper/geometry.py --prepare 
+c6a2b3a3a8cbd3fbf83c463dffed0104c02864d04ebe576cfc0f2b0b377b1195  research/paper/geometry.py
+Agreement with original checks, all 72 odds and intervals
+('paper', 'cap') maximum absolute change 0.01053178403889099 changes in sign 0
+('paper', 'full') maximum absolute change 0.010699887529516783 changes in sign 0
+('paper', 'summit') maximum absolute change 0.07628968746043029 changes in sign 0
+('all_tests', 'cap') maximum absolute change 0.0 changes in sign 0
+('all_tests', 'full') maximum absolute change 0.010416468949424607 changes in sign 0
+   source  shape     query   target  duplicated_geometry  hits     n  other_hits  others       pct  other_pct    log2OR        lo        hi
+    paper    cap K119ub_up   A_cmpt                    0 12580 16411       20008   24221 76.655902  82.606003 -0.532314 -0.829569 -0.209821
+    paper   full K119ub_up   A_cmpt                    0 12579 16411       20010   24221 76.649808  82.614260 -0.533634 -0.830376 -0.211480
+    paper summit K119ub_up   A_cmpt                   14 12544 16412       19969   24230 76.431879  82.414362 -0.531156 -0.832830 -0.204711
+all_tests    cap K119ub_up   A_cmpt                    0 12582 16415       20017   24233 76.649406  82.602237 -0.532459 -0.829898 -0.209718
+all_tests   full K119ub_up   A_cmpt                    0 12581 16415       20019   24233 76.643314  82.610490 -0.533779 -0.830879 -0.211907
+    paper    cap  K27ac_up loops_up                    0   570  4994        1247   20045 11.413696   6.221003  0.958290  0.771035  1.135847
+    paper   full  K27ac_up loops_up                    0   570  4994        1249   20044 11.413696   6.231291  0.955749  0.766327  1.134621
+    paper summit  K27ac_up loops_up                    4   536  4997        1170   20048 10.726436   5.835994  0.955669  0.780445  1.127209
+all_tests    cap  K27ac_up loops_up                    0   570  4995        1247   20045 11.411411   6.221003  0.957964  0.770785  1.135710
+all_tests   full  K27ac_up loops_up                    0   570  4995        1249   20044 11.411411   6.231291  0.955423  0.766327  1.134566
+query             ATAC_down  ATAC_up  ...  K27me3_down  K27me3_up
+source    shape                       ...                        
+all_tests cap             0        0  ...            0          0
+          full            0        0  ...            0          0
+paper     cap             0        0  ...            0          0
+          full            0        0  ...            0          0
+          summit       4557     4557  ...            8          8
+
+[5 rows x 8 columns]
+exit 0 at 2026-12-19T08:21:19Z

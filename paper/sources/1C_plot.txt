@@ -1,0 +1,58 @@
+cell 4 (0-based)
+## C · Enrichment of differential sets in TADs / compartments
+
+Source: `results/F1C_overlap_enrichment.csv`, built by `scripts/build_panelC_table.py` from the
+overlap-project permutation runs (hypergeometric label-shuffle, 1e6 draws):
+`runs/261206_TAD_chr1chr2_fix` (chr1/chr2-corrected TADs = the panel-D calls, 955 / 182 / 3,572):
+- **top block:** `HM_in_TAD_cmpt_fullpeak` (universe = each mark's consensus; RNA = all tested genes)
+- **bottom block:** `TAD_in_cmpt` (universe = all 4,709 TADs)
+
+Colour = log₂ odds ratio (clipped at ±3). Dot area = % of the set in the region. Pink cell = padj ≥ 0.05.
+
+cell 5 (0-based)
+T = pd.read_csv(RESULTS/"F1C_overlap_enrichment.csv")
+print(T[~T.sig][["row","col","log2OR","padj"]].to_string(index=False))
+
+XPOS = {0: 0, 1: 1, 2: 2.25, 3: 3.25, 4: 4.25, 5: 5.25}      # gap between TAD and compartment columns
+CMAP, VMAX, NS = plt.get_cmap("RdBu_r"), 3.0, "#f4c7c9"
+size = lambda pct: 3.2 * pct + 4                              # marker area (pt^2) from % in region
+
+def draw(ax, d, xmap):
+    for _, c in d.iterrows():
+        x, y = xmap[c.col_j], c.row_i
+        ax.add_patch(Rectangle((x-.5, y-.5), 1, 1, fc=NS if not c.sig else "white", ec="k", lw=.6))
+        v = np.clip(c.log2OR, -VMAX, VMAX) if np.isfinite(c.log2OR) else 0
+        ax.scatter(x, y, s=size(c.pct_in_region), c=[CMAP((v+VMAX)/(2*VMAX))], ec="#555", lw=.3, zorder=3)
+    ax.set_aspect("equal"); ax.invert_yaxis()
+    for sp in ax.spines.values(): sp.set_visible(False)
+    ax.tick_params(length=0)
+
+top, bot = T[T.block=="marks"], T[T.block=="TADs"]
+fig = plt.figure(figsize=(COL1*0.95, COL1*1.05))
+axT = fig.add_axes([.24, .27, .58, .62]); axB = fig.add_axes([.24, .06, .58, .124])
+draw(axT, top, XPOS)
+axT.set_xlim(-.5, 5.75); axT.set_ylim(top.row_i.max()+.5, -.5)
+cols = top.drop_duplicates("col_j").sort_values("col_j")
+axT.set_xticks([XPOS[j] for j in cols.col_j]); axT.set_xticklabels(cols.col, rotation=45, ha="left")
+axT.xaxis.tick_top()
+rows = top.drop_duplicates("row_i").sort_values("row_i")
+axT.set_yticks(rows.row_i); axT.set_yticklabels(rows.row)
+
+bx = {j: XPOS[j+2] for j in range(4)}                       # bottom block sits under the compartment columns
+draw(axB, bot, bx)
+axB.set_xlim(-.5, 5.75); axB.set_ylim(1.5, -.5); axB.set_xticks([])
+rb = bot.drop_duplicates("row_i").sort_values("row_i")
+axB.set_yticks(rb.row_i); axB.set_yticklabels(rb.row)
+axB.yaxis.set_ticks_position("none")
+# move bottom-block row labels to sit just left of its first column
+axB.tick_params(axis="y", pad=-XPOS[2]*0 + 2)
+
+cax = fig.add_axes([.86, .58, .025, .26])
+sm = plt.cm.ScalarMappable(cmap=CMAP, norm=plt.Normalize(-VMAX, VMAX))
+cb = fig.colorbar(sm, cax=cax, ticks=[-3, -2, -1, 0, 1, 2, 3]); cb.set_label("log₂ odds ratio"); cb.outline.set_linewidth(.5)
+fig.legend([Rectangle((0, 0), 1, 1, fc=NS, ec="k", lw=.6)], ["not significant"],
+           loc="upper left", bbox_to_anchor=(.83, .55), frameon=False, handlelength=1.2)
+fig.legend([Line2D([], [], marker="o", ls="", mfc="#bbb", mec="#555", mew=.3, ms=np.sqrt(size(p))) for p in (5, 25, 50, 75)],
+           ["5", "25", "50", "75"], title="% of set\nin region", loc="upper left", bbox_to_anchor=(.83, .48),
+           frameon=False, labelspacing=1.0, handletextpad=.8)
+save(fig, "F1C_overlap_enrichment"); check_editable("F1C_overlap_enrichment")

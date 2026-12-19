@@ -1,0 +1,13 @@
+2026-12-19T08:28:03Z
+cwd /data2/codex
+run env -u R_LIBS_SITE -u R_LIBS_USER conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript --vanilla research/paper/order.R research/paper/sources 
+4dacf2feacc66e4f4bb3cc9f2f10cdd524ae247eefcd621a62ceb85898d1ceaf  research/paper/order.R
+Space chr1 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 
+Query chr1 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 
+ [1] 118 112 120 118 137 129  97 119 103 122 109 125
+original inside 1409 of 59928 
+ [1] 122 130 116 113 121 126 115 110 120 118 119 134
+numeric inside 1444 of 59928 
+PASS. At fixed input coordinates and seed, changing only order recovers both simulations.
+
+exit 0 at 2026-12-19T08:30:35Z

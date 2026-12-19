@@ -1,0 +1,644 @@
+#!/usr/bin/env Rscript
+
+# ============================================================================
+# regioneReloaded crosswise permutation testing - interactive runner
+# ----------------------------------------------------------------------------
+# Run with:   conda activate R_env && Rscript regioneReloaded.R
+#
+# The script walks you through a single run via prompts:
+#   * what to title the run            (-> output folder runs/<title>/)
+#   * which sample bed files to include (by number, range, or pattern)
+#   * optional A-vs-B cross comparison
+#   * what to use as the universe       (where peaks are allowed to shuffle)
+#   * how many permutations to run
+#   * a warning if any sample set is larger than the universe; those sets are
+#     excluded so the remaining sets still resample within the universe
+#
+# The expensive permutation object is cached (saveRDS). Re-running the same
+# title reuses the cached object instead of permuting again.
+#
+# Analysis is restricted to autosomes (chr1-chr19) only.
+# ============================================================================
+
+suppressPackageStartupMessages({
+  library(regioneReloaded)
+  library(rtracklayer)
+  library(GenomicRanges)
+  library(GenomeInfoDb)
+  library(BSgenome.Mmusculus.UCSC.mm10)
+  library(reshape2)
+})
+
+setwd("/data2/rs_256/workdir/overlap/")
+
+# ---------------------------------------------------------------------------
+# Defaults (just hit Enter at the prompts to accept these)
+# ---------------------------------------------------------------------------
+DEFAULTS <- list(
+  bed_dirs = c("diffpeaks/regions/analyze",
+               "diffpeaks/regions/TAD_analyze",
+               "diffpeaks/regions/loops",
+               "peaks/consensus"),
+  ntimes   = 5000L,
+  mc.cores = 20L,
+  seed     = 42L,
+  runs_dir = "runs"
+)
+
+# mm10 autosomes only
+AUTOSOMES <- paste0("chr", 1:19)
+
+# ===========================================================================
+# Small interactive helpers (work both interactively and under Rscript)
+# ===========================================================================
+.stdin_con <- NULL
+
+ask <- function(prompt, default = NULL) {
+  label <- if (!is.null(default) && nzchar(as.character(default)))
+    sprintf("%s [%s]: ", prompt, paste(default, collapse = " ")) else
+    sprintf("%s: ", prompt)
+  cat(label)
+  if (interactive()) {
+    ans <- readline()
+  } else {
+    if (is.null(.stdin_con)) {
+      .stdin_con <<- file("stdin")
+      open(.stdin_con, blocking = TRUE)   # required for incremental line reads
+    }
+    ans <- readLines(.stdin_con, n = 1)
+    if (length(ans) == 0) ans <- ""       # EOF -> treat as default
+  }
+  ans <- trimws(ans)
+  if (!nzchar(ans)) return(default)
+  ans
+}
+
+ask_yes_no <- function(prompt, default = TRUE) {
+  d <- if (isTRUE(default)) "Y/n" else "y/N"
+  repeat {
+    ans <- ask(prompt, d)
+    if (identical(ans, d)) return(default)
+    ans <- tolower(substr(ans, 1, 1))
+    if (ans %in% c("y")) return(TRUE)
+    if (ans %in% c("n")) return(FALSE)
+    cat("  Please answer y or n.\n")
+  }
+}
+
+ask_int <- function(prompt, default) {
+  repeat {
+    ans <- ask(prompt, default)
+    n <- suppressWarnings(as.integer(ans))
+    if (!is.na(n)) return(n)
+    cat("  Please enter a whole number.\n")
+  }
+}
+
+# Parse a selection string against a vector of item names.
+# Accepts: "all", numbers/ranges ("1 3 5-8,12"), or a regex pattern ("/K27").
+parse_selection <- function(sel, items) {
+  if (is.null(sel) || !nzchar(sel)) return(character(0))
+  if (tolower(sel) == "all") return(items)
+
+  # pattern mode: prefix with "/" or fall back to pattern if no digits present
+  if (startsWith(sel, "/")) {
+    pat <- substring(sel, 2)
+    hit <- grep(pat, items, value = TRUE)
+    return(hit)
+  }
+
+  # numeric / range mode
+  toks <- unlist(strsplit(sel, "[ ,]+"))
+  idx <- integer(0)
+  looks_numeric <- all(grepl("^[0-9]+(-[0-9]+)?$", toks))
+  if (looks_numeric) {
+    for (t in toks) {
+      if (grepl("-", t)) {
+        rng <- as.integer(strsplit(t, "-")[[1]])
+        idx <- c(idx, seq(rng[1], rng[2]))
+      } else {
+        idx <- c(idx, as.integer(t))
+      }
+    }
+    idx <- idx[idx >= 1 & idx <= length(items)]
+    return(items[unique(idx)])
+  }
+
+  # otherwise treat the whole string as a regex pattern
+  grep(sel, items, value = TRUE)
+}
+
+print_menu <- function(items) {
+  w <- nchar(length(items))
+  for (i in seq_along(items)) {
+    cat(sprintf("  %*d  %s\n", w, i, items[i]))
+  }
+}
+
+# ===========================================================================
+# Genome (autosomes only) and BED loading
+# ===========================================================================
+mm10 <- BSgenome.Mmusculus.UCSC.mm10
+seql <- seqlengths(mm10)
+seql <- seql[names(seql) %in% AUTOSOMES]
+
+genome_mm10 <- toGRanges(data.frame(
+  chr   = names(seql),
+  start = 1L,
+  end   = as.numeric(seql)
+))
+
+# Read a BED as mm10 GRanges, UCSC seqnames, autosomes only.
+# Falls back to a minimal chrom/start/end parser for files whose score/extra
+# columns aren't spec-compliant (e.g. decimal scores) and break import().
+read_bed_mm10 <- function(path, apply_mask = TRUE) {
+  gr <- tryCatch(rtracklayer::import(path, format = "BED"),
+                 error = function(e) NULL)
+  if (is.null(gr)) {
+    df <- read.table(path, header = FALSE, sep = "\t", stringsAsFactors = FALSE,
+                     comment.char = "#", fill = TRUE, colClasses = "character")
+    df <- df[, 1:3, drop = FALSE]
+    names(df) <- c("chrom", "start", "end")
+    df <- df[grepl("^(chr)?[0-9XYM]", df$chrom), , drop = FALSE]   # drop header lines
+    gr <- GRanges(seqnames = df$chrom,
+                  ranges = IRanges(start = as.integer(df$start) + 1L,  # BED is 0-based
+                                   end   = as.integer(df$end)))
+  }
+  seqlevelsStyle(gr) <- "UCSC"
+  gr <- keepStandardChromosomes(gr, pruning.mode = "coarse")
+  keep <- intersect(seqlevels(gr), AUTOSOMES)
+  gr <- keepSeqlevels(gr, keep, pruning.mode = "coarse")
+  gr <- sort(gr)
+  # Auto-clean: drop any feature overlapping the whole-genome mask (blacklist +
+  # gaps + chr6/chr8 artifacts) so NO loaded set - query, target, or universe -
+  # can contribute a real overlap from an excluded region. This makes pre-washing
+  # bed files unnecessary. apply_mask=FALSE only when loading the mask itself.
+  if (apply_mask && exists("MASK_MM10") && length(MASK_MM10)) {
+    gr <- gr[!overlapsAny(gr, MASK_MM10)]
+  }
+  gr
+}
+
+# ---------------------------------------------------------------------------
+# Whole-genome mask: ENCODE blacklist + assembly gaps + chr6/chr8 experiment
+# artifacts (autosomes). regioneR's mm10 ships UNMASKED, so without this
+# randomizeRegions scatters regions into the blacklist, into N-gaps
+# (centromeres/telomeres) where nothing can map, and into the artifact loci -
+# all of which bias the expected overlap in every whole-genome permutation.
+# Build the file with make_mm10_universe.R. If it is missing we fall back to
+# unmasked (with a warning) so the script still runs.
+# ---------------------------------------------------------------------------
+MASK_FILE <- "/data2/rs_256/workdir/Func_annotation_v2/mm10_permutation_mask.bed"
+MASK_MM10 <- if (file.exists(MASK_FILE)) reduce(read_bed_mm10(MASK_FILE, apply_mask = FALSE)) else {
+  warning("mask file not found (", MASK_FILE,
+          "); whole-genome permutations will NOT be masked. Run make_mm10_universe.R.")
+  GRanges()
+}
+# usable universe size (bp) for the analytic effect sizes when no universe is set
+CLEAN_UNIVERSE_BP <- sum(as.numeric(width(reduce(genome_mm10)))) -
+                     sum(as.numeric(width(MASK_MM10)))
+
+# masked whole-genome randomiser. crosswisePermTest takes ranFUN only as a
+# STRING and silently drops extra args (a bare mask= is ignored), so the mask is
+# baked in here and this wrapper is named as the ranFUN for the genome-wide case.
+randomizeRegionsMasked <- function(A, genome, ...) {
+  regioneR::randomizeRegions(A, genome = genome, mask = MASK_MM10, ...)
+}
+
+# Discover all bed files across the configured directories into a named list.
+discover_regions <- function(dirs) {
+  files <- character(0)
+  for (d in dirs) {
+    if (dir.exists(d)) {
+      f <- list.files(d, pattern = "\\.bed(\\.gz)?$", full.names = TRUE,
+                      recursive = TRUE)
+      files <- c(files, f)
+    }
+  }
+  files <- files[!grepl("^\\._", basename(files))]   # drop macOS AppleDouble junk
+  files <- unique(normalizePath(files))              # a dir may be nested under another
+  if (!length(files)) stop("No .bed files found in: ", paste(dirs, collapse = ", "))
+  nms <- tools::file_path_sans_ext(basename(files))
+  # de-duplicate names (same basename in two dirs) by appending parent dir
+  if (any(duplicated(nms))) {
+    dup <- duplicated(nms) | duplicated(nms, fromLast = TRUE)
+    nms[dup] <- paste0(nms[dup], "@", basename(dirname(files[dup])))
+  }
+  cat(sprintf("Loading %d bed files (autosomes only; blacklist + gaps + artifacts masked out)...\n",
+              length(files)))
+  setNames(lapply(files, read_bed_mm10), nms)
+}
+
+# ===========================================================================
+# Universe adequacy / shuffling-space check
+# ===========================================================================
+# Returns a list(valid, ranFUN, oversized, messages). Any individual set that
+# has MORE regions than the universe cannot be resampled from it; those set
+# names are returned in `oversized` so the caller can exclude just them and
+# still run resampleRegions on the rest. The decision is per-set, not run-wide.
+check_universe <- function(region_list, universe) {
+  msgs <- character(0)
+
+  if (is.null(universe)) {
+    msgs <- c(msgs, "No universe supplied -> randomizeRegions across the whole autosomal genome (blacklist + assembly gaps masked out).")
+    return(list(valid = TRUE, ranFUN = "randomizeRegionsMasked",
+                oversized = character(0), messages = msgs))
+  }
+
+  set_sizes <- vapply(region_list, length, integer(1))
+  max_set   <- max(set_sizes)
+  u_n       <- length(universe)
+
+  msgs <- c(msgs, sprintf("Universe: %d regions; largest sample set: %d regions (%s).",
+                          u_n, max_set, names(which.max(set_sizes))))
+
+  # bp-level sanity: total covered space of the largest set vs the universe
+  u_bp   <- sum(as.numeric(width(reduce(universe))))
+  max_bp <- max(vapply(region_list, function(g) sum(as.numeric(width(g))), numeric(1)))
+  msgs <- c(msgs, sprintf("Universe covers %.1f Mb; largest sample covers %.1f Mb.",
+                          u_bp / 1e6, max_bp / 1e6))
+
+  # sets larger than the universe cannot be drawn without replacement
+  oversized <- names(set_sizes)[set_sizes > u_n]
+  if (length(oversized)) {
+    msgs <- c(msgs, sprintf(
+      "WARNING: %d sample set(s) are LARGER than the universe (%d regions) and cannot be resampled: %s.",
+      length(oversized), u_n,
+      paste(sprintf("%s (%d)", oversized, set_sizes[oversized]), collapse = ", ")))
+    msgs <- c(msgs,
+      "  These sets will be EXCLUDED; the remaining sets still resample within the universe.")
+  } else if (u_n < 3 * max_set) {
+    msgs <- c(msgs, sprintf(
+      "CAUTION: universe is only %.1fx the largest sample. Limited shuffling space may inflate/deflate associations.",
+      u_n / max_set))
+  }
+
+  # with the oversized sets removed the universe is always usable for resampling
+  list(valid = TRUE,
+       ranFUN = "resampleRegions",
+       oversized = oversized,
+       messages = msgs)
+}
+
+# ===========================================================================
+# Run a crosswise permutation test, with caching of the expensive object
+# ===========================================================================
+run_crosswise <- function(Alist, Blist = NULL, universe = NULL,
+                          ntimes, mc.cores, seed, cache_file) {
+
+  if (file.exists(cache_file)) {
+    cat(sprintf("Found cached permutation object: %s\n", cache_file))
+    if (ask_yes_no("  Reuse it (skip re-permuting)?", TRUE)) {
+      return(readRDS(cache_file))
+    }
+  }
+
+  chk <- check_universe(Alist, universe)
+  if (length(chk$oversized)) {
+    cat(sprintf("Excluding %d sample set(s) larger than the universe: %s\n",
+                length(chk$oversized), paste(chk$oversized, collapse = ", ")))
+    Alist <- Alist[setdiff(names(Alist), chk$oversized)]
+    chk   <- check_universe(Alist, universe)   # recompute on the filtered list
+  }
+  ranFUN <- chk$ranFUN
+  use_universe <- !is.null(universe) && chk$valid
+
+  set.seed(seed)
+  args <- list(
+    Alist        = Alist,
+    genome       = genome_mm10,
+    ranFUN       = ranFUN,
+    evFUN        = "numOverlaps",
+    ntimes       = ntimes,
+    adj_pv_method = "BH",
+    mc.cores     = mc.cores
+  )
+  if (!is.null(Blist)) args$Blist <- Blist
+  if (use_universe)    args$universe <- universe
+
+  cat(sprintf("Running crosswisePermTest (ranFUN=%s, ntimes=%d, cores=%d)...\n",
+              ranFUN, ntimes, mc.cores))
+  t0 <- Sys.time()
+  cw <- do.call(crosswisePermTest, args)
+  cat(sprintf("  done in %s\n",
+              format(round(difftime(Sys.time(), t0), 1))))
+
+  saveRDS(cw, cache_file)
+  cat(sprintf("  cached permutation object -> %s\n", cache_file))
+  cw
+}
+
+# ===========================================================================
+# Analytic effect sizes (no permutation needed) computed in base pairs.
+# ---------------------------------------------------------------------------
+# The permutation z/p answer "is this arrangement distinguishable from random"
+# (and with large sets that is almost always yes -> p floored). The EFFECT SIZE
+# answers "how strong / which direction", and is what you should rank and plot.
+# All three below are analytic (instant), computed against the SAME universe the
+# permutation used so the effect size and the p describe the same null:
+#
+#   log2FE  = log2( bp(A n B) / [bp(A)*bp(B)/bp(U)] )   directional fold-enrichment
+#   log2OR  = log2 odds ratio of the bp 2x2 (Haldane-corrected)
+#   jaccard = bp(A n B) / bp(A u B)                     universe-free companion
+#
+# log2FE and log2OR agree in the sparse regime and diverge only when sets fill a
+# large fraction of U; log2OR has no upper ceiling. Jaccard needs no universe, so
+# if it disagrees with log2FE the universe is distorting things.
+# ===========================================================================
+.bp <- function(gr) sum(as.numeric(width(gr)))
+
+# CLIP caps log2 values so a zero-overlap ("mutually exclusive") pair reads as
+# maximal depletion instead of -Inf, keeping the columns plottable/sortable.
+pair_effect_sizes <- function(Alist, Blist = NULL, universe = NULL, clip = c(-10, 10)) {
+  cl <- function(x) pmax(clip[1], pmin(clip[2], x))
+  if (is.null(Blist)) Blist <- Alist
+  if (is.null(universe)) {                       # randomizeRegions -> masked whole autosome
+    U_bp  <- CLEAN_UNIVERSE_BP
+    clipU <- function(g) GenomicRanges::setdiff(reduce(g), MASK_MM10)
+  } else {                                       # resampleRegions -> the given universe
+    U <- reduce(universe); U_bp <- .bp(U)
+    clipU <- function(g) reduce(GenomicRanges::intersect(g, U))
+  }
+  A <- lapply(Alist, clipU); B <- lapply(Blist, clipU)
+  sA <- vapply(A, .bp, numeric(1)); sB <- vapply(B, .bp, numeric(1))
+  out <- vector("list", length(A) * length(B)); k <- 0L
+  for (qn in names(A)) for (tn in names(B)) {
+    inter <- .bp(GenomicRanges::intersect(A[[qn]], B[[tn]]))
+    a <- inter; b <- sA[[qn]] - inter; c <- sB[[tn]] - inter
+    d <- U_bp - sA[[qn]] - sB[[tn]] + inter
+    E <- sA[[qn]] * sB[[tn]] / U_bp
+    k <- k + 1L
+    out[[k]] <- data.frame(
+      QuerySet = qn, TargetSet = tn,
+      log2FE  = if (inter == 0) clip[1] else cl(log2(inter / E)),
+      log2OR  = cl(log2(((a + 0.5) * (d + 0.5)) / ((b + 0.5) * (c + 0.5)))),
+      jaccard = inter / (sA[[qn]] + sB[[tn]] - inter),
+      overlap_bp = inter, expected_bp = round(E, 1),
+      stringsAsFactors = FALSE)
+  }
+  do.call(rbind, out)
+}
+
+# Permutation-based fold enrichment: log2( observed count / mean permuted count ),
+# straight from the crosswise object. This is the SAME O/E your create_matrix
+# computes (n_overlaps / mean_perm_test): a structure-aware null that matches the
+# p-value, but that saturates for large sets. Reported next to the analytic
+# log2FE so the two nulls sit side by side.
+#
+# crosswisePermTest keys @multiOverlaps by the PERMUTED set. In an all-vs-all run
+# that is the QuerySet; in an A-vs-B run it is the feature side, so the pair is
+# transposed relative to the GMat-derived QuerySet/TargetSet. add_perm_oe()
+# resolves each row to whichever side was actually permuted so the O/E lines up
+# with that row's p-value.
+perm_oe_table <- function(cw, clip = c(-10, 10)) {
+  cl <- function(x) pmax(clip[1], pmin(clip[2], x))
+  do.call(rbind, lapply(names(cw@multiOverlaps), function(k) {
+    df <- cw@multiOverlaps[[k]]
+    oe <- df$n_overlaps / df$mean_perm_test
+    v  <- ifelse(df$n_overlaps == 0, clip[1],
+                 ifelse(is.finite(oe) & oe > 0, cl(log2(oe)), NA_real_))
+    data.frame(permuted = k, other = df$name, log2OE_perm = v, stringsAsFactors = FALSE)
+  }))
+}
+
+add_perm_oe <- function(tab, cw) {
+  poe  <- perm_oe_table(cw)
+  lut  <- setNames(poe$log2OE_perm, paste(poe$permuted, poe$other, sep = "\r"))
+  keys <- names(cw@multiOverlaps)
+  val  <- function(q, t) {
+    k <- if (q %in% keys) paste(q, t, sep = "\r") else paste(t, q, sep = "\r")
+    v <- lut[[k]]; if (is.null(v)) NA_real_ else v
+  }
+  tab$log2OE_perm <- mapply(val, tab$QuerySet, tab$TargetSet)
+  tab
+}
+
+# ===========================================================================
+# Save matrices, tables and plots for a completed run
+# ===========================================================================
+save_results <- function(cw, out_dir, prefix, Alist = NULL, Blist = NULL,
+                         universe = NULL) {
+  # makeCrosswiseMatrix() clusters both dimensions. When the two dimensions
+  # differ in size (an A-vs-B run) or a dimension has <3 sets, RegioneReloaded
+  # cannot cluster it (a length-1 distance makes every cophenetic correlation
+  # NA and chooseHclustMet() errors with "attempt to select less than one
+  # element"). Fall back to clusterize=FALSE and order dimensions ourselves.
+  cw_mx <- tryCatch(makeCrosswiseMatrix(cw),
+                    error = function(e) makeCrosswiseMatrix(cw, clusterize = FALSE))
+  pp <- function(x) file.path(out_dir, paste0(prefix, x))
+
+  # core matrices
+  mevs <- getMultiEvaluation(cw_mx)
+  mtx  <- getMatrix(cw_mx)
+  corX <- cw_mx@matrix$GMat_corX
+  corY <- cw_mx@matrix$GMat_corY
+
+  write.csv(mevs, pp("_multi.csv"))
+  write.csv(mtx,  pp("_matrix.csv"))
+  write.csv(corX, pp("_correlation_X.csv"), row.names = FALSE)
+  write.csv(corY, pp("_correlation_Y.csv"), row.names = FALSE)
+
+  # long-format combined table (association z, p, padj, correlations)
+  assoc_long <- melt(cw_mx@matrix$GMat,    varnames = c("QuerySet", "TargetSet"),
+                     value.name = "Association_Zscore")
+  pval_long  <- melt(cw_mx@matrix$GMat_pv, varnames = c("QuerySet", "TargetSet"),
+                     value.name = "Pvalue")
+  tab <- merge(assoc_long, pval_long, by = c("QuerySet", "TargetSet"))
+  tab$Padj <- p.adjust(tab$Pvalue, method = "BH")
+  tab$QuerySet <- as.character(tab$QuerySet); tab$TargetSet <- as.character(tab$TargetSet)
+
+  # permutation-based fold enrichment log2(n_overlaps / mean_perm_test): the
+  # structure-aware O/E (same null as the p, saturates for big sets).
+  tab <- tryCatch(add_perm_oe(tab, cw), error = function(e) { tab$log2OE_perm <- NA_real_; tab })
+
+  # analytic effect sizes (log2FE / log2OR / jaccard), merged on the pair names.
+  # These are the magnitude+direction; the permutation p stays as the separate
+  # significance stamp (never multiply them into one number).
+  if (!is.null(Alist)) {
+    es <- tryCatch(pair_effect_sizes(Alist, Blist, universe),
+                   error = function(e) { cat("  effect-size calc failed:", conditionMessage(e), "\n"); NULL })
+    if (!is.null(es)) {
+      tab <- merge(tab, es, by = c("QuerySet", "TargetSet"), all.x = TRUE)
+    }
+  }
+  tab <- if ("log2FE" %in% names(tab)) tab[order(tab$Padj, -abs(tab$log2FE)), ]
+         else tab[order(tab$Padj), ]
+  write.csv(tab, pp("_combined_results.csv"), row.names = FALSE)
+  sig <- tab[!is.na(tab$Padj) & tab$Padj < 0.05, ]
+  write.csv(sig, pp("_significant_results.csv"), row.names = FALSE)
+
+  # plots (clustered association heatmap, correlation, UMAP)
+  # Use the package's cluster fits when present; otherwise (clusterize=FALSE
+  # fallback above) order each dimension ourselves, clustering only dimensions
+  # with >=3 sets and leaving smaller ones in their existing order.
+  GM   <- getMatrix(cw_mx)
+  safe_order <- function(M, margin) {
+    labs <- dimnames(M)[[margin]]
+    if (is.null(labs)) labs <- as.character(seq_len(dim(M)[margin]))
+    if (length(labs) < 3) return(labs)
+    X <- if (margin == 1) M else t(M)
+    h <- hclust(dist(X), method = "ward.D2")
+    h$labels[h$order]
+  }
+  modX <- getHClust(cw_mx, hctype = "rows")
+  modY <- getHClust(cw_mx, hctype = "cols")
+  ordX <- if (!is.null(modX)) modX$labels[modX$order] else safe_order(GM, 1)
+  ordY <- if (!is.null(modY)) modY$labels[modY$order] else safe_order(GM, 2)
+  ord  <- list(X = ordX, Y = ordY)
+
+  p1 <- plotCrosswiseMatrix(cw_mx, matrix_type = "association", ord_mat = ord,
+                            main = paste0(prefix, ": Associations"))
+  ggplot2::ggsave(pp("_associations.pdf"), p1, width = 14, height = 12)
+
+  p2 <- plotCrosswiseMatrix(cw_mx, matrix_type = "correlation",
+                            main = paste0(prefix, ": Correlations"))
+  ggplot2::ggsave(pp("_correlations.pdf"), p2, width = 12, height = 11)
+
+  umap_ok <- tryCatch({
+    p3 <- plotCrosswiseDimRed(cw_mx, type = "UMAP")
+    ggplot2::ggsave(pp("_umap.pdf"), p3, width = 8, height = 7)
+    TRUE
+  }, error = function(e) FALSE)
+
+  cat(sprintf("Saved results to %s/ (CSVs, PDFs%s)\n",
+              out_dir, if (umap_ok) ", UMAP" else "; UMAP skipped (too few sets)"))
+  cat(sprintf("  pairwise comparisons: %d | significant (FDR<0.05): %d\n",
+              nrow(tab), nrow(sig)))
+  invisible(cw_mx)
+}
+
+# ===========================================================================
+# Interactive driver for one run
+# ===========================================================================
+run_one <- function(all_regions, item_names) {
+
+  cat("\n----------------------------------------------------------------\n")
+  title <- ask("Run title (used for the output folder)", "myrun")
+  title <- gsub("[^A-Za-z0-9._-]+", "_", title)
+  out_dir <- file.path(DEFAULTS$runs_dir, title)
+  dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+
+  # --- sample selection --------------------------------------------------
+  cat("\nAvailable samples:\n")
+  print_menu(item_names)
+  cat("Select samples by number/range (e.g. '1 3 5-8'), 'all', or a /pattern.\n")
+  selA <- ask("Samples to include (set A)", "all")
+  A_names <- parse_selection(selA, item_names)
+  if (!length(A_names)) { cat("No samples matched. Aborting this run.\n"); return(invisible()) }
+  cat(sprintf("  set A (%d): %s\n", length(A_names), paste(A_names, collapse = ", ")))
+
+  # --- optional A-vs-B cross comparison ----------------------------------
+  Blist <- NULL; B_names <- character(0)
+  if (ask_yes_no("Cross-compare against a separate set B (A vs B)?", FALSE)) {
+    selB <- ask("Samples for set B (number/range/pattern/all)", "all")
+    B_names <- parse_selection(selB, item_names)
+    if (length(B_names)) {
+      cat(sprintf("  set B (%d): %s\n", length(B_names), paste(B_names, collapse = ", ")))
+      Blist <- all_regions[B_names]
+    } else cat("  No B samples matched; running all-vs-all on set A.\n")
+  }
+  Alist <- all_regions[A_names]
+
+  # --- universe choice ---------------------------------------------------
+  cat("\nUniverse = where peaks are allowed to shuffle.\n")
+  cat(sprintf("  1  union of the selected samples (A%s)        [default]\n",
+              if (length(B_names)) " + B" else ""))
+  cat("  2  union of ALL available samples\n")
+  cat("  3  custom subset (choose samples)\n")
+  cat("  4  a universe BED file (path)\n")
+  cat("  5  whole autosomal genome, blacklist + gaps masked (randomizeRegions)\n")
+  uchoice <- ask_int("Universe option", 1L)
+
+  universe <- switch(as.character(uchoice),
+    "1" = createUniverse(c(Alist, Blist)),
+    "2" = createUniverse(all_regions),
+    "3" = {
+      cat("\n"); print_menu(item_names)
+      selU <- ask("Samples that make up the universe", "all")
+      U_names <- parse_selection(selU, item_names)
+      createUniverse(all_regions[U_names])
+    },
+    "4" = {
+      upath <- ask("Path to universe BED", "")
+      if (nzchar(upath) && file.exists(upath)) read_bed_mm10(upath)
+      else { cat("  File not found; using union of selected samples.\n");
+             createUniverse(c(Alist, Blist)) }
+    },
+    "5" = NULL,
+    createUniverse(c(Alist, Blist))
+  )
+
+  # --- shuffling-space check + oversized-set exclusion ------------------
+  cat("\n")
+  chk <- check_universe(Alist, universe)
+  for (m in chk$messages) cat("  ", m, "\n", sep = "")
+  if (length(chk$oversized)) {
+    keep       <- setdiff(A_names, chk$oversized)
+    min_needed <- if (is.null(Blist)) 2L else 1L
+    if (length(keep) < min_needed) {
+      cat(sprintf("Only %d set(s) would remain after excluding the oversized one(s) - not enough to run.\n",
+                  length(keep)))
+      cat("Aborting this run so you can pick a bigger universe.\n"); return(invisible())
+    }
+    if (!ask_yes_no(sprintf(
+          "Exclude the %d oversized set(s) and resample the remaining %d within the universe?",
+          length(chk$oversized), length(keep)), TRUE)) {
+      cat("Aborting this run so you can pick a bigger universe.\n"); return(invisible())
+    }
+    Alist   <- Alist[keep]
+    A_names <- keep
+    cat(sprintf("  Proceeding with %d set(s): %s\n", length(keep), paste(keep, collapse = ", ")))
+  }
+
+  # --- permutations ------------------------------------------------------
+  cat("\nPermutations (ntimes): higher = more precise but slower.\n")
+  cat("  <1000 = quick test, 5000-10000 = publication.\n")
+  ntimes <- ask_int("Number of permutations", DEFAULTS$ntimes)
+  cores  <- ask_int("Parallel cores", DEFAULTS$mc.cores)
+
+  # --- run (with cache) + save ------------------------------------------
+  cache_file <- file.path(out_dir, paste0(title, "_permtest.rds"))
+  cw <- run_crosswise(Alist, Blist, universe,
+                      ntimes = ntimes, mc.cores = cores,
+                      seed = DEFAULTS$seed, cache_file = cache_file)
+  save_results(cw, out_dir, title, Alist = Alist, Blist = Blist, universe = universe)
+
+  cat(sprintf("\nRun '%s' complete. Outputs in %s/\n", title, out_dir))
+  cat(sprintf("Reload the permutation object later with: readRDS('%s')\n", cache_file))
+  invisible(cw)
+}
+
+# ===========================================================================
+# Main
+# ===========================================================================
+main <- function() {
+  cat("================================================================\n")
+  cat(" regioneReloaded crosswise permutation runner (mm10, autosomes)\n")
+  cat("================================================================\n")
+
+  # optionally override the bed directories
+  cat("Bed directories:\n  ", paste(DEFAULTS$bed_dirs, collapse = "\n   "), "\n", sep = "")
+  if (ask_yes_no("Use a different bed directory?", FALSE)) {
+    d <- ask("Bed directory path", DEFAULTS$bed_dirs[1])
+    dirs <- d
+  } else {
+    dirs <- DEFAULTS$bed_dirs
+  }
+
+  all_regions <- discover_regions(dirs)
+  item_names  <- names(all_regions)
+  cat(sprintf("Found %d samples.\n", length(item_names)))
+
+  repeat {
+    run_one(all_regions, item_names)
+    if (!ask_yes_no("\nSet up another run?", FALSE)) break
+  }
+
+  cat("\nAll runs complete.\n")
+  if (!is.null(.stdin_con)) try(close(.stdin_con), silent = TRUE)
+}
+
+# Run interactively only when executed directly (Rscript regioneReloaded.R).
+# When sourced from another script (e.g. the effect-size backfill) the helper
+# functions load without launching the prompts.
+if (sys.nframe() == 0) main()

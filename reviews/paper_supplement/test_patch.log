@@ -1,0 +1,29 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 1.10.0
+Input stage SHA256 cb6cfc4061a826fdbdc116847228bd032b203fe4c1544e69d9152273415a9221
+patching file Supplementary/S1_data_quality_compartments/stage_s1_data.py
+Changed private copy SHA256 29a44de0b16fcc3ac4593e8ddfcc7c3af768d316868fa6ae8c84640fa582d30c
+  adult: 93492 -> 93326 bins after autosome + artifact + 250123 mask (dropped 166)
+A/B/C adult: 93326 bins, sig up 19622, down 26753
+  P13: 93533 -> 93366 bins after autosome + artifact + 250123 mask (dropped 167)
+A/B/C P13: 93366 bins, sig up 15732, down 17449
+D/E adult: PC1=89% PC2=4%
+D/E P13: PC1=77% PC2=12%
+F: 32 cells, 7 n.s.
+done
+S1_overlap_cmpt_P13.csv (32, 10) byte-identical True
+Numerically equal to 1e-12 absolute and relative tolerance.
+S1_pc1_diff_P13.csv (93366, 8) byte-identical True
+Numerically equal to 1e-12 absolute and relative tolerance.
+S1_pc1_diff_adult.csv (93326, 8) byte-identical True
+Numerically equal to 1e-12 absolute and relative tolerance.
+S1_pca_P13.csv (6, 3) byte-identical False
+PC1 Pearson 1.0 max abs. coordinate change 2.1316282072803006e-14 max abs. change allowing axis sign flip 2.1316282072803006e-14
+PC2 Pearson 0.9999999999999998 max abs. coordinate change 5.950795411990839e-14 max abs. change allowing axis sign flip 5.950795411990839e-14
+Numerically equal to 1e-12 absolute and relative tolerance.
+S1_pca_adult.csv (6, 3) byte-identical False
+PC1 Pearson 0.9999999999999999 max abs. coordinate change 2.842170943040401e-14 max abs. change allowing axis sign flip 2.842170943040401e-14
+PC2 Pearson 1.0 max abs. coordinate change 6.639133687258436e-14 max abs. change allowing axis sign flip 6.639133687258436e-14
+Numerically equal to 1e-12 absolute and relative tolerance.
+S1_pca_variance.csv (2, 3) byte-identical True
+Numerically equal to 1e-12 absolute and relative tolerance.
+Temporary copy removed.

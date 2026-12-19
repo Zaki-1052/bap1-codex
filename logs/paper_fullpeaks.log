@@ -1,0 +1,29 @@
+2026-12-19T08:27:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/paper/fullpeaks.py --prepare 
+8bc65a456e9e5bf0604d972fa8b06fd93eca09ab0d7d6781765af976cafe677a  research/paper/fullpeaks.py
+Verified 29 BEDs and 7 Output sheets. 251325 distinct assay-interval records
+Local fullpeak directory 97286 autosomal intervals in the twelve files
+1C 48 sign changes from cap to full 0 max absolute log2 odds difference 0.004053434316293736
+2E 24 sign changes from cap to full 0 max absolute log2 odds difference 0.010416524463952914
+S1F 24 sign changes from cap to full 0 max absolute log2 odds difference 0.002316452640404698
+panel stage   rule      query     target  hits     n  other_hits  others       pct  other_pct    log2OR        lo        hi
+  S1F   P12  early  K119ub_up A_cmpt_P13  1339  2540       26473   36198 52.716535  73.133875 -1.287847 -1.649927 -0.926816
+  S1F   P12  early K27ac_down A_cmpt_P13  3934  4945       20617   23721 79.555106  86.914548 -0.771753 -1.011396 -0.490517
+  S1F   P12  early   K27ac_up A_cmpt_P13  1592  1694       22959   26972 93.978749  85.121608  1.441439  1.009659  1.853992
+   1C adult  paper  K119ub_up     A_cmpt 12579 16411       20010   24221 76.649808  82.614260 -0.533634 -0.830376 -0.211480
+   2E adult  paper  K119ub_up loops_down  2636 16411        1709   24221 16.062397   7.055861  1.333671  1.121639  1.569370
+   2E adult  paper  K119ub_up   loops_up  2279 16411        3599   24221 13.887027  14.859007 -0.113877 -0.219987 -0.023291
+   2E adult finest  K119ub_up   loops_up  2001 16411        2965   24221 12.193041  12.241443 -0.006410 -0.116763  0.086730
+   2E adult finest  K119ub_up loops_down  2302 16411        1427   24221 14.027177   5.891582  1.381729  1.181928  1.600970
+   1C adult  paper K27ac_down     A_cmpt  6464  6585       17885   18453 98.162491  96.921910  0.758024  0.411223  1.209754
+   1C adult  paper   K27ac_up     A_cmpt  4758  4994       19591   20044 95.274329  97.739972 -1.102387 -1.458858 -0.786942
+   2E adult  paper K27ac_down loops_down  1924  6585        1689   18453 29.217920   9.152983  2.034431  1.832610  2.245936
+   2E adult  paper   K27ac_up loops_down   259  4994        3354   20044  5.186223  16.733187 -1.874853 -2.259595 -1.543426
+   2E adult  paper K27ac_down   loops_up   298  6585        1521   18453  4.525437   8.242562 -0.920455 -1.136974 -0.690860
+   2E adult  paper   K27ac_up   loops_up   570  4994        1249   20044 11.413696   6.231291  0.955749  0.766327  1.134621
+   2E adult finest K27ac_down   loops_up   239  6585        1264   18453  3.629461   6.849835 -0.962975 -1.194798 -0.747399
+   2E adult finest   K27ac_up   loops_up   486  4994        1017   20044  9.731678   5.073838  1.012850  0.815085  1.213948
+   2E adult finest K27ac_down loops_down  1708  6585        1392   18453 25.937737   7.543489  2.101584  1.874886  2.339082
+   2E adult finest   K27ac_up loops_down   212  4994        2888   20044  4.245094  14.408302 -1.921867 -2.339205 -1.549299
+exit 0 at 2026-12-19T08:27:38Z

@@ -1,0 +1,129 @@
+#!/usr/bin/env python
+"""Stage shared inputs for the 261101 fullpeak reruns.
+
+Produces, into ./beds (this folder), for each HM differential set:
+  <mark>_<dir>.bed          fullpeak, winsorized to a 10 kb CAP anchored on the SEACR summit
+  <mark>_<dir>_summit.bed   the matched 400 bp summit window (sensitivity track)
+and copies the adult per-mark consensus universes.
+
+Policy (agreed 261101):
+  * fullpeak is primary; broad SEACR peaks >10 kb are winsorized to summit +/- 5 kb
+    (NOT dropped). Anchor = paired summit midpoint when a summit file exists and the
+    summit sits inside the peak; else the peak's own midpoint (dev has no summit file).
+  * ATAC is already narrow (<2.5 kb) so the cap never triggers; run through unchanged.
+  * autosomes chr1-19 only. The 250123 blacklist + mm10 gaps + chr6/8 artifact mask is
+    applied downstream at load time by read_bed_mm10() (whole-region drop), same as every
+    other run -- not here -- so these staged beds are pre-mask, autosome-filtered, 3-col, LF.
+
+Marks: K27ac, K27me3, K119ub (adult = ORIGINAL, not v3), ATAC  (adult)
+       H2Aub cross-age: dev (H2AubDevSig*261012), P12, adult
+"""
+import os, subprocess
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BEDS = os.path.join(HERE, "beds"); os.makedirs(BEDS, exist_ok=True)
+DPA  = "/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus"
+ADPA = f"{DPA}/adult_DPA/fullpeak_summits"
+PDPA = f"{DPA}/P12_DPA/fullpeak_summits"
+EPI  = f"{DPA}/Epi"
+UBFR = "/data2/rs_256/workdir/overlap/ub_histone_peaks/fullpeak_rerun"
+CAP  = 10000
+HALF = CAP // 2
+AUTO = {f"chr{i}" for i in range(1, 20)}
+
+
+def read3(path):
+    rows = []
+    with open(path) as fh:
+        for ln in fh:
+            if not ln.strip() or ln.startswith(("#", "track", "browser")):
+                continue
+            c = ln.rstrip("\n").replace("\r", "").split("\t")
+            if len(c) < 3 or c[0] not in AUTO:
+                continue
+            try:
+                rows.append((c[0], int(float(c[1])), int(float(c[2]))))
+            except ValueError:
+                continue
+    return rows
+
+
+def writebed(name, rows):
+    rows = sorted(rows)
+    p = os.path.join(BEDS, name)
+    with open(p, "w") as fh:
+        for ch, s, e in rows:
+            fh.write(f"{ch}\t{s}\t{e}\n")
+    w = [e - s for _, s, e in rows]
+    mx = max(w) if w else 0
+    print(f"  {name:34s} n={len(rows):6d}  maxW={mx:7d}  totMb={sum(w)/1e6:6.2f}")
+    return rows
+
+
+def cap_paired(fp_path, su_path, out_name):
+    """Winsorize fp to CAP, anchoring on summit midpoint when summit sits inside the peak."""
+    fp, su = read3(fp_path), read3(su_path)
+    pair = len(fp) == len(su)
+    out = []
+    for i, (ch, s, e) in enumerate(fp):
+        if e - s <= CAP:
+            out.append((ch, s, e)); continue
+        if pair and su[i][0] == ch and su[i][1] >= s and su[i][2] <= e:
+            c = (su[i][1] + su[i][2]) // 2          # summit-anchored
+        else:
+            c = (s + e) // 2                         # fallback: peak midpoint
+        out.append((ch, max(0, c - HALF), c + HALF))
+    return writebed(out_name, out)
+
+
+def cap_midpoint(fp_path, out_name):
+    out = []
+    for ch, s, e in read3(fp_path):
+        if e - s <= CAP:
+            out.append((ch, s, e))
+        else:
+            c = (s + e) // 2
+            out.append((ch, max(0, c - HALF), c + HALF))
+    return writebed(out_name, out)
+
+
+def copy_summit(su_path, out_name):
+    return writebed(out_name, read3(su_path))
+
+
+print("== adult HM: capped fullpeak + matched summit ==")
+ADULT = {
+    "K27ac":  ("adult_H3K27ac_fullpeak",   "adult_H3K27ac_summit"),
+    "K27me3": ("adult_H3K27me3_fullpeak",  "adult_H3K27me3_summit"),
+    "K119ub": ("adult_H2AK119ub_fullpeak", "adult_H2AK119ub_summit"),   # ORIGINAL, not v3
+    "ATAC":   ("adult_ATAC_fullpeak",      "adult_ATAC_summit"),
+}
+for mk, (fp, su) in ADULT.items():
+    for d in ("up", "down"):
+        cap_paired(f"{ADPA}/{fp}_{d}.bed", f"{ADPA}/{su}_{d}.bed", f"{mk}_{d}.bed")
+        copy_summit(f"{ADPA}/{su}_{d}.bed", f"{mk}_{d}_summit.bed")
+
+print("== cross-age H2Aub: dev / P12 / adult (capped fullpeak + summit where available) ==")
+# adult H2Aub already made above as K119ub_{up,down}; alias for the cross-age naming
+for d in ("up", "down"):
+    cap_paired(f"{ADPA}/adult_H2AK119ub_fullpeak_{d}.bed", f"{ADPA}/adult_H2AK119ub_summit_{d}.bed", f"adultH2Aub_{d}.bed")
+    copy_summit(f"{ADPA}/adult_H2AK119ub_summit_{d}.bed", f"adultH2Aub_{d}_summit.bed")
+    cap_paired(f"{PDPA}/P12_H2AK119ub_fullpeak_{d}.bed", f"{PDPA}/P12_H2AK119ub_summit_{d}.bed", f"P12H2Aub_{d}.bed")
+    copy_summit(f"{PDPA}/P12_H2AK119ub_summit_{d}.bed", f"P12H2Aub_{d}_summit.bed")
+# dev: NEW dev_DPA files (fullpeak + matched 400 bp summit) -> summit-anchored cap
+DDPA = f"{DPA}/dev_DPA"
+for d in ("up", "down"):
+    cap_paired(f"{DDPA}/dev_H2AK119ub_fullpeak_{d}.bed", f"{DDPA}/dev_H2AK119ub_summit_{d}.bed", f"devH2Aub_{d}.bed")
+    copy_summit(f"{DDPA}/dev_H2AK119ub_summit_{d}.bed", f"devH2Aub_{d}_summit.bed")
+
+print("== adult per-mark consensus universes (Epi/) ==")
+UNIV = {
+    "K27ac_consensus":  f"{EPI}/K27ac_consensus.bed",
+    "K27me3_consensus": f"{EPI}/K27me3_consensus.bed",
+    "K119ub_consensus": f"{EPI}/K119ub_consensus.bed",   # non-v3
+    "ATAC_consensus":   f"{EPI}/ATAC_consensus.bed",
+}
+for name, path in UNIV.items():
+    writebed(f"{name}.bed", read3(path))
+
+print("\nstaged ->", BEDS)

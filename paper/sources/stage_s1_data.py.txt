@@ -1,0 +1,72 @@
+#!/usr/bin/env python
+"""Supp Fig 1 (data quality / compartments) - stage every panel's table into results/ so S1_plot.ipynb
+reads results/ only. New supplement numbering (2026-12-06): this is S1.
+
+A/B  PC1 volcano (P13 | adult)             <- Figure1 compartment_switch_differential_{tp}_25kb.csv (masked via pc1_diff_loader)
+C    P13 PC1 cKO vs control scatter         <- same (P13)
+D/E  compartment-PC1 replicate PCA          <- HOMER per-replicate PC1 (autosomes); PCA here, coords + variance dumped
+F    P13 marks/RNA x compartment/PC1 overlap<- overlap run 261105_P13_HM_in_cmpt/P13_HM_in_cmpt_fullpeak (label-shuffle)
+
+Run: conda activate cooltools && python stage_s1_data.py
+"""
+import sys
+from pathlib import Path
+import numpy as np, pandas as pd
+
+HERE = Path(__file__).resolve().parent
+PAPER = HERE.parent.parent
+FIG1 = PAPER / "Figure1_domain_remodeling"
+RES = HERE / "results"; RES.mkdir(exist_ok=True)
+sys.path.insert(0, str(PAPER)); sys.path.insert(0, str(FIG1 / "scripts"))
+from pc1_diff_loader import load_pc1_diff
+
+# ---------------- A/B/C: masked PC1 differential per timepoint
+for tp in ("adult", "P13"):
+    d = load_pc1_diff(FIG1 / "results", tp, res_kb=25)
+    keep = d[["chrom", "start", "pc1_ctrl", "pc1_mut", "dPC1", "padj", "sig", "flip"]].copy()
+    keep.to_csv(RES / f"S1_pc1_diff_{tp}.csv", index=False)
+    print(f"A/B/C {tp}: {len(keep)} bins, sig up {(keep.sig&(keep.dPC1>0)).sum()}, down {(keep.sig&(keep.dPC1<0)).sum()}")
+
+# ---------------- D/E: compartment-PC1 replicate PCA (autosomes), coords + variance
+from sklearn.decomposition import PCA
+autos = [f"chr{i}" for i in range(1, 20)]
+HOM = {"adult": "/data2/rs_256/hic/cool/paper/reference/homer/adult_compartments.txt",
+       "P13": "/data2/rs_256/hic/cool/paper/reference/homer/P13_compartments.txt"}
+var_rows = []
+for tp in ("adult", "P13"):
+    df = pd.read_csv(HOM[tp], sep="\t", dtype={1: str})
+    df = df.rename(columns={df.columns[1]: "chrom"}); df = df[df.chrom.isin(autos)]
+    reps, cols = [], []
+    for grp in ("ctrl", "mut"):
+        for m in (1, 2, 3):
+            hit = [c for c in df.columns if f"{grp}_M{m}/" in c and "PC1" in c
+                   and "avg over given bp" in c and "cmd=" not in c]   # exclude PeakID mega-header
+            reps.append(f"{'WT' if grp=='ctrl' else 'KO'}_M{m}"); cols.append(hit[0])
+    X = df[cols].apply(pd.to_numeric, errors="coerce").dropna(axis=0)   # bins finite in all 6 reps
+    M = X.T.values; M = M - M.mean(0, keepdims=True)                    # centre per bin
+    pca = PCA(n_components=2, svd_solver="full").fit(M)   # exact SVD: byte-stable output (auto picked the randomized solver); pcs = pca.transform(M)
+    ev = pca.explained_variance_ratio_ * 100
+    pd.DataFrame(pcs, index=reps, columns=["PC1", "PC2"]).to_csv(RES / f"S1_pca_{tp}.csv")
+    var_rows.append(dict(tp=tp, PC1_var=round(ev[0], 1), PC2_var=round(ev[1], 1)))
+    print(f"D/E {tp}: PC1={ev[0]:.0f}% PC2={ev[1]:.0f}%")
+pd.DataFrame(var_rows).to_csv(RES / "S1_pca_variance.csv", index=False)
+
+# ---------------- F: P13 marks/RNA x compartment/PC1 overlap (label-shuffle)
+OV = Path("/data2/rs_256/workdir/overlap/runs/261105_P13_HM_in_cmpt/P13_HM_in_cmpt_fullpeak/P13_HM_in_cmpt_fullpeak_combined_results.csv")
+ov = pd.read_csv(OV)
+REGIONS = [("PC1_down_P13", "PC1 down"), ("PC1_up_P13", "PC1 up"), ("B_cmpt_P13", "B compartment"), ("A_cmpt_P13", "A compartment")]
+QUERIES = [("K27ac_up", "H3K27ac up"), ("K27ac_down", "H3K27ac down"), ("K27me3_up", "H3K27me3 up"), ("K27me3_down", "H3K27me3 down"),
+           ("K119ub_up", "H2Aub up"), ("K119ub_down", "H2Aub down"), ("DEG_up", "RNA up"), ("DEG_down", "RNA down")]
+ix = ov.set_index(["QuerySet", "TargetSet"])
+out = []
+for ri, (tset, rl) in enumerate(REGIONS):
+    for ci, (qset, cl) in enumerate(QUERIES):
+        r = ix.loc[(qset, tset)]
+        out.append(dict(row_i=ri, col_j=ci, region=rl, query=cl,
+                        n_query=int(r.n_query), observed=int(r.observed),
+                        pct_in_region=100 * r.observed / r.n_query,
+                        log2OR=float(r.log2OR), padj=float(r.padj), sig=bool(r.padj < 0.05)))
+F = pd.DataFrame(out)
+F.to_csv(RES / "S1_overlap_cmpt_P13.csv", index=False)
+print(f"F: {len(F)} cells, {int((~F.sig).sum())} n.s.")
+print("done")
