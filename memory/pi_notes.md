@@ -21,7 +21,7 @@ Zara's note with it: "might be a good idea to save these as a memory doc somewhe
 
 | Point | Use | Tension with data |
 |---|---|---|
-| RING1B: use only the three 260810 pairs; ignore the 260430 pair | Restate RING1B results on 260810 pairs | **Conflicts with the genomic check.** In 260810, mutants `index_2` and `index_4` retain the floxed Bap1 exon 6–12 DNA (within-pair odds ratios 1.31 and 0.85, against 0.2–0.35 for every other mutant library); `index_6` and the 260430 mutant do not. Reported to Zara 19:3x UTC; [settle_ctrl3](../reviews/opus_audit/settle_ctrl3/README.md); independent verification in audit wave 2. |
+| RING1B: use only the three 260810 pairs; ignore the 260430 pair | Restate RING1B results on the 260810 pairs, with the 260430 pair as a sensitivity | None. An apparent conflict reported to Zara at about 19:35 UTC was an error: duplicate reads made the genomic test look decisive. Deduplicated, it cannot determine the RING1B genotypes; withdrawn at 19:58 ([settle_ctrl3](../reviews/opus_audit/settle_ctrl3/README.md)). |
 | H2AK119ubLateCtrl3 is Cre-positive, Bap1-intact | Treat as an intact control | Its Bap1 core retention (0.51, exact 95% interval 0.28–0.85) was the lowest of about 30 control libraries tested; with that many tests, one such value is not enough to overrule the record. The "probably heterozygous" reading is withdrawn. The Cre marker agrees with Cre-positive. |
 | Figure 1J and 1M: same 6 v 6 H2AK119ub replicates, method of Parmar et al. 2025 | Check that paper's normalization and quantitation method against the percentile-offset finding | Pending |
 | E. coli: probably not spiked; if spiked, added at the end; same enzyme lot | Confirms E. coli reads cannot calibrate per-nucleus amounts | None |

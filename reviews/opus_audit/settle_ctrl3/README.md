@@ -48,3 +48,19 @@ Cole's answers, relayed by Zara, are in [memory/pi_notes.md](../../../memory/pi_
 
 - **Ctrl3.** Cole: "H2AK119ubLateCtrl3 is a cre positive, bap1 intact control." The Cre marker agrees. Its core retention of 0.51 (0.28–0.85) is the lowest of about 30 control libraries tested here, and one value at that level among 30 is not enough to overrule the record. **The "probably heterozygous" reading above is withdrawn.** Ctrl3 is treated as a Cre-positive, Bap1-intact control, and S1 in the register is closed.
 - **RING1B.** Cole: "the ring1b from 260810 are good (3 control-mutant pairs) and can be used, ignore all the other ring1b data." This conflicts with the genomic data. In 260810, the mutant libraries `index_2` and `index_4` keep the floxed Bap1 exon 6–12 DNA, and `index_6` does not. The 260430 mutant, which Cole says to ignore, does not keep it. A ratio of genomic DNA cannot be produced by a weak IP. Reported to Zara at about 19:30 UTC, pending the wave-2 verifier.
+
+## Correction: the RING1B result is withdrawn (19:58 UTC)
+
+The RING1B deletion call (S2) was wrong. The lab RING1B BAMs keep PCR duplicates unflagged, so `samtools view -F 3844` removed nothing. Read counts over the Bap1 locus arrive in clumps of identical reads, for example 8, 10, 12 and 14 reads in single 500 bp windows ([locus_scan/](locus_scan/)). The binomial intervals in [pair_odds.tsv](pair_odds.tsv) treated each read as independent, so they were far too narrow. The audit of delegated code (`code_delegates_2`) prompted the recheck: all four RING1B mutants, including the two called "not deleted", show the same mutant-like RING1B gain at H2AK119ub-gained sites.
+
+Recounted as deduplicated full-pair fragments ([ring1b_dedup.py](ring1b_dedup.py) → [ring1b_dedup_pair_odds.tsv](ring1b_dedup_pair_odds.tsv), [log](ring1b_dedup.log)): 288 read-1 records collapse to 44 unique fragments in one library.
+
+| Pair | Mutant / control odds ratio (95% CI) |
+|---|---:|
+| p1 | 1.73 (0.36–7.1) |
+| p2 | 0.65 (0.06–3.6) |
+| p3 | 0.29 (0.03–2.1) |
+| p4 | 0.23 (0.00–2.5) |
+| Pooled | 0.67 (0.27–1.55) |
+
+**These data cannot determine the Bap1 genotype of any RING1B library.** The chromatin pattern supports the mutant labels, and Cole's record stands. The H2AK119ub, H3K27ac, H3K27me1 and P12 retention values above came from deduplicated fragment files and are unaffected. The wave-2 `ring1b_propagation` and `genotype_sweep_*` units were already counting deduplicated fragments with overdispersed intervals.
