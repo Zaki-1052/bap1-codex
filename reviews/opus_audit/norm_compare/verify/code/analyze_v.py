@@ -313,7 +313,7 @@ def n6():
     sens = []
     for dm, dc in itertools.product([-1, 0, 1], [-1, 0, 1]):
         sens.append(dict(d_mut=dm, d_ctrl=dc, S=(np.log2(N[i_m]) - np.log2(p99[i_m] + dm)) - (np.log2(N[i_c]) - np.log2(p99[i_c] + dc))))
-    pd.DataFrame(sens).to_csv(RES / "n6_pm1_2023-09-27.tsv", sep="\t", index=False)
+    pd.DataFrame(sens).to_csv(RES / "n6_pm1_first_pair.tsv", sep="\t", index=False)
     pd.DataFrame([dict(unit=k, S=v) for k, v in o.items()]).to_csv(RES / "n6_m2b_by_date.tsv", sep="\t", index=False)
     print(pd.DataFrame(sens).to_string())
 

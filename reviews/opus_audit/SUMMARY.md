@@ -66,10 +66,10 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 
 | Panel or statement | Finding | Status |
 |---|---|---|
-| **1J, 1M** (H2AK119ub down in H3K27me3 regions and gene bodies) | The Parmar 2025 method uses percentile tracks, so the offset is inherited. On equal track totals down calls and effect sizes halve (late H3K27me3 regions 9,916/456 → 4,888/1,238). Down outnumbers up only while the mutant total is below about 1.07–1.15× the equal-total scale; background-bin and E. coli estimates (about 1.16–1.19×) sit at or beyond that break-even | [parmar_method](parmar_method/README.md), verifier pending |
+| **1J, 1M** (H2AK119ub down in H3K27me3 regions and gene bodies) | The Parmar 2025 method uses percentile tracks, so the offset is inherited. On equal track totals down calls and effect sizes halve (late H3K27me3 regions 9,916/456 → 4,888/1,238). Down outnumbers up only while the mutant total is below about 1.07–1.15× the equal-total scale. That break-even lies inside the range of unvalidated scales (−0.28 to +0.65), so the sign is not identified by these data. If the total per nucleus is unchanged, as the blot is taken to show, 1J/1M keep their direction at about half the size | [parmar_method](parmar_method/README.md), verifier pending |
 | **1L** (H2AK119ub down in ChromHMM bivalent state) | Lab scale −0.22; depth scale +0.02; 0/4 dates fall | Verified ([chromhmm](chromhmm/README.md)) |
 | 1I, 2C, 4E, 4F, 4J (ChromHMM panels) | Directions hold; magnitudes shift about ±0.2. The 4J "bivalent promoters" are mostly not promoters (19.5% of segments near a coding TSS). Legends cite the MACS2 reference for ChromHMM | Verified |
-| **4H / S7D** (H3K27ac up within H3K27me3 peaks; "euchromatinized") | Mostly a depth-scale transfer: quiet chromatin rises nearly as much (+0.19 vs +0.28). Against bulk references 786 up → 73–117. A few hundred specific peaks remain | Verified ([crossmark_diffbind](crossmark_diffbind/README.md)) |
+| **4H / S7D** (H3K27ac up within H3K27me3 peaks; "euchromatinized") | Within the same libraries H3K27ac share rises nearly as much in quiet chromatin as in H3K27me3 peaks (+0.19 vs +0.28), so 'heterochromatin became euchromatinized' overstates a specific excess of about +0.09; a few hundred specific peaks remain | Verified ([crossmark_diffbind](crossmark_diffbind/README.md)) |
 | 4C (H3K27me3 up within H3K27ac peaks) | Stands under every normalization (13–18 up per down against bulk references) | Verified |
 | S7A/S7C, S1D/S3A/S4A PCA "genotype explains most variance" | By construction (FDR<0.05 sites only). On all sites, collection run or date is PC1 | Verified ([diffbind_runs](diffbind_runs/README.md)) |
 | Text, line 118 "12%" | True only for full-peak DiffBind (5,097/41,392); 401 bp version 4.0% | Verified |
@@ -115,7 +115,7 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 ## 7. Normalization stretch goal
 
 - **Literature** ([norm_literature](norm_literature/README.md), verified): Cole's premise is right. An end-added spike corrects library preparation, not lysis. But the percentile rule also removes lysis only by assuming top-peak height is invariant, and Bap1 gains violate that.
-- **Computation** ([norm_compare](norm_compare/README.md), verifier pending): nine retrospective methods, validated on the fly-calibrated ESC Bap1-KO data. **None recovers the calibrated ESC H2AK119ub rise.** For the adult data, the H2AK119ub scale spans −0.28 (lab) to +0.65 across methods. Across that range, domains, quiet chromatin and gene bodies change sign, and down calls run from 104 to 12,082. Active-site and gained-peak increases hold on every scale.
+- **Computation** ([norm_compare](norm_compare/README.md), verifier pending): nine retrospective methods, validated on the fly-calibrated ESC Bap1-KO data. **None recovers the calibrated ESC H2AK119ub rise.** The lab percentile rule recovers about 4% of it (+0.06/+0.07 of +1.43/+1.72). For the adult data, the H2AK119ub scale spans −0.28 (lab) to +0.65 across methods. Across that range, domains, quiet chromatin and gene bodies change sign, and down calls run from 104 to 12,082. Active-site and gained-peak increases hold on every scale.
 - **Recommendation:**
   - Report within-library contrasts.
   - Show absolute statements across stated scales, with break-even values.

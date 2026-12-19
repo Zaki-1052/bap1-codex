@@ -142,7 +142,8 @@ def main(W, out):
         g["f"] = g.a / g.nn
         for lib, r in g.iterrows():
             rows.append(dict(segment=lab_, lib=lib, genotype=gt[lib], alt=int(r.nalt), reads=int(r.n), alt_frac_capped=r.f))
-    D49 = pd.DataFrame(rows); D49.to_csv(out / "window49_detail.tsv", sep="\t", index=False, float_format="%.4g")
+    D49 = pd.DataFrame(rows, columns=["segment", "lib", "genotype", "alt", "reads", "alt_frac_capped"])
+    D49.to_csv(out / "window49_detail.tsv", sep="\t", index=False, float_format="%.4g")
     pv = D49.pivot_table(index="lib", columns="segment", values="alt_frac_capped")
     pv["genotype"] = pv.index.map(gt)
     log("window 49 detail (alt fraction)\n" + pv.sort_values("genotype").round(3).to_string())

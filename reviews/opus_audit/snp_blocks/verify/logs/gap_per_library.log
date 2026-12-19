@@ -1,0 +1,89 @@
+# 2026-12-19T21:23:46Z python -I code/gap_per_library.py <scratch> results/gap_44_49_per_library.tsv
+43-44 per-animal calls
+ call      B6  carrier
+genotype             
+ctrl       5        0
+mut        3        1 
+ Fisher carrier vs genotype p = 0.444 
+ mutant non-carriers:        lib  alt_frac_capped  reads_capped call
+Ring1Bmut1         0.000000         330.0   B6
+  ATACmut1         0.006873         291.0   B6
+Ring1Bmut3         0.000000         105.0   B6 
+ control carriers/ambiguous: Empty DataFrame
+Columns: [lib, alt_frac_capped, reads_capped, call]
+Index: [] 
+
+44-46 per-animal calls
+ call      B6
+genotype    
+ctrl      13
+mut       17 
+ Fisher carrier vs genotype p = 1 
+ mutant non-carriers:            lib  alt_frac_capped  reads_capped call
+      ATACmut1         0.000000         681.0   B6
+    Ring1Bmut1         0.001074         582.0   B6
+    Ring1Bmut3         0.000000         446.0   B6
+    Ring1Bmut2         0.000000         405.0   B6
+    Ring1Bmut4         0.000000         306.0   B6
+      ATACmut5         0.000000         266.0   B6
+      ATACmut4         0.008000         250.0   B6
+      ATACmut6         0.008065         248.0   B6
+      ATACmut2         0.004292         233.0   B6
+      ATACmut3         0.008658         231.0   B6
+RNAseqLateMut2         0.000000         187.0   B6
+RNAseqLateMut3         0.000000         183.0   B6
+RNAseqLateMut6         0.006993         143.0   B6
+RNAseqLateMut4         0.000000         126.0   B6
+RNAseqLateMut1         0.000000         112.0   B6
+RNAseqLateMut7         0.009346         107.0   B6
+RNAseqLateMut5         0.000000         101.0   B6 
+ control carriers/ambiguous: Empty DataFrame
+Columns: [lib, alt_frac_capped, reads_capped, call]
+Index: [] 
+
+46-48 per-animal calls
+ call      B6  ambiguous  carrier
+genotype                        
+ctrl      17          7        1
+mut        0          1       24 
+ Fisher carrier vs genotype p = 9.9e-12 
+ mutant non-carriers:      lib  alt_frac_capped  reads_capped      call
+ATACmut1         0.030969        6502.0 ambiguous 
+ control carriers/ambiguous:               lib  alt_frac_capped  reads_capped      call
+        ATACctrl2         0.045736        2625.0 ambiguous
+        ATACctrl3         0.045809        2183.0 ambiguous
+  RNAseqLateCtrl1         0.037383        1391.0 ambiguous
+  RNAseqLateCtrl6         0.106461        1362.0   carrier
+  RNAseqLateCtrl7         0.028897        1315.0 ambiguous
+H3K27me3LateCtrl1         0.028302         318.0 ambiguous
+H3K27me1LateCtrl4         0.023904         251.0 ambiguous
+H3K27me1LateCtrl2         0.027397         146.0 ambiguous 
+
+48-49.66 per-animal calls
+ call      B6  ambiguous  carrier
+genotype                        
+ctrl      16          0        1
+mut        0          1       14 
+ Fisher carrier vs genotype p = 6.93e-07 
+ mutant non-carriers:      lib  alt_frac_capped  reads_capped      call
+ATACmut1         0.049825        3432.0 ambiguous 
+ control carriers/ambiguous:                lib  alt_frac_capped  reads_capped    call
+H2AK119ubLateCtrl3         0.429907         107.0 carrier 
+
+44-49.66 per-animal calls
+ call      B6  ambiguous  carrier
+genotype                        
+ctrl      18          6        1
+mut        0          1       24 
+ Fisher carrier vs genotype p = 9.9e-12 
+ mutant non-carriers:      lib  alt_frac_capped  reads_capped      call
+ATACmut1         0.035079       10615.0 ambiguous 
+ control carriers/ambiguous:               lib  alt_frac_capped  reads_capped      call
+        ATACctrl2         0.031491        3876.0 ambiguous
+        ATACctrl3         0.031259        3295.0 ambiguous
+  RNAseqLateCtrl1         0.033736        1571.0 ambiguous
+  RNAseqLateCtrl6         0.109819        1548.0   carrier
+  RNAseqLateCtrl7         0.024902        1526.0 ambiguous
+H3K27me1LateCtrl4         0.020979         286.0 ambiguous
+H3K27me1LateCtrl1         0.020101         199.0 ambiguous 
+

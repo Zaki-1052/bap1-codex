@@ -1,1 +1,9 @@
 2026-12-19T21:21:34Z START verification of fix_rerun by delegate (Opus 5.5)
+2026-12-19T21:21:31Z..21:27Z RETROACTIVE (read-only orientation): mkdir verify dirs; cat fix_rerun/README.md and code/*.py; ls fragment folders; pysam/samtools versions; samtools view -H on 2 BAMs; cat results/code_changes.patch; cat temporal.py, level_strata.py, compartment_axis.py, compartment_matched.py, hox_snr_check.py, other_assays/code/{snr_diagnostic,hox}.py; ls results/superseded dirs; git log/status/show --stat f3e434e; ps listing. No files written except this log.
+NOTE: primary Opus committed the rerun as f3e434e (21:22:16Z), parent e776d0d; the rerun report's "nothing committed" is now stale.
+2026-12-19T21:25:11Z CHECK4 start: git diff --name-status f3e434e^ f3e434e -- code/opus investigations/
+2026-12-19T21:25:30Z python -B code/check4_superseded.py results/check4_superseded.tsv > logs/check4_superseded.log
+2026-12-19T21:25:31Z exit exit 0
+2026-12-19T21:25:39Z find -newermt sweep (read-only) over investigations/, code/opus, work/retained/opus; grep earlier md5 records
+2026-12-19T21:26:01Z python -B code/check4_parquets.py results/check4_parquets.tsv > logs/check4_parquets.log
+2026-12-19T21:26:08Z done check4_parquets

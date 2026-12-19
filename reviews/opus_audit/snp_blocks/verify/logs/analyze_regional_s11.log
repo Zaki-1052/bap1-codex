@@ -1,5 +1,5 @@
-# 2026-12-19T21:21:35Z python -I code/analyze_regional.py <scratch> results s11
-2026-12-19T21:21:40Z chr8 per-animal carrier tables
+# 2026-12-19T21:22:39Z python -I code/analyze_regional.py <scratch> results s11 (all-union-site pileups)
+2026-12-19T21:22:45Z chr8 per-animal carrier tables
     mb  mut_carrier  mut_B6  mut_ambig  ctrl_carrier  ctrl_B6  ctrl_ambig                                                                                                                                                                                                                                               mut_B6_libs                                                                                                                                                                   ctrl_carrier_libs  fisher_p_ambig_as_noncarrier  fisher_p_ambig_dropped
 0   28            0       6          0             0        9           0                                                                                                                                                                                               ATACmut1,Ring1Bmut1,Ring1Bmut3,ATACmut5,Ring1Bmut4,ATACmut2                                                                                                                                                                                                      1.000000e+00            1.000000e+00
 1   29            3      14          2             6       14           0                                                                         ATACmut1,Ring1Bmut1,Ring1Bmut3,Ring1Bmut2,Ring1Bmut4,ATACmut6,ATACmut5,ATACmut4,ATACmut2,H2AK119ubLateMut6,H2AK119ubLateMut5,H2AK119ubLateMut1,H2AK119ubLateMut3,H3K27me1LateMut2                                                                               ATACctrl2,H2AK119ubLateCtrl2,H3K27me1LateCtrl1,H3K27me1LateCtrl2,H2AK119ubLateCtrl4,H3K27me1LateCtrl4                  4.505765e-01            4.623920e-01
@@ -48,10 +48,10 @@
 44  72            0       0          0             0        0           0                                                                                                                                                                                                                                                                                                                                                                                                                                                                         NaN                     NaN
 45  73            0       0          0             0        0           0                                                                                                                                                                                                                                                                                                                                                                                                                                                                         NaN                     NaN
 46  74            0       0          0             0        0           0                                                                                                                                                                                                                                                                                                                                                                                                                                                                         NaN                     NaN
-2026-12-19T21:21:40Z library-window agreement chr8:30-72 (both measured, my call not ambiguous): 0.9989 of 927; discordant:
+2026-12-19T21:22:46Z library-window agreement chr8:30-72 (both measured, my call not ambiguous): 0.9989 of 927; discordant:
           lib  mb  alt_frac     nn  dose  shared_site_alt_frac  shared_site_reads
 152  ATACmut1  69  0.044521  292.0     1                 0.143             3440.0
-2026-12-19T21:21:40Z ambiguous chr8 library-windows by lib: {'ATACmut1': 13, 'ATACctrl3': 1, 'ATACmut2': 1, 'H2AK119ubLateCtrl4': 1, 'H2AK119ubLateMut3': 1, 'H2AK119ubLateMut4': 1, 'H3K27me1LateCtrl1': 1, 'H3K27me1LateCtrl2': 1, 'H3K27me1LateCtrl3': 1, 'H3K27me1LateCtrl4': 1, 'H3K27me1LateMut1': 1, 'H3K27me1LateMut2': 1, 'RNAseqLateCtrl1': 1, 'RNAseqLateCtrl2': 1, 'RNAseqLateCtrl4': 1, 'RNAseqLateCtrl7': 1, 'Ring1Bctrl4': 1}
+2026-12-19T21:22:46Z ambiguous chr8 library-windows by lib: {'ATACmut1': 13, 'ATACctrl3': 1, 'ATACmut2': 1, 'H2AK119ubLateCtrl4': 1, 'H2AK119ubLateMut3': 1, 'H2AK119ubLateMut4': 1, 'H3K27me1LateCtrl1': 1, 'H3K27me1LateCtrl2': 1, 'H3K27me1LateCtrl3': 1, 'H3K27me1LateCtrl4': 1, 'H3K27me1LateMut1': 1, 'H3K27me1LateMut2': 1, 'RNAseqLateCtrl1': 1, 'RNAseqLateCtrl2': 1, 'RNAseqLateCtrl4': 1, 'RNAseqLateCtrl7': 1, 'Ring1Bctrl4': 1}
 /data2/codex/research/reviews/opus_audit/snp_blocks/verify/code/analyze_regional.py:127: RuntimeWarning: invalid value encountered in scalar divide
   r["het_expect_mut2_6"] = 0.5 * g.nq.iloc[1:6].sum() / g.nn.iloc[1:6].sum()
 /data2/codex/research/reviews/opus_audit/snp_blocks/verify/code/analyze_regional.py:130: RuntimeWarning: invalid value encountered in scalar divide
@@ -60,7 +60,7 @@
   r["het_expect_mut2_6"] = 0.5 * g.nq.iloc[1:6].sum() / g.nn.iloc[1:6].sum()
 /data2/codex/research/reviews/opus_audit/snp_blocks/verify/code/analyze_regional.py:130: RuntimeWarning: invalid value encountered in scalar divide
   r["ATACmut2_6_pooled"] = o.a.sum() / o.nn.sum(); r["ATACmut2_6_each"] = ",".join(f"{v:.3f}" for v in o.f)
-2026-12-19T21:21:40Z ATACmut1 core
+2026-12-19T21:22:46Z ATACmut1 core
      interval  het_expect_mut2_6  ATACmut1  ATACmut1_reads  ATACmut2_6_pooled                ATACmut2_6_each                        ATACctrl_each  ratio_mut1_to_mut2_6
 0  chr8:49-52                NaN       NaN             NaN                NaN            nan,nan,nan,nan,nan              nan,nan,nan,nan,nan,nan                   NaN
 1  chr8:54-58                0.5  0.077292           692.0           0.425311  0.441,0.311,0.420,0.500,0.432  0.000,0.000,0.000,0.000,0.000,0.000              0.181731
@@ -69,18 +69,54 @@
 4  chr8:34-37                0.5  0.134216         27587.0           0.475829  0.377,0.992,0.376,0.410,0.395  0.001,0.375,0.384,0.000,0.000,0.000              0.282067
 5  chr8:62-64                NaN       NaN             NaN                NaN            nan,nan,nan,nan,nan            nan,nan,1.000,nan,nan,nan                   NaN
 6  chr8:69-72                0.5  0.044521           292.0           0.365957  0.440,0.279,0.364,0.254,0.538  0.000,0.455,0.264,0.311,0.000,0.000              0.121655
-Traceback (most recent call last):
-  File "/data2/codex/research/reviews/opus_audit/snp_blocks/verify/code/analyze_regional.py", line 186, in <module>
-    main(*sys.argv[1:3])
-  File "/data2/codex/research/reviews/opus_audit/snp_blocks/verify/code/analyze_regional.py", line 146, in main
-    pv = D49.pivot_table(index="lib", columns="segment", values="alt_frac_capped")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 9536, in pivot_table
-    return pivot_table(
-           ^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/pivot.py", line 102, in pivot_table
-    table = __internal_pivot_table(
-            ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/pivot.py", line 148, in __internal_pivot_table
-    raise KeyError(i)
-KeyError: 'alt_frac_capped'
+2026-12-19T21:22:46Z window 49 detail (alt fraction)
+Empty DataFrame
+Columns: [genotype]
+Index: []
+2026-12-19T21:22:46Z Bap1 chr14:30-32 129-informative usable sites 872; sites with reads 857; total ALT 11 of 52218 reads; per-library reads median 1002 min 29 (H3K27me3LateMut1); libraries with any ALT: {'ATACctrl1': 1, 'ATACmut1': 2, 'ATACmut3': 1, 'DevWT_H2AK119ub_late1': 1, 'H3K27acLateMut1': 1, 'RNAseqLateCtrl2': 1, 'RNAseqLateCtrl7': 2, 'RNAseqLateMut1': 1, 'RNAseqLateMut6': 1}
+2026-12-19T21:22:46Z B6NJ-private chr14:28-35 per site (alt/ref by genotype)
+         nalt                    nref                   
+genotype ctrl mut wt_development ctrl mut wt_development
+pos1                                                    
+28413905    5   3              2    1   0             10
+29620450    6   1              0    1   0              0
+30407439   17  17              0    0   0             11
+34425557   11   9              0    0   0              2
+34492342    0   3              0    0   0              0
+by genotype
+                nalt  nref
+genotype                  
+ctrl              39     2
+mut               33     0
+wt_development     2    23
+libraries with reads by genotype: {'ctrl': 14, 'mut': 17, 'wt_development': 4}
+2026-12-19T21:22:46Z chr8:44-49 Mb pooled alt fraction by classical-ALT class and genotype
+                               nalt      n  alt_frac  sites
+cls            genotype                                    
+0 (B6sub only) ctrl              77   4053  0.018998    278
+               mut               39   4348  0.008970    277
+               wt_development     1   1607  0.000622    265
+1-2            ctrl             287   6995  0.041029    613
+               mut             1304   6387  0.204165    580
+               wt_development   456   3192  0.142857    550
+3-5            ctrl             460  60575  0.007594   4125
+               mut             8616  59456  0.144914   4079
+               wt_development  1691  24477  0.069085   3837
+6-11           ctrl             212    321  0.660436     13
+               mut              225    287  0.783972     11
+               wt_development    37     77  0.480519     13
+2026-12-19T21:22:46Z chr8:44-49 strain-private sites
+              alt                       reads                      
+genotype     ctrl   mut wt_development   ctrl    mut wt_development
+strain                                                             
+129P2_OlaHsd  0.0   7.0            0.0  364.0  276.0          141.0
+129S1_SvImJ   0.0   8.0            4.0  204.0  161.0           66.0
+129S5SvEvBrd  1.0   2.0            0.0  125.0   98.0           55.0
+AKR_J         2.0   0.0            0.0   62.0   67.0            7.0
+A_J           0.0   0.0            0.0   22.0   11.0           32.0
+BALB_cJ       0.0   0.0            0.0   65.0   93.0           34.0
+C3H_HeJ       0.0   0.0            0.0   35.0   52.0           20.0
+CBA_J         1.0  16.0            5.0  124.0   95.0           38.0
+DBA_2J        0.0   0.0            0.0   90.0   66.0           19.0
+FVB_NJ        0.0   0.0            0.0  237.0  200.0           67.0
+NOD_ShiLtJ    0.0   0.0            0.0   88.0  134.0           67.0

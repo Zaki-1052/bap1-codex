@@ -1,6 +1,9 @@
 <!-- research/reviews/opus_audit/settle_ctrl3/README.md -->
 # Genotype check from the Bap1 floxed exons: Ctrl3 and the RING1B mutants
 
+> **Read first (19:58 UTC revision).** Both conclusions in the first part of this page were later withdrawn: Ctrl3 is accepted as the Cre-positive, Bap1-intact control the PI described (one low value among about 30 controls), and the RING1B "two mutants not deleted" call came from read counts inflated by unflagged PCR duplicates (deduplicated, no RING1B library can be classified). See the two revision sections at the end. The H2AK119ub, H3K27ac, H3K27me1 and P12 retention values used deduplicated fragment files and stand.
+
+
 Primary Opus, 16:13–16:18 UTC, December 19, 2026. A settle item from the [audit plan](../README.md). The question was asked because H2AK119ubLateCtrl3 carries Cre transgene reads at mutant levels ([spike/](../../../investigations/ub_composition/spike/README.md)). The RING1B result was not expected.
 
 ## Method

@@ -78,17 +78,22 @@ log(f"anchor bins {binkey_anchor.sum()} of {len(akey)} keys; observed anchor int
 
 def bh_count(p_inter, extra_p=None, K=0):
     """FitHiC2 running-max BH over inter p (+ optional extra p's). Returns boolean q<QCUT for inter pairs."""
-    if extra_p is None:
-        allp = p_inter
-    else:
-        allp = np.concatenate([p_inter, extra_p])
+    # memory-lean (added after the first P13 run reached 13.7 GB): chunked in-place BH; same arithmetic as before
+    allp = p_inter if extra_p is None else np.concatenate([p_inter, extra_p])
     order = np.argsort(allp, kind="stable")
     sp = allp[order]
-    rank = np.arange(1, len(sp) + 1, dtype=np.float64) + K
-    bh = np.minimum(sp * NBH / rank, 1.0); bh[sp >= 1.0] = 1.0
-    q_sorted = np.maximum.accumulate(bh)
-    q = np.empty_like(q_sorted); q[order] = q_sorted
-    return q[: len(p_inter)] < QCUT
+    if extra_p is not None: del allp
+    n = len(sp)
+    for lo in range(0, n, 20_000_000):
+        hi = min(n, lo + 20_000_000)
+        ch = sp[lo:hi]; one = ch >= 1.0
+        ch *= NBH; ch /= (np.arange(lo + 1, hi + 1, dtype=np.float64) + K)
+        np.minimum(ch, 1.0, out=ch); ch[one] = 1.0
+    np.maximum.accumulate(sp, out=sp)
+    k = int((sp < QCUT).sum())  # q is non-decreasing in sorted order, so calls are a prefix
+    del sp
+    called = np.zeros(n, bool); called[order[:k]] = True
+    return called[: len(p_inter)]
 
 res = []
 # --- as run -----------------------------------------------------------------------------------
@@ -100,6 +105,7 @@ res.append(dict(model="as_run", bounds="[0.5,2]", K=0, genome_inter_calls=int(si
                 lab_anchor_calls=len(lab), min_count_called=int(ic[sig].min())))
 log(f"as run: genome inter calls {sig.sum()}, anchor calls {(sig & is_anchor_pair).sum()} (lab {len(lab)}); min count called {ic[sig].min()}")
 asrun_anchor = sig & is_anchor_pair
+p_asrun_anchor = p_asrun[asrun_anchor]; del p_asrun, sig
 
 # --- normalized bias ---------------------------------------------------------------------------
 bw = np.full(len(w), np.nan); bw[fin] = 1.0 / w[fin]
@@ -120,13 +126,15 @@ for lo_, hi_ in [(0.5, 2.0), (0.1, 10.0)]:
                         bins_out_of_bounds=nout, mixed_sign_pairs_set_p1=int((both_fin & (prod < 0)).sum())))
         log(f"normalized {lo_}-{hi_} K={K}: genome {s.sum()} anchor {(s & is_anchor_pair).sum()} retained {(s & asrun_anchor).sum()} out-of-bound bins {nout}")
     if (lo_, hi_) == (0.5, 2.0):
-        p_norm = p; bb_norm = bb
+        p_norm = p.copy(); bb_norm = bb
         lost = asrun_anchor & ~bh_count(p)
         log(f"lost anchor pairs {lost.sum()}; of which touching an out-of-bound bin: {(lost & ~(bb[i1] > 0) | lost & ~(bb[i2] > 0)).sum()}")
         d = pd.DataFrame(dict(b1=i1[asrun_anchor], b2=i2[asrun_anchor], count=ic[asrun_anchor], bias_prod=prod[asrun_anchor],
-                              p_asrun=p_asrun[asrun_anchor], p_norm=p[asrun_anchor], lost=lost[asrun_anchor]))
+                              p_asrun=p_asrun_anchor, p_norm=p[asrun_anchor], lost=lost[asrun_anchor]))
         d.to_csv(f"{OUT}/v2_{TP}_{COND}_asrun_anchor_calls.tsv.gz", sep="\t", index=False)
+    del p, prod, ok
 
+del p, prod, ok
 # --- approximate corrected -x All rerun: intra p from FitHiC2's spline ------------------------
 tab = pd.read_csv(PASS1, sep="\t")
 x = tab.avgGenomicDist.to_numpy(float); y = tab.contactProbability.to_numpy(float)
@@ -141,7 +149,7 @@ pb = bb_norm[a1] * bb_norm[a2]
 okI = fin[a1] & fin[a2] & (bb_norm[a1] > 0) & (bb_norm[a2] > 0)
 p_intra = np.ones(len(ac))
 p_intra[okI] = bdtrc(ac[okI] - 1, s_intra, prior_intra[okI] * pb[okI])
-thr_inter = np.sort(p_norm)[max(int(bh_count(p_norm).sum()) - 1, 0)]
+thr_inter = float(p_norm[bh_count(p_norm)].max())  # largest called inter p (same value as before, without a full sort)
 log(f"intra tested {okI.sum()}; intra p < inter call threshold ({thr_inter:.3e}): {(p_intra < thr_inter).sum()}; intra p<1e-6 {(p_intra<1e-6).sum()}")
 s = bh_count(p_norm, extra_p=p_intra)
 res.append(dict(model="normalized_bias_plus_intra_spline", bounds="[0.5,2]", K=-1, genome_inter_calls=int(s.sum()),

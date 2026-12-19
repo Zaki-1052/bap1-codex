@@ -1,2 +1,43 @@
 start 2026-12-19T21:21:30Z
 cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/v6_de.R
+DESeq2 reads all: sig 12024 (up 8214, down 3810); lab sig 13422; both sig same sign 11927; lab-only 1495; new-only 97; r(log2FC, lab Fold)=NA
+DESeq2 frags all: sig 11355 (up 7806, down 3549); lab sig 13422; both sig same sign 11218; lab-only 2204; new-only 137; r(log2FC, lab Fold)=NA
+DESeq2 reads autosomal: sig 11796 (up 8052, down 3744); lab sig 13161; both sig same sign 11701; lab-only 1460; new-only 95; r(log2FC, lab Fold)=NA
+DESeq2 frags autosomal: sig 11136 (up 7654, down 3482); lab sig 13161; both sig same sign 10999; lab-only 2162; new-only 137; r(log2FC, lab Fold)=NA
+
+norm factors (relative to library size):
+      library   date   geno lib_mapped nf_TMM nf_RLE
+       <char> <fctr> <fctr>      <int>  <num>  <num>
+ 1: ATACctrl1 250310   ctrl   61524375 0.7837 0.7881
+ 2: ATACctrl2 250310   ctrl   69734516 1.3002 1.3002
+ 3: ATACctrl3 250310   ctrl   30419104 0.7865 0.7874
+ 4: ATACctrl4 250731   ctrl   30103914 0.9341 0.9227
+ 5: ATACctrl5 250731   ctrl   28645610 0.8676 0.8587
+ 6: ATACctrl6 250731   ctrl   29754796 1.0630 1.0590
+ 7:  ATACmut1 250310    mut   88893443 0.9143 0.9218
+ 8:  ATACmut2 250310    mut   42093347 1.2528 1.2698
+ 9:  ATACmut3 250310    mut   28501722 1.2656 1.2696
+10:  ATACmut4 250731    mut   29535886 1.0043 1.0026
+11:  ATACmut5 250731    mut   27755422 1.0159 1.0127
+12:  ATACmut6 250731    mut   29862995 0.9792 0.9790
+TMM on peak counts: mean log2 norm factor mut - ctrl = +0.1781
+RLE on peak counts: mean log2 norm factor mut - ctrl = +0.1876
+      library   date   geno offset_libsize
+       <char> <fctr> <fctr>          <num>
+ 1: ATACctrl1 250310   ctrl        -0.3659
+ 2: ATACctrl2 250310   ctrl         0.3879
+ 3: ATACctrl3 250310   ctrl        -0.3732
+ 4: ATACctrl4 250731   ctrl        -0.0574
+ 5: ATACctrl5 250731   ctrl        -0.1584
+ 6: ATACctrl6 250731   ctrl         0.1440
+ 7:  ATACmut1 250310    mut        -0.1660
+ 8:  ATACmut2 250310    mut         0.3414
+ 9:  ATACmut3 250310    mut         0.3249
+10:  ATACmut4 250731    mut         0.0259
+11:  ATACmut5 250731    mut         0.0197
+12:  ATACmut6 250731    mut        -0.0324
+
+Per-library offset on the library-size scale (median over 37273 peaks with mean CPM>1):
+ pooled: mut-ctrl +0.156 (SE 0.147, Welch p 0.317; n 6 v 6) 
+ date 250310 : mut-ctrl +0.284 (SE 0.302, Welch p 0.409; n 3 v 3) 
+ date 250731 : mut-ctrl +0.028 (SE 0.091, Welch p 0.782; n 3 v 3) 
