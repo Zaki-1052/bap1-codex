@@ -5,6 +5,8 @@ Opus 5.5 investigation, December 19, 2026. Rerun guide: [REPRODUCE.md](REPRODUCE
 
 ![Main figure](figures/ub_composition_main.png)
 
+Second figure, Polycomb classes across assays: [PDF](figures/polycomb_classes.pdf) · [PNG](figures/polycomb_classes.png) · [code](code/figure_polycomb.py).
+
 ## Summary
 
 1. **The lab's percentile normalization lowers every mutant H2AK119ub library by about 17% (log2 −0.276; dates −0.17 to −0.44).** The script equalizes the 99th percentile of 50 bp bins across libraries. In mutants that percentile is dominated by gained peaks, including new peaks in control-quiet chromatin. On the resulting scale every class without gains appears to lose. H3K27me3-only domains change −0.435, quiet chromatin −0.436 and control active sites +0.06. These lab-scale values are the depth-scale values plus one constant per library, so they add no evidence about specificity. What they show is that the scale itself produces an apparent genome-wide loss. The script also differs from the Methods text. The plotted H3K27ac and H3K27me3 tracks carry date-paired offsets of +0.16 and +0.24 (pooled +0.20 and +0.22), again opposite to the change at their strongest peaks. Within each mark every track has an identical 99th percentile ([p99](results/p99_other_marks.tsv)). Verified by a delegated trace, my own recomputation from the plotted tracks (panel A) and an [adversarial reimplementation](../../reviews/opus_redteam/README.md).

@@ -1,0 +1,84 @@
+# research/investigations/ub_composition/code/figure_polycomb.py
+"""Second figure: Polycomb-related class shares across assays, and the H3K27me3 peak-selection check.
+
+Panels A-E: log2 mutant/control share per class; dots = numbered same-date pairs (RING1B: same-run pairs);
+bars = mean of pairs. Classes are control-defined (labels_50bp.npz) plus the adult DiffBind H2AK119ub
+up/down overlays and the Hox clusters (GENCODE Hox spans +/-10 kb). Sources:
+  adult H2AK119ub: results/library_shares.tsv (this study) and other_assays/results/hox_pair_effects.tsv
+  others: other_assays/results/unit_effects.tsv (route pairs, unique fragments, pair units) and hox_pair_effects.tsv
+Panel F: H3K27me3 domain-minus-quiet by region set and collection date (results/me3_selection_check.tsv).
+"""
+import numpy as np, pandas as pd
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+R = "/data2/codex/research/investigations/ub_composition/"
+BLUE, ORANGE, AQUA, GRAY, INK, INK2 = "#257de0", "#f47230", "#00b894", "#9a9a9a", "#191919", "#666666"
+plt.rcParams.update({"font.size": 8, "axes.edgecolor": "#bdbdbd", "axes.spines.top": False, "axes.spines.right": False,
+                     "xtick.color": INK2, "ytick.color": INK2, "axes.labelcolor": INK})
+CLS = [("me3_only", "H3K27me3-only domains"), ("hox", "Hox clusters"), ("ov_down", "DiffBind H2AK119ub down"),
+       ("ov_up", "DiffBind H2AK119ub up"), ("active", "Control active sites"), ("quiet", "Quiet chromatin")]
+hox = pd.read_csv(R + "other_assays/results/hox_pair_effects.tsv", sep="\t")
+U = pd.read_csv(R + "other_assays/results/unit_effects.tsv", sep="\t", dtype={"unit": str})
+U = U[(U.route == "pairs") & (U.dedup == "unique") & (U.unit_type == "pair")]
+
+def adult_ub():
+    L = pd.read_csv(R + "results/library_shares.tsv", sep="\t", dtype={"date": str})
+    L = L[L["mark"] == "H2AK119ubLate"].copy()
+    L["idx"] = L.public_name.str.extract(r"(\d+)$")[0]
+    out = {}
+    for c in ["me3_only", "ov_down", "ov_up", "active", "quiet"]:
+        vals = []
+        for i, g in L.groupby("idx"):
+            m, k = g[g.genotype == "mut"], g[g.genotype == "ctrl"]
+            vals.append(float(np.log2(m[f"s_{c}"].iloc[0] / k[f"s_{c}"].iloc[0])))
+        out[c] = np.array(vals)
+    out["hox"] = hox[hox.assay == "H2AK119ub_adult_reference"].log2_share_ratio.to_numpy()
+    return out
+
+def other(assay):
+    s = U[U.assay == assay]
+    out = {c: s[c].to_numpy(dtype=float) for c in ["me3_only", "ov_down", "ov_up", "active", "quiet"]}
+    out["hox"] = hox[hox.assay == assay].log2_share_ratio.to_numpy()
+    return out
+
+panels = [("A  Adult H2AK119ub (6 pairs)", adult_ub(), BLUE), ("B  P12 H2AK119ub (4 pairs)", other("H2AK119ub_P12"), BLUE),
+          ("C  Adult RING1B (4 pairs, raw shares)", other("RING1B_adult"), AQUA), ("D  Adult H3K27me3 (4 pairs)", other("H3K27me3_adult"), ORANGE),
+          ("E  P12 H3K27me3 (4 pairs)", other("H3K27me3_P12"), ORANGE)]
+fig, ax = plt.subplots(2, 3, figsize=(11.5, 6.8))
+rows = []
+for k, (title, data, col) in enumerate(panels):
+    a = ax.flat[k]
+    for i, (c, lab) in enumerate(CLS):
+        v = data[c]
+        a.scatter(v, np.full(v.size, i), s=13, color=col, alpha=0.5, linewidths=0, zorder=3)
+        a.plot([v.mean()] * 2, [i - 0.25, i + 0.25], color=col, lw=2.5, zorder=4)
+        rows.append({"panel": title, "class": lab, "mean": v.mean(), "min": v.min(), "max": v.max(), "n_units": v.size})
+    a.axvline(0, color=GRAY, lw=0.8)
+    a.set_yticks(range(len(CLS)), [l for _, l in CLS] if k % 3 == 0 else [""] * len(CLS))
+    a.invert_yaxis()
+    a.set_xlim(-1.45, 1.15)
+    a.set_title(title, loc="left", fontsize=9, color=INK)
+    a.set_xlabel("log2 mutant / control share")
+# F
+S = pd.read_csv(R + "results/me3_selection_check.tsv", sep="\t")
+names = {"ctrl_adult": "Adult control peaks", "me3late2022": "2022 peak regions", "p12_ctrl": "P12 control peaks", "mut_adult": "Mutant-defined peaks (mirror)"}
+f = ax.flat[5]
+for i, (k_, lab) in enumerate(names.items()):
+    v = S[S["set"] == k_].domain_minus_quiet.to_numpy()
+    f.scatter(v, np.full(v.size, i), s=16, color=ORANGE, alpha=0.6, linewidths=0, zorder=3)
+    f.plot([v.mean()] * 2, [i - 0.25, i + 0.25], color=ORANGE, lw=2.5)
+f.axvline(0, color=GRAY, lw=0.8)
+f.set_yticks(range(4), list(names.values()))
+f.yaxis.tick_right(); f.spines["right"].set_visible(False)
+f.invert_yaxis()
+f.set_xlim(-0.6, 0.1)
+f.set_xlabel("H3K27me3 domains minus quiet (log2)")
+f.set_title("F  Adult H3K27me3 loss by region set", loc="left", fontsize=9, color=INK)
+f.text(0.01, -0.2, "Dots: 3 collection dates", transform=f.transAxes, fontsize=6.5, color=INK2)
+fig.text(0.01, 0.005, "Classes defined from adult control peaks; DiffBind overlays from adult H2AK119ub calls. Shares are relative to each library's readable fragments; no absolute scale.",
+         fontsize=6.5, color=INK2)
+fig.tight_layout(rect=(0, 0.02, 1, 1), h_pad=2.2, w_pad=1.2)
+for ext in ["pdf", "png"]:
+    fig.savefig(R + f"figures/polycomb_classes.{ext}", dpi=200)
+pd.DataFrame(rows).to_csv(R + "results/figure_polycomb_data.tsv", sep="\t", index=False)
+print(pd.DataFrame(rows).round(3).to_string(index=False))

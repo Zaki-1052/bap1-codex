@@ -64,6 +64,15 @@ In ESCs, spike-in calibrated studies found a genome-wide rise in which Polycomb 
 | C | Domains minus each comparator, read from the underlying tables. |
 | D | Activity scaling at control H3K27ac elements. The level comes from one H3K27ac collection date and the H3K27ac change from the others. |
 
+### Polycomb classes across assays
+
+![Polycomb classes](investigations/ub_composition/figures/polycomb_classes.png)
+
+[PDF](investigations/ub_composition/figures/polycomb_classes.pdf) · [Code](investigations/ub_composition/code/figure_polycomb.py) · [Data](investigations/ub_composition/results/figure_polycomb_data.tsv).
+- **A–E.** Class shares by assay; dots are same-date pairs. RING1B is shown as raw shares; [other_assays/](investigations/ub_composition/other_assays/README.md) gives its signal-fraction-scaled values.
+- **F.** Adult H3K27me3 domain loss with region sets not called from the compared libraries.
+- **P12 versus adult at Hox.** At P12, H3K27me3 also falls at Hox (−0.42) and in domains (−0.34). In adults it is retained at Hox (−0.07).
+
 ## Findings in detail
 
 Methods, tables, every check and the agents' reports are in [the investigation README](investigations/ub_composition/README.md). All values are log2 mutant/control unless stated.
