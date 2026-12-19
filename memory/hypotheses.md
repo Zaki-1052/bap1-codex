@@ -680,3 +680,17 @@ All units checked existing results after their outcomes were known. Numbers comp
 - A10: genotype-associated chr8 windows span 33–71 Mb, with the tightly Cre-linked core at about 47.5–69 Mb. The RNA test is underpowered (OR 1.62, CI 0.77–3.08), not a null. snp_blocks is verified.
 - A21: the adult H2AK119ub scale spans −0.28 to +0.38 for methods that do not rely on background bounds, and +0.65 with them. norm_compare is verified.
 - All units and verifiers are finished. No verifier refuted a finding. The report and summary were revised accordingly (69 verified replacements).
+
+### A22. Do PRC2 components move to sites gaining H2AK119ub beyond what acetylation loss explains? (post-handoff extension, 23:10 UTC)
+
+**Why now.** The closing audit (A3) found that the H3K27me3 gain at active sites gaining H2AK119ub is associated with H2AK119ub gain and with H3K27ac loss in comparable measure. H3K27me3 cannot separate the two. An unused panel can: the 260522 preparation of EZH2, SUZ12, JARID2 and RING1B CUT&RUN, two controls and two mutants each, adult Bap1 Math1-Cre cerebellum, `/media/rs_256/normalization/sorted_260522_index_{29..44}_*`. Nobody has analyzed it (not Astra, not Opus). JARID2 binds H2AK119ub and recruits PRC2.2, so it is the direct readout of the H2AK119ub-dependent recruitment hypothesis.
+
+**What I had seen.** Only file names, the floxed-core counts from the genotype sweep (mutants 0–1 core reads, controls 2–5; sparse but consistent with labels) and the fact that `_norm.bw` base tracks are RPKM. No signal from these tracks was examined before these predictions.
+
+**Predictions (recorded before computing).** All are within-library share contrasts, so the percentile scale does not enter (base `_norm.bw` tracks).
+- **P1, H2AK119ub-dependent PRC2.2 recruitment.** JARID2 share at control active sites overlapping DiffBind H2AK119ub-up peaks rises more in mutants than at active sites without a call, in both pairs. The excess survives balancing on control H3K27ac level and H3K27ac change. It is at least as large for JARID2 as for SUZ12 and EZH2.
+- **P2, acetylation-loss account.** At equal H2AK119ub change, PRC2 component gain tracks H3K27ac loss as strongly as it tracks H2AK119ub gain (as H3K27me3 did).
+- **P3, RING1B replication.** RING1B share at ub-up sites rises relative to unmarked chromatin in both 260522 pairs, as in the 260810 pairs.
+- **P4, domains.** PRC2 component share in H3K27me3-only domains falls in mutants, mirroring H3K27me3 share. This is a share statement; it does not establish a per-nucleus change.
+
+**Limits stated in advance.** n = 2 pairs from one preparation; bigwig RPKM rather than fragments (duplicates included); IP efficiency may differ between libraries; JARID2 also binds other contexts. A positive P1 would be an association consistent with recruitment, not a demonstration of it.
