@@ -87,7 +87,7 @@ Destination verified at 10:00 UTC. Sent:
 | 12:51 | Correction, in that thread | `1797684676.293359` |
 | 21:25 | `/data/fastq` notice | `1797715509.064979` |
 | 23:01 | Correction to the 21:25 notice, in its thread | `1797721286.737989` |
-| ~23:10 | Final handoff, new message | ID recorded in commit log |
+| 23:04 | Final handoff, new message (delivery verified by read-back) | `1797721460.017269` |
 
 Zara forwarded the first two to Cole; his answers are in `memory/pi_notes.md`.
 
