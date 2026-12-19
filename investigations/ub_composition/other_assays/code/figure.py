@@ -60,6 +60,7 @@ def main():
         ax.axvline(6.5, color=GREY, lw=0.5, ls=":")
         ax.set_title(title, fontsize=9)
         ax.set_ylim(-1.35, 1.15)
+        ax.set_xlim(-0.6, len(TOP) - 0.4)
         ax = axes[1, j]
         ax.axhline(0, color=GREY, lw=0.8, zorder=0)
         dsub = D[D.assay == key]
@@ -73,6 +74,7 @@ def main():
         ax.set_xticklabels(BOT_LAB, fontsize=6.5, rotation=90)
         ax.axvline(3.5, color=GREY, lw=0.5, ls=":")
         ax.set_ylim(-1.5, 1.8)
+        ax.set_xlim(-0.6, len(BOT) - 0.4)
         for a in axes[:, j]:
             for sp in ["top", "right"]:
                 a.spines[sp].set_visible(False)
@@ -82,7 +84,7 @@ def main():
     axes[0, 0].set_ylabel("log2 (mutant share / control share)", fontsize=8)
     axes[1, 0].set_ylabel("log2 (R_class / R_quiet)\nchange beyond a uniform\nsignal-to-noise scaling", fontsize=8)
     fig.suptitle("Unique MAPQ≥30 autosomal fragments in adult-control-defined classes. Dots: numbered control/"
-                 "mutant pairs. Bars: mean. Hollow grey: control enrichment <1.5x territory in some pair (diagnostic not read).",
+                 "mutant pairs. Bars: mean. Bottom row: hollow grey = pair of a class below 1.5x territory in another pair; empty = not read in any pair.",
                  fontsize=8.5)
     fig.tight_layout(rect=[0, 0, 1, 0.96])
     out = HERE / "figures/class_shares"

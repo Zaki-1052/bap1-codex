@@ -83,11 +83,15 @@ def process(r, threads):
     run_id = r.run_accession
     done = RECORDS / f"{run_id}_complete.json"
     dest = FRAGS / f"{run_id}.parquet"
-    if done.exists():
+    if done.exists() and dest.exists():
         prior = json.loads(done.read_text())
         assert prior["sha256"] == sha256(dest)
         log("verified previous output", run_id)
         return
+    if done.exists():
+        # The record survives but the parquet was removed (this happened on 2026-12-19). Regenerate and
+        # compare the new hash with the recorded one at the end.
+        log("record present but parquet missing; regenerating", run_id)
     assert r.filename1 == r.public_name + "R1.fastq.gz" and r.filename2 == r.public_name + "R2.fastq.gz"
     assert r.tissue == "cerebellum" and r.library_layout == "PAIRED" and "CUT&RUN" in r.comment
     folder = WORKDIR / run_id
@@ -95,7 +99,7 @@ def process(r, threads):
     fq = [folder / "in1.fq.gz", folder / "in2.fq.gz"]
     bam = folder / "aligned.bam"
     packed = folder / "pairs.bin"
-    if not (folder / "bowtie2.done").exists():
+    if not ((folder / "bowtie2.done").exists() and bam.exists()):
         for i in (1, 2):
             fetch(fq[i - 1], getattr(r, f"url{i}"), int(getattr(r, f"size{i}")), getattr(r, f"md5{i}"))
         info = folder / "fastp.json"
@@ -138,6 +142,12 @@ def process(r, threads):
                  bowtie2_log=(folder / "bowtie2.log").read_text())
     assert counts["all_pairs"] == stats["fastp_pairs"], (counts, stats["fastp_pairs"])
     RECORDS.mkdir(parents=True, exist_ok=True)
+    if done.exists():
+        prior = json.loads(done.read_text())
+        if prior["sha256"] != stats["sha256"]:
+            (RECORDS / f"{run_id}_regenerated.json").write_text(json.dumps(stats, indent=2))
+            raise RuntimeError(f"regenerated parquet differs from the recorded one for {run_id}")
+        log("regenerated parquet matches the recorded sha256", run_id)
     done.write_text(json.dumps(stats, indent=2))
     packed.unlink()
     log("complete", run_id, counts)

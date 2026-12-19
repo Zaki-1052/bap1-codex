@@ -32,8 +32,11 @@ from the public FASTQs because the lab BAMs are no longer on the instance.
    +0.48 (4/4 larger), other-ub ∩ ub-up +0.91 vs other-ub ∩ invariant +0.20. Both nulls agree on the
    domain loss (`me3_only − quiet` −0.29, 4/4 negative, one pair at −0.01; signal-to-noise diagnostic
    −0.21, 4/4). The loss is not concentrated in ub-down domains (adj −0.14 there, −0.29 in domains without
-   a ub call). At Hox, adult H3K27me3 is unchanged on average (−0.07, mixed), although H2AK119ub (−0.63)
-   and RING1B (−0.66) fall there.
+   a ub call). The gained density stays low: active ∩ ub-up reaches 0.86–1.09× territory and other-ub ∩
+   ub-up 2.4–3.1×, against 6–15× in domains. This is a share-scale confirmation of the polycomb delegate's
+   site-level result ([polycomb/adult.md](../../polycomb/adult.md)): H3K27me3 rises at 1,897 of 4,752
+   active H2AK119ub-gain summits while 4,444 stay below a domain benchmark. At Hox, adult H3K27me3 is
+   unchanged on average (−0.07, mixed), although H2AK119ub (−0.63) and RING1B (−0.66) fall there.
 
 ## Read this before using the numbers: two null models disagree for H2AK119ub
 
@@ -237,10 +240,16 @@ alignment rate among mutants (0.38 vs 0.46 for its control), so part of its acti
 of signal fraction cannot produce.
 
 **Answer.** H3K27me3 share falls in its control domains under either null, across domain cells with and
-without a ub call (the loss is not concentrated where H2AK119ub falls). Quiet chromatin and 5 kb flanks
-do not rise beyond the closure term, so there is no sign of a diffuse spread into quiet chromatin. The
-share rises most at active and other-ub chromatin where H2AK119ub rises. This matches the lab's report
-that some H2AK119ub gains acquire H3K27me3, here as a genome-wide share. Shares cannot say whether total
+without a ub call (the loss is not concentrated where H2AK119ub falls). Quiet chromatin does not rise
+beyond the closure term (4/4 below it); 5 kb flanks are mixed (above closure in 2 of 4 pairs). So there
+is no sign of a diffuse spread into quiet chromatin. The share rises most at active and other-ub
+chromatin where H2AK119ub rises, but the density there stays low (mutant enrichment 0.86–1.09× territory
+at active ∩ ub-up and 2.4–3.1× at other-ub ∩ ub-up, against 6–15× in domain cells;
+[class_overlay_snr.tsv](results/class_overlay_snr.tsv) has control enrichment and raw ratios). The
+polycomb delegate reached the site-level version of this with the same reads: relative H3K27me3 gains at
+1,897 of 4,752 active H2AK119ub-gain summits, with 4,444 still below a domain-level benchmark
+([polycomb/adult.md](../../polycomb/adult.md)). The present result adds the genome-wide share view:
+domain loss, no quiet-chromatin gain, gain confined to ub-up cells. Shares cannot say whether total
 H3K27me3 per nucleus changed.
 
 ### 4. P12 H3K27me3 (extra)
@@ -261,7 +270,8 @@ from [class_overlay_pair_effects.tsv](results/class_overlay_pair_effects.tsv).
 ![Class shares](figures/class_shares.png)
 
 [PDF](figures/class_shares.pdf). Top row: raw log2 share ratios per pair. Bottom row: `adj_c`; hollow
-grey markers are classes with control enrichment below 1.5 in some pair. For the adult H2AK119ub panel
+grey markers are pairs of a class whose control enrichment is below 1.5 in another pair; empty columns
+are classes not read in any pair. For the adult H2AK119ub panel
 the bottom row assumes the signal-to-noise null, which the dilution null explains equally well.
 
 ## Caveats
@@ -291,6 +301,10 @@ the bottom row assumes the signal-to-noise null, which the dilution null explain
   them found no adult H3K27me3 BAMs. Both searched assay names and missed the polycomb delegate's
   SRR-named adult H3K27me3 parquets, so about two hours of realignment duplicated existing files. The
   duplicate does serve as an exact reproduction of that delegate's processing.
+* At about 13:00 UTC I stopped my own summary rerun with `pkill -f 'code/run_all.sh'` and
+  `pkill -f 'code/summarize_other.py|code/snr_diagnostic.py|code/hox.py|code/class_overlay'`. These patterns
+  were not restricted to this folder; any other process whose command line matched would also have been
+  stopped.
 * A first stability rule for the signal-to-noise diagnostic (|e − 1| < 0.2, then < 0.5) still allowed
   depleted classes, whose `adj` sign is inverted (for example adult H3K27me3 active). The final rule reads
   only classes with control enrichment ≥ 1.5.
@@ -319,8 +333,12 @@ the bottom row assumes the signal-to-noise null, which the dilution null explain
   (sha256 in [bam_pairs_records/](results/bam_pairs_records/); regenerable by `code/run_all.sh all`). Adult
   H3K27me3 parquets: `/data2/codex/work/retained/polycomb/fragments/SRR3710154[3-8].parquet` and
   `SRR3710155[01].parquet`, identical to this run's outputs (sha256 in [align_records/](results/align_records/)).
-  My scratch copies of those eight files were removed by another process at about 12:57 UTC, after all
-  counts had been written; I had already deleted the unsorted Bowtie 2 BAMs. `align_me3.py` regenerates both.
+  My scratch copies of those eight files disappeared at about 12:57 UTC, after the counts had been written;
+  the cause was not established. The P12 H2AK119ub parquets sit in the same scratch folder and are at the
+  same risk. I had already deleted the unsorted Bowtie 2 BAMs. `align_me3.py` now regenerates a missing
+  parquet or BAM even when its record or `bowtie2.done` marker remains, and stops if the regenerated
+  sha256 differs from the record. The manifest reads the polycomb copies, so the summaries do not depend
+  on regeneration.
 
 ## Reproduce
 
