@@ -5,6 +5,10 @@
 
 [What differs between the two references](README.md) · [Choice of studies before paired results](plan.md) · [Original preparation](../fragments/README.md).
 
+## H2AK119ub in Bap1 mice
+
+[All 12 numbered libraries and remapping six on identical fragments](ubiquitin.md) · [Figure](figures/matched_reads.pdf). The calibrated raw-change comparison gives −7.46 and +7.36 points in total modified CG at similar H2AK119ub increases. The higher H3K4me3 and RING1B and lower H3K27ac groups were selected in other experiments. Both additional reference mappings and disjoint H2AK119ub library comparisons support this distinction between the groups. Disjoint selections do not equalize all remaining signal in the held-out libraries.
+
 ## H3K27ac in Bap1 mice
 
 I kept the same reads in four existing libraries, controls and mutants 1 and 2, spanning two collections. Both are male pairs at P68 and P63. The laboratory-reference data for [all five adult pairs](../fragments/README.md) give a change of −0.518 [−0.690,−0.345] in the relative signal at 5,524 late and 4,986 early H3K27ac sites defined from [Frank et al.](../development/README.md). Here is the same ratio on the paired subset, using the log₂ of the mean retained fragments per late site divided by the mean per early site in the same library. The common scale cancels. This is a technical comparison, with only two biological pairs.

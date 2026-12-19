@@ -1,0 +1,125 @@
+2026-12-19T06:40:43Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/granule_dna/lambda_qc.py --workers 6 
+83064e5ebff9f61820a8d2e66e4ed562aed2f8b78a6009dd2c409ae8f1379659  research/investigations/granule_dna/lambda_qc.py
+/data2/codex/work/retained/sequence/gu/stream_controls 64657877f527f58304216feaa64e175ef15728f4c3f9deb2da74934e3713b036
+/data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa 95a9cf713c28f90f372b9ef368e95d277fdec4ecd27a9ea4bddfbae558162990
+/data2/codex/research/investigations/sequence/stream.py d011544d15b06b40cc8b048f8a37bc83893daf6aae6d8c7e6b9355f57de5b849
+/data2/codex/research/investigations/sequence/stream_controls.cpp cf4fae8c425b3a3f018d8aee0155194b35f0c66b2afeec8f8696d800e3be9605
+/data2/codex/research/investigations/sequence/check_em.cpp 3e528273ae9b3eedaf250bd9aa538b2328064f128c46cc77ea0f572395960885
+/data2/codex/research/investigations/granule_dna/results/runs.tsv b0404651eb68fb1a94eae25dc1a6cf9b968fb7a3523b88bc18e06b795976ca3d
+2026-12-19T06:40:44.300683+00:00 2026-12-19T06:40:44.300842+00:00/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318576/SRR38318576 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading2026-12-19T06:40:44.300931+00:00   /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318575/SRR38318575 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318574/SRR38318574 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading ||  /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318575 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318575_prefix/raw
+/data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318576 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318576_prefix/raw/data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318574 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318574_prefix/raw
+
+2026-12-19T06:40:44.302235+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318577/SRR38318577 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318577 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318577_prefix/raw
+2026-12-19T06:40:44.303009+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318578/SRR38318578 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318578 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318578_prefix/raw2026-12-19T06:40:44.303483+00:00
+ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318573/SRR38318573 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318573 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318573_prefix/raw
+2026-12-19T06:41:53.401518+00:00 SRR38318576_prefix status 0 0 elapsed 69.1
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318576 2000000   phage_lambda        0  1225  1201     797
+SRR38318576 2000000   phage_lambda        1  1194  1157     739
+SRR38318576 2000000 plasmid_puc19c        0     0     0       0
+SRR38318576 2000000 plasmid_puc19c        1     0     0       0
+2026-12-19T06:41:53.423945+00:00 SRR38318578_prefix status 0 0 elapsed 69.1
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318578 2000000   phage_lambda        0   655   643     485
+SRR38318578 2000000   phage_lambda        1   629   603     445
+SRR38318578 2000000 plasmid_puc19c        0     0     0       0
+SRR38318578 2000000 plasmid_puc19c        1     0     0       0
+2026-12-19T06:41:53.846649+00:00 SRR38318573_prefix status 0 0 elapsed 69.5
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318573 2000000   phage_lambda        0  1275  1223    1002
+SRR38318573 2000000   phage_lambda        1  1076  1074     828
+SRR38318573 2000000 plasmid_puc19c        0     1     1       1
+SRR38318573 2000000 plasmid_puc19c        1     0     0       0
+2026-12-19T06:41:53.948143+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318579/SRR38318579 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318579 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318579_prefix/raw
+2026-12-19T06:41:54.001866+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318580/SRR38318580 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR38318580 1 2000000 /data2/codex/work/scratch/granule_dna/controls/SRR38318580_prefix/raw
+2026-12-19T06:41:54.009195+00:00 SRR38318577_prefix status 0 0 elapsed 69.7
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318577 2000000   phage_lambda        0   654   635     492
+SRR38318577 2000000   phage_lambda        1   599   573     426
+SRR38318577 2000000 plasmid_puc19c        0     0     0       0
+SRR38318577 2000000 plasmid_puc19c        1     0     0       0
+2026-12-19T06:41:54.507506+00:00 SRR38318575_prefix status 0 0 elapsed 70.2
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318575 2000000   phage_lambda        0  1165  1150     778
+SRR38318575 2000000   phage_lambda        1  1159  1145     734
+SRR38318575 2000000 plasmid_puc19c        0     0     0       0
+SRR38318575 2000000 plasmid_puc19c        1     0     1       0
+2026-12-19T06:41:55.119547+00:00 SRR38318574_prefix status 0 0 elapsed 70.8
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318574 2000000   phage_lambda        0  1307  1270    1019
+SRR38318574 2000000   phage_lambda        1  1200  1149     893
+SRR38318574 2000000 plasmid_puc19c        0     0     0       0
+SRR38318574 2000000 plasmid_puc19c        1     0     0       0
+2026-12-19T06:42:59.784797+00:00 SRR38318580_prefix status 0 0 elapsed 65.8
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318580 2000000   phage_lambda        0   952   941     684
+SRR38318580 2000000   phage_lambda        1   900   856     628
+SRR38318580 2000000 plasmid_puc19c        0     0     0       0
+SRR38318580 2000000 plasmid_puc19c        1     0     0       0
+2026-12-19T06:43:01.315583+00:00 SRR38318579_prefix status 0 0 elapsed 67.4
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR38318579 2000000   phage_lambda        0   962   926     707
+SRR38318579 2000000   phage_lambda        1   834   818     605
+SRR38318579 2000000 plasmid_puc19c        0     0     0       0
+SRR38318579 2000000 plasmid_puc19c        1     0     0       0
+age chem         run        gsm rule strand context   spots  lambda_fragments  support  sites  calls  retained      pct
+ P7   BS SRR38318573 GSM9705183 both   both      CH 2000000              1830     1830  16526  50691       612 1.207315
+ P7   BS SRR38318573 GSM9705183 both   both      CG 2000000              1830     1820   5744  17887       222 1.241125
+ P7   BS SRR38318574 GSM9705183 both   both      CH 2000000              1912     1912  16353  51850       510 0.983607
+ P7   BS SRR38318574 GSM9705183 both   both      CG 2000000              1912     1897   5670  17935       176 0.981321
+ P7 OxBS SRR38318575 GSM9705184 both   both      CH 2000000              1512     1512  15033  36601       276 0.754078
+ P7 OxBS SRR38318575 GSM9705184 both   both      CG 2000000              1512     1488   5290  13774       127 0.922027
+ P7 OxBS SRR38318576 GSM9705184 both   both      CH 2000000              1536     1536  15037  37469       267 0.712589
+ P7 OxBS SRR38318576 GSM9705184 both   both      CG 2000000              1536     1519   5300  13272       113 0.851417
+P21   BS SRR38318577 GSM9705185 both   both      CH 2000000               918      918  13378  26781       225 0.840148
+P21   BS SRR38318577 GSM9705185 both   both      CG 2000000               918      912   4669   9517        96 1.008721
+P21   BS SRR38318578 GSM9705185 both   both      CH 2000000               930      930  13446  27007       352 1.303366
+P21   BS SRR38318578 GSM9705185 both   both      CG 2000000               930      922   4651   9173       102 1.111959
+P21 OxBS SRR38318579 GSM9705186 both   both      CH 2000000              1312     1312  14259  31736       375 1.181623
+P21 OxBS SRR38318579 GSM9705186 both   both      CG 2000000              1312     1301   5052  11715       167 1.425523
+P21 OxBS SRR38318580 GSM9705186 both   both      CH 2000000              1312     1312  14539  31225       438 1.402722
+P21 OxBS SRR38318580 GSM9705186 both   both      CG 2000000              1312     1299   5123  11494       187 1.626936
+age chem      rule strand context  calls  retained      pct
+ P7   BS      both   both      CH 102541      1122 1.094196
+ P7   BS      both   both      CG  35822       398 1.111049
+ P7   BS       Q30   both      CH  97995      1074 1.095974
+ P7   BS       Q30   both      CG  34593       376 1.086925
+ P7   BS        R1   both      CH  74347       647 0.870244
+ P7   BS        R1   both      CG  25924       205 0.790773
+ P7   BS        R2   both      CH  72326       999 1.381246
+ P7   BS        R2   both      CG  25634       362 1.412187
+ P7   BS endpoints   both      CH  98222      1086 1.105659
+ P7   BS endpoints   both      CG  34342       388 1.129812
+ P7 OxBS      both   both      CH  74070       543 0.733090
+ P7 OxBS      both   both      CG  27046       240 0.887377
+ P7 OxBS       Q30   both      CH  71706       526 0.733551
+ P7 OxBS       Q30   both      CG  26320       232 0.881459
+ P7 OxBS        R1   both      CH  57902       373 0.644192
+ P7 OxBS        R1   both      CG  21129       156 0.738322
+ P7 OxBS        R2   both      CH  56799       504 0.887340
+ P7 OxBS        R2   both      CG  20930       219 1.046345
+ P7 OxBS endpoints   both      CH  70365       513 0.729056
+ P7 OxBS endpoints   both      CG  25653       229 0.892683
+P21   BS      both   both      CH  53788       577 1.072730
+P21   BS      both   both      CG  18690       198 1.059390
+P21   BS       Q30   both      CH  51331       564 1.098751
+P21   BS       Q30   both      CG  17991       188 1.044967
+P21   BS        R1   both      CH  37422       323 0.863129
+P21   BS        R1   both      CG  13005       105 0.807382
+P21   BS        R2   both      CH  36307       458 1.261465
+P21   BS        R2   both      CG  12837       169 1.316507
+P21   BS endpoints   both      CH  51625       570 1.104116
+P21   BS endpoints   both      CG  17928       196 1.093262
+P21 OxBS      both   both      CH  62961       813 1.291276
+P21 OxBS      both   both      CG  23209       354 1.525270
+P21 OxBS       Q30   both      CH  61011       783 1.283375
+P21 OxBS       Q30   both      CG  22627       347 1.533566
+P21 OxBS        R1   both      CH  49722       504 1.013636
+P21 OxBS        R1   both      CG  18331       217 1.183787
+P21 OxBS        R2   both      CH  48797       754 1.545177
+P21 OxBS        R2   both      CG  18242       329 1.803530
+P21 OxBS endpoints   both      CH  60106       772 1.284398
+P21 OxBS endpoints   both      CG  22087       331 1.498619
+exit 0 at 2026-12-19T06:43:01Z

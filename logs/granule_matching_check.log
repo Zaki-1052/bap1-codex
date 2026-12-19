@@ -1,0 +1,31 @@
+2026-12-19T06:42:11Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/granule_dna/overlap_age.py 
+043142c2368bed76227c061d756a9b0620975b14cde2d18b33e351b5ae9c61f5  research/investigations/granule_dna/overlap_age.py
+Inputs a7735d7048c97d3dc38a0d2d630f1e9bdbe5ac6371b8553b2453c0b51a9988f8 7c8ecb7c8f2fe9a7dd5fab61b6be2d2f73949e2e2c0817236e5967c3f1f70fdb b113e161a59f2407d977e097e885c60fc74efca8ce2b2aa3b5656a2a1fcc949d
+11 15
+12 15
+21 15
+22 15
+field                H       M  M_minus_H       T  untyped
+effect                                                    
+Laas_P21        1.4287  3.9089     2.4802  5.3375   0.0000
+Laas_P7        -0.0641 -0.3698    -0.3057 -0.4339   0.0000
+Laas_age        1.4928  4.2787     2.7859  5.7714   0.0000
+adult_effect   -0.4920 -0.9987    -0.5067 -1.4912  -0.0005
+adult_mutant    1.9744  0.5502    -1.4242  2.5197  -0.0050
+age_difference -0.6142  3.5448     4.1591  2.9403   0.0097
+evoC_P12        0.3595  0.8151     0.4557  1.1797   0.0052
+evoC_adult      2.4665  1.5489    -0.9175  4.0109  -0.0045
+evoC_age        2.1070  0.7338    -1.3732  2.8312  -0.0097
+group  minimum    rule         effect     field  n_min  n_max  estimate      lo      hi     s11     s12     s21     s22
+ gain        1   slope age_difference M_minus_H  45258  47642    4.1591  3.5039  4.8143  4.0193  4.1464  4.2614  4.2092
+ gain        1  strong age_difference M_minus_H  10465  11005   11.1380  8.2394 14.0365 10.5357 10.8384 11.6342 11.5435
+ gain        1 aligned age_difference M_minus_H   8835   9269    8.7040  6.1849 11.2232  8.2518  8.3527  9.0644  9.1473
+ gain        2   slope age_difference M_minus_H  10056  10623    4.0526  2.8487  5.2565  4.0720  3.6641  4.5291  3.9452
+ gain        2  strong age_difference M_minus_H   2231   2357   11.4524  8.0661 14.8388 11.4165 11.7958 11.2887 11.3087
+ gain        2 aligned age_difference M_minus_H   1999   2092   11.0347  7.3611 14.7084 11.7144  9.4497 12.5857 10.3891
+ gain        3   slope age_difference M_minus_H   1171   1230    3.2220 -0.9495  7.3936  3.5858  2.2857  4.0945  2.9222
+ gain        3  strong age_difference M_minus_H    243    261    5.0673 -6.1341 16.2687  5.3573  5.6091  3.3415  5.9612
+ gain        3 aligned age_difference M_minus_H    230    240    6.5296 -4.5209 17.5801  5.7736  9.4841  5.9919  4.8689
+exit 0 at 2026-12-19T06:42:27Z

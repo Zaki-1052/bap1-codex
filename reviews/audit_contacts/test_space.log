@@ -1,0 +1,152 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] regioneR_1.38.0      GenomicRanges_1.58.0 GenomeInfoDb_1.42.0 
+[4] IRanges_2.40.0       S4Vectors_0.44.0     BiocGenerics_0.52.0 
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-3                jsonlite_2.0.0             
+ [3] compiler_4.4.2              rjson_0.2.23               
+ [5] crayon_1.5.3                SummarizedExperiment_1.36.0
+ [7] Biobase_2.66.0              Rsamtools_2.22.0           
+ [9] bitops_1.0-9                Biostrings_2.74.0          
+[11] GenomicAlignments_1.42.0    parallel_4.4.2             
+[13] fastmap_1.2.0               BiocParallel_1.40.0        
+[15] yaml_2.3.10                 lattice_0.22-6             
+[17] R6_2.6.1                    XVector_0.46.0             
+[19] S4Arrays_1.6.0              curl_6.2.2                 
+[21] XML_3.99-0.17               DelayedArray_0.32.0        
+[23] MatrixGenerics_1.18.0       GenomeInfoDbData_1.2.13    
+[25] rlang_1.1.6                 cachem_1.1.0               
+[27] cli_3.6.5                   memoise_2.0.1              
+[29] SparseArray_1.6.0           BSgenome_1.74.0            
+[31] zlibbioc_1.52.0             grid_4.4.2                 
+[33] rtracklayer_1.66.0          codetools_0.2-20           
+[35] abind_1.4-8                 RCurl_1.98-1.16            
+[37] restfulr_0.0.15             httr_1.4.7                 
+[39] matrixStats_1.5.0           tools_4.4.2                
+[41] BiocIO_1.16.0               UCSC.utils_1.2.0           
+getGenomeAndMask 
+Memoised Function:
+function (genome, mask = NULL) 
+{
+    if (is.character(genome)) {
+        genome <- characterToBSGenome(genome)
+    }
+    if (is(genome, "MaskedBSgenome") && is.null(mask)) {
+        mask <- getMask(genome)
+    }
+    else {
+        mask <- try(exp = toGRanges(mask), silent = TRUE)
+        if (!(is(mask, "GenomicRanges"))) {
+            mask <- toGRanges(data.frame(chr = character(), start = numeric(), 
+                end = numeric()))
+        }
+    }
+    genome <- getGenome(genome)
+    seqlevels(mask) <- seqlevels(genome)
+    levels(seqnames(mask)) <- seqlevels(genome)
+    return(list(mask = mask, genome = genome))
+}
+<environment: namespace:regioneR>
+getGenome 
+Memoised Function:
+function (genome) 
+{
+    if (!hasArg(genome)) {
+        stop("No genome was specified. genome is a required parameter")
+    }
+    if (is(genome, "GRanges")) {
+        return(genome)
+    }
+    if (is.character(genome)) {
+        genome <- characterToBSGenome(genome)
+    }
+    if (is(genome, "BSgenome")) {
+        ss <- GenomeInfoDb::seqinfo(genome)
+        return(toGRanges(as.character(ss@seqnames), 1, as.numeric(ss@seqlengths), 
+            genome = genome))
+    }
+    if (is(genome, "data.frame") && dim(genome)[2] == 2) {
+        return(toGRanges(genome[, 1], 1, as.numeric(genome[, 
+            2])))
+    }
+    if (is(genome, "data.frame") && dim(genome)[2] == 3) {
+        return(toGRanges(genome))
+    }
+    warning("Genome format not identified. Trying to to transform with toGRanges.")
+    return(toGRanges(genome))
+}
+<environment: namespace:regioneR>
+randomizeFastWithNoOverlappingControl 
+function (A, genome, mask, max.retries = 5, ...) 
+{
+    gam <- getGenomeAndMask(genome = genome, mask = mask)
+    genome <- toDataframe(genome)
+    genome$chr <- as.character(genome$chr)
+    mask.chr <- as.character(seqnames(mask))
+    mask.start <- start(mask)
+    mask.end <- end(mask)
+    chrs <- as.numeric(genome$end)
+    chrs <- cumsum(chrs)
+    genome.length <- chrs[length(chrs)]
+    getValidReg <- function(reg.width) {
+        reg.start <- round(runif(1) * (genome.length - reg.width))
+        num.chr.start <- which(chrs >= reg.start)[1]
+        num.chr.end <- which(chrs >= reg.start + reg.width)[1]
+        if (num.chr.start != num.chr.end) {
+            return(NA)
+        }
+        if (num.chr.start > 1) 
+            reg.start <- reg.start - chrs[num.chr.start - 1]
+        reg.end <- reg.start + reg.width
+        chr <- genome[num.chr.start, 1]
+        if (any(mask.chr == chr & mask.start < reg.end & mask.end > 
+            reg.start)) {
+            return(NA)
+        }
+        return(list(chr = chr, start = reg.start, end = reg.end))
+    }
+    reg.widths <- width(A) - 1
+    rand.reg.list <- lapply(reg.widths, getValidReg)
+    retries <- 0
+    nas <- which(is.na(rand.reg.list))
+    while (length(nas) > 0 & retries < max.retries) {
+        rand.reg.list[nas] <- lapply(reg.widths[nas], getValidReg)
+        retries <- retries + 1
+        nas <- which(is.na(rand.reg.list))
+    }
+    return(rand.reg.list)
+}
+<bytecode: 0x56095f15d8d0>
+<environment: namespace:regioneR>
+n intervals 76172 pooled bp 181479731 
+      n overlap  inside    mask   loops 
+   4994    4994    4965       0     259 
+        [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9] [,10] [,11] [,12]
+n       4994 4994 4994 4994 4994 4994 4994 4994 4994  4994  4994  4994
+overlap  663  641  636  614  605  660  635  630  585   631   576   645
+inside   118  112  120  118  137  129   97  119  103   122   109   125
+mask     276  239  242  254  250  216  264  260  242   262   219   235
+loops    210  181  199  221  169  195  175  179  206   170   173   180
+        n   overlap    inside      mask     loops 
+4994.0000  626.7500  117.4167  246.5833  188.1667 
+

@@ -1,0 +1,90 @@
+2026-12-19T01:32:02Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/inside_genes/four_effects.py 
+0e4e3d39d8d1b44691ef5c179a6ab2ae2c4e00b713596a920737cc33801cc68a  research/investigations/inside_genes/four_effects.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+source /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed 3af21fe3f974ef073f0d597f7014ae45f66b68b724e3588f9c040b2fe6e1acea
+no_me3 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27me3_ctrl.bed 551de3c95c090b3a1538066b341abe1d27e9effdc138548c3573c8809cb44da7
+alt_ac /data2/codex/repos/mariner_hi-c/peaks/intersect/P60_K27ac_ctrl_intersect.bed d3e678d056d63aa5b78aaf0525d21c16c421b737bbda5f1f9777ce7c66f4aec4
+main members 4752 alt ac 3671 isolated 4082
+genes members 760 alt ac 657 isolated 676
+control_A members 4752 alt ac 3671 isolated 4082
+control_B members 4752 alt ac 3671 isolated 4082
+form                                                H       M       T  share_group  share_region
+program   scope        landmarks n_with_share                                                   
+control_A window       4752      4750         -0.3788  0.0597 -0.3164      -0.2996       -0.3545
+control_B window       4752      4750         -0.3963  0.0522 -0.3406      -0.2926       -0.3102
+genes     core         739       493           0.3347  0.2155  0.5440       0.2141        0.2442
+          depth5       760       759          -0.3317  0.1387 -0.2014      -0.4806       -0.7935
+          distant_body 731       729          -0.6673  0.9114  0.2473      -0.7293       -0.5356
+          flank        760       760          -0.3826  0.6012  0.2326      -0.4732       -0.2952
+          gene         638       638          -0.5701  0.9680  0.4055      -0.8655       -0.8406
+          promoter     755       678           0.0872  0.2254  0.3304       0.1657       -0.8516
+          reads        760       760          -0.2603  0.1490 -0.1196      -0.3465       -0.7780
+          shoulder     760       760          -0.4069  0.2003 -0.2153      -0.4795       -0.9682
+          visible      760       760          -0.1797  0.0496 -0.1435      -0.1746       -0.7529
+          window       760       760          -0.2769  0.1130 -0.1729      -0.3430       -0.9119
+main      core         4621      2725         -0.1210  0.0096 -0.0862      -0.0603       -0.1949
+          depth5       4752      4748         -0.4292  0.2426 -0.1871      -0.4860       -0.4042
+          flank        4741      4741         -0.4192  1.0542  0.6339      -0.6480       -0.4359
+          reads        4752      4750         -0.3769  0.1310 -0.2487      -0.3532       -0.3546
+          shoulder     4752      4749         -0.4171  0.0643 -0.3499      -0.3077       -0.3592
+          visible      4752      4750         -0.4452  0.0541 -0.3923      -0.3719       -0.3637
+          window       4752      4750         -0.3799  0.0425 -0.3350      -0.2791       -0.3337
+       scope                    contrast         form   value  chr_lo  chr_hi  pool_lo  pool_hi      b1      b2
+      window lowM_highK_minus_highM_lowK            T -0.1729 -1.3452  0.9995  -0.6339   0.2882 -0.1504 -0.1953
+      window lowM_highK_minus_highM_lowK            M  0.1130 -0.7337  0.9596  -0.3367   0.5626 -0.0651  0.2911
+      window lowM_highK_minus_highM_lowK            H -0.2769 -1.0481  0.4943  -0.8079   0.2540 -0.0876 -0.4663
+      window lowM_highK_minus_highM_lowK      untyped -0.0089 -0.0269  0.0091  -0.0322   0.0144  0.0023 -0.0201
+      window lowM_highK_minus_highM_lowK  share_group -0.3430 -1.2611  0.5750  -1.1730   0.4869 -0.0181 -0.6680
+      window lowM_highK_minus_highM_lowK share_region -0.9119 -1.8568  0.0331  -1.7580  -0.0657 -0.6748 -1.1489
+      window                   K_average            T  0.8403  0.0653  1.6153   0.6623   1.0182  0.8072  0.8733
+      window                   K_average            M  0.5551  0.1013  1.0090   0.1719   0.9383  0.3619  0.7483
+      window                   K_average            H  0.2842 -0.2640  0.8323   0.0184   0.5500  0.4265  0.1419
+      window                   K_average      untyped  0.0010 -0.0111  0.0130  -0.0344   0.0363  0.0187 -0.0168
+      window                   K_average  share_group -0.0985 -0.6369  0.4399  -0.6910   0.4941  0.2200 -0.4169
+      window                   K_average share_region -0.6944 -1.3399 -0.0489  -1.5440   0.1552 -0.2882 -1.1005
+      window                   M_average            T  1.0131 -0.0670  2.0933   0.6976   1.3287  0.9576  1.0686
+      window                   M_average            M  0.4422 -0.4324  1.3167   0.1748   0.7095  0.4271  0.4572
+      window                   M_average            H  0.5611 -0.0566  1.1789   0.1967   0.9255  0.5141  0.6081
+      window                   M_average      untyped  0.0099 -0.0044  0.0242  -0.0056   0.0253  0.0164  0.0033
+      window                   M_average  share_group  0.2446 -0.5487  1.0378  -0.3289   0.8181  0.2381  0.2511
+      window                   M_average share_region  0.2175 -0.8761  1.3111  -0.2304   0.6653  0.3865  0.0484
+        gene lowM_highK_minus_highM_lowK            T  0.4055  0.0049  0.8061   0.3252   0.4858  0.4187  0.3923
+        gene lowM_highK_minus_highM_lowK            M  0.9680  0.2885  1.6475   0.9020   1.0340  0.9979  0.9382
+        gene lowM_highK_minus_highM_lowK            H -0.5701 -1.0406 -0.0995  -0.6440  -0.4961 -0.5848 -0.5553
+        gene lowM_highK_minus_highM_lowK      untyped  0.0075  0.0022  0.0128   0.0032   0.0119  0.0056  0.0095
+        gene lowM_highK_minus_highM_lowK  share_group -0.8655 -1.4647 -0.2663  -0.9527  -0.7782 -0.8932 -0.8378
+        gene lowM_highK_minus_highM_lowK share_region -0.8406 -1.4997 -0.1816  -0.9992  -0.6821 -0.8477 -0.8336
+        gene                   K_average            T  0.7961  0.5189  1.0733   0.7729   0.8193  0.7905  0.8018
+        gene                   K_average            M  1.1260  0.6923  1.5597   1.0847   1.1674  1.1188  1.1332
+        gene                   K_average            H -0.3319 -0.6270 -0.0367  -0.3904  -0.2734 -0.3315 -0.3323
+        gene                   K_average      untyped  0.0020 -0.0019  0.0058  -0.0060   0.0099  0.0031  0.0008
+        gene                   K_average  share_group -0.6949 -1.0825 -0.3073  -0.7633  -0.6265 -0.6934 -0.6964
+        gene                   K_average share_region -0.7802 -1.1827 -0.3777  -0.8732  -0.6872 -0.7642 -0.7961
+        gene                   M_average            T  0.3906  0.0414  0.7398   0.3135   0.4677  0.3717  0.4095
+        gene                   M_average            M  0.1580 -0.3570  0.6730   0.0894   0.2267  0.1209  0.1951
+        gene                   M_average            H  0.2382 -0.0820  0.5584   0.1767   0.2996  0.2533  0.2230
+        gene                   M_average      untyped -0.0056 -0.0108 -0.0004  -0.0172   0.0061 -0.0025 -0.0086
+        gene                   M_average  share_group  0.1706 -0.2802  0.6213   0.0961   0.2450  0.1998  0.1414
+        gene                   M_average share_region  0.0605 -0.4207  0.5417  -0.0869   0.2078  0.0834  0.0375
+distant_body lowM_highK_minus_highM_lowK            T  0.2473  0.0151  0.4795   0.1469   0.3477  0.2685  0.2261
+distant_body lowM_highK_minus_highM_lowK            M  0.9114  0.3230  1.4999   0.8014   1.0215  0.9606  0.8623
+distant_body lowM_highK_minus_highM_lowK            H -0.6673 -1.1686 -0.1660  -0.8025  -0.5321 -0.6849 -0.6497
+distant_body lowM_highK_minus_highM_lowK      untyped  0.0032 -0.0041  0.0105  -0.0168   0.0231 -0.0071  0.0135
+distant_body lowM_highK_minus_highM_lowK  share_group -0.7293 -1.3379 -0.1207  -0.8692  -0.5893 -0.7491 -0.7094
+distant_body lowM_highK_minus_highM_lowK share_region -0.5356 -1.1614  0.0902  -0.6524  -0.4188 -0.5549 -0.5163
+distant_body                   K_average            T  0.6372  0.4586  0.8158   0.5806   0.6939  0.6513  0.6231
+distant_body                   K_average            M  1.0108  0.6636  1.3579   0.9190   1.1026  1.0255  0.9961
+distant_body                   K_average            H -0.3745 -0.6612 -0.0879  -0.5178  -0.2312 -0.3727 -0.3763
+distant_body                   K_average      untyped  0.0009 -0.0049  0.0067  -0.0087   0.0105 -0.0015  0.0033
+distant_body                   K_average  share_group -0.5808 -0.9509 -0.2108  -0.7396  -0.4221 -0.5801 -0.5815
+distant_body                   K_average share_region -0.5799 -0.9655 -0.1943  -0.7284  -0.4314 -0.5789 -0.5809
+distant_body                   M_average            T  0.3899  0.1458  0.6340   0.3322   0.4476  0.3828  0.3970
+distant_body                   M_average            M  0.0994 -0.3685  0.5673   0.0229   0.1758  0.0649  0.1338
+distant_body                   M_average            H  0.2928 -0.0882  0.6738   0.2480   0.3376  0.3122  0.2734
+distant_body                   M_average      untyped -0.0022 -0.0066  0.0021  -0.0174   0.0129  0.0057 -0.0102
+distant_body                   M_average  share_group  0.1484 -0.3009  0.5978   0.1037   0.1932  0.1690  0.1279
+distant_body                   M_average share_region -0.0443 -0.4714  0.3828  -0.1029   0.0144 -0.0240 -0.0646
+exit 0 at 2026-12-19T01:32:19Z

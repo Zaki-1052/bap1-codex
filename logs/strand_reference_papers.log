@@ -1,0 +1,20 @@
+2026-12-19T01:51:27Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/literature/get_papers.py direction PMC133553 PMC10325916 PMC11830040 PMC12934748 PMC13277921 PMC9715678 PMC13738379 PMC2936528 PMC12745676 
+e57144bdf7408b2c17800e5587d431def570779133a08398d4c358a34d7bcaad  research/literature/get_papers.py
+PMC11830040 PMC11830040 PMC public full text
+PMC133553 PMC133553 metadata only
+PMC10325916 PMC10325916 PMC public full text
+unresolved PMC12934748 ('PMC12934748', 0)
+PMC9715678 PMC9715678 PMC public full text
+unresolved PMC13277921 ('PMC13277921', 0)
+PMC2936528 PMC2936528 PMC public full text
+unresolved PMC13738379 ('PMC13738379', 0)
+PMC12745676 PMC12745676 PMC public full text
+Traceback (most recent call last):
+  File "/data2/codex/research/literature/get_papers.py", line 113, in <module>
+    main()
+  File "/data2/codex/research/literature/get_papers.py", line 110, in main
+    raise RuntimeError(f"{len(records)}/{len(args.ids)} papers retrieved")
+RuntimeError: 6/9 papers retrieved
+exit 1 at 2026-12-19T01:51:41Z

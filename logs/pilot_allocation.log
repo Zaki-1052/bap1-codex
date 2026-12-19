@@ -1,0 +1,29 @@
+2026-12-19T02:19:22Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/pilot_allocation.py 
+9741dcae2452a29f2594670a099653248ebe7f17fe46797abe986cf25153c14d  research/investigations/direction/pilot_allocation.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+gain 11 320 0
+gain 12 640 0
+gain 21 954 1
+gain 22 1274 1
+loss 11 1540 10
+loss 12 1860 10
+loss 21 2120 20
+loss 22 2440 20
+term                             A      B     D1     MH     TM  delta_discordance  delta_favored  delta_log2_odds  delta_mean_T  effective_motifs  eightmer  frequency_component  gap_change  intercept  matched_mass  n_motifs  orientation_component  product
+coverage         class_name                                                                                                                                                                                                                                    
+all              Astrong       NaN    NaN    NaN -0.238    NaN             -1.935         -3.990           -0.245        -0.911           166.116    -0.143               -0.543      -2.829        NaN       2914.50    533.00                 -2.286   68.571
+                 TMstrong      NaN    NaN    NaN  0.780    NaN             -1.380         -2.977           -0.174        -3.173            60.173     0.832                0.106      -1.520        NaN        842.75    244.00                 -1.626   18.795
+                 both          NaN    NaN    NaN -0.405    NaN             -2.547         -4.353           -0.256        -1.445           142.016    -0.150               -0.299      -2.703        NaN       2377.00    486.00                 -2.404   54.520
+                 log2_odds  -0.168  0.057 -0.130    NaN  0.052                NaN            NaN              NaN           NaN               NaN       NaN                  NaN         NaN      0.021           NaN       NaN                    NaN      NaN
+                 opposed       NaN    NaN    NaN -0.756    NaN              0.090        -10.204           -0.633        -1.283            74.962    -0.867                0.039      -6.347        NaN       1124.50    223.75                 -6.385   29.550
+                 shift         NaN    NaN    NaN -0.061    NaN             -1.936         -4.858           -0.281        -1.616           184.285    -0.140                0.082      -2.743        NaN       2253.00    488.25                 -2.825   59.713
+exactly_one_each Astrong       NaN    NaN    NaN -0.218    NaN             -1.730         -4.558           -0.281        -1.092           141.203    -0.081               -0.470      -3.091        NaN       2182.50    508.75                 -2.621   52.342
+                 TMstrong      NaN    NaN    NaN    NaN    NaN             -1.499         -3.327           -0.197        -3.736               NaN       NaN                0.133      -1.672        NaN           NaN       NaN                 -1.805      NaN
+                 both          NaN    NaN    NaN -0.441    NaN             -2.847         -5.785           -0.340        -1.712           116.999    -0.212               -0.278      -3.508        NaN       1772.75    460.50                 -3.230   41.882
+                 log2_odds  -0.186  0.052 -0.149    NaN  0.039                NaN            NaN              NaN           NaN               NaN       NaN                  NaN         NaN      0.042           NaN       NaN                    NaN      NaN
+                 opposed       NaN    NaN    NaN -0.626    NaN              0.201         -9.897           -0.619        -1.550            58.933    -0.817                0.076      -6.155        NaN        827.50    209.50                 -6.231   21.593
+                 shift         NaN    NaN    NaN -0.170    NaN             -1.865         -5.688           -0.329        -1.382           143.444    -0.198                0.063      -3.290        NaN       1684.00    462.25                 -3.353   44.774
+exit 0 at 2026-12-19T02:19:55Z

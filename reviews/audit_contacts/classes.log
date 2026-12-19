@@ -1,0 +1,151 @@
+Warning messages:
+1: package ‘GenomicRanges’ was built under R version 4.4.2 
+2: package ‘BiocGenerics’ was built under R version 4.4.2 
+3: package ‘S4Vectors’ was built under R version 4.4.2 
+4: package ‘IRanges’ was built under R version 4.4.2 
+5: package ‘GenomeInfoDb’ was built under R version 4.4.2 
+6: package ‘GenomicFeatures’ was built under R version 4.4.2 
+7: package ‘AnnotationDbi’ was built under R version 4.4.2 
+8: package ‘Biobase’ was built under R version 4.4.2 
+9: package ‘data.table’ was built under R version 4.4.3 
+  66 genes were dropped because they have exons located on both strands
+  of the same reference sequence or on more than one reference sequence,
+  so cannot be represented by a single genomic range.
+  Use 'single.strand.genes.only=FALSE' to get all the genes in a
+  GRangesList object, or use suppressMessages() to suppress this message.
+
+R version 4.4.1 (2024-06-14)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_pg/lib/libopenblasp-r0.3.33.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] data.table_1.18.4                        
+ [2] TxDb.Mmusculus.UCSC.mm10.knownGene_3.10.0
+ [3] GenomicFeatures_1.58.0                   
+ [4] AnnotationDbi_1.68.0                     
+ [5] Biobase_2.66.0                           
+ [6] GenomicRanges_1.58.0                     
+ [7] GenomeInfoDb_1.42.0                      
+ [8] IRanges_2.40.0                           
+ [9] S4Vectors_0.44.0                         
+[10] BiocGenerics_0.52.0                      
+
+loaded via a namespace (and not attached):
+ [1] SparseArray_1.6.0           bitops_1.0-9               
+ [3] RSQLite_3.53.3              lattice_0.22-9             
+ [5] grid_4.4.1                  fastmap_1.2.0              
+ [7] blob_1.3.0                  jsonlite_2.0.0             
+ [9] Matrix_1.7-5                restfulr_0.0.16            
+[11] DBI_1.3.0                   httr_1.4.8                 
+[13] UCSC.utils_1.2.0            XML_3.99-0.17              
+[15] Biostrings_2.74.0           codetools_0.2-20           
+[17] abind_1.4-8                 cli_3.6.6                  
+[19] rlang_1.3.0                 crayon_1.5.3               
+[21] XVector_0.46.0              bit64_4.8.2                
+[23] cachem_1.1.0                DelayedArray_0.32.0        
+[25] yaml_2.3.12                 otel_0.2.0                 
+[27] S4Arrays_1.6.0              tools_4.4.1                
+[29] parallel_4.4.1              BiocParallel_1.40.0        
+[31] memoise_2.0.1               GenomeInfoDbData_1.2.13    
+[33] Rsamtools_2.22.0            SummarizedExperiment_1.36.0
+[35] curl_7.1.0                  vctrs_0.7.3                
+[37] R6_2.6.1                    png_0.1-9                  
+[39] BiocIO_1.16.0               matrixStats_1.5.0          
+[41] rtracklayer_1.66.0          zlibbioc_1.52.0            
+[43] KEGGREST_1.46.0             bit_4.6.0                  
+[45] pkgconfig_2.0.3             GenomicAlignments_1.42.0   
+[47] MatrixGenerics_1.18.0       rjson_0.2.23               
+[49] compiler_4.4.1              RCurl_1.98-1.17            
+ /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed 
+                                                        "6bddb4d49b7ff006a1f4144bbeb7aa4b" 
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27me3_ctrl.bed 
+                                                        "c4f4b4ee20142b3a2e901b1dc83da483" 
+ /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K4me3_ctrl.bed 
+                                                        "ce76ee403295cf27396bc9f9d18ebaa4" 
+           /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/CTCF.bed 
+                                                        "f6e89e24a851ce3364122ac270a04d6b" 
+                 /data2/rs_256/hic/cool/mariner_hi-c/peaks/beds/H3K4me1CerebellumLate1.bed 
+                                                        "1ecf6a593b1604ee8fb1c8846d519a93" 
+                 /data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/scripts/11_annotate.R 
+                                                        "16a4bfeaec69e19dfe32f6250124767b" 
+            /data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/scripts/fig2F_loop_fate.py 
+                                                        "f80cc296c688ec1621b57fd5f534b539" 
+                    
+                     Active_Enhancer Active_Promoter Bivalent_Promoter
+  Active_Enhancer               6801               0                 0
+  Active_Promoter                  0            8670                 0
+  Bivalent_Promoter                0               0               573
+  CTCF_Site                        0               0                 0
+  Other                            0               0                 0
+  Poised_Enhancer                  0               0                 0
+  Polycomb                         0               0                 0
+  Repressed_Promoter               0               0                 0
+                    
+                     CTCF_Site Other Poised_Enhancer Polycomb
+  Active_Enhancer            0     0               0        0
+  Active_Promoter            0     0               0        0
+  Bivalent_Promoter          0     0               0        0
+  CTCF_Site               7311     0               0        0
+  Other                      0  3078               0        0
+  Poised_Enhancer            0     0            8592        0
+  Polycomb                   0     0               0     1985
+  Repressed_Promoter         0     0               0        0
+                    
+                     Repressed_Promoter
+  Active_Enhancer                     0
+  Active_Promoter                     0
+  Bivalent_Promoter                   0
+  CTCF_Site                           0
+  Other                               0
+  Poised_Enhancer                     0
+  Polycomb                            0
+  Repressed_Promoter               1043
+                    
+                     Active_Enhancer Active_Promoter Bivalent_Promoter
+  Active_Enhancer               6850               0                 0
+  Active_Promoter                  0            8830                 0
+  Bivalent_Promoter                0               0               566
+  CTCF_Site                        0               0                 0
+  Other                            0               0                 0
+  Poised_Enhancer                  0               0                 0
+  Polycomb                         0               0                 0
+  Repressed_Promoter               0               0                 0
+                    
+                     CTCF_Site Other Poised_Enhancer Polycomb
+  Active_Enhancer            0     0               0        0
+  Active_Promoter            0     0               0        0
+  Bivalent_Promoter          0     0               0        0
+  CTCF_Site               7177     0               0        0
+  Other                      0  3168               0        0
+  Poised_Enhancer            0     0            8585        0
+  Polycomb                   0     0               0     1838
+  Repressed_Promoter         0     0               0        0
+                    
+                     Repressed_Promoter
+  Active_Enhancer                     0
+  Active_Promoter                     0
+  Bivalent_Promoter                   0
+  CTCF_Site                           0
+  Other                               0
+  Poised_Enhancer                     0
+  Polycomb                            0
+  Repressed_Promoter               1039
+type change with corrected BED 4 of 67779 
+PASS
+

@@ -1,0 +1,127 @@
+3.12.16 2.3.5 2.3.3 20.0.0 1.18.1
+/data2/codex/research/investigations/direction/results/em_panel.parquet 7c8ecb7c8f2fe9a7dd5fab61b6be2d2f73949e2e2c0817236e5967c3f1f70fdb
+/data2/codex/research/investigations/evoc_strands/extract/sites.tsv.gz 5a199362c3464529c188aecb2ce74235733636ba1bb9aca5a4d5aefb5b15a08c
+/data2/codex/research/investigations/acquisition/results/libraries.tsv e3bb065e862d450848bd789894cb692ffe0c6f612c33521de4dcf54f92cbdf56
+/data2/codex/research/investigations/cohorts/results/deep_EM_evoC.tsv 9a230dbb45cd8bddb17ad2ce028053d9eb45b5b6e3034f485f95b92a8b505124
+/data2/codex/research/investigations/evoc_strands/input/evoc_strands.zip b113e161a59f2407d977e097e885c60fc74efca8ce2b2aa3b5656a2a1fcc949d
+/data2/codex/research/investigations/em_strands/input/cg_strands.zip ff7dab93e5788a15db3e032931d67f32f4343d01cadeebb7abebc2cf02ec7c7a
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+/data2/codex/research/investigations/regulatory_dna/results/calibration_gain_quadratic.tsv 782f4e842a59b70d28ed52d0bae9adcc2a37a21e79aa74c8cc35156f34aaa682
+/data2/codex/research/investigations/evoc_strands/results/rates.tsv.gz c527eda4e4b965964313d3e3d442ded9ec3fb0fbc23948f58921a0b9a23f23c1
+verified all 32 raw joint1 contrasts, intervals, and pair values
+                  sites       windows  ...   mass retained_window_ess          
+                    min   max     min  ...    max                 min       max
+mode   arm label                       ...                                     
+common Ac  all     5994  6282    3723  ...  0.650             440.883   500.310
+           strong  1341  1418    1195  ...  0.208             130.995   149.971
+       KR  all     3366  3581    1899  ...  0.633             311.634   345.350
+           strong   764   813     654  ...  0.221             109.963   127.932
+core   Ac  all     6074  6378    3779  ...  0.656            1813.459  1951.474
+           strong  1358  1436    1212  ...  0.217             569.259   634.941
+       KR  all     3395  3611    1921  ...  0.654            1355.302  1436.554
+           strong   770   821     659  ...  0.223             459.606   493.229
+raw    Ac  all     7057  7220    4424  ...  0.637            4424.000  4531.000
+           strong  1584  1643    1423  ...  0.206            1423.000  1463.000
+       KR  all     3587  3715    2030  ...  0.672            2030.000  2121.000
+           strong   808   850     691  ...  0.231             691.000   729.000
+
+[12 rows x 8 columns]
+  mode         arm  label        item   value      lo      hi      M1      M2      F1      F2
+  core          KR    all T_ctrl_mean  65.144  63.758  66.530  65.162  64.996  65.157  65.261
+  core          KR    all    T_d_mean  -9.293 -10.407  -8.179  -9.629  -8.275  -9.694  -9.574
+  core          KR    all H_ctrl_mean  23.160  22.269  24.051  23.193  23.069  22.828  23.549
+  core          KR    all   EM_d_mean  -9.204 -10.075  -8.333  -9.295  -8.855  -9.612  -9.054
+  core          KR    all   T_d_slope  -1.666  -2.139  -1.193  -1.637  -1.665  -1.639  -1.723
+  core          KR    all  EM_d_slope  -1.955  -2.410  -1.500  -1.992  -2.154  -1.648  -2.027
+  core          KR strong T_ctrl_mean  66.516  63.818  69.214  66.862  65.824  67.245  66.133
+  core          KR strong    T_d_mean  -9.328 -10.678  -7.978 -10.360  -7.172 -10.057  -9.723
+  core          KR strong     T_d_gap  -3.584  -4.696  -2.472  -2.463  -4.247  -3.035  -4.592
+  core          KR strong     T_d_fav -11.120 -12.577  -9.664 -11.592  -9.296 -11.574 -12.019
+  core          KR strong   T_d_other  -7.536  -8.999  -6.072  -9.129  -5.049  -8.539  -7.427
+  core          KR strong     M_d_gap  -1.026  -2.829   0.777  -0.613  -1.016  -0.113  -2.362
+  core          KR strong H_ctrl_mean  23.317  22.037  24.596  23.604  23.670  23.254  22.738
+  core          KR strong     H_d_gap  -2.571  -4.342  -0.800  -1.724  -3.209  -3.046  -2.303
+  core          KR strong   EM_d_mean  -9.327 -10.703  -7.952  -9.714  -9.217  -9.354  -9.024
+  core          KR strong    EM_d_gap  -4.019  -5.026  -3.012  -4.953  -3.767  -3.246  -4.110
+  core          Ac    all T_ctrl_mean  64.959  63.993  65.925  65.318  65.140  64.557  64.819
+  core          Ac    all    T_d_mean   4.110   3.468   4.753   3.188   4.208   4.189   4.856
+  core          Ac    all H_ctrl_mean  23.494  23.026  23.962  23.546  23.384  23.533  23.510
+  core          Ac    all   EM_d_mean   4.028   3.448   4.609   3.463   4.200   4.067   4.384
+  core          Ac    all   T_d_slope  -0.942  -1.369  -0.515  -1.184  -1.054  -0.340  -1.190
+  core          Ac    all  EM_d_slope  -1.194  -1.486  -0.902  -1.706  -1.026  -0.768  -1.275
+  core          Ac strong T_ctrl_mean  67.627  65.826  69.428  69.237  66.645  68.155  66.472
+  core          Ac strong    T_d_mean   4.659   3.828   5.490   3.117   5.474   3.745   6.301
+  core          Ac strong     T_d_gap  -1.062  -2.222   0.097  -2.225  -0.204  -0.224  -1.595
+  core          Ac strong     T_d_fav   4.128   3.101   5.155   2.005   5.371   3.633   5.503
+  core          Ac strong   T_d_other   5.190   4.192   6.189   4.230   5.576   3.857   7.099
+  core          Ac strong     M_d_gap  -0.965  -1.928  -0.003  -0.715  -0.132  -0.214  -2.800
+  core          Ac strong H_ctrl_mean  24.685  23.535  25.835  24.963  24.406  25.462  23.908
+  core          Ac strong     H_d_gap  -0.182  -1.404   1.039  -1.743  -0.151  -0.065   1.231
+  core          Ac strong   EM_d_mean   4.165   3.365   4.966   3.524   4.237   4.204   4.696
+  core          Ac strong    EM_d_gap  -1.817  -2.481  -1.152  -2.178  -2.101  -0.777  -2.210
+  core KR_minus_Ac    all T_ctrl_mean   0.185  -1.509   1.880  -0.156  -0.145   0.600   0.442
+  core KR_minus_Ac    all    T_d_mean -13.403 -14.475 -12.332 -12.818 -12.483 -13.883 -14.430
+  core KR_minus_Ac    all H_ctrl_mean  -0.334  -1.331   0.663  -0.353  -0.315  -0.705   0.039
+  core KR_minus_Ac    all   EM_d_mean -13.232 -14.101 -12.364 -12.758 -13.055 -13.679 -13.438
+  core KR_minus_Ac    all   T_d_slope  -0.724  -1.275  -0.173  -0.453  -0.612  -1.298  -0.533
+  core KR_minus_Ac    all  EM_d_slope  -0.761  -1.381  -0.141  -0.286  -1.128  -0.880  -0.752
+  core KR_minus_Ac strong T_ctrl_mean  -1.111  -4.289   2.067  -2.375  -0.821  -0.910  -0.338
+  core KR_minus_Ac strong    T_d_mean -13.987 -15.497 -12.477 -13.478 -12.646 -13.802 -16.024
+  core KR_minus_Ac strong     T_d_gap  -2.522  -4.114  -0.931  -0.238  -4.043  -2.811  -2.997
+  core KR_minus_Ac strong     T_d_fav -15.248 -17.048 -13.448 -13.597 -14.667 -15.207 -17.522
+  core KR_minus_Ac strong   T_d_other -12.726 -14.334 -11.118 -13.359 -10.624 -12.396 -14.525
+  core KR_minus_Ac strong     M_d_gap  -0.061  -2.419   2.297   0.103  -0.884   0.100   0.438
+  core KR_minus_Ac strong H_ctrl_mean  -1.368  -3.074   0.337  -1.359  -0.736  -2.208  -1.170
+  core KR_minus_Ac strong     H_d_gap  -2.389  -4.457  -0.320   0.019  -3.059  -2.981  -3.534
+  core KR_minus_Ac strong   EM_d_mean -13.493 -15.124 -11.861 -13.238 -13.454 -13.559 -13.720
+  core KR_minus_Ac strong    EM_d_gap  -2.202  -3.462  -0.942  -2.775  -1.666  -2.469  -1.900
+common          KR    all T_ctrl_mean  66.444  63.908  68.980  65.927  66.742  65.617  67.490
+common          KR    all    T_d_mean  -5.960  -7.345  -4.574  -6.896  -4.862  -5.528  -6.554
+common          KR    all H_ctrl_mean  22.375  21.229  23.522  22.479  22.417  21.428  23.177
+common          KR    all   EM_d_mean  -5.818  -7.174  -4.462  -6.173  -5.549  -6.528  -5.022
+common          KR    all   T_d_slope  -1.379  -2.235  -0.523  -0.874  -0.692  -1.741  -2.210
+common          KR    all  EM_d_slope  -1.320  -2.029  -0.612  -1.706  -1.392  -0.256  -1.927
+common          KR strong T_ctrl_mean  68.006  64.654  71.358  69.526  65.635  69.754  67.109
+common          KR strong    T_d_mean  -6.905  -9.408  -4.402  -9.084  -4.913  -6.273  -7.350
+common          KR strong     T_d_gap  -2.834  -5.321  -0.348  -0.524  -0.421  -3.146  -7.246
+common          KR strong     T_d_fav  -8.322 -11.216  -5.428  -9.346  -5.123  -7.846 -10.973
+common          KR strong   T_d_other  -5.488  -8.180  -2.795  -8.822  -4.703  -4.700  -3.727
+common          KR strong     M_d_gap  -0.766  -4.398   2.866  -0.781  -0.426  -0.368  -1.489
+common          KR strong H_ctrl_mean  23.567  21.592  25.541  23.415  23.442  23.951  23.458
+common          KR strong     H_d_gap  -2.109  -5.369   1.151   0.618   0.004  -3.095  -5.963
+common          KR strong   EM_d_mean  -5.764  -8.054  -3.474  -5.349  -6.019  -6.440  -5.246
+common          KR strong    EM_d_gap  -3.923  -6.116  -1.729  -4.784  -3.957  -1.221  -5.728
+common          Ac    all T_ctrl_mean  66.782  64.767  68.797  67.319  66.835  66.210  66.764
+common          Ac    all    T_d_mean  -0.958  -2.476   0.560  -1.706  -1.229  -0.430  -0.467
+common          Ac    all H_ctrl_mean  23.240  22.227  24.253  23.383  22.868  23.174  23.535
+common          Ac    all   EM_d_mean  -0.844  -2.112   0.424  -1.542  -0.984  -0.726  -0.123
+common          Ac    all   T_d_slope  -0.935  -1.654  -0.216  -1.065  -0.021  -1.398  -1.254
+common          Ac    all  EM_d_slope  -1.255  -1.977  -0.533  -1.429  -0.916  -1.012  -1.662
+common          Ac strong T_ctrl_mean  71.364  67.036  75.693  73.612  70.163  72.532  69.150
+common          Ac strong    T_d_mean   0.217  -1.669   2.102  -1.547   0.260  -0.447   2.601
+common          Ac strong     T_d_gap  -1.880  -3.953   0.193  -3.851   1.689  -1.133  -4.225
+common          Ac strong     T_d_fav  -0.723  -3.119   1.672  -3.473   1.105  -1.013   0.488
+common          Ac strong   T_d_other   1.157  -0.720   3.033   0.378  -0.584   0.119   4.713
+common          Ac strong     M_d_gap  -2.189  -4.052  -0.325  -1.983   1.432  -1.659  -6.544
+common          Ac strong H_ctrl_mean  24.218  22.147  26.289  24.093  24.178  24.700  23.900
+common          Ac strong     H_d_gap   0.325  -1.853   2.504  -1.951   0.191   0.743   2.319
+common          Ac strong   EM_d_mean   0.008  -1.926   1.942  -0.703  -0.312  -0.087   1.133
+common          Ac strong    EM_d_gap  -3.032  -4.621  -1.443  -1.036  -3.494  -3.128  -4.471
+common KR_minus_Ac    all T_ctrl_mean  -0.338  -3.381   2.704  -1.392  -0.093  -0.593   0.726
+common KR_minus_Ac    all    T_d_mean  -5.002  -7.216  -2.788  -5.191  -3.632  -5.098  -6.087
+common KR_minus_Ac    all H_ctrl_mean  -0.865  -2.346   0.617  -0.904  -0.451  -1.745  -0.358
+common KR_minus_Ac    all   EM_d_mean  -4.974  -7.163  -2.785  -4.631  -4.564  -5.802  -4.899
+common KR_minus_Ac    all   T_d_slope  -0.444  -1.391   0.502   0.191  -0.670  -0.343  -0.955
+common KR_minus_Ac    all  EM_d_slope  -0.066  -1.066   0.935  -0.277  -0.476   0.756  -0.265
+common KR_minus_Ac strong T_ctrl_mean  -3.358  -9.217   2.500  -4.086  -4.528  -2.778  -2.041
+common KR_minus_Ac strong    T_d_mean  -7.122  -9.701  -4.543  -7.537  -5.173  -5.826  -9.951
+common KR_minus_Ac strong     T_d_gap  -0.954  -3.969   2.061   3.327  -2.109  -2.013  -3.021
+common KR_minus_Ac strong     T_d_fav  -7.599 -10.212  -4.986  -5.873  -6.228  -6.832 -11.462
+common KR_minus_Ac strong   T_d_other  -6.645  -9.964  -3.325  -9.200  -4.119  -4.819  -8.440
+common KR_minus_Ac strong     M_d_gap   1.423  -2.884   5.729   1.202  -1.858   1.291   5.056
+common KR_minus_Ac strong H_ctrl_mean  -0.651  -3.702   2.400  -0.678  -0.736  -0.748  -0.442
+common KR_minus_Ac strong     H_d_gap  -2.434  -6.281   1.412   2.570  -0.187  -3.838  -8.282
+common KR_minus_Ac strong   EM_d_mean  -5.771  -8.656  -2.887  -4.646  -5.707  -6.353  -6.379
+common KR_minus_Ac strong    EM_d_gap  -0.891  -3.712   1.931  -3.748  -0.463   1.906  -1.258

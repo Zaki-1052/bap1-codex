@@ -1,0 +1,43 @@
+2026-12-19T02:34:00Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/check_gain.py 
+98489f50d4bca97e666d0ae18d1998d7d80bcdf8dd2b4956053f9ea0f6b8148e  research/investigations/direction/check_gain.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+checked from HDF5 shared7 {'profile': 'shared7', 'features': 8, 'absolute_error_max': np.float64(4.750972948386334e-10)}
+checked from HDF5 shared12 {'profile': 'shared12', 'features': 13, 'absolute_error_max': np.float64(4.176143875156413e-10)}
+checked from HDF5 shared7_external {'profile': 'shared7_external', 'features': 11, 'absolute_error_max': np.float64(4.0756198416147527e-10)}
+checked from HDF5 shared12_external {'profile': 'shared12_external', 'features': 16, 'absolute_error_max': np.float64(4.1450221033301204e-10)}
+checked from HDF5 all_lab {'profile': 'all_lab', 'features': 1, 'absolute_error_max': np.float64(4.319460344959225e-10)}
+        mode  pair                 group    term  estimate     low    high  windows_min  windows_max  dyads_min  dyads_max
+shared_pilot     1               K4_RING    WGBS   -11.176 -12.639  -9.714       1553.0       1565.0     4794.0     4815.0
+shared_pilot     1               ac_loss    WGBS     5.562   3.698   7.425       3526.0       3643.0     8723.0     9021.0
+shared_pilot     1         both_criteria    WGBS    -5.134 -14.949   4.681         57.0         65.0      140.0      166.0
+shared_pilot     1               neither    WGBS    -1.927  -2.369  -1.484      35833.0      36351.0    90740.0    92053.0
+shared_pilot     1 K4_RING_minus_ac_loss    WGBS   -16.738 -18.636 -14.840          NaN          NaN        NaN        NaN
+shared_pilot     1               K4_RING   adult   -10.279 -11.244  -9.314       1553.0       1565.0     4794.0     4815.0
+shared_pilot     1               ac_loss   adult     6.949   6.191   7.706       3526.0       3643.0     8723.0     9021.0
+shared_pilot     1         both_criteria   adult    -2.828  -7.248   1.592         57.0         65.0      140.0      166.0
+shared_pilot     1               neither   adult    -2.121  -2.417  -1.826      35833.0      36351.0    90740.0    92053.0
+shared_pilot     1 K4_RING_minus_ac_loss   adult   -17.228 -18.378 -16.078          NaN          NaN        NaN        NaN
+shared_pilot     1               K4_RING adult_M   -10.265 -11.492  -9.037       1553.0       1565.0     4794.0     4815.0
+shared_pilot     1               ac_loss adult_M     6.497   5.743   7.251       3526.0       3643.0     8723.0     9021.0
+shared_pilot     1         both_criteria adult_M    -3.080  -7.025   0.865         57.0         65.0      140.0      166.0
+shared_pilot     1               neither adult_M    -2.194  -2.519  -1.868      35833.0      36351.0    90740.0    92053.0
+shared_pilot     1 K4_RING_minus_ac_loss adult_M   -16.762 -18.048 -15.475          NaN          NaN        NaN        NaN
+shared_pilot     2               K4_RING    WGBS    -3.564  -6.971  -0.158        470.0        470.0     1030.0     1040.0
+shared_pilot     2               ac_loss    WGBS     6.571   4.269   8.873       1024.0       1057.0     1942.0     2026.0
+shared_pilot     2         both_criteria    WGBS    -9.461 -27.696   8.774         19.0         21.0       46.0       50.0
+shared_pilot     2               neither    WGBS    -0.862  -1.694  -0.030      10621.0      10732.0    20824.0    21041.0
+shared_pilot     2 K4_RING_minus_ac_loss    WGBS   -10.135 -13.779  -6.491          NaN          NaN        NaN        NaN
+shared_pilot     2               K4_RING   adult    -8.628  -9.935  -7.322        470.0        470.0     1030.0     1040.0
+shared_pilot     2               ac_loss   adult     6.489   5.545   7.432       1024.0       1057.0     1942.0     2026.0
+shared_pilot     2         both_criteria   adult     0.228  -6.158   6.614         19.0         21.0       46.0       50.0
+shared_pilot     2               neither   adult    -1.568  -1.931  -1.204      10621.0      10732.0    20824.0    21041.0
+shared_pilot     2 K4_RING_minus_ac_loss   adult   -15.117 -17.071 -13.162          NaN          NaN        NaN        NaN
+shared_pilot     2               K4_RING adult_M    -8.488 -10.039  -6.937        470.0        470.0     1030.0     1040.0
+shared_pilot     2               ac_loss adult_M     6.623   5.723   7.522       1024.0       1057.0     1942.0     2026.0
+shared_pilot     2         both_criteria adult_M     0.485  -8.751   9.721         19.0         21.0       46.0       50.0
+shared_pilot     2               neither adult_M    -1.400  -1.827  -0.973      10621.0      10732.0    20824.0    21041.0
+shared_pilot     2 K4_RING_minus_ac_loss adult_M   -15.111 -17.202 -13.019          NaN          NaN        NaN        NaN
+exit 0 at 2026-12-19T02:35:08Z

@@ -27,6 +27,20 @@ def prepare(run):
         assert not out.is_symlink() and stat.S_ISREG(out.lstat().st_mode)
         assert hash_file(out)==v
         if src.exists():assert os.path.samefile(out,src)
+    # The frozen mapper also unlinks its two transient fastp reports on success.
+    # Supply these with the mates for shared-trim runs. Both references discard
+    # only their own scratch links. Fail here if this is not a complete stage.
+    for name in ('fastp.html','fastp.json'):
+        src=source/name
+        out=dest/name
+        if not out.exists():
+            if not src.is_file() or not stat.S_ISREG(src.lstat().st_mode) or src.stat().st_size==0:
+                raise FileNotFoundError(f'Original fastp report absent or empty: {src}')
+            os.link(src,out,follow_symlinks=False)
+        if out.is_symlink() or not stat.S_ISREG(out.lstat().st_mode) or out.stat().st_size==0:
+            raise ValueError(f'Invalid staged fastp report: {out}')
+        if src.is_file() and not out.samefile(src):
+            raise ValueError(f'Unexpected staged report: {out}')
     if target.exists():assert json.loads(target.read_text())==prior
     else:align.save(target,prior)
     assert hash_file(digest)==hash_file(target)

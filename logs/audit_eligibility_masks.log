@@ -1,0 +1,98 @@
+2026-12-19T06:17:31Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/final/legacy_gene_eligibility.py 
+83328f5b35a7996b893ca3a1fe58a3bf49537637c276d690c27642fccff6b801  research/reviews/final/legacy_gene_eligibility.py
+pandas 2.3.3 numpy 2.3.5 scipy 1.18.1
+138e0023cb977993af4679df5cda1275803db50559b25f97ab7708cc44fa10fe /data2/codex/repos/mariner_hi-c/biomodal/downstream/modality/outputs/run-5/outputs_CG/Results/gencode.vM25.mouse.genes.annotation/DMR_20260402_191818/DMR_mc_control__mutant_20260402_191818.bed
+2b82c91b6b783051ac32f1df2ca90805f04fc25742e5285905c684d38e2f0b73 /data2/codex/repos/mariner_hi-c/biomodal/downstream/modality/outputs/run-5/outputs_CG/Results/gencode.vM25.mouse.genes.annotation/DMR_20260402_191818/DMR_hmc_control__mutant_20260402_191818.bed
+Paired records 20991 ambiguous symbols among rows 42 opposing 6597
+8a3b206e013da6e131e72f5af55a11ae6d8968c2987c6b68cfa0cad012f0866a /data2/codex/repos/mariner_hi-c/peaks/mecp2/MeCP2_annotated.txt
+5edac1f1b112bd94106a0336e7169540c76ad54eb086695a630043d51dbcc557 /data2/codex/repos/mariner_hi-c/biomodal/downstream/data/k119ub_gene_signal.tsv
+caab47e753ae5c7c76dc168f6ef91daecc99e37aed0b59514cfc271133d2d5fc /data2/codex/repos/mariner_hi-c/biomodal/downstream/plots/visualizations/tables/72_neuronal_gene_set_go_derived.tsv
+6c132dec2017d560e6ab58160a5e45a4b6965b1a86e32504319832b3744d4a67 /data2/codex/research/reviews/audit_methylation/results/portable_correction/74_measured_gene_universe_corrected.tsv
+GST_nearest_gain median opportunities, DMR width and CpGs
+                     n  width_bp  num_contexts
+GST_nearest_gain                              
+False              5.0   22571.5         209.0
+True              12.0   63208.0         416.5
+GST_by_position median opportunities, DMR width and CpGs
+                    n  width_bp  num_contexts
+GST_by_position                              
+False             5.0   22598.0         209.0
+True             10.5   57505.5         358.0
+GST_any_gain median opportunities, DMR width and CpGs
+                 n  width_bp  num_contexts
+GST_any_gain                              
+False          4.0   20581.0         193.0
+True          24.0   81472.0         690.0
+Tied TSS, conflicting calls, nearest call switched 1503 10 6
+Inconsistent or disjoint intervals kr_aligned           6
+gst_gene_aligned    19
+id_agrees            0
+aligned             19
+dtype: int64
+Nearest peak in measured interval gst_overlaps_dna  False  True 
+GST_by_position               
+False              1882  14914
+True                 38     52
+c999669bad42952d1a7a6b098941f3ca729593f4d28475ffda02f8f4b2adc176 /data2/codex/repos/mariner_hi-c/tads/cre_artifact_blacklist.bed
+e9db5baccb2d1cf3bc1faf743af2cddde496892bfa41dc9fbe2cde9b977c909c /data2/codex/repos/mariner_hi-c/abc/reference/mm10_merged_blacklist.bed
+ea815fc285703064f772992367865d65d09167e420a8914c892fd624e94da6d7 /data2/codex/research/investigations/counts/results/genes_sex_batch_equivalence.tsv.gz
+cafdf05b778eb132a1ab99367f3be72be12b11385d5d5ad2d7c25d5df030d6c9 /data2/codex/research/investigations/counts/results/genes_sex_batch_models.tsv.gz
+counted coordinate matches 16264 eligible 15359 eligible and aligned 15348
+4b822aa812f563a7593505b6b1c27184fa67b1480480b8efb96c5b4e5cc3ec58 /data2/codex/research/reviews/audit_methylation/results/portable_correction/74_pairwise_associations_corrected.tsv
+           population            first           second  both  only_first  only_second  neither  conditional_odds  exact_lo  exact_hi
+    all joint symbols GST_nearest_gain  cg_coordination    48          48         6014    10776          1.791754  1.174025  2.734509
+    all joint symbols  GST_by_position  cg_coordination    42          48         6020    10776          1.566235  1.008697  2.423643
+    all joint symbols     GST_any_gain  cg_coordination   790         769         5272    10055          1.959246  1.761954  2.178718
+    all joint symbols      is_neuronal  cg_coordination  1441        2504         4621     8320          1.036134  0.961338  1.116527
+    all joint symbols      is_neuronal GST_nearest_gain    31        3914           65    12876          1.568901  0.986854  2.446126
+    all joint symbols      is_neuronal  GST_by_position    30        3915           60    12881          1.645028  1.022824  2.595073
+coordinate concordant GST_nearest_gain  cg_coordination    48          48         6012    10759          1.789522  1.172562  2.731106
+coordinate concordant  GST_by_position  cg_coordination    42          48         6018    10759          1.564284  1.007439  2.420626
+coordinate concordant     GST_any_gain  cg_coordination   789         769         5271    10038          1.953829  1.757020  2.172766
+coordinate concordant      is_neuronal  cg_coordination  1440        2504         4620     8303          1.033524  0.958896  1.113736
+coordinate concordant      is_neuronal GST_nearest_gain    31        3913           65    12858          1.567108  0.985725  2.443333
+coordinate concordant      is_neuronal  GST_by_position    30        3914           60    12863          1.643149  1.021654  2.592111
+          no TSS ties GST_nearest_gain  cg_coordination    41          45         5295     9984          1.717884  1.095652  2.686762
+          no TSS ties  GST_by_position  cg_coordination    41          45         5295     9984          1.717884  1.095652  2.686762
+          no TSS ties     GST_any_gain  cg_coordination   675         702         4661     9327          1.924021  1.718469  2.154072
+          no TSS ties      is_neuronal  cg_coordination  1223        2250         4113     7779          1.028036  0.948841  1.113553
+          no TSS ties      is_neuronal GST_nearest_gain    29        3444           57    11835          1.748277  1.075975  2.785199
+          no TSS ties      is_neuronal  GST_by_position    29        3444           57    11835          1.748277  1.075975  2.785199
+      clean autosomal GST_nearest_gain  cg_coordination    37          41         5543     9727          1.583574  0.986055  2.535375
+      clean autosomal  GST_by_position  cg_coordination    33          41         5547     9727          1.411369  0.863539  2.290818
+      clean autosomal     GST_any_gain  cg_coordination   658         646         4922     9122          1.887656  1.681536  2.119114
+      clean autosomal      is_neuronal  cg_coordination  1297        2268         4283     7500          1.001406  0.925547  1.083236
+      clean autosomal      is_neuronal GST_nearest_gain    24        3541           54    11729          1.472111  0.868969  2.426576
+      clean autosomal      is_neuronal  GST_by_position    23        3542           51    11732          1.493718  0.869945  2.493038
+local any tested 14562 14562 local gain 574 574
+                   flag      outcome                              strata  eligible  gain_coord  n_gain  rest_coord  n_rest  pct_gain  pct_rest    gap_pp        lo        hi    mh_or    mh_lo    mh_hi  n_strata    ess_gain     ess_rest
+       GST_nearest_gain edge_opposed                                none     15348          34      78        4750   15270 43.589744 31.106745 12.482998 -0.045987 25.011983 1.711388 1.026369 2.853599         1   78.000000 15270.000000
+       GST_nearest_gain edge_opposed                                   n     15348          34      78        4743   15246 43.528671 32.651522 10.877149 -1.296834 23.051132 1.597663 0.967498 2.638274         7   77.998034  9578.010400
+       GST_nearest_gain edge_opposed               width_bp+num_contexts     15348          34      78        4672   14222 43.430960 32.669167 10.761792  0.734246 20.789339 1.698494 1.060779 2.719586        25   77.990837  7088.795579
+       GST_nearest_gain edge_opposed             n+width_bp+num_contexts     15348          34      78        2633    7859 43.402158 30.966114 12.436045  2.243329 22.628760 1.861515 1.158177 2.991976        53   77.875211  2535.066226
+        GST_by_position edge_opposed                                none     15348          31      74        4753   15274 41.891892 31.118240 10.773652 -2.380067 23.927371 1.595815 0.925217 2.752462         1   74.000000 15274.000000
+        GST_by_position edge_opposed                                   n     15348          31      74        4746   15250 41.845474 32.614673  9.230801 -3.437634 21.899237 1.492679 0.879096 2.534525         7   73.998491 10045.941534
+        GST_by_position edge_opposed               width_bp+num_contexts     15348          31      74        4675   14226 41.718736 32.013708  9.705028 -0.679694 20.089750 1.621648 0.983575 2.673657        25   73.990758  6714.498131
+        GST_by_position edge_opposed             n+width_bp+num_contexts     15348          31      74        2588    7743 41.664641 30.751840 10.912801  0.179135 21.646467 1.737088 1.034687 2.916316        51   73.875988  2346.670628
+           GST_any_gain edge_opposed                                none     15348         603    1304        4181   14044 46.242331 29.770721 16.471611 13.410983 19.532239 2.029215 1.778210 2.315652         1 1304.000000 14044.000000
+           GST_any_gain edge_opposed                                   n     15348         603    1303        4181   14044 45.368619 28.186863 17.181756 14.182846 20.180666 2.107493 1.851220 2.399243         8 1204.657617  3869.597283
+           GST_any_gain edge_opposed               width_bp+num_contexts     15348         598    1296        4156   13841 44.561472 33.867956 10.693516  7.463062 13.923970 1.617191 1.397147 1.871890        38 1244.053813  7279.888832
+           GST_any_gain edge_opposed             n+width_bp+num_contexts     15348         587    1256        3474   11160 45.851601 27.852602 17.998999 14.653153 21.344845 2.301424 1.951008 2.714777       129 1146.199477  3625.552911
+         GST_local_gain edge_opposed                                none     14562         298     574        4398   13988 51.916376 31.441235 20.475141 15.625875 25.324407 2.354347 1.928352 2.874451         1  574.000000 13988.000000
+         GST_local_gain edge_opposed                                   n     14562         298     573        4398   13988 51.425788 30.673736 20.752051 15.832998 25.671105 2.387078 1.951559 2.919790         8  556.319398  3316.750488
+         GST_local_gain edge_opposed               width_bp+num_contexts     14562         294     567        4351   13286 50.805720 37.033563 13.772157  9.048314 18.496000 1.775887 1.461076 2.158529        28  543.556156  3268.503518
+         GST_local_gain edge_opposed             n+width_bp+num_contexts     14562         290     553        3097    9114 51.153829 33.462030 17.691798 12.812770 22.570827 2.098317 1.711909 2.571945        86  517.380180  2454.192869
+   GST_local_clean_gain edge_opposed                                none     14562         298     574        4398   13988 51.916376 31.441235 20.475141 15.625875 25.324407 2.354347 1.928352 2.874451         1  574.000000 13988.000000
+   GST_local_clean_gain edge_opposed                                   n     14562         298     573        4398   13988 51.425788 30.673736 20.752051 15.832998 25.671105 2.387078 1.951559 2.919790         8  556.319398  3316.750488
+   GST_local_clean_gain edge_opposed               width_bp+num_contexts     14562         294     567        4351   13286 50.805720 37.033563 13.772157  9.048314 18.496000 1.775887 1.461076 2.158529        28  543.556156  3268.503518
+   GST_local_clean_gain edge_opposed             n+width_bp+num_contexts     14562         290     553        3097    9114 51.153829 33.462030 17.691798 12.812770 22.570827 2.098317 1.711909 2.571945        86  517.380180  2454.192869
+   GST_local_clean_gain edge_opposed n_local_clean+width_bp+num_contexts     14562         289     558        3764   11198 50.829454 32.920322 17.909132 12.802200 23.016063 2.133639 1.705624 2.669061        74  520.690005  2522.841550
+GST_assigned_clean_gain edge_opposed                                none     15348         603    1304        4181   14044 46.242331 29.770721 16.471611 13.410983 19.532239 2.029215 1.778210 2.315652         1 1304.000000 14044.000000
+GST_assigned_clean_gain edge_opposed                                   n     15348         603    1303        4181   14044 45.368619 28.186863 17.181756 14.182846 20.180666 2.107493 1.851220 2.399243         8 1204.657617  3869.597283
+GST_assigned_clean_gain edge_opposed               width_bp+num_contexts     15348         598    1296        4156   13841 44.561472 33.867956 10.693516  7.463062 13.923970 1.617191 1.397147 1.871890        38 1244.053813  7279.888832
+GST_assigned_clean_gain edge_opposed             n+width_bp+num_contexts     15348         587    1256        3474   11160 45.851601 27.852602 17.998999 14.653153 21.344845 2.301424 1.951008 2.714777       129 1146.199477  3625.552911
+525773f7235bf72234578d43646fd0be0cf3c3f53a228d6c8489048167f809f2 /data2/codex/research/investigations/counts/results/adult_genes_records.tsv.gz
+dfebfb1a25a3f1dcf5da2ff3ba0564b6f229ace1441e13b299c7086f2d9b8356 /data2/codex/research/investigations/counts/results/adult_samples.tsv
+exit 0 at 2026-12-19T06:18:28Z

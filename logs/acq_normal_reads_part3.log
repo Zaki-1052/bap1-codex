@@ -1,0 +1,257 @@
+2026-12-19T00:27:50Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/normal_h3k4.py H3K4me3 --threads 3 
+9596ee440322bf1e77b10842b040075ba494f11eaabecaf33fe148ee120543cf  research/investigations/acquisition/normal_h3k4.py
+{'/data2/codex/research/investigations/acquisition/normal_h3k4.py': '9596ee440322bf1e77b10842b040075ba494f11eaabecaf33fe148ee120543cf', '/data2/codex/research/investigations/fragments/align.py': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', '/data2/codex/work/retained/fragments/pairs': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', '/data2/codex/work/environments/mariner_env/bin/fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62', '/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', '/data2/codex/work/retained/polycomb/parmar/sra.xml': '9c0ae489a12b096714c31fd541d34c3f3fd418021414749288686800dde5ee2f', '/data2/codex/work/retained/polycomb/parmar/biosample.xml': '073ac9c79677abc2cdadc4a47200b9ff1a4948def6897de36d101546c64796b3', '/data2/codex/work/retained/polycomb/parmar/ena.tsv': 'e3b0ef85d1d1d8b358a6c1a682f606908b6f16cb5924ed6ee429b710eb9e03c0'}
+run_accession             public_name stage collection   spots     bytes
+  SRR30339690 H3K4me3CerebellumEarly1   P12 2022-04-04 5465039 351957828
+  SRR30339688  H3K4me3CerebellumLate1   P94 2023-08-09 9734722 617137689
+  SRR30339689 H3K4me3CerebellumEarly2   P12 2022-04-04 7653440 481107300
+  SRR30339687  H3K4me3CerebellumLate2   P94 2023-08-09 7866822 500888237
+2026-12-19T00:27:51.535094+00:00 new normal series SRR30339688 P94 76.65370178222656
+2026-12-19T00:27:55.555023+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0001.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0001.trim2.fq.gz
+2026-12-19T00:27:55.566754+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0001.bin
+3000053 reads; of these:
+  3000053 (100.00%) were paired; of these:
+    201703 (6.72%) aligned concordantly 0 times
+    2611305 (87.04%) aligned concordantly exactly 1 time
+    187045 (6.23%) aligned concordantly >1 times
+    ----
+    201703 pairs aligned concordantly 0 times; of these:
+      55951 (27.74%) aligned discordantly 1 time
+    ----
+    145752 pairs aligned 0 times concordantly or discordantly; of these:
+      291504 mates make up the pairs; of these:
+        259321 (88.96%) aligned 0 times
+        24356 (8.36%) aligned exactly 1 time
+        7827 (2.69%) aligned >1 times
+95.68% overall alignment rate
+2026-12-19T00:40:58.697228+00:00 status 0 0 0001
+2026-12-19T00:40:59.030371+00:00 done SRR30339688 {'chunk': '0001', 'sha256': 'c38b9329da41268d831841c87d0fd06f05db1f28af7cce9c6e6e02fc29e65f9e', 'all_pairs': 3000053, 'proper': 2798350, 'autosomes': 2710524, 'mapq30': 2543389, 'sex_x': 73244, 'sex_y': 7939, 'disagree_tlen': 0}
+2026-12-19T00:40:59.031069+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0002.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0002.trim2.fq.gz
+2026-12-19T00:40:59.046302+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0002.bin
+3000167 reads; of these:
+  3000167 (100.00%) were paired; of these:
+    200053 (6.67%) aligned concordantly 0 times
+    2612468 (87.08%) aligned concordantly exactly 1 time
+    187646 (6.25%) aligned concordantly >1 times
+    ----
+    200053 pairs aligned concordantly 0 times; of these:
+      55580 (27.78%) aligned discordantly 1 time
+    ----
+    144473 pairs aligned 0 times concordantly or discordantly; of these:
+      288946 mates make up the pairs; of these:
+        257064 (88.97%) aligned 0 times
+        24066 (8.33%) aligned exactly 1 time
+        7816 (2.71%) aligned >1 times
+95.72% overall alignment rate
+2026-12-19T00:52:17.992892+00:00 status 0 0 0002
+2026-12-19T00:52:18.167071+00:00 done SRR30339688 {'chunk': '0002', 'sha256': 'af0d67b685d561b1a2530379d0021a91497502cdb19eb906c4d933e56dad41a9', 'all_pairs': 3000167, 'proper': 2800114, 'autosomes': 2712477, 'mapq30': 2545026, 'sex_x': 73039, 'sex_y': 7906, 'disagree_tlen': 0}
+2026-12-19T00:52:18.167632+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0003.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0003.trim2.fq.gz
+2026-12-19T00:52:18.168078+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0003.bin
+3000228 reads; of these:
+  3000228 (100.00%) were paired; of these:
+    199964 (6.66%) aligned concordantly 0 times
+    2613190 (87.10%) aligned concordantly exactly 1 time
+    187074 (6.24%) aligned concordantly >1 times
+    ----
+    199964 pairs aligned concordantly 0 times; of these:
+      55411 (27.71%) aligned discordantly 1 time
+    ----
+    144553 pairs aligned 0 times concordantly or discordantly; of these:
+      289106 mates make up the pairs; of these:
+        256821 (88.83%) aligned 0 times
+        24273 (8.40%) aligned exactly 1 time
+        8012 (2.77%) aligned >1 times
+95.72% overall alignment rate
+2026-12-19T01:03:49.762448+00:00 status 0 0 0003
+2026-12-19T01:03:49.989786+00:00 done SRR30339688 {'chunk': '0003', 'sha256': 'd9fb170e24f675767665b06530f8b536a7f4d19b12b66bbdb99207fcc1a17742', 'all_pairs': 3000228, 'proper': 2800264, 'autosomes': 2712676, 'mapq30': 2545020, 'sex_x': 73069, 'sex_y': 7849, 'disagree_tlen': 0}
+2026-12-19T01:03:50.011995+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0004.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0004.trim2.fq.gz
+2026-12-19T01:03:50.024940+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0004.bin
+203500 reads; of these:
+  203500 (100.00%) were paired; of these:
+    14119 (6.94%) aligned concordantly 0 times
+    176901 (86.93%) aligned concordantly exactly 1 time
+    12480 (6.13%) aligned concordantly >1 times
+    ----
+    14119 pairs aligned concordantly 0 times; of these:
+      3774 (26.73%) aligned discordantly 1 time
+    ----
+    10345 pairs aligned 0 times concordantly or discordantly; of these:
+      20690 mates make up the pairs; of these:
+        18538 (89.60%) aligned 0 times
+        1594 (7.70%) aligned exactly 1 time
+        558 (2.70%) aligned >1 times
+95.45% overall alignment rate
+2026-12-19T01:04:57.469852+00:00 status 0 0 0004
+2026-12-19T01:04:57.480682+00:00 done SRR30339688 {'chunk': '0004', 'sha256': 'ca0edf16638885addfc2321d87d6a4be9bdcdd930a35781a91b09b68d3dfdd45', 'all_pairs': 203500, 'proper': 189381, 'autosomes': 183513, 'mapq30': 172612, 'sex_x': 4856, 'sex_y': 536, 'disagree_tlen': 0}
+2026-12-19T01:04:57.490071+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0005.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0005.trim2.fq.gz
+2026-12-19T01:04:57.506383+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0005.bin
+203367 reads; of these:
+  203367 (100.00%) were paired; of these:
+    14112 (6.94%) aligned concordantly 0 times
+    176619 (86.85%) aligned concordantly exactly 1 time
+    12636 (6.21%) aligned concordantly >1 times
+    ----
+    14112 pairs aligned concordantly 0 times; of these:
+      3752 (26.59%) aligned discordantly 1 time
+    ----
+    10360 pairs aligned 0 times concordantly or discordantly; of these:
+      20720 mates make up the pairs; of these:
+        18462 (89.10%) aligned 0 times
+        1687 (8.14%) aligned exactly 1 time
+        571 (2.76%) aligned >1 times
+95.46% overall alignment rate
+2026-12-19T01:06:03.408896+00:00 status 0 0 0005
+2026-12-19T01:06:03.419234+00:00 done SRR30339688 {'chunk': '0005', 'sha256': '6492b48a366dfd331724ac61628069746ba74daf6c1973661699a32f99d33509', 'all_pairs': 203367, 'proper': 189255, 'autosomes': 183241, 'mapq30': 172050, 'sex_x': 5100, 'sex_y': 500, 'disagree_tlen': 0}
+2026-12-19T01:06:03.438358+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0006.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0006.trim2.fq.gz
+2026-12-19T01:06:03.452602+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339688/full/0006.bin
+203241 reads; of these:
+  203241 (100.00%) were paired; of these:
+    14037 (6.91%) aligned concordantly 0 times
+    176496 (86.84%) aligned concordantly exactly 1 time
+    12708 (6.25%) aligned concordantly >1 times
+    ----
+    14037 pairs aligned concordantly 0 times; of these:
+      3792 (27.01%) aligned discordantly 1 time
+    ----
+    10245 pairs aligned 0 times concordantly or discordantly; of these:
+      20490 mates make up the pairs; of these:
+        18289 (89.26%) aligned 0 times
+        1661 (8.11%) aligned exactly 1 time
+        540 (2.64%) aligned >1 times
+95.50% overall alignment rate
+2026-12-19T01:07:12.139835+00:00 status 0 0 0006
+2026-12-19T01:07:12.150038+00:00 done SRR30339688 {'chunk': '0006', 'sha256': '9ea96760e274466a75b0bbedf001003a97b68f4cc8a3fad7a990652673698951', 'all_pairs': 203241, 'proper': 189204, 'autosomes': 183354, 'mapq30': 172037, 'sex_x': 4879, 'sex_y': 526, 'disagree_tlen': 0}
+complete SRR30339688 full {'all_pairs': 9610556, 'proper': 8966568, 'autosomes': 8685785, 'mapq30': 8150134, 'sex_x': 234187, 'sex_y': 25256, 'disagree_tlen': 0}
+2026-12-19T01:07:27.379738+00:00 new normal series SRR30339689 P12 72.06924438476562
+2026-12-19T01:07:27.404247+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/acquisition/normal/SRR30339689/SRR30339689.sra https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR30339689/SRR30339689
+2026-12-19T01:07:48.986179+00:00 SRR30339689.sra verified 481107300 a3b748ef8237e480e0f40a174ab966d4
+2026-12-19T01:07:48.986292+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-validate /data2/codex/work/scratch/acquisition/normal/SRR30339689/SRR30339689.sra
+2026-12-19T01:08:02 vdb-validate.3.4.1 info: Database 'SRR30339689.sra' metadata: md5 ok
+2026-12-19T01:08:02 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-19T01:08:02 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-19T01:08:02 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-19T01:08:04 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-19T01:08:04 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-19T01:08:04 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-19T01:08:04 vdb-validate.3.4.1 info: Database 'SRR30339689.sra' is consistent
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis fastq-dump --split-spot --skip-technical --stdout --readids /data2/codex/work/scratch/acquisition/normal/SRR30339689/SRR30339689.sra
+Read 7653440 spots for /data2/codex/work/scratch/acquisition/normal/SRR30339689/SRR30339689.sra
+Written 7653440 spots for /data2/codex/work/scratch/acquisition/normal/SRR30339689/SRR30339689.sra
+Converted 7653440 validated complete pairs
+2026-12-19T01:12:07.359985+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/acquisition/normal/SRR30339689/in1.fq.gz -I /data2/codex/work/scratch/acquisition/normal/SRR30339689/in2.fq.gz -o /data2/codex/work/scratch/acquisition/normal/SRR30339689/trim1.fq.gz -O /data2/codex/work/scratch/acquisition/normal/SRR30339689/trim2.fq.gz --thread 3 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/acquisition/normal/SRR30339689/fastp.json --html /data2/codex/work/scratch/acquisition/normal/SRR30339689/fastp.html
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 7653440
+total bases: 772997440
+Q20 bases: 760094772(98.3308%)
+Q30 bases: 738931478(95.593%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 7653440
+total bases: 772997440
+Q20 bases: 756678966(97.8889%)
+Q30 bases: 730158586(94.4581%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 7576554
+total bases: 761463681
+Q20 bases: 750392789(98.5461%)
+Q30 bases: 730122333(95.8841%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 7576554
+total bases: 761416979
+Q20 bases: 748366633(98.286%)
+Q30 bases: 723096240(94.9672%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 15153108
+reads failed due to low quality: 150912
+reads failed due to too many N: 464
+reads failed due to too short: 2396
+reads with adapter trimmed: 382470
+bases trimmed due to adapters: 7044801
+
+Duplication rate: 13.8439%
+
+Insert size peak (evaluated by paired-end reads): 166
+
+JSON report: /data2/codex/work/scratch/acquisition/normal/SRR30339689/fastp.json
+HTML report: /data2/codex/work/scratch/acquisition/normal/SRR30339689/fastp.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/acquisition/normal/SRR30339689/in1.fq.gz -I /data2/codex/work/scratch/acquisition/normal/SRR30339689/in2.fq.gz -o /data2/codex/work/scratch/acquisition/normal/SRR30339689/trim1.fq.gz -O /data2/codex/work/scratch/acquisition/normal/SRR30339689/trim2.fq.gz --thread 3 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/acquisition/normal/SRR30339689/fastp.json --html /data2/codex/work/scratch/acquisition/normal/SRR30339689/fastp.html 
+fastp v1.0.1, time used: 175 seconds
+2026-12-19T01:15:06.834971+00:00 trimmed SRR30339689 chunks ['0001', '0002', '0003'] pairs 7576554
+2026-12-19T01:15:07.067295+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0001.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0001.trim2.fq.gz
+2026-12-19T01:15:07.086427+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0001.bin
+2525653 reads; of these:
+  2525653 (100.00%) were paired; of these:
+    1199930 (47.51%) aligned concordantly 0 times
+    1235285 (48.91%) aligned concordantly exactly 1 time
+    90438 (3.58%) aligned concordantly >1 times
+    ----
+    1199930 pairs aligned concordantly 0 times; of these:
+      9045 (0.75%) aligned discordantly 1 time
+    ----
+    1190885 pairs aligned 0 times concordantly or discordantly; of these:
+      2381770 mates make up the pairs; of these:
+        2065294 (86.71%) aligned 0 times
+        296502 (12.45%) aligned exactly 1 time
+        19974 (0.84%) aligned >1 times
+59.11% overall alignment rate
+2026-12-19T01:23:05.860827+00:00 status 0 0 0001
+2026-12-19T01:23:05.973816+00:00 done SRR30339689 {'chunk': '0001', 'sha256': '2f3cc1b3efdadbf934ff6991e4e35b73b581f3bec4a7f11b2a44e74e530aa812', 'all_pairs': 2525653, 'proper': 1325723, 'autosomes': 1278805, 'mapq30': 1208329, 'sex_x': 41958, 'sex_y': 2279, 'disagree_tlen': 0}
+2026-12-19T01:23:05.974555+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0002.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0002.trim2.fq.gz
+2026-12-19T01:23:05.982519+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0002.bin
+2525670 reads; of these:
+  2525670 (100.00%) were paired; of these:
+    1201238 (47.56%) aligned concordantly 0 times
+    1233516 (48.84%) aligned concordantly exactly 1 time
+    90916 (3.60%) aligned concordantly >1 times
+    ----
+    1201238 pairs aligned concordantly 0 times; of these:
+      9247 (0.77%) aligned discordantly 1 time
+    ----
+    1191991 pairs aligned 0 times concordantly or discordantly; of these:
+      2383982 mates make up the pairs; of these:
+        2066713 (86.69%) aligned 0 times
+        297133 (12.46%) aligned exactly 1 time
+        20136 (0.84%) aligned >1 times
+59.09% overall alignment rate
+2026-12-19T01:31:29.080695+00:00 status 0 0 0002
+2026-12-19T01:31:29.170035+00:00 done SRR30339689 {'chunk': '0002', 'sha256': '5c7ee54885c1410cf48de527ca54a68aff96cc84035983d2ec90e1df2eb8ad70', 'all_pairs': 2525670, 'proper': 1324432, 'autosomes': 1277739, 'mapq30': 1206767, 'sex_x': 41764, 'sex_y': 2347, 'disagree_tlen': 0}
+2026-12-19T01:31:29.170744+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0003.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0003.trim2.fq.gz
+2026-12-19T01:31:29.195088+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339689/lab/0003.bin
+2525231 reads; of these:
+  2525231 (100.00%) were paired; of these:
+    1202685 (47.63%) aligned concordantly 0 times
+    1231904 (48.78%) aligned concordantly exactly 1 time
+    90642 (3.59%) aligned concordantly >1 times
+    ----
+    1202685 pairs aligned concordantly 0 times; of these:
+      9192 (0.76%) aligned discordantly 1 time
+    ----
+    1193493 pairs aligned 0 times concordantly or discordantly; of these:
+      2386986 mates make up the pairs; of these:
+        2069545 (86.70%) aligned 0 times
+        297065 (12.45%) aligned exactly 1 time
+        20376 (0.85%) aligned >1 times
+59.02% overall alignment rate
+2026-12-19T01:39:35.661155+00:00 status 0 0 0003
+2026-12-19T01:39:35.801477+00:00 done SRR30339689 {'chunk': '0003', 'sha256': 'd04d34075468191c7fcd53b972dc800318d17f9b0f105bc488ef5fdc5c1ffc0b', 'all_pairs': 2525231, 'proper': 1322546, 'autosomes': 1275954, 'mapq30': 1205027, 'sex_x': 41654, 'sex_y': 2274, 'disagree_tlen': 0}
+complete SRR30339689 lab {'all_pairs': 7576554, 'proper': 3972701, 'autosomes': 3832498, 'mapq30': 3620123, 'sex_x': 125376, 'sex_y': 6900, 'disagree_tlen': 0}
+2026-12-19T01:39:41.043577+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339689/full/0001.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339689/full/0001.trim2.fq.gz
+2026-12-19T01:39:41.062436+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339689/full/0001.bin

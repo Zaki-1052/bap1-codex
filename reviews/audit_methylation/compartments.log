@@ -1,0 +1,25 @@
+    n  r_pc1_M   r_pc1_H     r_M_H  pc1_beta_M  pc1_beta_H  H_as_mediator_fraction  M_as_mediator_fraction  ratio_of_reported_mediation_fractions  ratio_from_pc1_correlations_only
+16094 0.279977 -0.352193 -0.596225     0.00863   -0.006579                0.714613                0.429229                               1.664875                          1.664875
+       predictor               outcome     n       rho  autosome_rho  chr_omit_low  chr_omit_high
+     ctrl_hmc_b1          delta_hmc_b1 16078 -0.595274     -0.598186     -0.615637      -0.580734
+     ctrl_hmc_b1          delta_hmc_b2 16078 -0.537203     -0.542138     -0.560016      -0.524259
+     ctrl_hmc_b2          delta_hmc_b1 16078 -0.567096     -0.570803     -0.589983      -0.551624
+     ctrl_hmc_b2          delta_hmc_b2 16078 -0.553628     -0.557614     -0.574879      -0.540350
+legacy_ctrl_mean legacy_mut_minus_ctrl 16083 -0.588875     -0.591438     -0.608655      -0.574221
+            comparison                            group     n     slope  intercept  mean_total  abs_total_gt1pp  slope_autosome  chr_omit_low  chr_omit_high
+                legacy                              all 20915 -0.958948  -0.000990   -0.001392           8980.0       -0.963775     -1.038866      -0.888683
+                legacy                         neuronal  4118 -0.995459  -0.002170   -0.002217           1906.0       -0.998609     -1.085766      -0.911452
+                legacy                     non_neuronal 16797 -0.949086  -0.000698   -0.001190           7074.0       -0.954281     -1.049211      -0.859350
+                legacy neuronal_minus_nonneuronal_slope 20915 -0.046373        NaN         NaN              NaN       -0.044328     -0.178198       0.089541
+     matched_intervals                              all 18589 -0.965262        NaN   -0.001171           7994.0             NaN           NaN            NaN
+cross_batch_covariance                              all 18589 -1.047942        NaN         NaN              NaN       -1.047942     -1.138331      -0.957552
+     matched_intervals                         neuronal  3706 -0.992492        NaN   -0.002365           1753.0             NaN           NaN            NaN
+cross_batch_covariance                         neuronal  3706 -1.067227        NaN         NaN              NaN       -1.067227     -1.162776      -0.971678
+     matched_intervals                     non_neuronal 14883 -0.957786        NaN   -0.000874           6241.0             NaN           NaN            NaN
+cross_batch_covariance                     non_neuronal 14883 -1.042265        NaN         NaN              NaN       -1.042265     -1.162032      -0.922497
+cross_batch_covariance neuronal_minus_nonneuronal_slope 18589 -0.024963        NaN         NaN              NaN       -0.024963     -0.187339       0.137414
+   sex  batch  5mC_pct  5hmC_pct  modC_pct  untyped_pct  unmethylated_pct legacy_plot_label correct_label
+Female      1 0.528900 -0.572055 -0.045954    -0.002799          0.045953              F-B1          F-B1
+Female      2 0.277244 -0.471873 -0.199546    -0.004917          0.199546              M-B1          F-B2
+  Male      1 0.088366 -0.354582 -0.259714     0.006502          0.259714              F-B2          M-B1
+  Male      2 0.374494 -0.179636  0.191116    -0.003742         -0.191116              M-B2          M-B2

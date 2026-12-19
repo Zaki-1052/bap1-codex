@@ -1,0 +1,78 @@
+2026-12-19T06:19:49Z
+cwd /data2/codex
+run bash research/reviews/final/check_panels.sh 
+5500644f29c0a4f525bfceba6e0d84d45382771da8c2904fa90a8748899dfa4e  research/reviews/final/check_panels.sh
+g++ (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+0c1f86ed78a28426169d4f9abfcf6491c1963acd8c874c80526c3513a660c0d2  /data2/codex/research/reviews/final/scan_starts.cpp
+aae676e0ee50e5d029b511dfbcbece742b1c6ba5b14707ddaf04e68073010643  /data2/codex/research/reviews/final/panel_recount.R
+    target  bins before  lost
+1   A_cmpt 44298  43949  8400
+2   B_cmpt 51160  50482 11899
+3   PC1_up 19803  19676   900
+4 PC1_down 27448  27112  2205
+ATAC 74151 coordinates and assigned overlaps verified
+K27ac 25040 coordinates and assigned overlaps verified
+K27me3 18111 coordinates and assigned overlaps verified
+K119ub 40648 coordinates and assigned overlaps verified
+DEG 14576 coordinates and assigned overlaps verified
+TAD 4709 coordinates and assigned overlaps verified
+loops 48162 coordinates and assigned overlaps verified
+         query          target    N actual  expected      log2OE
+1     K27ac_up        loops_up 4965    570  798.7986 -0.48686992
+2   K27ac_down        loops_up 6554    294 1042.2824 -1.82585816
+3    K27me3_up        loops_up 2266    300  371.6059 -0.30881097
+4  K27me3_down        loops_up 4719    841  781.1361  0.10653187
+5    K119ub_up        loops_up 9886   1294 1643.0469 -0.34453605
+6  K119ub_down        loops_up 3419    494  611.5210 -0.30789101
+7      ATAC_up        loops_up 7606   1844  911.6770  1.01624392
+8    ATAC_down        loops_up 2946    101  353.2294 -1.80625011
+9     K27ac_up      loops_down 4965    257  643.9810 -1.32524983
+10  K27ac_down      loops_down 6554   1903  839.8906  1.18000220
+11   K27me3_up      loops_down 2266    282  299.6090 -0.08738601
+12 K27me3_down      loops_down 4719    107  631.9964 -2.56230564
+13   K119ub_up      loops_down 9886   1731 1328.1220  0.38221804
+14 K119ub_down      loops_down 3419    300  498.9489 -0.73392969
+15     ATAC_up      loops_down 7606    332  729.4784 -1.13568193
+16   ATAC_down      loops_down 2946    922  282.6094  1.70595723
+17    K27ac_up loops_invariant 4965   2128 2256.9682 -0.08488797
+18  K27ac_down loops_invariant 6554   4044 2961.6899  0.44936240
+19   K27me3_up loops_invariant 2266    790 1040.4062 -0.39722230
+20 K27me3_down loops_invariant 4719    744 2168.0028 -1.54299209
+21   K119ub_up loops_invariant 9886   4939 4557.3178  0.11603399
+22 K119ub_down loops_invariant 3419   1137 1613.8348 -0.50526061
+23     ATAC_up loops_invariant 7606   2551 3038.5530 -0.25232158
+24   ATAC_down loops_invariant 2946   1336 1177.0263  0.18277340
+110 within-assay odds checked, 24 alternative placement expectations checked.
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] GenomicRanges_1.58.0 GenomeInfoDb_1.42.0  IRanges_2.40.0      
+[4] S4Vectors_0.44.0     BiocGenerics_0.52.0 
+
+loaded via a namespace (and not attached):
+[1] zlibbioc_1.52.0         httr_1.4.7              compiler_4.4.2         
+[4] R6_2.6.1                tools_4.4.2             XVector_0.46.0         
+[7] GenomeInfoDbData_1.2.13 UCSC.utils_1.2.0        jsonlite_2.0.0         
+exit 0 at 2026-12-19T06:21:56Z

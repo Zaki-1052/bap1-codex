@@ -1,0 +1,10 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 2.3.5 seed 8323 draws 10000
+loops/adult_refits.tsv.gz ff3bae5ee7c98cca9c39e34b42847341e6c1e0cdcaa0116901ab58c755997d3e
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/audit_contacts/match_ranking.py", line 94, in <module>
+    x=candidates(age)
+      ^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/audit_contacts/match_ranking.py", line 38, in candidates
+    assert x[x.historical].cluster.isin(f.loc[f.rule=='historical','cluster']).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,30 @@
+2026-12-19T02:02:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/discordant.py WGBS 
+738c7371c03f23fe22530ee1d736931b582e66b3e9e3ffc64799046a7bbfa95f  research/investigations/direction/discordant.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/direction/discordant.py", line 227, in <module>
+    else:evaluate(stage)
+         ^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/discordant.py", line 162, in evaluate
+    for label,m,ix,z in records(d,stage):
+                        ^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/discordant.py", line 54, in records
+    np.testing.assert_allclose(z[:,:,0]/z[:,:,1],rate[k]/100,atol=1.e-8)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-08
+
+Mismatched elements: 1410621 / 1752214 (80.5%)
+Max absolute difference among violations: 0.01
+Max relative difference among violations: 1.
+ ACTUAL: array([[0., 0.],
+       [0., 0.],
+       [0., 0.],...
+ DESIRED: array([[0.006   , 0.005   ],
+       [0.01    , 0.      ],
+       [0.005   , 0.005   ],...
+exit 1 at 2026-12-19T02:03:21Z

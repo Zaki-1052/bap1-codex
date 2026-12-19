@@ -1,0 +1,6 @@
+<!-- reviews/age_transfer/plan.md -->
+# Scope of supplementary final audit
+
+December 19, 06:59 UTC. Primary Astra requested a targeted independent recount of the same-site age comparison. I have seen the reported effects, coverage and source code before this review. No new data acquisition. Verify the ages and chemical channels in saved source metadata, run totals, coordinate conventions, strand order, assay counts, labels and central results. Reconstruct the directional design from original reference workbooks. Use the original depth one, two and three rules and direct chromosome omissions. Primary question is the sign and size of the change in the adjusted M minus H slope between studies at normal gain sites. Check unadjusted strong and aligned scores, and the lab mutant effect on common support.
+
+The comparison code appears to use all eligible positions on the combined target panel, including background-only sites in age tails, whereas the earlier evoC panel used the 15% tail flag alone. Count this difference and test the original restriction. As an assay check, assess read 1 and read 2 separately on their intersection where supported, and likewise the two lanes. Different support across the two individual technical estimates could otherwise mask read bias. These are technical comparisons within one set of assays.

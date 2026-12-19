@@ -1,0 +1,33 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 2.3.5 seed 8323 draws 10000
+loops/adult_refits.tsv.gz ff3bae5ee7c98cca9c39e34b42847341e6c1e0cdcaa0116901ab58c755997d3e
+adult complete clusters absent from current lab table 2 [9601 9854]
+adult eligible 14712 all multi 15675
+adult shape {'age': 'adult', 'match': 'shape', 'measure': 'n_hit', 'n': 14712, 'n_varied': 14712, 'strata': 4, 'actual': np.float64(3358.0), 'expected': np.float64(3120.20476035111), 'excess': np.float64(237.79523964888995), 'lo': np.float64(3080.0), 'hi': np.float64(3161.0), 'n_at_least': np.int64(0), 'draws': 10000}
+adult chrom {'age': 'adult', 'match': 'chrom', 'measure': 'n_hit', 'n': 14712, 'n_varied': 14700, 'strata': 76, 'actual': np.float64(3358.0), 'expected': np.float64(3123.5654253061457), 'excess': np.float64(234.4345746938543), 'lo': np.float64(3082.0), 'hi': np.float64(3164.0), 'n_at_least': np.int64(0), 'draws': 10000}
+adult span {'age': 'adult', 'match': 'span', 'measure': 'n_hit', 'n': 14712, 'n_varied': 14575, 'strata': 441, 'actual': np.float64(3358.0), 'expected': np.float64(3143.9363947358725), 'excess': np.float64(214.06360526412755), 'lo': np.float64(3104.0), 'hi': np.float64(3184.0), 'n_at_least': np.int64(0), 'draws': 10000}
+loops/P13_refits.tsv.gz 7403eeb32c543919f21cb23d720f491ec31f9944eeed60c35db7b85f2cfeb9c6
+P13 complete clusters absent from current lab table 3 [ 9393  9530 18518]
+P13 eligible 13400 all multi 14597
+P13 shape {'age': 'P13', 'match': 'shape', 'measure': 'n_hit', 'n': 13400, 'n_varied': 13400, 'strata': 4, 'actual': np.float64(139.0), 'expected': np.float64(126.07132326422165), 'excess': np.float64(12.928676735778353), 'lo': np.float64(114.0), 'hi': np.float64(138.0), 'n_at_least': np.int64(195), 'draws': 10000}
+P13 chrom {'age': 'P13', 'match': 'chrom', 'measure': 'n_hit', 'n': 13400, 'n_varied': 13395, 'strata': 76, 'actual': np.float64(139.0), 'expected': np.float64(126.53234394993444), 'excess': np.float64(12.467656050065557), 'lo': np.float64(115.0), 'hi': np.float64(138.0), 'n_at_least': np.int64(232), 'draws': 10000}
+P13 span {'age': 'P13', 'match': 'span', 'measure': 'n_hit', 'n': 13400, 'n_varied': 13281, 'strata': 456, 'actual': np.float64(139.0), 'expected': np.float64(127.58722173549747), 'excess': np.float64(11.412778264502535), 'lo': np.float64(116.0), 'hi': np.float64(139.0), 'n_at_least': np.int64(363), 'draws': 10000}
+  age match            measure     n  n_varied  strata     actual   expected    excess         lo         hi  n_at_least  draws
+adult shape              n_hit 14712     14712       4 3358.00000 3120.20476 237.79524 3080.00000 3161.00000           0  10000
+adult shape mean_minus_log10_p 14712     14712       4    1.42955    1.35094   0.07862    1.34396    1.35799           0  10000
+adult shape     mean_abs_logFC 14712     14712       4    0.17574    0.16935   0.00640    0.16855    0.17015           0  10000
+adult chrom              n_hit 14712     14700      76 3358.00000 3123.56543 234.43457 3082.00000 3164.00000           0  10000
+adult chrom mean_minus_log10_p 14712     14700      76    1.42955    1.35174   0.07781    1.34464    1.35877           0  10000
+adult chrom     mean_abs_logFC 14712     14700      76    0.17574    0.16937   0.00637    0.16857    0.17018           0  10000
+adult  span              n_hit 14712     14575     441 3358.00000 3143.93639 214.06361 3104.00000 3184.00000           0  10000
+adult  span mean_minus_log10_p 14712     14575     441    1.42955    1.35806   0.07149    1.35117    1.36508           0  10000
+adult  span     mean_abs_logFC 14712     14575     441    0.17574    0.16947   0.00628    0.16870    0.17026           0  10000
+  P13 shape              n_hit 13400     13400       4  139.00000  126.07132  12.92868  114.00000  138.00000         195  10000
+  P13 shape mean_minus_log10_p 13400     13400       4    0.66885    0.63751   0.03134    0.63277    0.64213           0  10000
+  P13 shape     mean_abs_logFC 13400     13400       4    0.11541    0.11092   0.00449    0.11017    0.11164           0  10000
+  P13 chrom              n_hit 13400     13395      76  139.00000  126.53234  12.46766  115.00000  138.00000         232  10000
+  P13 chrom mean_minus_log10_p 13400     13395      76    0.66885    0.63865   0.03020    0.63399    0.64319           0  10000
+  P13 chrom     mean_abs_logFC 13400     13395      76    0.11541    0.11097   0.00444    0.11023    0.11169           0  10000
+  P13  span              n_hit 13400     13281     456  139.00000  127.58722  11.41278  116.00000  139.00000         363  10000
+  P13  span mean_minus_log10_p 13400     13281     456    0.66885    0.64076   0.02809    0.63628    0.64533           0  10000
+  P13  span     mean_abs_logFC 13400     13281     456    0.11541    0.11080   0.00461    0.11008    0.11151           0  10000
+PASS

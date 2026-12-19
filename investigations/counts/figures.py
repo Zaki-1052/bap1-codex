@@ -2,12 +2,14 @@
 """Separate genomic reach, sample-level effects and uncertainty in the combined signal."""
 from common import *
 from graphics import *
+from argparse import ArgumentParser
 from matplotlib.ticker import PercentFormatter
 from matplotlib.patches import Patch
 
 HERE=Path(__file__).resolve().parent
 TAB=HERE/'results'
 FIG=HERE/'figures'
+UPDATED=R/'reviews/final/coordinates'
 MARKS=['mc','hmc','modc']
 TONES=[MC,HMC,INK]
 NAMES=['5mCG','5hmCG','All modified CG']
@@ -16,10 +18,16 @@ TITLE=['Loss\n4,941','Below cutoff\n19,085','Gain\n16,471']
 GROUP=['#21658c','#65788b','#bb5433']
 
 
-def data():
-    t=read(TAB/'peaks_sex_batch_models.tsv.gz').query("method=='edgeR' and mark in @MARKS")
-    d=read(TAB/'adult_peaks_records.tsv.gz')
-    pos=read(TAB/'peak_pools.tsv')
+def data(corrected):
+    if corrected:
+        t=read(UPDATED/'adult_peaks_effects.tsv.gz').rename(columns={'effect':'delta'})
+        d=read(UPDATED/'adult_peaks.tsv.gz',low_memory=False)
+        d=d.loc[d.eligible].copy()
+        assert len(d)==40497 and d.archived.all() and len(t)==3*len(d)
+        assert np.array_equal(d.zero_based_start,d.start-1)
+    else:
+        t=read(TAB/'peaks_sex_batch_models.tsv.gz').query("method=='edgeR' and mark in @MARKS")
+        d=read(TAB/'adult_peaks_records.tsv.gz')
     meta=read(TAB/'adult_samples.tsv')
     all_rows=[]
     for label in TAGS:
@@ -38,17 +46,18 @@ def data():
             rec.update(dict(zip(['F1','F2','M1','M2'],effects)))
             all_rows.append(rec)
     r=pd.DataFrame(all_rows)
-    write(r,TAB/'plot_peaks.tsv',float_format='%.10g')
+    write(r,(UPDATED if corrected else TAB)/'plot_peaks.tsv',float_format='%.10g')
     print(r.round(3).to_string(index=False))
     return r
 
 
-def peaks():
-    p=data()
+def peaks(corrected):
+    p=data(corrected)
     fig,axs=plt.subplots(2,2,figsize=(11.8,7.35))
     fig.subplots_adjust(left=.087,right=.987,bottom=.143,top=.824,wspace=.265,hspace=.58)
     fig.text(.02,.967,'Which DNA changes accompany H2AK119ub redistribution?',fontsize=16.8,fontweight='bold')
-    fig.text(.02,.925,'Adult cerebellum   /   40,497 autosomal peak intervals   /   Four DNA pools per genotype, three mice per pool',color=SOFT,fontsize=10.6)
+    info='Adult cerebellum   /   40,497 autosomal peak intervals   /   Four DNA pools per genotype, three mice per pool'
+    fig.text(.02,.925,info+('   /   Corrected BED' if corrected else ''),color=SOFT,fontsize=10.6)
     labels=np.arange(3)
     a=axs[0,0]
     panel(a,'A','Any positive change, including small estimates')
@@ -95,18 +104,24 @@ def peaks():
     fig.legend(handles=[Patch(facecolor=c,label=nm) for c,nm in zip(TONES,NAMES)],
                loc='center right',bbox_to_anchor=(.986,.885),ncols=3,handlelength=1.1,columnspacing=1.25)
     fig.text(.02,.02,'B uses edgeR with sex and batch. In D each point pairs DNA pools of the same sex and batch. All modified CG includes unresolved calls.',color=SOFT,fontsize=9)
-    save(fig,FIG/'peak_changes')
+    save(fig,(UPDATED if corrected else FIG)/'peak_changes')
 
 
-def gene():
-    x=read(TAB/'genes_sex_batch_equivalence.tsv.gz')
-    t=x.loc[x.edge_opposed]
-    assert len(t)==5560
-    z=read(TAB/'equivalence.tsv').query("unit=='genes' and design=='sex_batch' and subset=='opposing_calls'").sort_values('margin')
+def gene(corrected):
+    if corrected:
+        x=read(UPDATED/'gene_equivalence.tsv.gz')
+        t=x[x.new_joint]
+        assert len(t)==5559
+        z=read(UPDATED/'equivalence.tsv').query("version=='restored'").rename(columns={'equivalent':'inside'}).sort_values('margin')
+    else:
+        x=read(TAB/'genes_sex_batch_equivalence.tsv.gz')
+        t=x.loc[x.edge_opposed]
+        assert len(t)==5560
+        z=read(TAB/'equivalence.tsv').query("unit=='genes' and design=='sex_batch' and subset=='opposing_calls'").sort_values('margin')
     fig,ax=plt.subplots(1,2,figsize=(11.2,4.5),gridspec_kw={'width_ratios':[1,1.15]})
     fig.subplots_adjust(left=.075,right=.99,bottom=.205,top=.72,wspace=.33)
     fig.text(.02,.95,'How often does the amount of modified CG stay nearly constant?',fontsize=15.7,fontweight='bold')
-    fig.text(.02,.878,'5,560 adult gene intervals with higher 5mCG and lower 5hmCG by edgeR   /   Four pools per genotype',color=SOFT,fontsize=10.4)
+    fig.text(.02,.878,f'{len(t):,} adult gene intervals with higher 5mCG and lower 5hmCG by edgeR   /   Four pools per genotype'+('   /   Restored GTF' if corrected else ''),color=SOFT,fontsize=10.4)
     a=ax[0]
     panel(a,'A','Observed change in all modified CG')
     x=t.modc_delta.values
@@ -115,7 +130,7 @@ def gene():
     bins=np.arange(-4.25,6.5,.25)
     hist,_=np.histogram(np.clip(x,-4.25,6.125),bins)
     edges=bins.copy();edges[0]=-np.inf;edges[-1]=np.inf
-    write(pd.DataFrame(dict(left=edges[:-1],right=edges[1:],n=hist)),TAB/'plot_gene_counts.tsv')
+    write(pd.DataFrame(dict(left=edges[:-1],right=edges[1:],n=hist)),(UPDATED if corrected else TAB)/'plot_gene_counts.tsv')
     a.axvspan(-1,1,color='#e4ede6')
     a.bar(bins[:-1],hist,align='edge',width=.23,color=WT)
     a.axvline(0,color=SOFT,lw=.9,ls='--')
@@ -140,9 +155,12 @@ def gene():
     a.annotate(f'{q:,} inside',xy=(q/2,1),xytext=(1050,1.39),va='center',fontsize=8.7,color='#295d47',
                arrowprops=dict(arrowstyle='-',lw=.8,color='#295d47',connectionstyle='angle,angleA=0,angleB=90'))
     fig.text(.02,.016,'End bars include tails. B uses moderated pool estimates and a separate 5% false discovery threshold per test over 20,109 intervals.',color=SOFT,fontsize=8.8)
-    save(fig,FIG/'equivalence')
+    save(fig,(UPDATED if corrected else FIG)/'equivalence')
 
 
 if __name__=='__main__':
-    peaks()
-    gene()
+    parser=ArgumentParser()
+    parser.add_argument('--corrected',action='store_true',help='Plot directly re-counted GTF and DiffBind spans')
+    args=parser.parse_args()
+    peaks(args.corrected)
+    gene(args.corrected)

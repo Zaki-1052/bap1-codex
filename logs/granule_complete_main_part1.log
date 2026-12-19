@@ -1,0 +1,33 @@
+2026-12-19T06:37:54Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/granule_dna/compare.py all main 
+f7f03ed0440903c24260039b8f33d8ff86224c89cddc9fa18aadfd6632b4f828  research/investigations/granule_dna/compare.py
+main
+mode coverage  method           group assay endpoint  stage  value     lo     hi  minimum  maximum
+main  paired1   score            gain     T        A     P7 -0.402 -0.444 -0.360   -0.415   -0.377
+main  paired1   score            gain     T        A    P21  5.137  5.056  5.219    5.092    5.182
+main  paired1   score            gain     T        A change  5.539  5.445  5.634    5.469    5.594
+main  paired1 aligned            gain     T      gap     P7 -0.281 -0.500 -0.062   -0.343   -0.229
+main  paired1 aligned            gain     T      gap    P21  8.041  7.694  8.389    7.968    8.134
+main  paired1 aligned            gain     T      gap change  8.322  7.918  8.727    8.230    8.422
+main  paired1   score            loss     T        A     P7 -0.293 -0.406 -0.180   -0.321   -0.277
+main  paired1   score            loss     T        A    P21  0.578  0.412  0.744    0.529    0.619
+main  paired1   score            loss     T        A change  0.871  0.652  1.091    0.806    0.940
+main  paired1 aligned            loss     T      gap     P7 -0.051 -0.532  0.430   -0.149    0.033
+main  paired1 aligned            loss     T      gap    P21 -3.232 -3.806 -2.658   -3.340   -3.106
+main  paired1 aligned            loss     T      gap change -3.181 -4.095 -2.267   -3.295   -3.065
+main  paired1   score gain_minus_loss     T        A     P7 -0.109 -0.228  0.010   -0.132   -0.082
+main  paired1   score gain_minus_loss     T        A    P21  4.559  4.372  4.746    4.529    4.586
+main  paired1   score gain_minus_loss     T        A change  4.668  4.459  4.877    4.611    4.714
+main  paired1 aligned gain_minus_loss     T      gap     P7 -0.230 -0.779  0.320   -0.295   -0.188
+main  paired1 aligned gain_minus_loss     T      gap    P21 11.274 10.641 11.906   11.158   11.354
+main  paired1 aligned gain_minus_loss     T      gap change 11.503 10.505 12.501   11.347   11.594
+stage                P21      P7  change
+group      assay                        
+gain_Aclow H      13.343   4.310   9.033
+           M      29.355  30.899  -1.544
+           T      42.698  35.209   7.490
+gain_KR    H       9.632   3.107   6.525
+           M      21.324  19.610   1.715
+           T      30.957  22.717   8.240
+exit 0 at 2026-12-19T06:38:22Z

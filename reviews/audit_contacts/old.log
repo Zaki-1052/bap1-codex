@@ -1,0 +1,410 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+                                       /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/res_5kb/05_metadata.rds 
+                                                                                              "5d63a43a1fb0c03960d20bda4a377d3f" 
+                                  /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/res_5kb/06_counts_matrix.rds 
+                                                                                              "75a813cae7196ed4770e6872542200af" 
+   /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/edgeR_results_res_5kb/primary_analysis/edgeR_dge_object.rds 
+                                                                                              "aa0b05a8a49a215a8b09a7c59c0148d5" 
+/data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/edgeR_results_res_5kb/primary_analysis/all_results_primary.tsv 
+                                                                                              "9acf78be5df246900476e5d9907fd558" 
+$normalization
+[1] "VC"
+
+$files
+                                                                                             ctrl_M1 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M1/juicer/ctrl_M1.hic" 
+                                                                                             ctrl_M2 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M2/juicer/ctrl_M2.hic" 
+                                                                                             ctrl_M3 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M3/juicer/ctrl_M3.hic" 
+                                                                                              mut_M1 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M1/juicer/mut_M1.hic" 
+                                                                                              mut_M2 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M2/juicer/mut_M2.hic" 
+                                                                                              mut_M3 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M3/juicer/mut_M3.hic" 
+
+$resolution
+[1] 5000
+
+$n_loops
+[1] 17983
+
+$replicate_names
+[1] "ctrl_M1" "ctrl_M2" "ctrl_M3" "mut_M1"  "mut_M2"  "mut_M3" 
+
+$dims
+[1]     5     5 17983     6
+
+        group lib.size norm.factors sample_name
+ctrl_M1  ctrl  2864059     1.002110     ctrl_M1
+ctrl_M2  ctrl  3820723     1.006321     ctrl_M2
+ctrl_M3  ctrl  3720899     1.003204     ctrl_M3
+mut_M1    mut  3508584     1.000422      mut_M1
+mut_M2    mut  3439867     0.995593      mut_M2
+mut_M3    mut  3029051     0.992416      mut_M3
+       loop_id chr1    start1      end1 chr2    start2      end2
+loop_1  loop_1 chr8 110885000 110890000 chr8 110930000 110935000
+loop_2  loop_2 chr8 110165000 110170000 chr8 110475000 110480000
+loop_3  loop_3 chr8 126025000 126030000 chr8 126060000 126065000
+loop_4  loop_4 chr8 122610000 122615000 chr8 122675000 122680000
+loop_5  loop_5 chr8  13550000  13555000 chr8  13750000  13755000
+loop_6  loop_6 chr8  84425000  84430000 chr8  84480000  84485000
+                                            coord_string shift_status
+loop_1 chr8:110885000-110890000_chr8:110930000-110935000         TRUE
+loop_2 chr8:110165000-110170000_chr8:110475000-110480000        FALSE
+loop_3 chr8:126025000-126030000_chr8:126060000-126065000         TRUE
+loop_4 chr8:122610000-122615000_chr8:122675000-122680000         TRUE
+loop_5     chr8:13550000-13555000_chr8:13750000-13755000         TRUE
+loop_6     chr8:84425000-84430000_chr8:84480000-84485000         TRUE
+      age    kb n_input n_test sum_nonint n_any_nonint max_diff_matrix
+   <char> <num>   <int>  <int>      <int>        <int>           <num>
+1:  adult     5   17983  17982     107892        17982               0
+    max_diff_fc   max_diff_q changed_calls rho_q max_bh_error
+          <num>        <num>         <int> <num>        <num>
+1: 4.884981e-15 6.106227e-15             0     1 1.887379e-15
+                                       /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/res_10kb/05_metadata.rds 
+                                                                                               "6414c9670c22975db79d7971eae1ed29" 
+                                  /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/res_10kb/06_counts_matrix.rds 
+                                                                                               "35e1b1f2e6f06ce0d1fd80b8ffba8ce1" 
+   /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/edgeR_results_res_10kb/primary_analysis/edgeR_dge_object.rds 
+                                                                                               "50ed5a7f207538c39e89b838feb17c0c" 
+/data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/edgeR_results_res_10kb/primary_analysis/all_results_primary.tsv 
+                                                                                               "108a88c19d2d6bba5d9736f7429e0e27" 
+$normalization
+[1] "VC"
+
+$files
+                                                                                             ctrl_M1 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M1/juicer/ctrl_M1.hic" 
+                                                                                             ctrl_M2 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M2/juicer/ctrl_M2.hic" 
+                                                                                             ctrl_M3 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M3/juicer/ctrl_M3.hic" 
+                                                                                              mut_M1 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M1/juicer/mut_M1.hic" 
+                                                                                              mut_M2 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M2/juicer/mut_M2.hic" 
+                                                                                              mut_M3 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M3/juicer/mut_M3.hic" 
+
+$resolution
+[1] 10000
+
+$n_loops
+[1] 22639
+
+$replicate_names
+[1] "ctrl_M1" "ctrl_M2" "ctrl_M3" "mut_M1"  "mut_M2"  "mut_M3" 
+
+$dims
+[1]     5     5 22639     6
+
+        group lib.size norm.factors sample_name
+ctrl_M1  ctrl  8960529    0.9995769     ctrl_M1
+ctrl_M2  ctrl 12246588    1.0054301     ctrl_M2
+ctrl_M3  ctrl 11789203    1.0024943     ctrl_M3
+mut_M1    mut 11122418    0.9958627      mut_M1
+mut_M2    mut 10827182    0.9986030      mut_M2
+mut_M3    mut  9567886    0.9980623      mut_M3
+       loop_id chr1    start1      end1 chr2    start2      end2
+loop_1  loop_1 chr8 110880000 110890000 chr8 110930000 110940000
+loop_2  loop_2 chr8  87290000  87300000 chr8  87340000  87350000
+loop_3  loop_3 chr8 126660000 126670000 chr8 126710000 126720000
+loop_4  loop_4 chr8  84740000  84750000 chr8  84790000  84800000
+loop_5  loop_5 chr8  40990000  41000000 chr8  41040000  41050000
+loop_6  loop_6 chr8   4160000   4170000 chr8   4250000   4260000
+                                            coord_string shift_status
+loop_1 chr8:110880000-110890000_chr8:110930000-110940000        FALSE
+loop_2     chr8:87290000-87300000_chr8:87340000-87350000        FALSE
+loop_3 chr8:126660000-126670000_chr8:126710000-126720000        FALSE
+loop_4     chr8:84740000-84750000_chr8:84790000-84800000        FALSE
+loop_5     chr8:40990000-41000000_chr8:41040000-41050000        FALSE
+loop_6         chr8:4160000-4170000_chr8:4250000-4260000         TRUE
+      age    kb n_input n_test sum_nonint n_any_nonint max_diff_matrix
+   <char> <num>   <int>  <int>      <int>        <int>           <num>
+1:  adult    10   22639  22632     135791        22632               0
+    max_diff_fc   max_diff_q changed_calls rho_q max_bh_error
+          <num>        <num>         <int> <num>        <num>
+1: 4.884981e-15 1.251221e-13             0     1 1.665335e-15
+                                       /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/res_25kb/05_metadata.rds 
+                                                                                               "20e242f84b738caf972435adbbc2da20" 
+                                  /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/res_25kb/06_counts_matrix.rds 
+                                                                                               "d651055a94d493feb29a27546e968d33" 
+   /data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/edgeR_results_res_25kb/primary_analysis/edgeR_dge_object.rds 
+                                                                                               "ac1149e1be4bd8efc7af28aaf6352762" 
+/data2/codex/repos/mariner_hi-c/loops/outputs/250402-late_outputs/edgeR_results_res_25kb/primary_analysis/all_results_primary.tsv 
+                                                                                               "c26ed25990b1255ab2a22a556317e761" 
+$normalization
+[1] "VC"
+
+$files
+                                                                                             ctrl_M1 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M1/juicer/ctrl_M1.hic" 
+                                                                                             ctrl_M2 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M2/juicer/ctrl_M2.hic" 
+                                                                                             ctrl_M3 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_ctrl_M3/juicer/ctrl_M3.hic" 
+                                                                                              mut_M1 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M1/juicer/mut_M1.hic" 
+                                                                                              mut_M2 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M2/juicer/mut_M2.hic" 
+                                                                                              mut_M3 
+  "/expanse/lustre/projects/csd940/ctea/nf-hic/250402_Bap1_deepseq/trimmed_mut_M3/juicer/mut_M3.hic" 
+
+$resolution
+[1] 25000
+
+$n_loops
+[1] 20421
+
+$replicate_names
+[1] "ctrl_M1" "ctrl_M2" "ctrl_M3" "mut_M1"  "mut_M2"  "mut_M3" 
+
+$dims
+[1]     5     5 20421     6
+
+        group lib.size norm.factors sample_name
+ctrl_M1  ctrl 22688929    0.9967135     ctrl_M1
+ctrl_M2  ctrl 31467802    1.0150178     ctrl_M2
+ctrl_M3  ctrl 30039455    1.0047041     ctrl_M3
+mut_M1    mut 28233793    0.9918142      mut_M1
+mut_M2    mut 27595513    0.9980317      mut_M2
+mut_M3    mut 24435599    0.9939011      mut_M3
+       loop_id chr1    start1      end1 chr2    start2      end2
+loop_1  loop_1 chr8  93800000  93825000 chr8  93900000  93925000
+loop_2  loop_2 chr8 111675000 111700000 chr8 111825000 111850000
+loop_3  loop_3 chr8 126275000 126300000 chr8 126375000 126400000
+loop_4  loop_4 chr8 119950000 119975000 chr8 120050000 120075000
+loop_5  loop_5 chr8 124050000 124075000 chr8 124325000 124350000
+loop_6  loop_6 chr8  25300000  25325000 chr8  25400000  25425000
+                                            coord_string shift_status
+loop_1     chr8:93800000-93825000_chr8:93900000-93925000        FALSE
+loop_2 chr8:111675000-111700000_chr8:111825000-111850000        FALSE
+loop_3 chr8:126275000-126300000_chr8:126375000-126400000        FALSE
+loop_4 chr8:119950000-119975000_chr8:120050000-120075000        FALSE
+loop_5 chr8:124050000-124075000_chr8:124325000-124350000        FALSE
+loop_6     chr8:25300000-25325000_chr8:25400000-25425000        FALSE
+      age    kb n_input n_test sum_nonint n_any_nonint max_diff_matrix
+   <char> <num>   <int>  <int>      <int>        <int>           <num>
+1:  adult    25   20421  20398     122388        20398               0
+    max_diff_fc   max_diff_q changed_calls rho_q max_bh_error
+          <num>        <num>         <int> <num>        <num>
+1: 4.884981e-15 3.474998e-14             0     1 1.554312e-15
+                                       /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/res_5kb/05_metadata.rds 
+                                                                                               "19658e29cd0295cd06f94ca86e35b5d0" 
+                                  /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/res_5kb/06_counts_matrix.rds 
+                                                                                               "e40f6177045eb0230d4644442a719465" 
+   /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/edgeR_results_res_5kb/primary_analysis/edgeR_dge_object.rds 
+                                                                                               "eec58fc0a81bb8b5c7792b2c65337967" 
+/data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/edgeR_results_res_5kb/primary_analysis/all_results_primary.tsv 
+                                                                                               "b41062c2f82a2d6abcb2d8a48d2dc712" 
+$normalization
+[1] "VC"
+
+$files
+                                                                                             ctrl_M1 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M1.hic" 
+                                                                                             ctrl_M2 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M2.hic" 
+                                                                                             ctrl_M3 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M3.hic" 
+                                                                                              mut_M1 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M1.hic" 
+                                                                                              mut_M2 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M2.hic" 
+                                                                                              mut_M3 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M3.hic" 
+
+$resolution
+[1] 5000
+
+$n_loops
+[1] 16350
+
+$replicate_names
+[1] "ctrl_M1" "ctrl_M2" "ctrl_M3" "mut_M1"  "mut_M2"  "mut_M3" 
+
+$dims
+[1]     5     5 16350     6
+
+        group lib.size norm.factors sample_name
+ctrl_M1  ctrl  3854428    0.9990443     ctrl_M1
+ctrl_M2  ctrl  3099205    0.9985014     ctrl_M2
+ctrl_M3  ctrl  3109733    1.0024445     ctrl_M3
+mut_M1    mut  3417018    1.0002869      mut_M1
+mut_M2    mut  3857126    0.9949462      mut_M2
+mut_M3    mut  3582984    1.0048057      mut_M3
+       loop_id chr1    start1      end1 chr2    start2      end2
+loop_1  loop_1 chr8 110645000 110650000 chr8 110720000 110725000
+loop_2  loop_2 chr8  36455000  36460000 chr8  36500000  36505000
+loop_3  loop_3 chr8  64620000  64625000 chr8  64655000  64660000
+loop_4  loop_4 chr8 106140000 106145000 chr8 106195000 106200000
+loop_5  loop_5 chr8  84970000  84975000 chr8  85025000  85030000
+loop_6  loop_6 chr8 120410000 120415000 chr8 120535000 120540000
+                                            coord_string shift_status
+loop_1 chr8:110645000-110650000_chr8:110720000-110725000        FALSE
+loop_2     chr8:36455000-36460000_chr8:36500000-36505000         TRUE
+loop_3     chr8:64620000-64625000_chr8:64655000-64660000        FALSE
+loop_4 chr8:106140000-106145000_chr8:106195000-106200000         TRUE
+loop_5     chr8:84970000-84975000_chr8:85025000-85030000         TRUE
+loop_6 chr8:120410000-120415000_chr8:120535000-120540000         TRUE
+      age    kb n_input n_test sum_nonint n_any_nonint max_diff_matrix
+   <char> <num>   <int>  <int>      <int>        <int>           <num>
+1:    P13     5   16350  16350      98100        16350               0
+    max_diff_fc  max_diff_q changed_calls rho_q max_bh_error
+          <num>       <num>         <int> <num>        <num>
+1: 3.996803e-15 5.77316e-15             0     1 2.997602e-15
+                                       /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/res_10kb/05_metadata.rds 
+                                                                                                "7bf03ceae345bd9e6f435264b0c27ec2" 
+                                  /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/res_10kb/06_counts_matrix.rds 
+                                                                                                "993db9a700e8bad9e86eeabf90545f37" 
+   /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/edgeR_results_res_10kb/primary_analysis/edgeR_dge_object.rds 
+                                                                                                "070c366f798dfb8a15736429bfcd4676" 
+/data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/edgeR_results_res_10kb/primary_analysis/all_results_primary.tsv 
+                                                                                                "ccbaac96e8b0085d024f078e398a1b56" 
+$normalization
+[1] "VC"
+
+$files
+                                                                                             ctrl_M1 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M1.hic" 
+                                                                                             ctrl_M2 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M2.hic" 
+                                                                                             ctrl_M3 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M3.hic" 
+                                                                                              mut_M1 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M1.hic" 
+                                                                                              mut_M2 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M2.hic" 
+                                                                                              mut_M3 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M3.hic" 
+
+$resolution
+[1] 10000
+
+$n_loops
+[1] 22129
+
+$replicate_names
+[1] "ctrl_M1" "ctrl_M2" "ctrl_M3" "mut_M1"  "mut_M2"  "mut_M3" 
+
+$dims
+[1]     5     5 22129     6
+
+        group lib.size norm.factors sample_name
+ctrl_M1  ctrl 13014500    0.9952283     ctrl_M1
+ctrl_M2  ctrl 10570147    0.9994137     ctrl_M2
+ctrl_M3  ctrl 10773390    1.0055763     ctrl_M3
+mut_M1    mut 11805855    1.0013148      mut_M1
+mut_M2    mut 12878187    0.9926691      mut_M2
+mut_M3    mut 12336185    1.0058699      mut_M3
+       loop_id chr1    start1      end1 chr2    start2      end2
+loop_1  loop_1 chr8  75130000  75140000 chr8  75230000  75240000
+loop_2  loop_2 chr8  87960000  87970000 chr8  88020000  88030000
+loop_3  loop_3 chr8 110850000 110860000 chr8 111000000 111010000
+loop_4  loop_4 chr8 106260000 106270000 chr8 106330000 106340000
+loop_5  loop_5 chr8 120410000 120420000 chr8 120530000 120540000
+loop_6  loop_6 chr8  83800000  83810000 chr8  83850000  83860000
+                                            coord_string shift_status
+loop_1     chr8:75130000-75140000_chr8:75230000-75240000        FALSE
+loop_2     chr8:87960000-87970000_chr8:88020000-88030000        FALSE
+loop_3 chr8:110850000-110860000_chr8:111000000-111010000         TRUE
+loop_4 chr8:106260000-106270000_chr8:106330000-106340000        FALSE
+loop_5 chr8:120410000-120420000_chr8:120530000-120540000         TRUE
+loop_6     chr8:83800000-83810000_chr8:83850000-83860000        FALSE
+      age    kb n_input n_test sum_nonint n_any_nonint max_diff_matrix
+   <char> <num>   <int>  <int>      <int>        <int>           <num>
+1:    P13    10   22129  22122     132732        22122               0
+    max_diff_fc   max_diff_q changed_calls rho_q max_bh_error
+          <num>        <num>         <int> <num>        <num>
+1: 4.662937e-15 1.088019e-14             0     1 2.664535e-15
+                                       /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/res_25kb/05_metadata.rds 
+                                                                                                "bcb9477f0d0b2b95c566463ca637ea8c" 
+                                  /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/res_25kb/06_counts_matrix.rds 
+                                                                                                "9367b1d5b55e47cf089cb4338a8cdf45" 
+   /data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/edgeR_results_res_25kb/primary_analysis/edgeR_dge_object.rds 
+                                                                                                "8ff4125816d94a30cbb2ac2fbdd95beb" 
+/data2/codex/repos/mariner_hi-c/loops/outputs/250831-early_outputs/edgeR_results_res_25kb/primary_analysis/all_results_primary.tsv 
+                                                                                                "3c929f24242ef40d59cda2e71760d478" 
+$normalization
+[1] "VC"
+
+$files
+                                                                                             ctrl_M1 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M1.hic" 
+                                                                                             ctrl_M2 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M2.hic" 
+                                                                                             ctrl_M3 
+"/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/ctrl_M3.hic" 
+                                                                                              mut_M1 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M1.hic" 
+                                                                                              mut_M2 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M2.hic" 
+                                                                                              mut_M3 
+ "/expanse/lustre/projects/csd940/ctea/nf-hic/250831_Bap1_deepseq-2/juicerpre/individual/mut_M3.hic" 
+
+$resolution
+[1] 25000
+
+$n_loops
+[1] 20997
+
+$replicate_names
+[1] "ctrl_M1" "ctrl_M2" "ctrl_M3" "mut_M1"  "mut_M2"  "mut_M3" 
+
+$dims
+[1]     5     5 20997     6
+
+        group lib.size norm.factors sample_name
+ctrl_M1  ctrl 35930399    0.9869953     ctrl_M1
+ctrl_M2  ctrl 30082800    1.0032367     ctrl_M2
+ctrl_M3  ctrl 31251111    1.0120937     ctrl_M3
+mut_M1    mut 33780346    1.0024505      mut_M1
+mut_M2    mut 35776962    0.9874110      mut_M2
+mut_M3    mut 35291075    1.0080914      mut_M3
+       loop_id chr1    start1      end1 chr2    start2      end2
+loop_1  loop_1 chr8 111875000 111900000 chr8 111975000 112000000
+loop_2  loop_2 chr8  11975000  12000000 chr8  12550000  12575000
+loop_3  loop_3 chr8  80750000  80775000 chr8  80875000  80900000
+loop_4  loop_4 chr8 121700000 121725000 chr8 121825000 121850000
+loop_5  loop_5 chr8 108775000 108800000 chr8 108900000 108925000
+loop_6  loop_6 chr8  25800000  25825000 chr8  25975000  26000000
+                                            coord_string shift_status
+loop_1 chr8:111875000-111900000_chr8:111975000-112000000        FALSE
+loop_2     chr8:11975000-12000000_chr8:12550000-12575000        FALSE
+loop_3     chr8:80750000-80775000_chr8:80875000-80900000        FALSE
+loop_4 chr8:121700000-121725000_chr8:121825000-121850000        FALSE
+loop_5 chr8:108775000-108800000_chr8:108900000-108925000        FALSE
+loop_6     chr8:25800000-25825000_chr8:25975000-26000000        FALSE
+      age    kb n_input n_test sum_nonint n_any_nonint max_diff_matrix
+   <char> <num>   <int>  <int>      <int>        <int>           <num>
+1:    P13    25   20997  20991     125946        20991               0
+    max_diff_fc   max_diff_q changed_calls rho_q max_bh_error
+          <num>        <num>         <int> <num>        <num>
+1: 4.884981e-15 2.768896e-13             0     1 2.553513e-15
+PASS

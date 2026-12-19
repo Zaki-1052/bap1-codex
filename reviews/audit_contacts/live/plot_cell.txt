@@ -1,0 +1,26 @@
+# Figure4_plot.ipynb cell 13 (zero-based)
+G = pd.read_csv(RESULTS / "F4G_k27me3_pc1_by_cko_direction.csv")
+UP, DN = "#c0392b", "#2166ac"
+TP = ["P13","adult"]; xs = np.arange(len(TP))
+def half(ax, data, pos, side, color, width=0.82):
+    if len(data) < 2: return
+    v = ax.violinplot([data], positions=[pos], widths=width, showextrema=False)
+    verts = v["bodies"][0].get_paths()[0].vertices
+    verts[:,0] = np.clip(verts[:,0], -np.inf, pos) if side=="left" else np.clip(verts[:,0], pos, np.inf)
+    v["bodies"][0].set_facecolor(color); v["bodies"][0].set_alpha(.55); v["bodies"][0].set_edgecolor("none")
+fig, ax = plt.subplots(figsize=(3.4, 3.6))
+for x, tp in zip(xs, TP):
+    up = G[(G.timepoint==tp)&(G.direction=="up")].PC1_ctrl.values
+    dn = G[(G.timepoint==tp)&(G.direction=="down")].PC1_ctrl.values
+    half(ax, up, x, "left", UP); half(ax, dn, x, "right", DN)
+    for d, side in [(up,-1),(dn,1)]:
+        if len(d): ax.plot([x, x+side*.33],[np.median(d)]*2, color="k", lw=1.3)
+    ax.annotate(f"up {len(up):,}\ndown {len(dn):,}", (x, 2.05), fontsize=6.5, ha="center", va="top", color="#555")
+ax.axhline(0, color="k", lw=.6, ls=":")
+ax.set_xticks(xs); ax.set_xticklabels(["P12/13","adult"]); ax.set_ylim(-1.75, 2.35)
+ax.set_ylabel("Control PC1 score   (+ = A · − = B)", fontsize=8)
+ax.set_title("H3K27me3", fontsize=9)
+ax.legend(handles=[Line2D([0],[0],color=UP,lw=6,alpha=.6,label="up in cKO"),Line2D([0],[0],color=DN,lw=6,alpha=.6,label="down in cKO")],
+          frameon=False, fontsize=7, loc="lower center")
+for s in ("top","right"): ax.spines[s].set_visible(False)
+fig.tight_layout(); save(fig, "F4G_k27me3_pc1_by_cko_direction"); STEMS.append("F4G_k27me3_pc1_by_cko_direction")

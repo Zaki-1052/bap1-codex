@@ -1,0 +1,51 @@
+2026-12-19T06:33:12Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/rematch.py ub_3 
+cc2293afd47a0df6564e2fa6d8361e3c29da05c0de2a46ec861fa9e169c6670f  research/investigations/masking/rematch.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+acquisition /data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+checked shared columns 64 (131550, 188)
+lab [('SRR37101569', 'female', 'P60', '2025-05-14', 'control'), ('SRR37101574', 'male', 'P68', '2024-01-03', 'control'), ('SRR37101575', 'female', 'P55', '2023-09-27', 'control'), ('SRR37101563', 'female', 'P60', '2025-05-14', 'mutant'), ('SRR37101567', 'male', 'P68', '2024-01-03', 'mutant'), ('SRR37101568', 'female', 'P55', '2023-09-27', 'mutant')]
+full [('SRR37101569', 'female', 'P60', '2025-05-14', 'control'), ('SRR37101574', 'male', 'P68', '2024-01-03', 'control'), ('SRR37101575', 'female', 'P55', '2023-09-27', 'control'), ('SRR37101563', 'female', 'P60', '2025-05-14', 'mutant'), ('SRR37101567', 'male', 'P68', '2024-01-03', 'mutant'), ('SRR37101568', 'female', 'P55', '2023-09-27', 'mutant')]
+{'early': 1, 'adult': 1, 'test_sex': 'F', 'direction': 'gain'} 5
+{'early': 1, 'adult': 1, 'test_sex': 'M', 'direction': 'gain'} 10
+{'early': 1, 'adult': 2, 'test_sex': 'F', 'direction': 'gain'} 15
+{'early': 1, 'adult': 2, 'test_sex': 'M', 'direction': 'gain'} 20
+{'early': 2, 'adult': 1, 'test_sex': 'F', 'direction': 'gain'} 25
+{'early': 2, 'adult': 1, 'test_sex': 'M', 'direction': 'gain'} 30
+{'early': 2, 'adult': 2, 'test_sex': 'F', 'direction': 'gain'} 35
+{'early': 2, 'adult': 2, 'test_sex': 'M', 'direction': 'gain'} 40
+           ess_case  ess_control
+scenario                        
+extra        350.69       434.43
+high         202.07       254.33
+original     359.37       438.55
+positive     349.98       434.21
+read_only    302.99       433.69
+term                  full_logFC  hmc_P12_ctrl  hmc_adult  hmc_adult_ctrl  lab_logFC  mc_adult  total_P12  total_P12_ctrl  total_adult  total_adult_ctrl  total_interaction   ub_d
+scenario  arm                                                                                                                                                                     
+extra     Ac               0.636         7.214     -1.627          24.301      0.659     7.815      2.857          28.756        6.183            64.193              3.326  0.407
+          KR               0.636         7.397     -2.930          23.662      0.659    -5.744     -0.268          28.868       -8.702            63.972             -8.434  0.407
+          difference       0.000         0.183     -1.303          -0.639     -0.000   -13.560     -3.125           0.112      -14.885            -0.222            -11.760 -0.000
+high      Ac               0.782         7.166     -1.478          24.495      0.815     9.004      3.438          28.325        7.522            64.064              4.084  0.506
+          KR               0.782         7.311     -2.697          23.694      0.815    -5.264      0.240          28.277       -8.002            63.716             -8.242  0.506
+          difference      -0.000         0.145     -1.219          -0.800      0.000   -14.268     -3.198          -0.047      -15.524            -0.348            -12.326  0.000
+original  Ac               0.625         7.229     -1.568          24.282      0.650     7.852      2.822          28.844        6.280            64.279              3.458  0.406
+          KR               0.643         7.399     -2.875          23.645      0.666    -5.713     -0.240          28.947       -8.617            64.063             -8.377  0.406
+          difference       0.019         0.170     -1.307          -0.637      0.015   -13.565     -3.062           0.103      -14.897            -0.216            -11.835  0.000
+positive  Ac               0.637         7.223     -1.638          24.316      0.661     7.822      2.867          28.793        6.177            64.239              3.310  0.408
+          KR               0.637         7.406     -2.928          23.678      0.661    -5.744     -0.273          28.911       -8.700            64.013             -8.427  0.408
+          difference       0.000         0.183     -1.290          -0.638     -0.000   -13.565     -3.140           0.118      -14.877            -0.226            -11.737 -0.000
+read_only Ac               0.776         7.044     -1.280          23.636      0.815     8.975      3.011          28.735        7.700            63.669              4.689  0.501
+          KR               0.776         7.228     -2.259          22.918      0.815    -4.981      0.195          28.889       -7.261            63.277             -7.456  0.475
+          difference      -0.000         0.184     -0.980          -0.718      0.000   -13.956     -2.817           0.153      -14.961            -0.392            -12.145 -0.026
+scenario   status   
+extra      supported    8
+high       supported    8
+original   supported    8
+positive   supported    8
+read_only  supported    8
+dtype: int64
+checked all original weights, raw means, support, tabulation and round-trip 38910 19877c5fe1636adefd85736bdf8c77a1a0562e0dd8b0a54aa98e1ea0935bf650
+exit 0 at 2026-12-19T06:33:20Z

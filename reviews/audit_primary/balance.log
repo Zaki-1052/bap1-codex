@@ -1,0 +1,50 @@
+/data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+/data2/codex/research/investigations/acquisition/results/libraries.tsv e3bb065e862d450848bd789894cb692ffe0c6f612c33521de4dcf54f92cbdf56
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_assignments.tsv.gz 8e740ee9721d5c9cb60f1f9f7047aef3e3358912ef94ca0b59fc8702e0f05350
+/data2/codex/research/investigations/regulatory_dna/results/calibration_gain_quadratic.tsv 782f4e842a59b70d28ed52d0bae9adcc2a37a21e79aa74c8cc35156f34aaa682
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_11_F.parquet 14c34d6cf32e2215d813568345748062e8f8cab78e32baff7f5a9456380eea31
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_11_M.parquet 619c20486fa6d02ada5ee7b531ee8cae7826167f2924489a6b8db3f757ef5a81
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_12_F.parquet dcdb8c53ec6d83bb980aa1f715b42da49ac78432afdc64d73b3b3a1c2501d56d
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_12_M.parquet da80c6bb5c1c3c50bd900b0596daf9a20cc1056aa4616d9abbd01c76e7a1b845
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_21_F.parquet f179401ba79c379e4f2ab5ff31563a0cfeb5d5c7c476caa3d9040c2ed2f55222
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_21_M.parquet 87ee7bf7ba9f74b53aed21b5e2ed279d86366f9e8aa402bfb7ef1f00a90a70f4
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_22_F.parquet 082d69419b52472f3766d9ac60b4711c11bd42667f003f6f0ec05e8f212aeffc
+/data2/codex/work/retained/regulatory_dna/gain_quadratic_22_M.parquet 1b40697847484672d294696f3d907d44ed25dd8d7e2d0f36ea56539814291de1
+  mode      model  early  adult test_sex  prediction_bins  sum_abs_weight_imbalance  max_discrepancy  adult_KR  adult_Ac  difference
+  core calibrated      1      1        F              336              7.613003e-11     4.720562e-10 -8.590001  4.594719  -13.184719
+common       full      1      1        F              331              3.891277e-12     4.921930e-10 -5.050844 -0.075227   -4.975617
+  core calibrated      1      1        M              342              6.789050e-11     4.966623e-10 -8.044439  4.969417  -13.013856
+common       full      1      1        M              340              2.324366e-11     4.910135e-10 -4.884159 -0.092353   -4.791807
+  core calibrated      1      2        F              332              1.709389e-10     4.907790e-10 -9.280318  4.555301  -13.835618
+common       full      1      2        F              330              1.035987e-11     4.962288e-10 -5.506077  0.109044   -5.615120
+  core calibrated      1      2        M              336              5.341094e-11     4.936247e-10 -9.073455  3.670341  -12.743796
+common       full      1      2        M              333              6.058667e-16     4.920686e-10 -5.576781 -1.103185   -4.473596
+  core calibrated      2      1        F              342              6.314004e-16     4.904184e-10 -8.551291  4.792562  -13.343853
+common       full      2      1        F              341              5.727178e-16     4.956977e-10 -4.711792 -0.305979   -4.405813
+  core calibrated      2      1        M              351              3.564420e-11     4.936922e-10 -7.996132  4.953480  -12.949611
+common       full      2      1        M              348              9.574957e-11     4.850982e-10 -4.571762 -0.212096   -4.359667
+  core calibrated      2      2        F              342              1.162159e-15     4.650875e-10 -9.333969  4.652780  -13.986748
+common       full      2      2        F              340              2.195653e-14     4.820926e-10 -5.541181 -0.298887   -5.242295
+  core calibrated      2      2        M              340              1.265927e-11     4.796910e-10 -9.186581  3.523869  -12.710450
+common       full      2      2        M              338              1.094880e-14     4.635581e-10 -5.325157 -1.323100   -4.002057
+                         max_cdf_distance  wasserstein  KR_mean  Ac_mean    KR_sd    Ac_sd
+mode   endpoint                                                                           
+common hmc_P12_ctrl                0.0480       0.3402   7.6068   7.8038   5.5077   5.4565
+       hmc_adult_ctrl              0.0463       0.7983  23.1675  22.6618   9.8507  10.1026
+       hmc_normal                  0.0659       0.8853  15.5607  14.8579   8.3389   8.6917
+       mc_P12_ctrl                 0.0359       0.7540  25.4831  25.2799  16.5705  16.5556
+       mc_adult_ctrl               0.0435       0.8495  42.0649  42.6894  15.6165  15.4088
+       mc_normal                   0.0551       1.2315  16.5819  17.4095  13.6847  13.5490
+       total_P12_ctrl              0.0389       0.8411  33.2161  33.2181  19.8813  19.9103
+       total_adult_ctrl            0.0372       0.8684  65.3824  65.5007  18.5063  18.4513
+       total_normal                0.0501       1.0456  32.1663  32.2826  14.2685  14.3124
+core   hmc_P12_ctrl                0.0243       0.1806   7.3328   7.3184   5.3789   5.3243
+       hmc_adult_ctrl              0.0226       0.3851  23.1047  23.1722   9.7203   9.8821
+       hmc_normal                  0.0296       0.4094  15.7719  15.8537   8.2321   8.4517
+       mc_P12_ctrl                 0.0221       0.3303  23.3081  23.2671  15.9995  15.9531
+       mc_adult_ctrl               0.0215       0.4405  40.8942  40.9082  14.9394  15.1862
+       mc_normal                   0.0264       0.5390  17.5861  17.6411  13.5963  13.5286
+       total_P12_ctrl              0.0190       0.3900  30.7540  30.7006  19.2986  19.2624
+       total_adult_ctrl            0.0208       0.5268  64.1566  64.2394  18.4269  18.4936
+       total_normal                0.0245       0.5377  33.4026  33.5389  14.4195  14.4335

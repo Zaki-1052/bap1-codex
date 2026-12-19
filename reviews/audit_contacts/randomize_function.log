@@ -1,0 +1,111 @@
+1.38.0 
+function (A, genome = "hg19", mask = NULL, allow.overlaps = TRUE, 
+    per.chromosome = FALSE, ...) 
+{
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!is.logical(allow.overlaps)) 
+        stop("allow.overlaps must be logical")
+    if (!is.logical(per.chromosome)) 
+        stop("per.chromosome must be logical")
+    A <- toGRanges(A)
+    if (any(end(A) < start(A))) {
+        stop("There are regions with negative width. Start must always be smaller than end.")
+    }
+    if (length(A) == 0) {
+        return(A)
+    }
+    gam <- getGenomeAndMask(genome = genome, mask = mask)
+    genome <- gam$genome
+    mask <- gam$mask
+    if (per.chromosome == TRUE) {
+        missing.chrs <- setdiff(levels(seqnames(A)), levels(seqnames(genome)))
+        if (length(missing.chrs > 0)) {
+            stop(paste("The chromosomes **", paste(missing.chrs, 
+                sep = ", "), "** of A are not present in the genome. It is not possible to use \"per.chromosome\" with this dataset.", 
+                sep = ""))
+        }
+        random.regions <- copySeqLevels(to = GRanges(), from = genome)
+        for (chr in seqlevels(A)) {
+            chr.A <- A[seqnames(A) == chr]
+            if (length(chr.A) > 0) {
+                chr.genome <- genome[seqnames(genome) == chr]
+                chr.mask <- mask[seqnames(mask) == chr]
+                new.regions <- randomizeRegions(chr.A, chr.genome, 
+                  chr.mask, per.chromosome = FALSE, allow.overlaps = allow.overlaps)
+                random.regions <- c(random.regions, new.regions)
+            }
+        }
+        return(random.regions)
+    }
+    A <- copySeqLevels(to = A, from = genome)
+    ntimes <- 0
+    random.regions <- setNames(A[0], NULL)
+    pending <- A
+    while (ntimes < 10) {
+        orig.pending.len <- length(pending)
+        rand.reg.list <- randomizeFastWithNoOverlappingControl(pending, 
+            genome = genome, mask = mask, ...)
+        tt <- do.call(rbind, rand.reg.list[!is.na(rand.reg.list)])
+        random.regs <- GRanges(seqnames = as.character(tt[, 1]), 
+            ranges = IRanges::IRanges(start = as.numeric(tt[, 
+                2]), end = as.numeric(tt[, 3])))
+        random.regs <- copySeqLevels(to = random.regs, from = genome)
+        pend <- pending[is.na(rand.reg.list)]
+        if (allow.overlaps == FALSE) {
+            rr <- removeOverlapping(random.regs)
+            random.regs <- rr$rs
+            pend <- c(pend, rr$overlapping, ignore.mcols = TRUE)
+        }
+        random.regions <- c(random.regions, random.regs, ignore.mcols = TRUE)
+        pending <- pend
+        if (length(pending) == 0) {
+            return(random.regions)
+        }
+        else {
+            if (allow.overlaps == FALSE) {
+                mask <- c(mask, copySeqLevels(to = random.regions, 
+                  from = genome), ignore.mcols = TRUE)
+            }
+            ntimes <- ntimes + 1
+            if (length(pending) > orig.pending.len * 0.7) {
+                ntimes <- 99
+            }
+        }
+    }
+    if (allow.overlaps == TRUE) {
+        random.regions <- c(random.regions, private_randomizeRegions(A = pending, 
+            genome = genome, mask = mask, allow.overlaps = TRUE, 
+            ...), ignore.mcols = TRUE)
+        return(random.regions)
+    }
+    else {
+        mask <- c(mask, copySeqLevels(to = random.regions, from = genome), 
+            ignore.mcols = TRUE)
+        ntimes <- 0
+        while (ntimes < 10 && length(pending) > 100) {
+            pending.len <- length(pending)
+            ran.regs <- private_randomizeRegions(A = pending, 
+                genome = genome, mask = mask, allow.overlaps = TRUE, 
+                ...)
+            rr <- removeOverlapping(rs = ran.regs)
+            random.regions <- c(random.regions, rr$rs, ignore.mcols = TRUE)
+            pending <- rr$overlapping
+            ntimes <- ntimes + 1
+        }
+        if (length(pending) == 0) {
+            return(random.regions)
+        }
+        else {
+            ran.regs <- private_randomizeRegions(A = pending, 
+                genome = genome, mask = mask, allow.overlaps = FALSE, 
+                ...)
+            return(c(random.regions, ran.regs, ignore.mcols = TRUE))
+        }
+    }
+    warning("We should not reach this point (end of randomizeRegions), this is a bug")
+    return(NA)
+}
+<bytecode: 0x56314fda9468>
+<environment: namespace:regioneR>
+

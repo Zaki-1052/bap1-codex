@@ -1,0 +1,408 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 Rcpp_1.1.2        strawr_0.0.92    
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2 tools_4.4.2   
+                                                          size
+/data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M1.hic 2394385054
+/data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M2.hic 3348984717
+/data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M3.hic 3125104789
+/data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M1.hic  2843849202
+/data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M2.hic  2892321142
+/data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M3.hic  2595158149
+                                                                  mtime
+/data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M1.hic 2026-07-10 18:44:11
+/data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M2.hic 2026-07-10 18:45:08
+/data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M3.hic 2026-07-10 18:46:01
+/data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M1.hic  2026-07-10 18:46:49
+/data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M2.hic  2026-07-10 18:47:38
+/data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M3.hic  2026-07-10 18:48:22
+[1] "NONE" "KR"  
+[1] "NONE" "KR"  
+[1] "NONE" "KR"  
+[1] "NONE" "KR"  
+[1] "NONE" "KR"  
+[1] "NONE" "KR"  
+adult 25 ctrl_M1 chr8 901 585496 1.933 sec
+adult 25 ctrl_M1 chr14 804 476612 1.405 sec
+adult 25 ctrl_M1 chr9 1087 746498 1.75 sec
+adult 25 ctrl_M1 chr11 1140 847340 1.622 sec
+adult 25 ctrl_M1 chr13 1027 537630 1.263 sec
+adult 25 ctrl_M1 chr12 846 542251 1.258 sec
+adult 25 ctrl_M1 chr15 834 534213 0.995 sec
+adult 25 ctrl_M1 chr16 803 476152 0.806 sec
+adult 25 ctrl_M1 chr17 746 482272 0.844 sec
+adult 25 ctrl_M1 chr1 1522 925114 2.615 sec
+adult 25 ctrl_M1 chr18 770 498216 0.829 sec
+adult 25 ctrl_M1 chr19 545 339928 0.378 sec
+adult 25 ctrl_M1 chr2 1610 1007671 2.233 sec
+adult 25 ctrl_M1 chr3 1251 644544 2.233 sec
+adult 25 ctrl_M1 chr4 1243 816391 1.982 sec
+adult 25 ctrl_M1 chr5 1140 758508 1.835 sec
+adult 25 ctrl_M1 chr6 1176 673328 2.037 sec
+adult 25 ctrl_M1 chr7 1177 774721 1.588 sec
+adult 25 ctrl_M1 chr10 1067 641023 1.33 sec
+Validation adult 25 ctrl_M1 16149 differences 0 largest 0 
+adult 25 ctrl_M2 chr8 901 827516 1.732 sec
+adult 25 ctrl_M2 chr14 804 692404 1.491 sec
+adult 25 ctrl_M2 chr9 1087 1066558 2.39 sec
+adult 25 ctrl_M2 chr11 1140 1238810 1.808 sec
+adult 25 ctrl_M2 chr13 1027 774939 1.801 sec
+adult 25 ctrl_M2 chr12 846 778239 1.88 sec
+adult 25 ctrl_M2 chr15 834 782107 1.43 sec
+adult 25 ctrl_M2 chr16 803 688014 1.132 sec
+adult 25 ctrl_M2 chr17 746 702077 1.092 sec
+adult 25 ctrl_M2 chr1 1522 1335003 3.938 sec
+adult 25 ctrl_M2 chr18 770 722972 0.954 sec
+adult 25 ctrl_M2 chr19 545 494362 0.609 sec
+adult 25 ctrl_M2 chr2 1610 1474077 3.752 sec
+adult 25 ctrl_M2 chr3 1251 919875 2.472 sec
+adult 25 ctrl_M2 chr4 1243 1191493 2.049 sec
+adult 25 ctrl_M2 chr5 1140 1126310 2.412 sec
+adult 25 ctrl_M2 chr6 1176 981236 2.64 sec
+adult 25 ctrl_M2 chr7 1177 1162691 2.446 sec
+adult 25 ctrl_M2 chr10 1067 926133 2.383 sec
+Validation adult 25 ctrl_M2 16149 differences 0 largest 0 
+adult 25 ctrl_M3 chr8 901 852317 2.075 sec
+adult 25 ctrl_M3 chr14 804 685717 1.721 sec
+adult 25 ctrl_M3 chr9 1087 1058560 1.825 sec
+adult 25 ctrl_M3 chr11 1140 1204345 1.929 sec
+adult 25 ctrl_M3 chr13 1027 772285 2.065 sec
+adult 25 ctrl_M3 chr12 846 776896 1.88 sec
+adult 25 ctrl_M3 chr15 834 775208 1.181 sec
+adult 25 ctrl_M3 chr16 803 678296 0.971 sec
+adult 25 ctrl_M3 chr17 746 688010 0.861 sec
+adult 25 ctrl_M3 chr1 1522 1327470 4.035 sec
+adult 25 ctrl_M3 chr18 770 725698 1.069 sec
+adult 25 ctrl_M3 chr19 545 491920 0.589 sec
+adult 25 ctrl_M3 chr2 1610 1451409 3.379 sec
+adult 25 ctrl_M3 chr3 1251 918947 2.416 sec
+adult 25 ctrl_M3 chr4 1243 1178320 2.157 sec
+adult 25 ctrl_M3 chr5 1140 1082988 1.722 sec
+adult 25 ctrl_M3 chr6 1176 970242 2.714 sec
+adult 25 ctrl_M3 chr7 1177 1093823 2.263 sec
+adult 25 ctrl_M3 chr10 1067 925638 2.066 sec
+Validation adult 25 ctrl_M3 16149 differences 0 largest 0 
+adult 25 mut_M1 chr8 901 695627 1.692 sec
+adult 25 mut_M1 chr14 804 585939 1.359 sec
+adult 25 mut_M1 chr9 1087 884514 1.828 sec
+adult 25 mut_M1 chr11 1140 1002714 1.533 sec
+adult 25 mut_M1 chr13 1027 654162 1.476 sec
+adult 25 mut_M1 chr12 846 651259 1.193 sec
+adult 25 mut_M1 chr15 834 665714 1.079 sec
+adult 25 mut_M1 chr16 803 568748 1.02 sec
+adult 25 mut_M1 chr17 746 568799 1.005 sec
+adult 25 mut_M1 chr1 1522 1124971 3.645 sec
+adult 25 mut_M1 chr18 770 606942 0.813 sec
+adult 25 mut_M1 chr19 545 399161 0.51 sec
+adult 25 mut_M1 chr2 1610 1247398 3.167 sec
+adult 25 mut_M1 chr3 1251 791351 2.248 sec
+adult 25 mut_M1 chr4 1243 994533 1.921 sec
+adult 25 mut_M1 chr5 1140 924866 2.359 sec
+adult 25 mut_M1 chr6 1176 822736 2.672 sec
+adult 25 mut_M1 chr7 1177 881292 2.212 sec
+adult 25 mut_M1 chr10 1067 780027 2.224 sec
+Validation adult 25 mut_M1 16149 differences 0 largest 0 
+adult 25 mut_M2 chr8 901 733387 1.799 sec
+adult 25 mut_M2 chr14 804 600934 1.193 sec
+adult 25 mut_M2 chr9 1087 931409 1.941 sec
+adult 25 mut_M2 chr11 1140 1070185 1.958 sec
+adult 25 mut_M2 chr13 1027 662590 1.828 sec
+adult 25 mut_M2 chr12 846 676621 1.415 sec
+adult 25 mut_M2 chr15 834 686573 1.304 sec
+adult 25 mut_M2 chr16 803 585767 1.066 sec
+adult 25 mut_M2 chr17 746 601115 0.992 sec
+adult 25 mut_M2 chr1 1522 1164332 3.639 sec
+adult 25 mut_M2 chr18 770 618622 1.22 sec
+adult 25 mut_M2 chr19 545 417059 0.552 sec
+adult 25 mut_M2 chr2 1610 1287420 2.647 sec
+adult 25 mut_M2 chr3 1251 797243 2.306 sec
+adult 25 mut_M2 chr4 1243 1038857 2.087 sec
+adult 25 mut_M2 chr5 1140 956349 2.118 sec
+adult 25 mut_M2 chr6 1176 847391 2.156 sec
+adult 25 mut_M2 chr7 1177 974702 2.108 sec
+adult 25 mut_M2 chr10 1067 796160 1.855 sec
+Validation adult 25 mut_M2 16149 differences 0 largest 0 
+adult 25 mut_M3 chr8 901 661820 1.484 sec
+adult 25 mut_M3 chr14 804 554237 1.296 sec
+adult 25 mut_M3 chr9 1087 849898 1.535 sec
+adult 25 mut_M3 chr11 1140 977021 1.719 sec
+adult 25 mut_M3 chr13 1027 611824 1.405 sec
+adult 25 mut_M3 chr12 846 618444 1.328 sec
+adult 25 mut_M3 chr15 834 632955 0.995 sec
+adult 25 mut_M3 chr16 803 538370 0.891 sec
+adult 25 mut_M3 chr17 746 549085 1.071 sec
+adult 25 mut_M3 chr1 1522 1083794 2.923 sec
+adult 25 mut_M3 chr18 770 571452 0.863 sec
+adult 25 mut_M3 chr19 545 385841 0.456 sec
+adult 25 mut_M3 chr2 1610 1182865 2.436 sec
+adult 25 mut_M3 chr3 1251 737957 2.437 sec
+adult 25 mut_M3 chr4 1243 948394 2.277 sec
+adult 25 mut_M3 chr5 1140 903515 1.911 sec
+adult 25 mut_M3 chr6 1176 779677 1.846 sec
+adult 25 mut_M3 chr7 1177 925882 1.374 sec
+adult 25 mut_M3 chr10 1067 733024 1.153 sec
+Validation adult 25 mut_M3 16149 differences 0 largest 0 
+[1] "loops/adult_25kb_observed.tsv.gz"
+adult 10 ctrl_M1 chr8 1138 301465 2.131 sec
+adult 10 ctrl_M1 chr14 807 199327 1.333 sec
+adult 10 ctrl_M1 chr9 1329 375278 1.655 sec
+adult 10 ctrl_M1 chr11 1471 449828 1.725 sec
+adult 10 ctrl_M1 chr13 1027 222730 1.396 sec
+adult 10 ctrl_M1 chr12 901 231825 1.361 sec
+adult 10 ctrl_M1 chr15 945 246608 1.167 sec
+adult 10 ctrl_M1 chr16 846 200202 1.071 sec
+adult 10 ctrl_M1 chr17 914 243764 0.986 sec
+adult 10 ctrl_M1 chr1 1634 396392 2.911 sec
+adult 10 ctrl_M1 chr18 831 204289 1.104 sec
+adult 10 ctrl_M1 chr19 574 162120 0.633 sec
+adult 10 ctrl_M1 chr2 1789 467913 2.857 sec
+adult 10 ctrl_M1 chr3 1235 275573 2.171 sec
+adult 10 ctrl_M1 chr4 1377 384948 1.968 sec
+adult 10 ctrl_M1 chr5 1470 381805 1.927 sec
+adult 10 ctrl_M1 chr6 1271 314773 2.054 sec
+adult 10 ctrl_M1 chr7 1348 392504 1.226 sec
+adult 10 ctrl_M1 chr10 1222 301394 1.157 sec
+Validation adult 10 ctrl_M1 14160 differences 0 largest 0 
+adult 10 ctrl_M2 chr8 1138 410702 1.797 sec
+adult 10 ctrl_M2 chr14 807 278929 2.348 sec
+adult 10 ctrl_M2 chr9 1329 518646 3.422 sec
+adult 10 ctrl_M2 chr11 1471 636798 3.818 sec
+adult 10 ctrl_M2 chr13 1027 307313 3.526 sec
+adult 10 ctrl_M2 chr12 901 323492 2.771 sec
+adult 10 ctrl_M2 chr15 945 348306 2.528 sec
+adult 10 ctrl_M2 chr16 846 279656 2.186 sec
+adult 10 ctrl_M2 chr17 914 342766 2.277 sec
+adult 10 ctrl_M2 chr1 1634 552019 5.889 sec
+adult 10 ctrl_M2 chr18 831 286785 2.023 sec
+adult 10 ctrl_M2 chr19 574 227703 1.154 sec
+adult 10 ctrl_M2 chr2 1789 661021 5.284 sec
+adult 10 ctrl_M2 chr3 1235 378910 4.211 sec
+adult 10 ctrl_M2 chr4 1377 544496 3.791 sec
+adult 10 ctrl_M2 chr5 1470 550107 3.934 sec
+adult 10 ctrl_M2 chr6 1271 440553 4 sec
+adult 10 ctrl_M2 chr7 1348 569240 3.875 sec
+adult 10 ctrl_M2 chr10 1222 420721 3.513 sec
+Validation adult 10 ctrl_M2 14160 differences 0 largest 0 
+adult 10 ctrl_M3 chr8 1138 443249 2.937 sec
+adult 10 ctrl_M3 chr14 807 291208 2.231 sec
+adult 10 ctrl_M3 chr9 1329 539180 3.299 sec
+adult 10 ctrl_M3 chr11 1471 650355 3.037 sec
+adult 10 ctrl_M3 chr13 1027 322324 2.366 sec
+adult 10 ctrl_M3 chr12 901 335495 2.349 sec
+adult 10 ctrl_M3 chr15 945 362050 2.072 sec
+adult 10 ctrl_M3 chr16 846 290342 2.085 sec
+adult 10 ctrl_M3 chr17 914 351135 1.916 sec
+adult 10 ctrl_M3 chr1 1634 574932 5.291 sec
+adult 10 ctrl_M3 chr18 831 299982 1.803 sec
+adult 10 ctrl_M3 chr19 574 238255 1.287 sec
+adult 10 ctrl_M3 chr2 1789 681802 5.888 sec
+adult 10 ctrl_M3 chr3 1235 397783 4.061 sec
+adult 10 ctrl_M3 chr4 1377 563815 4.668 sec
+adult 10 ctrl_M3 chr5 1470 551362 4.37 sec
+adult 10 ctrl_M3 chr6 1271 459315 4.186 sec
+adult 10 ctrl_M3 chr7 1348 564568 3.956 sec
+adult 10 ctrl_M3 chr10 1222 440116 3.534 sec
+Validation adult 10 ctrl_M3 14160 differences 0 largest 0 
+adult 10 mut_M1 chr8 1138 350409 2.846 sec
+adult 10 mut_M1 chr14 807 239560 2.756 sec
+adult 10 mut_M1 chr9 1329 434107 3.035 sec
+adult 10 mut_M1 chr11 1471 521232 3.438 sec
+adult 10 mut_M1 chr13 1027 265594 2.894 sec
+adult 10 mut_M1 chr12 901 273124 2.617 sec
+adult 10 mut_M1 chr15 945 298891 2.289 sec
+adult 10 mut_M1 chr16 846 232859 1.915 sec
+adult 10 mut_M1 chr17 914 283145 1.709 sec
+adult 10 mut_M1 chr1 1634 470550 5.045 sec
+adult 10 mut_M1 chr18 831 245505 2.021 sec
+adult 10 mut_M1 chr19 574 185824 1.074 sec
+adult 10 mut_M1 chr2 1789 563414 5.061 sec
+adult 10 mut_M1 chr3 1235 328384 4.23 sec
+adult 10 mut_M1 chr4 1377 457528 3.859 sec
+adult 10 mut_M1 chr5 1470 457923 3.919 sec
+adult 10 mut_M1 chr6 1271 374261 4.034 sec
+adult 10 mut_M1 chr7 1348 441680 3.754 sec
+adult 10 mut_M1 chr10 1222 357611 3.444 sec
+Validation adult 10 mut_M1 14160 differences 0 largest 0 
+adult 10 mut_M2 chr8 1138 374889 3.118 sec
+adult 10 mut_M2 chr14 807 248637 2.893 sec
+adult 10 mut_M2 chr9 1329 461163 4.088 sec
+adult 10 mut_M2 chr11 1471 560094 3.276 sec
+adult 10 mut_M2 chr13 1027 273330 2.518 sec
+adult 10 mut_M2 chr12 901 287074 2.344 sec
+adult 10 mut_M2 chr15 945 312834 1.854 sec
+adult 10 mut_M2 chr16 846 243682 2.181 sec
+adult 10 mut_M2 chr17 914 302715 2.138 sec
+adult 10 mut_M2 chr1 1634 493082 5.74 sec
+adult 10 mut_M2 chr18 831 252243 1.656 sec
+adult 10 mut_M2 chr19 574 196558 0.953 sec
+adult 10 mut_M2 chr2 1789 591724 4.433 sec
+adult 10 mut_M2 chr3 1235 338025 4.137 sec
+adult 10 mut_M2 chr4 1377 483801 4.021 sec
+adult 10 mut_M2 chr5 1470 477839 3.736 sec
+adult 10 mut_M2 chr6 1271 389932 3.959 sec
+adult 10 mut_M2 chr7 1348 491201 3.624 sec
+adult 10 mut_M2 chr10 1222 372450 3.905 sec
+Validation adult 10 mut_M2 14160 differences 0 largest 0 
+adult 10 mut_M3 chr8 1138 342930 2.277 sec
+adult 10 mut_M3 chr14 807 233770 2.305 sec
+adult 10 mut_M3 chr9 1329 431913 2.956 sec
+adult 10 mut_M3 chr11 1471 521869 2.884 sec
+adult 10 mut_M3 chr13 1027 256014 2.429 sec
+adult 10 mut_M3 chr12 901 267228 1.991 sec
+adult 10 mut_M3 chr15 945 292928 1.912 sec
+adult 10 mut_M3 chr16 846 226908 1.705 sec
+adult 10 mut_M3 chr17 914 280351 1.624 sec
+adult 10 mut_M3 chr1 1634 464828 4.702 sec
+adult 10 mut_M3 chr18 831 238119 1.783 sec
+adult 10 mut_M3 chr19 574 185884 0.925 sec
+adult 10 mut_M3 chr2 1789 552857 4.275 sec
+adult 10 mut_M3 chr3 1235 316490 3.516 sec
+adult 10 mut_M3 chr4 1377 451115 3.192 sec
+adult 10 mut_M3 chr5 1470 457838 2.952 sec
+adult 10 mut_M3 chr6 1271 366410 3.286 sec
+adult 10 mut_M3 chr7 1348 472814 3.009 sec
+adult 10 mut_M3 chr10 1222 347334 2.954 sec
+Validation adult 10 mut_M3 14160 differences 0 largest 0 
+[1] "loops/adult_10kb_observed.tsv.gz"
+adult 5 ctrl_M1 chr8 947 117613 4.193 sec
+adult 5 ctrl_M1 chr14 592 71182 2.764 sec
+adult 5 ctrl_M1 chr9 1124 149493 3.636 sec
+adult 5 ctrl_M1 chr11 1281 183819 3.111 sec
+adult 5 ctrl_M1 chr13 777 82677 2.403 sec
+adult 5 ctrl_M1 chr12 714 86548 2.448 sec
+adult 5 ctrl_M1 chr15 771 94277 2.397 sec
+adult 5 ctrl_M1 chr16 653 74191 2.44 sec
+adult 5 ctrl_M1 chr17 718 92102 2.476 sec
+adult 5 ctrl_M1 chr1 1256 147363 5.558 sec
+adult 5 ctrl_M1 chr18 654 76319 2.174 sec
+adult 5 ctrl_M1 chr19 468 63591 1.191 sec
+adult 5 ctrl_M1 chr2 1427 177824 5.168 sec
+adult 5 ctrl_M1 chr3 878 97983 4.226 sec
+adult 5 ctrl_M1 chr4 1154 149279 4.064 sec
+adult 5 ctrl_M1 chr5 1185 142640 3.727 sec
+adult 5 ctrl_M1 chr6 987 118710 3.735 sec
+adult 5 ctrl_M1 chr7 1147 155557 3.525 sec
+adult 5 ctrl_M1 chr10 945 114187 3.34 sec
+Validation adult 5 ctrl_M1 7744 differences 0 largest 0 
+adult 5 ctrl_M2 chr8 947 150842 4.202 sec
+adult 5 ctrl_M2 chr14 592 93832 4.119 sec
+adult 5 ctrl_M2 chr9 1124 196642 5.139 sec
+adult 5 ctrl_M2 chr11 1281 247325 4.531 sec
+adult 5 ctrl_M2 chr13 777 107315 3.799 sec
+adult 5 ctrl_M2 chr12 714 114525 3.772 sec
+adult 5 ctrl_M2 chr15 771 126651 3.066 sec
+adult 5 ctrl_M2 chr16 653 97275 2.753 sec
+adult 5 ctrl_M2 chr17 718 122401 2.595 sec
+adult 5 ctrl_M2 chr1 1256 194795 8.286 sec
+adult 5 ctrl_M2 chr18 654 101515 2.665 sec
+adult 5 ctrl_M2 chr19 468 84803 1.491 sec
+adult 5 ctrl_M2 chr2 1427 237980 6.731 sec
+adult 5 ctrl_M2 chr3 878 126625 5.377 sec
+adult 5 ctrl_M2 chr4 1154 199523 4.991 sec
+adult 5 ctrl_M2 chr5 1185 193982 4.918 sec
+adult 5 ctrl_M2 chr6 987 156899 4.684 sec
+adult 5 ctrl_M2 chr7 1147 212706 3.815 sec
+adult 5 ctrl_M2 chr10 945 149635 4.16 sec
+Validation adult 5 ctrl_M2 7744 differences 0 largest 0 
+adult 5 ctrl_M3 chr8 947 171937 3.595 sec
+adult 5 ctrl_M3 chr14 592 103825 3.778 sec
+adult 5 ctrl_M3 chr9 1124 215427 3.725 sec
+adult 5 ctrl_M3 chr11 1281 266127 3.708 sec
+adult 5 ctrl_M3 chr13 777 119236 3.625 sec
+adult 5 ctrl_M3 chr12 714 125110 3.454 sec
+adult 5 ctrl_M3 chr15 771 138446 2.878 sec
+adult 5 ctrl_M3 chr16 653 107905 2.512 sec
+adult 5 ctrl_M3 chr17 718 131851 2.635 sec
+adult 5 ctrl_M3 chr1 1256 213399 6.111 sec
+adult 5 ctrl_M3 chr18 654 112400 2.173 sec
+adult 5 ctrl_M3 chr19 468 93424 1.495 sec
+adult 5 ctrl_M3 chr2 1427 258465 5.663 sec
+adult 5 ctrl_M3 chr3 878 141079 4.624 sec
+adult 5 ctrl_M3 chr4 1154 217606 3.749 sec
+adult 5 ctrl_M3 chr5 1185 205861 4.264 sec
+adult 5 ctrl_M3 chr6 987 172405 4.398 sec
+adult 5 ctrl_M3 chr7 1147 222966 3.581 sec
+adult 5 ctrl_M3 chr10 945 165514 3.492 sec
+Validation adult 5 ctrl_M3 7744 differences 0 largest 0 
+adult 5 mut_M1 chr8 947 131673 3.214 sec
+adult 5 mut_M1 chr14 592 82090 3.038 sec
+adult 5 mut_M1 chr9 1124 168395 3.359 sec
+adult 5 mut_M1 chr11 1281 208506 3.076 sec
+adult 5 mut_M1 chr13 777 94963 3.109 sec
+adult 5 mut_M1 chr12 714 99424 3.238 sec
+adult 5 mut_M1 chr15 771 110589 2.494 sec
+adult 5 mut_M1 chr16 653 83937 2.18 sec
+adult 5 mut_M1 chr17 718 103808 2.053 sec
+adult 5 mut_M1 chr1 1256 170148 5.975 sec
+adult 5 mut_M1 chr18 654 88679 2.234 sec
+adult 5 mut_M1 chr19 468 70939 1.277 sec
+adult 5 mut_M1 chr2 1427 208546 5.054 sec
+adult 5 mut_M1 chr3 878 112951 3.941 sec
+adult 5 mut_M1 chr4 1154 172048 3.376 sec
+adult 5 mut_M1 chr5 1185 167328 3.107 sec
+adult 5 mut_M1 chr6 987 136866 3.699 sec
+adult 5 mut_M1 chr7 1147 170975 2.844 sec
+adult 5 mut_M1 chr10 945 130812 3.301 sec
+Validation adult 5 mut_M1 7744 differences 0 largest 0 
+adult 5 mut_M2 chr8 947 141735 2.952 sec
+adult 5 mut_M2 chr14 592 86285 2.379 sec
+adult 5 mut_M2 chr9 1124 180833 2.418 sec
+adult 5 mut_M2 chr11 1281 225220 2.372 sec
+adult 5 mut_M2 chr13 777 99616 2.088 sec
+adult 5 mut_M2 chr12 714 105950 1.96 sec
+adult 5 mut_M2 chr15 771 117065 1.619 sec
+adult 5 mut_M2 chr16 653 89251 1.41 sec
+adult 5 mut_M2 chr17 718 112536 1.452 sec
+adult 5 mut_M2 chr1 1256 181230 4.1 sec
+adult 5 mut_M2 chr18 654 92675 1.352 sec
+adult 5 mut_M2 chr19 468 75946 0.815 sec
+adult 5 mut_M2 chr2 1427 221787 3.374 sec
+adult 5 mut_M2 chr3 878 118100 2.872 sec
+adult 5 mut_M2 chr4 1154 183647 2.705 sec
+adult 5 mut_M2 chr5 1185 175525 2.607 sec
+adult 5 mut_M2 chr6 987 144418 2.721 sec
+adult 5 mut_M2 chr7 1147 191962 2.578 sec
+adult 5 mut_M2 chr10 945 137473 2.419 sec
+Validation adult 5 mut_M2 7744 differences 0 largest 0 
+adult 5 mut_M3 chr8 947 132158 1.951 sec
+adult 5 mut_M3 chr14 592 82462 1.63 sec
+adult 5 mut_M3 chr9 1124 171560 2.247 sec
+adult 5 mut_M3 chr11 1281 212878 2.108 sec
+adult 5 mut_M3 chr13 777 94007 1.876 sec
+adult 5 mut_M3 chr12 714 99907 1.594 sec
+adult 5 mut_M3 chr15 771 111346 1.48 sec
+adult 5 mut_M3 chr16 653 83723 1.281 sec
+adult 5 mut_M3 chr17 718 105446 1.321 sec
+adult 5 mut_M3 chr1 1256 173228 3.319 sec
+adult 5 mut_M3 chr18 654 89235 1.215 sec
+adult 5 mut_M3 chr19 468 72501 0.737 sec
+adult 5 mut_M3 chr2 1427 210093 3.06 sec
+adult 5 mut_M3 chr3 878 112516 2.297 sec
+adult 5 mut_M3 chr4 1154 173518 2.211 sec
+adult 5 mut_M3 chr5 1185 170999 2.316 sec
+adult 5 mut_M3 chr6 987 137285 2.469 sec
+adult 5 mut_M3 chr7 1147 186776 2.218 sec
+adult 5 mut_M3 chr10 945 130983 2.039 sec
+Validation adult 5 mut_M3 7744 differences 0 largest 0 
+[1] "loops/adult_5kb_observed.tsv.gz"
+PASS

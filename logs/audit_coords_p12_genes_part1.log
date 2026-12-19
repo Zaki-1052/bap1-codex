@@ -1,0 +1,117 @@
+2026-12-19T06:36:10Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/reviews/final/coordinates/refit.R P12 genes 
+82c1d80de880cac09576ebd4c22cc48adfd78f82866c787f426abe446db4890a  research/reviews/final/coordinates/refit.R
+               sample_id stage condition    sex batch ko male
+1 evoC-Bap1-P12-ctrl-F-1   P12   control female     3  0    0
+2 evoC-Bap1-P12-ctrl-F-2   P12   control female     3  0    0
+3 evoC-Bap1-P12-ctrl-M-1   P12   control   male     3  0    1
+4 evoC-Bap1-P12-ctrl-M-2   P12   control   male     3  0    1
+5  evoC-Bap1-P12-mut-F-1   P12    mutant female     3  1    0
+6  evoC-Bap1-P12-mut-F-2   P12    mutant female     3  1    0
+7  evoC-Bap1-P12-mut-M-1   P12    mutant   male     3  1    1
+8  evoC-Bap1-P12-mut-M-2   P12    mutant   male     3  1    1
+   Sample1 Sample2 Sample3 Sample4 Sample5 Sample6 Sample7 Sample8 (Intercept)
+1        1       0       0       0       0       0       0       0           1
+2        1       0       0       0       0       0       0       0           0
+3        0       1       0       0       0       0       0       0           1
+4        0       1       0       0       0       0       0       0           0
+5        0       0       1       0       0       0       0       0           1
+6        0       0       1       0       0       0       0       0           0
+7        0       0       0       1       0       0       0       0           1
+8        0       0       0       1       0       0       0       0           0
+9        0       0       0       0       1       0       0       0           1
+10       0       0       0       0       1       0       0       0           0
+11       0       0       0       0       0       1       0       0           1
+12       0       0       0       0       0       1       0       0           0
+13       0       0       0       0       0       0       1       0           1
+14       0       0       0       0       0       0       1       0           0
+15       0       0       0       0       0       0       0       1           1
+16       0       0       0       0       0       0       0       1           0
+   male ko
+1     0  0
+2     0  0
+3     0  0
+4     0  0
+5     1  0
+6     0  0
+7     1  0
+8     0  0
+9     0  1
+10    0  0
+11    0  1
+12    0  0
+13    1  1
+14    0  0
+15    1  1
+16    0  0
+mc n 20098 estimable 20065 dispersion 0.0001705725 
+original q check mc 5.551115e-16 
+mc n 20098 estimable 20065 dispersion 0.0001705749 
+hmc n 20098 estimable 20034 dispersion 0.00040053 
+original q check hmc 5.551115e-16 
+hmc n 20098 estimable 20034 dispersion 0.0004005227 
+modc n 20098 estimable 20071 dispersion 0.0001281164 
+modc n 20098 estimable 20071 dispersion 0.0001281219 
+     stage  unit mark     n n_edge median_abs_pp  mean_abs_pp max_abs_pp
+mc     P12 genes   mc 20098    207             0 0.0009284263  2.1675767
+hmc    P12 genes  hmc 20098    207             0 0.0002570685  0.6146246
+modc   P12 genes modc 20098    207             0 0.0008929122  2.2431496
+     gt_one_pp changed_sign changed_calls changed_calls_direct changes_updated
+mc           2            8             1                    1               1
+hmc          0            3             0                    0               0
+modc         2            8             1                    1               1
+     changes_updated_direct
+mc                        1
+hmc                       0
+modc                      1
+  stage  unit    family mark group     n    mean_pp  median_pp positive
+1   P12 genes   archive   mc  Gene 20098 -0.5641409 -0.4816987     5247
+2   P12 genes endpoints   mc  Gene 20098 -0.5640274 -0.4812055     5249
+3   P12 genes   updated   mc  Gene 20098 -0.5640274 -0.4812055     5249
+4   P12 genes   archive  hmc  Gene 20098  0.1724648  0.1444138    13564
+5   P12 genes endpoints  hmc  Gene 20098  0.1725079  0.1444274    13565
+6   P12 genes   updated  hmc  Gene 20098  0.1725079  0.1444274    13565
+7   P12 genes   archive modc  Gene 20098 -0.3975745 -0.3484681     6282
+8   P12 genes endpoints modc  Gene 20098 -0.3974188 -0.3481378     6286
+9   P12 genes   updated modc  Gene 20098 -0.3974188 -0.3481378     6286
+  negative   up down neither masked
+1    14818  105 1073   18920   1522
+2    14816  105 1074   18919   1522
+3    14816  105 1074   18919   1522
+4     6469 1033   73   18992   1522
+5     6468 1033   73   18992   1522
+6     6468 1033   73   18992   1522
+7    13789  179  656   19263   1522
+8    13785  179  657   19262   1522
+9    13785  179  657   19262   1522
+  stage  unit         field     n opposing total_gain total_loss
+1   P12 genes original_call 20098       22          8          0
+2   P12 genes endpoint_call 20098       22          8          0
+3   P12 genes          call 20098       22          8          0
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+exit 0 at 2026-12-19T06:36:59Z

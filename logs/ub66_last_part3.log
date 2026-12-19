@@ -1,0 +1,107 @@
+2026-12-19T05:47:29Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/finish.py lab SRR37101566 15 5 
+1d8d2150eaddbe0b7612f4df5d5b4d646b882099fc749d3ccc3ab5f0b09b2afa  research/investigations/masking/finish.py
+2026-12-19T05:47:31.401337+00:00 extra worker lab SRR37101566 0c6558a9e16675f5a7db269631139953402617a72efc5ad96fd6d68d6f24d4db /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b
+2026-12-19T05:47:33.725610+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0019.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0019.trim2.fq.gz
+2026-12-19T05:47:33.746441+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0019.bin
+3000232 reads; of these:
+  3000232 (100.00%) were paired; of these:
+    1510918 (50.36%) aligned concordantly 0 times
+    1411915 (47.06%) aligned concordantly exactly 1 time
+    77399 (2.58%) aligned concordantly >1 times
+    ----
+    1510918 pairs aligned concordantly 0 times; of these:
+      48425 (3.21%) aligned discordantly 1 time
+    ----
+    1462493 pairs aligned 0 times concordantly or discordantly; of these:
+      2924986 mates make up the pairs; of these:
+        2589271 (88.52%) aligned 0 times
+        316727 (10.83%) aligned exactly 1 time
+        18988 (0.65%) aligned >1 times
+56.85% overall alignment rate
+2026-12-19T05:55:51.547211+00:00 status 0 0 0019
+2026-12-19T05:55:51.691905+00:00 done SRR37101566 {'chunk': '0019', 'sha256': '8772422488c96bd181e6c102a7e4739160ef5b92a3dcb7ee294420d0583a250d', 'all_pairs': 3000232, 'proper': 1489314, 'autosomes': 1452237, 'mapq30': 1393530, 'sex_x': 31589, 'sex_y': 3835, 'disagree_tlen': 0}
+2026-12-19T05:55:51.859001+00:00 verified immutable chunk 0019 8772422488c96bd181e6c102a7e4739160ef5b92a3dcb7ee294420d0583a250d
+2026-12-19T05:55:54.640132+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0018.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0018.trim2.fq.gz
+2026-12-19T05:55:54.648605+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0018.bin
+3000209 reads; of these:
+  3000209 (100.00%) were paired; of these:
+    1510371 (50.34%) aligned concordantly 0 times
+    1411931 (47.06%) aligned concordantly exactly 1 time
+    77907 (2.60%) aligned concordantly >1 times
+    ----
+    1510371 pairs aligned concordantly 0 times; of these:
+      48354 (3.20%) aligned discordantly 1 time
+    ----
+    1462017 pairs aligned 0 times concordantly or discordantly; of these:
+      2924034 mates make up the pairs; of these:
+        2587779 (88.50%) aligned 0 times
+        316996 (10.84%) aligned exactly 1 time
+        19259 (0.66%) aligned >1 times
+56.87% overall alignment rate
+2026-12-19T06:03:26.561888+00:00 status 0 0 0018
+2026-12-19T06:03:26.720678+00:00 done SRR37101566 {'chunk': '0018', 'sha256': '6ff9fbdcb071044f1626843d9c7ceec949ce4d7551cc37d1e014793494ef3965', 'all_pairs': 3000209, 'proper': 1489838, 'autosomes': 1452200, 'mapq30': 1393114, 'sex_x': 32006, 'sex_y': 4037, 'disagree_tlen': 0}
+2026-12-19T06:03:26.912184+00:00 verified immutable chunk 0018 6ff9fbdcb071044f1626843d9c7ceec949ce4d7551cc37d1e014793494ef3965
+2026-12-19T06:03:29.608823+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0017.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0017.trim2.fq.gz
+2026-12-19T06:03:29.630405+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0017.bin
+3000240 reads; of these:
+  3000240 (100.00%) were paired; of these:
+    1511642 (50.38%) aligned concordantly 0 times
+    1411109 (47.03%) aligned concordantly exactly 1 time
+    77489 (2.58%) aligned concordantly >1 times
+    ----
+    1511642 pairs aligned concordantly 0 times; of these:
+      47928 (3.17%) aligned discordantly 1 time
+    ----
+    1463714 pairs aligned 0 times concordantly or discordantly; of these:
+      2927428 mates make up the pairs; of these:
+        2590860 (88.50%) aligned 0 times
+        317277 (10.84%) aligned exactly 1 time
+        19291 (0.66%) aligned >1 times
+56.82% overall alignment rate
+2026-12-19T06:08:52.335898+00:00 status 0 0 0017
+2026-12-19T06:08:52.436170+00:00 done SRR37101566 {'chunk': '0017', 'sha256': '53869aaca86be11d4ec7aabc74d604e7c198902c3fbb25202a004b119b905f98', 'all_pairs': 3000240, 'proper': 1488598, 'autosomes': 1451256, 'mapq30': 1392463, 'sex_x': 31764, 'sex_y': 3935, 'disagree_tlen': 0}
+2026-12-19T06:08:52.548314+00:00 verified immutable chunk 0017 53869aaca86be11d4ec7aabc74d604e7c198902c3fbb25202a004b119b905f98
+2026-12-19T06:08:55.301375+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0016.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0016.trim2.fq.gz
+2026-12-19T06:08:55.314418+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0016.bin
+3000086 reads; of these:
+  3000086 (100.00%) were paired; of these:
+    1511404 (50.38%) aligned concordantly 0 times
+    1411518 (47.05%) aligned concordantly exactly 1 time
+    77164 (2.57%) aligned concordantly >1 times
+    ----
+    1511404 pairs aligned concordantly 0 times; of these:
+      47713 (3.16%) aligned discordantly 1 time
+    ----
+    1463691 pairs aligned 0 times concordantly or discordantly; of these:
+      2927382 mates make up the pairs; of these:
+        2591992 (88.54%) aligned 0 times
+        317132 (10.83%) aligned exactly 1 time
+        18258 (0.62%) aligned >1 times
+56.80% overall alignment rate
+2026-12-19T06:13:47.854941+00:00 status 0 0 0016
+2026-12-19T06:13:47.997543+00:00 done SRR37101566 {'chunk': '0016', 'sha256': 'c2ab0741aa8df745105d5f108589e622851b5655a9b629644526040ff6b6a569', 'all_pairs': 3000086, 'proper': 1488682, 'autosomes': 1451355, 'mapq30': 1389920, 'sex_x': 31913, 'sex_y': 3864, 'disagree_tlen': 0}
+2026-12-19T06:13:48.093657+00:00 verified immutable chunk 0016 c2ab0741aa8df745105d5f108589e622851b5655a9b629644526040ff6b6a569
+2026-12-19T06:13:49.560991+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0015.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0015.trim2.fq.gz
+2026-12-19T06:13:49.578438+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0015.bin
+3000127 reads; of these:
+  3000127 (100.00%) were paired; of these:
+    1511211 (50.37%) aligned concordantly 0 times
+    1411375 (47.04%) aligned concordantly exactly 1 time
+    77541 (2.58%) aligned concordantly >1 times
+    ----
+    1511211 pairs aligned concordantly 0 times; of these:
+      47472 (3.14%) aligned discordantly 1 time
+    ----
+    1463739 pairs aligned 0 times concordantly or discordantly; of these:
+      2927478 mates make up the pairs; of these:
+        2591731 (88.53%) aligned 0 times
+        316574 (10.81%) aligned exactly 1 time
+        19173 (0.65%) aligned >1 times
+56.81% overall alignment rate
+2026-12-19T06:19:09.229262+00:00 status 0 0 0015
+2026-12-19T06:19:09.392723+00:00 done SRR37101566 {'chunk': '0015', 'sha256': '656b79d6dbf8526510ad52bbb5d88515fa5b0f11eb725d5dad387a4e264e7a89', 'all_pairs': 3000127, 'proper': 1488916, 'autosomes': 1451637, 'mapq30': 1389760, 'sex_x': 31683, 'sex_y': 3969, 'disagree_tlen': 0}
+2026-12-19T06:19:09.537390+00:00 verified immutable chunk 0015 656b79d6dbf8526510ad52bbb5d88515fa5b0f11eb725d5dad387a4e264e7a89
+2026-12-19T06:19:09.537501+00:00 extra worker complete lab SRR37101566
+exit 0 at 2026-12-19T06:19:09Z

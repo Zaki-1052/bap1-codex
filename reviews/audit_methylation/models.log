@@ -1,0 +1,47 @@
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+legacy_unequal CG unique 0.002806449079433726 chrom unique 0.1604375173752346 shared 0.009954949837496896 unexplained 0.8268010837078348
+corrected_equal CG unique 0.002806449079433726 chrom unique 0.1602582343001976 shared 0.010134232912533903 unexplained 0.8268010837078348
+            model      n       R2                                                                                    predictors
+   legacy_mC_only 202574 0.012761                                                                                     cg_mc_lfc
+corrected_both_CG 202574 0.012941                                                                          cg_mc_lfc,cg_hmc_lfc
+   chromatin_only 202574 0.170392                      k27me3_lfc,k27ac_lfc,k119ub_lfc,atac_lfc,k4me3_lfc,k36me3_lfc,k27me1_lfc
+             full 202574 0.173199 cg_mc_lfc,cg_hmc_lfc,k27me3_lfc,k27ac_lfc,k119ub_lfc,atac_lfc,k4me3_lfc,k36me3_lfc,k27me1_lfc
+§23 published features 18402 positive 10909
+                               model     n  n_positive      AUC                                                                                                                              standardized_coefficients
+baseline_K119ub_and_ATAC_and_density 11937        6192 0.696447                                                                                             k119ub=-0.931687,atac_count=0.440346,cpg_density=0.0330099
+               baseline_hmc_and_ATAC 11937        6192 0.793060                                                                                                               baseline_hmc=1.3187,atac_count=-0.196208
+                baseline_K119ub_only 11937        6192 0.658112                                                                                                                                       k119ub=-0.754093
+                                full 11937        6192 0.860797 k119ub=-1.04902,atac_count=-0.104614,cpg_density=0.0819866,baseline_mc=0.106819,baseline_hmc=1.25053,log_gene_length=-0.242061,log_expression=0.749133
+ target_batch  predictor_batch                                                  population                               model     n       R2
+            1                1 clean matched old feature genes with finite relative K119ub        baseline_K119ub+density+ATAC 10662 0.078673
+            1                1 clean matched old feature genes with finite relative K119ub relative_K119ub_change+density+ATAC 10662 0.054367
+            1                1 clean matched old feature genes with finite relative K119ub                   baseline_hmC+ATAC 10662 0.262329
+            1                1 clean matched old feature genes with finite relative K119ub                    baseline_CG+ATAC 10662 0.271537
+            1                1 clean matched old feature genes with finite relative K119ub      baseline_CG+ATAC+K119ub_change 10662 0.318867
+            1                2 clean matched old feature genes with finite relative K119ub        baseline_K119ub+density+ATAC 10662 0.078673
+            1                2 clean matched old feature genes with finite relative K119ub relative_K119ub_change+density+ATAC 10662 0.054367
+            1                2 clean matched old feature genes with finite relative K119ub                   baseline_hmC+ATAC 10662 0.258462
+            1                2 clean matched old feature genes with finite relative K119ub                    baseline_CG+ATAC 10662 0.263662
+            1                2 clean matched old feature genes with finite relative K119ub      baseline_CG+ATAC+K119ub_change 10662 0.312717
+            2                1 clean matched old feature genes with finite relative K119ub        baseline_K119ub+density+ATAC 10662 0.070455
+            2                1 clean matched old feature genes with finite relative K119ub relative_K119ub_change+density+ATAC 10662 0.063932
+            2                1 clean matched old feature genes with finite relative K119ub                   baseline_hmC+ATAC 10662 0.244679
+            2                1 clean matched old feature genes with finite relative K119ub                    baseline_CG+ATAC 10662 0.252602
+            2                1 clean matched old feature genes with finite relative K119ub      baseline_CG+ATAC+K119ub_change 10662 0.305382
+            2                2 clean matched old feature genes with finite relative K119ub        baseline_K119ub+density+ATAC 10662 0.070455
+            2                2 clean matched old feature genes with finite relative K119ub relative_K119ub_change+density+ATAC 10662 0.063932
+            2                2 clean matched old feature genes with finite relative K119ub                   baseline_hmC+ATAC 10662 0.256604
+            2                2 clean matched old feature genes with finite relative K119ub                    baseline_CG+ATAC 10662 0.265640
+            2                2 clean matched old feature genes with finite relative K119ub      baseline_CG+ATAC+K119ub_change 10662 0.318927
+     population         quantity  n_candidates  n_finite_test  n_pass_0.05
+  all_recovered        edge_q_mc           359            340            1
+  all_recovered       edge_q_hmc           359            340          155
+  all_recovered      edge_q_modc           359            340          101
+  all_recovered     edge_q_share           359            329          138
+  all_recovered total_inside_q_1           359            340           18
+clean_autosomal        edge_q_mc           311            311            1
+clean_autosomal       edge_q_hmc           311            311          135
+clean_autosomal      edge_q_modc           311            311           85
+clean_autosomal     edge_q_share           311            300          120
+clean_autosomal total_inside_q_1           311            311           14

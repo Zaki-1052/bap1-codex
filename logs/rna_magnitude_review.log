@@ -1,0 +1,64 @@
+2026-12-19T07:06:01Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/reviews/final/rna/verify.R 
+187dc90dede27b5b083262f563e14cfb39e5354567d3203d5820c507b78688e9  research/reviews/final/rna/verify.R
+  p12_cross adult_cross      shared 
+ 0.02986122  0.06847215  0.03919529 
+     family            cut      model early adult minimum median maximum
+1  standard         q_only   adjusted  1099  1543     884    984    1091
+2  standard q_and_1.5_fold   adjusted   567   776     565    614     650
+3  standard  test_1.5_fold   adjusted    79   204     104    117     142
+4    common         q_only   adjusted   766  1275     751    831     942
+5    common q_and_1.5_fold   adjusted   288   450     407    448     470
+6    common  test_1.5_fold   adjusted    47   148      85     99     115
+7  standard         q_only unadjusted   951  1355     854    929    1072
+8  standard q_and_1.5_fold unadjusted   571   781     588    646     720
+9  standard  test_1.5_fold unadjusted    75   158      84    103     152
+10   common         q_only unadjusted   603  1035     682    722     824
+11   common q_and_1.5_fold unadjusted   255   430     386    428     461
+12   common  test_1.5_fold unadjusted    36    98      62     75     105
+   adult_bigger same smaller
+1             0    0      21
+2            20    0       1
+3            21    0       0
+4            19    1       1
+5            21    0       0
+6            21    0       0
+7             5    0      16
+8            21    0       0
+9            21    0       0
+10           21    0       0
+11           21    0       0
+12           21    0       0
+       model  scope     n tested called larger_in_adult larger_in_early
+1   adjusted    all 23654  17692    398             279             119
+2   adjusted common 10333  10333    305             215              90
+3 unadjusted    all 23654  18144    290             202              88
+4 unadjusted common 10333  10333    207             149              58
+  opposite
+1      212
+2      153
+3      166
+4      114
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+exit 0 at 2026-12-19T07:06:06Z

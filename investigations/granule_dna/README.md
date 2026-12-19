@@ -1,9 +1,13 @@
 <!-- investigations/granule_dna/README.md -->
 # The strand difference develops early in an independent granule-lineage series
 
+**[Read the completed analysis of 1,213,304,075 paired spots](complete.md).** The average difference between strands increases by 8.32 points at normal gains and decreases by 3.18 points at normal losses. The 5mCG and 5hmCG contributions differ between this earlier developmental series and the lab's P12 to adult data. [Figure](figures/development.pdf) · [Common positions and controls](complete.md#chemistry-depends-on-the-comparison). Only one preparation per age. P7 is the source label for a protocol describing P5–7.
+
+## Initial measurement and prediction record
+
 **In the balanced initial set of 192 million read pairs, the strand pattern associated with normal gain emerges between P7 and P21.** This comparison comes from normal animals, with one library per stage and chemistry. It supports the timing and cellular relevance of the [normal cerebellar observation](../direction/README.md). It does not replicate a Bap1 effect. [Original predictions](predictions.md) · [Methods and checks](methods.md).
 
-This section preserves the first comparison on three disjoint blocks per lane, covering 24 million read pairs per lane. I chose the equal prefix after the pilot and before the first comparisons by developmental group. Every technical sensitivity below can reuse the same reads. The additional full series is in progress.
+This section preserves the first comparison on three disjoint blocks per lane, covering 24 million read pairs per lane. I chose the equal prefix after the pilot and before the first comparisons by developmental group. Every technical sensitivity below can reuse the same reads. The [completed series](complete.md) includes this prefix.
 
 ## Which strand differs at P21?
 

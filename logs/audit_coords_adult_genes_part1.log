@@ -1,0 +1,118 @@
+2026-12-19T06:36:10Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/reviews/final/coordinates/refit.R adult genes 
+82c1d80de880cac09576ebd4c22cc48adfd78f82866c787f426abe446db4890a  research/reviews/final/coordinates/refit.R
+            sample_id    sex stage condition batch ko male
+1    evoC-Bap1-ctrl-F female adult   control     1  0    0
+2 evoC-Bap1-ctrl-F-B2 female adult   control     2  0    0
+3    evoC-Bap1-ctrl-M   male adult   control     1  0    1
+4 evoC-Bap1-ctrl-M-B2   male adult   control     2  0    1
+5     evoC-Bap1-mut-F female adult    mutant     1  1    0
+6  evoC-Bap1-mut-F-B2 female adult    mutant     2  1    0
+7     evoC-Bap1-mut-M   male adult    mutant     1  1    1
+8  evoC-Bap1-mut-M-B2   male adult    mutant     2  1    1
+   Sample1 Sample2 Sample3 Sample4 Sample5 Sample6 Sample7 Sample8 (Intercept)
+1        1       0       0       0       0       0       0       0           1
+2        1       0       0       0       0       0       0       0           0
+3        0       1       0       0       0       0       0       0           1
+4        0       1       0       0       0       0       0       0           0
+5        0       0       1       0       0       0       0       0           1
+6        0       0       1       0       0       0       0       0           0
+7        0       0       0       1       0       0       0       0           1
+8        0       0       0       1       0       0       0       0           0
+9        0       0       0       0       1       0       0       0           1
+10       0       0       0       0       1       0       0       0           0
+11       0       0       0       0       0       1       0       0           1
+12       0       0       0       0       0       1       0       0           0
+13       0       0       0       0       0       0       1       0           1
+14       0       0       0       0       0       0       1       0           0
+15       0       0       0       0       0       0       0       1           1
+16       0       0       0       0       0       0       0       1           0
+   male factor(batch)2 ko
+1     0              0  0
+2     0              0  0
+3     0              1  0
+4     0              0  0
+5     1              0  0
+6     0              0  0
+7     1              1  0
+8     0              0  0
+9     0              0  1
+10    0              0  0
+11    0              1  1
+12    0              0  0
+13    1              0  1
+14    0              0  0
+15    1              1  1
+16    0              0  0
+mc n 20109 estimable 20087 dispersion 0.00010136 
+original q check mc 5.551115e-16 
+mc n 20109 estimable 20087 dispersion 0.0001013629 
+hmc n 20109 estimable 20068 dispersion 0.0001328511 
+original q check hmc 4.996004e-16 
+hmc n 20109 estimable 20068 dispersion 0.000132851 
+modc n 20109 estimable 20095 dispersion 0.0001799323 
+original q check modc 5.551115e-16 
+modc n 20109 estimable 20095 dispersion 0.0001799288 
+     stage  unit mark     n n_edge median_abs_pp  mean_abs_pp max_abs_pp
+mc   adult genes   mc 20109    234             0 0.0009680864   2.879409
+hmc  adult genes  hmc 20109    234             0 0.0005432978   1.629828
+modc adult genes modc 20109    234             0 0.0008863147   1.890201
+     gt_one_pp changed_sign changed_calls changed_calls_direct changes_updated
+mc           2            4             3                    3               3
+hmc          3            1             3                    2               3
+modc         2            4             1                    1               1
+     changes_updated_direct
+mc                        3
+hmc                       2
+modc                      1
+  stage  unit    family mark group     n    mean_pp  median_pp positive
+1 adult genes   archive   mc  Gene 20109  0.8747685  0.4595269    11805
+2 adult genes endpoints   mc  Gene 20109  0.8745184  0.4595045    11805
+3 adult genes   updated   mc  Gene 20109  0.8745184  0.4595045    11805
+4 adult genes   archive  hmc  Gene 20109 -0.9930841 -0.7066854     5495
+5 adult genes endpoints  hmc  Gene 20109 -0.9930132 -0.7073391     5496
+6 adult genes   updated  hmc  Gene 20109 -0.9930132 -0.7073391     5496
+7 adult genes   archive modc  Gene 20109 -0.1190553 -0.2504881     8220
+8 adult genes endpoints modc  Gene 20109 -0.1192279 -0.2505156     8218
+9 adult genes   updated modc  Gene 20109 -0.1192279 -0.2505156     8218
+  negative   up down neither masked
+1     8282 6270 2096   11743   1520
+2     8282 6270 2097   11742   1520
+3     8282 6270 2097   11742   1520
+4    14573 1706 8752    9651   1520
+5    14572 1706 8751    9652   1520
+6    14572 1706 8751    9652   1520
+7    11874 2039 2466   15604   1520
+8    11876 2039 2467   15603   1520
+9    11876 2039 2467   15603   1520
+  stage  unit         field     n opposing total_gain total_loss
+1 adult genes original_call 20109     5560       1253        309
+2 adult genes endpoint_call 20109     5559       1253        309
+3 adult genes          call 20109     5559       1253        309
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+exit 0 at 2026-12-19T06:37:05Z

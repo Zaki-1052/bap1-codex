@@ -1,0 +1,19 @@
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+legacy_unequal CG unique 0.002806449079433726 chrom unique 0.1604375173752346 shared 0.009954949837496896 unexplained 0.8268010837078348
+corrected_equal CG unique 0.002806449079433726 chrom unique 0.1602582343001976 shared 0.010134232912533903 unexplained 0.8268010837078348
+            model      n       R2                                                                                    predictors
+   legacy_mC_only 202574 0.012761                                                                                     cg_mc_lfc
+corrected_both_CG 202574 0.012941                                                                          cg_mc_lfc,cg_hmc_lfc
+   chromatin_only 202574 0.170392                      k27me3_lfc,k27ac_lfc,k119ub_lfc,atac_lfc,k4me3_lfc,k36me3_lfc,k27me1_lfc
+             full 202574 0.173199 cg_mc_lfc,cg_hmc_lfc,k27me3_lfc,k27ac_lfc,k119ub_lfc,atac_lfc,k4me3_lfc,k36me3_lfc,k27me1_lfc
+§23 published features 18402 positive 10909
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/audit_methylation/model_audit.py", line 128, in <module>
+    main()
+  File "/data2/codex/research/reviews/audit_methylation/model_audit.py", line 126, in main
+    section23_and_24(args.output)
+  File "/data2/codex/research/reviews/audit_methylation/model_audit.py", line 69, in section23_and_24
+    assert abs(r.AUC.iloc[0]-.76173150735596)<1e-8
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

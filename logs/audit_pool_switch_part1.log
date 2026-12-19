@@ -1,0 +1,85 @@
+2026-12-19T06:23:27Z
+cwd /data2/codex
+run nice -n 2 /data2/codex/work/environments/astra/bin/python -u research/reviews/final/pool_relabel.py both 
+c017c4bc732bff7ba9c38b5674e5288ac7b1512828b9d3ff831b5b80d9a31748  research/reviews/final/pool_relabel.py
+Python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] numpy 2.3.5 scipy 1.18.1 pandas 2.3.3 pyarrow 20.0.0
+Uses balancing implementation a285e95cacafaeb947d4eea64343a68ad63d4665b4bc321650bb29a600403178
+DNA column order ['evoC-Bap1-P12-ctrl-F-1', 'evoC-Bap1-P12-ctrl-F-2', 'evoC-Bap1-P12-ctrl-M-1', 'evoC-Bap1-P12-ctrl-M-2', 'evoC-Bap1-P12-mut-F-1', 'evoC-Bap1-P12-mut-F-2', 'evoC-Bap1-P12-mut-M-1', 'evoC-Bap1-P12-mut-M-2', 'evoC-Bap1-ctrl-F', 'evoC-Bap1-ctrl-F-B2', 'evoC-Bap1-ctrl-M', 'evoC-Bap1-ctrl-M-B2', 'evoC-Bap1-mut-F', 'evoC-Bap1-mut-F-B2', 'evoC-Bap1-mut-M', 'evoC-Bap1-mut-M-B2']
+chr1 105389
+chr2 111282
+chr3 81183
+chr4 96268
+chr5 103299
+chr6 83652
+chr7 85863
+chr8 79757
+chr9 81446
+chr10 81374
+chr11 90977
+chr12 67053
+chr13 73332
+chr14 63574
+chr15 62130
+chr16 53297
+chr17 64078
+chr18 52353
+chr19 42488
+bin check 1 1 1024
+bin check 1 2 2048
+bin check 2 1 3072
+bin check 2 2 4096
+swapped         term      value  reference_n  smaller_equal  larger_equal  absolute_at_least    minimum    maximum
+   both adult_effect -15.018039          256              1           256                 17 -15.018039  16.505533
+   both   P12_effect  -2.464804          256              1           256                  1  -2.464804   2.320529
+   both  interaction -12.553235          256             16           241                 32 -16.844748  17.465003
+   both            M -13.891455          256              1           256                 17 -13.891455  14.547841
+   both            H  -1.099307          256              2           255                 33  -1.106217   1.928947
+   both           KR  -9.592461          256              2           255                  2  -9.598923   6.585618
+   both           Ac   5.425578          256            256             1                 17  -9.960991   5.425578
+  adult adult_effect -15.018039           16              1            16                  2 -15.018039  15.992200
+  adult   P12_effect  -2.464804           16              1            16                  1  -2.464804  -1.472803
+  adult  interaction -12.553235           16              1            16                  2 -12.553235  17.465003
+  adult            M -13.891455           16              1            16                  2 -13.891455  14.143376
+  adult            H  -1.099307           16              1            16                  3  -1.099307   1.814348
+  adult           KR  -9.592461           16              1            16                  1  -9.592461   6.123585
+  adult           Ac   5.425578           16             16             1                  2  -9.868615   5.425578
+    P12 adult_effect -15.018039           16              1            16                  1 -15.018039 -14.524219
+    P12   P12_effect  -2.464804           16              1            16                  1  -2.464804   2.320529
+    P12  interaction -12.553235           16             16             1                 16 -16.844748 -12.553235
+    P12            M -13.891455           16              1            16                  1 -13.891455 -13.514077
+    P12            H  -1.099307           16              2            15                  2  -1.106217  -0.954201
+    P12           KR  -9.592461           16              2            15                  2  -9.598923  -9.464081
+    P12           Ac   5.425578           16             16             1                  1   5.008617   5.425578
+gain_quadratic_11_F max |prediction difference| 1.4987477925387793e-10
+gain_quadratic_11_M max |prediction difference| 1.5860024404901196e-10
+1 1 0 0 16 3.56
+1 1 0 1 32 6.63
+1 1 1 0 48 9.98
+1 1 1 1 64 12.99
+gain_quadratic_12_F max |prediction difference| 1.404316662956262e-10
+gain_quadratic_12_M max |prediction difference| 7.005951374594588e-11
+1 2 0 0 80 16.01
+1 2 0 1 96 18.93
+1 2 1 0 112 21.38
+1 2 1 1 128 23.99
+gain_quadratic_21_F max |prediction difference| 6.475175950981793e-11
+gain_quadratic_21_M max |prediction difference| 1.0366818514739862e-10
+2 1 0 0 144 27.16
+2 1 0 1 160 29.83
+2 1 1 0 176 32.37
+2 1 1 1 192 35.01
+gain_quadratic_22_F max |prediction difference| 1.1329603921694797e-10
+gain_quadratic_22_M max |prediction difference| 9.663381206337363e-11
+2 2 0 0 208 37.67
+2 2 0 1 224 40.05
+2 2 1 0 240 42.53
+2 2 1 1 256 45.14
+swapped         term      value  reference_n  smaller_equal  larger_equal  absolute_at_least    minimum   maximum
+  adult adult_effect -13.221082           16              1            16                  2 -13.221082 14.454551
+  adult   P12_effect  -2.345040           16              1            16                  1  -2.345040 -1.449299
+  adult  interaction -10.876042           16              1            16                  2 -10.876042 15.903850
+  adult            M -12.265354           16              1            16                  2 -12.265354 13.095212
+  adult            H  -0.929506           16              1            16                  4  -0.929506  1.330654
+  adult           KR  -8.757023           16              1            16                  1  -8.757023  5.464006
+  adult           Ac   4.464059           16             16             1                  2  -8.990545  4.464059
+exit 0 at 2026-12-19T06:24:38Z

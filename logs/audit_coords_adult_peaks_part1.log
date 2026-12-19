@@ -1,0 +1,228 @@
+2026-12-19T06:36:10Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/reviews/final/coordinates/refit.R adult peaks 
+82c1d80de880cac09576ebd4c22cc48adfd78f82866c787f426abe446db4890a  research/reviews/final/coordinates/refit.R
+            sample_id    sex stage condition batch ko male
+1    evoC-Bap1-ctrl-F female adult   control     1  0    0
+2 evoC-Bap1-ctrl-F-B2 female adult   control     2  0    0
+3    evoC-Bap1-ctrl-M   male adult   control     1  0    1
+4 evoC-Bap1-ctrl-M-B2   male adult   control     2  0    1
+5     evoC-Bap1-mut-F female adult    mutant     1  1    0
+6  evoC-Bap1-mut-F-B2 female adult    mutant     2  1    0
+7     evoC-Bap1-mut-M   male adult    mutant     1  1    1
+8  evoC-Bap1-mut-M-B2   male adult    mutant     2  1    1
+   Sample1 Sample2 Sample3 Sample4 Sample5 Sample6 Sample7 Sample8 (Intercept)
+1        1       0       0       0       0       0       0       0           1
+2        1       0       0       0       0       0       0       0           0
+3        0       1       0       0       0       0       0       0           1
+4        0       1       0       0       0       0       0       0           0
+5        0       0       1       0       0       0       0       0           1
+6        0       0       1       0       0       0       0       0           0
+7        0       0       0       1       0       0       0       0           1
+8        0       0       0       1       0       0       0       0           0
+9        0       0       0       0       1       0       0       0           1
+10       0       0       0       0       1       0       0       0           0
+11       0       0       0       0       0       1       0       0           1
+12       0       0       0       0       0       1       0       0           0
+13       0       0       0       0       0       0       1       0           1
+14       0       0       0       0       0       0       1       0           0
+15       0       0       0       0       0       0       0       1           1
+16       0       0       0       0       0       0       0       1           0
+   male factor(batch)2 ko
+1     0              0  0
+2     0              0  0
+3     0              1  0
+4     0              0  0
+5     1              0  0
+6     0              0  0
+7     1              1  0
+8     0              0  0
+9     0              0  1
+10    0              0  0
+11    0              1  1
+12    0              0  0
+13    1              0  1
+14    0              0  0
+15    1              1  1
+16    0              0  0
+mc n 40497 estimable 40437 dispersion 0.00131557 
+original q check mc 5.551115e-16 
+mc n 40497 estimable 40437 dispersion 0.00131459 
+hmc n 40497 estimable 40455 dispersion 0.0007146108 
+original q check hmc 5.551115e-16 
+hmc n 40497 estimable 40455 dispersion 0.00071496 
+modc n 40497 estimable 40468 dispersion 0.002185287 
+original q check modc 5.551115e-16 
+modc n 40497 estimable 40468 dispersion 0.00218609 
+     stage  unit mark     n n_edge median_abs_pp  mean_abs_pp max_abs_pp
+mc   adult peaks   mc 40497     14             0 0.0001383084   1.689294
+hmc  adult peaks  hmc 40497     14             0 0.0001197434   1.920073
+modc adult peaks modc 40497     14             0 0.0001117206   1.962284
+     gt_one_pp changed_sign changed_calls changed_calls_direct changes_updated
+mc           1            0             1                    1               1
+hmc          2            1             0                    0               0
+modc         1            0             1                    1               1
+     changes_updated_direct
+mc                        1
+hmc                       0
+modc                      1
+   stage  unit    family mark            group     n     mean_pp  median_pp
+1  adult peaks   archive   mc        K119ub_Up 16471  2.52243948  1.7495866
+2  adult peaks   archive   mc      K119ub_Down  4941 -1.16525320 -1.2436265
+3  adult peaks   archive   mc K119ub_Invariant 19085 -0.15226254 -0.3938927
+4  adult peaks endpoints   mc        K119ub_Up 16471  2.52240010  1.7495866
+5  adult peaks endpoints   mc      K119ub_Down  4941 -1.16529202 -1.2444395
+6  adult peaks endpoints   mc K119ub_Invariant 19085 -0.15229738 -0.3938927
+7  adult peaks   updated   mc        K119ub_Up 16471  2.52240010  1.7495866
+8  adult peaks   updated   mc      K119ub_Down  4941 -1.16529202 -1.2444395
+9  adult peaks   updated   mc K119ub_Invariant 19085 -0.15229738 -0.3938927
+10 adult peaks   archive  hmc        K119ub_Up 16471  0.58907127  0.4502429
+11 adult peaks   archive  hmc      K119ub_Down  4941 -0.13000657  0.1006033
+12 adult peaks   archive  hmc K119ub_Invariant 19085  0.06885653  0.1161446
+13 adult peaks endpoints  hmc        K119ub_Up 16471  0.58896571  0.4500180
+14 adult peaks endpoints  hmc      K119ub_Down  4941 -0.12993083  0.1006033
+15 adult peaks endpoints  hmc K119ub_Invariant 19085  0.06894212  0.1161446
+16 adult peaks   updated  hmc        K119ub_Up 16471  0.58896571  0.4500180
+17 adult peaks   updated  hmc      K119ub_Down  4941 -0.12993083  0.1006033
+18 adult peaks   updated  hmc K119ub_Invariant 19085  0.06894212  0.1161446
+19 adult peaks   archive modc        K119ub_Up 16471  3.11796115  1.9847669
+20 adult peaks   archive modc      K119ub_Down  4941 -1.29921070 -1.0513086
+21 adult peaks   archive modc K119ub_Invariant 19085 -0.08454216 -0.1492647
+22 adult peaks endpoints modc        K119ub_Up 16471  3.11781701  1.9847669
+23 adult peaks endpoints modc      K119ub_Down  4941 -1.29914267 -1.0513086
+24 adult peaks endpoints modc K119ub_Invariant 19085 -0.08449830 -0.1492647
+25 adult peaks   updated modc        K119ub_Up 16471  3.11781701  1.9847669
+26 adult peaks   updated modc      K119ub_Down  4941 -1.29914267 -1.0513086
+27 adult peaks   updated modc K119ub_Invariant 19085 -0.08449830 -0.1492647
+   positive negative   up down neither masked
+1     10781     5686 4968 1291   10212    147
+2      1573     3368  275  784    3882      5
+3      8592    10437 2243 2420   14422     52
+4     10781     5686 4967 1291   10213    148
+5      1573     3368  275  784    3882      5
+6      8592    10437 2243 2420   14422     54
+7     10781     5686 4967 1291   10213    148
+8      1573     3368  275  784    3882      5
+9      8592    10437 2243 2420   14422     54
+10     9346     7122 2374 1397   12700    147
+11     2619     2320  337  354    4250      5
+12     9969     9079 1683 1398   16004     52
+13     9346     7122 2374 1397   12700    148
+14     2619     2320  337  354    4250      5
+15     9968     9080 1683 1398   16004     54
+16     9346     7122 2374 1397   12700    148
+17     2619     2320  337  354    4250      5
+18     9968     9080 1683 1398   16004     54
+19    12134     4334 5467  895   10109    147
+20     1635     3306  210  848    3883      5
+21     9126     9932 2219 2252   14614     52
+22    12134     4334 5466  895   10110    148
+23     1635     3306  210  848    3883      5
+24     9126     9932 2219 2252   14614     54
+25    12134     4334 5466  895   10110    148
+26     1635     3306  210  848    3883      5
+27     9126     9932 2219 2252   14614     54
+  stage  unit         field     n opposing total_gain total_loss
+1 adult peaks original_call 40497     1471        610          4
+2 adult peaks endpoint_call 40497     1471        610          4
+3 adult peaks          call 40497     1471        610          4
+   stage    family subset mark       group agree     n ref_agree ref_n
+1  adult   archive    all   mc   K119ub_Up  4968 16471      2243 19085
+2  adult   archive    all   mc K119ub_Down   784  4941      2420 19085
+3  adult   archive  clean   mc   K119ub_Up  4929 16324      2234 19033
+4  adult   archive  clean   mc K119ub_Down   782  4936      2405 19033
+5  adult endpoints    all   mc   K119ub_Up  4967 16471      2243 19085
+6  adult endpoints    all   mc K119ub_Down   784  4941      2420 19085
+7  adult endpoints  clean   mc   K119ub_Up  4928 16323      2234 19031
+8  adult endpoints  clean   mc K119ub_Down   782  4936      2404 19031
+9  adult   updated    all   mc   K119ub_Up  4967 16471      2243 19085
+10 adult   updated    all   mc K119ub_Down   784  4941      2420 19085
+11 adult   updated  clean   mc   K119ub_Up  4928 16323      2234 19031
+12 adult   updated  clean   mc K119ub_Down   782  4936      2404 19031
+13 adult   archive    all  hmc   K119ub_Up  2374 16471      1683 19085
+14 adult   archive    all  hmc K119ub_Down   354  4941      1398 19085
+15 adult   archive  clean  hmc   K119ub_Up  2352 16324      1679 19033
+16 adult   archive  clean  hmc K119ub_Down   353  4936      1391 19033
+17 adult endpoints    all  hmc   K119ub_Up  2374 16471      1683 19085
+18 adult endpoints    all  hmc K119ub_Down   354  4941      1398 19085
+19 adult endpoints  clean  hmc   K119ub_Up  2352 16323      1679 19031
+20 adult endpoints  clean  hmc K119ub_Down   353  4936      1390 19031
+21 adult   updated    all  hmc   K119ub_Up  2374 16471      1683 19085
+22 adult   updated    all  hmc K119ub_Down   354  4941      1398 19085
+23 adult   updated  clean  hmc   K119ub_Up  2352 16323      1679 19031
+24 adult   updated  clean  hmc K119ub_Down   353  4936      1390 19031
+25 adult   archive    all modc   K119ub_Up  5467 16471      2219 19085
+26 adult   archive    all modc K119ub_Down   848  4941      2252 19085
+27 adult   archive  clean modc   K119ub_Up  5429 16324      2211 19033
+28 adult   archive  clean modc K119ub_Down   847  4936      2234 19033
+29 adult endpoints    all modc   K119ub_Up  5466 16471      2219 19085
+30 adult endpoints    all modc K119ub_Down   848  4941      2252 19085
+31 adult endpoints  clean modc   K119ub_Up  5428 16323      2211 19031
+32 adult endpoints  clean modc K119ub_Down   847  4936      2233 19031
+33 adult   updated    all modc   K119ub_Up  5466 16471      2219 19085
+34 adult   updated    all modc K119ub_Down   848  4941      2252 19085
+35 adult   updated  clean modc   K119ub_Up  5428 16323      2211 19031
+36 adult   updated  clean modc K119ub_Down   847  4936      2233 19031
+          OR        lo       hi
+1  3.2429097 2.9723804 3.538061
+2  1.2987513 1.1152689 1.512420
+3  3.2527055 2.9833682 3.546359
+4  1.3015630 1.1180455 1.515203
+5  3.2419751 2.9714425 3.537138
+6  1.2987513 1.1152689 1.512420
+7  3.2516585 2.9826572 3.544921
+8  1.3020261 1.1186968 1.515399
+9  3.2419751 2.9714425 3.537138
+10 1.2987513 1.1152689 1.512420
+11 3.2516585 2.9826572 3.544921
+12 1.3020261 1.1186968 1.515399
+13 1.7412818 1.4997325 2.021735
+14 0.9763860 0.8702690 1.095442
+15 1.7399134 1.4977738 2.021199
+16 0.9768897 0.8702619 1.096582
+17 1.7412818 1.4997325 2.021735
+18 0.9763860 0.8702690 1.095442
+19 1.7398374 1.4976023 2.021254
+20 0.9775371 0.8710269 1.097072
+21 1.7412818 1.4997325 2.021735
+22 0.9763860 0.8702690 1.095442
+23 1.7398374 1.4976023 2.021254
+24 0.9775371 0.8710269 1.097072
+25 3.7761852 3.3775008 4.221931
+26 1.5486285 1.3624540 1.760243
+27 3.7912419 3.4000287 4.227469
+28 1.5576381 1.3727109 1.767478
+29 3.7751514 3.3763569 4.221049
+30 1.5486285 1.3624540 1.760243
+31 3.7900929 3.3988775 4.226338
+32 1.5582429 1.3735640 1.767752
+33 3.7751514 3.3763569 4.221049
+34 1.5486285 1.3624540 1.760243
+35 3.7900929 3.3988775 4.226338
+36 1.5582429 1.3735640 1.767752
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+exit 0 at 2026-12-19T06:37:36Z

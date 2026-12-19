@@ -1,0 +1,11 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 2.3.5
+adult before selection 61012 archive candidates 61012 coordinate duplicates 0
+adult 39344 clusters vs archived 39344
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/audit_contacts/candidates.py", line 75, in <module>
+    v=load_old(age,tag)
+      ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/audit_contacts/candidates.py", line 50, in load_old
+    assert (chosen.FDR.to_numpy()==best[v.historical].to_numpy()).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,7 @@
+2026-12-19T05:40:27Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/finish.py lab SRR37101566 15 5 
+1d8d2150eaddbe0b7612f4df5d5b4d646b882099fc749d3ccc3ab5f0b09b2afa  research/investigations/masking/finish.py
+2026-12-19T05:40:29.137695+00:00 extra worker lab SRR37101566 0c6558a9e16675f5a7db269631139953402617a72efc5ad96fd6d68d6f24d4db /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b
+2026-12-19T05:40:31.682404+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0019.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0019.trim2.fq.gz
+2026-12-19T05:40:31.690467+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/masking/tail/lab/SRR37101566/0019.bin

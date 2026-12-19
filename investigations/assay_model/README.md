@@ -1,6 +1,8 @@
 <!-- investigations/assay_model/README.md -->
 # The early gene count is sensitive to the model for variation between pools
 
+**Coordinate note.** This study holds the laboratory intervals fixed. A [separate recount on corrected input spans](../../reviews/final/coordinates/README.md) gives 1,179 instead of 1,178 early 5mCG gene calls by edgeR. The added call is a decrease. The variance conclusion is unchanged.
+
 **I would retain the direction of the early CG result and revisit the number of affected genes.** The P12 data have four DNA pools per genotype. The laboratory's software estimates genotype effects by summing observations over sites within each library. Its default significance test fixes variance at the binomial value. Differences between pools exceed this prediction, especially across large gene bodies. A model that borrows information across loci about the variability of the pools calls 1,178 of 20,098 autosomal gene intervals for 5mCG, compared with 4,974 using the same regions and the original model. Of those 1,178, 1,073 have lower 5mCG in mutants. These results support an early directional effect. They do not set an upper bound of 1,178 on the true number of affected loci.
 
 ![Dispersion, sensitivity and the adult signal](figures/dispersion.png)

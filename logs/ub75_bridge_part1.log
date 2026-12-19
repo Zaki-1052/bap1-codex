@@ -1,0 +1,48 @@
+2026-12-19T06:05:05Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/finish.py full SRR37101575 14 8 
+1d8d2150eaddbe0b7612f4df5d5b4d646b882099fc749d3ccc3ab5f0b09b2afa  research/investigations/masking/finish.py
+2026-12-19T06:05:07.170673+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T06:05:07.307773+00:00 extra worker full SRR37101575 15ef46c28f15ce097ee084e87907a40908b26bb37dd54ce6ca4143cfc3b379c4 /data2/codex/work/reference_data/mm10_full/mm10 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b
+2026-12-19T06:05:09.367342+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 8 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/tail/full/SRR37101575/0015.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/full/SRR37101575/0015.trim2.fq.gz
+2026-12-19T06:05:09.382435+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/tail/full/SRR37101575/0015.bin
+3000199 reads; of these:
+  3000199 (100.00%) were paired; of these:
+    58191 (1.94%) aligned concordantly 0 times
+    2526870 (84.22%) aligned concordantly exactly 1 time
+    415138 (13.84%) aligned concordantly >1 times
+    ----
+    58191 pairs aligned concordantly 0 times; of these:
+      15192 (26.11%) aligned discordantly 1 time
+    ----
+    42999 pairs aligned 0 times concordantly or discordantly; of these:
+      85998 mates make up the pairs; of these:
+        71821 (83.51%) aligned 0 times
+        8714 (10.13%) aligned exactly 1 time
+        5463 (6.35%) aligned >1 times
+98.80% overall alignment rate
+2026-12-19T06:12:28.596843+00:00 status 0 0 0015
+2026-12-19T06:12:28.748186+00:00 done SRR37101575 {'chunk': '0015', 'sha256': '435820ef51b12b0bc3bb6371c8aba2e31c87e8e6dac59ca7702ed1699bd58fb4', 'all_pairs': 3000199, 'proper': 2942008, 'autosomes': 2797408, 'mapq30': 2555880, 'sex_x': 129938, 'sex_y': 2061, 'disagree_tlen': 0}
+2026-12-19T06:12:28.873976+00:00 verified immutable chunk 0015 435820ef51b12b0bc3bb6371c8aba2e31c87e8e6dac59ca7702ed1699bd58fb4
+2026-12-19T06:12:31.786723+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 8 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/tail/full/SRR37101575/0014.trim1.fq.gz -2 /data2/codex/work/scratch/masking/tail/full/SRR37101575/0014.trim2.fq.gz
+2026-12-19T06:12:31.787279+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/tail/full/SRR37101575/0014.bin
+3000049 reads; of these:
+  3000049 (100.00%) were paired; of these:
+    58064 (1.94%) aligned concordantly 0 times
+    2528300 (84.28%) aligned concordantly exactly 1 time
+    413685 (13.79%) aligned concordantly >1 times
+    ----
+    58064 pairs aligned concordantly 0 times; of these:
+      15065 (25.95%) aligned discordantly 1 time
+    ----
+    42999 pairs aligned 0 times concordantly or discordantly; of these:
+      85998 mates make up the pairs; of these:
+        71775 (83.46%) aligned 0 times
+        8624 (10.03%) aligned exactly 1 time
+        5599 (6.51%) aligned >1 times
+98.80% overall alignment rate
+2026-12-19T06:19:52.559723+00:00 status 0 0 0014
+2026-12-19T06:19:52.772006+00:00 done SRR37101575 {'chunk': '0014', 'sha256': 'c5456c51c66a3e32865f355c6b13da3cdcc562810dcbc19c59bb9182696eecb9', 'all_pairs': 3000049, 'proper': 2941985, 'autosomes': 2798347, 'mapq30': 2557708, 'sex_x': 129030, 'sex_y': 1933, 'disagree_tlen': 0}
+2026-12-19T06:19:52.925105+00:00 verified immutable chunk 0014 c5456c51c66a3e32865f355c6b13da3cdcc562810dcbc19c59bb9182696eecb9
+2026-12-19T06:19:52.925212+00:00 extra worker complete full SRR37101575
+exit 0 at 2026-12-19T06:19:53Z

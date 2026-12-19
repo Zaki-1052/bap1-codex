@@ -1,0 +1,26 @@
+     source                key  cached_rows  matched  same_delta  same_q  same_q_call  median_delta_error  max_delta_error
+old_January               gene         9824     9710           0     357         3729             0.00946     4.143360e-01
+old_January gene,chr,start,end         9824     9710           0     357         3729             0.00946     4.143360e-01
+ run5_April               gene         9824     9824        9824    9824         9824             0.00000     4.996004e-16
+ run5_April gene,chr,start,end         9824     9824        9824    9824         9824             0.00000     4.996004e-16
+Expected current §11 gene cache after peak annotation join 16941 vs archived 9824
+Group DMR call by recorded or absent
+recorded_in_cache  False  True 
+direction                      
+below_threshold     7117      0
+hyper                  0   6862
+hypo                   0   2962
+Canonical source table versus §11d handoff
+recorded                        False  True 
+coordinated adult_assigned_GST              
+False       False                3508      0
+            True                10872      0
+True        False                 520      0
+            True                    0   6069
+/data2/codex/research/reviews/audit_methylation/legacy_versions.py:70: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  m['recorded'] = m.recorded.fillna(False).astype(bool)
+                    population                 GST_definition coord_definition  GST_up_coord  GST_up_other  GST_other_coord  GST_other_other       OR   CI_low  CI_high     Fisher_p
+                 legacy_master                 legacy_classes         recorded            51            28             6018            17053 5.160875 3.190161 8.508395 9.412468e-13
+both_assays_original_GST_table nearest_from_legacy_population         recorded            48            27             6021             3726 1.100139 0.671477 1.837128 7.222174e-01
+   both_assays_all_GST_current                classes_nearest      coordinated            48            48             6021            10786 1.791331 1.173750 2.733861 5.275982e-03
+    both_assays_all_GST_any_up                    classes_any      coordinated           791           769             5278            10065 1.961445 1.763996 2.181086 5.010978e-36

@@ -1,0 +1,19 @@
+2026-12-19T01:55:36Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/acquisition/resume_normal.py H3K4me3 --threads 3 
+4d16205375e741635e18a34da8af4002fdfef3247ce560e41d540fbdef2b2cf3  research/investigations/acquisition/resume_normal.py
+run_accession             public_name stage collection   spots     bytes
+  SRR30339690 H3K4me3CerebellumEarly1   P12 2022-04-04 5465039 351957828
+  SRR30339688  H3K4me3CerebellumLate1   P94 2023-08-09 9734722 617137689
+  SRR30339689 H3K4me3CerebellumEarly2   P12 2022-04-04 7653440 481107300
+  SRR30339687  H3K4me3CerebellumLate2   P94 2023-08-09 7866822 500888237
+2026-12-19T01:55:37.934248+00:00 verified small run sizes 60.16061019897461 9596ee440322bf1e77b10842b040075ba494f11eaabecaf33fe148ee120543cf
+{'/data2/codex/research/investigations/acquisition/normal_h3k4.py': '9596ee440322bf1e77b10842b040075ba494f11eaabecaf33fe148ee120543cf', '/data2/codex/research/investigations/fragments/align.py': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', '/data2/codex/work/retained/fragments/pairs': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', '/data2/codex/work/environments/mariner_env/bin/fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62', '/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', '/data2/codex/work/retained/polycomb/parmar/sra.xml': '9c0ae489a12b096714c31fd541d34c3f3fd418021414749288686800dde5ee2f', '/data2/codex/work/retained/polycomb/parmar/biosample.xml': '073ac9c79677abc2cdadc4a47200b9ff1a4948def6897de36d101546c64796b3', '/data2/codex/work/retained/polycomb/parmar/ena.tsv': 'e3b0ef85d1d1d8b358a6c1a682f606908b6f16cb5924ed6ee429b710eb9e03c0'}
+run_accession             public_name stage collection   spots     bytes
+  SRR30339690 H3K4me3CerebellumEarly1   P12 2022-04-04 5465039 351957828
+  SRR30339688  H3K4me3CerebellumLate1   P94 2023-08-09 9734722 617137689
+  SRR30339689 H3K4me3CerebellumEarly2   P12 2022-04-04 7653440 481107300
+  SRR30339687  H3K4me3CerebellumLate2   P94 2023-08-09 7866822 500888237
+2026-12-19T01:55:38.663313+00:00 new normal series SRR30339689 P12 60.15628433227539
+2026-12-19T01:55:44.126757+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 3 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/acquisition/normal/SRR30339689/full/0001.trim1.fq.gz -2 /data2/codex/work/scratch/acquisition/normal/SRR30339689/full/0001.trim2.fq.gz
+2026-12-19T01:55:44.142473+00:00 /data2/codex/work/retained/acquisition/normal/pairs - /data2/codex/work/scratch/acquisition/normal/SRR30339689/full/0001.bin

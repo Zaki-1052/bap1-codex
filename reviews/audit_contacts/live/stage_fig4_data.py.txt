@@ -1,0 +1,120 @@
+#!/usr/bin/env python
+"""Fig 4 (development) - stage every panel's table into results/ so Figure4_plot.ipynb reads results/ only.
+All nine panels are built here (none local). A-E and I are copies/bundles of existing results; F, G, H are
+recomputed from HOMER PC1 + the C&R WT-peak beds (a few minutes, coolers only for F's peak binning).
+
+A  cis contact decay, P13/adult x ctrl/cKO     <- results/dev_distance_decay_10kb.csv (dev_distance_decay_10kb.py)
+B  compartment saddles cis/trans, P13|adult    <- results/saddle_{P13,adult}_{cis,trans}_ctrl.npy (dev_saddle_cis_vs_trans.py)
+C  compartment segregation score bars           <- results/dev_compartment_segregation.csv (dev_compartment_strength.py)
+D  WT genome-wide segregation score trajectory  <- results/mark_selfassoc_dev.csv (selfassoc_score_WT, top-10 corner)
+E  log2(cKO/control) of the same               <- results/mark_selfassoc_dev.csv (log2_KO_over_WT) (render_f6b.py)
+F  PC1 by costate, control vs cKO              <- class_arrays() in render_f6_pc1_costate.py (peak-level overlap)
+G  K27me3 control PC1, split by cKO K27me3 dir  <- significant K27me3 DiffBind peaks + HOMER 25 kb control PC1
+H  K27me3 both-age bins, WT PC1 P13 vs adult    <- HOMER 25 kb PC1 + both-age K27me3 ctrl beds (held_in_A_derivation.py SELECT)
+I  held-in-A consequence scatter (rho=0.90)     <- results/flip_loci_master.csv (held_in_A_derivation.py)
+
+Run: conda activate cooltools && python scripts/stage_fig4_data.py
+"""
+import os, sys, shutil
+from pathlib import Path
+import numpy as np, pandas as pd
+
+HERE = Path(__file__).resolve().parent.parent
+RES = HERE / "results"
+SCRIPTS = HERE / "scripts"
+R = 25000
+autos = [f"chr{i}" for i in range(1, 20)]
+HOM = {"P13": "/data2/rs_256/hic/Homer_ref/P13_compartments.txt",
+       "adult": "/data2/rs_256/hic/Homer_ref/adult_compartments.txt"}
+CD = "/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus"
+K27ME3_BED = {"P13": f"{CD}/P12/P12_K27me3_ctrl.bed", "adult": f"{CD}/Epi/K27me3_ctrl.bed"}
+
+# ---------------------------------------------------------------- A, C, E/D, I: copy as-is
+shutil.copy2(RES / "dev_distance_decay_10kb.csv", RES / "F4A_distance_decay_10kb.csv")
+shutil.copy2(RES / "dev_compartment_segregation.csv", RES / "F4C_compartment_segregation.csv")
+shutil.copy2(RES / "mark_selfassoc_dev.csv", RES / "F4DE_mark_selfassoc_dev.csv")
+shutil.copy2(RES / "flip_loci_master.csv", RES / "F4I_flip_loci_master.csv")
+print("A/C/D-E/I: copied")
+
+# ---------------------------------------------------------------- B: bundle the 4 saddle matrices
+keys = {f"{tp}_{sc}": np.load(RES / f"saddle_{tp}_{sc}_ctrl.npy")
+        for tp in ("P13", "adult") for sc in ("cis", "trans")}
+np.savez_compressed(RES / "F4B_compartment_saddle.npz", **keys)
+print("B: bundled", list(keys))
+
+# ---------------------------------------------------------------- shared PC1 loader (held_in_A convention)
+def pc1_25(path):
+    d = pd.read_csv(path, sep="\t", dtype={1: str}); cols = list(d.columns); di = cols.index("Difference")
+    d = d.rename(columns={cols[1]: "chrom", cols[2]: "start"})
+    d["WT"] = d[cols[di-6:di-3]].apply(pd.to_numeric, errors="coerce").mean(1)
+    d["KO"] = d[cols[di-3:di]].apply(pd.to_numeric, errors="coerce").mean(1)
+    d = d.dropna(subset=["WT", "KO"]); d = d[d.chrom.isin(autos)].copy()
+    d["start"] = d.start.astype(int); d["k"] = d.start // R
+    return d
+
+def binset25(path):
+    x = pd.read_csv(path, sep="\t", header=None); x = x[x[0].astype(str).isin(autos)]
+    ks = set()
+    for c, a, e in zip(x[0].astype(str), x[1], x[2]):
+        for k in range(int(a) // R, int(e) // R + 1): ks.add((c, k))
+    return ks
+
+PC = {tp: pc1_25(HOM[tp]) for tp in ("P13", "adult")}
+
+# ---------------------------------------------------------------- G: significant K27me3 DiffBind peaks,
+# control PC1, split by the direction of the K27me3 change in cKO (the exploratory
+# "ko_disrupts" / A-vs-B analysis). DiffBind Fold = Conc_mut - Conc_ctrl = log2(cKO / control), so Fold > 0 =
+# K27me3 UP in cKO (verified 2026-12-19 against H3K27me3 ctrl/mut bigwigs; an earlier version had this backwards).
+DBDIR = "/data2/rs_256/hic/cool/cooltools/mark_saddle/diffbind_rep/fullpeak_diffbind"
+DBF = {"P13": "P12_H3K27me3_annotated.xlsx", "adult": "adult_H3K27me3_annotated.xlsx"}
+rows = []
+for tp in ("P13", "adult"):
+    lut = dict(zip(zip(PC[tp].chrom, PC[tp].k), PC[tp].WT))        # (chrom, 25kb bin) -> control PC1
+    d = pd.read_excel(f"{DBDIR}/{DBF[tp]}"); d = d[d.FDR < 0.05].copy()
+    d["chrom"] = d.seqnames.astype(str); d = d[d.chrom.isin(autos)]
+    d["mid"] = ((d.start + d.end) // 2).astype(int); d["k"] = d.mid // R
+    d["PC1_ctrl"] = [lut.get((c, k), np.nan) for c, k in zip(d.chrom, d.k)]
+    d = d.dropna(subset=["PC1_ctrl"])
+    # DEDUP to one row per 25 kb bin: PC1 is a bin property, so multiple differential K27me3 peaks
+    # in the same bin are not independent PC1 observations (K27me3-dense Polycomb domains otherwise
+    # multi-count, A-skewing the up group). Fold = mean log2(cKO/control) of the bin's peaks;
+    # direction from the sign of that net change (mixed up&down bins are <0.5%). n_peaks = provenance.
+    g = (d.groupby(["chrom", "k"], as_index=False)
+           .agg(Fold=("Fold", "mean"), FDR=("FDR", "min"), PC1_ctrl=("PC1_ctrl", "first"),
+                n_peaks=("Fold", "size")))
+    g["start"] = (g.k * R).astype(int); g["end"] = ((g.k + 1) * R).astype(int)
+    g["direction"] = np.where(g.Fold > 0, "up", "down")           # up = K27me3 gained in cKO (Fold = log2 cKO/ctrl)
+    g["timepoint"] = tp
+    rows.append(g[["chrom", "start", "end", "Fold", "FDR", "PC1_ctrl", "direction", "timepoint", "n_peaks"]])
+G = pd.concat(rows, ignore_index=True)
+G.to_csv(RES / "F4G_k27me3_pc1_by_cko_direction.csv", index=False)
+print("G:", G.groupby(["timepoint", "direction"]).size().to_dict())
+
+# ---------------------------------------------------------------- H: K27me3 both-age bins, WT PC1 P13 vs adult
+P13d, Adud = PC["P13"], PC["adult"]
+P13w = dict(zip(zip(P13d.chrom, P13d.k), P13d.WT)); Aw = dict(zip(zip(Adud.chrom, Adud.k), Adud.WT))
+me_both = binset25(K27ME3_BED["P13"]) & binset25(K27ME3_BED["adult"])
+rowsH = [(c, k * R, P13w[(c, k)], Aw[(c, k)]) for (c, k) in me_both if (c, k) in P13w and (c, k) in Aw]
+H = pd.DataFrame(rowsH, columns=["chrom", "start", "p13_WT", "adult_WT"])
+H["flip_AtoB"] = (H.p13_WT > 0) & (H.adult_WT < 0)
+H.to_csv(RES / "F4H_k27me3_bothage_flip.csv", index=False)
+n_loci = H[H.flip_AtoB].assign(b=H[H.flip_AtoB].start // 100000).groupby(["chrom", "b"]).ngroups
+print(f"H: both-age bins={len(H)}  flip bins={int(H.flip_AtoB.sum())}  -> {n_loci} 100kb loci")
+
+# ---------------------------------------------------------------- F: PC1 by costate (peak-level), control & cKO
+sys.path.insert(0, str(SCRIPTS))
+import pc1_insulation_by_class as _pib                   # its COMP paths are stale (files moved to Homer_ref/)
+_pib.COMP = dict(HOM)                                    # point the PC1 loader at the live HOMER tables
+from render_f6_pc1_costate import class_arrays          # loads coolers + beds; returns {class: (wt, ko)}
+SUBSET = ["K27me3-only", "cPcG", "K119ub-only", "ectA", "K27ac-only"]
+Fr = []
+for tp in ("P13", "adult"):
+    ca = class_arrays(tp)
+    for cl in SUBSET:
+        wt, ko = ca[cl]
+        for cond, v in [("control", wt), ("cKO", ko)]:
+            Fr.append(pd.DataFrame(dict(cls=cl, tp=tp, cond=cond, PC1=v)))
+F = pd.concat(Fr, ignore_index=True)
+F.to_csv(RES / "F4F_pc1_by_costate.csv", index=False)
+print("F:", F[F.cond == "control"].groupby(["cls", "tp"]).size().to_dict())
+print("done")

@@ -1,0 +1,249 @@
+Sat Dec 19 05:47:34 UTC 2026
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  /data2/codex/work/scratch/audit_contacts/test.tCDTvV1x/investigations/contacts/code/common.py
+ab70f72787967be53e610e1f74c1d7c0e681e31c17b4d18610a674250f2cdf6b  /data2/codex/work/scratch/audit_contacts/test.tCDTvV1x/investigations/contacts/code/loops.R
+99a277ee512d6d183f529e609b6a4c53255a56bb371085b554b767073af15c95  /data2/codex/work/scratch/audit_contacts/test.tCDTvV1x/investigations/contacts/code/panel_direction.py
+fef0746d70baee33bdc276b909a81c28a813e5ba037df08f93cf52b03e1bd7be  /data2/codex/work/scratch/audit_contacts/test.tCDTvV1x/investigations/contacts/code/raw_maps.py
+2ebf43b4a988fe3597cef43162d01d643e6b5b4b0e5ef41b4a7b6738bf80e738  /data2/codex/work/scratch/audit_contacts/test.tCDTvV1x/investigations/nuclear/panels.py
+556fe3a689a6d910ae8f882ed4d7662aaac3acca121e47738cb12324990fbcd6  /data2/codex/work/scratch/audit_contacts/test.tCDTvV1x/investigations/nuclear/sources.py
+c265b2da210856f4305f61873e069c60dded25068c6213a4ec723215c7804ee5  replay.patch
+checking file investigations/contacts/code/loops.R
+checking file investigations/contacts/code/raw_maps.py
+checking file investigations/nuclear/panels.py
+checking file investigations/contacts/code/panel_direction.py
+patching file investigations/contacts/code/loops.R
+patching file investigations/contacts/code/raw_maps.py
+patching file investigations/nuclear/panels.py
+patching file investigations/contacts/code/panel_direction.py
+map_files.tsv all paths resolved 26
+enh P6 195 median 1.948
+enh P22 195 median 5.607
+enh d2 192 median 2.166
+enh d4 195 median 2.678
+enh d8 195 median 3.814
+enh d14 195 median 5.226
+enh d28 195 median 7.463
+gene P6 261 median 4.719
+gene P22 261 median 6.688
+gene d2 249 median 4.259
+gene d4 261 median 5.828
+gene d8 261 median 6.2
+gene d14 261 median 6.437
+gene d28 261 median 7.841
+maximum d8 error 5.000000413701855e-10 minimum other distance 1.9414799999672994e-05
+day 14 correlations and score ranges
+NC 50 0.9724680108833521 -0.04961980983362439 0.16575882253632218
+strong 41 0.9438850200339971 -0.44818661777958196 -0.20310672570529797
+weak 104 0.9448633416677857 -0.1974819592179893 -0.05094268913990475
+top1_2b 244 145 directional conflict 0
+etv1 1662 779 directional conflict 0
+brd4 656 344 directional conflict 0
+brd4_loss rows 165 unique tx 165 genes 92 unmatched 67 opposite 0 short 0 weak 0 chrX 0
+etv1_loss rows 105 unique tx 105 genes 53 unmatched 29 opposite 0 short 0 weak 0 chrX 0
+etv1_gain rows 334 unique tx 334 genes 146 unmatched 112 opposite 0 short 0 weak 0 chrX 0
+ panel    n  passing     span    mean_width  over100kb  n_merged  unique_bp  hits_enh   bp_enh  hits_gene  bp_gene  hits_ac    bp_ac  hits_etv_ac  bp_etv_ac  hits_hgd   bp_hgd  hits_lab   bp_lab
+   enh  195      177 20475000 105000.000000        195       195   20475000       195 20475000          0        0      191 15789361           52     722555         0        0        78  7142913
+  gene  261      238 26100000 100000.000000          0        66   26100000         0        0        261 26100000        0        0           12      95053       212 16510000         2   135481
+    ac  191      179 16323954  85465.727749         53       191   16323954       191 15789361          0        0      191 16323954           52     735482         0        0        77  6713402
+etv_ac 1063     1055  4739051   4458.185325          0      1063    4739051        82   722555         16    95053       82   735482         1063    4739051         9    34500        76   561822
+   hgd  320      253 39995000 124984.375000        129       320   39995000         0        0         95 16510000        0        0            5      34500       320 39995000         0        0
+   lab  171      161 24288407 142037.467836        171       171   24288407        79  7142913          1   135481       78  6713402           51     561822         0        0       171 24288407
+ED9c negative overlaps weak 19 104 any hit 24
+ED9c negative overlaps strong 14 41 any hit 14
+ED9c negative overlaps NC 6 50 any hit 14
+9c loss/gain by inclusion
+autosomal  clean  direction
+False      True   gain           2
+                  loss           2
+True       False  gain           5
+                  loss           3
+           True   gain         496
+                  loss         559
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+P13 Upregulated 3192 rows. All Fold signs = 1
+P13 Downregulated 7144 rows. All Fold signs = -1
+P13 workbook 25872 peaks {(False, False): 10578, (False, True): 7144, (True, False): 4958, (True, True): 3192}
+P13 summit bin differs from source after BED conversion 3 significant 0
+{'timepoint': 'P13', 'subset': 'all', 'measure': 'dconc', 'n': 25169, 'nonzero': 25169, 'spearman': np.float64(0.9988637142568432), 'same_sign': 25122, 'fraction_same_sign': np.float64(0.9981326234653741)}
+{'timepoint': 'P13', 'subset': 'all', 'measure': 'dbw', 'n': 25169, 'nonzero': 25169, 'spearman': np.float64(0.7319086406244821), 'same_sign': 19469, 'fraction_same_sign': np.float64(0.7735309309070683)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05', 'measure': 'dconc', 'n': 10249, 'nonzero': 10249, 'spearman': np.float64(0.9973329218693743), 'same_sign': 10249, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05', 'measure': 'dbw', 'n': 10249, 'nonzero': 10249, 'spearman': np.float64(0.756389152541874), 'same_sign': 9529, 'fraction_same_sign': np.float64(0.9297492438286662)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05,clean', 'measure': 'dconc', 'n': 10190, 'nonzero': 10190, 'spearman': np.float64(0.9973172915975026), 'same_sign': 10190, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05,clean', 'measure': 'dbw', 'n': 10190, 'nonzero': 10190, 'spearman': np.float64(0.75545417926558), 'same_sign': 9474, 'fraction_same_sign': np.float64(0.9297350343473995)}
+P13 HOMER autosomal bins 95425 missing per library [0 0 0 0 0 0] largest discrepancy vs reported difference 3.3333394378054493e-10
+P13 source vs corrected corrected_direction  gain  loss
+direction                      
+down                    0  2733
+up                   2645     0
+adult Upregulated 2293 rows. All Fold signs = 1
+adult Downregulated 4810 rows. All Fold signs = -1
+adult workbook 18321 peaks {(False, False): 7789, (False, True): 4810, (True, False): 3429, (True, True): 2293}
+adult summit bin differs from source after BED conversion 1 significant 1
+{'timepoint': 'adult', 'subset': 'all', 'measure': 'dconc', 'n': 18198, 'nonzero': 18198, 'spearman': np.float64(0.9988936611572454), 'same_sign': 18162, 'fraction_same_sign': np.float64(0.9980217606330366)}
+{'timepoint': 'adult', 'subset': 'all', 'measure': 'dbw', 'n': 18198, 'nonzero': 18198, 'spearman': np.float64(0.6484968995357692), 'same_sign': 13819, 'fraction_same_sign': np.float64(0.7593691614463128)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05', 'measure': 'dconc', 'n': 7063, 'nonzero': 7063, 'spearman': np.float64(0.9967275243661116), 'same_sign': 7063, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05', 'measure': 'dbw', 'n': 7063, 'nonzero': 7063, 'spearman': np.float64(0.7455080615624382), 'same_sign': 6544, 'fraction_same_sign': np.float64(0.9265184765680305)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05,clean', 'measure': 'dconc', 'n': 7019, 'nonzero': 7019, 'spearman': np.float64(0.996717861117402), 'same_sign': 7019, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05,clean', 'measure': 'dbw', 'n': 7019, 'nonzero': 7019, 'spearman': np.float64(0.7456591368864863), 'same_sign': 6505, 'fraction_same_sign': np.float64(0.9267701951844992)}
+adult HOMER autosomal bins 95460 missing per library [0 0 0 0 0 0] largest discrepancy vs reported difference 3.3333394378054493e-10
+adult source vs corrected corrected_direction  gain  loss
+direction                      
+down                    0  2978
+up                   1877     0
+4G source labels corrected
+timepoint     population corrected_direction source_direction  n_bins  n_peaks  n_mixed  n_positive_PC1  positive_fraction  median_PC1   q25_PC1  q75_PC1
+      P13   exact_source                loss             down    2733     7066        9            1956           0.715697    0.634333 -0.126667 1.142333
+      P13   exact_source                gain               up    2645     3183       10            1948           0.736484    0.781333 -0.032667 1.328667
+    adult   exact_source                gain               up    1877     2295        9            1174           0.625466    0.336667 -0.360000 0.971667
+    adult   exact_source                loss             down    2978     4768        1            1320           0.443251   -0.148833 -0.790667 0.556750
+      P13 clean_nonmixed                loss             down    2659     6907        0            1913           0.719443    0.642333 -0.113167 1.145000
+      P13 clean_nonmixed                gain               up    2564     3073        0            1894           0.738690    0.786167 -0.028583 1.331417
+    adult clean_nonmixed                gain               up    1814     2212        0            1136           0.626240    0.338833 -0.353917 0.977667
+    adult clean_nonmixed                loss             down    2887     4635        0            1292           0.447523   -0.138333 -0.775500 0.567000
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffHiC/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] GenomicRanges_1.62.1 Seqinfo_1.0.0        IRanges_2.44.0      
+[4] S4Vectors_0.48.1     BiocGenerics_0.56.0  generics_0.1.4      
+[7] data.table_1.18.6.1  edgeR_4.8.2          limma_3.66.0        
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.3  grid_4.5.3      locfit_1.5-9.12 lattice_0.23-1 
+[5] statmod_1.5.2  
+[1] "data.table"                                                   
+[2] "1.18.6.1"                                                     
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/data.table"
+[1] "edgeR"                                                   
+[2] "4.8.2"                                                   
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/edgeR"
+[1] "limma"                                                   
+[2] "3.66.0"                                                  
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/limma"
+[1] "mariner"                                                   
+[2] "1.10.2"                                                    
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/mariner"
+[1] "statmod"                                                   
+[2] "1.5.2"                                                     
+[3] "/home/ubuntu/miniconda3/envs/diffHiC/lib/R/library/statmod"
+[1] "/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/results/raw_5x5_native_5kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult      5    7901                0      156     1  7744   432    357
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 3.996803e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  1011542    1.0005168
+ctrl_M2  ctrl  1358471    1.0006806
+ctrl_M3  ctrl  1484775    0.9947200
+mut_M1    mut  1149757    1.0033634
+mut_M2    mut  1230049    1.0028298
+mut_M3    mut  1169798    0.9979157
+[1] "/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/results/raw_5x5_native_10kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult     10   14553                0      389     4 14160  1898   1253
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 4.884981e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  3542833    1.0041699
+ctrl_M2  ctrl  4987912    1.0051977
+ctrl_M3  ctrl  5155318    0.9959946
+mut_M1    mut  4190843    1.0026410
+mut_M2    mut  4417666    0.9980246
+mut_M3    mut  4140721    0.9940257
+[1] "/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/results/raw_5x5_native_25kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult     25   16890                0      740     1 16149  2505   1909
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 5.107026e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  9179305    1.0077316
+ctrl_M2  ctrl 13367635    1.0074821
+ctrl_M3  ctrl 13129817    0.9951332
+mut_M1    mut 11103168    1.0040568
+mut_M2    mut 11529323    0.9953190
+mut_M3    mut 10624250    0.9904122
+[1] "/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/results/P13_raw_5x5_native_5kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13      5    8174                0       27     1  8146    20      8
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 5.107026e-15 5.551115e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  1272868    1.0057744
+ctrl_M2  ctrl  1378415    0.9935030
+ctrl_M3  ctrl  1372041    0.9945850
+mut_M1    mut  1443200    0.9983641
+mut_M2    mut  1627455    1.0030400
+mut_M3    mut  1376015    1.0048035
+[1] "/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/results/P13_raw_5x5_native_10kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13     10   13760                0       84     0 13676   114     66
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 4.884981e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl  4552708    1.0121115
+ctrl_M2  ctrl  4670454    0.9919149
+ctrl_M3  ctrl  4766158    0.9915255
+mut_M1    mut  5061009    0.9956285
+mut_M2    mut  5412793    1.0030259
+mut_M3    mut  4911392    1.0059674
+[1] "/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/results/P13_raw_5x5_native_25kb.rds"
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:    P13     25   17190                0      158     0 17032   149    148
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 4.884981e-15 6.661338e-16       1       1
+        group lib.size norm.factors
+ctrl_M1  ctrl 14530056    1.0147639
+ctrl_M2  ctrl 14099147    0.9925653
+ctrl_M3  ctrl 14701840    0.9926194
+mut_M1    mut 15658663    0.9919285
+mut_M2    mut 16207118    1.0013464
+mut_M3    mut 15580836    1.0069975
+      age res_kb n_input n_missing_pixels n_masked n_low n_fit  n_up n_down
+   <char>  <int>   <int>            <int>    <int> <int> <int> <int>  <int>
+1:  adult      5    7901                0      156     1  7744   432    357
+2:  adult     10   14553                0      389     4 14160  1898   1253
+3:  adult     25   16890                0      740     1 16149  2505   1909
+4:    P13      5    8174                0       27     1  8146    20      8
+5:    P13     10   13760                0       84     0 13676   114     66
+6:    P13     25   17190                0      158     0 17032   149    148
+   diff_calls max_diff_lfc max_diff_fdr rho_lfc rho_fdr
+        <int>        <num>        <num>   <num>   <num>
+1:          0 3.996803e-15 6.661338e-16       1       1
+2:          0 4.884981e-15 6.661338e-16       1       1
+3:          0 5.107026e-15 6.661338e-16       1       1
+4:          0 5.107026e-15 5.551115e-16       1       1
+5:          0 4.884981e-15 6.661338e-16       1       1
+6:          0 4.884981e-15 6.661338e-16       1       1
+
+All checks passed.
+Sat Dec 19 05:53:01 UTC 2026
+exit 0

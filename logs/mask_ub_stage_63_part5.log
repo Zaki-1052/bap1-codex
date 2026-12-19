@@ -1,0 +1,52 @@
+2026-12-19T06:11:56Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/remap_shared.py H2AK119ub_late --threads 6 --accessions SRR37101563 
+e05882bb376c0ec84d2e1bad225af45ed39c54f8471c91d8908d9f6e801a8e15  research/investigations/masking/remap_shared.py
+2026-12-19T06:11:57.610717+00:00 staged reads SRR37101563 00a9d9f6d4ffaa13f82bb12e473fa889f0b0dfc508041d30f55f36fa2dd1864d base 73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320
+2026-12-19T06:11:57.678131+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T06:11:57.678364+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T06:11:57.784337+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T06:11:57.809193+00:00 processing SRR37101563 H2AK119ubLateMut6 pairs 26543925
+2026-12-19T06:11:57.809457+00:00 space 74.30915451049805
+2026-12-19T06:12:31.420403+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 6 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101563/0007.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101563/0007.trim2.fq.gz
+2026-12-19T06:12:31.420942+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101563/0007.bin
+3000136 reads; of these:
+  3000136 (100.00%) were paired; of these:
+    65419 (2.18%) aligned concordantly 0 times
+    2664788 (88.82%) aligned concordantly exactly 1 time
+    269929 (9.00%) aligned concordantly >1 times
+    ----
+    65419 pairs aligned concordantly 0 times; of these:
+      40479 (61.88%) aligned discordantly 1 time
+    ----
+    24940 pairs aligned 0 times concordantly or discordantly; of these:
+      49880 mates make up the pairs; of these:
+        33781 (67.72%) aligned 0 times
+        8870 (17.78%) aligned exactly 1 time
+        7229 (14.49%) aligned >1 times
+99.44% overall alignment rate
+2026-12-19T06:23:59.954978+00:00 status 0 0 0007
+2026-12-19T06:24:00.047370+00:00 done SRR37101563 {'chunk': '0007', 'sha256': 'd8a0e3d0c39596d5bcfabed2cf0d2efe38fdd759de2985629fadccd3490d4129', 'all_pairs': 3000136, 'proper': 2934717, 'autosomes': 2838271, 'mapq30': 2682982, 'sex_x': 91678, 'sex_y': 992, 'disagree_tlen': 0}
+2026-12-19T06:24:25.572935+00:00 complete SRR37101563 {'all_pairs': 26335695, 'proper': 25738622, 'autosomes': 24891440, 'mapq30': 23564388, 'sex_x': 805336, 'sex_y': 8360, 'disagree_tlen': 0}
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/masking/remap_shared.py", line 45, in <module>
+    if __name__=='__main__':check()
+                            ^^^^^^^
+  File "/data2/codex/research/investigations/masking/remap_shared.py", line 42, in check
+    remap.main()
+  File "/data2/codex/research/investigations/masking/remap.py", line 101, in main
+    align.collect(row,args.threads)
+  File "/data2/codex/research/investigations/fragments/align.py", line 184, in collect
+    path.unlink()
+  File "/data2/codex/work/environments/astra/lib/python3.12/pathlib.py", line 1342, in unlink
+    os.unlink(self)
+FileNotFoundError: [Errno 2] No such file or directory: '/data2/codex/work/scratch/masking/fragments/SRR37101563/fastp.html'
+exit 1 at 2026-12-19T06:24:26Z

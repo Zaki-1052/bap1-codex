@@ -1,0 +1,76 @@
+2026-12-19T06:33:36Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/final/coordinates/recount.py 
+57d9c24286363dced7e181591a67fa99dbb2f31013bcc7ded981b3dc88ef17a0  research/reviews/final/coordinates/recount.py
+pandas 2.3.3 numpy 2.3.5
+supplied gene intervals matched by symbol and all coordinates after restoring final base 20593 20593
+peak source adult 40852 autosomal rows with missing coordinates in PI inputs 0 additional full peaks without summit 17
+adult peaks original rows 40497 in annotation {'both': 40497, 'left_only': 355, 'right_only': 0}
+adult genes original rows 20109 in annotation {'both': 20109, 'left_only': 484, 'right_only': 0}
+adult chr1 counts and endpoint checks passed
+adult chr2 counts and endpoint checks passed
+adult chr3 counts and endpoint checks passed
+adult chr4 counts and endpoint checks passed
+adult chr5 counts and endpoint checks passed
+adult chr6 counts and endpoint checks passed
+adult chr7 counts and endpoint checks passed
+adult chr8 counts and endpoint checks passed
+adult chr9 counts and endpoint checks passed
+adult chr10 counts and endpoint checks passed
+adult chr11 counts and endpoint checks passed
+adult chr12 counts and endpoint checks passed
+adult chr13 counts and endpoint checks passed
+adult chr14 counts and endpoint checks passed
+adult chr15 counts and endpoint checks passed
+adult chr16 counts and endpoint checks passed
+adult chr17 counts and endpoint checks passed
+adult chr18 counts and endpoint checks passed
+adult chr19 counts and endpoint checks passed
+min_depth_original False  True 
+eligible           False  True 
+archived                       
+False                355      0
+True                   0  40497
+min_depth_original False  True 
+eligible           False  True 
+archived                       
+False                484      0
+True                   0  20109
+peak source P12 38941 autosomal rows with missing coordinates in PI inputs 21 additional full peaks without summit 0
+P12 peaks original rows 31561 in annotation {'both': 31561, 'left_only': 7380, 'right_only': 0}
+P12 genes original rows 20098 in annotation {'both': 20098, 'left_only': 495, 'right_only': 0}
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'P12'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/final/coordinates/recount.py", line 198, in <module>
+    results=analyze('adult',allgenes)+analyze('P12',allgenes)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/final/coordinates/recount.py", line 137, in analyze
+    assert hash_file(genome)==conf.at[c,'grid'] and hash_file(z)==conf.at[c,age]
+                                                                  ~~~~~~~^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 2576, in __getitem__
+    return super().__getitem__(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 2528, in __getitem__
+    return self.obj._get_value(*key, takeable=self._takeable)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4225, in _get_value
+    series = self._get_item_cache(col)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4649, in _get_item_cache
+    loc = self.columns.get_loc(item)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'P12'
+exit 1 at 2026-12-19T06:34:19Z

@@ -5,6 +5,8 @@
 
 The regional counts strengthen the case for looking at the total amount of modified CG separately from its composition. A change in 5mCG can accompany net modification, loss of 5hmCG, or both. Even at genes with convincing opposite changes, the amount that remains constant depends on the precision we require.
 
+**Final coordinate check.** The numbers in this report reproduce the regions from the laboratory release. [Restoring the DiffBind and GENCODE endpoints](../../reviews/final/coordinates/README.md) changes one adult peak's increased 5mCG and total calls. The revised counts are **4,967/16,471 vs 2,243/19,085** and **5,466/16,471 vs 2,219/19,085**. Both odds ratios are unchanged at the precision shown. The number of gene intervals with higher 5mCG and lower 5hmCG changes from 5,560 to 5,559. There are still 179 within ±1 point under the equivalence test. Use the [updated peak figure](../../reviews/final/coordinates/peak_changes.pdf) and [gene figure](../../reviews/final/coordinates/equivalence.pdf) for new work. Keep the historical comparison below for tracing earlier results.
+
 [Methods and commands](methods.md) · [Investigation plan](plan.md) · [Checks of the original analysis](../assay_model/README.md) · [Coverage audit](versions.md) · [Spatial comparison](../dyads/README.md)
 
 ![DNA changes at all 40,497 autosomal peak intervals](figures/peak_changes.png)

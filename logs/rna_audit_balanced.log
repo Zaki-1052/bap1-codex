@@ -1,0 +1,386 @@
+2026-12-19T07:00:31Z
+cwd /data2/codex
+run bash research/reviews/final/rna/fit.sh 6 
+e7e4fbac221361c800984fcdf1b18466fdcabf4e2d64df3bf9338bcb3738eb83  research/reviews/final/rna/fit.sh
+16b8861c9b677e936a9f4cf20013d06187986d0450c62ae8693cb98cc4306c99  /data2/codex/research/reviews/final/rna/equal_n.R
+3e64780552109e96252377b4699804d26f2851da34072f538690871c5b25cc5c  /data2/codex/research/investigations/rna/analyze_salmon.R
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/cleave/lib/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] DESeq2_1.50.2               SummarizedExperiment_1.40.0
+ [3] Biobase_2.70.0              MatrixGenerics_1.22.0      
+ [5] matrixStats_1.5.0           GenomicRanges_1.62.1       
+ [7] Seqinfo_1.0.0               IRanges_2.44.0             
+ [9] S4Vectors_0.48.0            BiocGenerics_0.56.0        
+[11] generics_0.1.4              tximport_1.38.2            
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-5        gtable_0.3.6        dplyr_1.2.0        
+ [4] compiler_4.5.3      tidyselect_1.2.1    Rcpp_1.1.1         
+ [7] parallel_4.5.3      scales_1.4.0        BiocParallel_1.44.0
+[10] lattice_0.22-9      ggplot2_4.0.3       R6_2.6.1           
+[13] XVector_0.50.0      S4Arrays_1.10.1     tibble_3.3.1       
+[16] DelayedArray_0.36.0 pillar_1.11.1       RColorBrewer_1.1-3 
+[19] rlang_1.1.7         S7_0.2.1            SparseArray_1.10.8 
+[22] cli_3.6.5           magrittr_2.0.4      locfit_1.5-9.12    
+[25] grid_4.5.3          lifecycle_1.0.5     vctrs_0.7.2        
+[28] glue_1.8.0          farver_2.1.2        codetools_0.2-20   
+[31] abind_1.4-8         pkgconfig_2.0.3     tools_4.5.3        
+                                           condition
+stratum                                     ctrl mut
+  50.male.2024-06-05T00:00:00.2024-07-25       2   2
+  126.female.2024-09-03T00:00:00.2025-01-07    1   1
+  122.male.2024-09-07T00:00:00.2025-01-07      1   1
+  113.female.2024-09-16T00:00:00.2025-01-07    1   1
+  82.male.2024-10-17T00:00:00.2025-01-07       2   2
+  12.female.2025-08-18T00:00:00.2025-08-30     1   2
+  12.male.2025-08-18T00:00:00.2025-08-30       2   1
+  11.female.2025-08-26T00:00:00.2025-09-06     0   1
+  11.male.2025-08-26T00:00:00.2025-09-06       2   1
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 
+summarizing abundance
+summarizing counts
+summarizing length
+Max prior counts difference 5.820766e-11 
+Max prior length difference 4.074536e-10 
+Common genes 10333 
+using counts and average transcript lengths from tximport
+      baseMean log2FoldChange         pvalue           padj 
+  4.074536e-10   4.618528e-14   5.551115e-16   5.551115e-16 
+using counts and average transcript lengths from tximport
+      baseMean log2FoldChange         pvalue           padj 
+  4.074536e-10   1.776357e-14   5.551115e-16   5.551115e-16 
+early finished 2026-12-19 07:01:15.496914 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+      baseMean log2FoldChange         pvalue           padj 
+  3.201421e-10   1.421085e-14   5.551115e-16   5.551115e-16 
+using counts and average transcript lengths from tximport
+      baseMean log2FoldChange         pvalue           padj 
+  3.201421e-10   3.552714e-14   5.551115e-16   5.551115e-16 
+adult finished 2026-12-19 07:01:44.256877 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+adult_12367 finished 2026-12-19 07:02:06.486101 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+adult_12347 finished 2026-12-19 07:02:06.848819 
+adult_12345 finished 2026-12-19 07:02:06.959363 
+adult_12357 finished 2026-12-19 07:02:06.996421 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+adult_12346 finished 2026-12-19 07:02:07.225674 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+adult_12356 finished 2026-12-19 07:02:07.312601 
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+adult_12567 finished 2026-12-19 07:02:29.391345 
+adult_12467 finished 2026-12-19 07:02:29.555124 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+adult_12456 finished 2026-12-19 07:02:29.783757 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+adult_12457 finished 2026-12-19 07:02:30.018218 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+adult_13457 finished 2026-12-19 07:02:30.704873 
+adult_13456 finished 2026-12-19 07:02:30.764876 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+adult_13567 finished 2026-12-19 07:02:51.986794 
+adult_13467 finished 2026-12-19 07:02:52.077697 
+adult_14567 finished 2026-12-19 07:02:52.182546 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+adult_23467 finished 2026-12-19 07:02:52.715593 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+adult_23456 finished 2026-12-19 07:02:52.948586 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+adult_23457 finished 2026-12-19 07:02:53.170427 
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+using counts and average transcript lengths from tximport
+adult_23567 finished 2026-12-19 07:03:13.559254 
+adult_24567 finished 2026-12-19 07:03:14.511582 
+adult_34567 finished 2026-12-19 07:03:14.804767 
+      id    model    scope      criterion per_group df denominator valid_q    n
+1  early adjusted standard         q_only         5  6       22196   17462 1099
+2  early adjusted standard q_and_1.5_fold         5  6       22196   17462  567
+3  early adjusted standard  test_1.5_fold         5  6       22196   17462   79
+4  early adjusted   common         q_only         5  6       10333   10333  766
+5  early adjusted   common q_and_1.5_fold         5  6       10333   10333  288
+6  early adjusted   common  test_1.5_fold         5  6       10333   10333   47
+13 adult adjusted standard         q_only         7  8       21398   18079 1543
+14 adult adjusted standard q_and_1.5_fold         7  8       21398   18079  776
+15 adult adjusted standard  test_1.5_fold         7  8       21398   18079  204
+16 adult adjusted   common         q_only         7  8       10333   10333 1275
+17 adult adjusted   common q_and_1.5_fold         7  8       10333   10333  450
+18 adult adjusted   common  test_1.5_fold         7  8       10333   10333  148
+    up down
+1  434  665
+2  160  407
+3   11   68
+4  274  492
+5   52  236
+6    3   44
+13 672  871
+14 233  543
+15  51  153
+16 587  688
+17 121  329
+18  27  121
+     scope      criterion n.min n.median n.max
+1   common q_and_1.5_fold   407      448   470
+2 standard q_and_1.5_fold   565      614   650
+3   common         q_only   751      831   942
+4 standard         q_only   884      984  1091
+5   common  test_1.5_fold    85       99   115
+6 standard  test_1.5_fold   104      117   142
+      id      model    scope      criterion per_group df denominator valid_q
+7  early unadjusted standard         q_only         5  8       22196   18312
+8  early unadjusted standard q_and_1.5_fold         5  8       22196   18312
+9  early unadjusted standard  test_1.5_fold         5  8       22196   18312
+10 early unadjusted   common         q_only         5  8       10333   10333
+11 early unadjusted   common q_and_1.5_fold         5  8       10333   10333
+12 early unadjusted   common  test_1.5_fold         5  8       10333   10333
+19 adult unadjusted standard         q_only         7 12       21398   18480
+20 adult unadjusted standard q_and_1.5_fold         7 12       21398   18480
+21 adult unadjusted standard  test_1.5_fold         7 12       21398   18480
+22 adult unadjusted   common         q_only         7 12       10333   10333
+23 adult unadjusted   common q_and_1.5_fold         7 12       10333   10333
+24 adult unadjusted   common  test_1.5_fold         7 12       10333   10333
+      n  up down
+7   951 320  631
+8   571 152  419
+9    75   9   66
+10  603 199  404
+11  255  49  206
+12   36   2   34
+19 1355 544  811
+20  781 236  545
+21  158  46  112
+22 1035 431  604
+23  430 112  318
+24   98  22   76
+     scope      criterion n.min n.median n.max
+1   common q_and_1.5_fold   386      428   461
+2 standard q_and_1.5_fold   588      646   720
+3   common         q_only   682      722   824
+4 standard         q_only   854      929  1072
+5   common  test_1.5_fold    62       75   105
+6 standard  test_1.5_fold    84      103   152
+All 46 refits, including all 21 choices of adult pairs, checked
+exit 0 at 2026-12-19T07:03:15Z

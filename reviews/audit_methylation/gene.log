@@ -1,0 +1,41 @@
+read peaks
+Peak table n 202650 annotated symbols 21195 sig up/down in annotated subset 7683 1200 nonpositive log concentration 149
+gene assignment
+classes {'below_threshold_or_missing': 23037, 'up_only': 79, 'down_only': 34} {'below_threshold': 17854, 'no_annotated_peak': 2815, 'up_only': 1814, 'down_only': 503, 'both': 164}
+legacy missing 13328 with independently known peak 10513
+profile differences:
+                      definition                  GST_class      mark  n_group  n_mark      mean    median  positive_n  negative_n
+                  legacy_classes below_threshold_or_missing gb_log2fc    23037   21491  0.008029 -0.020193       10224       11267
+                  legacy_classes                  down_only gb_log2fc       34      34 -0.038988 -0.073702          13          21
+                  legacy_classes                    up_only gb_log2fc       79      79  0.621286  0.554003          72           7
+profile_classes_missing_separate below_threshold_or_missing gb_log2fc     9709    9478  0.047454  0.010796        4873        4605
+profile_classes_missing_separate                  down_only gb_log2fc       34      34 -0.038988 -0.073702          13          21
+profile_classes_missing_separate             legacy_missing gb_log2fc    13328   12013 -0.023078 -0.052004        5351        6662
+profile_classes_missing_separate                    up_only gb_log2fc       79      79  0.621286  0.554003          72           7
+  nearest_from_legacy_population            below_threshold gb_log2fc     9709    9478  0.047454  0.010796        4873        4605
+  nearest_from_legacy_population                  down_only gb_log2fc       38      38 -0.007309 -0.022908          17          21
+  nearest_from_legacy_population             legacy_missing gb_log2fc    13328   12013 -0.023078 -0.052004        5351        6662
+  nearest_from_legacy_population                    up_only gb_log2fc       75      75  0.640450  0.570384          68           7
+                 classes_nearest            below_threshold gb_log2fc    20109   19216  0.017806 -0.012709        9329        9887
+                 classes_nearest                  down_only gb_log2fc       72      72 -0.014635 -0.005072          36          36
+                 classes_nearest          no_annotated_peak gb_log2fc     2815    2163 -0.101475 -0.141008         805        1358
+                 classes_nearest                    up_only gb_log2fc      154     153  0.644926  0.570384         139          14
+                     classes_any            below_threshold gb_log2fc    17854   16973 -0.008558 -0.035266        7730        9243
+                     classes_any                       both gb_log2fc      164     164  0.143038  0.142770         115          49
+                     classes_any                  down_only gb_log2fc      503     503 -0.045341 -0.070680         204         299
+                     classes_any          no_annotated_peak gb_log2fc     2815    2163 -0.101475 -0.141008         805        1358
+                     classes_any                    up_only gb_log2fc     1814    1801  0.324485  0.300821        1455         346
+Separate q dedup mC 20969 hmC 20969 shared_symbols 20969 mismatch 11
+Section 67 list 359 rebuilt 359 intersection 359 list only [] reconstruction only []
+List hmc q<.05: 181 nearest calls with gain: 21 losses: 3
+Control 5mCG median: 0.752579749164221 range: 0.0075803054481436 0.95492069802372
+MC abs >1 pp 49 HMC abs >1 pp 110
+Candidate exact records with analysis 311 table n 359
+total_inside_q_0.5 tested 340 <.05 0
+total_inside_q_1 tested 340 <.05 18
+total_inside_q_2 tested 340 <.05 185
+edge_q_hmc tested 340 <.05 155
+edge_q_mc tested 340 <.05 1
+edge_q_modc tested 340 <.05 101
+edge_q_share tested 329 <.05 138
+ratio audit

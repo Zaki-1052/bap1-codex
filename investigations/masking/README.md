@@ -31,7 +31,7 @@ Parentheses give summit counts. Effects are adult mutant minus control, percenta
 
 ## Remapping
 
-The [paired raw comparison](paired.md) holds the same biological libraries, QC, trimming approach, mapping options and fragment definition and changes the reference to the full sequence. The acetylation and normal H3K4me3 checks are complete. The remaining H2AK119ub pairs are being processed. The full-reference files remain separate from all laboratory-reference results. In the [first H3K27me3 subset check](../polycomb/reference_check.md), almost all the additional mapped fragments touched newly visible sequence. The read retention difference alone cannot set the size or direction of a change in a genotype contrast.
+The [paired raw comparison](paired.md) holds the same biological libraries, QC, trimming approach, mapping options and fragment definition and changes the reference to the full sequence. H3K27ac, normal H3K4me3 and [the H2AK119ub comparison](ubiquitin.md) are complete. Changing the H2AK119ub mapping reference yielded 185.05 million unique high-quality autosomal fragments instead of 101.11 million from the same three pairs of libraries. The difference in DNA changes remained close to 15 percentage points after equalizing gains on both mappings. [Figure](figures/matched_reads.pdf). The full-reference files remain separate from all laboratory-reference results. In the [first H3K27me3 subset check](../polycomb/reference_check.md), almost all the additional mapped fragments touched newly visible sequence. The read retention difference alone cannot set the size or direction of a change in a genotype contrast.
 
 ## How to repeat this analysis
 

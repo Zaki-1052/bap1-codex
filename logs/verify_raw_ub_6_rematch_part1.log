@@ -1,0 +1,62 @@
+2026-12-19T06:30:46Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/rematch.py ub_6 
+cc2293afd47a0df6564e2fa6d8361e3c29da05c0de2a46ec861fa9e169c6670f  research/investigations/masking/rematch.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+acquisition /data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+checked shared columns 64 (131550, 188)
+lab [('SRR37101569', 'female', 'P60', '2025-05-14', 'control'), ('SRR37101570', 'female', 'P60', '2025-05-14', 'control'), ('SRR37101572', 'male', 'P50', '2024-07-25', 'control'), ('SRR37101573', 'male', 'P50', '2024-07-25', 'control'), ('SRR37101574', 'male', 'P68', '2024-01-03', 'control'), ('SRR37101575', 'female', 'P55', '2023-09-27', 'control'), ('SRR37101563', 'female', 'P60', '2025-05-14', 'mutant'), ('SRR37101564', 'female', 'P60', '2025-05-14', 'mutant'), ('SRR37101565', 'male', 'P50', '2024-07-25', 'mutant'), ('SRR37101566', 'male', 'P50', '2024-07-25', 'mutant'), ('SRR37101567', 'male', 'P68', '2024-01-03', 'mutant'), ('SRR37101568', 'female', 'P55', '2023-09-27', 'mutant')]
+young [('SRR37101572', 'male', 'P50', '2024-07-25', 'control'), ('SRR37101573', 'male', 'P50', '2024-07-25', 'control'), ('SRR37101575', 'female', 'P55', '2023-09-27', 'control'), ('SRR37101565', 'male', 'P50', '2024-07-25', 'mutant'), ('SRR37101566', 'male', 'P50', '2024-07-25', 'mutant'), ('SRR37101568', 'female', 'P55', '2023-09-27', 'mutant')]
+older [('SRR37101569', 'female', 'P60', '2025-05-14', 'control'), ('SRR37101570', 'female', 'P60', '2025-05-14', 'control'), ('SRR37101574', 'male', 'P68', '2024-01-03', 'control'), ('SRR37101563', 'female', 'P60', '2025-05-14', 'mutant'), ('SRR37101564', 'female', 'P60', '2025-05-14', 'mutant'), ('SRR37101567', 'male', 'P68', '2024-01-03', 'mutant')]
+{'early': 1, 'adult': 1, 'test_sex': 'F', 'direction': 'gain'} 7
+{'early': 1, 'adult': 1, 'test_sex': 'M', 'direction': 'gain'} 14
+{'early': 1, 'adult': 2, 'test_sex': 'F', 'direction': 'gain'} 21
+{'early': 1, 'adult': 2, 'test_sex': 'M', 'direction': 'gain'} 28
+{'early': 2, 'adult': 1, 'test_sex': 'F', 'direction': 'gain'} 35
+{'early': 2, 'adult': 1, 'test_sex': 'M', 'direction': 'gain'} 42
+{'early': 2, 'adult': 2, 'test_sex': 'F', 'direction': 'gain'} 49
+{'early': 2, 'adult': 2, 'test_sex': 'M', 'direction': 'gain'} 56
+              ess_case  ess_control
+scenario                           
+extra           358.72       435.11
+high            202.27       261.65
+original        359.37       438.55
+positive        358.72       435.11
+read_only       321.54       486.49
+select_older    386.16       570.86
+select_young    336.40       545.64
+term                     hmc_P12_ctrl  hmc_adult  hmc_adult_ctrl  lab_logFC  mc_adult  older_logFC  total_P12  total_P12_ctrl  total_adult  total_adult_ctrl  total_interaction   ub_d  young_logFC
+scenario     arm                                                                                                                                                                                   
+extra        Ac                 7.221     -1.583          24.283      0.648     7.859        0.637      2.809          28.815        6.270            64.278              3.461  0.406        0.662
+             KR                 7.394     -2.881          23.646      0.648    -5.723        0.670     -0.239          28.927       -8.635            64.056             -8.396  0.406        0.630
+             difference         0.173     -1.298          -0.637     -0.000   -13.582        0.033     -3.047           0.112      -14.905            -0.223            -11.858  0.000       -0.032
+high         Ac                 7.229     -1.539          24.468      0.771     8.883        0.760      3.384          29.195        7.341            65.083              3.957  0.508        0.786
+             KR                 7.439     -2.438          23.554      0.771    -5.722        0.802      0.147          29.228       -8.210            64.679             -8.357  0.508        0.745
+             difference         0.210     -0.898          -0.914     -0.000   -14.605        0.041     -3.237           0.033      -15.551            -0.404            -12.314  0.000       -0.042
+original     Ac                 7.229     -1.568          24.282      0.649     7.852        0.639      2.822          28.844        6.280            64.279              3.458  0.406        0.662
+             KR                 7.399     -2.875          23.645      0.649    -5.713        0.671     -0.240          28.947       -8.617            64.063             -8.377  0.406        0.631
+             difference         0.170     -1.307          -0.637     -0.001   -13.565        0.032     -3.062           0.103      -14.897            -0.216            -11.835  0.000       -0.032
+positive     Ac                 7.221     -1.583          24.283      0.648     7.859        0.637      2.809          28.815        6.270            64.278              3.461  0.406        0.662
+             KR                 7.394     -2.881          23.646      0.648    -5.723        0.670     -0.239          28.927       -8.635            64.056             -8.396  0.406        0.630
+             difference         0.173     -1.298          -0.637     -0.000   -13.582        0.033     -3.047           0.112      -14.905            -0.223            -11.858  0.000       -0.032
+read_only    Ac                 7.109     -1.422          23.739      0.754     8.775        0.749      2.957          29.728        7.358            64.357              4.401  0.487        0.763
+             KR                 7.420     -2.225          22.894      0.754    -5.209        0.786      0.190          29.964       -7.460            63.933             -7.650  0.478        0.725
+             difference         0.311     -0.803          -0.844      0.000   -13.984        0.037     -2.767           0.236      -14.818            -0.425            -12.051 -0.008       -0.038
+select_older Ac                 7.233     -1.214          23.868      0.751     8.937        0.781      2.704          29.702        7.730            64.151              5.026  0.485        0.724
+             KR                 7.420     -2.452          23.121      0.685    -5.100        0.781     -0.046          29.834       -7.591            63.729             -7.545  0.418        0.594
+             difference         0.187     -1.238          -0.747     -0.066   -14.037        0.000     -2.750           0.133      -15.321            -0.422            -12.571 -0.067       -0.130
+select_young Ac                 7.217     -1.347          23.755      0.705     8.620        0.655      2.812          30.232        7.286            64.937              4.474  0.443        0.757
+             KR                 7.460     -2.047          22.984      0.694    -5.183        0.633      0.179          30.381       -7.252            64.478             -7.431  0.430        0.757
+             difference         0.243     -0.701          -0.771     -0.011   -13.803       -0.022     -2.633           0.149      -14.538            -0.459            -11.905 -0.012        0.000
+scenario      status   
+extra         supported    8
+high          supported    8
+original      supported    8
+positive      supported    8
+read_only     supported    8
+select_older  supported    8
+select_young  supported    8
+dtype: int64
+checked all original weights, raw means, support, tabulation and round-trip 78985 c8b2b06a2ad9757b09ff707fa3bacb26df25c09994d3ef6b773ca46204524b62
+exit 0 at 2026-12-19T06:30:55Z

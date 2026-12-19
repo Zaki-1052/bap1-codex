@@ -1,0 +1,53 @@
+2026-12-19T06:44:11Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/final/coordinates/paired.py 
+add02e68d84d4faceae246e3c5c46032c6e87f2d870d47daa06ac22c72fec405  research/reviews/final/coordinates/paired.py
+adult 40869 autosomal full peaks 17 missing summits 7 assigned center outside 14 using shared summits 40627 retained
+P12 38961 autosomal full peaks 19 missing summits 1 assigned center outside 2 using shared summits 38746 retained
+chr1 1202005 5191 6185
+chr2 1196922 5444 6740
+chr3 981553 3880 4464
+chr4 992549 4800 6051
+chr5 1042911 3533 4482
+chr6 946755 4188 4994
+chr7 897558 3029 3982
+chr8 895758 3434 4270
+chr9 860204 2761 3434
+chr10 895427 3369 4017
+chr11 876702 2972 4044
+chr12 757345 3597 4310
+chr13 811832 3184 3656
+chr14 741298 3089 3620
+chr15 680610 3454 4271
+chr16 619223 2473 2895
+chr17 645921 2430 3018
+chr18 593378 2645 3056
+chr19 436079 1435 1884
+/data2/codex/research/reviews/final/coordinates/age_comparison.parquet 0ebb68abc3c0df7b3d51bd388f45af0478d0e77c24271dc5cd6a6625dedef200
+selection group  eligible     n  width_median  n_central  n_full
+      P12  gain      2540  2186        2560.0       2186    2529
+      P12  loss       269   222        3920.0        222     265
+      P12 other     35937 28628        2364.0      28629   35545
+    adult  gain     16410 14537        2301.0      14539   16322
+    adult  loss      5002  3934        2636.0       3935    4926
+    adult other     19215 15401        2300.0      15409   18967
+selection mark          geometry         group        term  value  pool_low  pool_high  genome_low  genome_high
+      P12   mc              full gain_vs_other interaction  1.714     1.487      1.941       1.404        2.024
+      P12   mc            summit gain_vs_other interaction  1.564     1.304      1.824       1.169        1.959
+      P12   mc full_minus_summit gain_vs_other interaction  0.150    -0.057      0.357      -0.120        0.420
+      P12  hmc              full gain_vs_other interaction -0.318    -0.466     -0.170      -0.471       -0.165
+      P12  hmc            summit gain_vs_other interaction -0.115    -0.340      0.111      -0.464        0.235
+      P12  hmc full_minus_summit gain_vs_other interaction -0.203    -0.437      0.030      -0.461        0.054
+      P12 modc              full gain_vs_other interaction  1.399     1.290      1.507       1.114        1.683
+      P12 modc            summit gain_vs_other interaction  1.460     1.242      1.679       1.034        1.886
+      P12 modc full_minus_summit gain_vs_other interaction -0.062    -0.297      0.174      -0.354        0.231
+    adult   mc              full gain_vs_other interaction  1.857     1.620      2.094       1.647        2.067
+    adult   mc            summit gain_vs_other interaction  1.683     1.316      2.049       1.414        1.951
+    adult   mc full_minus_summit gain_vs_other interaction  0.174     0.033      0.315      -0.031        0.379
+    adult  hmc              full gain_vs_other interaction  0.467     0.378      0.557       0.315        0.620
+    adult  hmc            summit gain_vs_other interaction  0.779     0.634      0.924       0.628        0.929
+    adult  hmc full_minus_summit gain_vs_other interaction -0.311    -0.411     -0.212      -0.432       -0.191
+    adult modc              full gain_vs_other interaction  2.329     2.129      2.530       2.116        2.543
+    adult modc            summit gain_vs_other interaction  2.472     2.108      2.835       2.190        2.754
+    adult modc full_minus_summit gain_vs_other interaction -0.142    -0.337      0.052      -0.345        0.060
+exit 0 at 2026-12-19T06:45:30Z

@@ -1,0 +1,25 @@
+2026-12-19T01:31:30Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/inside_genes/four_effects.py 
+6dbe958d09ba3c1bbb3dbc7c7535169fb0dba189608e2c139e294e691d6318c1  research/investigations/inside_genes/four_effects.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+source /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed 3af21fe3f974ef073f0d597f7014ae45f66b68b724e3588f9c040b2fe6e1acea
+no_me3 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27me3_ctrl.bed 551de3c95c090b3a1538066b341abe1d27e9effdc138548c3573c8809cb44da7
+alt_ac /data2/codex/repos/mariner_hi-c/peaks/intersect/P60_K27ac_ctrl_intersect.bed d3e678d056d63aa5b78aaf0525d21c16c421b737bbda5f1f9777ce7c66f4aec4
+main members 4752 alt ac 3671 isolated 4082
+genes members 760 alt ac 657 isolated 676
+control_A members 4752 alt ac 3671 isolated 4082
+control_B members 4752 alt ac 3671 isolated 4082
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/inside_genes/four_effects.py", line 214, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/inside_genes/four_effects.py", line 199, in main
+    y=one(label,scope,method,q[ok].reset_index(drop=True),x[ok].reset_index(drop=True),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/inside_genes/four_effects.py", line 130, in one
+    assert has_share.all()
+           ^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T01:31:39Z

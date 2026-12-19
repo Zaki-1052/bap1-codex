@@ -1,0 +1,89 @@
+# Figure2_plot.ipynb, cell 4 (zero-based)
+## C · Anchor-type composition of differential loops
+Source: `results/F2C_anchor_type_composition.csv` (% of anchors, both ends pooled; Bivalent promoters dropped).
+Written by `diffhic_troubleshoot/scripts/fig2C_anchor_composition.py`.
+# Figure2_plot.ipynb, cell 5 (zero-based)
+T = pd.read_csv(RESULTS/"F2C_anchor_type_composition.csv", index_col=0)
+ncnt = L.direction.value_counts()
+ORDER = ["Active_Promoter","Bivalent_Promoter","Repressed_Promoter","Polycomb","Active_Enhancer","Poised_Enhancer","CTCF_Site","Other"]
+COL = {"Active_Promoter":"#4E79A7","Bivalent_Promoter":"#A9B8D6","Repressed_Promoter":"#8E8E9E","Polycomb":"#74538b",
+       "Active_Enhancer":"#b9622a","Poised_Enhancer":"#E4A96B","CTCF_Site":"#45877F","Other":"#CFCFCF"}
+rows = ["invariant", "down", "up"]                           # bottom -> top
+nmap = {"invariant": ncnt["non_significant"], "down": ncnt["down_in_mutant"], "up": ncnt["up_in_mutant"]}
+fig, ax = plt.subplots(figsize=(COL2*0.62, COL1*0.66))
+y = np.arange(len(rows)); left = np.zeros(len(rows))
+for cat in ORDER:
+    v = T.loc[cat, rows].to_numpy()
+    ax.barh(y, v, left=left, color=COL[cat], height=.62, edgecolor="white", lw=.4, label=cat.replace("_", " "))
+    for yi, (vv, ll) in enumerate(zip(v, left)):
+        if vv >= 6: ax.text(ll + vv/2, yi, f"{vv:.0f}", ha="center", va="center", fontsize=5.5, color="white")
+    left += v
+ax.set_yticks(y); ax.set_yticklabels([f"{g} (n={nmap[g]})" for g in rows])
+ax.set_xlim(0, 100); ax.set_xlabel("Percentage of anchors (%)")
+ax.set_title("Anchor-type composition of differential loops")
+for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
+ax.tick_params(axis="y", length=0)
+ax.legend(ncol=4, fontsize=5.5, loc="upper center", bbox_to_anchor=(.4, -.48), frameon=False,
+          handlelength=.9, columnspacing=.9, handletextpad=.3)
+fig.tight_layout(); save(fig, "F2C_anchor_type_composition"); check_editable("F2C_anchor_type_composition")
+# Figure2_plot.ipynb, cell 10 (zero-based)
+## F · Loop fate by paired anchor class
+Source: `results/F2F_loop_fate_by_class.csv`, written by `diffhic_troubleshoot/scripts/fig2F_loop_fate.py`.
+Classes are defined by anchor type (both ends); CTCF = both anchors carry CTCF. Fisher OR / p for lost vs the rest are in the table.
+# Figure2_plot.ipynb, cell 11 (zero-based)
+H = pd.read_csv(RESULTS/"F2F_loop_fate_by_class.csv"); print(H.to_string(index=False))
+labels = ["enh–enh\n(active)", "pro–enh\n(active)", "pro–pro\n(active)", "polycomb–\npolycomb", "CTCF"]
+fig, ax = plt.subplots(figsize=(COL1*0.9, COL1*0.7)); x = np.arange(len(H))
+pl, pi, pg = H.pct_lost.values, H.pct_invariant.values, H.pct_gained.values
+ax.bar(x, pl, .7, color=DN, label="lost", edgecolor="white", lw=.5)
+ax.bar(x, pi, .7, bottom=pl, color=NS, label="invariant", edgecolor="white", lw=.5)
+ax.bar(x, pg, .7, bottom=pl+pi, color=UP, label="gained", edgecolor="white", lw=.5)
+cum = np.zeros(len(x))
+for vals, tc in [(pl, "white"), (pi, "#3a3a3a"), (pg, "white")]:
+    for xi, v, c0 in zip(x, vals, cum):
+        if v >= 4: ax.text(xi, c0 + v/2, f"{v:.0f}%", ha="center", va="center", fontsize=6, color=tc)
+    cum = cum + vals
+for xi, nn in zip(x, H.n): ax.text(xi, 101, f"n={nn}", ha="center", va="bottom", fontsize=6)
+ax.set_xticks(x); ax.set_xticklabels(labels, fontsize=6.5); ax.set_ylim(0, 108); ax.set_ylabel("% of loops in class")
+ax.legend(fontsize=6.5, loc="upper center", bbox_to_anchor=(.5, -.2), ncol=3, frameon=False)
+fig.tight_layout(); save(fig, "F2F_loop_fate_by_class"); check_editable("F2F_loop_fate_by_class")
+Rendered PDF labels via pdftotext -layout
+                      Anchor-type composition of differential loops
+       up (n=4835)        9         7         17    7         26               24           7
+
+
+    down (n=3519)             21                        32              20           15
+
+
+invariant (n=29699)            25                    18            22           19          9
+
+
+                      0                 20         40           60             80           100
+                                             Percentage of anchors (%)
+              Active Promoter           Repressed Promoter   Active Enhancer    CTCF Site
+              Bivalent Promoter         Polycomb             Poised Enhancer    Other
+
+                            n=2707     n=3379    n=3700      n=531   n=17971
+                      100
+                                                                       15%
+% of loops in class
+
+
+                      80
+                                                             54%
+
+                      60      76%
+                                           82%    92%
+                                                                       76%
+                      40
+                                                             43%
+                      20
+                              22%
+                                           14%
+                                                  7%                   8%
+                       0
+                            enh–enh pro–enh      pro–pro polycomb– CTCF
+                            (active) (active)    (active) polycomb
+
+                                    lost         invariant           gained
+

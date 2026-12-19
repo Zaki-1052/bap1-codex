@@ -1,0 +1,66 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 2.3.5 1.18.1
+historical P13 38854 selected among >1 candidates 14597
+historical adult 38053 selected among >1 candidates 15675
+  age       rule     n   up  down  common  common_moves  common_rho  common_both  source_only  new_only  both_opposite
+  P13     finest 38866  255   211   38854          9049      0.9432          403          102        63              0
+  P13 historical 38854  283   222   38854             0      1.0000          505            0         0              0
+  P13  singleton 24263  190   159   24257             0      0.9993          321            4        28              0
+  P13    cluster 38867  203   166   38854          7637      0.9574          334          171        35              0
+adult     finest 38066 4132  2923   38051         10738      0.9599         6767         1587       287              0
+adult historical 38053 4835  3519   38053             0      1.0000         8354            0         0              0
+adult  singleton 22387 2723  1951   22378             0      0.9997         4603          189        70              0
+adult    cluster 38069 4654  3550   38053          7460      0.9719         7654          700       549              0
+A_cmpt merged unmatched coordinates 0
+B_cmpt merged unmatched coordinates 0
+PC1_up merged unmatched coordinates 0
+PC1_down merged unmatched coordinates 0
+rule                             cluster  finest  historical  singleton
+query           target                                                 
+ATAC_down       loops_down         1.924   2.015       1.862      1.872
+                loops_invariant   -0.432  -0.441      -0.396     -0.283
+                loops_up          -2.194  -2.224      -1.980     -2.014
+ATAC_up         loops_down        -1.597  -1.476      -1.514     -1.342
+                loops_invariant   -0.997  -0.953      -1.015     -0.909
+                loops_up           1.718   1.740       1.660      1.703
+DEG_down        loops_down         2.267   2.251       2.224      2.110
+                loops_invariant    1.285   1.304       1.312      0.954
+                loops_up          -0.001  -0.039      -0.007     -0.054
+DEG_up          loops_down        -0.519  -0.337      -0.303     -0.173
+                loops_invariant    0.006   0.093      -0.057     -0.021
+                loops_up           1.673   1.697       1.699      1.719
+K119ub_down     loops_down        -0.645  -0.587      -0.571     -0.354
+                loops_invariant   -0.566  -0.630      -0.583     -0.635
+                loops_up          -0.040  -0.066      -0.017     -0.042
+K119ub_up       loops_down         1.357   1.387       1.337      1.272
+                loops_invariant    0.422   0.470       0.453      0.522
+                loops_up          -0.064  -0.003      -0.112      0.106
+K27ac_down      loops_down         2.166   2.101       2.038      1.863
+                loops_invariant    0.051   0.101       0.100      0.062
+                loops_up          -1.043  -0.960      -0.918     -0.876
+K27ac_up        loops_down        -2.012  -1.920      -1.875     -1.581
+                loops_invariant   -1.265  -1.318      -1.293     -1.121
+                loops_up           1.033   1.016       0.958      0.990
+K27me3_down     loops_down        -1.356  -1.263      -1.320     -1.211
+                loops_invariant   -0.914  -0.908      -0.872     -0.932
+                loops_up           0.157   0.185       0.112      0.225
+K27me3_up       loops_down         2.031   1.883       1.953      1.808
+                loops_invariant    0.975   0.979       0.976      0.999
+                loops_up          -0.608  -0.464      -0.488     -0.404
+loops_down      A_cmpt             1.025   1.082       0.931      0.802
+                B_cmpt            -1.023  -1.076      -0.924     -0.800
+                PC1_down           1.479   1.499       1.484      1.485
+                PC1_up            -1.976  -1.943      -1.908     -1.746
+loops_invariant A_cmpt             1.353   1.433       1.457      1.425
+                B_cmpt            -1.358  -1.432      -1.454     -1.425
+                PC1_down           0.368   0.415       0.444      0.416
+                PC1_up            -1.913  -1.989      -1.945     -1.977
+loops_up        A_cmpt            -2.167  -2.083      -2.152     -2.185
+                B_cmpt             2.167   2.078       2.144      2.174
+                PC1_down          -1.979  -2.000      -1.931     -1.975
+                PC1_up             3.117   3.054       3.065      3.055
+PASS
+loops/classes.tsv: OK
+loops/correlations.tsv: OK
+loops/associations.tsv: OK
+loops/calls.tsv: OK
+loops/transitions.tsv: OK
