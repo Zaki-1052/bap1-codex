@@ -1,0 +1,29 @@
+2026-12-19T03:30:36.322110+00:00 start
+Failed https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/UTMEWY HTTP Error 403: Forbidden
+Failed https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/UTMEWY HTTP Error 403: Forbidden
+Failed https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/UTMEWY HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/strand_biology/get_tet.py", line 36, in <module>
+    data = json.loads(get(f"{origin}/datasets/:persistentId/?persistentId=doi:10.7910/DVN/UTMEWY"))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/strand_biology/get_tet.py", line 18, in get
+    with urllib.request.urlopen(url, timeout=40) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden

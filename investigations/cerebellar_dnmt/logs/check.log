@@ -1,0 +1,77 @@
+Sat Dec 19 04:28:34 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u check.py
+pysam 0.24.1 openpyxl 3.1.5
+{'sample': 'flox1', 'evaluated_dyads': 245766, 'mapped_rows': 28590, 'measured_strands': 28590, 'inverted_measured': 759, 'plus': 14370, 'minus': 14220, 'observed': np.float64(0.7014534735396847), 'reported': 0.701453, 'total_m': np.int64(604897), 'total_n': np.int64(862348)}
+{'sample': 'flox2', 'evaluated_dyads': 245766, 'mapped_rows': 28842, 'measured_strands': 28842, 'inverted_measured': 747, 'plus': 14776, 'minus': 14066, 'observed': np.float64(0.6898630416087221), 'reported': 0.689863, 'total_m': np.int64(582381), 'total_n': np.int64(844198)}
+{'sample': 'deletion1', 'evaluated_dyads': 245766, 'mapped_rows': 23703, 'measured_strands': 23703, 'inverted_measured': 639, 'plus': 11562, 'minus': 12141, 'observed': np.float64(0.6256835492011064), 'reported': 0.625684, 'total_m': np.int64(433416), 'total_n': np.int64(692708)}
+{'sample': 'deletion2', 'evaluated_dyads': 245766, 'mapped_rows': 27519, 'measured_strands': 27519, 'inverted_measured': 865, 'plus': 13583, 'minus': 13936, 'observed': np.float64(0.6315804708606716), 'reported': 0.63158, 'total_m': np.int64(523656), 'total_n': np.int64(829120)}
+{'sample': 'WT_cerebellum', 'evaluated_dyads': 245766, 'mapped_rows': 518816, 'measured_strands': 392617, 'inverted_measured': 11700, 'plus': 196220, 'minus': 196397}
+raw A minus stored, largest absolute score difference 1.3322676295501878e-15
+checked chr1
+checked chr2
+checked chr3
+checked chr4
+checked chr5
+checked chr6
+checked chr7
+checked chr8
+checked chr9
+checked chr10
+checked chr11
+checked chr12
+checked chr13
+checked chr14
+checked chr15
+checked chr16
+checked chr17
+checked chr18
+checked chr19
+    mode      group        sample metric      n    direct    stored  absolute_difference
+observed       gain         flox1      T  31490 58.842754 58.842754         3.538688e-09
+observed       gain         flox2      T  32399 56.709312 56.709312         4.197041e-09
+observed       gain     deletion1      T  26528 22.954991 22.954991         2.955368e-09
+observed       gain     deletion2      T  32063 23.694497 23.694497         1.790120e-09
+observed    gain_KR         flox1      T   1434 47.419805 47.419805         1.980474e-09
+observed    gain_KR         flox2      T   1555 42.508039 42.508039         4.790998e-09
+observed    gain_KR     deletion1      T   1357 10.280029 10.280029         3.212969e-09
+observed    gain_KR     deletion2      T   1543 13.998704 13.998704         3.720027e-09
+observed gain_Aclow         flox1      T   2464 58.049242 58.049242         4.242416e-09
+observed gain_Aclow         flox2      T   2690 58.457249 58.457249         6.319638e-10
+observed gain_Aclow     deletion1      T   2065 19.830508 19.830508         4.576268e-09
+observed gain_Aclow     deletion2      T   2636 21.737481 21.737481         1.866464e-09
+observed       loss         flox1      T   6531 36.654673 36.654673         2.851529e-09
+observed       loss         flox2      T   6355 36.451613 36.451613         3.225807e-09
+observed       loss     deletion1      T   5376 33.077567 33.077567         4.285717e-09
+observed       loss     deletion2      T   6205 33.803384 33.803384         2.554394e-09
+observed loss_Aclow         flox1      T   1119 36.751564 36.751564         3.663985e-09
+observed loss_Aclow         flox2      T   1106 34.584087 34.584087         7.233254e-10
+observed loss_Aclow     deletion1      T   1120 26.785714 26.785714         4.285717e-09
+observed loss_Aclow     deletion2      T   1196 29.849498 29.849498         2.240803e-09
+  paired       gain         flox1      A    357  3.347960  3.347960         4.641310e-11
+      He       gain         flox1      A  27900  4.547900  4.547900         4.279377e-10
+  paired       gain         flox2      A    439  7.696073  7.696073         9.341061e-11
+      He       gain         flox2      A  28633  5.246851  5.246851         4.211538e-10
+  paired       gain     deletion1      A    264  0.050787  0.050787         3.191544e-13
+      He       gain     deletion1      A  23566  1.773867  1.773867         4.627845e-10
+  paired       gain     deletion2      A    390  0.360188  0.360188         1.372796e-11
+      He       gain     deletion2      A  28421  0.955555  0.955555         2.803957e-11
+  paired       gain WT_cerebellum      A 169077  5.067896  5.067896         4.765068e-10
+   sample screen         A         T  mass
+    flox1     11  4.568474 58.714010 14018
+    flox2     11  5.595465 56.929739 14018
+deletion1     11  0.770155 22.329525 14018
+deletion2     11  0.342344 23.433679 14018
+    flox1     12  4.592515 58.883431 13250
+    flox2     12  5.312232 57.434770 13250
+deletion1     12  0.892679 21.958197 13250
+deletion2     12  0.431944 22.500632 13250
+    flox1     21  4.364588 58.673338 14166
+    flox2     21  5.382440 57.156381 14166
+deletion1     21  0.756597 23.054010 14166
+deletion2     21 -0.073097 23.747245 14166
+    flox1     22  4.664969 58.735936 13448
+    flox2     22  5.028923 57.400392 13448
+deletion1     22  0.737452 22.526146 13448
+deletion2     22  0.013164 23.147821 13448
+exit 0
+Sat Dec 19 04:31:12 UTC 2026

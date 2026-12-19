@@ -94,7 +94,7 @@ bash "$d/bismark.sh" SRR13360092
 
 [Run IDs](../../logs/seq_gu_metadata.log) · [Publisher supplement](../../logs/seq_gu_table.log) · [Cortical ratios](../../logs/seq_gu_transfer.log) · [Grid](../../logs/seq_gu_context_part1.log) · [Tissue results](../../logs/seq_tissue_summary_part1.log) · [Two independent exports](../../logs/seq_gu_exports_checked.log) · [Bismark audit](../../logs/seq_bismark_compare.log) · [Initial sample](../../logs/seq_gu_prefix_effects.log).
 
-The following **long checks are ongoing**. In the current run, each material is a separate process with the prefix, quarter, half and last-quarter labels. Single-worker serial execution produces equivalent source ranges. The first chromosome-strand scan and first pair were checked before attempting the full cohort. Estimated control validation and fresh plots will be updated with completion status.
+The following checks are complete. In this run, each material is a separate process with the prefix, quarter, half and last-quarter labels. Single-worker serial execution produces equivalent source ranges. The first chromosome-strand scan and first pair were checked before attempting the full cohort. The [finished measurements](gu_results.md) include 16 libraries and all four control blocks per library.
 
 ~~~bash
 "$PY" "$d/stream.py" --slots quarter half last_quarter
@@ -105,9 +105,10 @@ g++ -O3 -std=c++17 -Wall -Wextra "$RESEARCH/investigations/tet_reference/code/fu
     -lz -o "$WORK/retained/sequence/gu/genome"
 "$PY" "$d/em_genome.py" all
 "$PY" "$d/strand_signature.py" complete
+"$PY" "$d/gu_report.py"
 ~~~
 
-[Whole cortex status](../../logs/seq_gu_whole_ranges_status.tsv) · [Sorted series status](../../logs/seq_gu_sorted_ranges_status.tsv) · [Mouse strand scan](../../logs/seq_strands_status.tsv) · [First pair](../../logs/seq_strand_first_pair.log).
+[Whole cortex status](../../logs/seq_gu_whole_ranges_status.tsv) · [Sorted series status](../../logs/seq_gu_sorted_ranges_status.tsv) · [Mouse strand scan](../../logs/seq_strands_status.tsv) · [First pair](../../logs/seq_strand_first_pair.log) · [All samples](../../logs/seq_gu_all_strands_status.tsv) · [Late blocks](../../logs/gu_remaining_late_part1.log) · [All blocks](../../logs/gu_remaining_final_part1.log) · [Display and independent slope verification](../../logs/gu_fig_final.log). I inspected the final PDF.
 
 ## Separating amount and composition
 

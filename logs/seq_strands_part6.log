@@ -1,0 +1,86 @@
+2026-12-19T02:12:25Z
+cwd /data2/codex
+run nice -n 2 /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/em_genome.py all 
+051996cc7b55090a50ddcd57e1119bfedd96518c89f6d0890d67fa282e7f8ae5  research/investigations/sequence/em_genome.py
+{'/data2/codex/work/reference_data/mm10.fa': '9c982cc90bf5304f642877fbd351510fe127cf9df54dcd4c576e5c2736f5c384', '/data2/codex/work/retained/tet_reference/unique40.bin': '1b6a99a2b9b51fee2ece00b4f4de253b892d5979f457061188ae086d72d3af80', '/data2/codex/work/retained/sequence/gu/genome': 'c774938af8e225800a9951352eb489ac81ee0b11f5539340509daa0bc8e8b84f', '/data2/codex/research/investigations/tet_reference/code/full_map.cpp': '20b086c8759748ac63cc38126f362cd0fc1fc58784ffdf4623329534876c6b46', '/data2/codex/research/investigations/tet_reference/code/map40.cpp': '7f5ed1cb36b981f8ba4103ec935c346a1dcbac0b371f7a769c3e4cb2fc818ffe', '/data2/codex/research/investigations/sequence/em_genome.py': '051996cc7b55090a50ddcd57e1119bfedd96518c89f6d0890d67fa282e7f8ae5'}
+verified SRR16892995
+verified SRR13360092
+verified SRR16892997
+verified SRR13360094
+verified SRR16893001
+verified SRR13360098
+verified SRR16892999
+verified SRR13360096
+2026-12-19T02:13:08.542246+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16892996/SRR16892996 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR16892996 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR16892996
+Loaded 34252436 unique CpG strand keys 1797646397
+Genome loaded 1797646543
+1797646801 5000000 spots, 655041 R1, 622406 R2 exact calls
+1797646908 7000000 spots, 916458 R1, 867710 R2 exact calls
+SRR16892996 mate 1 8000000 spots 7995403 N-free 1106084 centered 1048060 exact 957021 paired
+SRR16892996 mate 2 8000000 spots 7999049 N-free 1063673 centered 991286 exact 936053 paired
+2026-12-19T02:22:44.286544+00:00 status SRR16892996 0 0 elapsed 575.7
+SRR16892996 validated 19 2039346
+2026-12-19T02:22:45.987735+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360093/SRR13360093 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR13360093 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR13360093
+Loaded 34252436 unique CpG strand keys 1797646977
+Genome loaded 1797647140
+1797647461 5000000 spots, 690736 R1, 657320 R2 exact calls
+1797647592 7000000 spots, 967986 R1, 923329 R2 exact calls
+SRR13360093 mate 1 8000000 spots 7992014 N-free 1166443 centered 1106292 exact 1025360 paired
+SRR13360093 mate 2 8000000 spots 7998936 N-free 1125653 centered 1056232 exact 1006137 paired
+2026-12-19T02:34:16.443183+00:00 status SRR13360093 0 0 elapsed 690.5
+SRR13360093 validated 19 2162524
+2026-12-19T02:34:18.118529+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16892998/SRR16892998 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR16892998 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR16892998
+Loaded 34252436 unique CpG strand keys 1797647667
+Genome loaded 1797647835
+1797648106 5000000 spots, 660480 R1, 632003 R2 exact calls
+1797648227 7000000 spots, 924024 R1, 879017 R2 exact calls
+SRR16892998 mate 1 8000000 spots 7995285 N-free 1115161 centered 1055773 exact 970393 paired
+SRR16892998 mate 2 8000000 spots 7998930 N-free 1075699 centered 1004451 exact 951235 paired
+2026-12-19T02:44:45.330333+00:00 status SRR16892998 0 0 elapsed 627.2
+SRR16892998 validated 19 2060224
+2026-12-19T02:44:46.387931+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360095/SRR13360095 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR13360095 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR13360095
+Loaded 34252436 unique CpG strand keys 1797648296
+Genome loaded 1797648455
+1797648782 5000000 spots, 689958 R1, 667809 R2 exact calls
+1797648916 7000000 spots, 966292 R1, 933925 R2 exact calls
+SRR13360095 mate 1 8000000 spots 7992241 N-free 1165451 centered 1105319 exact 1030789 paired
+SRR13360095 mate 2 8000000 spots 7999295 N-free 1135331 centered 1068266 exact 1016446 paired
+2026-12-19T02:56:26.546374+00:00 status SRR13360095 0 0 elapsed 700.2
+SRR13360095 validated 19 2173585
+2026-12-19T02:56:28.635309+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16893002/SRR16893002 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR16893002 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR16893002
+Loaded 34252436 unique CpG strand keys 1797649000
+Genome loaded 1797649185
+1797649471 5000000 spots, 662783 R1, 628344 R2 exact calls
+1797649591 7000000 spots, 926672 R1, 878094 R2 exact calls
+SRR16893002 mate 1 8000000 spots 7995452 N-free 1116696 centered 1057234 exact 965176 paired
+SRR16893002 mate 2 8000000 spots 7998854 N-free 1072872 centered 1000278 exact 945208 paired
+2026-12-19T03:07:30.219616+00:00 status SRR16893002 0 0 elapsed 661.6
+SRR16893002 validated 19 2057512
+2026-12-19T03:07:31.654074+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360099/SRR13360099 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR13360099 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR13360099
+Loaded 34252436 unique CpG strand keys 1797649663
+Genome loaded 1797649837
+1797650179 5000000 spots, 688993 R1, 661127 R2 exact calls
+1797650318 7000000 spots, 965099 R1, 925269 R2 exact calls
+SRR13360099 mate 1 8000000 spots 7992036 N-free 1162200 centered 1103495 exact 1025870 paired
+SRR13360099 mate 2 8000000 spots 7999375 N-free 1125145 centered 1058463 exact 1008464 paired
+2026-12-19T03:19:50.911317+00:00 status SRR13360099 0 0 elapsed 739.2
+SRR13360099 validated 19 2161958
+2026-12-19T03:19:52.856601+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16893000/SRR16893000 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR16893000 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR16893000
+Loaded 34252436 unique CpG strand keys 1797650405
+Genome loaded 1797650591
+1797650893 5000000 spots, 656058 R1, 615276 R2 exact calls
+1797651016 7000000 spots, 917292 R1, 856975 R2 exact calls
+SRR16893000 mate 1 8000000 spots 7995461 N-free 1106816 centered 1048152 exact 951020 paired
+SRR16893000 mate 2 8000000 spots 7999022 N-free 1052271 centered 978776 exact 923156 paired
+2026-12-19T03:31:21.159237+00:00 status SRR16893000 0 0 elapsed 688.3
+SRR16893000 validated 19 2026928
+2026-12-19T03:31:23.144624+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360097/SRR13360097 -T SEQUENCE -f tab -I -R 1-8000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/genome SRR13360097 151 8000000 /data2/codex/work/reference_data/mm10.fa /data2/codex/work/retained/tet_reference/unique40.bin /data2/codex/work/retained/sequence/em_genome/SRR13360097
+Loaded 34252436 unique CpG strand keys 1797651095
+Genome loaded 1797651288
+1797651640 5000000 spots, 687097 R1, 664395 R2 exact calls
+1797651780 7000000 spots, 962757 R1, 929072 R2 exact calls
+SRR13360097 mate 1 8000000 spots 7992389 N-free 1160626 centered 1101783 exact 1026223 paired
+SRR13360097 mate 2 8000000 spots 7999409 N-free 1129176 centered 1062919 exact 1011824 paired
+2026-12-19T03:44:13.710788+00:00 status SRR13360097 0 0 elapsed 770.6
+SRR13360097 validated 19 2164702
+exit 0 at 2026-12-19T03:44:17Z

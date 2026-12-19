@@ -1,0 +1,21 @@
+2026-12-19T05:11:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/granule_dna/neighbors.py first_three 
+ab3d91475b93496d2183f2f8812e08f37421e75cdf89e4fb2ad1e5bc0fc37c5d  research/investigations/granule_dna/neighbors.py
+grouped direct regression verified {'rule': 'dyad1', 'group': 'gain', 'split': '11', 'n': 111829, 'tiles': 34795}
+grouped direct regression verified {'rule': 'paired1', 'group': 'gain', 'split': '11', 'n': 312, 'tiles': 137}
+endpoint                      P21_H  P21_M  P21_T   P7_H   P7_M   P7_T  development_H  development_M  development_T
+rule    group           term                                                                                       
+dyad1   gain            A     1.113  3.831  4.944  0.269  2.168  2.436          0.844          1.663          2.508
+                        TM   -0.589 -4.302 -4.891 -0.288 -5.046 -5.333         -0.301          0.744          0.443
+        gain_Aclow      A     0.970  3.945  4.916  1.306  1.609  2.915         -0.336          2.336          2.000
+                        TM   -2.876 -3.160 -6.036  0.821 -6.016 -5.195         -3.697          2.856         -0.841
+        gain_KR         A    -1.048  3.953  2.905  1.249  1.411  2.661         -2.297          2.542          0.245
+                        TM   -0.866 -2.738 -3.604  1.030 -4.617 -3.587         -1.896          1.879         -0.017
+        gain_minus_loss A     0.466  2.985  3.451 -0.040  0.962  0.922          0.506          2.024          2.530
+                        TM    1.165  0.488  1.653 -0.736  0.865  0.129          1.901         -0.377          1.524
+        loss            A     0.647  0.846  1.493  0.309  1.206  1.515          0.338         -0.360         -0.022
+                        TM   -1.754 -4.790 -6.543  0.448 -5.910 -5.462         -2.202          1.121         -1.081
+paired1 gain            A     1.798  7.169  8.967  0.149  3.065  3.214          1.650          4.104          5.753
+                        TM   -3.728 -2.480 -6.208  0.235 -3.370 -3.135         -3.963          0.891         -3.073
+exit 0 at 2026-12-19T05:12:17Z

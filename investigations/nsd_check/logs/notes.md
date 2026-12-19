@@ -1,0 +1,8 @@
+<!-- investigations/nsd_check/logs/notes.md -->
+# Execution notes
+
+The initial read-only inspection used the existing GEO sample and series records, the local author manuscript (PMC10230755), the prior chr1 download log and both full chr19 interval lists in pyBigWig. NumPy unique counts on the third interval field motivated the 17-code model. The audit stage repeated and extended that calculation. A file-discovery command using the wildcard `../acquisition/results/*weights*tsv` produced “No such file or directory” and stopped that command block with exit 1. I inspected the parquet schemas directly and located the applicable core weights in the regulatory DNA analysis. No result depended on the failed lookup.
+
+The optional access log [supplements.log](supplements.log) came from `"$PY" -u supplements.py` under the same environment as the runner. Exit 0 records a completed availability check. HTTP 403 and HTML failed to supply either table. The initial [Europe PMC response](europe_1.log) from `"$PY" -u europe.py` also exited 0 but truncated the diagnostic text at byte 240. The [repeat](europe.log) logs up to 700 bytes, preserving the complete access error. No supplementary workbook was used. Public bibliographic discovery also identified the [PubMed record](https://pubmed.ncbi.nlm.nih.gov/37098340/) and [GEO superseries](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212847). Manuscript evidence came from the full XML in the parent project’s literature archive. All analytical stages exited 0 on the initial run.
+
+No active jobs at handoff. Local caches and temporary paths were restricted to `work/scratch/nsd_check` and the code arrays reside in `work/retained/nsd_check`.

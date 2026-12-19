@@ -1,0 +1,69 @@
+2026-12-19T04:29:59Z
+cwd /data2/codex/research/investigations/four_dna
+python /data2/codex/work/environments/astra/bin/python
+script match.py
+4c51cfdca75c5848f315d63306c50d5e9be2be930e3a48493764d02c52800fa8  run.sh
+768981a7184d6bab090a4ff22a2ee6d135cc3095f795c58fe5e8e097a5d38ad3  effects.py
+d41c5f04aee3986e1b9f968541c2561894d0b886df6bd781ab3f4ae37eff7061  inputs.py
+6f9573747679a08390544330dcdeda536b306f3e091ef8401b1181c939614180  match.py
+ce1dd722b52ef5731770f2cdaadd5690d9234b76cd48dcffd22a9924753980dc  verify.py
+6f75a5a9835f1f0e6ca5ee7d3b13d7738e866dd4884c6635a76c4ac5d2179cec  ../polycomb/code/cross_design.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 20.0.0 1.18.1
+genes original 760 ['ub_c', 'ub_d', 'ac_c', 'ac_d', 'atac_c', 'hidden', 'gc', 'lnref', 'baseline_k', 'baseline_m', 'gene_control', 'gene_pos', 'ln_gene_length']
+36 5.9 seconds 36 supported
+72 12.8 seconds 72 supported
+108 18.1 seconds 108 supported
+144 27.6 seconds 144 supported
+180 34.2 seconds 180 supported
+216 41.8 seconds 216 supported
+252 47.9 seconds 252 supported
+288 55.6 seconds 288 supported
+max difference original 1.0191500421363742e-16
+genes_original done 760 288 96
+genes dna 760 ['ub_c', 'ub_d', 'ac_c', 'ac_d', 'atac_c', 'hidden', 'gc', 'lnref', 'baseline_k', 'baseline_m', 'gene_control', 'gene_pos', 'ln_gene_length', 'window_early_T', 'window_early_H', 'window_adult_T', 'window_adult_H']
+36 15.3 seconds 36 supported
+72 30.2 seconds 72 supported
+108 43.7 seconds 108 supported
+144 59.7 seconds 144 supported
+180 72.8 seconds 180 supported
+216 88.6 seconds 216 supported
+252 102.1 seconds 252 supported
+288 117.4 seconds 288 supported
+genes_dna done 760 288 96
+remote dna 731 ['ub_c', 'ub_d', 'ac_c', 'ac_d', 'atac_c', 'hidden', 'gc', 'lnref', 'baseline_k', 'baseline_m', 'gene_control', 'gene_pos', 'ln_gene_length', 'window_early_T', 'window_early_H', 'window_adult_T', 'window_adult_H', 'tile_early_T', 'tile_early_H', 'tile_adult_T', 'tile_adult_H', 'distant_body_early_T', 'distant_body_early_H', 'distant_body_adult_T', 'distant_body_adult_H']
+36 24.7 seconds 36 supported
+72 41.8 seconds 72 supported
+108 62.4 seconds 108 supported
+144 80.4 seconds 144 supported
+180 101.4 seconds 180 supported
+216 122.4 seconds 216 supported
+252 142.6 seconds 252 supported
+288 163.0 seconds 288 supported
+remote_dna done 731 288 96
+body dna 638 ['ub_c', 'ub_d', 'ac_c', 'ac_d', 'atac_c', 'hidden', 'gc', 'lnref', 'baseline_k', 'baseline_m', 'gene_control', 'gene_pos', 'ln_gene_length', 'window_early_T', 'window_early_H', 'window_adult_T', 'window_adult_H', 'gene_early_T', 'gene_early_H', 'gene_adult_T', 'gene_adult_H']
+36 17.4 seconds 36 supported
+72 35.2 seconds 72 supported
+108 55.0 seconds 108 supported
+144 76.1 seconds 144 supported
+180 95.7 seconds 180 supported
+216 115.3 seconds 216 supported
+252 136.1 seconds 252 supported
+288 155.5 seconds 288 supported
+body_dna done 638 288 96
+genes squares 760 ['ub_c', 'ub_d', 'ac_c', 'ac_d', 'atac_c', 'hidden', 'gc', 'lnref', 'baseline_k', 'baseline_m', 'gene_control', 'gene_pos', 'ln_gene_length', 'window_early_T', 'window_early_T_sq', 'window_early_H', 'window_early_H_sq', 'window_adult_T', 'window_adult_T_sq', 'window_adult_H', 'window_adult_H_sq']
+36 17.0 seconds 36 supported
+72 33.9 seconds 72 supported
+108 49.6 seconds 108 supported
+144 68.2 seconds 144 supported
+180 85.0 seconds 180 supported
+216 100.3 seconds 216 supported
+252 116.1 seconds 252 supported
+288 131.6 seconds 288 supported
+genes_squares done 760 288 96
+remote squares 731 ['ub_c', 'ub_d', 'ac_c', 'ac_d', 'atac_c', 'hidden', 'gc', 'lnref', 'baseline_k', 'baseline_m', 'gene_control', 'gene_pos', 'ln_gene_length', 'window_early_T', 'window_early_T_sq', 'window_early_H', 'window_early_H_sq', 'window_adult_T', 'window_adult_T_sq', 'window_adult_H', 'window_adult_H_sq', 'tile_early_T', 'tile_early_T_sq', 'tile_early_H', 'tile_early_H_sq', 'tile_adult_T', 'tile_adult_T_sq', 'tile_adult_H', 'tile_adult_H_sq', 'distant_body_early_T', 'distant_body_early_T_sq', 'distant_body_early_H', 'distant_body_early_H_sq', 'distant_body_adult_T', 'distant_body_adult_T_sq', 'distant_body_adult_H', 'distant_body_adult_H_sq']
+36 25.5 seconds 36 supported
+72 54.4 seconds 72 supported
+108 80.0 seconds 108 supported
+144 110.5 seconds 144 supported
+180 144.3 seconds 180 supported
+216 173.6 seconds 216 supported

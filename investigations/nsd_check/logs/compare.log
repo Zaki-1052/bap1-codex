@@ -1,0 +1,25 @@
+Sat Dec 19 05:08:18 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u compare.py 
+e075e02f94c91785c024a5ac5f22bd6e94f67c73da8c2e12d2faea9f8fb37869  compare.py
+/data2/codex/research/investigations/nsd_check/results/windows.parquet c9ea60183db551a5d6e3553e60547ec0129fa59f4f824d596e25ecc03558eb21
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+finished 11
+finished 12
+finished 21
+finished 22
+finished unanimous
+left      right               model  left_windows  right_windows  left_change_raw  right_change_raw  change_raw     lo     hi  change_binary  adverse_low  adverse_high
+  KR         Ac          unweighted          2649           6341           -2.637            -1.279      -1.357 -2.081 -0.634         -1.372      -67.526        66.719
+  KR         Ac          trajectory          2648           6337           -2.642            -1.313      -1.329 -2.099 -0.559         -1.344      -71.450        70.605
+  KR         Ac trajectory_sequence          2213           4934           -2.445            -1.447      -0.997 -1.928 -0.066         -1.008      -68.950        68.353
+  KR background          unweighted          2649          49494           -2.637            -1.564      -1.072 -1.606 -0.539         -1.084      -66.551        65.971
+  KR background          trajectory          2649          49425           -2.637            -1.777      -0.859 -1.422 -0.297         -0.869      -72.544        71.975
+  KR background trajectory_sequence          2553          39006           -2.603            -2.062      -0.541 -1.193  0.111         -0.547      -72.675        72.315
+  Ac background          unweighted          6341          49494           -1.279            -1.564       0.285 -0.211  0.781          0.289      -56.354        56.581
+  Ac background          trajectory          6341          49449           -1.279            -1.586       0.307 -0.181  0.795          0.310      -57.864        58.070
+  Ac background trajectory_sequence          6269          45984           -1.261            -1.675       0.414 -0.062  0.890          0.419      -57.622        57.938
+  KR         Ac        calibrated_F          2563           5440           -2.169            -1.530      -0.639 -1.700  0.422         -0.646      -69.055        68.781
+  KR         Ac        calibrated_M          2540           5477           -2.153            -1.468      -0.685 -1.712  0.342         -0.693      -69.222        68.987
+gain       loss          unweighted         74104          14953           -1.624             1.912      -3.536 -3.676 -3.396         -3.577      -55.548        51.579
+exit 0
+Sat Dec 19 05:08:47 UTC 2026

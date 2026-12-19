@@ -1,0 +1,41 @@
+2026-12-19 03:57:07.624468+00:00 3.12.16 2.3.5 2.3.3
+WGBS per-hexamer library depth min/median/max 158 3554.5 30134
+ACE per-hexamer library depth min/median/max 47 647.5 5679
+WGBS per-hexamer library depth min/median/max 87 2672.0 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+WGBS per-hexamer library depth min/median/max 87 2671.0 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+WGBS per-hexamer library depth min/median/max 87 2671.5 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+          scope      signal comparison  n_pairs  cosine_of_means  mean_cross_product  median_cosine  min_cosine  max_cosine
+            all         raw   WGBS_ACE       81          0.76658             0.17141        0.67467     0.54483     0.79858
+            all         raw       WGBS       18          1.00000             0.07305        0.74614     0.61213     0.83652
+            all         raw        ACE       18          1.00000             0.58869        0.94004     0.90850     0.97000
+            all within_core   WGBS_ACE       81          0.48954             0.02075        0.35677     0.17834     0.59543
+            all within_core       WGBS       18          1.00000             0.01830        0.44677     0.24576     0.59303
+            all within_core        ACE       18          1.00000             0.05826        0.66623     0.56918     0.82777
+    base_nonCGI         raw   WGBS_ACE       81          0.75684             0.19114        0.67410     0.51985     0.80020
+    base_nonCGI         raw       WGBS       18          1.00000             0.08316        0.77887     0.60135     0.86619
+    base_nonCGI         raw        ACE       18          1.00000             0.66114        0.93098     0.87834     0.95356
+    base_nonCGI within_core   WGBS_ACE       81          0.56552             0.02678        0.36940     0.22939     0.62046
+    base_nonCGI within_core       WGBS       18          1.00000             0.02276        0.51483     0.26922     0.69529
+    base_nonCGI within_core        ACE       18          1.00000             0.05713        0.61005     0.39865     0.74817
+    dyad_nonCGI         raw   WGBS_ACE       81          0.75652             0.19103        0.67367     0.51992     0.79993
+    dyad_nonCGI         raw       WGBS       18          1.00000             0.08314        0.77918     0.60191     0.86587
+    dyad_nonCGI         raw        ACE       18          1.00000             0.66113        0.93094     0.87836     0.95357
+    dyad_nonCGI within_core   WGBS_ACE       81          0.56458             0.02674        0.36951     0.22784     0.62010
+    dyad_nonCGI within_core       WGBS       18          1.00000             0.02278        0.51564     0.27017     0.69437
+    dyad_nonCGI within_core        ACE       18          1.00000             0.05716        0.61028     0.39915     0.74826
+expanded_nonCGI         raw   WGBS_ACE       81          0.75651             0.19105        0.67413     0.51969     0.80016
+expanded_nonCGI         raw       WGBS       18          1.00000             0.08320        0.77909     0.60343     0.86605
+expanded_nonCGI         raw        ACE       18          1.00000             0.66105        0.93121     0.87839     0.95344
+expanded_nonCGI within_core   WGBS_ACE       81          0.56527             0.02679        0.37078     0.23140     0.61945
+expanded_nonCGI within_core       WGBS       18          1.00000             0.02284        0.51659     0.27337     0.69481
+expanded_nonCGI within_core        ACE       18          1.00000             0.05716        0.61215     0.39885     0.74771
+ACE {'all': 1475964, 'base_nonCGI': 1282438, 'dyad_nonCGI': 1282397, 'expanded_nonCGI': 1282386}
+WGBS {'all': 7667722, 'base_nonCGI': 6504707, 'dyad_nonCGI': 6504491, 'expanded_nonCGI': 6504489}
+          rows  boundary  non_cg  bad_flank    valid  reverse_valid  non_cg_reverse  non_cg_protected
+gsm                                                                                                  
+False  7703102         0   35380          0  7667722        3814973           33072              2117
+True   1479855         0    3891          0  1475964         737087            3634               120
+2026-12-19 03:57:08.755755+00:00 complete

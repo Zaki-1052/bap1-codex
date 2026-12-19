@@ -1,0 +1,29 @@
+2026-12-19T04:32:44Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_strands/scale_test.py projected 
+88c434bbe700d68b9af5ec5cc85ab88c71cfdeae673300e32ef0769726051ea7  research/investigations/evoc_strands/scale_test.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Heterogeneous progression and gap multiplier verified. Nested products verified at depth 3.
+projections 11 108
+projections 12 216
+projections 21 324
+projections 22 432
+stat                      A_after_scale  basis_H  basis_M  basis_T  common_T_H  multiplier  observed_H  observed_M  observed_T  residual_H  residual_M  residual_T
+group           method                                                                                                                                            
+gain            A                -0.161      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      54.162     -69.286     -14.894
+                original         -1.444  244.152   18.450  261.206  -17855.612       1.000     220.104     -57.000     162.369     -24.047     -75.450     -98.837
+                profile          -0.417      NaN      NaN      NaN         NaN       0.743         NaN         NaN         NaN      38.668     -70.651     -31.696
+gain_Aclow      A                 0.002      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      82.638     -94.156      -8.489
+                original         -0.781  313.876 -140.405  170.728  -17025.420       1.000     295.605    -189.701     106.970     -18.271     -49.296     -63.758
+                profile          -0.155      NaN      NaN      NaN         NaN       0.742         NaN         NaN         NaN      62.527     -85.418     -19.748
+gain_KR         A                -0.746      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      58.566     -98.307     -39.893
+                original         -1.960  242.058  -16.590  222.168  -22758.733       1.000     223.028    -110.387     110.483     -19.031     -93.797    -111.685
+                profile          -0.990      NaN      NaN      NaN         NaN       0.742         NaN         NaN         NaN      43.016     -98.141     -54.844
+random_gain     A                -0.288      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      29.711     -38.435     -10.156
+                original         -1.507  289.616  -47.542  242.541   -9631.177       1.000     227.229     -67.787     158.228     -62.388     -20.245     -84.312
+                profile          -0.524      NaN      NaN      NaN         NaN       0.742         NaN         NaN         NaN      12.827     -32.852     -21.565
+random_non_gain A                -0.001      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN       2.150      -3.943      -1.886
+                original         -0.302   13.154    3.539   16.576     -70.742       1.000      11.252      -1.716       9.365      -1.902      -5.255      -7.212
+                profile          -0.059      NaN      NaN      NaN         NaN       0.743         NaN         NaN         NaN       1.500      -4.319      -2.904
+exit 0 at 2026-12-19T04:33:36Z

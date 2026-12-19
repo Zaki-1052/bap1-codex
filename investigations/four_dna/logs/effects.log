@@ -1,0 +1,34 @@
+2026-12-19T04:52:07Z
+cwd /data2/codex/research/investigations/four_dna
+python /data2/codex/work/environments/astra/bin/python
+script effects.py
+4c51cfdca75c5848f315d63306c50d5e9be2be930e3a48493764d02c52800fa8  run.sh
+6a03fb1f2537f4b6d0efaf64b3461d51b9a090ec4a8ea4db0e6c8592ef0530e0  brief.py
+768981a7184d6bab090a4ff22a2ee6d135cc3095f795c58fe5e8e097a5d38ad3  effects.py
+d41c5f04aee3986e1b9f968541c2561894d0b886df6bd781ab3f4ae37eff7061  inputs.py
+651189c8a7e52b7409e6838573e439aa36572ad4c5940dc230a86e47b46cfec4  interim.py
+6f9573747679a08390544330dcdeda536b306f3e091ef8401b1181c939614180  match.py
+ce1dd722b52ef5731770f2cdaadd5690d9234b76cd48dcffd22a9924753980dc  verify.py
+6f75a5a9835f1f0e6ca5ee7d3b13d7738e866dd4884c6635a76c4ac5d2179cec  ../polycomb/code/cross_design.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 20.0.0 1.18.1
+prior comparisons 1620                              value        chr_lo        chr_hi       pool_lo       pool_hi
+program band                                                                              
+genes   distant_body  4.468600e-09  4.639062e-09  4.985694e-09  4.728925e-09  4.945946e-09
+        flank         4.824464e-09  4.845901e-09  4.955474e-09  4.982205e-09  4.838114e-09
+        gene          4.654382e-09  4.995584e-09  4.982098e-09  4.836494e-09  4.790918e-09
+        window        4.669708e-09  4.992767e-09  4.991406e-09  4.539331e-09  4.849564e-09
+main    flank         4.793289e-09  4.988493e-09  4.837716e-09  4.934389e-09  4.784731e-09
+        window        4.956782e-09  4.804704e-09  4.834320e-09  4.804097e-09  4.841855e-09
+processed main 3780
+processed genes 5940
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/four_dna/effects.py", line 281, in <module>
+    evaluate(case,rows,pools,balance,rnas,support)
+  File "/data2/codex/research/investigations/four_dna/effects.py", line 270, in evaluate
+    for spec,u,a,v in sensitivity(case,t,dna,methods['dna']):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/four_dna/effects.py", line 227, in sensitivity
+    new['flank']=x.loc[ok,COLS].to_numpy().reshape(-1,16,3)
+                          ^^^^
+NameError: name 'COLS' is not defined
+exit 1 at 2026-12-19T04:52:25Z

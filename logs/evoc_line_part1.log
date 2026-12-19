@@ -1,0 +1,84 @@
+2026-12-19T04:23:18Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_strands/line.py 
+5d058937b083b9d6f45cbc7f6fabc10ebeaf4470bee45ede91bfbc4d16e2b0cc  research/investigations/evoc_strands/line.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Tested heterogeneous time distortions, alternative and row-level expansion.
+11 gain 180
+11 stable 312
+11 loss 444
+11 gain_KR 576
+11 gain_Aclow 708
+11 gain_neither_noac 840
+11 background 972
+12 gain 1152
+12 stable 1284
+12 loss 1416
+12 gain_KR 1548
+12 gain_Aclow 1680
+12 gain_neither_noac 1812
+12 background 1944
+21 gain 2124
+21 stable 2256
+21 loss 2388
+21 gain_KR 2520
+21 gain_Aclow 2652
+21 gain_neither_noac 2784
+21 background 2916
+22 gain 3096
+22 stable 3228
+22 loss 3360
+22 gain_KR 3492
+22 gain_Aclow 3624
+22 gain_neither_noac 3756
+22 background 3888
+stat                            A        B   age_x   age_y  constant_shift_prediction      det  effect_x  effect_y   end_x   end_y  scaled
+group      x      y                                                                                                                       
+gain       H_mean H_gap   -36.316  -36.903  12.990   5.119                     -0.466    0.586    -1.182    -0.838  20.267   5.934   0.045
+           M_gap  H_gap   351.836  331.210   0.734   5.119                        NaN   20.626    -2.282    -0.838  -0.987   5.934     NaN
+           M_mean M_gap   -50.078   -5.635  16.673   0.734                     -0.014  -44.444    -0.322    -2.282  51.163  -0.987  -2.666
+           T_F    H_F    -150.435 -112.772  32.592  15.549                     -1.462  -37.663    -3.065    -1.601  74.043  23.234  -1.156
+                  T_O      -7.863 -106.700  32.592  26.770                     -2.518   98.837    -3.065     0.043  74.043  69.128   3.033
+           T_O    H_O    -110.148  -66.836  26.770  10.430                      0.017  -43.312     0.043    -0.763  69.128  17.300  -1.618
+           T_gap  H_gap  -150.130 -170.735   5.822   5.119                     -2.733   20.605    -3.108    -0.838   4.914   5.934   3.539
+           T_mean H_mean  -92.759  -47.120  29.681  12.990                     -0.661  -45.639    -1.511    -1.182  71.585  20.267  -1.538
+                  T_gap   -83.835   15.003  29.681   5.822                     -0.296  -98.837    -1.511    -3.108  71.585   4.914  -3.330
+gain_Aclow H_mean H_gap     3.477  -29.955  20.569   5.474                     -0.643   33.432    -2.415     0.519  27.789   7.650   1.625
+           M_gap  H_gap   384.606  352.926  -2.549   5.474                      4.009   31.679    -1.867     0.519  -4.611   7.650 -12.429
+           M_mean M_gap   -13.157  -22.985  11.104  -2.549                     -2.061    9.828     8.978    -1.867  52.267  -4.611   0.885
+           T_F    H_F    -196.257   35.861  33.188  23.306                      4.141 -232.119     5.897    -2.156  81.748  31.614  -6.994
+                  T_O     246.636  182.878  33.188  30.328                      5.388   63.758     5.897     7.158  81.748  78.691   1.921
+           T_O    H_O    -200.146   34.126  30.328  17.832                      4.208 -234.272     7.158    -2.674  78.691  23.964  -7.725
+           T_gap  H_gap  -195.989 -224.375   2.860   5.474                     -2.413   28.385    -1.261     0.519   3.057   7.650   9.924
+           T_mean H_mean -149.204   91.087  31.758  20.569                      4.227 -240.292     6.527    -2.415  80.220  27.789  -7.566
+                  T_gap   -35.287   28.471  31.758   2.860                      0.588  -63.758     6.527    -1.261  80.220   3.057  -2.008
+gain_KR    H_mean H_gap   -67.612  -67.819  13.656   6.951                     -1.453    0.207    -2.854    -2.512  17.650   5.352   0.015
+           M_gap  H_gap   345.665  305.189  -0.893   6.951                        NaN   40.477    -1.821    -2.512  -2.097   5.352     NaN
+           M_mean M_gap   -67.322   -9.483  21.188  -0.893                      0.353  -57.839    -8.384    -1.821  34.501  -2.097  -2.730
+           T_F    H_F    -303.882 -343.443  37.853  17.131                     -6.067   39.561   -13.407    -4.110  53.890  20.326   1.045
+                  T_O    -424.533 -536.218  37.853  31.912                    -11.302  111.685   -13.407    -9.071  53.890  50.715   2.950
+           T_O    H_O    -174.108 -198.076  31.912  10.181                     -2.894   23.968    -9.071    -1.598  50.715  14.974   0.751
+           T_gap  H_gap  -176.432 -220.661   5.941   6.951                     -5.072   44.228    -4.336    -2.512   3.175   5.352   7.444
+           T_mean H_mean -194.887 -215.594  34.883  13.656                     -4.400   20.707   -11.239    -2.854  52.302  17.650   0.594
+                  T_gap  -160.976  -49.291  34.883   5.941                     -1.914 -111.685   -11.239    -4.336  52.302   3.175  -3.202
+     group orientation  depth ordering  spec      x      y   stat     value        lo        hi
+      gain      strong      1     same adult T_mean  T_gap    det  -98.8374 -109.2854  -88.3894
+      gain      strong      1     same adult T_mean  T_gap scaled   -3.3300   -3.6854   -2.9746
+      gain      strong      1     same adult T_mean H_mean    det  -45.6389  -51.3730  -39.9049
+      gain      strong      1     same adult T_mean H_mean scaled   -1.5377   -1.7302   -1.3451
+      gain      strong      1     same adult  T_gap  H_gap    det   20.6053   14.6181   26.5925
+      gain      strong      1     same adult  T_gap  H_gap scaled    3.5394    2.4490    4.6297
+   gain_KR      strong      1     same adult T_mean  T_gap    det -111.6850 -157.6266  -65.7435
+   gain_KR      strong      1     same adult T_mean  T_gap scaled   -3.2017   -4.4813   -1.9222
+   gain_KR      strong      1     same adult T_mean H_mean    det   20.7071    3.4622   37.9521
+   gain_KR      strong      1     same adult T_mean H_mean scaled    0.5936    0.1077    1.0795
+   gain_KR      strong      1     same adult  T_gap  H_gap    det   44.2284    1.9155   86.5414
+   gain_KR      strong      1     same adult  T_gap  H_gap scaled    7.4443    0.8729   14.0157
+gain_Aclow      strong      1     same adult T_mean  T_gap    det  -63.7577  -99.2421  -28.2733
+gain_Aclow      strong      1     same adult T_mean  T_gap scaled   -2.0076   -3.1123   -0.9029
+gain_Aclow      strong      1     same adult T_mean H_mean    det -240.2917 -263.8541 -216.7292
+gain_Aclow      strong      1     same adult T_mean H_mean scaled   -7.5663   -8.2843   -6.8483
+gain_Aclow      strong      1     same adult  T_gap  H_gap    det   28.3852   10.0195   46.7510
+gain_Aclow      strong      1     same adult  T_gap  H_gap scaled    9.9237    2.2611   17.5864
+exit 0 at 2026-12-19T04:24:29Z

@@ -1,0 +1,47 @@
+<!-- reviews/strand_biology/tests.md -->
+# Which alternatives can the current data distinguish?
+
+**An enzyme that changes only the proportion of 5mC converted to 5hmC cannot by that step alone change their true sum.** An age- or genotype-dependent difference in total modification therefore deserves separate treatment from an exchange between the assigned chemical states. The interpretation depends on sampling the same genomic positions and populations and on measuring both states adequately.
+
+## The additional evoC measurements
+
+I reviewed the newly available [side estimates](../../investigations/evoc_strands/results/rates.tsv.gz), [coverage](../../investigations/evoc_strands/results/rates_support.tsv.gz), [implementation](../../investigations/evoc_strands/observed.py) and [log](../../logs/evoc_sides_part1.log) at about 04:15 UTC. In the primary investigator's `all1` comparison all 16 evoC libraries cover both strands. A difference of at least two single-strand DNMT3A score SDs defines the strong group. Controls select region classes separately. These are changes in raw favored-minus-other **gaps**, measured in points, and differ from regression slopes.
+
+| Adult mutant minus control | CpGs per assignment | Total gap change | 5mCG gap change | 5hmCG gap change |
+|---|---:|---:|---:|---:|
+| Normal gain | 18,464–19,440 | −3.108 | −2.282 | −0.838 |
+| Higher H3K4me3 and RING1B | 814–856 | −4.336 | −1.821 | −2.512 |
+| Lower H3K27ac | 1,596–1,654 | −1.261 | −1.867 | +0.519 |
+| Second row minus third | Disjoint classes | −3.075 | +0.046 | −3.031 |
+
+The untyped component accounts for the small differences between T and M + H. Across normal gains, the contrast M minus half of T is −0.728 [−0.972, −0.484] over chromosome omissions. H by itself cannot account for the observed contraction in the assigned states. On locations also present in adult EM (`joint1`), the total gap change differs by −0.048 [−0.285,+0.189] between the two assays. The adults are shared across assays.
+
+The **additional** contraction at higher H3K4me3 and RING1B compared with lower acetylation has a different point decomposition. H supplies −3.031 [−4.908,−1.153] and M supplies +0.046 [−1.934,+2.025]. However, M minus half T for this contrast is +1.583 [−0.289,+3.455]. I would describe the point decomposition and avoid claiming that the H contribution to this difference exceeds half with confidence. The point increase in H gap at lower acetylation alone is also uncertain [−0.556,+1.593]. All these are post hoc readings of the existing summaries.
+
+### Why this does not show fewer hemimodified molecules
+
+Suppose the percentages are exact marginal probabilities under identical detection of the same molecular population on both strands. If f and o are total percentages on the favored and other strand, the percentage of molecules with just one side modified lies between
+
+    |f − o|   and   min(f + o, 200 − f − o).
+
+Any overlap between max(0, f + o − 100) and min(f, o) is compatible with the two totals. For illustration I assigned the observed M, H and untyped shares to the modified portions at both extremes. The [hypothetical tables](hypothetical.tsv) reproduce the input margins. In strong normal gains, these aggregate limits are 8.02–53.81% for controls and 4.91–56.83% for mutants. Either direction of change is possible from those summaries.
+
+A broader definition includes molecules with M opposite H. Its fraction must be at least the absolute T difference. It must also be at least the excess of a specific assigned state on one side over that state's percentage **plus all untyped modified calls** on the other. Apply this inequality to M and H in both directions. In the low acetylation group, the lower bound from T drops from 4.32 to 3.06 points. The bound using H is 6.90 and 7.50 points respectively, because M and H favor different sides. A smaller T gap need not even make every lower bound smaller.
+
+[Calculations](feasibility.py) · [Results](feasibility.tsv) · [Verification](feasibility.log). These are illustrations using group averages, conditional on exact unbiased measurement. They are not confidence limits. Couplings at the extremes need only reproduce these aggregate inputs. Actual site-specific distributions, measurement error and different cell or allele recovery could change the feasible range. No lab sample here supplies molecule-linked reads from both original strands.
+
+## Interpretations and discriminating comparisons
+
+These are proposals unless linked to an executed result. They are alternatives for interpretation, not a list of required new studies.
+
+| Candidate explanation | What to compare | What remains ambiguous |
+|---|---|---|
+| Less net acquisition on the initially favored strand | Stratify by the external DNMT3A profile and by the **independent** TET3 WGBS and ACE profiles. A selective shortfall should persist where TET orientation is weak. Check both M and H at the same CpGs, including variation among opposite adult pool pairs. | Loss of substrate, increased removal and a change in cells can all reduce T and H. A second writer score should be a sensitivity to the substrate choice. |
+| Differential oxidation or repair | [ACGA and CCGA behave differently from CCGT](tet.md) in induced ESCs. Test those signed predictions separately in normal loss, normal gain and each chromatin class. An H preference coinciding with a fall in M but little T change is compatible with redistribution. A T change needs another contribution. | TET3 induction in cycling ESCs also permits passive dilution. ACE measures net accumulated protection. High turnover can lower observable H. |
+| Completion on the partner strand | Conditional on a pre-existing gap measured in independent controls, test whether the initially lower strand catches up more when that target has high [continuous DNMT1 HM preference](dnmt1.tsv). A restriction to low DNMT3A-score differences can help. Contrast estimates by the other strand's independently measured M versus H. | A free C opposite M or H is unobserved in the laboratory data. It is invalid to equate the product of marginal fractions to its actual frequency. Even [a purified DNMT3A reaction](enzymes.md) gives positive D1 coefficients. |
+| Redistribution of cell states or broad attenuation | Compare the genotype changes in both chemical components and both means to a single displacement toward the independently estimated P12 state, using common positions and other pools for fitting. The [adult class bound](../../investigations/direction/mixture.md) and [affine test](README.md#an-internal-check-using-the-two-chromatin-groups) already oppose specific simple models. | A changed granule-cell subpopulation can preserve a near-normal mean and have little orientation bias. A failure of a fixed reference mixture does not exclude that possibility. |
+| A transcription-linked difference | Within nonoverlapping expressed gene bodies, match the same oriented 8-mer separately when the predicted side is the coding or template strand. Compare to silent genes, distal intergenic sites and sites with overlapping antisense transcription. Measure T and H separately. | An additive transcriptional bias would change sign in the enzyme frame when the mapped gene orientation flips. G/C skew, gene length, local motifs and transcriptional history can covary with that assignment. |
+| DNA geometry beyond the 8-mer | [Emperle et al., Figs. 1C, 2B, 3](https://doi.org/10.1093/nar/gkab600) report co-methylation of the left upper and right lower CpG cytosines at particular spacings in vitro. [Supplemental Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8373138.1/gkab600_supplemental_file.pdf#page=14) confirms 9 and 12 **intervening** bases imply offsets of 11 and 14 between plus-strand C starts. Compare signed residuals when the nearest second CpG lies downstream versus upstream at these offsets, against neighboring spacings. Match central word, local CG density, and where feasible the other word and outer flanks. | The prediction for a marginal difference is a consequence of some paired-reaction models. A null cannot exclude cooperative modification. Neighbor occupancy, chromatin geometry and sequence covariation may contribute. |
+| Sequence-specific recovery | Test the relationship of the gap to C minus G content across fragment-sized flanks with the immediate 8-mer fixed, and to local orientation-specific depth and quality. Compare signs in WGBS, EM, evoC and nanopore on common sites. | [Olova et al., Figs. 1–4](https://doi.org/10.1186/s13059-018-1408-2) document C-dependent recovery and protection by modified bases. [Vaisvila et al., Figs. 1–2](https://doi.org/10.1101/gr.266551.120) describe different EM protection of M and H, little APOBEC3A activity on 5fC and no observed activity on 5caC in their assay. [Wu et al., Fig. S2b](https://doi.org/10.1038/nbt.3073) show high but unequal bisulfite conversion of 5fC and 5caC. An EM–WGBS difference by itself cannot quantify either product. |
+
+The distinction between recruitment and catalytic exposure matters for the H3K4me3 and RING1B group. A change in RING1B occupancy is not a calibrated measurement of H2AK119ub on a specific nucleosome. Even a direct H2AK119ub signal leaves binding time, H3K4 status, H3K36 methylation and TET exposure unresolved. A measurement of lower DNA modification near a Polycomb target can be consistent with several simultaneous processes. [Relevant perturbations](literature.md#how-strongly-does-bap1-point-to-recruitment).

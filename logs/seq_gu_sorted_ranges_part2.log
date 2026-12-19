@@ -1,0 +1,30 @@
+2026-12-19T01:37:10Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/stream.py --slots prefix quarter half last_quarter --material neurons 
+d011544d15b06b40cc8b048f8a37bc83893daf6aae6d8c7e6b9355f57de5b849  research/investigations/sequence/stream.py
+roster 8 blocks ['prefix', 'quarter', 'half', 'last_quarter']
+checked SRR16892995_prefix
+checked SRR16892997_prefix
+checked SRR16893001_prefix
+checked SRR16892999_prefix
+checked SRR16892996_prefix
+checked SRR16892998_prefix
+checked SRR16893002_prefix
+checked SRR16893000_prefix
+checked SRR16892995_quarter
+checked SRR16892997_quarter
+checked SRR16893001_quarter
+checked SRR16892999_quarter
+checked SRR16892996_quarter
+checked SRR16892998_quarter
+checked SRR16893002_quarter
+checked SRR16893000_quarter
+checked SRR16892995_half
+2026-12-19T01:37:12.092119+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16892997/SRR16892997 -T SEQUENCE -f tab -I -R 67362543-77362542 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR16892997 67362543 77362542 /data2/codex/work/scratch/sequence/gu/SRR16892997_half/raw
+2026-12-19T01:44:34.664714+00:00 SRR16892997_half status 0 0 elapsed 442.6
+        run    pairs           name  reverse  hit1  hit2  paired
+SRR16892997 10000000   phage_lambda        0   835   803     690
+SRR16892997 10000000   phage_lambda        1   778   738     634
+SRR16892997 10000000 plasmid_puc19c        0    74    75      64
+SRR16892997 10000000 plasmid_puc19c        1    48    46      43
+2026-12-19T01:44:35.286132+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16893001/SRR16893001 -T SEQUENCE -f tab -I -R 66501931-76501930 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR16893001 66501931 76501930 /data2/codex/work/scratch/sequence/gu/SRR16893001_half/raw

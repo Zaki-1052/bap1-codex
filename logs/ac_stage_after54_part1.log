@@ -1,0 +1,97 @@
+2026-12-19T04:14:47Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/remap.py H3K27ac_late --threads 7 --accessions SRR37101559 SRR37101558 SRR37101553 
+73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320  research/investigations/masking/remap.py
+2026-12-19T04:14:50.659887+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T04:14:50.660070+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T04:14:50.875059+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T04:14:50.920556+00:00 processing SRR37101558 H3K27acLateCtrl4 pairs 22981388
+2026-12-19T04:14:50.920778+00:00 space 63.479148864746094
+2026-12-19T04:14:50.943558+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/masking/fragments/SRR37101558/in1.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101558/H3K27acLateCtrl4R1.fastq.gz.1
+2026-12-19T04:14:50.948690+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/masking/fragments/SRR37101558/in2.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101558/H3K27acLateCtrl4R2.fastq.gz.1
+2026-12-19T04:15:39.732298+00:00 in2.fq.gz verified 1168775815 91027bbcfcc7fadaaa116d67f0855241
+2026-12-19T04:15:42.664911+00:00 in1.fq.gz verified 1152682480 42d7f17bdaec839802edbb58d34cd3d5
+2026-12-19T04:15:42.677167+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/masking/fragments/SRR37101558/in1.fq.gz -I /data2/codex/work/scratch/masking/fragments/SRR37101558/in2.fq.gz -o /data2/codex/work/scratch/masking/fragments/SRR37101558/trim1.fq.gz -O /data2/codex/work/scratch/masking/fragments/SRR37101558/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/masking/fragments/SRR37101558/fastp.json --html /data2/codex/work/scratch/masking/fragments/SRR37101558/fastp.html
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 22981388
+total bases: 2321120188
+Q20 bases: 2292920583(98.7851%)
+Q30 bases: 2219031747(95.6018%)
+Q40 bases: 2219031747(95.6018%)
+
+Read2 before filtering:
+total reads: 22981388
+total bases: 2321120188
+Q20 bases: 2274932111(98.0101%)
+Q30 bases: 2187361425(94.2373%)
+Q40 bases: 2187361425(94.2373%)
+
+Read1 after filtering:
+total reads: 22705258
+total bases: 2154031060
+Q20 bases: 2135945371(99.1604%)
+Q30 bases: 2076940653(96.4211%)
+Q40 bases: 2076940653(96.4211%)
+
+Read2 after filtering:
+total reads: 22705258
+total bases: 2154155062
+Q20 bases: 2135242474(99.122%)
+Q30 bases: 2079567605(96.5375%)
+Q40 bases: 2079567605(96.5375%)
+
+Filtering result:
+reads passed filter: 45410516
+reads failed due to low quality: 445210
+reads failed due to too many N: 4700
+reads failed due to too short: 102350
+reads with adapter trimmed: 9325365
+bases trimmed due to adapters: 272867335
+
+Duplication rate: 5.08609%
+
+Insert size peak (evaluated by paired-end reads): 149
+
+JSON report: /data2/codex/work/scratch/masking/fragments/SRR37101558/fastp.json
+HTML report: /data2/codex/work/scratch/masking/fragments/SRR37101558/fastp.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/masking/fragments/SRR37101558/in1.fq.gz -I /data2/codex/work/scratch/masking/fragments/SRR37101558/in2.fq.gz -o /data2/codex/work/scratch/masking/fragments/SRR37101558/trim1.fq.gz -O /data2/codex/work/scratch/masking/fragments/SRR37101558/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/masking/fragments/SRR37101558/fastp.json --html /data2/codex/work/scratch/masking/fragments/SRR37101558/fastp.html 
+fastp v1.0.1, time used: 598 seconds
+2026-12-19T04:26:09.081958+00:00 trimmed SRR37101558 chunks ['0001', '0002', '0003', '0004', '0005', '0006', '0007', '0008'] pairs 22705258
+2026-12-19T04:26:09.896333+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 7 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101558/0001.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101558/0001.trim2.fq.gz
+2026-12-19T04:26:09.922428+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101558/0001.bin
+3000239 reads; of these:
+  3000239 (100.00%) were paired; of these:
+    79439 (2.65%) aligned concordantly 0 times
+    2721432 (90.71%) aligned concordantly exactly 1 time
+    199368 (6.65%) aligned concordantly >1 times
+    ----
+    79439 pairs aligned concordantly 0 times; of these:
+      6255 (7.87%) aligned discordantly 1 time
+    ----
+    73184 pairs aligned 0 times concordantly or discordantly; of these:
+      146368 mates make up the pairs; of these:
+        133476 (91.19%) aligned 0 times
+        10772 (7.36%) aligned exactly 1 time
+        2120 (1.45%) aligned >1 times
+97.78% overall alignment rate
+2026-12-19T04:39:51.810473+00:00 status 0 0 0001
+2026-12-19T04:39:52.213174+00:00 done SRR37101558 {'chunk': '0001', 'sha256': '783eb946c83fad74de08b9f20a65a32e009c08cbef7a0f8d5d7e4b594a796985', 'all_pairs': 3000239, 'proper': 2920800, 'autosomes': 2843753, 'mapq30': 2726811, 'sex_x': 59869, 'sex_y': 5779, 'disagree_tlen': 0}
+2026-12-19T04:39:52.215549+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 7 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101558/0002.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101558/0002.trim2.fq.gz
+2026-12-19T04:39:52.250405+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101558/0002.bin

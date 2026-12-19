@@ -1,0 +1,16 @@
+2026-12-19T04:31:20Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_strands/scale_test.py projected 
+cfac4cd4038fd5007f6eea044f58bf58f8695e223c4693d83256965b3e74d990  research/investigations/evoc_strands/scale_test.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Heterogeneous progression and gap multiplier verified. Nested products verified at depth 3.
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/evoc_strands/scale_test.py", line 246, in <module>
+    if task.stage=='projected':projected()
+                               ^^^^^^^^^^^
+  File "/data2/codex/research/investigations/evoc_strands/scale_test.py", line 139, in projected
+    assert t.shape[1:]==(4,2)
+           ^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T04:31:56Z

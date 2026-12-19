@@ -1,0 +1,42 @@
+2026-12-19T02:25:43Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/atlas_bounds.py 
+ee4a543c0a9b4286ac98b68753f4d90f89ecc4db14f52cda76ee502e82ee0eae  research/investigations/direction/atlas_bounds.py
+Verification under known weights and an impossible direction passed.
+tolerance                points  relaxed  very_relaxed
+method  test                                          
+all7    age_groups        0.353    0.175         0.134
+        levels            0.185    0.158         0.134
+        strand            0.259    0.175         0.090
+        strand_and_gain   0.263    0.175         0.090
+cal7    age_groups        0.361    0.189         0.141
+        all               4.635    3.498         2.593
+        all_levels        4.634    3.469         2.546
+        levels            0.197    0.169         0.141
+        strand            0.272    0.183         0.095
+        strand_and_gain   0.282    0.189         0.097
+cal79   age_groups        0.365    0.189         0.140
+        all               4.468    3.435         2.479
+        all_levels        4.382    3.284         2.374
+        levels            0.196    0.168         0.140
+        strand            0.267    0.180         0.093
+        strand_and_gain   0.282    0.189         0.096
+local   age_groups        0.361    0.188         0.143
+        all               4.394    3.182         2.300
+        all_levels        4.289    3.036         2.202
+        levels            0.198    0.170         0.143
+        strand            0.266    0.180         0.093
+        strand_and_gain   0.281    0.188         0.095
+overlap age_groups        0.363    0.185         0.140
+        levels            0.195    0.167         0.140
+        strand            0.255    0.172         0.089
+        strand_and_gain   0.277    0.185         0.093
+population method        feature min_class max_class   high    low   span  min_omit_span  max_omit_span  max_granule_reduction
+      both  local         gain_A      Endo   Granule  5.710 -0.069  5.780          5.682          5.863                  5.780
+      both  local         gain_T  Bergmann     Golgi 73.940 49.270 24.669         24.546         24.810                 14.087
+      both  local         loss_T   Granule      Endo 75.482 33.813 41.669         41.509         42.074                  0.000
+      both  local    gain_both_T  Bergmann     Golgi 58.688 35.259 23.429         23.008         23.864                 16.629
+      both  local gain_neither_T  Bergmann     Golgi 76.283 51.586 24.697         24.565         24.903                 13.570
+      both  local gain_ac_loss_T  Bergmann       PLI 72.867 51.372 21.494         21.272         21.828                 12.072
+      both  local loss_ac_loss_T   Granule       OPC 78.589 31.413 47.176         46.703         47.535                  0.000
+exit 0 at 2026-12-19T02:25:52Z

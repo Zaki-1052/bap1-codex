@@ -1,0 +1,20 @@
+2026-12-19T03:50:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/remap_shared.py H2AK119ub_late --threads 6 --accessions SRR37101563 
+e05882bb376c0ec84d2e1bad225af45ed39c54f8471c91d8908d9f6e801a8e15  research/investigations/masking/remap_shared.py
+2026-12-19T03:50:17.214041+00:00 staged reads SRR37101563 00a9d9f6d4ffaa13f82bb12e473fa889f0b0dfc508041d30f55f36fa2dd1864d base 73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320
+2026-12-19T03:50:17.372079+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T03:50:17.372248+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T03:50:17.575973+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T03:50:17.607639+00:00 processing SRR37101563 H2AK119ubLateMut6 pairs 26543925
+2026-12-19T03:50:17.607855+00:00 space 59.30890655517578
+2026-12-19T03:50:54.857098+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 6 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101563/0002.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101563/0002.trim2.fq.gz
+2026-12-19T03:50:54.889538+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101563/0002.bin

@@ -1,0 +1,38 @@
+2026-12-19T04:34:48Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_strands/context.py 
+8414f208e868d55b2eda5e2858a7f9f98df0694184d6610aef2665c0a9dc0eca  research/investigations/evoc_strands/context.py
+/data2/codex/research/reviews/strand_biology/tet_panel.tsv c3498a3e4219f1c4219604964c0fca5811e07ac2af0188f659fee20e83553701
+/data2/codex/research/reviews/strand_biology/rates/expanded_nonCGI.tsv 4a9eae092852ea9b9d1b78b19359b0dcef8967ea7f66b83094bed98d95537b48
+/data2/codex/research/reviews/strand_biology/dnmt1.tsv aaeb4165b6d54f23ae0157f8041bd95e5464e8951fb0ce3f18543e84dced5f03
+/data2/codex/research/reviews/strand_biology/balanced/dnmt3a.tsv df6266c9545684a28ec47000c373aeab8f15076a9434779656af88f36a676ee4
+/data2/codex/research/results/core/genes.tsv.gz 91bbbff4249c4925ba0c43690aa17413006948eb29cd7b100abffbbd54a51bcb
+/data2/codex/research/investigations/rna/tables/gencode_vM10_genes_bed_coordinates.tsv 0201aa61c6f9bc051e499bf4682cf03c0daccd883b4763f00ac5f7a326514f80
+/data2/codex/research/investigations/rna/tables/salmon_adult_adjusted_normalized_counts.tsv fd8678974e9db1d42589f308eb67f2eddf4ec98b58b6cb5052e630bba541b4c3
+/data2/codex/research/investigations/rna/tables/public_rnaseq_samples.tsv eeda1451e0ad4adc3a4b14651d5cdc76928a17fd478ed173ed5ca05e23b582db
+/data2/codex/work/reference_data/mm10.fa 9c982cc90bf5304f642877fbd351510fe127cf9df54dcd4c576e5c2736f5c384
+    T3_loss    T3_ace  T3_listing     D1_HM  ...        A2      word  tet_core code
+0  0.796234  2.406713    0.796236 -1.440307  ... -1.148779  AAACGAAA         1    0
+1  0.796234  2.406713    0.796236 -1.440307  ... -1.148779  AAACGAAC         1    1
+2  0.796234  2.406713    0.796236 -1.440307  ... -1.148779  AAACGAAG         1    2
+3  0.796234  2.406713    0.796236 -1.440307  ... -1.148779  AAACGAAT         1    3
+4  0.438710  2.034622    0.438711 -1.788432  ... -0.219890  AAACGACA         1    4
+
+[5 rows x 10 columns]
+geneframe group
+expressed       75852
+intergenic      58984
+intermediate    24688
+low_counts      10002
+other           41894
+dtype: int64
+              neighbor  ensembl
+group                          
+expressed        75852     5239
+intergenic       58984        0
+intermediate     24688     2686
+low_counts       10002     1453
+other            41894        0
+/data2/codex/research/investigations/evoc_strands/context.py:74: FutureWarning: Mismatched null-like values nan and None found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+  pd.testing.assert_frame_equal(a,pd.read_parquet(OUTPUT/'context.parquet',use_threads=False))
+exit 0 at 2026-12-19T04:36:40Z

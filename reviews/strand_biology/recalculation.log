@@ -1,0 +1,542 @@
+Sat Dec 19 04:08:13 UTC 2026
+bash research/reviews/strand_biology/rerun.sh assay "$TMPDIR/recalculation"
+ALL_84 matching rank, sequence and signed slope at endpoints 0 /26
+ALL_Dec matching rank, sequence and signed slope at endpoints 0 /26
+CGI_Dec matching rank, sequence and signed slope at endpoints 0 /26
+non_CGI_Dec matching rank, sequence and signed slope at endpoints 0 /26
+ALL_72 matching rank, sequence and signed slope at endpoints 0 /26
+CGI_84 matching rank, sequence and signed slope at endpoints 0 /26
+non_CGI_84 matching rank, sequence and signed slope at endpoints 26 /26
+CGI_72 matching rank, sequence and signed slope at endpoints 0 /26
+non_CGI_72 matching rank, sequence and signed slope at endpoints 0 /26
+non_CGI_84 MCGW preference in 41 / 48 complement pairs. Mean, min, max 0.31440258200663534 -0.34130206930935003 0.843744346178992
+non_CGI_84 ACGA 16 / 16 mean 0.5232964073427181
+non_CGI_84 CCGA 16 / 16 mean 0.3825952256878008
+non_CGI_84 CCGT 9 / 16 mean 0.03731611298938713
+non_CGI_72 MCGW preference in 32 / 48 complement pairs. Mean, min, max 0.04645358531453095 -0.09079733748692698 0.23630227876160803
+non_CGI_72 ACGA 14 / 16 mean 0.05963298017175774
+non_CGI_72 CCGA 10 / 16 mean 0.038480120372121174
+non_CGI_72 CCGT 8 / 16 mean 0.04124765539971394
+non_CGI_Dec MCGW preference in 9 / 48 complement pairs. Mean, min, max -0.04083083612365144 -0.15337152033278034 0.09036854025627994
+non_CGI_Dec ACGA 7 / 16 mean -0.004611011665961201
+non_CGI_Dec CCGA 0 / 16 mean -0.07954900941687751
+non_CGI_Dec CCGT 2 / 16 mean -0.03833248728811561
+tet_panel.tsv c3498a3e4219f1c4219604964c0fca5811e07ac2af0188f659fee20e83553701
+2026-12-19 04:08:15.644274+00:00 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 2.3.5 0.24.1 3.1.5
+/data2/codex/work/reference_data/mm10_full/mm10.fa 77b2ba3a7d3e35dd1f3d01332c3994f36744ffef8ce285bda0f4a11b5972b70d
+Contigs 66 CGI contigs 21
+GSM4822609 1539387 2042774 verified (1539387, 503387, 2042774)
+GSM4822610 257743 333347 verified (257743, 75604, 333347)
+GSM4822611 327770 440949 verified (327770, 113179, 440949)
+GSM4822615 1102536 1680620 verified (1102536, 578084, 1680620)
+GSM4822616 1624666 2508727 verified (1624666, 884061, 2508727)
+GSM4822617 450552 696685 verified (450552, 246133, 696685)
+GSM5963864 1418 157700 verified (1418, 156282, 157700)
+GSM5963866 1071 87030 verified (1071, 85959, 87030)
+GSM5963868 1283 102177 verified (1283, 100894, 102177)
+GSM5963874 101394 454442 verified (101394, 353048, 454442)
+GSM5963876 113295 485941 verified (113295, 372646, 485941)
+GSM5963878 51613 192565 verified (51613, 140952, 192565)
+Peak process RSS (KiB) 3256312
+2026-12-19 04:10:35.650463+00:00 completed
+2026-12-19 04:10:37.989117+00:00 3.12.16 2.3.5 2.3.3
+all
+WGBS per-hexamer library depth min/median/max 158 3554.5 30134
+ACE per-hexamer library depth min/median/max 47 647.5 5679
+base_nonCGI
+WGBS per-hexamer library depth min/median/max 87 2672.0 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+dyad_nonCGI
+WGBS per-hexamer library depth min/median/max 87 2671.0 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+expanded_nonCGI
+WGBS per-hexamer library depth min/median/max 87 2671.5 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+          scope assay libraries quartet  n  positive  mean_pp_h  median_pp_h  min_pp_h  max_pp_h
+            all  WGBS      mean     all 48        41   0.299374     0.346737 -0.284199  0.791361
+            all  WGBS      mean    ACGA 16        16   0.512485     0.530760  0.183711  0.791361
+            all  WGBS      mean    CCGA 16        16   0.356529     0.359365  0.112936  0.658679
+            all  WGBS      mean    CCGT 16         9   0.029108     0.092929 -0.284199  0.341147
+            all   ACE      mean     all 48        32   0.520625     0.708283 -1.084230  1.844220
+            all   ACE      mean    ACGA 16        16   1.458663     1.468575  0.849912  1.844220
+            all   ACE      mean    CCGA 16        16   0.728508     0.708283  0.197909  1.207201
+            all   ACE      mean    CCGT 16         0  -0.625297    -0.638550 -1.084230 -0.141404
+    base_nonCGI  WGBS      mean     all 48        41   0.314538     0.336606 -0.341302  0.843744
+    base_nonCGI  WGBS      mean    ACGA 16        16   0.523350     0.558536  0.179445  0.843744
+    base_nonCGI  WGBS      mean    CCGA 16        16   0.382758     0.441046  0.147009  0.700277
+    base_nonCGI  WGBS      mean    CCGT 16         9   0.037507     0.111849 -0.341302  0.347729
+    base_nonCGI   ACE      mean     all 48        32   0.555643     0.770156 -1.095068  1.924938
+    base_nonCGI   ACE      mean    ACGA 16        16   1.507449     1.519026  0.903112  1.924938
+    base_nonCGI   ACE      mean    CCGA 16        16   0.792608     0.770156  0.204473  1.308777
+    base_nonCGI   ACE      mean    CCGT 16         0  -0.633129    -0.702095 -1.095068 -0.134412
+    dyad_nonCGI  WGBS      mean     all 48        41   0.314465     0.336130 -0.341302  0.843744
+    dyad_nonCGI  WGBS      mean    ACGA 16        16   0.523250     0.559222  0.179710  0.843744
+    dyad_nonCGI  WGBS      mean    CCGA 16        16   0.382636     0.441079  0.145659  0.700277
+    dyad_nonCGI  WGBS      mean    CCGT 16         9   0.037509     0.111696 -0.341302  0.347457
+    dyad_nonCGI   ACE      mean     all 48        32   0.555560     0.769677 -1.095068  1.924938
+    dyad_nonCGI   ACE      mean    ACGA 16        16   1.507425     1.518896  0.903112  1.924938
+    dyad_nonCGI   ACE      mean    CCGA 16        16   0.792496     0.769677  0.204473  1.308777
+    dyad_nonCGI   ACE      mean    CCGT 16         0  -0.633242    -0.702881 -1.095068 -0.134776
+expanded_nonCGI  WGBS      mean     all 48        41   0.314406     0.337080 -0.341302  0.843744
+expanded_nonCGI  WGBS      mean    ACGA 16        16   0.523296     0.558518  0.179710  0.843744
+expanded_nonCGI  WGBS      mean    CCGA 16        16   0.382617     0.441269  0.145407  0.699985
+expanded_nonCGI  WGBS      mean    CCGT 16         9   0.037304     0.110792 -0.341302  0.347996
+expanded_nonCGI   ACE      mean     all 48        32   0.555618     0.769573 -1.095068  1.924938
+expanded_nonCGI   ACE      mean    ACGA 16        16   1.507471     1.519026  0.903112  1.924938
+expanded_nonCGI   ACE      mean    CCGA 16        16   0.792493     0.769573  0.204473  1.308777
+expanded_nonCGI   ACE      mean    CCGT 16         0  -0.633112    -0.702095 -1.095068 -0.134434
+          scope     source        r  rc_cosine         rmse      max_abs  n_close
+            all non_CGI_84 0.971588   0.970048 1.013698e-01 5.263291e-01        0
+            all non_CGI_72 0.906263   0.499069 4.209381e-01 9.249479e-01        0
+            all     ALL_84 1.000000   1.000000 1.975116e-15 6.217249e-15      256
+            all     ALL_72 0.911087   0.519912 5.680431e-01 1.159716e+00        0
+    base_nonCGI non_CGI_84 0.999996   0.999984 1.139997e-03 9.152687e-03      127
+    base_nonCGI non_CGI_72 0.927495   0.497491 4.498835e-01 9.588208e-01        0
+    base_nonCGI     ALL_84 0.971456   0.969964 1.016005e-01 5.354818e-01        0
+    base_nonCGI     ALL_72 0.907291   0.517834 6.024135e-01 1.200009e+00        0
+    dyad_nonCGI non_CGI_84 0.999997   0.999985 1.076505e-03 9.152687e-03      124
+    dyad_nonCGI non_CGI_72 0.927515   0.497551 4.498177e-01 9.588208e-01        0
+    dyad_nonCGI     ALL_84 0.971490   0.969953 1.015218e-01 5.354818e-01        0
+    dyad_nonCGI     ALL_72 0.907321   0.517917 6.023477e-01 1.201312e+00        0
+expanded_nonCGI non_CGI_84 0.999999   0.999997 5.550196e-04 8.731569e-03      243
+expanded_nonCGI non_CGI_72 0.927507   0.497214 4.497938e-01 9.588208e-01        0
+expanded_nonCGI     ALL_84 0.971614   0.970025 1.013221e-01 5.263291e-01        0
+expanded_nonCGI     ALL_72 0.907346   0.517754 6.023190e-01 1.200079e+00        0
+                              r                     rc_cosine                    
+                            min    median       max       min    median       max
+scope           assay                                                            
+all             ACE    0.905315  0.928814  0.971989  0.908497  0.940043  0.970000
+                WGBS   0.825293  0.901911  0.946452  0.612131  0.746136  0.836525
+base_nonCGI     ACE    0.858494  0.905665  0.956694  0.878342  0.930978  0.953564
+                WGBS   0.872358  0.924271  0.955432  0.601351  0.778872  0.866192
+dyad_nonCGI     ACE    0.858515  0.905680  0.956637  0.878359  0.930937  0.953573
+                WGBS   0.872468  0.924331  0.955698  0.601909  0.779179  0.865869
+expanded_nonCGI ACE    0.858495  0.905845  0.956687  0.878391  0.931208  0.953444
+                WGBS   0.873029  0.924583  0.955647  0.603432  0.779085  0.866051
+          scope libraries        r  rc_cosine
+            all      mean 0.757487   0.766577
+    base_nonCGI      mean 0.669314   0.756839
+    dyad_nonCGI      mean 0.669307   0.756525
+expanded_nonCGI      mean 0.669350   0.756513
+2026-12-19 04:10:39.218661+00:00 completed
+2026-12-19 04:10:41.262988+00:00
+GSM4822609 cumulative candidate changes 2
+GSM4822610 cumulative candidate changes 2
+GSM4822611 cumulative candidate changes 3
+GSM4822615 cumulative candidate changes 6
+GSM4822616 cumulative candidate changes 13
+GSM4822617 cumulative candidate changes 15
+matched 256 of 256 max residual 7.327471962526033e-15
+Series([], )
+2026-12-19 04:11:22.607031+00:00 complete
+2026-12-19 04:11:25.150011+00:00 3.12.16 2.3.5 2.3.3
+biochemical_scores.tsv.gz 95497201d70bd9f5bf9ef3be4d340cb8fb085f5155c1efb3aa326718dd256f5a
+expanded_nonCGI WGBS_6h_pp plus/minus orientation concordance 0.4723708049394853
+expanded_nonCGI WGBS_18h_pp plus/minus orientation concordance 0.9433961116462404
+expanded_nonCGI ACE_0h_pp plus/minus orientation concordance 0.58630423854968
+expanded_nonCGI ACE_12h_pp plus/minus orientation concordance 0.9625872244018137
+expanded_nonCGI WGBS_pp_per_h plus/minus orientation concordance 0.864651716818176
+expanded_nonCGI ACE_pp_per_h plus/minus orientation concordance 0.954458759132575
+all WGBS_6h_pp plus/minus orientation concordance 0.4620183268985357
+all WGBS_18h_pp plus/minus orientation concordance 0.9112409898296564
+all ACE_0h_pp plus/minus orientation concordance 0.6615545659557519
+all ACE_12h_pp plus/minus orientation concordance 0.9727415042442321
+all WGBS_pp_per_h plus/minus orientation concordance 0.7309041849055844
+all ACE_pp_per_h plus/minus orientation concordance 0.9670059740978082
+          scope core partner         field  n  positive    mean  opposite  difference  min_difference  max_difference
+expanded_nonCGI ACGA    TCGT    WGBS_6h_pp 16         9 86.0176   85.6316      0.3860         -2.2125          3.7884
+expanded_nonCGI ACGA    TCGT   WGBS_18h_pp 16         0 69.4792   75.3728     -5.8936        -11.3479         -1.8882
+expanded_nonCGI ACGA    TCGT     ACE_0h_pp 16        16  1.3012    0.5755      0.7257          0.2290          1.9217
+expanded_nonCGI ACGA    TCGT    ACE_12h_pp 16        16 37.4256   18.6102     18.8154         11.5006         24.1146
+expanded_nonCGI ACGA    TCGT WGBS_pp_per_h 16        16  1.3782    0.8549      0.5233          0.1797          0.8437
+expanded_nonCGI ACGA    TCGT  ACE_pp_per_h 16        16  3.0104    1.5029      1.5075          0.9031          1.9249
+expanded_nonCGI CCGA    TCGG    WGBS_6h_pp 16         4 87.4878   88.0172     -0.5295         -2.8161          1.8277
+expanded_nonCGI CCGA    TCGG   WGBS_18h_pp 16         0 74.5023   79.6232     -5.1208         -9.3313         -0.7814
+expanded_nonCGI CCGA    TCGG     ACE_0h_pp 16        10  0.7385    0.6986      0.0399         -0.4424          0.5272
+expanded_nonCGI CCGA    TCGG    ACE_12h_pp 16        16 26.1009   16.5511      9.5498          2.6694         15.2630
+expanded_nonCGI CCGA    TCGG WGBS_pp_per_h 16        16  1.0821    0.6995      0.3826          0.1454          0.7000
+expanded_nonCGI CCGA    TCGG  ACE_pp_per_h 16        16  2.1135    1.3210      0.7925          0.2045          1.3088
+expanded_nonCGI CCGT    ACGG    WGBS_6h_pp 16         0 86.7668   88.5067     -1.7398         -3.5820         -0.0199
+expanded_nonCGI CCGT    ACGG   WGBS_18h_pp 16         5 70.7206   72.9081     -2.1875         -7.1463          3.4544
+expanded_nonCGI CCGT    ACGG     ACE_0h_pp 16         2  0.8891    1.4828     -0.5936         -1.7588          0.2440
+expanded_nonCGI CCGT    ACGG    ACE_12h_pp 16         0 27.0916   35.2826     -8.1910        -14.2756         -1.3692
+expanded_nonCGI CCGT    ACGG WGBS_pp_per_h 16         9  1.3372    1.2999      0.0373         -0.3413          0.3480
+expanded_nonCGI CCGT    ACGG  ACE_pp_per_h 16         0  2.1835    2.8167     -0.6331         -1.0951         -0.1344
+expanded_nonCGI ACGC    GCGT    WGBS_6h_pp 16        10 87.4960   86.5561      0.9399         -0.8899          4.2547
+expanded_nonCGI ACGC    GCGT   WGBS_18h_pp 16         7 77.1151   77.7524     -0.6373         -4.2125          4.0220
+expanded_nonCGI ACGC    GCGT     ACE_0h_pp 16         7  1.2659    1.5114     -0.2454         -2.0615          0.7276
+expanded_nonCGI ACGC    GCGT    ACE_12h_pp 16        16 34.9184   28.6422      6.2762          2.3636         10.3641
+expanded_nonCGI ACGC    GCGT WGBS_pp_per_h 16        14  0.8651    0.7336      0.1314         -0.2709          0.3476
+expanded_nonCGI ACGC    GCGT  ACE_pp_per_h 16        16  2.8044    2.2609      0.5435          0.2440          0.9086
+expanded_nonCGI CCGC    GCGG    WGBS_6h_pp 16         3 85.1919   86.0892     -0.8973         -2.4866          0.8112
+expanded_nonCGI CCGC    GCGG   WGBS_18h_pp 16         3 77.5378   79.6377     -2.0999         -4.7501          2.1760
+expanded_nonCGI CCGC    GCGG     ACE_0h_pp 16         2  0.7800    2.0634     -1.2834         -7.0423          0.2743
+expanded_nonCGI CCGC    GCGG    ACE_12h_pp 16         1 21.4686   27.3900     -5.9214        -15.2092          1.5956
+expanded_nonCGI CCGC    GCGG WGBS_pp_per_h 16        13  0.6378    0.5376      0.1002         -0.3712          0.2364
+expanded_nonCGI CCGC    GCGG  ACE_pp_per_h 16         2  1.7240    2.1105     -0.3865         -0.9193          0.1587
+expanded_nonCGI GCGA    TCGC    WGBS_6h_pp 16         9 86.3061   85.7951      0.5111         -2.0406          3.3712
+expanded_nonCGI GCGA    TCGC   WGBS_18h_pp 16         5 79.3615   81.1674     -1.8058        -10.8780          1.4897
+expanded_nonCGI GCGA    TCGC     ACE_0h_pp 16        14  1.4650    0.5454      0.9196         -1.1124          2.7486
+expanded_nonCGI GCGA    TCGC    ACE_12h_pp 16        16 28.2393   14.0864     14.1529          7.1706         17.9490
+expanded_nonCGI GCGA    TCGC WGBS_pp_per_h 16        15  0.5787    0.3856      0.1931         -0.0352          0.7365
+expanded_nonCGI GCGA    TCGC  ACE_pp_per_h 16        16  2.2312    1.1284      1.1028          0.5586          1.4761
+          scope core partner         field  n  positive   mean  opposite  difference  min_difference  max_difference strand
+expanded_nonCGI ACGA    TCGT WGBS_pp_per_h 16        16 1.3859    0.8470      0.5389          0.1351          0.9391      +
+expanded_nonCGI ACGA    TCGT  ACE_pp_per_h 16        16 2.9903    1.5371      1.4532          0.7236          1.8019      +
+expanded_nonCGI CCGA    TCGG WGBS_pp_per_h 16        16 1.0954    0.6894      0.4060          0.0818          0.8313      +
+expanded_nonCGI CCGA    TCGG  ACE_pp_per_h 16        16 2.0732    1.3496      0.7236          0.0133          1.2261      +
+expanded_nonCGI CCGT    ACGG WGBS_pp_per_h 16         9 1.3383    1.3292      0.0091         -0.3401          0.3777      +
+expanded_nonCGI CCGT    ACGG  ACE_pp_per_h 16         0 2.1864    2.8190     -0.6327         -1.0416         -0.0697      +
+expanded_nonCGI ACGC    GCGT WGBS_pp_per_h 16        15 0.8567    0.7070      0.1497         -0.4102          0.4350      +
+expanded_nonCGI ACGC    GCGT  ACE_pp_per_h 16        16 2.8575    2.2648      0.5927          0.2211          0.9912      +
+expanded_nonCGI CCGC    GCGG WGBS_pp_per_h 16        13 0.6473    0.5688      0.0785         -0.3630          0.2879      +
+expanded_nonCGI CCGC    GCGG  ACE_pp_per_h 16         3 1.7242    2.1030     -0.3788         -0.8724          0.1532      +
+expanded_nonCGI GCGA    TCGC WGBS_pp_per_h 16        14 0.6011    0.3904      0.2107         -0.0298          0.9915      +
+expanded_nonCGI GCGA    TCGC  ACE_pp_per_h 16        16 2.2329    1.1190      1.1138          0.6003          1.5264      +
+expanded_nonCGI ACGA    TCGT WGBS_pp_per_h 16        16 1.3699    0.8630      0.5068          0.2253          0.9043      -
+expanded_nonCGI ACGA    TCGT  ACE_pp_per_h 16        16 3.0307    1.4698      1.5609          1.0906          2.1572      -
+expanded_nonCGI CCGA    TCGG WGBS_pp_per_h 16        16 1.0692    0.7102      0.3590          0.0891          0.6634      -
+expanded_nonCGI CCGA    TCGG  ACE_pp_per_h 16        16 2.1528    1.2925      0.8603          0.3836          1.3883      -
+expanded_nonCGI CCGT    ACGG WGBS_pp_per_h 16         9 1.3370    1.2709      0.0661         -0.3412          0.4903      -
+expanded_nonCGI CCGT    ACGG  ACE_pp_per_h 16         0 2.1782    2.8167     -0.6385         -1.2044         -0.0300      -
+expanded_nonCGI ACGC    GCGT WGBS_pp_per_h 16        14 0.8734    0.7605      0.1130         -0.5927          0.4361      -
+expanded_nonCGI ACGC    GCGT  ACE_pp_per_h 16        15 2.7507    2.2551      0.4956         -0.0520          0.8172      -
+expanded_nonCGI CCGC    GCGG WGBS_pp_per_h 16        13 0.6314    0.5069      0.1245         -0.3538          0.3543      -
+expanded_nonCGI CCGC    GCGG  ACE_pp_per_h 16         4 1.7227    2.1188     -0.3961         -0.9761          0.1702      -
+expanded_nonCGI GCGA    TCGC WGBS_pp_per_h 16        13 0.5565    0.3830      0.1735         -0.0484          0.4321      -
+expanded_nonCGI GCGA    TCGC  ACE_pp_per_h 16        16 2.2281    1.1347      1.0933          0.5234          1.4855      -
+          scope        target     predictor  r_forward  r_direction
+expanded_nonCGI WGBS_pp_per_h WGBS_pp_per_h     1.0000       1.0000
+expanded_nonCGI  ACE_pp_per_h WGBS_pp_per_h     0.6693       0.7565
+expanded_nonCGI WGBS_pp_per_h  ACE_pp_per_h     0.6693       0.7565
+expanded_nonCGI  ACE_pp_per_h  ACE_pp_per_h     1.0000       1.0000
+expanded_nonCGI WGBS_pp_per_h     ACE_0h_pp    -0.0383       0.1053
+expanded_nonCGI  ACE_pp_per_h     ACE_0h_pp     0.3758       0.4479
+expanded_nonCGI WGBS_pp_per_h    WGBS_6h_pp     0.0364       0.0117
+expanded_nonCGI  ACE_pp_per_h    WGBS_6h_pp     0.0234       0.2869
+expanded_nonCGI WGBS_pp_per_h             A     0.0729       0.3234
+expanded_nonCGI  ACE_pp_per_h             A     0.0957       0.0832
+expanded_nonCGI WGBS_pp_per_h             B     0.1387       0.2760
+expanded_nonCGI  ACE_pp_per_h             B     0.1482       0.4521
+expanded_nonCGI WGBS_pp_per_h            TM     0.8538       0.7955
+expanded_nonCGI  ACE_pp_per_h            TM     0.4828       0.7064
+expanded_nonCGI WGBS_pp_per_h            TH     0.8368       0.7190
+expanded_nonCGI  ACE_pp_per_h            TH     0.4345       0.5479
+expanded_nonCGI WGBS_pp_per_h            E1     0.7009       0.5412
+expanded_nonCGI  ACE_pp_per_h            E1     0.7354       0.8342
+expanded_nonCGI WGBS_pp_per_h            E2     0.7582       0.5462
+expanded_nonCGI  ACE_pp_per_h            E2     0.6183       0.7844
+expanded_nonCGI WGBS_pp_per_h            D1    -0.0170      -0.2069
+expanded_nonCGI  ACE_pp_per_h            D1    -0.2349      -0.3058
+2026-12-19 04:11:26.499753+00:00 complete
+2026-12-19 04:11:28.927635+00:00 3.12.16 2.3.5 2.3.3
+WGBS per-hexamer library depth min/median/max 158 3554.5 30134
+ACE per-hexamer library depth min/median/max 47 647.5 5679
+WGBS per-hexamer library depth min/median/max 87 2672.0 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+WGBS per-hexamer library depth min/median/max 87 2671.0 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+WGBS per-hexamer library depth min/median/max 87 2671.5 28494
+ACE per-hexamer library depth min/median/max 32 552.5 5440
+          scope      signal comparison  n_pairs  cosine_of_means  mean_cross_product  median_cosine  min_cosine  max_cosine
+            all         raw   WGBS_ACE       81          0.76658             0.17141        0.67467     0.54483     0.79858
+            all         raw       WGBS       18          1.00000             0.07305        0.74614     0.61213     0.83652
+            all         raw        ACE       18          1.00000             0.58869        0.94004     0.90850     0.97000
+            all within_core   WGBS_ACE       81          0.48954             0.02075        0.35677     0.17834     0.59543
+            all within_core       WGBS       18          1.00000             0.01830        0.44677     0.24576     0.59303
+            all within_core        ACE       18          1.00000             0.05826        0.66623     0.56918     0.82777
+    base_nonCGI         raw   WGBS_ACE       81          0.75684             0.19114        0.67410     0.51985     0.80020
+    base_nonCGI         raw       WGBS       18          1.00000             0.08316        0.77887     0.60135     0.86619
+    base_nonCGI         raw        ACE       18          1.00000             0.66114        0.93098     0.87834     0.95356
+    base_nonCGI within_core   WGBS_ACE       81          0.56552             0.02678        0.36940     0.22939     0.62046
+    base_nonCGI within_core       WGBS       18          1.00000             0.02276        0.51483     0.26922     0.69529
+    base_nonCGI within_core        ACE       18          1.00000             0.05713        0.61005     0.39865     0.74817
+    dyad_nonCGI         raw   WGBS_ACE       81          0.75652             0.19103        0.67367     0.51992     0.79993
+    dyad_nonCGI         raw       WGBS       18          1.00000             0.08314        0.77918     0.60191     0.86587
+    dyad_nonCGI         raw        ACE       18          1.00000             0.66113        0.93094     0.87836     0.95357
+    dyad_nonCGI within_core   WGBS_ACE       81          0.56458             0.02674        0.36951     0.22784     0.62010
+    dyad_nonCGI within_core       WGBS       18          1.00000             0.02278        0.51564     0.27017     0.69437
+    dyad_nonCGI within_core        ACE       18          1.00000             0.05716        0.61028     0.39915     0.74826
+expanded_nonCGI         raw   WGBS_ACE       81          0.75651             0.19105        0.67413     0.51969     0.80016
+expanded_nonCGI         raw       WGBS       18          1.00000             0.08320        0.77909     0.60343     0.86605
+expanded_nonCGI         raw        ACE       18          1.00000             0.66105        0.93121     0.87839     0.95344
+expanded_nonCGI within_core   WGBS_ACE       81          0.56527             0.02679        0.37078     0.23140     0.61945
+expanded_nonCGI within_core       WGBS       18          1.00000             0.02284        0.51659     0.27337     0.69481
+expanded_nonCGI within_core        ACE       18          1.00000             0.05716        0.61215     0.39885     0.74771
+ACE {'all': 1475964, 'base_nonCGI': 1282438, 'dyad_nonCGI': 1282397, 'expanded_nonCGI': 1282386}
+WGBS {'all': 7667722, 'base_nonCGI': 6504707, 'dyad_nonCGI': 6504491, 'expanded_nonCGI': 6504489}
+          rows  boundary  non_cg  bad_flank    valid  reverse_valid  non_cg_reverse  non_cg_protected
+gsm                                                                                                  
+False  7703102         0   35380          0  7667722        3814973           33072              2117
+True   1479855         0    3891          0  1475964         737087            3634               120
+2026-12-19 04:11:30.054464+00:00 complete
+2026-12-19 04:11:32.684256+00:00 3.12.16 2.3.5 2.3.3 3.1.5
+Incomplete flank of non-CG substrate, column 258
+Incomplete flank of non-CG substrate, column 259
+mTET3 assay table entries 49 distinct CG hexamers 38
+Highest/lowest single-substrate activities CACGTG 0.05795345215041971 TTCGCC 0.00013327556740877684
+Figs 4C/E. Arithmetic mean velocity then log, or average log after per-site averaging
+all_sites non_CGI_84 r^2 0.5961256171557289 0.5961256171557289
+all_sites non_CGI_72 r^2 0.45558820169814057 0.45558820169814057
+all_sites non_CGI_Dec r^2 5.563395839356714e-05 5.563395839356714e-05
+hexamer_mean non_CGI_84 r^2 0.5452967476533768 0.5696423356981138
+hexamer_mean non_CGI_72 r^2 0.3658224939594494 0.3844761459460769
+hexamer_mean non_CGI_Dec r^2 0.005669190281982646 0.004889338927601651
+hexamer_median non_CGI_84 r^2 0.5430582826644131 0.558947301354632
+hexamer_median non_CGI_72 r^2 0.36457419190621876 0.3738047907854126
+hexamer_median non_CGI_Dec r^2 0.005635291675468378 0.006432624676439858
+Fig 6G. TET3 vs decitabine -0.05313214225946209 r^2 0.0028230245410797174
+Fig 4G. WGBS vs ACE r^2
+all 0.5737865671283663
+expanded_nonCGI 0.44802915912024094
+2026-12-19 04:11:33.358684+00:00 complete
+2026-12-19 04:11:37.687341+00:00 3.12.16 2.3.5 2.3.3 3.11.2
+assay core other    kind name rc  difference_pp
+ WGBS ACGA  TCGT summary mean          6.279557
+ WGBS CCGA  TCGG summary mean          4.591399
+ WGBS CCGT  ACGG summary mean          0.447645
+  ACE ACGA  TCGT summary mean         18.089658
+  ACE CCGA  TCGG summary mean          9.509920
+  ACE CCGT  ACGG summary mean         -7.597343
+2026-12-19 04:11:42.018552+00:00 complete
+2026-12-19 04:11:45.346872+00:00 3.12.16 2.3.5 3.1.5 2.3.3
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10359454.1/gkad465_supplemental_files.zip 7546912a1086918eb28546770c98c3f9f71b79a865e81c36e29ce298129d17b2 1297605
+Data_Set_1.xlsx cd53dae69e7f44772e3ce49c5589940b1a6971388fdb148df6e91b336d7946af
+HM/UM mean 87.26276870445263 min ACCGGA 28.937178316578624 max GGCGAC 317.53182284136426
+HM/OH mean 13.958109921872897 min TCCGTT 7.2786114728545925 max CGCGAC 30.424752723731842
+Ranks including reverse complements of the two labels in Fig S8
+            HM     OH     UM
+hexamer                     
+TACGGA    37.0   52.0    3.0
+TCCGTA     1.0    1.0    1.0
+CTCGCG   182.0  169.0  214.0
+CGCGAG   254.0  255.0  235.0
+Rates           HM        OH        UM
+HM  1.000000  0.935946  0.817987
+OH  0.935946  1.000000  0.722584
+UM  0.817987  0.722584  1.000000
+Compare 2023 HM with 2020 five-level ordinal score in reference table.
+biochemical_scores.tsv.gz 95497201d70bd9f5bf9ef3be4d340cb8fb085f5155c1efb3aa326718dd256f5a
+                HM        OH        UM   plus_D1  minus_D1
+HM        1.000000  0.935946  0.817987  0.777891  0.238831
+OH        0.935946  1.000000  0.722584  0.712296  0.119458
+UM        0.817987  0.722584  1.000000  0.604351  0.465863
+plus_D1   0.777891  0.712296  0.604351  1.000000  0.231876
+minus_D1  0.238831  0.119458  0.465863  0.231876  1.000000
+               d_log_z_HM  d_log_z_OH  d_log_z_UM  difference_D1  difference_A  difference_B  difference_TM  difference_TH  difference_E1  difference_E2
+d_log_z_HM         1.0000      0.9592      0.5862         0.8744       -0.1037       -0.3443        -0.0027         0.1267        -0.4129        -0.3188
+d_log_z_OH         0.9592      1.0000      0.5931         0.8592       -0.0686       -0.3898        -0.1012         0.0469        -0.5231        -0.4179
+d_log_z_UM         0.5862      0.5931      1.0000         0.5826       -0.0176       -0.3574         0.0329         0.2320        -0.3925        -0.3184
+difference_D1      0.8744      0.8592      0.5826         1.0000       -0.2159       -0.4041         0.0401         0.1590        -0.3576        -0.2718
+difference_A      -0.1037     -0.0686     -0.0176        -0.2159        1.0000        0.5446         0.2394         0.2234         0.1960         0.2521
+difference_B      -0.3443     -0.3898     -0.3574        -0.4041        0.5446        1.0000         0.2412         0.0544         0.6724         0.6436
+difference_TM     -0.0027     -0.1012      0.0329         0.0401        0.2394        0.2412         1.0000         0.9206         0.6124         0.6758
+difference_TH      0.1267      0.0469      0.2320         0.1590        0.2234        0.0544         0.9206         1.0000         0.4090         0.4999
+difference_E1     -0.4129     -0.5231     -0.3925        -0.3576        0.1960        0.6724         0.6124         0.4090         1.0000         0.9804
+difference_E2     -0.3188     -0.4179     -0.3184        -0.2718        0.2521        0.6436         0.6758         0.4999         0.9804         1.0000
+dnmt1.tsv aaeb4165b6d54f23ae0157f8041bd95e5464e8951fb0ce3f18543e84dced5f03
+2026-12-19 04:11:45.833540+00:00 complete
+2026-12-19 04:11:48.399468+00:00 3.12.16 2.3.5 2.3.3
+dukatz_r1 10 coverage {'raw': 42746, 'wrong_boundaries': 1654, 'kept': 38811, 'ambiguous': 2219, 'bad_cg': 62} control/trial left and right 19205 19140 published counts (19273, 39109)
+dukatz_r1 3 coverage {'raw': 42746, 'wrong_boundaries': 1654, 'kept': 39062, 'ambiguous': 1968, 'bad_cg': 62} control/trial left and right 19337 19247 published counts (19273, 39109)
+dukatz_r2 10 coverage {'raw': 42977, 'kept': 39116, 'ambiguous': 2036, 'wrong_boundaries': 1789, 'bad_cg': 36} control/trial left and right 17893 20426 published counts (20569, 39395)
+dukatz_r2 3 coverage {'raw': 42977, 'kept': 39359, 'ambiguous': 1793, 'wrong_boundaries': 1789, 'bad_cg': 36} control/trial left and right 18006 20547 published counts (20569, 39395)
+dukatz_control 10 coverage {'raw': 38599, 'kept': 34820, 'wrong_boundaries': 1683, 'ambiguous': 2056, 'bad_cg': 40} control/trial left and right 77 68 published counts (68, 35037)
+dukatz_control 3 coverage {'raw': 38599, 'kept': 35015, 'wrong_boundaries': 1683, 'ambiguous': 1861, 'bad_cg': 40} control/trial left and right 77 68 published counts (68, 35037)
+   file  matched      case     n  frac_protected  min_count  mean_count  r_target  r_opposite  r_log_target  r_log_opposite
+adam_hm       10       all 18426         0.92983         22    71.97656   0.52659     0.13109       0.63630         0.11714
+adam_hm       10 partner_C 17721         0.95215         18    69.22266   0.50156     0.13913       0.63189         0.13223
+adam_hm        3       all 18483         0.92994         23    72.19922   0.52563     0.13113       0.63559         0.11722
+adam_hm        3 partner_C 17776         0.95218         18    69.43750   0.50128     0.13953       0.63177         0.13258
+          file  n_match   raw  kept  bad_cg  ambiguous  left_C  right_C  wrong_boundaries
+       adam_hm       10 19342 18426     387        529   17721    17133               NaN
+       adam_hm        3 19342 18483     387        472   17776    17188               NaN
+     dukatz_r1       10 42746 38811      62       2219   19205    19140            1654.0
+     dukatz_r1        3 42746 39062      62       1968   19337    19247            1654.0
+     dukatz_r2       10 42977 39116      36       2036   17893    20426            1789.0
+     dukatz_r2        3 42977 39359      36       1793   18006    20547            1789.0
+dukatz_control       10 38599 34820      40       2056      77       68            1683.0
+dukatz_control        3 38599 35015      40       1861      77       68            1683.0
+          file  n_match    group     n  first_only  other_only  both  neither   gap_pp  fraction_first_if_discordant
+     dukatz_r1       10      all 38518       13604        3701 10359    10854 25.71006                       0.78613
+     dukatz_r1       10 strong_A  7865        4062         289  1434     2080 47.97203                       0.93358
+     dukatz_r1       10  aligned  7754        3361         497  1768     2128 36.93578                       0.87118
+     dukatz_r1       10  opposed  3605        1439         245   945      976 33.12067                       0.85451
+     dukatz_r1        3      all 38768       13685        3729 10423    10931 25.68097                       0.78586
+     dukatz_r1        3 strong_A  7912        4084         292  1442     2094 47.92720                       0.93327
+     dukatz_r1        3  aligned  7801        3382         500  1777     2142 36.94398                       0.87120
+     dukatz_r1        3  opposed  3635        1451         248   953      983 33.09491                       0.85403
+     dukatz_r2       10      all 38801       12601        4615 10395    11190 20.58194                       0.73194
+     dukatz_r2       10 strong_A  7942        3696         434  1634     2178 41.07278                       0.89492
+     dukatz_r2       10  aligned  7714        3120         647  1789     2158 32.05859                       0.82825
+     dukatz_r2       10  opposed  3650        1318         337   940     1055 26.87671                       0.79637
+     dukatz_r2        3      all 39044       12682        4642 10458    11262 20.59215                       0.73205
+     dukatz_r2        3 strong_A  8009        3724         439  1648     2198 41.01636                       0.89455
+     dukatz_r2        3  aligned  7774        3144         649  1803     2178 32.09416                       0.82890
+     dukatz_r2        3  opposed  3676        1328         338   947     1063 26.93145                       0.79712
+dukatz_control       10      all 34571          86          58     0    34427  0.08099                       0.59722
+dukatz_control       10 strong_A  7236          15          13     0     7208  0.02764                       0.53571
+dukatz_control       10  aligned  6968          18          14     0     6936  0.05741                       0.56250
+dukatz_control       10  opposed  3280          10          10     0     3260  0.00000                       0.50000
+dukatz_control        3      all 34766          86          58     0    34622  0.08054                       0.59722
+dukatz_control        3 strong_A  7281          15          13     0     7253  0.02747                       0.53571
+dukatz_control        3  aligned  7017          18          14     0     6985  0.05700                       0.56250
+dukatz_control        3  opposed  3302          10          10     0     3282  0.00000                       0.50000
+          file  n_match     n  intercept        A        B       TM       D1   A_only
+     dukatz_r1       10 38811  -10.27983 21.17137 -1.08691 -2.08424  3.91212 19.60441
+     dukatz_r1        3 39062  -10.21914 21.13862 -1.06969 -2.07062  3.89796 19.58691
+     dukatz_r2       10 39116  -15.53024 18.54741 -0.68680 -0.67279  3.56905 17.46761
+     dukatz_r2        3 39359  -15.52502 18.54145 -0.65875 -0.69189  3.62683 17.46503
+dukatz_control       10 34820    0.01358  0.02585 -0.01136  0.03764 -0.00473  0.02441
+dukatz_control        3 35015    0.01349  0.02569 -0.01129  0.03736 -0.00473  0.02428
+          file  n_match  side  bases  words  min_depth  r_target  r_opposite
+dukatz_control        3  left      6    256         14   0.02922    -0.01547
+dukatz_control        3  left      8   4018          1   0.01159    -0.00432
+dukatz_control        3 right      6    256         14   0.00956     0.03088
+dukatz_control        3 right      8   4018          1   0.00389     0.00857
+dukatz_control       10  left      6    256         14   0.03031    -0.01665
+dukatz_control       10  left      8   4016          1   0.01165    -0.00452
+dukatz_control       10 right      6    256         14   0.00938     0.03134
+dukatz_control       10 right      8   4016          1   0.00411     0.00866
+     dukatz_r1        3  left      6    256         13   0.88003    -0.41873
+     dukatz_r1        3  left      8   4030          1   0.63154    -0.23371
+     dukatz_r1        3 right      6    256         13   0.91904    -0.46199
+     dukatz_r1        3 right      8   4030          1   0.66553    -0.27709
+     dukatz_r1       10  left      6    256         13   0.87998    -0.42097
+     dukatz_r1       10  left      8   4029          1   0.63197    -0.23330
+     dukatz_r1       10 right      6    256         13   0.91904    -0.46493
+     dukatz_r1       10 right      8   4029          1   0.66470    -0.27907
+     dukatz_r2        3  left      6    256         11   0.87799    -0.40773
+     dukatz_r2        3  left      8   4031          1   0.59394    -0.20859
+     dukatz_r2        3 right      6    256         11   0.91921    -0.47538
+     dukatz_r2        3 right      8   4031          1   0.62485    -0.25595
+     dukatz_r2       10  left      6    256         11   0.87784    -0.40727
+     dukatz_r2       10  left      8   4028          1   0.59349    -0.20820
+     dukatz_r2       10 right      6    256         11   0.91936    -0.47534
+     dukatz_r2       10 right      8   4028          1   0.62260    -0.25525
+2026-12-19 04:12:08.611154+00:00 complete
+2026-12-19 04:12:11.089143+00:00 3.12.16 2.3.5 2.3.3
+dukatz_r1.tsv nominal left C 20943 nominal right C 20044
+dukatz_r1 retained 38811 unique 22-mers 38808 L nucleotides outside CG {'A': 205495, 'C': 222806, 'G': 123378, 'T': 224541}
+dukatz_r1 unmatched words 67 unobserved 67
+dukatz_r2.tsv nominal left C 19389 nominal right C 21401
+dukatz_r2 retained 39116 unique 22-mers 39105 L nucleotides outside CG {'A': 207700, 'C': 223681, 'G': 123798, 'T': 227141}
+dukatz_r2 unmatched words 65 unobserved 68
+dukatz_control.tsv nominal left C 85 nominal right C 72
+dukatz_control retained 34820 unique 22-mers 34801 L nucleotides outside CG {'A': 182305, 'C': 201670, 'G': 112518, 'T': 199907}
+dukatz_control unmatched words 77 unobserved 80
+          file             scope  rows  n_design_rows  raw_gap_pp  mean_dA  intercept       A       B      TM      D1  strong_A_gap_pp  aligned_gap_pp  opposed_gap_pp   far_A  far_TM
+     dukatz_r1               all 38811          38811      0.1675   0.5029   -10.2798 21.1714 -1.0869 -2.0842  3.9121          47.9720         36.9358         33.1207     NaN     NaN
+     dukatz_r1        plus_outer 38811          38811      0.1675   0.5029   -10.0869 21.1796 -1.0872 -2.0985  3.9153          47.9720         36.9358         33.1207 -0.4670  1.9936
+     dukatz_r1 no_repeated_22mer 38805          38805      0.1624   0.5028   -10.2823 21.1690 -1.0865 -2.0830  3.9116          47.9720         36.9358         33.1207     NaN     NaN
+     dukatz_r1          balanced 38103           3962    -12.8695   0.0000   -12.8695 21.2014 -1.5115 -2.5820  3.9269          51.8273         39.1369         38.6557     NaN     NaN
+     dukatz_r1     balanced_left 38103           3962         NaN   0.0000        NaN 21.6890 -4.2492 -1.2250  3.3268          49.8108         36.5909         39.0081     NaN     NaN
+     dukatz_r1    balanced_right 38103           3962         NaN   0.0000        NaN 20.7138  1.2263 -3.9390  4.5270          53.8438         41.6829         38.3033     NaN     NaN
+     dukatz_r2               all 39116          39116     -6.4756   0.4951   -15.5302 18.5474 -0.6868 -0.6728  3.5690          41.0728         32.0586         26.8767     NaN     NaN
+     dukatz_r2        plus_outer 39116          39116     -6.4756   0.4951   -15.5767 18.5556 -0.6900 -0.6555  3.5624          41.0728         32.0586         26.8767 -0.0072  2.1819
+     dukatz_r2 no_repeated_22mer 39094          39094     -6.4869   0.4950   -15.5374 18.5437 -0.6898 -0.6843  3.5787          41.0683         32.0410         26.8386     NaN     NaN
+     dukatz_r2          balanced 38409           3963    -18.0599   0.0000   -18.0599 18.1512 -1.2334  0.0343  3.4579          46.2945         37.2524         34.0654     NaN     NaN
+     dukatz_r2     balanced_left 38409           3963         NaN   0.0000        NaN 18.0439 -2.8189 -0.2073  2.3264          44.2532         33.9279         33.1926     NaN     NaN
+     dukatz_r2    balanced_right 38409           3963         NaN   0.0000        NaN 18.2585  0.3521  0.2758  4.5894          48.3358         40.5769         34.9383     NaN     NaN
+dukatz_control               all 34820          34820      0.0258   0.5121     0.0136  0.0258 -0.0114  0.0376 -0.0047           0.0276          0.0574          0.0000     NaN     NaN
+dukatz_control        plus_outer 34820          34820      0.0258   0.5121     0.0394  0.0255 -0.0116  0.0383 -0.0047           0.0276          0.0574          0.0000 -0.0495 -0.0237
+dukatz_control no_repeated_22mer 34782          34782      0.0259   0.5119     0.0109  0.0317 -0.0135  0.0355 -0.0097           0.0554          0.0575          0.0000     NaN     NaN
+dukatz_control          balanced 33948           3939     -0.0064   0.0000    -0.0064  0.0177 -0.0028 -0.0369  0.0536          -0.1171         -0.0466         -0.0390     NaN     NaN
+dukatz_control     balanced_left 33948           3939         NaN   0.0000        NaN  0.0547 -0.0193 -0.0607  0.1085          -0.0587          0.0434          0.0900     NaN     NaN
+dukatz_control    balanced_right 33948           3939         NaN   0.0000        NaN -0.0193  0.0136 -0.0131 -0.0012          -0.1756         -0.1367         -0.1680     NaN     NaN
+6-mer probabilities, both read halves
+file            dukatz_control  dukatz_r1  dukatz_r2
+file                                                
+dukatz_control        1.000000   0.005253   0.023436
+dukatz_r1             0.005253   1.000000   0.969158
+dukatz_r2             0.023436   0.969158   1.000000
+6-mer gap correlation
+file            dukatz_control  dukatz_r1  dukatz_r2
+file                                                
+dukatz_control        1.000000  -0.010313  -0.003372
+dukatz_r1            -0.010313   1.000000   0.980206
+dukatz_r2            -0.003372   0.980206   1.000000
+2026-12-19 04:12:22.472975+00:00 complete
+2026-12-19 04:12:24.864808+00:00 3.12.16 2.3.5 2.3.3
+     file D1_profile  nonlinear  auxiliary  n_words  constant       A       B      TM     D1     r2  condition  other_trial     A2      A3
+dukatz_r1    ordinal      False      False     3962  -12.8695 21.2014 -1.5115 -2.5820 3.9269 0.5509     3.4155          NaN    NaN     NaN
+dukatz_r1    ordinal      False       True     3962  -12.8695 10.8026 -0.7121 -3.5939 1.9991 0.6200     3.9232      12.0925    NaN     NaN
+dukatz_r1    ordinal       True      False     3962  -12.8695 24.4803 -2.5813 -2.2036 2.4381 0.5935    18.3709          NaN 4.7150  0.2405
+dukatz_r1    ordinal       True       True     3962  -12.8695 14.6324 -1.3173 -3.1623 1.7164 0.6283    22.1781       9.9749 1.5479 -0.1264
+dukatz_r1     log_HM      False      False     3962  -12.8695 20.7036 -1.0456 -2.2475 5.4340 0.5619     3.3197          NaN    NaN     NaN
+dukatz_r1     log_HM      False       True     3962  -12.8695 10.9914 -0.5972 -3.3338 2.5592 0.6217     3.8557      11.5941    NaN     NaN
+dukatz_r1     log_HM       True      False     3962  -12.8695 24.0488 -2.0799 -2.0546 3.9555 0.6004    18.0803          NaN 4.3788  0.1888
+dukatz_r1     log_HM       True       True     3962  -12.8695 14.8981 -1.1613 -2.9534 2.4300 0.6303    22.3627       9.4401 1.5549 -0.1314
+dukatz_r2    ordinal      False      False     3963  -18.0599 18.1512 -1.2334  0.0343 3.4579 0.4961     3.3969          NaN    NaN     NaN
+dukatz_r2    ordinal      False       True     3963  -18.0599  8.9556 -0.3739 -0.1227 2.0606 0.5650     3.9009      10.7137    NaN     NaN
+dukatz_r2    ordinal       True      False     3963  -18.0599 21.2649 -2.2629  0.3527 2.2323 0.5392    18.8946          NaN 4.3519  0.2395
+dukatz_r2    ordinal       True       True     3963  -18.0599 12.4885 -1.0243  0.1024 1.7691 0.5735    22.1638       8.7003 1.7595 -0.0182
+dukatz_r2     log_HM      False      False     3963  -18.0599 17.7425 -0.9480  0.3753 4.3816 0.5032     3.3032          NaN    NaN     NaN
+dukatz_r2     log_HM      False       True     3963  -18.0599  9.0108 -0.4814  0.1962 1.8261 0.5643     3.8123      10.4337    NaN     NaN
+dukatz_r2     log_HM       True      False     3963  -18.0599 20.9218 -1.9794  0.5487 3.0782 0.5431    18.6047          NaN 4.1484  0.2102
+dukatz_r2     log_HM       True       True     3963  -18.0599 12.6532 -1.1007  0.3628 1.6923 0.5733    22.3651       8.3519 1.8426 -0.0083
+2026-12-19 04:12:25.974218+00:00 complete
+2026-12-19 04:12:32.152240+00:00 3.12.16 2.3.5 2.3.3 1.18.1
+sides.tsv.gz eaadaa0bd668365afa7961f156018672f5e6b4c87bdddd10d2944d14fd27e133
+sides_omissions.npz 050993b1f50144918804279992c8711e9e6ed36340c45a6c7e1090ff243d286d
+rule                       measure  pooled  chr_lo  chr_hi      M1      M2      F1      F2
+all3      ctrl_mean_Aclow_minus_KR 10.1019  8.0367 12.1671  9.4919 11.0032  9.1807 10.7318
+all3       mut_mean_Aclow_minus_KR 27.7484 25.7379 29.7589 26.5352 28.0295 27.8905 28.5385
+all3                  beta_between  2.7469  2.3137  3.1800  2.7956  2.5474  3.0379  2.6593
+all3               beta_gain_Aclow  0.7257  0.6397  0.8117  0.6425  0.7186  0.7563  0.7866
+all3 beta_between_minus_gain_Aclow  2.0211  1.5481  2.4942  2.1531  1.8288  2.2816  1.8726
+all3                  beta_gain_KR  0.4323  0.3632  0.5014  0.4183  0.4927  0.4121  0.3987
+all3    beta_between_minus_gain_KR  2.3146  1.8581  2.7711  2.3773  2.0547  2.6258  2.2606
+all3           beta_Aclow_minus_KR  0.2934  0.2186  0.3683  0.2242  0.2258  0.3442  0.3880
+all1      ctrl_mean_Aclow_minus_KR 10.6700  8.6476 12.6925 10.1249 11.3660  9.9120 11.2772
+all1       mut_mean_Aclow_minus_KR 27.8633 25.9426 29.7839 26.6074 28.1863 28.0328 28.6266
+all1                  beta_between  2.6114  2.2315  2.9913  2.6279  2.4799  2.8282  2.5385
+all1               beta_gain_Aclow  0.7175  0.6389  0.7960  0.6608  0.7153  0.7445  0.7498
+all1 beta_between_minus_gain_Aclow  1.8939  1.4895  2.2983  1.9671  1.7646  2.0837  1.7886
+all1                  beta_gain_KR  0.4046  0.3336  0.4756  0.3802  0.4993  0.3620  0.3682
+all1    beta_between_minus_gain_KR  2.2068  1.7972  2.6164  2.2478  1.9806  2.4662  2.1702
+all1           beta_Aclow_minus_KR  0.3129  0.2382  0.3876  0.2807  0.2160  0.3825  0.3816
+all5      ctrl_mean_Aclow_minus_KR 10.6885  8.2511 13.1258 10.1951 11.4083 10.0217 11.1288
+all5       mut_mean_Aclow_minus_KR 28.0014 25.7507 30.2521 26.8073 28.1846 28.3337 28.6799
+all5                  beta_between  2.6198  2.1748  3.0648  2.6294  2.4705  2.8272  2.5771
+all5               beta_gain_Aclow  0.7275  0.6379  0.8170  0.7536  0.7350  0.7253  0.6995
+all5 beta_between_minus_gain_Aclow  1.8923  1.4056  2.3790  1.8758  1.7355  2.1020  1.8776
+all5                  beta_gain_KR  0.4449  0.3741  0.5157  0.3496  0.5098  0.4222  0.4949
+all5    beta_between_minus_gain_KR  2.1749  1.7159  2.6339  2.2798  1.9608  2.4050  2.0822
+all5           beta_Aclow_minus_KR  0.2826  0.2022  0.3630  0.4040  0.2252  0.3030  0.2046
+2026-12-19 04:12:32.809403+00:00 complete
+affine.tsv: OK
+boundary.tsv: OK
+dnmt1.tsv: OK
+pure_specificity.tsv: OK
+residual.tsv: OK
+tet_panel.tsv: OK
+tet_plot.tsv: OK
+tet.pdf: OK
+tet.png: OK
+balanced/dnmt3a.tsv: OK
+balanced/fits.tsv: OK
+balanced/flank_qc.tsv: OK
+balanced/profiles.tsv: OK
+compare/core.tsv: OK
+compare/correlations.tsv: OK
+compare/strand.tsv: OK
+counts/counts.tsv: OK
+counts/qc.tsv: OK
+counts/totals.tsv: OK
+hairpin/DNMT1.tsv: OK
+hairpin/DNMT3A.tsv: OK
+hairpin/contexts.tsv: OK
+hairpin/fits.tsv: OK
+hairpin/quality.tsv: OK
+hairpin/transfer.tsv: OK
+rates/all.tsv: OK
+rates/assay_concordance.tsv: OK
+rates/base_nonCGI.tsv: OK
+rates/disjoint.tsv: OK
+rates/dyad_nonCGI.tsv: OK
+rates/expanded_nonCGI.tsv: OK
+rates/fig6a_checks.tsv: OK
+rates/quartets.tsv: OK
+Sat Dec 19 04:12:33 UTC 2026
+exit status 0

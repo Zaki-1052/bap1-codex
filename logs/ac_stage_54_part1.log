@@ -1,0 +1,39 @@
+2026-12-19T03:51:05Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/ac_staged.py H3K27ac_late --threads 7 --accessions SRR37101554 
+99c240e85515f0030282b0918ca3254cd331cbe0ebf4307c2cfd65ea9daf9fc9  research/investigations/masking/ac_staged.py
+2026-12-19T03:51:07.256622+00:00 reuse SRR37101554 c7d5ce1eaa5633204a5c31093756205c5cf745adf7b5fd5b0a95801dffceaf67 73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320
+2026-12-19T03:51:07.333226+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T03:51:07.333416+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T03:51:07.603492+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T03:51:07.646492+00:00 processing SRR37101554 H3K27acLateMut3 pairs 29708568
+2026-12-19T03:51:07.646723+00:00 space 59.10802459716797
+2026-12-19T03:51:41.474946+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 7 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101554/0011.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101554/0011.trim2.fq.gz
+2026-12-19T03:51:41.498426+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101554/0011.bin
+1305151 reads; of these:
+  1305151 (100.00%) were paired; of these:
+    88839 (6.81%) aligned concordantly 0 times
+    1028471 (78.80%) aligned concordantly exactly 1 time
+    187841 (14.39%) aligned concordantly >1 times
+    ----
+    88839 pairs aligned concordantly 0 times; of these:
+      51322 (57.77%) aligned discordantly 1 time
+    ----
+    37517 pairs aligned 0 times concordantly or discordantly; of these:
+      75034 mates make up the pairs; of these:
+        53773 (71.66%) aligned 0 times
+        9096 (12.12%) aligned exactly 1 time
+        12165 (16.21%) aligned >1 times
+97.94% overall alignment rate
+2026-12-19T03:59:28.024357+00:00 status 0 0 0011
+2026-12-19T03:59:28.186244+00:00 done SRR37101554 {'chunk': '0011', 'sha256': 'd7e82ebbecb1b17af0ad8e2d10e9f1e6560dd15d00b4d71f8b93767aeee37fac', 'all_pairs': 1305151, 'proper': 1216312, 'autosomes': 1158332, 'mapq30': 1036220, 'sex_x': 47913, 'sex_y': 786, 'disagree_tlen': 0}
+2026-12-19T03:59:28.186935+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 7 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101554/0012.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101554/0012.trim2.fq.gz
+2026-12-19T03:59:28.194812+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101554/0012.bin

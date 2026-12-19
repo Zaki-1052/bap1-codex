@@ -1,0 +1,22 @@
+--- match.py
++++ match.py
+@@ -127,18 +127,10 @@
+     return extra,add
+ 
+ 
+-def fit(name,model,subset=None):
++def fit(name,model):
+     panel,regions,_=ANALYSES[name]
+     full=roster(panel)
+     t,valid,dna=measurements(full,regions)
+-    if subset is not None:
+-        assert name=="sides" and subset in ["solo","nearby"] and model=="dna"
+-        tile=data(t,"tile")
+-        included=tile.isolated.eq(subset=="solo").to_numpy()
+-        valid[valid]=included
+-        t=t[included].reset_index(drop=True)
+-        dna={band:values[included] for band,values in dna.items()}
+-        name=subset
+     x,m,k,rotations,common,meta=design(panel,full)
+     x=x.loc[valid].reset_index(drop=True)
+     for col in ['tri_c','tri_d']:

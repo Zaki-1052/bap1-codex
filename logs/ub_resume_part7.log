@@ -1,0 +1,45 @@
+2026-12-19T00:44:05Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/fragments/align.py --threads 5 --marks H2AK119ub 
+97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b  research/investigations/fragments/align.py
+2026-12-19T00:44:06.677961+00:00 library 20.0.0 2.3.5 pairs 20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862 reference /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10
+2026-12-19T00:44:06.678115+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T00:44:06.879473+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T00:44:06.932006+00:00 processing SRR37101568 H2AK119ubLateMut1 pairs 42345607
+2026-12-19T00:44:07.762912+00:00 verified previous output SRR37101568
+2026-12-19T00:44:07.763034+00:00 processing SRR37101574 H2AK119ubLateCtrl2 pairs 45293455
+2026-12-19T00:44:08.641219+00:00 verified previous output SRR37101574
+2026-12-19T00:44:08.641342+00:00 processing SRR37101573 H2AK119ubLateCtrl3 pairs 49863000
+2026-12-19T00:44:09.504045+00:00 verified previous output SRR37101573
+2026-12-19T00:44:09.504171+00:00 processing SRR37101572 H2AK119ubLateCtrl4 pairs 46082773
+2026-12-19T00:44:10.320001+00:00 verified previous output SRR37101572
+2026-12-19T00:44:10.320129+00:00 processing SRR37101565 H2AK119ubLateMut4 pairs 54134169
+2026-12-19T00:44:11.263126+00:00 verified previous output SRR37101565
+2026-12-19T00:44:11.263247+00:00 processing SRR37101570 H2AK119ubLateCtrl5 pairs 35193390
+2026-12-19T00:44:11.901109+00:00 verified previous output SRR37101570
+2026-12-19T00:44:11.901229+00:00 processing SRR37101564 H2AK119ubLateMut5 pairs 31110737
+2026-12-19T00:44:12.434443+00:00 verified previous output SRR37101564
+2026-12-19T00:44:12.434565+00:00 processing SRR37101569 H2AK119ubLateCtrl6 pairs 32318095
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/fragments/align.py", line 212, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/fragments/align.py", line 210, in main
+    for r in rows.itertuples():collect(r,args.threads)
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/fragments/align.py", line 160, in collect
+    log("space",free())
+                ^^^^^^
+  File "/data2/codex/research/investigations/fragments/align.py", line 39, in free
+    if gb<72:raise RuntimeError(f"disk space {gb:.2f} GiB")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: disk space 70.57 GiB
+exit 1 at 2026-12-19T00:44:12Z

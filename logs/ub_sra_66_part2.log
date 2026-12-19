@@ -1,0 +1,16 @@
+2026-12-19T03:50:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/ub_archive.py SRR37101566 --threads 5 
+e720355a98b576cd49046115d12a87b67a251dfcd81aa86f4cd3a9166bb44e1e  research/investigations/masking/ub_archive.py
+2026-12-19T03:50:17.616648+00:00 lab index /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 align.py 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b sharing 45d2db41d50c8943dd3057966240870bb4bd776f579d292d8c98862b4a50fc69 public metadata dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142
+2026-12-19T03:51:14.140705+00:00 verified stored normalized mates SRR37101566
+2026-12-19T03:51:14.140949+00:00 space for trim 59.122802734375 7.608924507535995
+2026-12-19T03:51:15.017637+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/fragments/SRR37101566/in1.fq.gz -I /data2/codex/work/scratch/fragments/SRR37101566/in2.fq.gz -o /data2/codex/work/scratch/fragments/SRR37101566/trim1.fq.gz -O /data2/codex/work/scratch/fragments/SRR37101566/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/fragments/SRR37101566/fastp.json --html /data2/codex/work/scratch/fragments/SRR37101566/fastp.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+

@@ -1,0 +1,23 @@
+2026-12-19T04:57:09Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/regulatory_dna/geography.py 
+66f57360298e96bfbf66c6480b01996d278b8739d62fb075c63694aaf0e76331  research/investigations/regulatory_dna/geography.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+acquisition /data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+checked shared columns 64 (131550, 188)
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/regulatory_dna/geography.py", line 145, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/regulatory_dna/geography.py", line 89, in run
+    for tag,spec,sel,group,features in stages(z):
+                                       ^^^^^^^^^
+  File "/data2/codex/research/investigations/regulatory_dna/geography.py", line 51, in stages
+    ub=(x.ub_gain&~x.ub_loss).values
+                   ^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'ub_loss'. Did you mean: 'ac_loss'?
+exit 1 at 2026-12-19T04:57:31Z

@@ -1,0 +1,84 @@
+2026-12-19T05:05:47Z
+cwd /data2/codex
+run nice -n 1 /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/cortical_check.py 
+5f9ff43e8bd56bce82ec64413c2aa439708e66b72ff0deae5db16376ed1841ec  research/investigations/direction/cortical_check.py
+Main A fits reconstructed over both tissues, all classes and effects.
+          first            second    contrast  value     lo     hi
+    cortex_gain   cerebellum_gain late_effect -0.330 -0.360 -0.300
+    cortex_gain   cerebellum_gain interaction -0.216 -0.259 -0.173
+cerebellum_gain cerebellum_stable late_effect -0.518 -0.566 -0.470
+cerebellum_gain cerebellum_stable interaction -0.213 -0.261 -0.165
+cerebellum_gain   cerebellum_loss late_effect -0.451 -0.541 -0.361
+cerebellum_gain   cerebellum_loss interaction -0.195 -0.293 -0.096
+    cortex_gain     cortex_stable late_effect -0.875 -0.913 -0.837
+    cortex_gain     cortex_stable interaction -0.449 -0.481 -0.418
+    cortex_gain       cortex_loss late_effect -0.857 -0.895 -0.819
+    cortex_gain       cortex_loss interaction -0.469 -0.511 -0.426
+                                      title  pooled     series
+gsm                                                           
+GSM6346236     MethylC-seq_P39_Control_rep1     2.0  GSE141587
+GSM6346237     MethylC-seq_P39_Control_rep2     2.0  GSE141587
+GSM6346238  MethylC-seq_P39_Dnmt3a_cKO_rep1     2.0  GSE141587
+GSM6346239  MethylC-seq_P39_Dnmt3a_cKO_rep2     2.0  GSE141587
+GSM5050891      MethylC-seq_P0_Control_rep1     1.0  GSE141587
+GSM5050892      MethylC-seq_P0_Control_rep2     1.0  GSE141587
+GSM5050893      MethylC-seq_P0_Control_rep3     1.0  GSE141587
+GSM5050894      MethylC-seq_P0_Control_rep4     1.0  GSE141587
+GSM5050895      MethylC-seq_P0_Control_rep5     1.0  GSE141587
+GSM5050896      MethylC-seq_P0_Control_rep6     1.0  GSE141587
+GSM5050897   MethylC-seq_P0_Dnmt3a_cKO_rep1     1.0  GSE141587
+GSM5050898   MethylC-seq_P0_Dnmt3a_cKO_rep2     1.0  GSE141587
+normal rankings 91f936870b60516af0472cfcc42214371c63819cd592493899bd8fe540d0f7f2 {'size': {1: 3513, 2: 3512, 3: 3512, 4: 3512, 5: 3512}, 'min': {1: -5.02707916, 2: -4.144221142, 3: -3.952409891, 4: -3.556307607, 5: -2.909543567}, 'max': {1: -4.144252316, 2: -3.952437785, 3: -3.55656828, 4: -2.909546223, 5: 2.5098421}}
+Pandas support checked chr1
+Pandas support checked chr2
+Pandas support checked chr3
+Pandas support checked chr4
+Pandas support checked chr5
+Pandas support checked chr6
+Pandas support checked chr7
+Pandas support checked chr8
+Pandas support checked chr9
+Pandas support checked chr10
+Pandas support checked chr11
+Pandas support checked chr12
+Pandas support checked chr13
+Pandas support checked chr14
+Pandas support checked chr15
+Pandas support checked chr16
+Pandas support checked chr17
+Pandas support checked chr18
+Pandas support checked chr19
+split     tissue       stage    library  sites  mean_T   slope
+   11     cortex  P0_control GSM5050892 871766 36.7187  0.2285
+   11     cortex  P0_control GSM5050894 871766 36.6162  0.2806
+   11     cortex  P0_control GSM5050896 871766 36.3619  0.4258
+   11     cortex   P0_mutant GSM5050897 871766 35.2610 -0.1743
+   11     cortex   P0_mutant GSM5050898 871766 34.8256 -0.1747
+   11     cortex P39_control GSM6346237 871766 71.5031  1.1478
+   11     cortex  P39_mutant GSM6346238 871766 27.7527 -0.0522
+   11     cortex  P39_mutant GSM6346239 871766 27.4749 -0.0602
+   11 cerebellum  P0_control GSM5050892 640305 48.1110  0.0877
+   11 cerebellum  P0_control GSM5050894 640305 47.9681  0.1201
+   11 cerebellum  P0_control GSM5050896 640305 47.5944  0.2470
+   11 cerebellum   P0_mutant GSM5050897 640305 47.2429 -0.2213
+   11 cerebellum   P0_mutant GSM5050898 640305 46.5332 -0.2230
+   11 cerebellum P39_control GSM6346237 640305 63.4575  0.8576
+   11 cerebellum  P39_mutant GSM6346238 640305 32.2107 -0.0380
+   11 cerebellum  P39_mutant GSM6346239 640305 32.0377 -0.0036
+   22     cortex  P0_control GSM5050891 805835 34.9740  0.2525
+   22     cortex  P0_control GSM5050893 805835 34.8126  0.2381
+   22     cortex  P0_control GSM5050895 805835 35.4025  0.3983
+   22     cortex   P0_mutant GSM5050897 805835 34.7734 -0.1629
+   22     cortex   P0_mutant GSM5050898 805835 34.1445 -0.1612
+   22     cortex P39_control GSM6346236 805835 73.1677  1.1213
+   22     cortex  P39_mutant GSM6346238 805835 27.0140 -0.0576
+   22     cortex  P39_mutant GSM6346239 805835 26.6838 -0.0579
+   22 cerebellum  P0_control GSM5050891 621240 47.1803  0.0885
+   22 cerebellum  P0_control GSM5050893 621240 47.1698  0.0812
+   22 cerebellum  P0_control GSM5050895 621240 47.1164  0.2031
+   22 cerebellum   P0_mutant GSM5050897 621240 47.0306 -0.2241
+   22 cerebellum   P0_mutant GSM5050898 621240 46.3299 -0.2141
+   22 cerebellum P39_control GSM6346236 621240 64.2222  0.8201
+   22 cerebellum  P39_mutant GSM6346238 621240 31.9549 -0.0311
+   22 cerebellum  P39_mutant GSM6346239 621240 31.7779  0.0084
+exit 0 at 2026-12-19T05:11:11Z

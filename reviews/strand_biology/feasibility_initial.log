@@ -1,0 +1,17 @@
+2026-12-19 04:16:28.101176+00:00 3.12.16 2.3.5 2.3.3
+rates.tsv.gz c527eda4e4b965964313d3e3d442ded9ec3fb0fbc23948f58921a0b9a23f23c1
+rates_by_screen.tsv.gz 26104bf8ccd146573a7488b03dbd5ddd4851b2db33ff1a5920c4462250a637bb
+TypeError: only length-1 arrays can be converted to Python scalars
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/strand_biology/feasibility.py", line 78, in <module>
+    run(p.parse_args())
+  File "/data2/codex/research/reviews/strand_biology/feasibility.py", line 62, in run
+    joint=witness(np.r_[100-tf,rates.favored.values[1:]],np.r_[100-to,rates.other.values[1:]],together)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/strand_biology/feasibility.py", line 25, in witness
+    joints[0,1]=b[1:]*(t1-together)/t1
+    ~~~~~~^^^^^
+ValueError: setting an array element with a sequence.

@@ -1,0 +1,78 @@
+2026-12-18T22:44:04Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/remap.py H2AK119ub_late --threads 7 --accessions SRR37101568 SRR37101574 SRR37101573 SRR37101572 SRR37101565 
+73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320  research/investigations/masking/remap.py
+2026-12-18T22:44:05.818950+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-18T22:44:05.819152+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-18T22:44:05.972715+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-18T22:44:06.001723+00:00 processing SRR37101568 H2AK119ubLateMut1 pairs 42345607
+2026-12-18T22:44:06.001992+00:00 space 81.25059127807617
+2026-12-18T22:44:06.010228+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/masking/fragments/SRR37101568/in1.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101568/H2AK119ubLateMut1R1.fastq.gz.1
+2026-12-18T22:44:06.030217+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/masking/fragments/SRR37101568/in2.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101568/H2AK119ubLateMut1R2.fastq.gz.1
+2026-12-18T22:45:24.914528+00:00 in1.fq.gz verified 2114379471 d615f28a622f4d4f02b7602c282840a8
+2026-12-18T22:45:31.218000+00:00 in2.fq.gz verified 2157923175 49b2bd296583dd011a81d813c32d65d0
+2026-12-18T22:45:31.219739+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/masking/fragments/SRR37101568/in1.fq.gz -I /data2/codex/work/scratch/masking/fragments/SRR37101568/in2.fq.gz -o /data2/codex/work/scratch/masking/fragments/SRR37101568/trim1.fq.gz -O /data2/codex/work/scratch/masking/fragments/SRR37101568/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/masking/fragments/SRR37101568/fastp.json --html /data2/codex/work/scratch/masking/fragments/SRR37101568/fastp.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Nextera_LMP_Read2_External_Adapter
+GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 42345607
+total bases: 4276906307
+Q20 bases: 4147972062(96.9853%)
+Q30 bases: 3958302711(92.5506%)
+Q40 bases: 3958302711(92.5506%)
+
+Read2 before filtering:
+total reads: 42345607
+total bases: 4276906307
+Q20 bases: 4116567084(96.251%)
+Q30 bases: 3913291226(91.4982%)
+Q40 bases: 3913291226(91.4982%)
+
+Read1 after filtering:
+total reads: 41167709
+total bases: 3571196997
+Q20 bases: 3511710108(98.3343%)
+Q30 bases: 3390480252(94.9396%)
+Q40 bases: 3390480252(94.9396%)
+
+Read2 after filtering:
+total reads: 41167709
+total bases: 3571027733
+Q20 bases: 3522897370(98.6522%)
+Q30 bases: 3431157018(96.0832%)
+Q40 bases: 3431157018(96.0832%)
+
+Filtering result:
+reads passed filter: 82335418
+reads failed due to low quality: 1399988
+reads failed due to too many N: 16158
+reads failed due to too short: 939650
+reads with adapter trimmed: 29795525
+bases trimmed due to adapters: 1159487791
+
+Duplication rate: 5.71767%
+
+Insert size peak (evaluated by paired-end reads): 0
+
+JSON report: /data2/codex/work/scratch/masking/fragments/SRR37101568/fastp.json
+HTML report: /data2/codex/work/scratch/masking/fragments/SRR37101568/fastp.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/masking/fragments/SRR37101568/in1.fq.gz -I /data2/codex/work/scratch/masking/fragments/SRR37101568/in2.fq.gz -o /data2/codex/work/scratch/masking/fragments/SRR37101568/trim1.fq.gz -O /data2/codex/work/scratch/masking/fragments/SRR37101568/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/masking/fragments/SRR37101568/fastp.json --html /data2/codex/work/scratch/masking/fragments/SRR37101568/fastp.html 
+fastp v1.0.1, time used: 471 seconds
+2026-12-18T22:53:40.076613+00:00 trimmed SRR37101568 chunks ['0001', '0002', '0003', '0004', '0005', '0006', '0007', '0008', '0009', '0010', '0011', '0012', '0013', '0014', '0015', '0016'] pairs 41167709
+2026-12-18T22:53:40.609492+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 7 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101568/0001.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101568/0001.trim2.fq.gz
+2026-12-18T22:53:40.620121+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101568/0001.bin

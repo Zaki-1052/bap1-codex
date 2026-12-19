@@ -1,0 +1,431 @@
+{
+  "Q1": {
+    "original_query": "(\"cerebellar granule\" OR \"granule cells\" OR \"granule neurons\") AND (Dnmt3a OR \"Dnmt3a_cKO\" OR Tet3 OR \"Neurod1-Cre\") AND \"Mus musculus\"[Organism]",
+    "count": "21",
+    "retmax": "21",
+    "retstart": "0",
+    "idlist": [
+      "200330143",
+      "200127847",
+      "200127845",
+      "200108480",
+      "200072700",
+      "200074401",
+      "200074400",
+      "303639889",
+      "303639888",
+      "303639887",
+      "303639886",
+      "303639885",
+      "303639884",
+      "302901342",
+      "302901341",
+      "302901340",
+      "302901339",
+      "301868597",
+      "301868596",
+      "301868595",
+      "301868594"
+    ],
+    "translationset": [
+      {
+        "from": "Dnmt3a",
+        "to": "Dnmt3a[All Fields]"
+      }
+    ],
+    "translationstack": [
+      {
+        "term": "\"cerebellar granule\"[All Fields]",
+        "field": "All Fields",
+        "count": "830",
+        "explode": "N"
+      },
+      {
+        "term": "\"granule cells\"[All Fields]",
+        "field": "All Fields",
+        "count": "1537",
+        "explode": "N"
+      },
+      "OR",
+      {
+        "term": "\"granule neurons\"[All Fields]",
+        "field": "All Fields",
+        "count": "745",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      {
+        "term": "Dnmt3a[All Fields]",
+        "field": "All Fields",
+        "count": "12950",
+        "explode": "N"
+      },
+      {
+        "term": "Tet3[All Fields]",
+        "field": "All Fields",
+        "count": "4230",
+        "explode": "N"
+      },
+      "OR",
+      {
+        "term": "\"Neurod1-Cre\"[All Fields]",
+        "field": "All Fields",
+        "count": "118",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      "AND",
+      {
+        "term": "\"Mus musculus\"[Organism]",
+        "field": "Organism",
+        "count": "2826259",
+        "explode": "Y"
+      },
+      "AND"
+    ],
+    "querytranslation": "(\"cerebellar granule\"[All Fields] OR \"granule cells\"[All Fields] OR \"granule neurons\"[All Fields]) AND (Dnmt3a[All Fields] OR Tet3[All Fields] OR \"Neurod1-Cre\"[All Fields]) AND \"Mus musculus\"[Organism]",
+    "errorlist": {
+      "phrasesnotfound": [
+        "Dnmt3a_cKO"
+      ],
+      "fieldsnotfound": []
+    },
+    "warninglist": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"Dnmt3a_cKO\""
+      ],
+      "outputmessages": []
+    }
+  },
+  "Q2": {
+    "original_query": "(cerebellum OR cerebellar) AND Dnmt3a AND \"Mus musculus\"[Organism]",
+    "count": "26",
+    "retmax": "26",
+    "retstart": "0",
+    "idlist": [
+      "200225372",
+      "200147899",
+      "200147898",
+      "200095626",
+      "200067292",
+      "200060077",
+      "200060070",
+      "200062594",
+      "304448514",
+      "304448493",
+      "304448473",
+      "304448470",
+      "304448469",
+      "304448468",
+      "304448456",
+      "304448452",
+      "301643933",
+      "301643932",
+      "301643931",
+      "301643930",
+      "301464562",
+      "301464561",
+      "301464560",
+      "301464559",
+      "301464558",
+      "301464557"
+    ],
+    "translationset": [
+      {
+        "from": "cerebellum",
+        "to": "\"cerebellum\"[MeSH Terms] OR cerebellum[All Fields]"
+      },
+      {
+        "from": "cerebellar",
+        "to": "\"cerebellum\"[MeSH Terms] OR cerebellar[All Fields]"
+      },
+      {
+        "from": "Dnmt3a",
+        "to": "Dnmt3a[All Fields]"
+      }
+    ],
+    "translationstack": [
+      {
+        "term": "\"cerebellum\"[MeSH Terms]",
+        "field": "MeSH Terms",
+        "count": "58435",
+        "explode": "Y"
+      },
+      {
+        "term": "cerebellum[All Fields]",
+        "field": "All Fields",
+        "count": "59857",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      {
+        "term": "\"cerebellum\"[MeSH Terms]",
+        "field": "MeSH Terms",
+        "count": "58435",
+        "explode": "Y"
+      },
+      {
+        "term": "cerebellar[All Fields]",
+        "field": "All Fields",
+        "count": "10413",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      "OR",
+      "GROUP",
+      {
+        "term": "Dnmt3a[All Fields]",
+        "field": "All Fields",
+        "count": "12950",
+        "explode": "N"
+      },
+      "AND",
+      {
+        "term": "\"Mus musculus\"[Organism]",
+        "field": "Organism",
+        "count": "2826259",
+        "explode": "Y"
+      },
+      "AND"
+    ],
+    "querytranslation": "((\"cerebellum\"[MeSH Terms] OR cerebellum[All Fields]) OR (\"cerebellum\"[MeSH Terms] OR cerebellar[All Fields])) AND Dnmt3a[All Fields] AND \"Mus musculus\"[Organism]"
+  },
+  "Q3": {
+    "original_query": "(\"granule cells\" OR \"granule neuron\" OR \"granule cell\") AND (bisulfite OR WGBS OR methylc OR oxbs) AND \"Mus musculus\"[Organism]",
+    "count": "21",
+    "retmax": "21",
+    "retstart": "0",
+    "idlist": [
+      "200329502",
+      "200329815",
+      "200095628",
+      "200095599",
+      "200035856",
+      "200035854",
+      "100001261",
+      "309705186",
+      "309705185",
+      "309705184",
+      "309705183",
+      "302517049",
+      "302517048",
+      "302517047",
+      "302517046",
+      "302517045",
+      "302517044",
+      "300876616",
+      "300876615",
+      "300876614",
+      "300876613"
+    ],
+    "translationset": [
+      {
+        "from": "bisulfite",
+        "to": "\"hydrogen sulfite\"[All Fields] OR bisulfite[All Fields]"
+      }
+    ],
+    "translationstack": [
+      {
+        "term": "\"granule cells\"[All Fields]",
+        "field": "All Fields",
+        "count": "1537",
+        "explode": "N"
+      },
+      {
+        "term": "\"granule neuron\"[All Fields]",
+        "field": "All Fields",
+        "count": "540",
+        "explode": "N"
+      },
+      "OR",
+      {
+        "term": "\"granule cell\"[All Fields]",
+        "field": "All Fields",
+        "count": "1710",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      {
+        "term": "\"hydrogen sulfite\"[All Fields]",
+        "field": "All Fields",
+        "count": "31572",
+        "explode": "N"
+      },
+      {
+        "term": "bisulfite[All Fields]",
+        "field": "All Fields",
+        "count": "31571",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      {
+        "term": "WGBS[All Fields]",
+        "field": "All Fields",
+        "count": "8881",
+        "explode": "N"
+      },
+      "OR",
+      {
+        "term": "methylc[All Fields]",
+        "field": "All Fields",
+        "count": "1549",
+        "explode": "N"
+      },
+      "OR",
+      {
+        "term": "oxbs[All Fields]",
+        "field": "All Fields",
+        "count": "2046",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      "AND",
+      {
+        "term": "\"Mus musculus\"[Organism]",
+        "field": "Organism",
+        "count": "2826259",
+        "explode": "Y"
+      },
+      "AND"
+    ],
+    "querytranslation": "(\"granule cells\"[All Fields] OR \"granule neuron\"[All Fields] OR \"granule cell\"[All Fields]) AND ((\"hydrogen sulfite\"[All Fields] OR bisulfite[All Fields]) OR WGBS[All Fields] OR methylc[All Fields] OR oxbs[All Fields]) AND \"Mus musculus\"[Organism]"
+  },
+  "Q4": {
+    "original_query": "\"MeCP2 nuclear dynamics\" OR \"MeCP2 nuclear dynamics in live neurons\" OR \"NeuroD1-EGFP-Rpl10a-JP241\"",
+    "count": "27",
+    "retmax": "27",
+    "retstart": "0",
+    "idlist": [
+      "200095628",
+      "200095627",
+      "200095622",
+      "200095600",
+      "200095599",
+      "200095583",
+      "200051334",
+      "100000570",
+      "302519478",
+      "302519477",
+      "302519476",
+      "302519369",
+      "302519368",
+      "302519367",
+      "302517053",
+      "302517052",
+      "302517051",
+      "302517050",
+      "302517049",
+      "302517048",
+      "302517047",
+      "302517046",
+      "302517045",
+      "302517044",
+      "302516769",
+      "302516768",
+      "302516767"
+    ],
+    "translationset": [
+      {
+        "from": "MeCP2",
+        "to": "MeCP2[All Fields]"
+      },
+      {
+        "from": "neurons",
+        "to": "\"neurons\"[MeSH Terms] OR neurons[All Fields]"
+      }
+    ],
+    "translationstack": [
+      {
+        "term": "MeCP2[All Fields]",
+        "field": "All Fields",
+        "count": "10407",
+        "explode": "N"
+      },
+      {
+        "term": "nuclear[All Fields]",
+        "field": "All Fields",
+        "count": "107801",
+        "explode": "N"
+      },
+      "AND",
+      {
+        "term": "dynamics[All Fields]",
+        "field": "All Fields",
+        "count": "32814",
+        "explode": "N"
+      },
+      "AND",
+      "GROUP",
+      {
+        "term": "MeCP2[All Fields]",
+        "field": "All Fields",
+        "count": "10407",
+        "explode": "N"
+      },
+      {
+        "term": "nuclear[All Fields]",
+        "field": "All Fields",
+        "count": "107801",
+        "explode": "N"
+      },
+      "AND",
+      {
+        "term": "dynamics[All Fields]",
+        "field": "All Fields",
+        "count": "32814",
+        "explode": "N"
+      },
+      "AND",
+      {
+        "term": "live[All Fields]",
+        "field": "All Fields",
+        "count": "176060",
+        "explode": "N"
+      },
+      "AND",
+      {
+        "term": "\"neurons\"[MeSH Terms]",
+        "field": "MeSH Terms",
+        "count": "270332",
+        "explode": "Y"
+      },
+      {
+        "term": "neurons[All Fields]",
+        "field": "All Fields",
+        "count": "228885",
+        "explode": "N"
+      },
+      "OR",
+      "GROUP",
+      "AND",
+      "GROUP",
+      "OR",
+      {
+        "term": "\"NeuroD1-EGFP-Rpl10a-JP241\"[All Fields]",
+        "field": "All Fields",
+        "count": "25",
+        "explode": "N"
+      },
+      "OR"
+    ],
+    "querytranslation": "(MeCP2[All Fields] AND nuclear[All Fields] AND dynamics[All Fields]) OR (MeCP2[All Fields] AND nuclear[All Fields] AND dynamics[All Fields] AND live[All Fields] AND (\"neurons\"[MeSH Terms] OR neurons[All Fields])) OR \"NeuroD1-EGFP-Rpl10a-JP241\"[All Fields]",
+    "warninglist": {
+      "phrasesignored": [
+        "in"
+      ],
+      "quotedphrasesnotfound": [
+        "\"MeCP2 nuclear dynamics\"",
+        "\"MeCP2 nuclear dynamics in live neurons\""
+      ],
+      "outputmessages": []
+    }
+  }
+}

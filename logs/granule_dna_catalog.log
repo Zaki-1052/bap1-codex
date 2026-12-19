@@ -1,0 +1,16 @@
+2026-12-19T02:48:54Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/granule_dna/catalog.py 
+89d956776ad03696f602c6bd49020d2e99a2d40cea6dd0588c9671628badd308  research/investigations/granule_dna/catalog.py
+GSE329502.soft 32393590 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE329502&targ=all&form=text&view=full f108f1193796a5d150d1320fc6349ec67d92267cab980bb7dae9b5710514e435
+sra.xml 127726 https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR38318573,SRR38318574,SRR38318575,SRR38318576,SRR38318577,SRR38318578,SRR38318579,SRR38318580&retmode=xml 538dd2362a22bf860fa5486d3da39876731d6f01f9429e35d29b32cceda8ba43
+ena.tsv 2468 https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1459361&result=read_run&fields=run_accession,sample_alias,experiment_accession,read_count,base_count,fastq_bytes,fastq_md5,fastq_ftp f8cc1c3034b1db96f671ba93e4bc6cd7e0d1e0dfb23d8496866b4f18ab801636
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/granule_dna/catalog.py", line 112, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/granule_dna/catalog.py", line 99, in main
+    assert list(b.run)==SRA and b.groupby('gsm').size().eq(2).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T02:49:05Z

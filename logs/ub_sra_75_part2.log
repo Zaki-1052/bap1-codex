@@ -1,0 +1,144 @@
+2026-12-19T04:05:04Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/ub_archive.py SRR37101575 --threads 5 
+e720355a98b576cd49046115d12a87b67a251dfcd81aa86f4cd3a9166bb44e1e  research/investigations/masking/ub_archive.py
+2026-12-19T04:05:06.474378+00:00 lab index /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 align.py 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b sharing 45d2db41d50c8943dd3057966240870bb4bd776f579d292d8c98862b4a50fc69 public metadata dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142
+verified SRR37101575 48 63236124 15ef46c28f15ce097ee084e87907a40908b26bb37dd54ce6ca4143cfc3b379c4
+2026-12-19T04:06:29.297355+00:00 post-trim GiB 61.21052551269531
+2026-12-19T04:06:29.297430+00:00 processing SRR37101575 H2AK119ubLateCtrl1 pairs 64989482
+2026-12-19T04:06:29.297550+00:00 space 61.21052551269531
+2026-12-19T04:07:25.865768+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0008.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0008.trim2.fq.gz
+2026-12-19T04:07:25.894579+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0008.bin
+3000173 reads; of these:
+  3000173 (100.00%) were paired; of these:
+    1359169 (45.30%) aligned concordantly 0 times
+    1526149 (50.87%) aligned concordantly exactly 1 time
+    114855 (3.83%) aligned concordantly >1 times
+    ----
+    1359169 pairs aligned concordantly 0 times; of these:
+      5508 (0.41%) aligned discordantly 1 time
+    ----
+    1353661 pairs aligned 0 times concordantly or discordantly; of these:
+      2707322 mates make up the pairs; of these:
+        2548303 (94.13%) aligned 0 times
+        149483 (5.52%) aligned exactly 1 time
+        9536 (0.35%) aligned >1 times
+57.53% overall alignment rate
+2026-12-19T04:15:38.612262+00:00 status 0 0 0008
+2026-12-19T04:15:38.832565+00:00 done SRR37101575 {'chunk': '0008', 'sha256': '29927cc626196586b6b0b502c976188458c822454577b73cf56dfca71f18e547', 'all_pairs': 3000173, 'proper': 1641004, 'autosomes': 1573714, 'mapq30': 1482581, 'sex_x': 62437, 'sex_y': 2977, 'disagree_tlen': 0}
+2026-12-19T04:15:38.833251+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0009.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0009.trim2.fq.gz
+2026-12-19T04:15:38.866395+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0009.bin
+3000248 reads; of these:
+  3000248 (100.00%) were paired; of these:
+    1363675 (45.45%) aligned concordantly 0 times
+    1522755 (50.75%) aligned concordantly exactly 1 time
+    113818 (3.79%) aligned concordantly >1 times
+    ----
+    1363675 pairs aligned concordantly 0 times; of these:
+      6127 (0.45%) aligned discordantly 1 time
+    ----
+    1357548 pairs aligned 0 times concordantly or discordantly; of these:
+      2715096 mates make up the pairs; of these:
+        2549443 (93.90%) aligned 0 times
+        155836 (5.74%) aligned exactly 1 time
+        9817 (0.36%) aligned >1 times
+57.51% overall alignment rate
+2026-12-19T04:23:33.916749+00:00 status 0 0 0009
+2026-12-19T04:23:34.127432+00:00 done SRR37101575 {'chunk': '0009', 'sha256': 'aeeb728c2a39e4ffa5bdf9355a2662b53e39f766687cb8eb440550be0f2f94d2', 'all_pairs': 3000248, 'proper': 1636573, 'autosomes': 1569479, 'mapq30': 1478614, 'sex_x': 62294, 'sex_y': 2926, 'disagree_tlen': 0}
+2026-12-19T04:23:34.128281+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0010.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0010.trim2.fq.gz
+2026-12-19T04:23:34.134428+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0010.bin
+3000084 reads; of these:
+  3000084 (100.00%) were paired; of these:
+    1364371 (45.48%) aligned concordantly 0 times
+    1521864 (50.73%) aligned concordantly exactly 1 time
+    113849 (3.79%) aligned concordantly >1 times
+    ----
+    1364371 pairs aligned concordantly 0 times; of these:
+      6128 (0.45%) aligned discordantly 1 time
+    ----
+    1358243 pairs aligned 0 times concordantly or discordantly; of these:
+      2716486 mates make up the pairs; of these:
+        2550072 (93.87%) aligned 0 times
+        156450 (5.76%) aligned exactly 1 time
+        9964 (0.37%) aligned >1 times
+57.50% overall alignment rate
+2026-12-19T04:32:03.073516+00:00 status 0 0 0010
+2026-12-19T04:32:03.274989+00:00 done SRR37101575 {'chunk': '0010', 'sha256': '02254b268f8b855f7321fd5cd98004cd180fd42678719e6c31b9bceeae692b2a', 'all_pairs': 3000084, 'proper': 1635713, 'autosomes': 1568828, 'mapq30': 1478075, 'sex_x': 62087, 'sex_y': 2876, 'disagree_tlen': 0}
+2026-12-19T04:32:03.291788+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0011.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0011.trim2.fq.gz
+2026-12-19T04:32:03.310731+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0011.bin
+3000191 reads; of these:
+  3000191 (100.00%) were paired; of these:
+    1365663 (45.52%) aligned concordantly 0 times
+    1521217 (50.70%) aligned concordantly exactly 1 time
+    113311 (3.78%) aligned concordantly >1 times
+    ----
+    1365663 pairs aligned concordantly 0 times; of these:
+      6095 (0.45%) aligned discordantly 1 time
+    ----
+    1359568 pairs aligned 0 times concordantly or discordantly; of these:
+      2719136 mates make up the pairs; of these:
+        2552642 (93.88%) aligned 0 times
+        156675 (5.76%) aligned exactly 1 time
+        9819 (0.36%) aligned >1 times
+57.46% overall alignment rate
+2026-12-19T04:40:10.738170+00:00 status 0 0 0011
+2026-12-19T04:40:10.924808+00:00 done SRR37101575 {'chunk': '0011', 'sha256': '30e2a12bc41742eb7e45e87f08ffbf79b35a44e1900c0123c8fec73d5bbcfb9d', 'all_pairs': 3000191, 'proper': 1634528, 'autosomes': 1568193, 'mapq30': 1477620, 'sex_x': 61541, 'sex_y': 2904, 'disagree_tlen': 0}
+2026-12-19T04:40:10.942576+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0012.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0012.trim2.fq.gz
+2026-12-19T04:40:10.963167+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0012.bin
+3000118 reads; of these:
+  3000118 (100.00%) were paired; of these:
+    1366466 (45.55%) aligned concordantly 0 times
+    1520388 (50.68%) aligned concordantly exactly 1 time
+    113264 (3.78%) aligned concordantly >1 times
+    ----
+    1366466 pairs aligned concordantly 0 times; of these:
+      6073 (0.44%) aligned discordantly 1 time
+    ----
+    1360393 pairs aligned 0 times concordantly or discordantly; of these:
+      2720786 mates make up the pairs; of these:
+        2554824 (93.90%) aligned 0 times
+        156081 (5.74%) aligned exactly 1 time
+        9881 (0.36%) aligned >1 times
+57.42% overall alignment rate
+2026-12-19T04:47:17.170225+00:00 status 0 0 0012
+2026-12-19T04:47:17.380433+00:00 done SRR37101575 {'chunk': '0012', 'sha256': '6b2a65b9b05254d3057c79954c380e93e171fde8c3112c981c8c4ac794ad426e', 'all_pairs': 3000118, 'proper': 1633652, 'autosomes': 1567226, 'mapq30': 1476566, 'sex_x': 61652, 'sex_y': 2903, 'disagree_tlen': 0}
+2026-12-19T04:47:17.389550+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0013.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0013.trim2.fq.gz
+2026-12-19T04:47:17.410442+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0013.bin
+3000051 reads; of these:
+  3000051 (100.00%) were paired; of these:
+    1367066 (45.57%) aligned concordantly 0 times
+    1519706 (50.66%) aligned concordantly exactly 1 time
+    113279 (3.78%) aligned concordantly >1 times
+    ----
+    1367066 pairs aligned concordantly 0 times; of these:
+      6849 (0.50%) aligned discordantly 1 time
+    ----
+    1360217 pairs aligned 0 times concordantly or discordantly; of these:
+      2720434 mates make up the pairs; of these:
+        2549475 (93.72%) aligned 0 times
+        160885 (5.91%) aligned exactly 1 time
+        10074 (0.37%) aligned >1 times
+57.51% overall alignment rate
+2026-12-19T04:54:58.222583+00:00 status 0 0 0013
+2026-12-19T04:54:58.407620+00:00 done SRR37101575 {'chunk': '0013', 'sha256': '9d4ab18584b12834e70827649543a616110f434de9fbc5546a9714f676e940d9', 'all_pairs': 3000051, 'proper': 1632985, 'autosomes': 1566935, 'mapq30': 1475896, 'sex_x': 61213, 'sex_y': 2873, 'disagree_tlen': 0}
+2026-12-19T04:54:58.438138+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0014.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0014.trim2.fq.gz
+2026-12-19T04:54:58.450519+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0014.bin
+3000049 reads; of these:
+  3000049 (100.00%) were paired; of these:
+    1365423 (45.51%) aligned concordantly 0 times
+    1521794 (50.73%) aligned concordantly exactly 1 time
+    112832 (3.76%) aligned concordantly >1 times
+    ----
+    1365423 pairs aligned concordantly 0 times; of these:
+      6942 (0.51%) aligned discordantly 1 time
+    ----
+    1358481 pairs aligned 0 times concordantly or discordantly; of these:
+      2716962 mates make up the pairs; of these:
+        2547008 (93.74%) aligned 0 times
+        159729 (5.88%) aligned exactly 1 time
+        10225 (0.38%) aligned >1 times
+57.55% overall alignment rate
+2026-12-19T05:02:40.852922+00:00 status 0 0 0014
+2026-12-19T05:02:41.042321+00:00 done SRR37101575 {'chunk': '0014', 'sha256': '3feb2e2a36b883ae93bae2ce3dc68725f25f2b87c7e403a6f5f11515be787319', 'all_pairs': 3000049, 'proper': 1634626, 'autosomes': 1568653, 'mapq30': 1478336, 'sex_x': 61189, 'sex_y': 2872, 'disagree_tlen': 0}
+2026-12-19T05:02:41.063134+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101575/0015.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101575/0015.trim2.fq.gz
+2026-12-19T05:02:41.078434+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101575/0015.bin

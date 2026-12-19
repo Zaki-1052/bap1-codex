@@ -1,0 +1,32 @@
+2026-12-19T02:47:03Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/ub_archive.py SRR37101566 --threads 5 
+e720355a98b576cd49046115d12a87b67a251dfcd81aa86f4cd3a9166bb44e1e  research/investigations/masking/ub_archive.py
+2026-12-19T02:47:05.322726+00:00 lab index /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 align.py 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b sharing 45d2db41d50c8943dd3057966240870bb4bd776f579d292d8c98862b4a50fc69 public metadata dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142
+2026-12-19T02:47:05.424078+00:00 space for archive and both mates 69.80909729003906 13.227528349822387
+2026-12-19T02:47:05.503239+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 3600 --output /data2/codex/work/scratch/fragments/SRR37101566/SRR37101566.sra https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37101566/SRR37101566
+2026-12-19T02:49:48.839637+00:00 SRR37101566.sra verified 3804763609 36fcc089221db42940935699f1341ed0
+2026-12-19T02:49:48.839755+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-validate /data2/codex/work/scratch/fragments/SRR37101566/SRR37101566.sra
+2026-12-19T02:50:04 vdb-validate.3.4.1 info: Database 'SRR37101566.sra' metadata: md5 ok
+2026-12-19T02:50:04 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-19T02:50:04 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-19T02:50:06 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-19T02:50:23 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-19T02:50:24 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-19T02:50:24 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-19T02:50:24 vdb-validate.3.4.1 info: Database 'SRR37101566.sra' is consistent
+/home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis fastq-dump --split-spot --skip-technical --stdout --readids /data2/codex/work/scratch/fragments/SRR37101566/SRR37101566.sra
+Read 66507715 spots for /data2/codex/work/scratch/fragments/SRR37101566/SRR37101566.sra
+Written 66507715 spots for /data2/codex/work/scratch/fragments/SRR37101566/SRR37101566.sra
+Converted 66507715 validated complete pairs
+2026-12-19T03:27:04.463325+00:00 verified conversion receipt SRR37101566 {'source': {'accession': 'SRR37101566', 'original_pairs': 66507715, 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'converter': '735fb773b05e1f9c2a154a02fa5f24f65d9cd747b341fea8e83106fbeacc1889'}, 'route': 'normalized_sra', 'archive_md5': '36fcc089221db42940935699f1341ed0', 'files': {'in1.fq.gz': {'bytes': 3072742144, 'sha256': '6c4225526f92c7027aa9a154fbfb06ad837edbc012ec5a2433fdbde02e1cc747'}, 'in2.fq.gz': {'bytes': 3211888994, 'sha256': '0649da28da6e657274c453f7725d02b8145ad7c85664a567d2d00ae32c84bca1'}}}
+2026-12-19T03:27:05.492163+00:00 space for trim 62.51276779174805 7.608924507535995
+2026-12-19T03:27:05.492909+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/fragments/SRR37101566/in1.fq.gz -I /data2/codex/work/scratch/fragments/SRR37101566/in2.fq.gz -o /data2/codex/work/scratch/fragments/SRR37101566/trim1.fq.gz -O /data2/codex/work/scratch/fragments/SRR37101566/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/fragments/SRR37101566/fastp.json --html /data2/codex/work/scratch/fragments/SRR37101566/fastp.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+

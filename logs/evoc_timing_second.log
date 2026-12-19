@@ -1,0 +1,55 @@
+2026-12-19T04:35:58Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/investigations/evoc_strands/check_timing.R 
+46444b6f2344a18b6fdf8953446222fa8487b4423f173a87368cd622205312de  research/investigations/evoc_strands/check_timing.R
+   i j sex      mode     n  estimate    difference
+1  1 1   F     other 62871 -423.3678 -4.547474e-13
+2  1 1   F corrected 62871 -474.5003  5.115908e-13
+3  1 1   F       raw 62871 -545.4961  0.000000e+00
+4  1 1   M     other 62871 -393.5577  5.684342e-14
+5  1 1   M corrected 62871 -356.2190 -5.684342e-14
+6  1 1   M       raw 62871 -425.2453  1.136868e-13
+7  1 2   F     other 60392 -351.7464 -1.705303e-13
+8  1 2   F corrected 60392 -367.7909  0.000000e+00
+9  1 2   F       raw 60392 -389.3879  1.136868e-13
+10 1 2   M     other 60392 -167.1919  8.526513e-14
+11 1 2   M corrected 60392 -228.1028  1.989520e-13
+12 1 2   M       raw 60392 -283.1455 -1.705303e-13
+13 2 1   F     other 63767 -397.5247  2.842171e-13
+14 2 1   F corrected 63767 -357.3972 -1.705303e-13
+15 2 1   F       raw 63767 -446.0313 -1.136868e-13
+16 2 1   M     other 63767 -449.8989  1.136868e-13
+17 2 1   M corrected 63767 -419.4544  3.979039e-13
+18 2 1   M       raw 63767 -475.1275 -1.705303e-13
+19 2 2   F     other 61470 -369.5834  3.979039e-13
+20 2 2   F corrected 61470 -360.9777  1.136868e-13
+21 2 2   F       raw 61470 -387.6285 -5.684342e-14
+22 2 2   M     other 61470 -147.5134 -2.842171e-13
+23 2 2   M corrected 61470 -205.4282  0.000000e+00
+24 2 2   M       raw 61470 -272.5461 -3.410605e-13
+       mode  estimate
+1 corrected -346.2338
+2     other -337.5480
+3       raw -403.0760
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+exit 0 at 2026-12-19T04:36:35Z

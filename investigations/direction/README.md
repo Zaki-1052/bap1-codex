@@ -1,6 +1,8 @@
 <!-- investigations/direction/README.md -->
 # The preferred strand of a CpG depends on how the region developed
 
+**Update.** The pilot below led to a prediction in the [deep adult EM-seq pools](../em_strands/README.md) and a subsequent [evoC test at both ages](../evoc_strands/README.md). Both held. The external [cerebellar](../cerebellar_dnmt/README.md) and [cortical](cortex.md) writer deletions ask a different question. This page records what was known *before* those follow-ups.
+
 **A strand that looks like a good substrate for both methylation and oxidation carries more modified CG than the opposite strand where total modification normally rises. It carries less where the total falls.** This comparison holds between the same sequences in independent mouse cerebellar methylomes. It also occurs when the two measurements come from a single normal granule nucleus.
 
 An [exploratory Bap1 result](#the-bap1-pilot) follows from the normal comparison. At sites of normal gain, the strand preference associated with the DNMT3A biochemical measurements is weaker in both pilot mutant mice. The normal effect is much better established. In particular, the pilot has four mice, uneven coverage and uncertain cell composition.
@@ -52,7 +54,7 @@ The reduction in absolute strand separation at the older age could be partly mec
 
 ## The Bap1 pilot
 
-**The association with a directional DNMT3A score is weaker in both adult mutant comparisons.** This is an exploratory observation in four mice. The main lab evoC data cannot test a strand difference directly. The much larger group of normally gaining sites, including moderate scores, is useful because a subset defined by two strong score thresholds has few paired calls in the pilot.
+**The association with a directional DNMT3A score is weaker in both adult mutant comparisons.** This is an exploratory observation in four mice. The original merged evoC export could not test a strand difference directly. The much larger group of normally gaining sites, including moderate scores, is useful because a subset defined by two strong score thresholds has few paired calls in the pilot.
 
 ![Pilot WGBS estimates and negative controls](figures/pilot.png)
 

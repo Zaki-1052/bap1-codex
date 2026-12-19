@@ -1,0 +1,68 @@
+2026-12-19T04:05:04Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/ub_archive.py SRR37101566 --threads 5 
+e720355a98b576cd49046115d12a87b67a251dfcd81aa86f4cd3a9166bb44e1e  research/investigations/masking/ub_archive.py
+2026-12-19T04:05:06.175000+00:00 lab index /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 align.py 97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b sharing 45d2db41d50c8943dd3057966240870bb4bd776f579d292d8c98862b4a50fc69 public metadata dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142
+2026-12-19T04:05:54.061062+00:00 verified stored normalized mates SRR37101566
+2026-12-19T04:05:54.061298+00:00 space for trim 59.1043815612793 7.608924507535995
+2026-12-19T04:05:54.652285+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/fragments/SRR37101566/in1.fq.gz -I /data2/codex/work/scratch/fragments/SRR37101566/in2.fq.gz -o /data2/codex/work/scratch/fragments/SRR37101566/trim1.fq.gz -O /data2/codex/work/scratch/fragments/SRR37101566/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/fragments/SRR37101566/fastp.json --html /data2/codex/work/scratch/fragments/SRR37101566/fastp.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 66507715
+total bases: 6717279215
+Q20 bases: 6611043566(98.4185%)
+Q30 bases: 6462862585(96.2125%)
+Q40 bases: 6462862585(96.2125%)
+
+Read2 before filtering:
+total reads: 66507715
+total bases: 6717279215
+Q20 bases: 6549395044(97.5007%)
+Q30 bases: 6317506220(94.0486%)
+Q40 bases: 6317506220(94.0486%)
+
+Read1 after filtering:
+total reads: 65372566
+total bases: 6192899719
+Q20 bases: 6141228007(99.1656%)
+Q30 bases: 6037071390(97.4838%)
+Q40 bases: 6037071390(97.4838%)
+
+Read2 after filtering:
+total reads: 65372566
+total bases: 6192468188
+Q20 bases: 6118336392(98.8029%)
+Q30 bases: 5969753611(96.4035%)
+Q40 bases: 5969753611(96.4035%)
+
+Filtering result:
+reads passed filter: 130745132
+reads failed due to low quality: 1298408
+reads failed due to too many N: 11040
+reads failed due to too short: 960850
+reads with adapter trimmed: 24887371
+bases trimmed due to adapters: 838809852
+
+Duplication rate: 17.1211%
+
+Insert size peak (evaluated by paired-end reads): 145
+
+JSON report: /data2/codex/work/scratch/fragments/SRR37101566/fastp.json
+HTML report: /data2/codex/work/scratch/fragments/SRR37101566/fastp.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/fragments/SRR37101566/in1.fq.gz -I /data2/codex/work/scratch/fragments/SRR37101566/in2.fq.gz -o /data2/codex/work/scratch/fragments/SRR37101566/trim1.fq.gz -O /data2/codex/work/scratch/fragments/SRR37101566/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --split_by_lines 12000000 --json /data2/codex/work/scratch/fragments/SRR37101566/fastp.json --html /data2/codex/work/scratch/fragments/SRR37101566/fastp.html 
+fastp v1.0.1, time used: 1652 seconds
+2026-12-19T04:34:32.154292+00:00 trimmed SRR37101566 chunks ['0001', '0002', '0003', '0004', '0005', '0006', '0007', '0008', '0009', '0010', '0011', '0012', '0013', '0014', '0015', '0016', '0017', '0018', '0019', '0020', '0021', '0022', '0023', '0024'] pairs 65372566
+verified SRR37101566 48 65372566 0c6558a9e16675f5a7db269631139953402617a72efc5ad96fd6d68d6f24d4db
+2026-12-19T04:35:36.202707+00:00 post-trim GiB 67.14931106567383
+2026-12-19T04:35:36.205649+00:00 processing SRR37101566 H2AK119ubLateMut3 pairs 66507715
+2026-12-19T04:35:36.205807+00:00 space 67.14931106567383
+2026-12-19T04:36:38.812345+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/fragments/SRR37101566/0001.trim1.fq.gz -2 /data2/codex/work/scratch/fragments/SRR37101566/0001.trim2.fq.gz
+2026-12-19T04:36:38.838986+00:00 /data2/codex/work/retained/fragments/pairs - /data2/codex/work/scratch/fragments/SRR37101566/0001.bin

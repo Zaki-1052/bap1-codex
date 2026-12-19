@@ -1,9 +1,15 @@
 <!-- investigations/regulatory_dna/README.md -->
-# Two groups of regions acquire the same DNA profile in normal development and diverge in Bap1 mutants
+# Two groups with similar normal DNA levels diverge in Bap1 mutants
 
 **In controls the two groups start near 31% modified CG and reach 64%. In adult mutants one ends near 55% and the other near 69%.** Almost the entire 13.22-point separation of their genotype effects is in 5mCG. Both groups have *less* 5hmCG than the corresponding controls. Loss of 5hmCG need not imply the same change in the overall amount of DNA modification.
 
 I started with two groups of disjoint 500 bp windows where total modified CG normally rises by at least 20 points. The earlier [unmatched contrast](../direction/mixture.md) was almost 17 points but the starting amounts differed appreciably. Now I weight the groups to similar **normal DNA profiles at both ages** and check how similar they are in new control pools. The regions are defined by differing responses of chromatin in adult mutants. The groups are markers of the response, without established causal order.
+
+![Matched control and mutant measurements, pairs and sensitivity](figures/matched.png)
+
+[PDF](figures/matched.pdf) · [Groups and controls](results/figure_groups.tsv) · [Individual pairs](results/figure_individual_pairs.tsv.gz) · [Plot code](figure.py) · [Two collections and absolute frequencies](replication.md) · [Matching H2AK119ub and genomic position](geography.md) · [Independent audit](../../reviews/match_audit/README.md).
+
+Panel D shows the mean of two adult sex-specific effects for each of 2,433 matched pairs. The color requires the indicated directions separately in **both** sexes. Only 978 pairs met the strict joint direction and 48 met its reverse. In 1,779 pairs the first effect was lower than the second in both sexes. The pairs come from a separate one-to-one match with a remaining H imbalance. The better-matched means in panels A–C use overlap weights.
 
 ## What was matched?
 
@@ -41,7 +47,7 @@ Several other measurements can identify the kinds of loci where the two response
 | Adult ATAC change | −8.24 [−9.02, −7.46] | 848 |
 | Other chromatin changes, excluding the three defining the groups | −4.73 [−6.10, −3.37] | 480 |
 
-The initial row and the first numerical comparison differ slightly from the full population. Even after matching these levels, **the assigned chromatin groups still differ in the outcome**. Similar mean H2AK119ub shifts alone do little to close it. H2AK119ub is a relative signal in the central kb. Raw-count verification across genome references is underway. We have not yet isolated a common *increase* or *unchanged H2AK119ub* at every individual location.
+The initial row and the first numerical comparison differ slightly from the full population. Even after matching these levels, **the assigned chromatin groups still differ in the outcome**. Similar mean H2AK119ub shifts alone do little to close it. H2AK119ub is a relative signal in the central kb. The [new test within H2AK119ub gains](geography.md) requires a local increase in each region and balances the two groups on the size of that increase. See the separate [reference audit](../masking/README.md) for raw-count checks.
 
 The final adjustment includes early chromatin genotype contrasts, H3K36me2, adult H3K27me3, H3K27me1 and H2A.Z responses. The final group means for the total genotype effect are −5.15 and −0.41. The opposite signs seen at equal normal DNA levels do not extend to every conditional comparison. These differences in estimates can reflect overlap, selection or adjusting for the response itself. They do not estimate how much of the phenotype is mediated by a specific event. Adding six Hi-C PC1 and regional RNA measurements on an additional coverage subset changes the residual difference from −4.84 to −4.81. This is an adjustment for coarse genomic context. It cannot establish what happens at a particular contacting element or transcript.
 
@@ -51,4 +57,4 @@ Within increases of RING1B, increasing H3K4me3 as well identifies **6.32 points 
 
 ## Why this matters
 
-A change in total modification and a change in its composition can have distinct relationships with local chromatin. The [deep EM assay](../em_strands/README.md) shows a reduced difference between DNA strands at both kinds of locations, despite opposite shifts in total modified CG. [External mature and immature references](../../reviews/mixture_critique/README.md) constrain cell mixture explanations for the *unmatched* comparison. That argument and the matching here address separate alternatives. The present comparison is a first conditional analysis. Tests under independent chromatin nominations, additional normal ages and more specific genomic contexts are still needed.
+A change in total modification and a change in its composition can have distinct relationships with local chromatin. The [deep EM assay](../em_strands/README.md) shows a reduced difference between DNA strands at both kinds of locations, despite opposite shifts in total modified CG. [External mature and immature references](../../reviews/mixture_critique/README.md) constrain cell mixture explanations for the *unmatched* comparison. That argument and the matching here address separate alternatives. The [second measurement](../../reviews/match_audit/README.md) on the same mice gives −13.33 points in EM-seq versus −13.45 in evoC on identical sampled CpGs. [Nominations in independent chromatin collections](replication.md) retain group separation. The new [geographic and signal checks](geography.md) further constrain a purely regional explanation. None isolates causal order.

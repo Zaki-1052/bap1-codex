@@ -1,0 +1,22 @@
+2026-12-19T04:19:19Z
+cwd /data2/codex
+run nice -n 1 /data2/codex/work/environments/astra/bin/python -u research/investigations/granule_dna/tail.py --workers 8 
+30d2900e9e1fcc64235261de27c275465f4dca2efe3210c432ada4392944f50a  research/investigations/granule_dna/tail.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/granule_dna/tail.py", line 82, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/granule_dna/tail.py", line 51, in run
+    assert not transfer(x,y) and x.exists() and y.exists()
+               ^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/granule_dna/tail.py", line 25, in transfer
+    fun=libc.renameat2
+        ^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/ctypes/__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/ctypes/__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: /data2/codex/work/environments/astra/bin/python: undefined symbol: renameat2
+exit 1 at 2026-12-19T04:19:23Z

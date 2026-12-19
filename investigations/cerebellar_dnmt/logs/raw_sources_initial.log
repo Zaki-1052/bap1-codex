@@ -1,0 +1,21 @@
+Sat Dec 19 04:28:54 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u raw_sources.py
+fetch https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/004/SRR1930024/SRR1930024_1.fastq.gz
+GSM1643930 SRR1930024 1 f686afd3dd23547f807e4cd94f0846bb
+@SRR1930024.1 1/1
+AGTAAAGAAAAAATGTTATTAGTTGTGTTATCGTTTACGATTTTTTTTGTTTTGATTTTTTTAGTAATATTAGTTTTTATTCGGTGTAGTAGCGTATAGGGTATAACGGTATTAATATTTTGGATATTAAGGGGGGTTTAGAGAATTATT
++
+ABAAAFFFFFFFGGGGGGGGGGHGHHGHHHHHHHHGHHGFHHGHHGGGGHHHHHGHHHHHGGHHHHHHHHHHGGHHHGHHHHHHGGFHHHHHHGFGGHHGHHGHHHHGGGEFHHHHHHHHHHGHHHHHHHHGHGGGGGGGFFGFFFFFFF
+fetch https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/004/SRR1930024/SRR1930024_2.fastq.gz
+curl: (18) transfer closed with 67197037 bytes remaining to read
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/cerebellar_dnmt/raw_sources.py", line 45, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/cerebellar_dnmt/raw_sources.py", line 30, in main
+    subprocess.run(['curl','--fail','--silent','--show-error','--location','--max-filesize',size,
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl', '--fail', '--silent', '--show-error', '--location', '--max-filesize', '166932784', '--connect-timeout', '15', '--max-time', '360', '--retry', '2', '--output', PosixPath('/data2/codex/work/scratch/cerebellar_dnmt/SRR1930024_2.fastq.part'), 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/004/SRR1930024/SRR1930024_2.fastq.gz']' returned non-zero exit status 18.
+exit 1
+Sat Dec 19 04:33:58 UTC 2026

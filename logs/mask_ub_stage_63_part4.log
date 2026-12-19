@@ -1,0 +1,39 @@
+2026-12-19T04:43:44Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/remap_shared.py H2AK119ub_late --threads 6 --accessions SRR37101563 
+e05882bb376c0ec84d2e1bad225af45ed39c54f8471c91d8908d9f6e801a8e15  research/investigations/masking/remap_shared.py
+2026-12-19T04:43:46.342846+00:00 staged reads SRR37101563 00a9d9f6d4ffaa13f82bb12e473fa889f0b0dfc508041d30f55f36fa2dd1864d base 73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320
+2026-12-19T04:43:46.530502+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T04:43:46.530704+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T04:43:46.724069+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T04:43:46.751581+00:00 processing SRR37101563 H2AK119ubLateMut6 pairs 26543925
+2026-12-19T04:43:46.751805+00:00 space 62.837528228759766
+2026-12-19T04:44:21.338066+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 6 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101563/0003.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101563/0003.trim2.fq.gz
+2026-12-19T04:44:21.358548+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101563/0003.bin
+3000216 reads; of these:
+  3000216 (100.00%) were paired; of these:
+    70387 (2.35%) aligned concordantly 0 times
+    2660013 (88.66%) aligned concordantly exactly 1 time
+    269816 (8.99%) aligned concordantly >1 times
+    ----
+    70387 pairs aligned concordantly 0 times; of these:
+      46200 (65.64%) aligned discordantly 1 time
+    ----
+    24187 pairs aligned 0 times concordantly or discordantly; of these:
+      48374 mates make up the pairs; of these:
+        31849 (65.84%) aligned 0 times
+        8535 (17.64%) aligned exactly 1 time
+        7990 (16.52%) aligned >1 times
+99.47% overall alignment rate
+2026-12-19T05:07:17.963093+00:00 status 0 0 0003
+2026-12-19T05:07:18.309948+00:00 done SRR37101563 {'chunk': '0003', 'sha256': '1d434750ce12cd76d8a219042e4b62e215c74419c0ff0332bf0bb28e73f2fe78', 'all_pairs': 3000216, 'proper': 2929829, 'autosomes': 2832991, 'mapq30': 2686575, 'sex_x': 92135, 'sex_y': 898, 'disagree_tlen': 0}
+2026-12-19T05:07:18.310641+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 6 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101563/0004.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101563/0004.trim2.fq.gz
+2026-12-19T05:07:18.322421+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101563/0004.bin

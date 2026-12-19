@@ -1,0 +1,73 @@
+2026-12-19T04:57:40Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/regulatory_dna/geography.py 
+4c59cd3e310e3cc1ac37c6e60dd23eaf9ba2471e179eb8aa7a07324fd1289899  research/investigations/regulatory_dna/geography.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+acquisition /data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+checked shared columns 64 (131550, 188)
+{'early': 1, 'adult': 1, 'test_sex': 'F', 'direction': 'gain'} 26 0
+{'early': 1, 'adult': 1, 'test_sex': 'M', 'direction': 'gain'} 52 0
+{'early': 1, 'adult': 2, 'test_sex': 'F', 'direction': 'gain'} 78 0
+{'early': 1, 'adult': 2, 'test_sex': 'M', 'direction': 'gain'} 104 0
+{'early': 2, 'adult': 1, 'test_sex': 'F', 'direction': 'gain'} 130 0
+{'early': 2, 'adult': 1, 'test_sex': 'M', 'direction': 'gain'} 156 0
+{'early': 2, 'adult': 2, 'test_sex': 'F', 'direction': 'gain'} 182 0
+{'early': 2, 'adult': 2, 'test_sex': 'M', 'direction': 'gain'} 208 0
+endpoint             hmc_adult  mc_adult  total_P12_ctrl  total_adult  total_adult_ctrl  total_interaction    ub_c    ub_d
+scope      model                                                                                                          
+high       ATAC        -1.4211   -9.3882         -0.4936     -10.8114           -0.0833            -7.9383  0.0000 -0.0000
+           DNA         -1.1102  -16.2253          0.1028     -17.3789           -0.3296           -13.7786  0.2750 -0.1104
+           Ub          -1.0735  -14.6501         -0.0088     -15.7678           -0.3243           -12.7235  0.0000  0.0000
+           WT          -1.1045  -11.7272         -0.1663     -12.8660           -0.1846            -9.7161  0.0000 -0.0000
+           local       -0.2057   -3.8795          0.2213      -4.0119           -1.1309            -2.8106  0.0045 -0.0005
+imaging    DNA         -0.9678  -12.2741          0.0598     -13.2684           -0.0873           -10.8825  0.2309 -0.0906
+           Ub          -0.8536  -11.0269          0.1177     -11.9027           -0.1125            -9.8864  0.0000 -0.0000
+           local       -0.8694   -3.6647         -0.0032      -4.5593            0.1392            -3.9833  0.0000 -0.0000
+           normal3D    -1.0276  -10.7079          0.0431     -11.7578            0.0066            -9.7486  0.0000 -0.0000
+           regional    -1.7535  -10.3922          0.0377     -12.1758           -0.0184           -10.4804  0.0000 -0.0000
+peaks      ATAC        -1.5262   -8.5841         -0.1114     -10.0600           -0.0557            -7.0163  0.0000  0.0000
+           DNA         -1.4429  -15.3980          0.0745     -16.8566           -0.2144           -13.3643  0.3020 -0.1312
+           Ub          -1.2815  -13.5261          0.0640     -14.8184           -0.1821           -11.8730  0.0000  0.0000
+           WT          -1.3072  -10.9003         -0.1228     -12.2180            0.0628            -8.9702  0.0000  0.0000
+           local       -1.2463   -4.8247         -0.1976      -6.0106            0.1442            -3.9944  0.0000 -0.0000
+rise       ATAC        -1.7300   -8.6622         -0.1099     -10.3655           -0.0345            -7.0819  0.0000 -0.0000
+           DNA         -1.4453  -15.4014          0.1184     -16.8755           -0.2596           -13.2698  0.2944 -0.1241
+           Ub          -1.3068  -13.5650          0.1030     -14.8969           -0.2155           -11.8348  0.0000  0.0000
+           WT          -1.3418  -11.0464         -0.0568     -12.4089           -0.0420            -8.8340  0.0000 -0.0000
+           local       -1.9632   -4.6054         -0.2631      -6.5251            0.1007            -4.6915  0.0000 -0.0000
+same_200kb DNA         -1.7883  -10.1285          0.0566     -11.9356            0.0687           -10.1530  0.1754 -0.0594
+           Ub          -1.5955   -9.5600          0.0962     -11.1674            0.0898            -9.6612  0.0000 -0.0000
+           raw         -1.8652  -14.0615        -10.3312     -15.9554           -6.9982           -14.1790  0.2036 -0.0994
+same_gene  DNA         -1.9792  -10.5333         -0.0567     -12.5310           -0.0867           -10.4073  0.1545 -0.0541
+           Ub          -1.8589  -10.1114         -0.0295     -11.9860           -0.0609           -10.1264  0.0000 -0.0000
+           raw         -2.0295  -14.0755        -10.2480     -16.1377           -7.7580           -13.9492  0.1970 -0.1202
+                     ess_case  ess_control
+scope      model                          
+high       ATAC          58.3         66.1
+           DNA          261.5        363.0
+           Ub           224.5        286.6
+           WT           112.8        141.0
+           local         14.6         16.0
+imaging    DNA         2001.5       2807.3
+           Ub          1879.7       2446.9
+           local        477.4        686.1
+           normal3D    1795.1       2298.1
+           regional    1516.2       1920.3
+peaks      ATAC         121.3        156.1
+           DNA          496.2        625.2
+           Ub           423.5        499.8
+           WT           217.3        266.6
+           local         47.4         71.4
+rise       ATAC         101.9        131.4
+           DNA          422.1        554.5
+           Ub           359.4        438.6
+           WT           187.6        234.5
+           local         34.2         44.8
+same_200kb DNA          702.3        893.1
+           Ub           633.5        817.1
+           raw         1179.6       1506.7
+same_gene  DNA          378.0        512.7
+           Ub           359.5        476.6
+           raw          597.3        813.3
+exit 0 at 2026-12-19T04:58:34Z

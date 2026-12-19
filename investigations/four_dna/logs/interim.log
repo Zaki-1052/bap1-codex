@@ -1,0 +1,135 @@
+2026-12-19T04:45:32Z
+cwd /data2/codex/research/investigations/four_dna
+python /data2/codex/work/environments/astra/bin/python
+script interim.py
+4c51cfdca75c5848f315d63306c50d5e9be2be930e3a48493764d02c52800fa8  run.sh
+6a03fb1f2537f4b6d0efaf64b3461d51b9a090ec4a8ea4db0e6c8592ef0530e0  brief.py
+768981a7184d6bab090a4ff22a2ee6d135cc3095f795c58fe5e8e097a5d38ad3  effects.py
+d41c5f04aee3986e1b9f968541c2561894d0b886df6bd781ab3f4ae37eff7061  inputs.py
+651189c8a7e52b7409e6838573e439aa36572ad4c5940dc230a86e47b46cfec4  interim.py
+6f9573747679a08390544330dcdeda536b306f3e091ef8401b1181c939614180  match.py
+ce1dd722b52ef5731770f2cdaadd5690d9234b76cd48dcffd22a9924753980dc  verify.py
+6f75a5a9835f1f0e6ca5ee7d3b13d7738e866dd4884c6635a76c4ac5d2179cec  ../polycomb/code/cross_design.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 20.0.0 1.18.1
+prior comparisons 1620                              value        chr_lo        chr_hi       pool_lo       pool_hi
+program band                                                                              
+genes   distant_body  4.468600e-09  4.639062e-09  4.985694e-09  4.728925e-09  4.945946e-09
+        flank         4.824464e-09  4.845901e-09  4.955474e-09  4.982205e-09  4.838114e-09
+        gene          4.654382e-09  4.995584e-09  4.982098e-09  4.836494e-09  4.790918e-09
+        window        4.669708e-09  4.992767e-09  4.991406e-09  4.539331e-09  4.849564e-09
+main    flank         4.793289e-09  4.988493e-09  4.837716e-09  4.934389e-09  4.784731e-09
+        window        4.956782e-09  4.804704e-09  4.834320e-09  4.804097e-09  4.841855e-09
+analysis                      band   contrast        form  value  chr_lo  chr_hi     b1     b2
+    main                    window discordant           T -0.134  -1.378   1.109 -0.106 -0.162
+    main                    window discordant           M  0.164  -0.771   1.098  0.182  0.145
+    main                    window discordant           H -0.301  -0.687   0.086 -0.298 -0.303
+    main                    window discordant share_group -0.496  -0.941  -0.052 -0.532 -0.460
+    main                    window concordant           T  1.189   0.372   2.006  1.025  1.353
+    main                    window concordant           M  0.075  -0.501   0.651 -0.012  0.163
+    main                    window concordant           H  1.118   0.781   1.456  1.032  1.205
+    main                    window concordant share_group  1.351   0.951   1.750  1.311  1.391
+   genes                    window discordant           T  0.455  -0.849   1.759  0.527  0.383
+   genes                    window discordant           M  0.636  -0.216   1.487  0.529  0.742
+   genes                    window discordant           H -0.174  -0.991   0.642 -0.008 -0.341
+   genes                    window discordant share_group -0.656  -1.609   0.297 -0.393 -0.920
+   genes                    window concordant           T  1.027  -0.609   2.663  0.875  1.179
+   genes                    window concordant           M  0.220  -0.999   1.440 -0.006  0.446
+   genes                    window concordant           H  0.796  -0.157   1.748  0.847  0.744
+   genes                    window concordant share_group  0.697  -0.427   1.822  0.978  0.417
+   sides                    window discordant           T -0.125  -1.379   1.128 -0.096 -0.155
+   sides                    window discordant           M  0.162  -0.764   1.088  0.174  0.151
+   sides                    window discordant           H -0.291  -0.693   0.110 -0.281 -0.302
+   sides                    window discordant share_group -0.483  -0.908  -0.058 -0.505 -0.461
+   sides                    window concordant           T  1.147   0.352   1.941  0.981  1.313
+   sides                    window concordant           M  0.036  -0.494   0.566 -0.053  0.125
+   sides                    window concordant           H  1.114   0.768   1.460  1.027  1.202
+   sides                    window concordant share_group  1.379   1.003   1.755  1.338  1.420
+   sides                      tile discordant           T  0.746   0.207   1.285  0.778  0.714
+   sides                      tile discordant           M  1.047   0.525   1.569  1.068  1.027
+   sides                      tile discordant           H -0.300  -0.595  -0.004 -0.285 -0.314
+   sides                      tile discordant share_group -0.564  -0.887  -0.241 -0.558 -0.570
+   sides                      tile concordant           T  0.260  -0.197   0.716  0.230  0.289
+   sides                      tile concordant           M  0.053  -0.422   0.527  0.060  0.045
+   sides                      tile concordant           H  0.212  -0.029   0.453  0.172  0.252
+   sides                      tile concordant share_group  0.190  -0.121   0.500  0.148  0.232
+   sides         tile_minus_window discordant           T  0.872  -0.088   1.831  0.874  0.869
+   sides         tile_minus_window discordant           M  0.885   0.180   1.590  0.894  0.876
+   sides         tile_minus_window discordant           H -0.008  -0.366   0.350 -0.004 -0.012
+   sides         tile_minus_window discordant share_group -0.081  -0.451   0.289 -0.053 -0.109
+   sides         tile_minus_window concordant           T -0.887  -1.435  -0.339 -0.751 -1.024
+   sides         tile_minus_window concordant           M  0.017  -0.423   0.456  0.113 -0.080
+   sides         tile_minus_window concordant           H -0.902  -1.283  -0.522 -0.855 -0.950
+   sides         tile_minus_window concordant share_group -1.189  -1.591  -0.788 -1.191 -1.188
+  remote                    window discordant           T  0.597  -0.556   1.750  0.683  0.510
+  remote                    window discordant           M  0.586  -0.273   1.445  0.478  0.694
+  remote                    window discordant           H  0.016  -0.727   0.759  0.200 -0.168
+  remote                    window discordant share_group -0.402  -1.444   0.639 -0.120 -0.685
+  remote                    window concordant           T  0.986  -0.558   2.531  0.925  1.048
+  remote                    window concordant           M  0.208  -0.928   1.344  0.102  0.313
+  remote                    window concordant           H  0.767  -0.160   1.694  0.788  0.747
+  remote                    window concordant share_group  0.671  -0.409   1.751  0.789  0.552
+  remote                      tile discordant           T  0.378  -0.645   1.402  0.533  0.223
+  remote                      tile discordant           M  0.710  -0.484   1.903  0.758  0.662
+  remote                      tile discordant           H -0.347  -0.787   0.093 -0.240 -0.454
+  remote                      tile discordant share_group -0.533  -1.295   0.228 -0.456 -0.611
+  remote                      tile concordant           T  1.038   0.362   1.713  0.904  1.172
+  remote                      tile concordant           M  0.868   0.007   1.729  0.638  1.098
+  remote                      tile concordant           H  0.177  -0.269   0.622  0.287  0.066
+  remote                      tile concordant share_group -0.106  -0.798   0.585  0.074 -0.286
+  remote              distant_body discordant           T  0.479   0.207   0.750  0.502  0.455
+  remote              distant_body discordant           M  0.990   0.363   1.618  1.045  0.936
+  remote              distant_body discordant           H -0.519  -1.031  -0.007 -0.538 -0.499
+  remote              distant_body discordant share_group -0.743  -1.358  -0.127 -0.777 -0.709
+  remote              distant_body concordant           T  0.742   0.485   1.000  0.747  0.738
+  remote              distant_body concordant           M  0.656   0.093   1.220  0.601  0.712
+  remote              distant_body concordant           H  0.087  -0.368   0.543  0.142  0.032
+  remote              distant_body concordant share_group -0.078  -0.649   0.493 -0.013 -0.143
+  remote         tile_minus_window discordant           T -0.218  -1.399   0.963 -0.150 -0.287
+  remote         tile_minus_window discordant           M  0.124  -1.100   1.348  0.280 -0.032
+  remote         tile_minus_window discordant           H -0.363  -1.223   0.496 -0.440 -0.286
+  remote         tile_minus_window discordant share_group -0.131  -1.156   0.894 -0.336  0.075
+  remote         tile_minus_window concordant           T  0.052  -1.133   1.236 -0.021  0.124
+  remote         tile_minus_window concordant           M  0.660  -0.219   1.539  0.535  0.785
+  remote         tile_minus_window concordant           H -0.591  -1.526   0.345 -0.500 -0.681
+  remote         tile_minus_window concordant share_group -0.777  -1.842   0.287 -0.716 -0.838
+  remote distant_body_minus_window discordant           T -0.118  -1.171   0.935 -0.181 -0.056
+  remote distant_body_minus_window discordant           M  0.404  -0.512   1.321  0.567  0.242
+  remote distant_body_minus_window discordant           H -0.535  -1.316   0.247 -0.739 -0.331
+  remote distant_body_minus_window discordant share_group -0.341  -1.293   0.612 -0.657 -0.024
+  remote distant_body_minus_window concordant           T -0.244  -1.774   1.286 -0.177 -0.310
+  remote distant_body_minus_window concordant           M  0.449  -0.626   1.523  0.499  0.399
+  remote distant_body_minus_window concordant           H -0.680  -1.843   0.482 -0.645 -0.715
+  remote distant_body_minus_window concordant share_group -0.749  -1.863   0.366 -0.803 -0.695
+  remote   distant_body_minus_tile discordant           T  0.100  -0.790   0.990 -0.031  0.231
+  remote   distant_body_minus_tile discordant           M  0.280  -0.628   1.189  0.287  0.274
+  remote   distant_body_minus_tile discordant           H -0.172  -0.637   0.294 -0.298 -0.045
+  remote   distant_body_minus_tile discordant share_group -0.210  -0.795   0.376 -0.321 -0.098
+  remote   distant_body_minus_tile concordant           T -0.295  -0.904   0.314 -0.156 -0.434
+  remote   distant_body_minus_tile concordant           M -0.211  -0.818   0.395 -0.037 -0.386
+  remote   distant_body_minus_tile concordant           H -0.090  -0.611   0.431 -0.145 -0.035
+  remote   distant_body_minus_tile concordant share_group  0.028  -0.476   0.533 -0.087  0.144
+    body                    window discordant           T  0.597  -0.932   2.127  0.781  0.414
+    body                    window discordant           M  0.685  -0.287   1.658  0.567  0.803
+    body                    window discordant           H -0.082  -0.985   0.821  0.206 -0.371
+    body                    window discordant share_group -0.599  -1.666   0.467 -0.181 -1.017
+    body                    window concordant           T  0.916  -0.572   2.404  0.771  1.061
+    body                    window concordant           M  0.334  -0.766   1.433  0.146  0.521
+    body                    window concordant           H  0.573  -0.262   1.408  0.596  0.550
+    body                    window concordant share_group  0.365  -0.638   1.369  0.566  0.165
+    body                      gene discordant           T  0.540   0.080   1.000  0.594  0.486
+    body                      gene discordant           M  1.036   0.332   1.741  1.084  0.989
+    body                      gene discordant           H -0.505  -0.908  -0.102 -0.497 -0.513
+    body                      gene discordant share_group -0.825  -1.396  -0.253 -0.832 -0.817
+    body                      gene concordant           T  0.887   0.343   1.431  0.833  0.942
+    body                      gene concordant           M  0.648   0.004   1.293  0.565  0.732
+    body                      gene concordant           H  0.242  -0.116   0.600  0.268  0.216
+    body                      gene concordant share_group  0.053  -0.492   0.598  0.104  0.002
+    body         gene_minus_window discordant           T -0.057  -1.247   1.132 -0.187  0.072
+    body         gene_minus_window discordant           M  0.351  -0.308   1.010  0.516  0.186
+    body         gene_minus_window discordant           H -0.423  -1.432   0.587 -0.703 -0.142
+    body         gene_minus_window discordant share_group -0.225  -1.192   0.742 -0.651  0.200
+    body         gene_minus_window concordant           T -0.029  -1.254   1.197  0.062 -0.120
+    body         gene_minus_window concordant           M  0.315  -0.540   1.169  0.419  0.211
+    body         gene_minus_window concordant           H -0.331  -1.199   0.537 -0.328 -0.334
+    body         gene_minus_window concordant share_group -0.312  -1.147   0.523 -0.462 -0.163
+exit 0 at 2026-12-19T04:45:48Z

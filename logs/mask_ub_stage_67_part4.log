@@ -1,0 +1,58 @@
+2026-12-19T04:08:06Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/remap_shared.py H2AK119ub_late --threads 5 --accessions SRR37101567 
+e05882bb376c0ec84d2e1bad225af45ed39c54f8471c91d8908d9f6e801a8e15  research/investigations/masking/remap_shared.py
+2026-12-19T04:08:08.631474+00:00 staged reads SRR37101567 5d5284ce9c5c37b4d6c6e8d2bcf3ff876fe56549d51c2614608a99f3eedf1329 base 73c49b963625798dad6425327c60f24fca1ee37013008b6d0f91a40fde40d320
+2026-12-19T04:08:08.757425+00:00 {'archive_sha': 'e215ca02f09fc6a17c94bf43212557134535e7c048cf392bd7ba5336a1f31033', 'binary': '20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862', 'index': '/data2/codex/work/reference_data/mm10_full/mm10', 'mapper': '50c266cba782f24cbe94bb9f842cde1f8fefef6f7e673cf665e57db23baa376b', 'engine': '97e4f18b146d1d81e468cc9706b557e3c603bc453a2a485a7b54f353c770306b', 'metadata': 'dd3d0481f03e60ee65eaa900c11928c59f5c87c6143a6e4dd543a1940588d142', 'fastp': '823137673597442748e3fb664fd3d5c431f8eec4f5720c8f345c6647f3638f62'}
+2026-12-19T04:08:08.757622+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 --version
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+2026-12-19T04:08:09.023992+00:00 /data2/codex/work/environments/mariner_env/bin/fastp --version
+fastp 1.0.1
+2026-12-19T04:08:09.065755+00:00 processing SRR37101567 H2AK119ubLateMut2 pairs 34875278
+2026-12-19T04:08:09.065979+00:00 space 60.99848175048828
+2026-12-19T04:08:46.060030+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101567/0006.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101567/0006.trim2.fq.gz
+2026-12-19T04:08:46.082424+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101567/0006.bin
+3000051 reads; of these:
+  3000051 (100.00%) were paired; of these:
+    88518 (2.95%) aligned concordantly 0 times
+    2638495 (87.95%) aligned concordantly exactly 1 time
+    273038 (9.10%) aligned concordantly >1 times
+    ----
+    88518 pairs aligned concordantly 0 times; of these:
+      38503 (43.50%) aligned discordantly 1 time
+    ----
+    50015 pairs aligned 0 times concordantly or discordantly; of these:
+      100030 mates make up the pairs; of these:
+        79141 (79.12%) aligned 0 times
+        12009 (12.01%) aligned exactly 1 time
+        8880 (8.88%) aligned >1 times
+98.68% overall alignment rate
+2026-12-19T04:31:28.558293+00:00 status 0 0 0006
+2026-12-19T04:31:29.008398+00:00 done SRR37101567 {'chunk': '0006', 'sha256': '7c8e183acb6632bf9b876a39e1ad3f784e92ab2e4888d787ea7f11647bfddf8f', 'all_pairs': 3000051, 'proper': 2911533, 'autosomes': 2821664, 'mapq30': 2666305, 'sex_x': 80388, 'sex_y': 5717, 'disagree_tlen': 0}
+2026-12-19T04:31:29.021954+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101567/0007.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101567/0007.trim2.fq.gz
+2026-12-19T04:31:29.035652+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101567/0007.bin
+3000142 reads; of these:
+  3000142 (100.00%) were paired; of these:
+    89071 (2.97%) aligned concordantly 0 times
+    2637594 (87.92%) aligned concordantly exactly 1 time
+    273477 (9.12%) aligned concordantly >1 times
+    ----
+    89071 pairs aligned concordantly 0 times; of these:
+      38324 (43.03%) aligned discordantly 1 time
+    ----
+    50747 pairs aligned 0 times concordantly or discordantly; of these:
+      101494 mates make up the pairs; of these:
+        80271 (79.09%) aligned 0 times
+        12027 (11.85%) aligned exactly 1 time
+        9196 (9.06%) aligned >1 times
+98.66% overall alignment rate
+2026-12-19T04:52:34.544808+00:00 status 0 0 0007
+2026-12-19T04:52:34.892400+00:00 done SRR37101567 {'chunk': '0007', 'sha256': 'b9054d753490f227cdb456c7b9efaffd03079eecebb02819364fa0a8bbdccd68', 'all_pairs': 3000142, 'proper': 2911071, 'autosomes': 2821108, 'mapq30': 2665508, 'sex_x': 80467, 'sex_y': 5695, 'disagree_tlen': 0}
+2026-12-19T04:52:34.920972+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 5 --dovetail --phred33 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/masking/fragments/SRR37101567/0008.trim1.fq.gz -2 /data2/codex/work/scratch/masking/fragments/SRR37101567/0008.trim2.fq.gz
+2026-12-19T04:52:34.934408+00:00 /data2/codex/work/retained/masking/fragments/pairs - /data2/codex/work/scratch/masking/fragments/SRR37101567/0008.bin

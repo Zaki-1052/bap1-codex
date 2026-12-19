@@ -1,0 +1,106 @@
+2026-12-19T01:56:46Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/atlas_orientation.py 
+07e1ef212b84b5a1f57ffe1c9104e93ab297b285110b0545dccf36c92c555334  research/investigations/direction/atlas_orientation.py
+Granule 18240 {'category': 'Granule', 'source_groups': 14, 'cells': 96, 'pairs': 139757, 'dyads': 129678, 'shared_dyads': np.int64(910976)}
+Astro 18848 {'category': 'Astro', 'source_groups': 7, 'cells': 10, 'pairs': 11040, 'dyads': 10982, 'shared_dyads': np.int64(71768)}
+Bergmann 19456 {'category': 'Bergmann', 'source_groups': 14, 'cells': 40, 'pairs': 38060, 'dyads': 37235, 'shared_dyads': np.int64(463406)}
+Endo 20064 {'category': 'Endo', 'source_groups': 3, 'cells': 7, 'pairs': 6876, 'dyads': 6845, 'shared_dyads': np.int64(31793)}
+Golgi 20672 {'category': 'Golgi', 'source_groups': 13, 'cells': 40, 'pairs': 47281, 'dyads': 46087, 'shared_dyads': np.int64(516187)}
+MLI 21280 {'category': 'MLI', 'source_groups': 14, 'cells': 40, 'pairs': 83997, 'dyads': 80305, 'shared_dyads': np.int64(640246)}
+MLI_Cdh22 21888 {'category': 'MLI_Cdh22', 'source_groups': 8, 'cells': 24, 'pairs': 83818, 'dyads': 80291, 'shared_dyads': np.int64(544746)}
+OPC 22496 {'category': 'OPC', 'source_groups': 8, 'cells': 10, 'pairs': 6152, 'dyads': 6142, 'shared_dyads': np.int64(42311)}
+Oligo 23104 {'category': 'Oligo', 'source_groups': 12, 'cells': 40, 'pairs': 40009, 'dyads': 39099, 'shared_dyads': np.int64(477149)}
+PLI 23712 {'category': 'PLI', 'source_groups': 10, 'cells': 24, 'pairs': 28249, 'dyads': 27847, 'shared_dyads': np.int64(298325)}
+Purkinje 24320 {'category': 'Purkinje', 'source_groups': 13, 'cells': 40, 'pairs': 38686, 'dyads': 37854, 'shared_dyads': np.int64(470224)}
+VLMC 24928 {'category': 'VLMC', 'source_groups': 9, 'cells': 20, 'pairs': 17747, 'dyads': 17588, 'shared_dyads': np.int64(179675)}
+class_name              both                       opposed                      
+arm                     gain  loss gain_minus_loss    gain  loss gain_minus_loss
+category  mode                                                                  
+Astro     aggregate     0.38 -0.93            1.30    3.83  0.62            3.22
+          same_nucleus -0.18  3.86           -4.04    3.55 -0.41            3.96
+Bergmann  aggregate    -0.02 -1.39            1.37    1.83  1.07            0.76
+          same_nucleus  0.54 -4.57            5.11    2.18  0.94            1.24
+Endo      aggregate    -0.53 -2.42            1.89    1.82 -0.56            2.38
+          same_nucleus -0.25 -1.37            1.12   -0.44  1.04           -1.48
+Golgi     aggregate     0.69 -0.11            0.80    2.37  0.11            2.26
+          same_nucleus  0.36 -0.37            0.73    1.70 -0.35            2.06
+Granule   aggregate     8.53 -1.80           10.33   13.06  4.85            8.21
+          one_per_side  9.29 -2.36           11.65   13.46  5.77            7.69
+          same_nucleus  8.99 -1.96           10.95   13.55  4.85            8.71
+MLI       aggregate     4.86 -1.53            6.39    8.69  3.65            5.05
+          same_nucleus  4.58 -1.70            6.28    9.39  2.24            7.16
+MLI_Cdh22 aggregate     6.53 -1.31            7.84   10.77  4.49            6.28
+          same_nucleus  6.96 -1.33            8.29   11.02  6.50            4.51
+OPC       aggregate    -0.88  0.84           -1.72    2.45  4.50           -2.05
+          same_nucleus  0.81  1.46           -0.65   -1.00  2.45           -3.45
+Oligo     aggregate     3.08  0.56            2.52    5.84  3.50            2.34
+          same_nucleus  3.82  0.42            3.40    5.52  2.28            3.25
+PLI       aggregate     0.19 -0.82            1.00    1.71 -0.44            2.15
+          same_nucleus -0.25 -0.49            0.24    3.07  3.16           -0.10
+Purkinje  aggregate    -0.28 -0.72            0.45    2.32  0.80            1.52
+          same_nucleus -1.00 -1.49            0.49    1.92  3.89           -1.96
+VLMC      aggregate     0.60 -0.26            0.86    2.02  2.65           -0.63
+          same_nucleus  1.28  0.36            0.92   -0.27  0.10           -0.37
+    source             arm   n_min  value     lo    hi
+       14B            gain  5890.0   8.60   7.19 10.00
+       14B            loss  1197.0  -1.22  -3.05  0.62
+       14B gain_minus_loss     NaN   9.81   7.47 12.16
+14B_201217            gain   655.0  10.47   5.97 14.96
+14B_201217            loss   124.0   0.38  -5.04  5.81
+14B_201217 gain_minus_loss     NaN  10.09   3.02 17.15
+14B_210107            gain   578.0   7.41   4.49 10.32
+14B_210107            loss   112.0  -0.69  -8.38  7.00
+14B_210107 gain_minus_loss     NaN   8.10   0.35 15.84
+14B_210610            gain  3517.0   8.92   7.36 10.47
+14B_210610            loss   710.0  -1.76  -4.63  1.11
+14B_210610 gain_minus_loss     NaN  10.68   7.22 14.13
+14B_210617            gain  1125.0   7.18   4.27 10.09
+14B_210617            loss   248.0  -0.76  -4.98  3.46
+14B_210617 gain_minus_loss     NaN   7.94   2.25 13.63
+       15B            gain  2268.0   7.40   5.07  9.74
+       15B            loss   461.0   0.73  -3.15  4.61
+       15B gain_minus_loss     NaN   6.67   2.53 10.82
+15B_210805            gain  1261.0   7.06   4.65  9.47
+15B_210805            loss   241.0  -0.50  -4.95  3.95
+15B_210805 gain_minus_loss     NaN   7.56   2.59 12.53
+15B_210810            gain   979.0   7.86   4.64 11.07
+15B_210810            loss   211.0   2.10  -3.41  7.60
+15B_210810 gain_minus_loss     NaN   5.76   0.30 11.21
+       16A            gain  1907.0   9.85   8.16 11.54
+       16A            loss   372.0  -1.01  -4.47  2.45
+       16A gain_minus_loss     NaN  10.86   7.15 14.57
+16A_210805            gain   856.0  10.30   6.99 13.60
+16A_210805            loss   163.0  -4.11 -10.45  2.22
+16A_210805 gain_minus_loss     NaN  14.41   7.21 21.61
+16A_210810            gain  1051.0   9.49   7.96 11.02
+16A_210810            loss   207.0   1.42  -4.74  7.59
+16A_210810 gain_minus_loss     NaN   8.07   2.02 14.11
+       17A            gain  1090.0   9.11   5.62 12.60
+       17A            loss   242.0  -3.27  -8.11  1.56
+       17A gain_minus_loss     NaN  12.38   6.48 18.28
+17A_210810            gain   284.0   6.66   1.54 11.79
+17A_210810            loss    61.0   3.13 -10.63 16.89
+17A_210810 gain_minus_loss     NaN   3.54 -10.89 17.96
+17A_210812            gain   806.0   9.95   5.03 14.88
+17A_210812            loss   177.0  -5.52 -10.84 -0.19
+17A_210812 gain_minus_loss     NaN  15.47   9.91 21.03
+       18A            gain  5522.0   9.76   8.64 10.88
+       18A            loss  1181.0  -3.80  -7.24 -0.35
+       18A gain_minus_loss     NaN  13.56   9.48 17.64
+18A_201217            gain  1425.0  12.47   9.39 15.55
+18A_201217            loss   299.0  -0.42  -8.99  8.16
+18A_201217 gain_minus_loss     NaN  12.89   3.33 22.44
+18A_210107            gain   344.0   7.90   1.92 13.88
+18A_210107            loss   100.0  -9.11 -13.72 -4.50
+18A_210107 gain_minus_loss     NaN  17.01   8.17 25.85
+18A_210610            gain  2469.0   8.37   6.71 10.04
+18A_210610            loss   510.0  -4.01  -7.59 -0.43
+18A_210610 gain_minus_loss     NaN  12.38   8.36 16.41
+18A_210617            gain  1268.0   9.88   6.81 12.95
+18A_210617            loss   268.0  -5.21 -12.21  1.80
+18A_210617 gain_minus_loss     NaN  15.09   6.41 23.76
+       all            gain 16677.0   8.99   8.21  9.78
+       all            loss  3455.0  -1.96  -3.60 -0.32
+       all gain_minus_loss     NaN  10.95   9.12 12.79
+exit 0 at 2026-12-19T01:57:26Z

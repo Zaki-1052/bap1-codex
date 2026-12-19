@@ -1,0 +1,79 @@
+2026-12-19 04:03:01.520674+00:00 3.12.16 2.3.5 2.3.3
+dukatz_r1 10 coverage {'raw': 42746, 'wrong_boundaries': 1654, 'kept': 38811, 'ambiguous': 2219, 'bad_cg': 62} control/trial left and right 19205 19140 published counts (19273, 39109)
+dukatz_r1 3 coverage {'raw': 42746, 'wrong_boundaries': 1654, 'kept': 39062, 'ambiguous': 1968, 'bad_cg': 62} control/trial left and right 19337 19247 published counts (19273, 39109)
+dukatz_r2 10 coverage {'raw': 42977, 'kept': 39116, 'ambiguous': 2036, 'wrong_boundaries': 1789, 'bad_cg': 36} control/trial left and right 17893 20426 published counts (20569, 39395)
+dukatz_r2 3 coverage {'raw': 42977, 'kept': 39359, 'ambiguous': 1793, 'wrong_boundaries': 1789, 'bad_cg': 36} control/trial left and right 18006 20547 published counts (20569, 39395)
+dukatz_control 10 coverage {'raw': 38599, 'kept': 34820, 'wrong_boundaries': 1683, 'ambiguous': 2056, 'bad_cg': 40} control/trial left and right 77 68 published counts (68, 35037)
+dukatz_control 3 coverage {'raw': 38599, 'kept': 35015, 'wrong_boundaries': 1683, 'ambiguous': 1861, 'bad_cg': 40} control/trial left and right 77 68 published counts (68, 35037)
+   file  matched      case     n  frac_protected  min_count  mean_count  r_target  r_opposite  r_log_target  r_log_opposite
+adam_hm       10       all 18426         0.92983         22    71.97656   0.52659     0.13109       0.63630         0.11714
+adam_hm       10 partner_C 17721         0.95215         18    69.22266   0.50156     0.13913       0.63189         0.13223
+adam_hm        3       all 18483         0.92994         23    72.19922   0.52563     0.13113       0.63559         0.11722
+adam_hm        3 partner_C 17776         0.95218         18    69.43750   0.50128     0.13953       0.63177         0.13258
+          file  n_match   raw  kept  bad_cg  ambiguous  left_C  right_C  wrong_boundaries
+       adam_hm       10 19342 18426     387        529   17721    17133               NaN
+       adam_hm        3 19342 18483     387        472   17776    17188               NaN
+     dukatz_r1       10 42746 38811      62       2219   19205    19140            1654.0
+     dukatz_r1        3 42746 39062      62       1968   19337    19247            1654.0
+     dukatz_r2       10 42977 39116      36       2036   17893    20426            1789.0
+     dukatz_r2        3 42977 39359      36       1793   18006    20547            1789.0
+dukatz_control       10 38599 34820      40       2056      77       68            1683.0
+dukatz_control        3 38599 35015      40       1861      77       68            1683.0
+          file  n_match    group     n  first_only  other_only  both  neither   gap_pp  fraction_first_if_discordant
+     dukatz_r1       10      all 38518       13604        3701 10359    10854 25.71006                       0.78613
+     dukatz_r1       10 strong_A  7865        4062         289  1434     2080 47.97203                       0.93358
+     dukatz_r1       10  aligned  7754        3361         497  1768     2128 36.93578                       0.87118
+     dukatz_r1       10  opposed  3605        1439         245   945      976 33.12067                       0.85451
+     dukatz_r1        3      all 38768       13685        3729 10423    10931 25.68097                       0.78586
+     dukatz_r1        3 strong_A  7912        4084         292  1442     2094 47.92720                       0.93327
+     dukatz_r1        3  aligned  7801        3382         500  1777     2142 36.94398                       0.87120
+     dukatz_r1        3  opposed  3635        1451         248   953      983 33.09491                       0.85403
+     dukatz_r2       10      all 38801       12601        4615 10395    11190 20.58194                       0.73194
+     dukatz_r2       10 strong_A  7942        3696         434  1634     2178 41.07278                       0.89492
+     dukatz_r2       10  aligned  7714        3120         647  1789     2158 32.05859                       0.82825
+     dukatz_r2       10  opposed  3650        1318         337   940     1055 26.87671                       0.79637
+     dukatz_r2        3      all 39044       12682        4642 10458    11262 20.59215                       0.73205
+     dukatz_r2        3 strong_A  8009        3724         439  1648     2198 41.01636                       0.89455
+     dukatz_r2        3  aligned  7774        3144         649  1803     2178 32.09416                       0.82890
+     dukatz_r2        3  opposed  3676        1328         338   947     1063 26.93145                       0.79712
+dukatz_control       10      all 34571          86          58     0    34427  0.08099                       0.59722
+dukatz_control       10 strong_A  7236          15          13     0     7208  0.02764                       0.53571
+dukatz_control       10  aligned  6968          18          14     0     6936  0.05741                       0.56250
+dukatz_control       10  opposed  3280          10          10     0     3260  0.00000                       0.50000
+dukatz_control        3      all 34766          86          58     0    34622  0.08054                       0.59722
+dukatz_control        3 strong_A  7281          15          13     0     7253  0.02747                       0.53571
+dukatz_control        3  aligned  7017          18          14     0     6985  0.05700                       0.56250
+dukatz_control        3  opposed  3302          10          10     0     3282  0.00000                       0.50000
+          file  n_match     n  intercept        A        B       TM       D1   A_only
+     dukatz_r1       10 38811  -10.27983 21.17137 -1.08691 -2.08424  3.91212 19.60441
+     dukatz_r1        3 39062  -10.21914 21.13862 -1.06969 -2.07062  3.89796 19.58691
+     dukatz_r2       10 39116  -15.53024 18.54741 -0.68680 -0.67279  3.56905 17.46761
+     dukatz_r2        3 39359  -15.52502 18.54145 -0.65875 -0.69189  3.62683 17.46503
+dukatz_control       10 34820    0.01358  0.02585 -0.01136  0.03764 -0.00473  0.02441
+dukatz_control        3 35015    0.01349  0.02569 -0.01129  0.03736 -0.00473  0.02428
+          file  n_match  side  bases  words  min_depth  r_target  r_opposite
+dukatz_control        3  left      6    256         14   0.02922    -0.01547
+dukatz_control        3  left      8   4018          1   0.01159    -0.00432
+dukatz_control        3 right      6    256         14   0.00956     0.03088
+dukatz_control        3 right      8   4018          1   0.00389     0.00857
+dukatz_control       10  left      6    256         14   0.03031    -0.01665
+dukatz_control       10  left      8   4016          1   0.01165    -0.00452
+dukatz_control       10 right      6    256         14   0.00938     0.03134
+dukatz_control       10 right      8   4016          1   0.00411     0.00866
+     dukatz_r1        3  left      6    256         13   0.88003    -0.41873
+     dukatz_r1        3  left      8   4030          1   0.63154    -0.23371
+     dukatz_r1        3 right      6    256         13   0.91904    -0.46199
+     dukatz_r1        3 right      8   4030          1   0.66553    -0.27709
+     dukatz_r1       10  left      6    256         13   0.87998    -0.42097
+     dukatz_r1       10  left      8   4029          1   0.63197    -0.23330
+     dukatz_r1       10 right      6    256         13   0.91904    -0.46493
+     dukatz_r1       10 right      8   4029          1   0.66470    -0.27907
+     dukatz_r2        3  left      6    256         11   0.87799    -0.40773
+     dukatz_r2        3  left      8   4031          1   0.59394    -0.20859
+     dukatz_r2        3 right      6    256         11   0.91921    -0.47538
+     dukatz_r2        3 right      8   4031          1   0.62485    -0.25595
+     dukatz_r2       10  left      6    256         11   0.87784    -0.40727
+     dukatz_r2       10  left      8   4028          1   0.59349    -0.20820
+     dukatz_r2       10 right      6    256         11   0.91936    -0.47534
+     dukatz_r2       10 right      8   4028          1   0.62260    -0.25525
+2026-12-19 04:03:20.977507+00:00 complete
