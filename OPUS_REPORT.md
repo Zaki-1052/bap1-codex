@@ -94,7 +94,7 @@ In ESCs, spike-in calibrated studies found a genome-wide rise in which Polycomb 
 
 [PDF](investigations/ub_composition/figures/polycomb_classes.pdf) · [Code](investigations/ub_composition/code/figure_polycomb.py) · [Data](investigations/ub_composition/results/figure_polycomb_data.tsv).
 - **A–E.** Class shares by assay; dots are same-date pairs. RING1B is shown as raw shares; [other_assays/](investigations/ub_composition/other_assays/README.md) gives its signal-fraction-scaled values.
-- **F.** Adult H3K27me3 domain loss with region sets not called from the compared libraries.
+- **F.** Adult H3K27me3 domain share fall with region sets not called from the compared libraries.
 - **P12 H3K27me3.** These libraries show a weak-IP pattern: quiet chromatin +0.20 while every bound class falls. After signal-fraction scaling, Hox H3K27me3 is still lower at P12 (−0.27, 4/4 pairs, −0.10 to −0.48), while adult Hox H3K27me3 is unchanged (−0.02). The cohorts differ, so recovery with age cannot be inferred ([check](investigations/ub_composition/results/hox_snr_check.tsv)).
 
 ## Findings in detail
@@ -137,9 +137,9 @@ Methods, tables, every check and the agents' reports are in [the investigation R
   Directions mostly survive. For H3K27me3 at its own domains the two scales disagree (−0.25 depth, −0.04 lab), and neither is per nucleus.
 * **PRC1 and PRC2.** RING1B is consistent with a limiting PRC1 pool but cannot distinguish it from a weaker mutant immunoprecipitation. The clearest scale-free result is that H3K27me3 share rises most at active sites gaining H2AK119ub. Whether domains lose H3K27me3 per nucleus is unknown. At Hox, H3K27me3 share is unchanged while RING1B and H2AK119ub shares fall.
 * **What survives.**
-  - H2AK119ub moves toward active elements in proportion to their activity, and H3K27ac falls at the same elements; both changes are present by P12.
+  - A larger share of H2AK119ub falls at active elements, rising with their activity, and H3K27ac falls at the same elements. Both changes are present by P12.
   - H3K27me3 share rises most at active sites that gain H2AK119ub.
-  - The Hox clusters lose H2AK119ub and RING1B but keep H3K27me3.
+  - In shares, the Hox clusters lose H2AK119ub and RING1B but keep H3K27me3, and Hox genes stay silent.
 
 ## What is new relative to the literature
 
@@ -187,7 +187,7 @@ The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five r
 2. An IgG or no-antibody CUT&RUN from the same preparations. It would settle the signal-versus-background question behind finding 3.
 3. Recompute the Figure 1–3 differential panels with library-size or TMM normalization, and show unmarked chromatin beside every heterochromatin panel.
 4. Confirm the genotype of H2AK119ubLateCtrl3, which carries Cre transgene reads at mutant levels but has control-like chromatin.
-5. Test whether H3K27me3 relocation follows H2AK119ub gain site by site, with H3K27me3 measured in the same animals. For finding 4, examine H3K9me3 or lamina profiles at the chemosensory clusters.
+5. Test whether the H3K27me3 gain follows the H2AK119ub gain site by site, with both marks measured in the same animals. For finding 4, examine H3K9me3 or lamina profiles at the chemosensory clusters.
 6. Genetic background (unconfirmed). The red team's mismatch screen suggests segregating non-B6 blocks. One is chr8 30–43 Mb, which the lab's Cre artifact file already lists as the Math1-Cre haplotype block. The new observation is that it also appears in most controls. Confirm by calling known SNPs on full-depth BAMs before using it.
 
 ## Advice and process
