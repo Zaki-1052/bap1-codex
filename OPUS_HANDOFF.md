@@ -5,7 +5,7 @@
 ## Takeover reconciliation (09:54 UTC)
 
 - Astra's last commit `d125803` at 08:45:26 UTC; investigation and audit marked complete; no Astra computation running.
-- Astra's STATUS.md, CONTINUATION.md and memory/MEMORY.md untouched. One pointer line added at the top of research/README.md; one line in literature/README.md. Opus tests: `memory/hypotheses.md`, section "Opus 5.5 overnight continuation" (O1–O4).
+- Astra's STATUS.md, CONTINUATION.md and memory/MEMORY.md untouched. One pointer line added at the top of research/README.md; one line in literature/README.md. Opus tests: `memory/hypotheses.md`, section "Opus 5.5 overnight continuation" (O1–O5).
 
 ## Current question and state
 
