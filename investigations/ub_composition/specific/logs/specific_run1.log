@@ -1,0 +1,24 @@
+pooled readable totals {('mut', '2023-09-27'): 17646694, ('ctrl', '2023-09-27'): 27275201, ('mut', '2024-01-03'): 14883991, ('ctrl', '2024-01-03'): 17054556, ('mut', '2024-07-25'): 43881649, ('ctrl', '2024-07-25'): 34161858, ('mut', '2025-05-14'): 24675579, ('ctrl', '2025-05-14'): 27410599}
+quiet shifts {'q01': [-0.13812, -0.20365, -0.17595, -0.1413], 'q0': [-0.09773, -0.18289, -0.13798, -0.09075]}
+K27me3_ctrl intervals 15198 autosomal 15091
+DiffBind up 16710 autosomal 16560
+DiffBind down 5086 autosomal 5008
+DiffBind invariant 19558 autosomal 19284
+K119ub_consensus intervals 41354 autosomal 40852
+DiffBind set overlaps {'up_overlapping_down': 0, 'up_overlapping_invariant': 0, 'down_overlapping_invariant': 0}
+me3 q01 density ratio k = 5.28
+me3/q01/primary0 placed 15091 of 15091 unplaced 0
+me3/q01/primary1 placed 15091 of 15091 unplaced 0
+me3/q01/primary2 placed 15091 of 15091 unplaced 0
+me3/q01/samewidth placed 15091 of 15091 unplaced 0
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 615, in <module>
+    main()
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 535, in main
+    nt = binomial_table(G, U, ref, seed=5000 + r + (50 if uname == "ub" else 0) + (7 if ref == "q0" else 0))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 262, in binomial_table
+    Ms = rng.binomial(n, np.broadcast_to(pi, n.shape))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 3082, in numpy.random._generator.Generator.binomial
+TypeError: Cannot cast array data from dtype('float64') to dtype('int64') according to the rule 'safe'

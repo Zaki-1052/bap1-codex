@@ -1,0 +1,99 @@
+/data2/codex/work/environments/mariner_env/bin/bowtie2-align-s version 2.5.4
+64-bit
+Built on pkrvm1036rseh6a
+Tue Jun  3 22:26:18 UTC 2025
+Compiler: gcc version 13.3.0 (conda-forge gcc 13.3.0-2) 
+Options: -O3 -msse2 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1748989393299/work=/usr/local/src/conda/bowtie2-2.5.4 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+fastp 1.0.1
+samtools 1.22
+Using htslib 1.22
+Copyright (C) 2025 Genome Research Ltd.
+
+Samtools compilation details:
+    Features:       build=configure curses=yes 
+    CC:             /opt/conda/conda-bld/samtools_1748907671902/_build_env/bin/x86_64-conda-linux-gnu-cc
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/samtools_1748907671902/work=/usr/local/src/conda/samtools-1.22 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib -L/data2/codex/work/environments/mariner_env/lib
+    HTSDIR:         
+    LIBS:           
+    CURSES_LIB:     -ltinfow -lncursesw
+
+HTSlib compilation details:
+    Features:       build=configure libcurl=yes S3=yes GCS=yes libdeflate=yes lzma=yes bzip2=yes plugins=yes plugin-path=/data2/codex/work/environments/mariner_env/libexec/htslib htscodecs=1.6.3
+    CC:             /opt/conda/conda-bld/htslib_1748687561372/_build_env/bin/x86_64-conda-linux-gnu-cc
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/htslib_1748687561372/work=/usr/local/src/conda/htslib-1.22 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -fvisibility=hidden
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib -L/data2/codex/work/environments/mariner_env/lib -fvisibility=hidden -rdynamic
+
+HTSlib URL scheme handlers present:
+    built-in:	 file, preload, data
+    S3 Multipart Upload:	 s3w+https, s3w+http, s3w
+    Amazon S3:	 s3+https, s3, s3+http
+    libcurl:	 gophers, smtp, wss, smb, rtsp, tftp, pop3, smbs, imaps, pop3s, ws, ftps, https, ftp, gopher, sftp, imap, http, smtps, scp, dict, mqtt, telnet
+    Google Cloud Storage:	 gs+http, gs+https, gs
+    crypt4gh-needed:	 crypt4gh
+    mem:	 mem
+2026-12-19T10:20:16.382503+00:00 pairs binary 20d1b95c856fea2c46c66047af527597448878f7fdc3702c7d01a55585ee3862 index /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10
+2026-12-19T10:20:16.384376+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 7200 --output /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/in1.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101551/H3K27me3LateCtrl1R1.fastq.gz.1
+2026-12-19T10:20:45.079156+00:00 in1.fq.gz verified 625197011 736f29e0af24f8350fd6adf60a6d3810
+2026-12-19T10:20:45.079326+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 7200 --output /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/in2.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101551/H3K27me3LateCtrl1R2.fastq.gz.1
+2026-12-19T10:21:14.942541+00:00 in2.fq.gz verified 639207422 0c42f54485ead373276eb8bafc0b34c1
+2026-12-19T10:21:14.942735+00:00 /data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/in1.fq.gz -I /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/in2.fq.gz -o /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/trim1.fq.gz -O /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/fastp.json --html /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/fastp.html
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 12713548
+total bases: 1284068348
+Q20 bases: 1267812993(98.7341%)
+Q30 bases: 1236546497(96.2991%)
+Q40 bases: 1236546497(96.2991%)
+
+Read2 before filtering:
+total reads: 12713548
+total bases: 1284068348
+Q20 bases: 1260075521(98.1315%)
+Q30 bases: 1218166142(94.8677%)
+Q40 bases: 1218166142(94.8677%)
+
+Read1 after filtering:
+total reads: 12505595
+total bases: 1244944538
+Q20 bases: 1232913326(99.0336%)
+Q30 bases: 1206739499(96.9312%)
+Q40 bases: 1206739499(96.9312%)
+
+Read2 after filtering:
+total reads: 12505595
+total bases: 1244729650
+Q20 bases: 1228357890(98.6847%)
+Q30 bases: 1194322439(95.9503%)
+Q40 bases: 1194322439(95.9503%)
+
+Filtering result:
+reads passed filter: 25011190
+reads failed due to low quality: 224630
+reads failed due to too many N: 624
+reads failed due to too short: 190652
+reads with adapter trimmed: 1345937
+bases trimmed due to adapters: 38003452
+
+Duplication rate: 8.5597%
+
+Insert size peak (evaluated by paired-end reads): 171
+
+JSON report: /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/fastp.json
+HTML report: /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/fastp.html
+
+/data2/codex/work/environments/mariner_env/bin/fastp -i /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/in1.fq.gz -I /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/in2.fq.gz -o /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/trim1.fq.gz -O /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/trim2.fq.gz --thread 4 --length_required 20 --detect_adapter_for_pe --trim_poly_g --compression 1 --json /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/fastp.json --html /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/fastp.html 
+fastp v1.0.1, time used: 100 seconds
+2026-12-19T10:22:55.095715+00:00 /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 6 --dovetail --phred33 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/trim1.fq.gz -2 /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/trim2.fq.gz | /data2/codex/work/environments/mariner_env/bin/samtools view -b -1 -o /data2/codex/work/scratch/opus/other_assays/align/SRR37101551/aligned.bam -
+2026-12-19T10:31:58.096195+00:00 complete SRR37101551 {'all_pairs': 12505595, 'proper': 6450246, 'autosomes': 6300295, 'mapq30': 6063331, 'sex_x': 139177, 'sex_y': 8486, 'disagree_tlen': 0}
+2026-12-19T10:31:58.097262+00:00 curl --fail --location --silent --show-error --retry 5 --retry-connrefused --continue-at - --connect-timeout 30 --max-time 7200 --output /data2/codex/work/scratch/opus/other_assays/align/SRR37101550/in1.fq.gz https://sra-pub-src-1.s3.amazonaws.com/SRR37101550/H3K27me3LateCtrl2R1.fastq.gz.1
