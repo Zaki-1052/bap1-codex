@@ -103,3 +103,31 @@ At 07:21 UTC I located [the likely November 12 submission PDF](https://ferguson-
 I checked the user, team, private conversation and all eleven roots at 07:26 UTC, confirming delivery of the histone follow-up. No other replies. I used the two authorised lab manifest files F0AKN123DB6 and F0BUUDKQQLA to resolve assay identity as far as the records allow. See [grant and preparation scope](../manifests/grant_scope.md). No update to the earlier direction on non-CG or the evening closeout.
 
 At 07:57:48 UTC the [research hook](../logs/context-events/15feeee55ca86b49d6ad7210a982257d.json) supplied the reference and recovery records in the same primary session. At 07:58 I verified the Ferguson Lab team, account, private DM and all eleven active roots again. No new messages. The [04:16 instruction](#instructions-on-scope-and-final-audit) remains the current scope. No new transfer or account change was requested.
+
+[Delivery of the main Bap1 report to Zara](https://ferguson-lab-hq.slack.com/archives/D09HUJEU48H/p1797667907734419) at 08:11:47 UTC, December 19. The archived revision `31e0af6` reproduced the numerical checks in its own clean directory. Team, user, authorized channel and all twelve roots including the delivery were checked at 08:12 UTC. No other replies.
+
+## Hi-C note requested after the main audit
+
+At 08:11:56 UTC December 19, in the primary thread, Zara wrote the following.
+
+> you might already have this, but whenever you're done (and btw dont worry about time/usage, you still have a fair bit yet), from cole: > Can you summarize the issues raised in Challana s analysis and send it to me? I would like to preempt this by preparing him so he can reflect and is not blindsided and has a chance to prepare. He did many versions of the permutation analysis at issue above, it's possible that astra just didn't find the correct one. -- maybe make a separate doc for me about whatever you found from the hic stuff for me to read from the paper folder?
+
+This adds a separate, forwardable document on the specific Hi-C work. I will check the current paper files, alternative versions and their linkage to the plots. Only Zara receives private communication. She can decide what to send onward. The lab paper directory stays read-only. A separate `research/paper` directory keeps the note in the downloadable record. The earlier approximate return time no longer constrains this task.
+
+## Default peak geometry
+
+At 08:25:14 UTC December 19 in the primary session Zara wrote the following.
+
+> yeah i think i mentioned this in the docs, but fullpeaks are generally preferable and theyre downloaded. maybe you can note that as a memory somewhere. not the end of the world to rerun things but i do have a fullpeaks folder of bed files that are obviously better
+
+For new regional overlap and enrichment work prefer full-width peak intervals, including the supplied `repos/early-modality/data/fullpeak/` BEDs for H3K27ac and H3K27me3. Keep an explicit distinction from the historical 10 kb cap and from summit intervals. For reproducing previous outputs, use the actual historical geometry. A point, summit or center-to-flank question can call for a different measurement with a reason. This direction arrived after I had already examined full-width sensitivity in the Hi-C comparison.
+
+## Review and next session
+
+December 19 08:35:35 UTC, primary thread. Zara wrote the following.
+
+> thanks! current plan is to pick up with opus 5.5 tonight, then review with claude fable if possible, and then my usage resets and you'll be able to work for another 12 hours saturday night. so if you havent already recorded handoffs for yourself to pick up where you left off on and continue your analyses, feel free to do so! and awesome thanks those things u added will be helpful
+
+I am preserving a [review handoff](handoffs/reviewers.md) and [next investigation plan](handoffs/next_session.md). Zara is coordinating the reviews and resumption. No external message to another investigator, model switch, scheduled run, automation or new scientific task is implied.
+
+At 08:39:20 UTC on December 19 I rechecked the authenticated account, team, authorized DM and all twelve active roots. The [private follow-up to Zara](https://ferguson-lab-hq.slack.com/archives/D09HUJEU48H/p1797669712195669?thread_ts=1797667907.734419) arrived at 08:41:52 UTC. I identified the separate PDF, Word copy and workbook, summarized the version check and 96 full-peak directions, and linked the handoff locations. I verified the reply in the thread at 08:42 UTC. No new instructions in the conversation or threads. No message or document sent to Cole, Challana or any reviewer. The forwardable files remain local.

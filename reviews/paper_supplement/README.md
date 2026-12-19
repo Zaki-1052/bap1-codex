@@ -39,6 +39,8 @@ H3K27ac gains in A give −0.023 with the corrected population and original targ
 
 ## Separate staging correction
 
+**Later source update.** The shared paper stage changed at 08:27 UTC to the same bytes as the privately tested repair. The [new check](../../logs/paper_live_staging.log) ran the live code in scratch and verified the S1F CSV byte for byte. The failure below belongs to the [earlier file](../../paper/sources/stage_s1_data.py.txt). Do not apply the patch to the updated version. For reproduction use [the current version guide](../../paper/reproduce.md).
+
 A fresh run stops before F because the assignment to `pcs` is in a comment on line 47. Line 49 then raises `NameError`. The [minimal patch](stage_s1.patch) restores the assignment on its own line. It leaves the original overlap calculations intact. I tested it on a disposable copy with the paper folder as the patch root. Four files, including F and both PC1 differential tables, were byte-identical. The two PCA score tables differed by at most 6.64 × 10⁻¹⁴. The laboratory files remain untouched. [Test](test_patch.py) · [Log](test_patch.log)
 
 ## Other supplementary panels

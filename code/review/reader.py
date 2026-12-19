@@ -16,6 +16,7 @@ OUT=ROOT/"Review.html"
 HERE=Path(__file__).resolve().parent
 M=MarkdownIt("commonmark",{"html":False}).enable("table")
 TOP={"README.md":"Overview","FINDINGS.md":"Scientific report","reviews/final/README.md":"Corrections",
+     "paper/README.md":"Hi-C paper review",
      "verification/README.md":"Check the DNA results","REPRODUCE.md":"Reproduction guide",
      "manifests/grant_scope.md":"Assay availability","literature/README.md":"Literature",
      "memory/hypotheses.md":"Hypothesis register"}
@@ -27,7 +28,8 @@ ESC=html.escape
 def included():
     todo=list(TOP)
     for g in ["investigations/*/*.md","investigations/noncg/records/literature.md","reviews/*/*.md",
-              "reviews/final/*/*.md","reviews/audit_contacts/loops/*.md","literature/*.md","code/core/README.md"]:
+              "reviews/final/*/*.md","reviews/audit_contacts/loops/*.md","literature/*.md","code/core/README.md",
+              "paper/reproduce.md","memory/fullpeaks.md","memory/handoffs/reviewers.md","memory/handoffs/next_session.md"]:
         for f in sorted(ROOT.glob(g)):
             path=f.relative_to(ROOT).as_posix()
             if path in TOP or f.stem in SKIP or f.stem.endswith("_plan") or f.stem in ["plan","predictions"]:

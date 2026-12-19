@@ -316,6 +316,8 @@ In the external Gu et al. comparison, nominally methylated control DNA retained 
 
 ## Corrections
 
+**Hi-C follow-up.** The [separate two-page note](paper/Hi-C-review.pdf), [comparison workbook](paper/Hi-C-comparisons.xlsx) and [source guide](paper/README.md) distinguish the September assembly and the December reference panels. After the initial audit, Zara specified [a preference for uncapped full peaks](memory/fullpeaks.md). The table below retains the original audit populations. On the paper's uncapped peak intervals the H2AK119ub-gain log₂ odds ratio for control A is −0.534 [−0.83,−0.21], 12,579/16,411 versus 20,010/24,221. All 96 chromatin directions in the revised comparisons persist across cap choices.
+
 **Read the [correction register](reviews/final/README.md) before using historical panels or significance claims.** It contains corrected data products, the original source locations, explanations of the discrepancies and the limitations of the replacements. I preserved the lab originals. Here are the decisions that will matter most for the next draft.
 
 | Source | Recommendation |

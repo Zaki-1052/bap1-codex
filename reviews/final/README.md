@@ -5,6 +5,8 @@
 
 [Scientific report](../../FINDINGS.md) · [Scope requested by Zara](../../memory/communications.md#instructions-on-scope-and-final-audit) · [Checks and order of analysis](audit_scope.md) · [All tests and revisions](../../memory/hypotheses.md). I preserved the original laboratory files. The corrections are standalone analyses and outputs in this directory and the linked reviews. Inclusion of an exploratory script or a draft figure note in the audit does not establish its use in a submission.
 
+**After the first audit.** [Zara's separate Hi-C request](../../paper/README.md) prompted a version-by-version comparison against the actual paper inputs and artwork. The December 1C and 2E reference exports agree with all 110 displayed values. The older September layout differs. The [follow-up workbook](../../paper/Hi-C-comparisons.xlsx) uses the original uncapped BEDs where supplied and includes the 32 S1F entries. The earlier audit below uses the complete DiffBind population with the historical 10 kb cap for comparability. The [latest staging replay](../../logs/paper_live_staging.log) confirms the label correction for 4G, the later S1 staging repair and unchanged overlap tables.
+
 ## What I would change
 
 | Source | Action before use | Evidence and ready-to-use results |

@@ -3,6 +3,8 @@
 
 **The science and final audit are complete.** Use the [current report](FINDINGS.md), [correction register](reviews/final/README.md) and [execution guide](REPRODUCE.md). See the [closing register and final goal](memory/closing.md) and [Zara's instructions](memory/communications.md#instructions-on-scope-and-final-audit) from 04:16 UTC. The earlier priorities below explain the scope of the substantive questions.
 
+The [additional Hi-C note](paper/README.md) and [full-width peak review](memory/fullpeaks.md) are ready. The [review handoff](memory/handoffs/reviewers.md) and [possible next session](memory/handoffs/next_session.md) supersede the historical questions below for future work.
+
 ## Questions at the start of closeout
 
 1. **What distinguishes incomplete removal of DNA modification from incomplete acquisition?** The [control-history comparison](investigations/acquisition/README.md) survives endpoint matching. The [broader balance](investigations/acquisition/broader_match.md) is an important qualification. Next assess cell-state mixtures, regional context and the specific contribution of chromatin in both directions. Challenge the [timing hypotheses](investigations/kinetics/README.md) with [independent substrate preferences](investigations/sequence/predictions.md).

@@ -15,6 +15,10 @@ The program decodes the original two targeted archives, checks library pairing a
 
 **To examine a claim**, start with [the scientific report](FINDINGS.md) or [the corrections](reviews/final/README.md). Each section links the study report, figures and data. The [question register](memory/hypotheses.md) records what had already been seen, the unsuccessful tests and the order of later predictions. The [reproduction inputs](manifests/inputs.tsv) and [large products kept separately](manifests/retained_files.tsv) are inventories, with source checksums in the studies and run logs. The [grant scope](manifests/grant_scope.md) distinguishes proposed experiments, delivered measurements and uncertain pilot material.
 
+## Later Hi-C paper changes
+
+For the separate [Hi-C review](paper/README.md), use the [reproduction and migration notes](paper/reproduce.md). A late rename to `edger_differential/loops_edger` changed laboratory paths. The [tested research patch](paper/current_paths.patch) is for a separate reproduction copy on the renamed tree. Apply it first for earlier Hi-C entry points. [Post-rename replay](logs/paper_paths_verified.log) · [Full-width peak controls](memory/fullpeaks.md). The earlier [clean archive test](logs/revision_export.log) used the original scientific snapshot `31e0af6` before this additional work.
+
 ## Rebuilding from laboratory or public inputs
 
 The unit of reproduction is the individual study. The starting point for a result might be an original pair of FASTQs, a public signal track, a processed count archive supplied by the lab, or a documented prior study output. The table below is in approximate dependency order. Some later sensitivity checks reuse files from other rows. Each linked procedure gives the actual stage-specific commands, version-specific inputs and any branches. The full study collection is not a single tested serial pipeline.

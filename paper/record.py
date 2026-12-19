@@ -87,8 +87,8 @@ def collect(lab, save):
     evidence = ["Figure4_development/results/F4G_k27me3_pc1_by_cko_direction.csv",
                 "Figure2_active_cis_loops/results/F2C_anchor_type_composition.csv",
                 "Figure2_active_cis_loops/results/F2F_loop_fate_by_class.csv",
-                "reference/loops/diffhic_3x3_loops_adult_annotated.tsv",
-                "reference/loops/diffhic_3x3_loops_P13_annotated.tsv"]
+                "reference/loops/edger_3x3_loops_adult_annotated.tsv",
+                "reference/loops/edger_3x3_loops_P13_annotated.tsv"]
     for p in evidence:
         capture(paper / p, "", False)
     with (save/"manifest.tsv").open("w", newline="") as stream:

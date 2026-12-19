@@ -19,7 +19,7 @@ import pyarrow.parquet as pq
 import pymupdf
 
 ROOT=Path(__file__).resolve().parents[2]
-TREES="code environments investigations literature logs manifests memory results reviews verification".split()
+TREES="code environments investigations literature logs manifests memory paper results reviews verification".split()
 
 
 def read_csv(file):
@@ -52,7 +52,7 @@ def validate(file):
     if ext==".gz":
         with gzip.open(file,"rb") as f:
             while f.read(1024*1024): pass
-    if ext in (".zip",".npz"):
+    if ext in (".zip",".npz",".docx",".xlsx"):
         with ZipFile(file) as z:
             assert z.testzip() is None and z.namelist()
     return ext

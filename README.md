@@ -22,6 +22,12 @@ A second feature of the phenotype became visible when Zara provided the two DNA 
 
 The studies show genomic associations in bulk mouse cerebellum enriched for granule nuclei. The marker groups cover a minority of normally gaining regions. More extensive adjustment for other chromatin responses reduces their separation and can leave both averages negative. These data cannot establish cell autonomy, DNMT3A recruitment, TET activity or an ordered biochemical pathway.
 
+## Hi-C note and review handoffs
+
+**[Hi-C note for Cole and Challana](paper/Hi-C-review.pdf)** · [Editable copy](paper/Hi-C-review.docx) · [142 comparisons](paper/Hi-C-comparisons.xlsx) · [Version history and evidence](paper/README.md). The latest lab scripts reproduce the reference tables. A separate local layout may use another version. All 96 revised chromatin associations kept their direction in the [uncapped full-peak analysis](memory/fullpeaks.md).
+
+[Independent review handoff](memory/handoffs/reviewers.md) · [Next Astra session](memory/handoffs/next_session.md).
+
 ## Before using the existing figures
 
 [Check the histone manuscript](reviews/final/histone/README.md) and [Hi-C panels](reviews/audit_contacts/panels.md) before reusing their permutation evidence. The archived histone runs matching the Methods have an incorrect randomization background. The legends describe other analyses. I could not verify the actual submitted artwork. [The version guide](reviews/histone_overlap/versions.md) identifies which plots to check. The current Hi-C 4G labels have already been corrected. Retire the [§74 odds ratio of 5.16](reviews/final/gst.md). Use the [corrected DNA intervals](reviews/final/coordinates/README.md) for new gene and peak comparisons.

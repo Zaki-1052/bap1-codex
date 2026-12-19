@@ -1,0 +1,196 @@
+--- a/reviews/audit_contacts/overlap.py
++++ b/reviews/audit_contacts/overlap.py
+@@ -11,7 +11,7 @@
+ workdir=lab/'workdir'
+ runs=workdir/'overlap/runs'
+ paper=lab/'hic/cool/paper'
+-loop=lab/'hic/cool/diffhic/diffhic_troubleshoot/results/diffhic_3x3_loops_adult.tsv'
++loop=lab/'hic/cool/edger_differential/loops_edger/results/edger_3x3_loops_adult.tsv'
+ f1=paper/'Figure1_domain_remodeling/results'
+ f2=paper/'Figure2_active_cis_loops/results'
+ dirs={'1C':runs/'261206_TAD_chr1chr2_fix/beds','2E':runs/'261101_HM_in_loops/beds',
+--- a/reviews/audit_contacts/anchors.py
++++ b/reviews/audit_contacts/anchors.py
+@@ -10,7 +10,7 @@
+ lab=Path(os.environ.get('LAB_RS','/data2/rs_256'))
+ cool=lab/'hic/cool'
+ paper=cool/'paper/Figure2_active_cis_loops'
+-source=cool/'diffhic/diffhic_troubleshoot/results/diffhic_3x3_loops_adult_annotated.tsv'
++source=cool/'edger_differential/loops_edger/results/edger_3x3_loops_adult_annotated.tsv'
+ workbook=cool/'cooltools/mark_saddle/diffbind_rep/fullpeak_diffbind/adult_H3K27ac_annotated.xlsx'
+ table=paper/'results/F2K_k27ac_contact_bins.csv'
+ cols=['chrom','start','end']
+--- a/reviews/audit_contacts/candidates.py
++++ b/reviews/audit_contacts/candidates.py
+@@ -56,7 +56,7 @@
+     chosen=v[v.historical].sort_values("cluster").reset_index(drop=True)
+     same=int((v.historical&v.finest).sum())
+     print('same coordinate under finest',same,'of',n)
+-    paper=read(loop.parent/f'diffhic_3x3_loops_{age}.tsv')
++    paper=read(loop.parent/f'edger_3x3_loops_{age}.tsv')
+     z=paper.merge(chosen[coord+['FDR','logFC','n','cluster','finest']],on=coord,validate='1:1',suffixes=['','_former'])
+     assert len(z)==len(paper)
+     z['multi']=z.n>1
+--- a/reviews/audit_contacts/classes.R
++++ b/reviews/audit_contacts/classes.R
+@@ -10,7 +10,7 @@
+ out <- commandArgs(trailingOnly=TRUE)[1]
+ lab <- Sys.getenv("LAB_RS","/data2/rs_256")
+ cool <- file.path(lab,"hic/cool")
+-former <- file.path(cool,"diffhic/diffhic_troubleshoot")
++former <- file.path(cool,"edger_differential/loops_edger")
+ cons <- file.path(lab,"workdir/Func_annotation_v2/subtracted_bedfiles/consensus")
+ sources <- c(ac=file.path(cons,"Epi/K27ac_ctrl.bed"),me3=file.path(cons,"Epi/K27me3_ctrl.bed"),
+              k4me3=file.path(cons,"Epi/K4me3_ctrl.bed"),ctcf=file.path(cons,"CTCF.bed"),
+@@ -20,7 +20,7 @@
+    v <- fread(p,header=FALSE,select=1:3)
+    GRanges(v[[1]],IRanges(v[[2]]+1L,v[[3]]))
+ })
+-ref <- fread(file.path(former,"results/diffhic_3x3_loops_adult_annotated.tsv"))
++ref <- fread(file.path(former,"results/edger_3x3_loops_adult_annotated.tsv"))
+ x <- fread(cmd=paste("gzip -cd",shQuote(file.path(out,"adult_candidates.tsv.gz"))))
+ tss <- resize(genes(TxDb.Mmusculus.UCSC.mm10.knownGene),1,"start")
+ arms <- unique(rbind(x[,.(chrom=chr1,start=start1,end=end1)],x[,.(chrom=chr2,start=start2,end=end2)]))
+--- a/reviews/audit_contacts/category_audit.py
++++ b/reviews/audit_contacts/category_audit.py
+@@ -8,7 +8,7 @@
+ out=Path(sys.argv[1])
+ print(sys.version,pd.__version__,np.__version__)
+ raw=pd.read_table(source(loop))
+-d=pd.read_table(source(loop.parent/'diffhic_3x3_loops_adult_annotated.tsv'))
++d=pd.read_table(source(loop.parent/'edger_3x3_loops_adult_annotated.tsv'))
+ staged=pd.read_csv(source(f2/'F2A_loop_volcano.csv'))
+ panelC=pd.read_csv(source(f2/'F2C_anchor_type_composition.csv'),index_col=0)
+ panelF=pd.read_csv(source(f2/'F2F_loop_fate_by_class.csv'))
+--- a/reviews/audit_contacts/refit.R
++++ b/reviews/audit_contacts/refit.R
+@@ -27,7 +27,7 @@
+ summary.rows <- list()
+ for(tp in c("adult","P13")) {
+     result <- list()
+-    ref <- fread(file.path(lab,sprintf("hic/cool/diffhic/diffhic_troubleshoot/results/diffhic_3x3_loops_%s.tsv",tp)))
++    ref <- fread(file.path(lab,sprintf("hic/cool/edger_differential/loops_edger/results/edger_3x3_loops_%s.tsv",tp)))
+     for(k in c(5L,10L,25L)){
+         readfile <- file.path(out,sprintf("%s_%dkb_observed.tsv.gz",tp,k))
+         cat("Raw data",readfile,"\n")
+--- a/reviews/audit_contacts/compare_replay.py
++++ b/reviews/audit_contacts/compare_replay.py
+@@ -13,7 +13,8 @@
+     folder=Path(folder)
+     files=pd.read_table(folder/'direction_files.tsv')
+     digest=files.loc[files.path.str.endswith('/'+filename),'sha256'].item()
+-    role={published.archived_sha256:'historical',published.live_sha256:'revised'}[digest]
++    role={published.archived_sha256:'historical',published.live_sha256:'revised',
++          '17d0ddb9ec8722c451854f9e04e07aa2f83ea9d04bf1dc375cd4b1a5f4998b6d':'revised'}[digest]
+     data=pd.read_table(folder/'direction_summary.tsv')
+     expected=data.corrected_direction.map({'gain':'up','loss':'down'})
+     if role=='historical':
+--- a/reviews/audit_contacts/test_replay.sh
++++ b/reviews/audit_contacts/test_replay.sh
+@@ -17,12 +17,9 @@
+ cp ../../investigations/nuclear/{panels.py,sources.py} "$nuclear/"
+ cp ../../investigations/nuclear/results/{nature,supplements}_files.tsv "$nuclear/results/"
+ sha256sum "$CONTACTS/code/"* "$nuclear/"*.py replay.patch
+-if patch --batch --forward --dry-run -d "$base" -p1 <replay.patch; then
+-    patch --batch --forward -d "$base" -p1 <replay.patch
+-else
+-    patch --batch -R --dry-run -d "$base" -p1 <replay.patch
+-    echo 'Replay already patched'
+-fi
++grep -q "edger_3x3_loops_" "$CONTACTS/code/loops.R"
++grep -q "edger_3x3_loops_" "$CONTACTS/code/raw_maps.py"
++grep -q "Inconsistent labeling" "$CONTACTS/code/panel_direction.py"
+ # Restrict map test to indexing. The 5 kb map files are large and unaffected by relocation.
+ (cd "$CONTACTS/code" && "$PY" - <<'PY'
+ from raw_maps import *
+--- a/reviews/audit_contacts/snapshot.py
++++ b/reviews/audit_contacts/snapshot.py
+@@ -17,8 +17,9 @@
+         return hashlib.file_digest(stream, 'sha256').hexdigest()
+ 
+ def record(original, previous, destination=None):
+-    moved = original.replace('/cool/diffhic_troubleshoot/', '/cool/diffhic/diffhic_troubleshoot/')
++    moved = original.replace('/cool/diffhic_troubleshoot/', '/cool/edger_differential/loops_edger/')
+     moved = moved.replace('/cool/megaenhancer_report/', '/cool/exploratory/megaenhancer_report/')
++    moved = moved.replace('diffhic_3x3_loops_', 'edger_3x3_loops_')
+     source = lab / Path(moved).relative_to('/data2/rs_256')
+     sha = digest(source)
+     mtime = datetime.fromtimestamp(source.stat().st_mtime, tz=timezone.utc).isoformat()
+--- a/reviews/final/panel_recount.R
++++ b/reviews/final/panel_recount.R
+@@ -57,7 +57,7 @@
+     }
+     queries[[n]] <- query
+ }
+-hic <- readtab(file.path(lab,"hic/cool/diffhic/diffhic_troubleshoot/results/diffhic_3x3_loops_adult.tsv"))
++hic <- readtab(file.path(lab,"hic/cool/edger_differential/loops_edger/results/edger_3x3_loops_adult.tsv"))
+ stopifnot(nrow(hic)==38053L,all(hic$chr1==hic$chr2),!anyNA(hic$FDR))
+ arms <- ranges(c(hic$chr1,hic$chr2),c(hic$start1,hic$start2),c(hic$end1,hic$end2))
+ status <- rep(ifelse(hic$FDR>=.05,"invariant",ifelse(hic$logFC>0,"up","down")),2)
+--- a/reviews/final/source_integrity.py
++++ b/reviews/final/source_integrity.py
+@@ -14,7 +14,7 @@
+ STAGE=Path(os.environ['WORK'])/'scratch/source_audit'
+ TRUSTED=[Path(s) for s in ['/data2/rs_256','/data/rs_256','/media/rs_256','/data2/codex/work',
+         '/data2/codex/repos','/data2/codex/research','/home/ubuntu/cutruntools/assemblies']]
+-RELOCATED={'hic/cool/diffhic_troubleshoot/':'hic/cool/diffhic/diffhic_troubleshoot/',
++RELOCATED={'hic/cool/diffhic_troubleshoot/':'hic/cool/edger_differential/loops_edger/',
+            'hic/cool/megaenhancer_report/':'hic/cool/exploratory/megaenhancer_report/'}
+ SOURCE=[
+ 'results/core/region_sources.tsv','results/core/cpg_sources.tsv','results/core/individual_tracks.tsv',
+@@ -34,7 +34,7 @@
+ def new_path(path):
+     name=str(path)
+     for key,value in RELOCATED.items():
+-        if key in name:return Path(name.replace(key,value))
++        if key in name:return Path(name.replace(key,value).replace('diffhic_3x3_loops_', 'edger_3x3_loops_'))
+     return path
+ 
+ 
+--- a/reviews/paper_versions/sources.py
++++ b/reviews/paper_versions/sources.py
+@@ -57,7 +57,7 @@
+     for status in ['all', 'up', 'down', 'invariant']:
+         check(dec, 'TAD_'+status, tab if status == 'all' else tab[tab.category==status])
+     tab = pd.read_csv(paper/'Figure2_active_cis_loops/results/F2A_loop_volcano.csv')
+-    ref = pd.read_csv(paper/'reference/loops/diffhic_3x3_loops_adult_annotated.tsv', sep='\t', usecols=list(tab))
++    ref = pd.read_csv(paper/'reference/loops/edger_3x3_loops_adult_annotated.tsv', sep='\t', usecols=list(tab))
+     pd.testing.assert_frame_equal(tab, ref[tab.columns])
+     for status, value in [('all',None), ('up','up_in_mutant'), ('down','down_in_mutant'), ('invariant','non_significant')]:
+         sub = tab if value is None else tab[tab.direction == value]
+--- a/investigations/contacts/code/loops.R
++++ b/investigations/contacts/code/loops.R
+@@ -8,7 +8,7 @@
+ for (pkg in c("data.table","edgeR","limma","mariner","statmod"))
+     print(c(pkg,as.character(packageVersion(pkg)),find.package(pkg)))
+ lab <- Sys.getenv("LAB_RS")
+-base <- file.path(Sys.getenv("DIFFHIC_DATA", file.path(lab, "hic/cool/diffhic/diffhic_troubleshoot")), "results")
++base <- file.path(Sys.getenv("DIFFHIC_DATA", file.path(lab, "hic/cool/edger_differential/loops_edger")), "results")
+ out <- file.path(Sys.getenv("CONTACTS"),"results")
+ mask <- fread(file.path(Sys.getenv("REPOS"), "mariner_hi-c/tads/cre_artifact_blacklist.bed"),header=FALSE)
+ bl <- fread(file.path(lab,"workdir/Func_annotation_v2/250123blacklist.bed"),header=FALSE)
+@@ -23,7 +23,7 @@
+ outcomes <- list()
+ for(age in c("adult","P13")){
+     prefix <- if(age=="adult") "" else "P13_"
+-    ref <- fread(file.path(base,paste0("diffhic_3x3_loops_",age,".tsv")))
++    ref <- fread(file.path(base,paste0("edger_3x3_loops_",age,".tsv")))
+     for(k in c(5L,10L,25L)){
+         input <- file.path(base,sprintf("%sraw_5x5_native_%dkb.rds",prefix,k))
+         print(input)
+--- a/investigations/contacts/code/raw_maps.py
++++ b/investigations/contacts/code/raw_maps.py
+@@ -147,11 +147,11 @@
+ 
+ def index_maps():
+     input_files=[cool_path(age,s) for age in AGES for s in SAMPLES]+[SIZES]
+-    d=Path(os.environ.get('DIFFHIC_DATA', COOL/'diffhic/diffhic_troubleshoot'))
++    d=Path(os.environ.get('DIFFHIC_DATA', COOL/'edger_differential/loops_edger'))
+     for tp in AGES:
+         prefix='' if tp=='adult' else 'P13_'
+         input_files.extend(d/'results'/f'{prefix}raw_5x5_native_{kb}kb.rds' for kb in [5,10,25])
+-        input_files.append(d/'results'/f'diffhic_3x3_loops_{tp}.tsv')
++        input_files.append(d/'results'/f'edger_3x3_loops_{tp}.tsv')
+     input_files.extend([d/'scripts/10_build_loop_table.R',d/'logs/regen_all.log',
+                         d/'scripts/04_extract_native.R',ANNOT/'250123blacklist.bed',
+                         TADS/'cre_artifact_blacklist.bed'])

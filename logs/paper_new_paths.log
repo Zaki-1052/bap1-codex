@@ -1,0 +1,158 @@
+2026-12-19T08:36:37Z
+cwd /data2/codex
+run bash research/paper/check_paths.sh 
+5ab5eb40b8963ac4e5fb64f50cbac05e271f336f217b3569eb9b66ee446af517  research/paper/check_paths.sh
+patching file reviews/audit_contacts/overlap.py
+patching file reviews/audit_contacts/anchors.py
+patching file reviews/audit_contacts/candidates.py
+patching file reviews/audit_contacts/classes.R
+patching file reviews/audit_contacts/category_audit.py
+patching file reviews/audit_contacts/refit.R
+patching file reviews/audit_contacts/compare_replay.py
+patching file reviews/audit_contacts/test_replay.sh
+patching file reviews/audit_contacts/snapshot.py
+patching file reviews/final/panel_recount.R
+patching file reviews/final/source_integrity.py
+patching file reviews/paper_versions/sources.py
+patching file investigations/contacts/code/loops.R
+patching file investigations/contacts/code/raw_maps.py
+pandas 2.3.3 bioframe 0.8.0
+PC1_up sign flips among pre-merge bins 2101 / 19803
+PC1_down sign flips among pre-merge bins 1440 / 27448
+                    run             name  raw_inputs  expected_rows  staged_rows  retained_rows  only_expected  only_staged
+261206_TAD_chr1chr2_fix          TAD_all        4709           4709         4709           4709              0            0
+261206_TAD_chr1chr2_fix           TAD_up         955            955          955            955              0            0
+261206_TAD_chr1chr2_fix         TAD_down         182            182          182            182              0            0
+261206_TAD_chr1chr2_fix    TAD_invariant        3572           3572         3572           3572              0            0
+261026_loops_diffhic3x3        loops_all       76106          19358        19358          19327              0            0
+261026_loops_diffhic3x3         loops_up        9670           5157         5157           5152              0            0
+261026_loops_diffhic3x3       loops_down        7038           3764         3764           3762              0            0
+261026_loops_diffhic3x3  loops_invariant       59398          17879        17879          17853              0            0
+261206_TAD_chr1chr2_fix           A_cmpt       44298           1954         1954           1837              0            0
+261206_TAD_chr1chr2_fix           B_cmpt       51160           2032         2032           1814              0            0
+261206_TAD_chr1chr2_fix           PC1_up       19803           2865         2865           2802              0            0
+261206_TAD_chr1chr2_fix         PC1_down       27448           4131         4131           4004              0            0
+261206_TAD_chr1chr2_fix   ATAC_consensus       46987          46987        46987          46987              0            0
+261206_TAD_chr1chr2_fix K119ub_consensus       39161          39161        39161          39161              0            0
+261206_TAD_chr1chr2_fix K27me3_consensus       18352          18352        18352          18352              0            0
+261206_TAD_chr1chr2_fix  K27ac_consensus       25552          25552        25552          25552              0            0
+Same structural inputs after rename.
+Sat Dec 19 08:36:41 UTC 2026
+bcc979a1799ceec2fe418325b65f14281e0fd19861ca3a981200a6c224156abb  /data2/codex/work/scratch/audit_contacts/test.WMrjrdw5/investigations/contacts/code/common.py
+aab8d32297ff7a2817cc737f987e4522fd539dd268b99918294e85c400aa639d  /data2/codex/work/scratch/audit_contacts/test.WMrjrdw5/investigations/contacts/code/loops.R
+36d0e444048962b73bdb361803b552cae84fac76236253617709cf9e0ca1d520  /data2/codex/work/scratch/audit_contacts/test.WMrjrdw5/investigations/contacts/code/panel_direction.py
+0b59efc372ddf22ec5ce319f555d37bbd4d9c6ada16f1e87e971910d6406b04e  /data2/codex/work/scratch/audit_contacts/test.WMrjrdw5/investigations/contacts/code/raw_maps.py
+3618508748c02f682146e9e7fea0a2d48087590fc8998aa0bd9d637b4c604317  /data2/codex/work/scratch/audit_contacts/test.WMrjrdw5/investigations/nuclear/panels.py
+556fe3a689a6d910ae8f882ed4d7662aaac3acca121e47738cb12324990fbcd6  /data2/codex/work/scratch/audit_contacts/test.WMrjrdw5/investigations/nuclear/sources.py
+d82a36ad9b64c8ec75340c2e032954ca8947eb79e660028f4a39390a57f5d501  replay.patch
+map_files.tsv all paths resolved 26
+enh P6 195 median 1.948
+enh P22 195 median 5.607
+enh d2 192 median 2.166
+enh d4 195 median 2.678
+enh d8 195 median 3.814
+enh d14 195 median 5.226
+enh d28 195 median 7.463
+gene P6 261 median 4.719
+gene P22 261 median 6.688
+gene d2 249 median 4.259
+gene d4 261 median 5.828
+gene d8 261 median 6.2
+gene d14 261 median 6.437
+gene d28 261 median 7.841
+maximum d8 error 5.000000413701855e-10 minimum other distance 1.9414799999672994e-05
+day 14 correlations and score ranges
+NC 50 0.9724680108833521 -0.04961980983362439 0.16575882253632218
+strong 41 0.9438850200339971 -0.44818661777958196 -0.20310672570529797
+weak 104 0.9448633416677857 -0.1974819592179893 -0.05094268913990475
+top1_2b 244 145 directional conflict 0
+etv1 1662 779 directional conflict 0
+brd4 656 344 directional conflict 0
+brd4_loss rows 165 unique tx 165 genes 92 unmatched 67 opposite 0 short 0 weak 0 chrX 0
+etv1_loss rows 105 unique tx 105 genes 53 unmatched 29 opposite 0 short 0 weak 0 chrX 0
+etv1_gain rows 334 unique tx 334 genes 146 unmatched 112 opposite 0 short 0 weak 0 chrX 0
+ panel    n  passing     span    mean_width  over100kb  n_merged  unique_bp  hits_enh   bp_enh  hits_gene  bp_gene  hits_ac    bp_ac  hits_etv_ac  bp_etv_ac  hits_hgd   bp_hgd  hits_lab   bp_lab
+   enh  195      177 20475000 105000.000000        195       195   20475000       195 20475000          0        0      191 15789361           52     722555         0        0        78  7142913
+  gene  261      238 26100000 100000.000000          0        66   26100000         0        0        261 26100000        0        0           12      95053       212 16510000         2   135481
+    ac  191      179 16323954  85465.727749         53       191   16323954       191 15789361          0        0      191 16323954           52     735482         0        0        77  6713402
+etv_ac 1063     1055  4739051   4458.185325          0      1063    4739051        82   722555         16    95053       82   735482         1063    4739051         9    34500        76   561822
+   hgd  320      253 39995000 124984.375000        129       320   39995000         0        0         95 16510000        0        0            5      34500       320 39995000         0        0
+   lab  171      161 24288407 142037.467836        171       171   24288407        79  7142913          1   135481       78  6713402           51     561822         0        0       171 24288407
+ED9c negative overlaps weak 19 104 any hit 24
+ED9c negative overlaps strong 14 41 any hit 14
+ED9c negative overlaps NC 6 50 any hit 14
+9c loss/gain by inclusion
+autosomal  clean  direction
+False      True   gain           2
+                  loss           2
+True       False  gain           5
+                  loss           3
+           True   gain         496
+                  loss         559
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy=2.3.5 pandas=2.3.3 scipy=1.18.1 scikit-learn=1.10.0 openpyxl=3.1.5 pyBigWig=0.3.30 h5py=3.15.1 statsmodels=0.15.0 matplotlib=3.11.2 pyarrow=20.0.0 bioframe=0.8.0
+P13 Upregulated 3192 rows. All Fold signs = 1
+P13 Downregulated 7144 rows. All Fold signs = -1
+P13 workbook 25872 peaks {(False, False): 10578, (False, True): 7144, (True, False): 4958, (True, True): 3192}
+P13 summit bin differs from source after BED conversion 3 significant 0
+{'timepoint': 'P13', 'subset': 'all', 'measure': 'dconc', 'n': 25169, 'nonzero': 25169, 'spearman': np.float64(0.9988637142568432), 'same_sign': 25122, 'fraction_same_sign': np.float64(0.9981326234653741)}
+{'timepoint': 'P13', 'subset': 'all', 'measure': 'dbw', 'n': 25169, 'nonzero': 25169, 'spearman': np.float64(0.7319086406244821), 'same_sign': 19469, 'fraction_same_sign': np.float64(0.7735309309070683)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05', 'measure': 'dconc', 'n': 10249, 'nonzero': 10249, 'spearman': np.float64(0.9973329218693743), 'same_sign': 10249, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05', 'measure': 'dbw', 'n': 10249, 'nonzero': 10249, 'spearman': np.float64(0.756389152541874), 'same_sign': 9529, 'fraction_same_sign': np.float64(0.9297492438286662)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05,clean', 'measure': 'dconc', 'n': 10190, 'nonzero': 10190, 'spearman': np.float64(0.9973172915975026), 'same_sign': 10190, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'P13', 'subset': 'FDR<0.05,clean', 'measure': 'dbw', 'n': 10190, 'nonzero': 10190, 'spearman': np.float64(0.75545417926558), 'same_sign': 9474, 'fraction_same_sign': np.float64(0.9297350343473995)}
+P13 HOMER autosomal bins 95425 missing per library [0 0 0 0 0 0] largest discrepancy vs reported difference 3.3333394378054493e-10
+P13 source vs corrected corrected_direction  gain  loss
+direction                      
+down                    0  2733
+up                   2645     0
+adult Upregulated 2293 rows. All Fold signs = 1
+adult Downregulated 4810 rows. All Fold signs = -1
+adult workbook 18321 peaks {(False, False): 7789, (False, True): 4810, (True, False): 3429, (True, True): 2293}
+adult summit bin differs from source after BED conversion 1 significant 1
+{'timepoint': 'adult', 'subset': 'all', 'measure': 'dconc', 'n': 18198, 'nonzero': 18198, 'spearman': np.float64(0.9988936611572454), 'same_sign': 18162, 'fraction_same_sign': np.float64(0.9980217606330366)}
+{'timepoint': 'adult', 'subset': 'all', 'measure': 'dbw', 'n': 18198, 'nonzero': 18198, 'spearman': np.float64(0.6484968995357692), 'same_sign': 13819, 'fraction_same_sign': np.float64(0.7593691614463128)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05', 'measure': 'dconc', 'n': 7063, 'nonzero': 7063, 'spearman': np.float64(0.9967275243661116), 'same_sign': 7063, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05', 'measure': 'dbw', 'n': 7063, 'nonzero': 7063, 'spearman': np.float64(0.7455080615624382), 'same_sign': 6544, 'fraction_same_sign': np.float64(0.9265184765680305)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05,clean', 'measure': 'dconc', 'n': 7019, 'nonzero': 7019, 'spearman': np.float64(0.996717861117402), 'same_sign': 7019, 'fraction_same_sign': np.float64(1.0)}
+{'timepoint': 'adult', 'subset': 'FDR<0.05,clean', 'measure': 'dbw', 'n': 7019, 'nonzero': 7019, 'spearman': np.float64(0.7456591368864863), 'same_sign': 6505, 'fraction_same_sign': np.float64(0.9267701951844992)}
+adult HOMER autosomal bins 95460 missing per library [0 0 0 0 0 0] largest discrepancy vs reported difference 3.3333394378054493e-10
+adult source vs corrected corrected_direction  gain  loss
+direction                      
+down                    0  2978
+up                   1877     0
+4G source labels corrected
+timepoint     population corrected_direction source_direction  n_bins  n_peaks  n_mixed  n_positive_PC1  positive_fraction  median_PC1   q25_PC1  q75_PC1
+      P13   exact_source                loss             down    2733     7066        9            1956           0.715697    0.634333 -0.126667 1.142333
+      P13   exact_source                gain               up    2645     3183       10            1948           0.736484    0.781333 -0.032667 1.328667
+    adult   exact_source                gain               up    1877     2295        9            1174           0.625466    0.336667 -0.360000 0.971667
+    adult   exact_source                loss             down    2978     4768        1            1320           0.443251   -0.148833 -0.790667 0.556750
+      P13 clean_nonmixed                loss             down    2659     6907        0            1913           0.719443    0.642333 -0.113167 1.145000
+      P13 clean_nonmixed                gain               up    2564     3073        0            1894           0.738690    0.786167 -0.028583 1.331417
+    adult clean_nonmixed                gain               up    1814     2212        0            1136           0.626240    0.338833 -0.353917 0.977667
+    adult clean_nonmixed                loss             down    2887     4635        0            1292           0.447523   -0.138333 -0.775500 0.567000
+Traceback (most recent call last):
+  File "/data2/codex/work/scratch/paper_paths_Ru9581IF/reviews/audit_contacts/compare_replay.py", line 26, in <module>
+    check(archive)
+  File "/data2/codex/work/scratch/paper_paths_Ru9581IF/reviews/audit_contacts/compare_replay.py", line 14, in check
+    files=pd.read_table(folder/'direction_files.tsv')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1405, in read_table
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data2/codex/work/scratch/paper_paths_Ru9581IF/reviews/audit_contacts/archive/direction_files.tsv'
+Sat Dec 19 08:37:42 UTC 2026
+exit 1
+exit 1 at 2026-12-19T08:37:42Z
