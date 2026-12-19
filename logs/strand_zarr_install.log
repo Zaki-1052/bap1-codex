@@ -1,0 +1,30 @@
+2026-12-19T03:17:30Z
+cwd /data2/codex
+run bash -c set\ -e\;\ \"\$PY\"\ -m\ venv\ \"\$WORK/environments/evoc_strands\"\;\ p=\"\$WORK/environments/evoc_strands/bin/python\"\;\ \"\$p\"\ -m\ pip\ --disable-pip-version-check\ install\ zarr==2.18.7\ numcodecs==0.15.1\ numpy==1.26.4\;\ \"\$p\"\ -m\ pip\ freeze\ \>\ \"\$RESEARCH/environments/evoc-strand-packages.txt\"\;\ \"\$p\"\ -m\ pip\ check 
+Collecting zarr==2.18.7
+  Downloading zarr-2.18.7-py3-none-any.whl.metadata (5.8 kB)
+Collecting numcodecs==0.15.1
+  Downloading numcodecs-0.15.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.9 kB)
+Collecting numpy==1.26.4
+  Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting asciitree (from zarr==2.18.7)
+  Downloading asciitree-1.0.0-py3-none-any.whl.metadata (1.2 kB)
+Collecting fasteners (from zarr==2.18.7)
+  Downloading fasteners-0.20-py3-none-any.whl.metadata (4.8 kB)
+Collecting deprecated (from numcodecs==0.15.1)
+  Downloading deprecated-3.0.1-py3-none-any.whl.metadata (6.5 kB)
+Collecting wrapt<3,>=1.16 (from deprecated->numcodecs==0.15.1)
+  Using cached wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+Downloading zarr-2.18.7-py3-none-any.whl (211 kB)
+Downloading numcodecs-0.15.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (8.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.9/8.9 MB 61.5 MB/s eta 0:00:00
+Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.0/18.0 MB 70.9 MB/s eta 0:00:00
+Downloading asciitree-1.0.0-py3-none-any.whl (5.3 kB)
+Downloading deprecated-3.0.1-py3-none-any.whl (22 kB)
+Downloading fasteners-0.20-py3-none-any.whl (18 kB)
+Using cached wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (250 kB)
+Installing collected packages: asciitree, wrapt, numpy, fasteners, deprecated, numcodecs, zarr
+Successfully installed asciitree-1.0.0 deprecated-3.0.1 fasteners-0.20 numcodecs-0.15.1 numpy-1.26.4 wrapt-2.5.2 zarr-2.18.7
+No broken requirements found.
+exit 0 at 2026-12-19T03:18:01Z

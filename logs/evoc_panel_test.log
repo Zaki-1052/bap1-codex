@@ -1,0 +1,49 @@
+2026-12-19T03:20:58Z
+cwd /data2/codex
+run /data2/codex/work/environments/evoc_strands/bin/python -u research/investigations/evoc_strands/check.py 
+ed8a6539cc2637450663e70473bad4f27122b06b9ee21ec992473c420a39151f  research/investigations/evoc_strands/check.py
+versions 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.18.7 1.26.4
+real store /data2/codex/repos/mariner_hi-c/biomodal/upstream/duet-1.5.0_evoC_Bap1_run_6bp/controls/zarr_store/evoC_Bap1_run.ss-ctrls-long-v24.200X.dedup.CG.zarrz 9efd56f6cf1684dbf8a83def649c4b9a385dc7739966bce3d90cf5c909e1c5b9
+{'n': 6574, 'samples': ['evoC-Bap1-ctrl-M-B2', 'evoC-Bap1-mut-F', 'evoC-Bap1-mut-F-B2', 'evoC-Bap1-mut-M', 'evoC-Bap1-ctrl-F', 'evoC-Bap1-ctrl-F-B2', 'evoC-Bap1-ctrl-M', 'evoC-Bap1-mut-M-B2'], 'basis': 0, 'context': 'CG', 'reference': 'ss-ctrls-long-v24', 'chunks': [6574, 8], 'dtype': 'uint32'}
+Read 997 of 6574 rows, matched 346
+direct extraction agrees (173, 2, 8, 5)
+matched all 346 x 8 independent BAM-derived strand measurements
+Read 6574 of 6574 rows, matched 344
+rejected as expected Missing 2 target strand positions
+rejected as expected Unexpected sample IDs in evoC_Bap1_run.ss-ctrls-long-v24.200X.dedup.CG.zarrz
+real store /data2/codex/repos/mariner_hi-c/biomodal/downstream/modality/example/E14-example/E14_chromosome_19.zarrz 277654a024831867fd78c0287986e286bc1917d445914a18aa9e95a97cc79a16
+{'n': 1737408, 'samples': ['CEG1485-EL01-D1115-001', 'CEG1485-EL01-D1115-002', 'CEG1485-EL01-D1115-003', 'CEG1485-EL01-D1115-004'], 'basis': 0, 'context': 'CG', 'reference': 'GRCm38', 'chunks': [100000, 4], 'dtype': 'uint16'}
+Read 99999 of 1737408 rows, matched 3450
+direct extraction agrees (29956, 2, 4, 5)
+Python 3.12.16 NumPy 1.26.4 Zarr 2.18.7
+adult /data2/codex/work/scratch/evoc_strands/tmpu0bplygb/input0.zarrz 15277594 bytes {'n': 422840, 'samples': ['evoC-Bap1-mut-F', 'evoC-Bap1-ctrl-F-B2', 'evoC-Bap1-ctrl-F', 'evoC-Bap1-mut-M', 'evoC-Bap1-ctrl-M', 'evoC-Bap1-ctrl-M-B2', 'evoC-Bap1-mut-F-B2', 'evoC-Bap1-mut-M-B2'], 'basis': 0, 'context': 'CG', 'reference': 'test only', 'chunks': [8129, 8], 'dtype': 'uint32'}
+P12 /data2/codex/work/scratch/evoc_strands/tmpu0bplygb/input1.zarrz 15059213 bytes {'n': 422840, 'samples': ['evoC-Bap1-P12-ctrl-M-2', 'evoC-Bap1-P12-mut-F-1', 'evoC-Bap1-P12-ctrl-F-2', 'evoC-Bap1-P12-ctrl-M-1', 'evoC-Bap1-P12-ctrl-F-1', 'evoC-Bap1-P12-mut-M-1', 'evoC-Bap1-P12-mut-M-2', 'evoC-Bap1-P12-mut-F-2'], 'basis': 1, 'context': 'CG', 'reference': 'test only', 'chunks': [8129, 8], 'dtype': 'uint32'}
+Python 3.12.16 NumPy 1.26.4 Zarr 2.18.7
+adult /data2/codex/work/scratch/evoc_strands/tmpu0bplygb/input0.zarrz 15277594 bytes {'n': 422840, 'samples': ['evoC-Bap1-mut-F', 'evoC-Bap1-ctrl-F-B2', 'evoC-Bap1-ctrl-F', 'evoC-Bap1-mut-M', 'evoC-Bap1-ctrl-M', 'evoC-Bap1-ctrl-M-B2', 'evoC-Bap1-mut-F-B2', 'evoC-Bap1-mut-M-B2'], 'basis': 0, 'context': 'CG', 'reference': 'test only', 'chunks': [8129, 8], 'dtype': 'uint32'}
+P12 /data2/codex/work/scratch/evoc_strands/tmpu0bplygb/input1.zarrz 15059213 bytes {'n': 422840, 'samples': ['evoC-Bap1-P12-ctrl-M-2', 'evoC-Bap1-P12-mut-F-1', 'evoC-Bap1-P12-ctrl-F-2', 'evoC-Bap1-P12-ctrl-M-1', 'evoC-Bap1-P12-ctrl-F-1', 'evoC-Bap1-P12-mut-M-1', 'evoC-Bap1-P12-mut-M-2', 'evoC-Bap1-P12-mut-F-2'], 'basis': 1, 'context': 'CG', 'reference': 'test only', 'chunks': [8129, 8], 'dtype': 'uint32'}
+Read 8129 of 422840 rows, matched 8129
+Read 414579 of 422840 rows, matched 414579
+evoC-Bap1-ctrl-F 207685 paired, merged matches export True
+evoC-Bap1-ctrl-F-B2 208817 paired, merged matches export True
+evoC-Bap1-ctrl-M 205989 paired, merged matches export True
+evoC-Bap1-ctrl-M-B2 209662 paired, merged matches export True
+evoC-Bap1-mut-F 209526 paired, merged matches export True
+evoC-Bap1-mut-F-B2 208542 paired, merged matches export True
+evoC-Bap1-mut-M 208719 paired, merged matches export True
+evoC-Bap1-mut-M-B2 209942 paired, merged matches export True
+adult seconds 6.9
+Read 8129 of 422840 rows, matched 8129
+Read 414579 of 422840 rows, matched 414579
+evoC-Bap1-P12-ctrl-F-1 203856 paired, merged matches export True
+evoC-Bap1-P12-ctrl-F-2 206662 paired, merged matches export True
+evoC-Bap1-P12-ctrl-M-1 210370 paired, merged matches export True
+evoC-Bap1-P12-ctrl-M-2 204681 paired, merged matches export True
+evoC-Bap1-P12-mut-F-1 206615 paired, merged matches export True
+evoC-Bap1-P12-mut-F-2 207322 paired, merged matches export True
+evoC-Bap1-P12-mut-M-1 206550 paired, merged matches export True
+evoC-Bap1-P12-mut-M-2 205129 paired, merged matches export True
+P12 seconds 7.1
+Saved evoc_strands.zip 16688466 bytes 81d6743e894608bf90b576d9f21a892953244109f353900a6de22506cb237e9f
+technical example 16688466
+all 16 samples, count identities, mixed contigs, odd chunk boundaries, reversed rows, no overwrite verified
+exit 0 at 2026-12-19T03:23:22Z
