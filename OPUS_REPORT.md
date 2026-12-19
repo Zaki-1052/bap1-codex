@@ -265,7 +265,7 @@ The open link is whether the submitted panels used these tracks; the 1J/1M noteb
 
 - **Fable 5.2.**
   - Before the audit it was consulted eight times: at takeover, after the first numbers, after O3, after the red team, twice during consolidation, on whether to run another test, and after the O5 IgG results.
-  - During the audit it was consulted three times: at its start (plan), before this revision (framing) and before closing (final check). [Advice log](reviews/opus_fable/README.md).
+  - During the audit it was consulted three times: at its start (plan), before this revision (framing) and before closing (final check). A twelfth consultation shaped the post-handoff A22 gate. [Advice log](reviews/opus_fable/README.md).
   - The before-revision consultation removed an overstatement about 1J/1M. I had said data-driven scales sit beyond the break-even; those scales are themselves unsupported.
 - **Agents.** Eleven delegated agents ran before the audit. During the audit, about 75 auditor and verifier agents (38 units, each checked by a verifier) ran in six workflows, followed by a final fact-check workflow. A first launch as plain agents (14) was stopped within two minutes when the Workflow tool became available. Several agents reported the advisor tool rate-limited.
 - **Incidents.**

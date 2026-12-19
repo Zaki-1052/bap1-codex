@@ -9,7 +9,7 @@
 >   - "mut1 and mut2 sit inside the control range" refers to the losses. Both carry the mutant gain. Their genotype cannot be determined from floxed-core coverage once duplicates are collapsed; the lab record stands.
 >   - Sources: [ring1b_propagation](../../../reviews/opus_audit/ring1b_propagation/README.md), [verifier](../../../reviews/opus_audit/code_delegates_2/verify/README.md).
 > - **P12 H3K27me3.** The sentence "raw P12 H3K27me3 libraries show the weak-IP pattern: quiet +0.20, every bound class down" is in the hypothesis register (12:57 entry), not in this README. It was false. Section 4 below already shows why: active sites and other H2AK119ub peaks rise on both dates, and quiet chromatin rises on 2024-12-06 only.
-> - **Figure.** [figures/class_shares.png](figures/class_shares.png) was regenerated at 23:25 UTC with the RING1B mean on the three 260810 pairs and the 260430 pair as an open marker ([code](code/figure.py)); the four-pair version is kept in [figures/superseded/](figures/superseded/).
+> - **Figure.** [figures/class_shares.png](figures/class_shares.png) was regenerated at 23:15 UTC with the RING1B mean on the three 260810 pairs and the 260430 pair as an open marker ([code](code/figure.py)); the four-pair version is kept in [figures/superseded/](figures/superseded/).
 > - Other revisions to this report are listed in the [parent README](../README.md#superseded-statements-in-delegated-reports).
 
 Delegated analysis for primary Opus (O1 follow-up). It applies the class-share method of

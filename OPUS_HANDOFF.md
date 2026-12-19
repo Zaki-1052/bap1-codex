@@ -1,8 +1,10 @@
 # Opus 5.5 overnight handoff
 
-**Status: COMPLETE (23:05 UTC, December 19, 2026).** Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. No jobs running. No further work scheduled.
+**Status: COMPLETE (23:17 UTC, December 19, 2026).** Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. No jobs running. No further work scheduled.
 
-**Reopened 23:06 UTC for one bounded extension (A22, the unused 260522 PRC2/PRC1 panel; [hypotheses A22](memory/hypotheses.md)).** Stop rule: one pre-stated table (or stop at the IP-quality gate), the two documented loose ends, re-mark COMPLETE, one reply in the thread of `1797721460.017269`.
+**Post-handoff extension, 23:06–23:17 UTC (closed).**
+- **A22.** The unused 260522 PRC2/PRC1 panel (EZH2, SUZ12, JARID2, RING1B; 16 tracks) fails the pre-stated IP-quality gate: about 1× territory in every class, like IgG. The same code on 260810 RING1B controls recovers 23–28× bivalent enrichment. No genotype contrast was computed, so H2AK119ub-dependent PRC2 recruitment stays untested ([prc2_panel](investigations/prc2_panel/README.md); [hypotheses A22](memory/hypotheses.md)).
+- **Loose ends fixed.** The RING1B panel of `other_assays/figures/class_shares.png` is now drawn on the 260810 pairs (old version in `figures/superseded/`). The `lab_trace/` and `sensitivity/` READMEs have read-first banners pointing to the superseded-statements table.
 
 ## Start here
 
@@ -12,7 +14,7 @@
   - [memory/hypotheses.md](memory/hypotheses.md), sections "Opus 5.5 overnight continuation" (O1–O5) and "Opus closing audit" (A1–A21, revisions);
   - [memory/opus_instructions.md](memory/opus_instructions.md), Zara's instructions verbatim;
   - [memory/pi_notes.md](memory/pi_notes.md), Cole's answers;
-  - [reviews/opus_fable/README.md](reviews/opus_fable/README.md), Fable consultations 1–11.
+  - [reviews/opus_fable/README.md](reviews/opus_fable/README.md), Fable consultations 1–12.
 - **Rerun:** [investigations/ub_composition/REPRODUCE.md](investigations/ub_composition/REPRODUCE.md), and the code, logs and results inside each audit unit folder.
 
 ## What changed since Astra's audit
@@ -90,6 +92,7 @@ Destination verified at 10:00 UTC. Sent:
 | 21:25 | `/data/fastq` notice | `1797715509.064979` |
 | 23:01 | Correction to the 21:25 notice, in its thread | `1797721286.737989` |
 | 23:04 | Final handoff, new message (delivery verified by read-back) | `1797721460.017269` |
+| ~23:20 | A22 addendum, in the thread of the final handoff | recorded in the commit after sending |
 
 Zara forwarded the first two to Cole; his answers are in `memory/pi_notes.md`.
 

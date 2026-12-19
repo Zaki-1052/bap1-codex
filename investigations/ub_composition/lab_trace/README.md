@@ -1,6 +1,6 @@
 # What the lab's percentile normalization does to adult H2AK119ub
 
-> **Read first (added by primary Opus, December 19, 2026, 23:25 UTC).** This delegated report is kept as written. Several of its statements were later revised or withdrawn; the replacements, with sources, are listed in [Superseded statements in delegated reports](../README.md#superseded-statements-in-delegated-reports) (4 rows for this folder). The current reading is in [../README.md](../README.md) and [OPUS_REPORT.md](../../../OPUS_REPORT.md).
+> **Read first (added by primary Opus, December 19, 2026, 23:15 UTC).** This delegated report is kept as written. Several of its statements were later revised or withdrawn; the replacements, with sources, are listed in [Superseded statements in delegated reports](../README.md#superseded-statements-in-delegated-reports) (4 rows for this folder). The current reading is in [../README.md](../README.md) and [OPUS_REPORT.md](../../../OPUS_REPORT.md).
 
 Delegated trace for primary Opus (question O1 in `research/memory/hypotheses.md`), written December 19, 2026, about 10:10–11:15 UTC. All lab files were read in place. Writes went only to this folder and to `work/scratch/opus/lab_trace/`.
 

@@ -6,7 +6,7 @@
 - **The method is sound.** The same code applied to three good 260810 RING1B control tracks recovers their known enrichment.
 - **What it means for the lab.** These 16 tracks should not be used as PRC2 or PRC1 occupancy data. The lab may already know whether this run failed; if not, the IPs need repeating.
 
-Analysis by Opus 5.5 after the closing audit, 23:06–23:20 UTC, December 19, 2026. This is entry A22 in [hypotheses](../../memory/hypotheses.md).
+Analysis by Opus 5.5 after the closing audit, 23:06–23:13 UTC, December 19, 2026. This is entry A22 in [hypotheses](../../memory/hypotheses.md).
 
 ## Question
 
