@@ -1,0 +1,37 @@
+2026-12-19T02:12:44Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/test_export.py 
+63e0553b242230b50591164efeb9ba3e02531c0c77c079bdce697f2510326f6e  research/investigations/direction/test_export.py
+ctrl_M1 260629_Emseq_LV_index_E1_Bap1_Math1_adult_ctrl_M1_S1_CpG.methylKit.gz 110249
+ctrl_M2 260629_Emseq_LV_index_A2_Bap1_Math1_adult_ctrl_M2_S5_CpG.methylKit 435067
+ctrl_F1 260629_Emseq_LV_index_G1_Bap1_Math1_adult_ctrl_F1_S3_CpG.methylKit.gz 113348
+ctrl_F2 260629_Emseq_LV_index_C2_Bap1_Math1_adult_ctrl_F2_S7_CpG.methylKit 383653
+mut_M1 260629_Emseq_LV_index_F1_Bap1_Math1_adult_mut_M1_S2_CpG.methylKit.gz 112888
+mut_M2 260629_Emseq_LV_index_B2_Bap1_Math1_adult_mut_M2_S6_CpG.methylKit 434990
+mut_F1 260629_Emseq_LV_index_H1_Bap1_Math1_adult_mut_F1_S4_CpG.methylKit.gz 109889
+mut_F2 260629_Emseq_LV_index_D2_Bap1_Math1_adult_mut_F2_S8_CpG.methylKit 435031
+Reading ctrl_M1 260629_Emseq_LV_index_E1_Bap1_Math1_adult_ctrl_M1_S1_CpG.methylKit.gz
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/direction/external_check/extract.py", line 161, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/direction/external_check/extract.py", line 145, in main
+    meta,out=collect(item,f,index,details['sites'])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/external_check/extract.py", line 103, in collect
+    n,c=parse_rate(r)
+        ^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/external_check/extract.py", line 74, in parse_rate
+    n=int(r[4])
+      ^^^^^^^^^
+ValueError: invalid literal for int() with base 10: b'100.00'
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/direction/test_export.py", line 89, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/data2/codex/research/investigations/direction/test_export.py", line 61, in run
+    subprocess.run(cmd,check=True)
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/data2/codex/work/environments/astra/bin/python', '-B', '/data2/codex/research/investigations/direction/external_check/extract.py', '--source', '/data2/codex/work/scratch/extract_test_7kus745f', '--out', '/data2/codex/work/scratch/extract_test_7kus745f/simulated.zip']' returned non-zero exit status 1.
+exit 1 at 2026-12-19T02:12:53Z
