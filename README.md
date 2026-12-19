@@ -1,7 +1,7 @@
 <!-- research/README.md -->
 # BAP1 and maturation of the cerebellar genome
 
-> **Opus 5.5 continuation (December 19, 2026):** start with [OPUS_REPORT.md](OPUS_REPORT.md). It asks where H2AK119ub goes after Bap1 loss and finds that the lab's percentile normalization shifts every mutant library (H2AK119ub −0.28 log2). The rest of this page is Astra's record, unchanged.
+> **Opus 5.5 continuation (December 19, 2026):** start with [OPUS_REPORT.md](OPUS_REPORT.md). The closing audit of lab, Astra and Opus analyses is summarized in [reviews/opus_audit/SUMMARY.md](reviews/opus_audit/SUMMARY.md). It asks where H2AK119ub goes after Bap1 loss and finds that the lab's percentile normalization shifts every mutant library (H2AK119ub −0.28 log2). The rest of this page is Astra's record, unchanged.
 
 **Two groups of regions normally go from about 31% to 64% modified CG. In adult Bap1 mutants one reaches 55%, the other 69%.** The first group gains H3K4me3 and RING1B. The second loses H3K27ac. Both have less 5hmCG than controls. Even after matching the increase in H2AK119ub from raw fragment counts, their total modified CG changes in opposite directions.
 

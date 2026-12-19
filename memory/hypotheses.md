@@ -644,7 +644,7 @@ All entries below check results that had already been seen. They look for defect
 
 ### A2–A20. Closing-audit units (16:10–21:30 UTC; register with verification status: [reviews/opus_audit/README.md](../reviews/opus_audit/README.md); readable summary: [SUMMARY.md](../reviews/opus_audit/SUMMARY.md))
 
-All units checked existing results after their outcomes were known. Numbers computed by audit units before 21:21 UTC used the half-pair P12/RING1B fragment files where they read `work/retained/opus/fragments/` (now superseded; [fix_rerun](../reviews/opus_audit/fix_rerun/README.md)).
+All units checked existing results after their outcomes were known. Numbers computed by audit units before 21:00 UTC (the fragment swap at 21:00:32; reruns finished about 21:21) used the half-pair P12/RING1B fragment files where they read `work/retained/opus/fragments/` (now superseded; [fix_rerun](../reviews/opus_audit/fix_rerun/README.md)).
 
 - **A2 Blind re-derivations** ([rederive_offsets_background](../reviews/opus_audit/rederive_offsets_background/README.md), [rederive_me3_compartment](../reviews/opus_audit/rederive_me3_compartment/README.md)). Offsets, background result, Hox values, H3K27me3 groups and compartment contrasts reproduce. Defects: half-pair converter, float32 sums, H3K27me3 track order; all fixed and rerun. B-compartment contrasts depend on quintile weighting (RING1B B −0.17 to −0.36). **Verified.**
 - **A3 Finding 3 logic** ([me3_matching](../reviews/opus_audit/me3_matching/README.md)). The H3K27me3 excess at active sites gaining H2AK119ub shrinks from 0.66 to about 0.4 after held-out covariate balance; at equal H2AK119ub change, acetylation loss predicts H3K27me3 gain by +0.47 to +0.56. **Revised:** two partly separable associations. **Verified.**

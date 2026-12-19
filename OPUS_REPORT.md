@@ -24,7 +24,7 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
 
 ## What changed since the 14:32 version of this report
 
-- **H3K27me3 (finding 3) is revised.** The H3K27me3 excess at active sites gaining H2AK119ub shrinks from 0.66 to about 0.4 once acetylation level and loss, H2AK119ub level and width are balanced. At equal H2AK119ub change, H3K27ac loss predicts H3K27me3 gain about equally. The "consistent with H2AK119ub-dependent PRC2 recruitment" reading is withdrawn in favour of two partly separable associations.
+- **H3K27me3 (finding 3 of the 14:32 version; item 9 below) is revised.** The H3K27me3 excess at active sites gaining H2AK119ub shrinks from 0.66 to about 0.4 once acetylation level and loss, H2AK119ub level and width are balanced. At equal H2AK119ub change, H3K27ac loss predicts H3K27me3 gain about equally. The "consistent with H2AK119ub-dependent PRC2 recruitment" reading is withdrawn in favour of two partly separable associations.
 - **RING1B is restated.** Raw Hox and domain losses mixed two signal-fraction groups. The scaled Hox loss is not established: two of three 260810 mutants are similar in size to the control–control scatter, and a null built from three pairings cannot judge it. The robust RING1B result is a gain at H2AK119ub-gained sites. RING1B is now reported on Cole's three 260810 pairs.
 - **Two claims made during the audit were withdrawn:**
   - Ctrl3 "probably heterozygous": it is Cre-positive and Bap1-intact per the PI;
@@ -42,27 +42,28 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
   - float32 sums;
   - held-out controls in temporal.py and a held-out H3K27ac stratifier in level_strata.py.
 - **Lab analyses** carry the scale problem into specific manuscript panels: 1J/1M, 1L, 4H, the RING1B and ATAC gain:loss ratios, and the MeCP2-GST gene-body drop. There are also several text, label and method discrepancies ([audit summary](reviews/opus_audit/SUMMARY.md)).
-- **Normalization stretch goal: negative.** No retrospective method recovers a calibrated global change. The lab's percentile rule recovers about 4% of it.
+- **Normalization stretch goal: negative.** No retrospective method recovers a calibrated global change. The lab's percentile rule recovers about 4% of it (the depth scale recovers 0% by construction).
 
 ## The short version, sorted by how each claim survives
 
 All CUT&RUN numbers are log2 mutant/control of a **share of each library's reads** unless marked as the lab's percentile scale. Neither scale measures the amount per nucleus.
 
-### A. Holds on every scale tested (RING1B: once signal fraction is accounted for)
+### A. Holds on every scale tested (within-library or scale-free contrasts)
 
-1. **H2AK119ub rises at active regulatory elements in proportion to their acetylation, and H3K27ac falls at the same elements.**
-   - Control active sites gain +0.33, positive on all four adult collection dates. Without the Cre-positive control the gain is +0.31.
+1. **Within each library, H2AK119ub shifts toward active regulatory elements in proportion to their acetylation, and H3K27ac falls at the same elements.**
+   - Active sites minus unmarked chromatin: +0.49, positive on all four adult collection dates (+0.29 to +0.72). This contrast does not depend on the normalization scale.
+   - The absolute class change does depend on it. Active sites gain +0.33 on the depth scale (+0.31 without the Cre-positive control), but only +0.05 on the lab scale, where the class-level gain nearly vanishes and is negative on one date (2023-09-27, −0.15).
    - The gain rises from +0.08 to +0.46 across deciles of control H3K27ac, with the H3K27ac change from held-out dates. A like-for-like hold-out gives +0.07 → +0.44; using only H2AK119ub dates never used for H3K27ac gives +0.05 → +0.42, lower mainly because it drops a high-gain date.
    - H3K27ac falls from −0.12 in the lowest decile to −0.42 in decile 9 (−0.38 in the top decile).
    - The gain is nucleosomal. It peaks 1–2 kb from accessible summits and is still +0.38 at 2–3 kb, the edge of the window.
    - At about 3,650 elements selected for the adult pattern, P12 already shows 45% of the held-out adult H2AK119ub gain and 33.5% of the H3K27ac loss. Two ages from different animals cannot order events within cells.
    - DiffBind-gained H2AK119ub peaks rise on every normalization tested (+0.71 depth, +0.44 lab).
 2. **H3K27me3 rises inside control active peaks (Figure 4C).** Against closure and remote references there are 13–18 gains per loss, concentrated at peaks that lose H3K27ac. The gain is regional: 5–20 kb flanks gain as much (+0.71 vs +0.69 log2 share), and against that neighbourhood, which itself carries the change, the median per-peak change is −0.05, so there is no peak-specific excess.
-3. **RING1B gains at H2AK119ub-gained sites once each library's signal fraction is accounted for** (by signal-fraction scaling or by peak-centred counts), but not on raw shares. After signal-fraction scaling: +0.42 on the three 260810 pairs (+0.40 on all four; the nine 260810 mutant–control pairings give +0.31 to +0.53, control–control −0.19 to +0.10). In independent deduplicated counts at the 5,190 RING1B peaks containing an H2AK119ub gain summit, centred on RING1B peaks without H2AK119ub change, all four pairs gain (+0.21 to +0.36; control–control −0.06 to 0.00). On raw shares it is not robust (260810 mean +0.11, one pair −0.22; 260430 pair −0.08).
-4. **MeCP2-GST peak gains far outnumber losses** (7,686 vs 1,200) on all six scales tested. At P13 (5 v 5) the effect at adult-up sites is at most about 8–13% of the adult effect on the library-size scale. P12 (2 v 2) cannot be tested alone; the two young batches together show a small held-out enrichment at adult-up windows (+0.14 to +0.21, against about +1.5 to +2.3 in held-out adult batches; stratified permutation p ≈ 0.02, one-sided). This is a bound, not an absence.
+3. **MeCP2-GST peak gains far outnumber losses** (7,686 vs 1,200) on all six scales tested. At P13 (5 v 5) the effect at adult-up sites is at most about 8–13% of the adult effect on the library-size scale. P12 (2 v 2) cannot be tested alone; the two young batches together show a small held-out enrichment at adult-up windows (+0.14 to +0.21, against about +1.5 to +2.3 in held-out adult batches; stratified permutation p ≈ 0.02, one-sided). This is a bound, not an absence.
 
 ### B. Sign or size depends on the scale or comparator
 
+4. **RING1B gains at H2AK119ub-gained sites once each library's signal fraction is accounted for** (by signal-fraction scaling or by peak-centred counts), but not on raw shares. After signal-fraction scaling: +0.42 on the three 260810 pairs (+0.40 on all four; the nine 260810 mutant–control pairings give +0.31 to +0.53, control–control −0.19 to +0.10). In independent deduplicated counts at the 5,190 RING1B peaks containing an H2AK119ub gain summit, centred on RING1B peaks without H2AK119ub change, all four pairs gain (+0.21 to +0.36; control–control −0.06 to 0.00). On raw shares it is not robust (260810 mean +0.11, one pair −0.22; 260430 pair −0.08).
 5. **The lab's percentile scale moves every mutant library by one factor per mark.** Within each normalization run, every plotted track has the same 99th percentile of 50 bp bins. 220 of the 238 plotted tracks lie on the rule's 0.01 output grid; the rest are the 12 ATAC tracks, 2 P12 H3K4me3 references and 4 averaged proxies.
    - Offsets relative to read depth (paired by collection date or sequencing run, except H2A.Z, H3K36me3, MeCP2-GST and P12 H2AK119ub, which are pooled over libraries; paired, H2A.Z is −0.27, MeCP2-GST −0.32 (−0.11 without the single 260404 pair) and P12 H2AK119ub −0.18):
 
@@ -184,7 +185,7 @@ Full list with verification status: [SUMMARY.md](reviews/opus_audit/SUMMARY.md).
 | Where | Finding |
 |---|---|
 | BAP1 paper, Figures 1J/1M | The Parmar 2025 method sums percentile-normalized tracks, so it would inherit the −0.25 offset (inferred: the 1J/1M notebook is not on disk). On equal track totals, down calls and effect sizes halve. Down outnumbers up only while the mutant total is below about 1.07–1.15× the equal-total scale. That break-even lies inside the range of unvalidated scales, so these data cannot identify the sign. If the total per nucleus is unchanged, as the blot is taken to show, the direction holds at about half the size. |
-| BAP1 paper, Figure 1L | The H2AK119ub decrease in the ChromHMM bivalent state holds only on the percentile scale (lab −0.22; depth +0.02; 0/4 dates fall). |
+| BAP1 paper, Figure 1L | In ChromHMM state 3 segments (±5 kb), the region set the panel uses, the H2AK119ub decrease holds only on the percentile scale (lab −0.22; depth +0.02; 0/4 dates fall). The peak-defined bivalent class used here (control H3K27me3 + H3K4me3 bins) falls on both scales (depth −0.15, lab −0.43), so the statement depends on the region set as well as the scale. |
 | BAP1 paper, Figure 4H/S7D | H3K27ac share rises nearly as much in quiet chromatin as in H3K27me3 peaks (+0.19 vs +0.28). "Euchromatinized" overstates a specific excess of about +0.1 log2 share (+0.08 to +0.15 by reference), carried mainly by one collection date; against local-flank or remote references 73–98 peaks remain called up (374–380 with a date term). 4C stands. |
 | BAP1 paper, text | "12%" (line 118) and "slightly more H3K27me3 down" (line 144) come from different DiffBind versions. "More perturbed over time" is not supported by call counts. Line 60's "12% of heterochromatic loci" uses the all-region denominator under full peaks. PCA panels show genotype as the main axis of variance by construction (significant sites only); on all sites genotype still separates samples, on PC2 where collection date or run is PC1 (S7C, P12 H2AK119ub). |
 | BAP1 paper, RING1B (S2) | The 3v3 RING1B loss excess appears only under library-size factors with duplicates kept (789/1,061); it flips under RLE (1,923/1,112) and after deduplication (542/435). The only S2-type heatmap matrices found use the 260430 pair. |
@@ -262,7 +263,7 @@ The open link is whether the submitted panels used these tracks; the 1J/1M noteb
 
 - **Fable 5.2.**
   - Before the audit it was consulted eight times: at takeover, after the first numbers, after O3, after the red team, twice during consolidation, on whether to run another test, and after the O5 IgG results.
-  - During the audit it was consulted twice: at its start (plan) and before this revision (framing). [Advice log](reviews/opus_fable/README.md).
+  - During the audit it was consulted three times: at its start (plan), before this revision (framing) and before closing (final check). [Advice log](reviews/opus_fable/README.md).
   - The before-revision consultation removed an overstatement about 1J/1M. I had said data-driven scales sit beyond the break-even; those scales are themselves unsupported.
 - **Agents.** Eleven delegated agents ran before the audit. During the audit, about 75 auditor and verifier agents (38 units, each checked by a verifier) ran in six workflows, followed by a final fact-check workflow. A first launch as plain agents (14) was stopped within two minutes when the Workflow tool became available. Several agents reported the advisor tool rate-limited.
 - **Incidents.**

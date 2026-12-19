@@ -8,6 +8,13 @@ Opus closing audit, December 19, 2026, from 16:00 UTC (last verifier report abou
 - **Status of these checks:** they come after the outcomes were seen, so they look for defects and measure sensitivity. None is a prospective test.
 - **Pending verifiers:** none. The last, align_filters (register row AF; finished about 22:45 UTC), confirmed that DiffBind summit counting counts each mate as a read: P12 H2AK119ub gives 2,044 calls (1,884 up / 160 down) with fragment counting against 2,838, and RING1B calls fall from 1,850 to 1,310 after deduplication.
 
+**What "Verified" means here.** A second agent (the same model as the auditor, with a separate context) re-derived the auditor's numbers by its own route, saw the auditor's result, and tried to refute it. Primary Opus read every result and re-derived three lab-facing majors directly from source files:
+- the Figure 1L state-3 values (`chromhmm/results/state_genotype_scale.tsv`);
+- the FitHiC2 log line "Out of 24639 loci 23512 were discarded with biases not in range [0.5 2]" (`fithic_trans/ctrl_100_out/FitHiC.fithic.log`, median bias 286);
+- the 12% count, 5,097 of 41,392 adult H2AK119ub regions at FDR<0.05 with Fold<0 (`mariner_hi-c/peaks/diffbind/K119ub_diffbind_results_summit_appended_ap.txt`).
+
+None of this is review by a different model or an independent laboratory.
+
 ## 1. Opus's own results
 
 | Item | Before | After audit | Status |
@@ -68,7 +75,7 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 | Panel or statement | Finding | Status |
 |---|---|---|
 | **1J, 1M** (H2AK119ub down in H3K27me3 regions and gene bodies) | The Parmar 2025 method uses percentile tracks, so the offset would be inherited (inferred; the 1J/1M notebook is not on disk). On equal track totals down calls and effect sizes halve (late H3K27me3 regions 9,916/456 → 4,888/1,238). Down outnumbers up only while the mutant total is below about 1.07–1.15× the equal-total scale. That break-even lies inside the range of unvalidated scales (−0.28 to +0.38 without background bounds; +0.65 with the unsupported bounds), so the sign is not identified by these data. If the total per nucleus is unchanged, as the blot is taken to show, 1J/1M keep their direction at about half the size | Verified ([parmar_method](parmar_method/README.md)) |
-| **1L** (H2AK119ub down in ChromHMM bivalent state) | Lab scale −0.22; depth scale +0.02; 0/4 dates fall | Verified ([chromhmm](chromhmm/README.md)) |
+| **1L** (H2AK119ub down in ChromHMM bivalent state) | In ChromHMM state 3 segments (±5 kb): lab −0.22, depth +0.02, 0/4 dates fall. The peak-defined bivalent class (control H3K27me3 + H3K4me3 bins) falls on both scales (depth −0.15, lab −0.43), so the statement depends on the region set as well as the scale | Verified ([chromhmm](chromhmm/README.md)); re-read by primary Opus |
 | 1I, 2C, 4E, 4F, 4J (ChromHMM panels) | Directions hold; magnitudes shift about ±0.2. The 4J "bivalent promoters" are mostly not promoters (19.5% of segments near a coding TSS). Legends cite the MACS2 reference for ChromHMM | Verified |
 | **4H / S7D** (H3K27ac up within H3K27me3 peaks; "euchromatinized") | Within the same libraries H3K27ac share rises nearly as much in quiet chromatin as in H3K27me3 peaks (+0.19 vs +0.28), so 'heterochromatin became euchromatinized' overstates a specific excess of about +0.1 (+0.08 to +0.15 by reference), carried mainly by the 2025-04-01 pair; against local-flank or remote references 73–98 peaks remain called up (374–380 with a date term) | Verified ([crossmark_diffbind](crossmark_diffbind/README.md)) |
 | 4C (H3K27me3 up within H3K27ac peaks) | Direction stands under every reference (about 13–18 up per down against closure and remote references); the gain is regional, as large in 5–20 kb flanks (+0.71 vs +0.69; median −0.05 against that neighbourhood), so it is not peak-specific | Verified |
