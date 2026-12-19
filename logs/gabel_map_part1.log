@@ -1,0 +1,24 @@
+2026-12-19T03:58:37Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/gabel_map.py 
+8f86507ce021bd23c990170a4d7f3875dcb1f6e43d4569bf10638b93a50d905d  research/investigations/direction/gabel_map.py
+GSM1643930 all source data [837633 604897 862348] 0.7014534735396847 ['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chrX', 'chrY']
+GSM1643930 {'reversed': 1490, 'autosomal_rows': 808750, 'retained_rows': 780866, 'dyads': 771212, 'paired': 9654, 'forward': 390799, 'reverse': 390067, 'modified': 575102, 'depth': 804726, 'max_depth': 1196}
+GSM1643931 all source data [818451 582381 844198] 0.6898630416087221 ['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chrX', 'chrY']
+GSM1643931 {'reversed': 1494, 'autosomal_rows': 802675, 'retained_rows': 772996, 'dyads': 763372, 'paired': 9624, 'forward': 386668, 'reverse': 386328, 'modified': 561957, 'depth': 798013, 'max_depth': 1244}
+GSM1643932 all source data [676463 433416 692708] 0.6256835492011064 ['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chrX', 'chrY']
+GSM1643932 {'reversed': 1223, 'autosomal_rows': 663080, 'retained_rows': 638030, 'dyads': 631040, 'paired': 6990, 'forward': 319101, 'reverse': 318929, 'modified': 417584, 'depth': 653766, 'max_depth': 748}
+GSM1643933 all source data [807744 523656 829120] 0.6315804708606716 ['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chrX', 'chrY']
+GSM1643933 {'reversed': 1553, 'autosomal_rows': 780171, 'retained_rows': 751189, 'dyads': 742197, 'paired': 8992, 'forward': 374419, 'reverse': 376770, 'modified': 496662, 'depth': 771726, 'max_depth': 882}
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/direction/gabel_map.py", line 123, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/direction/gabel_map.py", line 115, in main
+    a=extract(r,m)
+      ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/gabel_map.py", line 73, in extract
+    assert np.all(np.diff(positions)>0) and positions[0]>previous[c]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T04:00:39Z

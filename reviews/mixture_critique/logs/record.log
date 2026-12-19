@@ -1,0 +1,25 @@
+Sat Dec 19 03:23:07 UTC 2026
+8b0a2a1eb1e525f04417ad30b66591993b9ab13c2a0b7d7d972f6e8120c97c48  check_record.py
++ /data2/codex/work/environments/astra/bin/python -u check_record.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] Linux-5.4.0-1103-aws-x86_64-with-glibc2.27
+numpy 2.3.5
+scipy 1.18.1
+pandas 2.3.3
+pyarrow 20.0.0
+pyBigWig 0.3.30
+matplotlib 3.11.2
+certifi 2026.11.20
+pysam 0.24.1
+links checked plan.md 2
+links checked technical.md 38
+links checked sources.md 48
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/mixture_critique/check_record.py", line 19, in <module>
+    if not Path(target).exists():raise ValueError((page,link))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: (PosixPath('reproduce.md'), 'results/inventory.tsv')
++ status=1
++ date -u
+Sat Dec 19 03:23:08 UTC 2026
++ echo exit_code=1
+exit_code=1

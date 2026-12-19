@@ -1,0 +1,77 @@
+2026-12-19T03:37:24Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/em_alternatives/sparse.py
+b202160e7ebe00d72573efbc4b5b5307ce2382a3c451344e52c5bd5e1c1c4123  /data2/codex/research/reviews/em_alternatives/controls.py
+cdfec742a167e97a1b1a524e304666b4efe94799d5550ae938639678e35e7287  /data2/codex/research/reviews/em_alternatives/latent.py
+0e633427a38c965a228142a659240424e5ce480ea5350fd62d21003f26a46313  /data2/codex/research/reviews/em_alternatives/links.py
+9ac082378fa47f6569e39332668cb392c06b5270f4bdc54695414194305b3436  /data2/codex/research/reviews/em_alternatives/local.py
+1894bb7069fe03b8a59812f97b49ffb23489134663cb91b5cec10da5e1dedd80  /data2/codex/research/reviews/em_alternatives/sparse.py
+59b4448c286e94bde2744d5733aa090f5d8358a542fa15eeba72b6372810f49f  /data2/codex/research/reviews/em_alternatives/sparse_initial.py
+373ed06ff24b4ebf7e2d86bf7c8ce676651f39c3184fb0c0f843528c7393bbac  /data2/codex/research/reviews/em_alternatives/study.py
+ef333dcab1cbcadcfe64454282a5c5626bede5567a6a473a810aff2cc4d20637  /data2/codex/research/reviews/em_alternatives/run.sh
+494a6d6e51358536c69bd9c93b23aa4043b7c9508eff1e670439fbc5f66e06f0  /data2/codex/research/investigations/em_strands/release.py
+3359bacd570478c3a1774ce97e4e99e7020ddcb24766bb066f531a6e9d40e3aa  /data2/codex/research/investigations/em_strands/primary.py
+e3dde1252326f1564237fb76fbd3d996aa3f11e8007992557675e2d344facff1  /data2/codex/research/investigations/em_strands/join.py
+c2d9a39939c1cd0de233739c93db44724cc3c4685f74b9dffb6447f5d677ed2c  /data2/codex/research/investigations/direction/paired.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 2.3.5 1.18.1 2.3.3 20.0.0
+All moment estimates agree with exact 4-way n=3 binomial integrals.
+Checked M1 12
+second moment conflict M1 22 5 False pair odds [17]
+Checked M1 22
+Checked M2 11
+Checked M2 21
+Checked F1 12
+Checked F1 22
+Checked F2 11
+Checked F2 21
+sparse 144 screens and 144 summary rows
+ minimum selection  comparison      endpoint                metric     value    chr_lo    chr_hi  omit_min  omit_max        M1        M2        F1        F2
+       3      main        pair           gap                 first -0.032049 -0.034070 -0.030028 -0.032511 -0.031450 -0.031332 -0.033844 -0.030663 -0.032356
+       3      main        pair           gap                second  0.003295  0.002852  0.003738  0.003134  0.003523  0.002610  0.003777  0.003072  0.003720
+       3      main        pair           gap            raw_second  0.040674  0.039775  0.041572  0.036285  0.043213  0.053841  0.033056  0.033151  0.042647
+       3      main        pair           gap           fixed_lower  0.238113  0.215525  0.260701  0.234795  0.240873  0.248065  0.244007  0.229833  0.230547
+       3      main        pair           gap       signed_variance  0.002266  0.001812  0.002721  0.002131  0.002479  0.001628  0.002632  0.002132  0.002673
+       3      main        pair           gap       raw_fixed_lower  0.023424  0.019637  0.027210  0.019688  0.028290  0.008823  0.034631  0.028176  0.022064
+       3      main        pair           gap   raw_optimized_lower  0.026450  0.023255  0.029645  0.023716  0.029188  0.018236  0.034650  0.028363  0.024550
+       3      main        pair           gap sex_difference_square  0.000756 -0.000964  0.002476  0.000492  0.001020 -0.000036  0.001548 -0.000036  0.001548
+       3      main sex_average           gap                 first -0.032049 -0.034070 -0.030028 -0.032399 -0.031698 -0.030998 -0.033100 -0.030998 -0.033100
+       3      main sex_average           gap                second  0.003106  0.002802  0.003410  0.003021  0.003191  0.002850  0.003362  0.002850  0.003362
+       3      main sex_average           gap            raw_second  0.021795  0.021277  0.022314  0.021335  0.022256  0.023178  0.020413  0.023178  0.020413
+       3      main sex_average           gap           fixed_lower  0.242838  0.225876  0.259799  0.241467  0.244209  0.238725  0.246950  0.238725  0.246950
+       3      main sex_average           gap       signed_variance  0.002078  0.001827  0.002328  0.002015  0.002141  0.001889  0.002266  0.001889  0.002266
+       3      main sex_average           gap       raw_fixed_lower  0.042302  0.038579  0.046025  0.041141  0.043463  0.038818  0.045786  0.038818  0.045786
+       3      main sex_average           gap   raw_optimized_lower  0.047566  0.042310  0.052822  0.045531  0.049601  0.041461  0.053671  0.041461  0.053671
+       3      main sex_average           gap sex_difference_square  0.000756 -0.000964  0.002476  0.000492  0.001020 -0.000036  0.001548 -0.000036  0.001548
+       3      main        pair gap_lt_minus1                 first -0.022049 -0.024070 -0.020028 -0.022511 -0.021450 -0.021332 -0.023844 -0.020663 -0.022356
+       3      main        pair gap_lt_minus1                second  0.002754  0.002311  0.003197  0.002605  0.002977  0.002084  0.003200  0.002559  0.003173
+       3      main        pair gap_lt_minus1            raw_second  0.040133  0.039249  0.041017  0.035739  0.042684  0.053314  0.032479  0.032638  0.042100
+       3      main        pair gap_lt_minus1           fixed_lower  0.151637  0.128164  0.175111  0.148439  0.154628  0.161231  0.158429  0.142664  0.144224
+       3      main        pair gap_lt_minus1       signed_variance  0.002266  0.001812  0.002721  0.002131  0.002479  0.001628  0.002632  0.002132  0.002673
+       3      main        pair gap_lt_minus1       raw_fixed_lower  0.003965  0.000139  0.007791  0.000217  0.008836 -0.010650  0.015208  0.008689  0.002611
+       3      main        pair gap_lt_minus1   raw_optimized_lower  0.012750  0.010486  0.015013  0.011165  0.014154  0.008538  0.017504  0.013083  0.011873
+       3      main        pair gap_lt_minus1 sex_difference_square  0.000756 -0.000964  0.002476  0.000492  0.001020 -0.000036  0.001548 -0.000036  0.001548
+       3      main sex_average gap_lt_minus1                 first -0.022049 -0.024070 -0.020028 -0.022399 -0.021698 -0.020998 -0.023100 -0.020998 -0.023100
+       3      main sex_average gap_lt_minus1                second  0.002565  0.002283  0.002847  0.002487  0.002643  0.002330  0.002800  0.002330  0.002800
+       3      main sex_average gap_lt_minus1            raw_second  0.021254  0.020762  0.021747  0.020787  0.021722  0.022658  0.019851  0.022658  0.019851
+       3      main sex_average gap_lt_minus1           fixed_lower  0.156362  0.138456  0.174269  0.154816  0.157908  0.151724  0.161000  0.151724  0.161000
+       3      main sex_average gap_lt_minus1       signed_variance  0.002078  0.001827  0.002328  0.002015  0.002141  0.001889  0.002266  0.001889  0.002266
+       3      main sex_average gap_lt_minus1       raw_fixed_lower  0.022843  0.019080  0.026606  0.021675  0.024011  0.019338  0.026348  0.019338  0.026348
+       3      main sex_average gap_lt_minus1   raw_optimized_lower  0.023172  0.019298  0.027046  0.021936  0.024408  0.019464  0.026880  0.019464  0.026880
+       3      main sex_average gap_lt_minus1 sex_difference_square  0.000756 -0.000964  0.002476  0.000492  0.001020 -0.000036  0.001548 -0.000036  0.001548
+       3      main        pair          odds                 first -0.005168 -0.005549 -0.004787 -0.005247 -0.005058 -0.004931 -0.005498 -0.005013 -0.005228
+       3      main        pair          odds                second  0.000104  0.000085  0.000124  0.000094  0.000116  0.000068  0.000136  0.000095  0.000119
+       3      main        pair          odds            raw_second  0.001465  0.001430  0.001501  0.001303  0.001562  0.001953  0.001176  0.001175  0.001557
+       3      main        pair          odds           fixed_lower  0.216113  0.187287  0.244938  0.210029  0.219160  0.234363  0.207862  0.215255  0.206971
+       3      main        pair          odds       signed_variance  0.000078  0.000058  0.000098  0.000068  0.000089  0.000044  0.000105  0.000070  0.000091
+       3      main        pair          odds       raw_fixed_lower  0.015047  0.011481  0.018612  0.011536  0.019901  0.000484  0.025579  0.020761  0.013363
+       3      main        pair          odds   raw_optimized_lower  0.019279  0.016631  0.021927  0.017136  0.021555  0.012453  0.025708  0.021393  0.017564
+       3      main        pair          odds sex_difference_square  0.000030 -0.000043  0.000104  0.000014  0.000046 -0.000018  0.000078 -0.000018  0.000078
+       3      main sex_average          odds                 first -0.005168 -0.005549 -0.004787 -0.005233 -0.005103 -0.004972 -0.005363 -0.004972 -0.005363
+       3      main sex_average          odds                second  0.000097  0.000083  0.000111  0.000093  0.000100  0.000086  0.000108  0.000086  0.000108
+       3      main sex_average          odds            raw_second  0.000777  0.000757  0.000798  0.000761  0.000794  0.000827  0.000727  0.000827  0.000727
+       3      main sex_average          odds           fixed_lower  0.222886  0.204149  0.241623  0.222183  0.223589  0.220778  0.224995  0.220778  0.224995
+       3      main sex_average          odds       signed_variance  0.000070  0.000058  0.000083  0.000067  0.000073  0.000061  0.000079  0.000061  0.000079
+       3      main sex_average          odds       raw_fixed_lower  0.032245  0.028790  0.035701  0.031176  0.033314  0.029039  0.035452  0.029039  0.035452
+       3      main sex_average          odds   raw_optimized_lower  0.034719  0.030279  0.039159  0.033107  0.036330  0.029884  0.039554  0.029884  0.039554
+       3      main sex_average          odds sex_difference_square  0.000030 -0.000043  0.000104  0.000014  0.000046 -0.000018  0.000078 -0.000018  0.000078
+exit 0 on 2026-12-19T03:37:42Z

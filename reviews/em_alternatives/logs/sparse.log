@@ -1,0 +1,39 @@
+2026-12-19T03:36:53Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/em_alternatives/sparse.py
+b202160e7ebe00d72573efbc4b5b5307ce2382a3c451344e52c5bd5e1c1c4123  /data2/codex/research/reviews/em_alternatives/controls.py
+cdfec742a167e97a1b1a524e304666b4efe94799d5550ae938639678e35e7287  /data2/codex/research/reviews/em_alternatives/latent.py
+0e633427a38c965a228142a659240424e5ce480ea5350fd62d21003f26a46313  /data2/codex/research/reviews/em_alternatives/links.py
+9ac082378fa47f6569e39332668cb392c06b5270f4bdc54695414194305b3436  /data2/codex/research/reviews/em_alternatives/local.py
+59b4448c286e94bde2744d5733aa090f5d8358a542fa15eeba72b6372810f49f  /data2/codex/research/reviews/em_alternatives/sparse.py
+373ed06ff24b4ebf7e2d86bf7c8ce676651f39c3184fb0c0f843528c7393bbac  /data2/codex/research/reviews/em_alternatives/study.py
+ef333dcab1cbcadcfe64454282a5c5626bede5567a6a473a810aff2cc4d20637  /data2/codex/research/reviews/em_alternatives/run.sh
+494a6d6e51358536c69bd9c93b23aa4043b7c9508eff1e670439fbc5f66e06f0  /data2/codex/research/investigations/em_strands/release.py
+3359bacd570478c3a1774ce97e4e99e7020ddcb24766bb066f531a6e9d40e3aa  /data2/codex/research/investigations/em_strands/primary.py
+e3dde1252326f1564237fb76fbd3d996aa3f11e8007992557675e2d344facff1  /data2/codex/research/investigations/em_strands/join.py
+c2d9a39939c1cd0de233739c93db44724cc3c4685f74b9dffb6447f5d677ed2c  /data2/codex/research/investigations/direction/paired.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 2.3.5 1.18.1 2.3.3 20.0.0
+All moment estimates agree with exact 4-way n=3 binomial integrals.
+Checked M1 12
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/em_alternatives/sparse.py", line 78, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/reviews/em_alternatives/sparse.py", line 70, in main
+    obs=bounded(s.chrom[i],z,t,30 if key=='odds' else 5,z**2)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/em_alternatives/sparse.py", line 40, in bounded
+    assert (u>mu**2).all() and (z>=u).all(),(mu,u,z)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (array([-0.00496477, -0.00502914, -0.00490774, -0.00497619, -0.00489308,
+       -0.00490498, -0.00505553, -0.00494248, -0.00489977, -0.00488028,
+       -0.00494442, -0.00494522, -0.00487979, -0.00514513, -0.0050224 ,
+       -0.00498975, -0.00498145, -0.00499006, -0.00501835, -0.00491502]), array([4.34118807e-05, 4.13635388e-05, 5.01238073e-05, 4.94602247e-05,
+       5.38726047e-05, 4.10378679e-05, 3.30397585e-05, 3.75206322e-05,
+       4.31454695e-05, 4.77603203e-05, 3.60917959e-05, 6.41681971e-05,
+       4.17538591e-05, 3.98889488e-05, 4.86981123e-05, 4.57715146e-05,
+       4.94277849e-05, 2.09396442e-05, 3.51316000e-05, 4.68744342e-05]), array([0.00167966, 0.0016777 , 0.00168336, 0.00169268, 0.00168679,
+       0.0016679 , 0.00167029, 0.00166983, 0.00168312, 0.00168889,
+       0.00166567, 0.00170198, 0.00167257, 0.00168371, 0.00168936,
+       0.00168314, 0.00169257, 0.00165521, 0.00166837, 0.00168117]))
+exit 1 on 2026-12-19T03:37:09Z

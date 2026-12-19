@@ -1,0 +1,106 @@
+Sat Dec 19 04:02:10 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/match_audit/pairs.py
+474938d35a46c914a2e3f6573ac2ff7dbba31fc118b4c6a2b2a5aeb3d8942090  /data2/codex/research/reviews/match_audit/pairs.py
+0730020c75e1b8f04dd49ccb00e7524579e326b65923919f95e80290208607f1  /data2/codex/research/reviews/match_audit/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python numpy 2.3.5 pandas 2.3.3 arrow 20.0.0
+scipy 1.18.1
+/data2/codex/research/reviews/match_audit/extract.py 7c50c8e3093efe35292eadf91bd86c27592c542d3fc81f3e6ca2a43f29bab228
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/scratch/match_audit/dyads.npz b32220ba06d4bf547d4bb56fc33ed43f802a5478fe19bc27e9d4aee1c1b63aef
+chemistry 1 1 2433 pairs in 19 chromosomes
+chemistry 1 2 2328 pairs in 19 chromosomes
+chemistry 2 1 2418 pairs in 19 chromosomes
+chemistry 2 2 2333 pairs in 19 chromosomes
+with_gc_n 1 1 1442 pairs in 19 chromosomes
+with_gc_n 1 2 1409 pairs in 19 chromosomes
+with_gc_n 2 1 1429 pairs in 19 chromosomes
+with_gc_n 2 2 1408 pairs in 19 chromosomes
+     mode                    measure   estimate         lo         hi
+chemistry                   adult_KR  -9.625369 -10.279601  -8.971136
+chemistry                   adult_Ac   6.176176   5.688272   6.664080
+chemistry             adult_contrast -15.801545 -16.485507 -15.117583
+chemistry rate_both_expected_0_joint   0.399910   0.383621   0.416200
+chemistry rate_both_expected_0_order   0.732186   0.716715   0.747657
+with_gc_n                   adult_KR  -8.584600  -9.193449  -7.975751
+with_gc_n                   adult_Ac   6.291177   5.741132   6.841222
+with_gc_n             adult_contrast -14.875777 -15.592661 -14.158894
+with_gc_n rate_both_expected_0_joint   0.379782   0.358591   0.400972
+with_gc_n rate_both_expected_0_order   0.723620   0.702200   0.745041
+exit_code=0
+Sat Dec 19 04:02:23 UTC 2026
+Sat Dec 19 04:03:43 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/match_audit/pairs.py
+8ed9bc12adec9869617f31c6cca64b0eb7f12053d9d24384e70a2e039bc4a690  /data2/codex/research/reviews/match_audit/pairs.py
+0730020c75e1b8f04dd49ccb00e7524579e326b65923919f95e80290208607f1  /data2/codex/research/reviews/match_audit/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python numpy 2.3.5 pandas 2.3.3 arrow 20.0.0
+scipy 1.18.1
+/data2/codex/research/reviews/match_audit/extract.py 7c50c8e3093efe35292eadf91bd86c27592c542d3fc81f3e6ca2a43f29bab228
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/scratch/match_audit/dyads.npz b32220ba06d4bf547d4bb56fc33ed43f802a5478fe19bc27e9d4aee1c1b63aef
+/data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/match_audit/pairs.py", line 162, in <module>
+    main()
+  File "/data2/codex/research/reviews/match_audit/pairs.py", line 124, in main
+    z=profiles()
+      ^^^^^^^^^^
+  File "/data2/codex/research/reviews/match_audit/pairs.py", line 34, in profiles
+    return table.join(external.drop(columns=["chrom","start"]))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 10784, in join
+    return merge(
+           ^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 184, in merge
+    return op.get_result(copy=copy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 888, in get_result
+    result = self._reindex_and_concat(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 840, in _reindex_and_concat
+    llabels, rlabels = _items_overlap_with_suffix(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 2721, in _items_overlap_with_suffix
+    raise ValueError(f"columns overlap but no suffix specified: {to_rename}")
+ValueError: columns overlap but no suffix specified: Index(['T7'], dtype='object')
+exit_code=1
+Sat Dec 19 04:03:56 UTC 2026
+Sat Dec 19 04:04:08 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/match_audit/pairs.py
+ac1390e7ad0b22db798cb6eb163e37aa1180f70f6b5a4b2d1e53ae14a3ed00e6  /data2/codex/research/reviews/match_audit/pairs.py
+0730020c75e1b8f04dd49ccb00e7524579e326b65923919f95e80290208607f1  /data2/codex/research/reviews/match_audit/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python numpy 2.3.5 pandas 2.3.3 arrow 20.0.0
+scipy 1.18.1
+/data2/codex/research/reviews/match_audit/extract.py 7c50c8e3093efe35292eadf91bd86c27592c542d3fc81f3e6ca2a43f29bab228
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/scratch/match_audit/dyads.npz b32220ba06d4bf547d4bb56fc33ed43f802a5478fe19bc27e9d4aee1c1b63aef
+/data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+chemistry 1 1 2433 pairs in 19 chromosomes
+chemistry 1 2 2328 pairs in 19 chromosomes
+chemistry 2 1 2418 pairs in 19 chromosomes
+chemistry 2 2 2333 pairs in 19 chromosomes
+with_gc_n 1 1 1442 pairs in 19 chromosomes
+with_gc_n 1 2 1409 pairs in 19 chromosomes
+with_gc_n 2 1 1429 pairs in 19 chromosomes
+with_gc_n 2 2 1408 pairs in 19 chromosomes
+with_He7 1 1 1369 pairs in 19 chromosomes
+with_He7 1 2 1329 pairs in 19 chromosomes
+with_He7 2 1 1372 pairs in 19 chromosomes
+with_He7 2 2 1380 pairs in 19 chromosomes
+     mode                    measure   estimate         lo         hi
+chemistry                   adult_KR  -9.625369 -10.279601  -8.971136
+chemistry                   adult_Ac   6.176176   5.688272   6.664080
+chemistry             adult_contrast -15.801545 -16.485507 -15.117583
+chemistry rate_both_expected_0_joint   0.399910   0.383621   0.416200
+chemistry rate_both_expected_0_order   0.732186   0.716715   0.747657
+with_gc_n                   adult_KR  -8.584600  -9.193449  -7.975751
+with_gc_n                   adult_Ac   6.291177   5.741132   6.841222
+with_gc_n             adult_contrast -14.875777 -15.592661 -14.158894
+with_gc_n rate_both_expected_0_joint   0.379782   0.358591   0.400972
+with_gc_n rate_both_expected_0_order   0.723620   0.702200   0.745041
+ with_He7                   adult_KR  -9.291892  -9.962017  -8.621767
+ with_He7                   adult_Ac   6.104238   5.441484   6.766991
+ with_He7             adult_contrast -15.396129 -16.303914 -14.488345
+ with_He7 rate_both_expected_0_joint   0.384209   0.359721   0.408696
+ with_He7 rate_both_expected_0_order   0.730842   0.715574   0.746110
+exit_code=0
+Sat Dec 19 04:04:28 UTC 2026

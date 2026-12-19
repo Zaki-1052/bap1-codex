@@ -1,0 +1,67 @@
+2026-12-19T04:03:41Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_strands/chemistry.py 
+92d5ec8ac6a824fd899c30986ffa7f6d071cc61eb01d9c2d5b2ac37613ac797e  research/investigations/evoc_strands/chemistry.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+done 11 F [ 1  5  9 13]
+first assignment A T {'P12_ctrl': 1.2243, 'P12_mut': 1.0706, 'adult_ctrl': 3.9814, 'adult_mut': 2.4039, 'P12': -0.1538, 'adult': -1.5775, 'normal': 2.7571, 'mut_age': 1.3334, 'interaction': -1.4237}
+first assignment A M {'P12_ctrl': 0.8447, 'P12_mut': 0.7677, 'adult_ctrl': 1.6367, 'adult_mut': 0.5503, 'P12': -0.077, 'adult': -1.0863, 'normal': 0.792, 'mut_age': -0.2174, 'interaction': -1.0093}
+first assignment A H {'P12_ctrl': 0.3618, 'P12_mut': 0.2967, 'adult_ctrl': 2.3559, 'adult_mut': 1.8746, 'P12': -0.0651, 'adult': -0.4813, 'normal': 1.9942, 'mut_age': 1.578, 'interaction': -0.4162}
+first assignment A untyped {'P12_ctrl': 0.0179, 'P12_mut': 0.0062, 'adult_ctrl': -0.0112, 'adult_mut': -0.021, 'P12': -0.0117, 'adult': -0.0099, 'normal': -0.029, 'mut_age': -0.0272, 'interaction': 0.0018}
+first assignment A M_minus_halfT {'P12_ctrl': 0.2325, 'P12_mut': 0.2324, 'adult_ctrl': -0.354, 'adult_mut': -0.6516, 'P12': -0.0001, 'adult': -0.2976, 'normal': -0.5866, 'mut_age': -0.8841, 'interaction': -0.2975}
+first assignment A M_minus_H {'P12_ctrl': 0.4829, 'P12_mut': 0.4711, 'adult_ctrl': -0.7193, 'adult_mut': -1.3243, 'P12': -0.0119, 'adult': -0.605, 'normal': -1.2022, 'mut_age': -1.7954, 'interaction': -0.5932}
+first assignment A depth {'P12_ctrl': 0.0296, 'P12_mut': 0.0266, 'adult_ctrl': 0.0347, 'adult_mut': 0.0303, 'P12': -0.003, 'adult': -0.0044, 'normal': 0.0051, 'mut_age': 0.0037, 'interaction': -0.0014}
+first assignment A uncalled_fraction {'P12_ctrl': -0.0199, 'P12_mut': -0.0319, 'adult_ctrl': -0.0568, 'adult_mut': -0.0486, 'P12': -0.012, 'adult': 0.0082, 'normal': -0.0369, 'mut_age': -0.0167, 'interaction': 0.0202}
+done 11 M [ 3  7 11 15]
+done 12 F [ 1  5  8 12]
+done 12 M [ 3  7 10 14]
+done 21 F [ 0  4  9 13]
+done 21 M [ 2  6 11 15]
+done 22 F [ 0  4  8 12]
+done 22 M [ 2  6 10 14]
+contrast                P12  P12_ctrl  P12_mut   adult  adult_ctrl  adult_mut  interaction  mut_age  normal
+rule  field                                                                                                
+all1  H             -0.0117    0.3711   0.3594 -0.4556      2.4112     1.9556      -0.4439   1.5962  2.0401
+      M             -0.1068    0.7966   0.6898 -0.9865      1.5920     0.6056      -0.8797  -0.0843  0.7955
+      M_minus_halfT -0.0479    0.2107   0.1628 -0.2646     -0.4047    -0.6693      -0.2166  -0.8321 -0.6154
+      T             -0.1177    1.1717   1.0540 -1.4439      3.9935     2.5496      -1.3262   1.4957  2.8218
+      untyped        0.0008    0.0040   0.0048 -0.0018     -0.0098    -0.0115      -0.0025  -0.0163 -0.0138
+all3  H             -0.0074    0.3402   0.3328 -0.3452      2.1470     1.8017      -0.3378   1.4689  1.8068
+      M             -0.1093    0.7726   0.6633 -0.9227      1.5887     0.6661      -0.8134   0.0027  0.8161
+      M_minus_halfT -0.0516    0.2136   0.1620 -0.2870     -0.2748    -0.5618      -0.2354  -0.7238 -0.4883
+      T             -0.1154    1.1182   1.0028 -1.2713      3.7269     2.4557      -1.1558   1.4529  2.6088
+      untyped        0.0013    0.0053   0.0066 -0.0033     -0.0088    -0.0121      -0.0047  -0.0187 -0.0141
+each1 H             -0.0383    0.3766   0.3383 -0.5019      2.4684     1.9666      -0.4636   1.6283  2.0919
+      M             -0.0737    0.7966   0.7229 -0.9973      1.6505     0.6532      -0.9236  -0.0697  0.8539
+      M_minus_halfT -0.0174    0.2091   0.1917 -0.2444     -0.4035    -0.6479      -0.2271  -0.8397 -0.6126
+      T             -0.1126    1.1749   1.0623 -1.5058      4.1080     2.6022      -1.3932   1.5399  2.9330
+      untyped       -0.0007    0.0018   0.0011 -0.0066     -0.0110    -0.0176      -0.0059  -0.0187 -0.0128
+group  rule    contrast term         field   value      lo      hi  screen_min  screen_max  negatives      M1      M2      F1      F2  pool_lo  pool_hi
+ gain each1         P12    A             T -0.1126 -0.1880 -0.0373     -0.2367     -0.0180          8 -0.0195 -0.0304 -0.2228 -0.1777  -0.2764   0.0512
+ gain each1         P12    A             M -0.0737 -0.1521  0.0048     -0.1525     -0.0112          8 -0.0243 -0.0247 -0.1397 -0.1059  -0.1666   0.0193
+ gain each1         P12    A             H -0.0383 -0.0912  0.0146     -0.0890      0.0320          7  0.0147 -0.0184 -0.0857 -0.0637  -0.1100   0.0335
+ gain each1         P12    A       untyped -0.0007 -0.0090  0.0076     -0.0126      0.0133          4 -0.0099  0.0127  0.0026 -0.0081  -0.0174   0.0160
+ gain each1         P12    A M_minus_halfT -0.0174 -0.0734  0.0386     -0.0342     -0.0001          8 -0.0146 -0.0095 -0.0283 -0.0171  -0.0301  -0.0047
+ gain each1       adult    A             T -1.5058 -1.5945 -1.4170     -1.5972     -1.4236          8 -1.4776 -1.5751 -1.4254 -1.5450  -1.6129  -1.3986
+ gain each1       adult    A             M -0.9973 -1.1006 -0.8940     -1.1104     -0.8541          8 -0.9065 -1.0945 -0.9181 -1.0701  -1.1545  -0.8402
+ gain each1       adult    A             H -0.5019 -0.5718 -0.4319     -0.5799     -0.4467          8 -0.5699 -0.4806 -0.4929 -0.4640  -0.5765  -0.4272
+ gain each1       adult    A       untyped -0.0066 -0.0143  0.0011     -0.0149      0.0017          6 -0.0011  0.0001 -0.0144 -0.0109  -0.0180   0.0048
+ gain each1       adult    A M_minus_halfT -0.2444 -0.3196 -0.1693     -0.3118     -0.1359          8 -0.1677 -0.3070 -0.2054 -0.2976  -0.3537  -0.1352
+ gain each1 interaction    A             T -1.3932 -1.5203 -1.2660     -1.5568     -1.2148          8     NaN     NaN     NaN     NaN      NaN      NaN
+ gain each1 interaction    A             M -0.9236 -1.0507 -0.7966     -1.0864     -0.7730          8     NaN     NaN     NaN     NaN      NaN      NaN
+ gain each1 interaction    A             H -0.4636 -0.5563 -0.3709     -0.6119     -0.3577          8     NaN     NaN     NaN     NaN      NaN      NaN
+ gain each1 interaction    A       untyped -0.0059 -0.0160  0.0042     -0.0167      0.0101          5     NaN     NaN     NaN     NaN      NaN      NaN
+ gain each1 interaction    A M_minus_halfT -0.2271 -0.3194 -0.1347     -0.3080     -0.1074          8     NaN     NaN     NaN     NaN      NaN      NaN
+                   group  rule contrast term field   value      lo      hi  screen_min  screen_max  negatives      M1      M2      F1      F2  pool_lo  pool_hi
+                    gain each1    adult    A     T -1.5058 -1.5945 -1.4170     -1.5972     -1.4236          8 -1.4776 -1.5751 -1.4254 -1.5450  -1.6129  -1.3986
+                  stable each1    adult    A     T -0.1682 -0.2479 -0.0886     -0.3191     -0.0824          8 -0.1280 -0.1478 -0.0968 -0.3004  -0.3124  -0.0241
+                    loss each1    adult    A     T -0.1866 -0.4277  0.0545     -0.4064     -0.0580          8 -0.1458 -0.1672 -0.3025 -0.1309  -0.3118  -0.0614
+                 gain_KR each1    adult    A     T -2.1428 -2.4411 -1.8444     -2.6102     -1.8192          8 -1.9919 -2.5767 -1.9070 -2.0955  -2.6191  -1.6664
+              gain_Aclow each1    adult    A     T -0.7803 -1.0452 -0.5154     -1.1576     -0.5722          8 -0.8175 -0.9943 -0.6490 -0.6604  -1.0382  -0.5224
+       gain_neither_noac each1    adult    A     T -1.4893 -1.5953 -1.3833     -1.5810     -1.4148          8 -1.4938 -1.5046 -1.4184 -1.5403  -1.5708  -1.4077
+              background each1    adult    A     T -0.3828 -0.4582 -0.3073     -0.4842     -0.2785          8 -0.4042 -0.3642 -0.2785 -0.4842  -0.5189  -0.2467
+         gain_minus_loss each1    adult    A     T -1.3192 -1.5607 -1.0776     -1.5195     -1.0208          8 -1.3318 -1.4079 -1.1229 -1.4141  -1.5357  -1.1026
+       gain_minus_stable each1    adult    A     T -1.3375 -1.4501 -1.2250     -1.4511     -1.1934          8 -1.3496 -1.4273 -1.3286 -1.2446  -1.4571  -1.2180
+gain_KR_minus_gain_Aclow each1    adult    A     T -1.3625 -1.7502 -0.9748     -1.7121     -1.0934          8 -1.1744 -1.5824 -1.2580 -1.4351  -1.6529  -1.0721
+exit 0 at 2026-12-19T04:05:50Z

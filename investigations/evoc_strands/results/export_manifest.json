@@ -1,0 +1,219 @@
+{
+  "panel": "5a199362c3464529c188aecb2ce74235733636ba1bb9aca5a4d5aefb5b15a08c",
+  "fields": [
+    "num_mc",
+    "num_hmc",
+    "num_modc",
+    "num_c",
+    "num_total"
+  ],
+  "targets": 211420,
+  "script": "39d6111339a3bc968de2195a58c4dae9dce8a07b4d7aa03590fa084a8346d9d5",
+  "layout": "site, strand (+ then -), field, C order",
+  "zarr": "2.18.7",
+  "numpy": "1.26.4",
+  "datasets": [
+    {
+      "stage": "adult",
+      "source": "/expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/late-output/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz",
+      "source_bytes": 1923518153,
+      "source_mtime_ns": 1793228445000000000,
+      "header": {
+        "n": 43816016,
+        "samples": [
+          "evoC-Bap1-ctrl-M",
+          "evoC-Bap1-ctrl-F",
+          "evoC-Bap1-mut-F",
+          "evoC-Bap1-mut-M",
+          "evoC-Bap1-mut-F-B2",
+          "evoC-Bap1-ctrl-F-B2",
+          "evoC-Bap1-ctrl-M-B2",
+          "evoC-Bap1-mut-M-B2"
+        ],
+        "basis": 0,
+        "context": "CG",
+        "reference": "GRCm38",
+        "chunks": [
+          80000,
+          8
+        ],
+        "dtype": "uint32"
+      },
+      "records": [
+        {
+          "sample": "evoC-Bap1-ctrl-F",
+          "max_count": 31,
+          "paired": 207173,
+          "dtype": "<u2",
+          "sha256": "7cae8a256ee4043c1e13591e1376c1a0ca5906223da01fb907a2f09f1bc22df3",
+          "merged_sha256": "428de455e11a23a6118d0dc25de81d692bdd90ba5943a9e3f6a139372b673355",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-ctrl-F-B2",
+          "max_count": 37,
+          "paired": 208380,
+          "dtype": "<u2",
+          "sha256": "e55754e4cc63d6a5f05d67459f22eed3f64968ecf0683be809ccb91fa7cdf7d9",
+          "merged_sha256": "72680a16854cf3352fd4c6f44ac72da165d3d1de3a104f0460fe9aa9e3ed989b",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-ctrl-M",
+          "max_count": 29,
+          "paired": 205373,
+          "dtype": "<u2",
+          "sha256": "cef00a3684d578dcd32f378d1a5d5ea23568a46d88bf51c1ddde51ab1ec3362c",
+          "merged_sha256": "fc9a28a80a830d1994b9c3592bf604fb704fa0f3188a0587896c29a86eefb8b1",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-ctrl-M-B2",
+          "max_count": 42,
+          "paired": 209251,
+          "dtype": "<u2",
+          "sha256": "3d61d6571e9ab10c4325737b48ea9f571dd104a1e04708a8e7f3d991fd552890",
+          "merged_sha256": "64b5d607fb966828a8259a732ba0a8ab54d7e7c0de22601b85ef6a30f02a4138",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-mut-F",
+          "max_count": 37,
+          "paired": 209072,
+          "dtype": "<u2",
+          "sha256": "c5f74fa5668148e04a30ce40752fa590e8d1c4e57254dfce40af843c2b871d5c",
+          "merged_sha256": "c72a508fbfb8b612d93b9b2111483dd2e5b125985e458074e6c566471273e61c",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-mut-F-B2",
+          "max_count": 37,
+          "paired": 208118,
+          "dtype": "<u2",
+          "sha256": "89df8a5471c78f633328c15e16c22fafd933de1e1cf4f70c3f8a5f14908f1159",
+          "merged_sha256": "64b5f8404b334e55e0b0f3fbfb41de602d4d0d930fc43f79585416c078660f69",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-mut-M",
+          "max_count": 32,
+          "paired": 208307,
+          "dtype": "<u2",
+          "sha256": "b59abc88076cddb1924da75ddc58143365a5822929b56352bbdb84bce204da35",
+          "merged_sha256": "c504e3de081ff8bef44611431362f49f001cd2c4f55c729d93712d7418a9977e",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-mut-M-B2",
+          "max_count": 40,
+          "paired": 209704,
+          "dtype": "<u2",
+          "sha256": "13e2852bafdabbb1a4d06acccf3dde40e27ed1c018f4799f26718c3ca4445296",
+          "merged_sha256": "389168cf2a4f727d0021c6ce5f7260c9212455f6ac6324464fd6f63ccda37e1f",
+          "match": true
+        }
+      ]
+    },
+    {
+      "stage": "P12",
+      "source": "/expanse/lustre/projects/csd940/zalibhai/biomodal/evoC-run/output/early-output/sample_outputs/zarr_store/CG/evoC_Bap1_run.genome.GRCm38_primary_assembly.dedup.CG.zarrz",
+      "source_bytes": 1931655887,
+      "source_mtime_ns": 1791450946000000000,
+      "header": {
+        "n": 43816016,
+        "samples": [
+          "evoC-Bap1-P12-mut-M-2",
+          "evoC-Bap1-P12-ctrl-F-2",
+          "evoC-Bap1-P12-ctrl-M-2",
+          "evoC-Bap1-P12-mut-M-1",
+          "evoC-Bap1-P12-mut-F-2",
+          "evoC-Bap1-P12-ctrl-F-1",
+          "evoC-Bap1-P12-mut-F-1",
+          "evoC-Bap1-P12-ctrl-M-1"
+        ],
+        "basis": 0,
+        "context": "CG",
+        "reference": "GRCm38",
+        "chunks": [
+          80000,
+          8
+        ],
+        "dtype": "uint32"
+      },
+      "records": [
+        {
+          "sample": "evoC-Bap1-P12-ctrl-F-1",
+          "max_count": 34,
+          "paired": 203705,
+          "dtype": "<u2",
+          "sha256": "03db88b73ae39cbd15fd769f5a79eef179d3c7d5b297e7bbefea07ba90c7242e",
+          "merged_sha256": "a9ce63ea0a92648c5fcc1ca97e9188d9ff9ca931c72c21409a7592e24d7bb1bf",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-ctrl-F-2",
+          "max_count": 42,
+          "paired": 206228,
+          "dtype": "<u2",
+          "sha256": "f597209dbaaefa287a90234a1f2db06163c9cf9d733fa2400a3c57467fb54ef5",
+          "merged_sha256": "77b1c97bfe33a453688a761b098250bc8a244258d7a930df479f22c0225880ef",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-ctrl-M-1",
+          "max_count": 58,
+          "paired": 210028,
+          "dtype": "<u2",
+          "sha256": "48bc05d491196ebd34f0105834e88e639d73233712944a542d88db8bfd760f28",
+          "merged_sha256": "99ecbfeec79006d661dd0a885d563bc650057c1d8855d46c0894c10788c1b49a",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-ctrl-M-2",
+          "max_count": 36,
+          "paired": 204245,
+          "dtype": "<u2",
+          "sha256": "1fe82c6220a0ae233f9f1c70d38cb2905c49d945e1fb36ab4c8bc11b3cfe6382",
+          "merged_sha256": "eb6178dbe372a67832a8de4297ce59d16b729b60130db8232066c534f411148b",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-mut-F-1",
+          "max_count": 47,
+          "paired": 206399,
+          "dtype": "<u2",
+          "sha256": "3409367cf90281e59d729f63a6ac5e2e1a6b27aa90b1e48ddbda9b4da7e583fb",
+          "merged_sha256": "86cc30e92cf139a0bae6ef1617e4074eba6eaad0daa87b11eeff8bfda013e776",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-mut-F-2",
+          "max_count": 46,
+          "paired": 207001,
+          "dtype": "<u2",
+          "sha256": "7abb4b9ea1b14ce837cdf100bea5cad434e6f1fd7916f04d32f432a69b3db171",
+          "merged_sha256": "e680ab0ee279dcadc79f23e772fba6ac787fc81318912b3678c38fd5bc36149b",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-mut-M-1",
+          "max_count": 36,
+          "paired": 206280,
+          "dtype": "<u2",
+          "sha256": "623c3922438de9f84df7eff15e962b49d85a85249facdc27929df37a53a52a4c",
+          "merged_sha256": "78f76f710b0eee6f1caac59ed1ae074cff0d2b1a8cf11d4c100a732d7431d010",
+          "match": true
+        },
+        {
+          "sample": "evoC-Bap1-P12-mut-M-2",
+          "max_count": 35,
+          "paired": 204872,
+          "dtype": "<u2",
+          "sha256": "b54dbeccb9c6b841863428e81c583c6b5f614d9956c524d92b56db29047b2d2a",
+          "merged_sha256": "25f579b778fb503454f5a09b676766f145a3e634d3f8d6e11ca34e2db026bc9b",
+          "match": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+2026-12-19T04:10:21Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/direction/gabel_pooled.py 
+12d1acb5c06831e901580479f13060a909b7f204b8592c655314824d00d36e2a  research/investigations/direction/gabel_pooled.py
+GSM1643930 reconciled source calls 604897 862348 largest depth 714
+GSM1643931 reconciled source calls 582381 844198 largest depth 779
+GSM1643932 reconciled source calls 433416 692708 largest depth 414
+GSM1643933 reconciled source calls 523656 829120 largest depth 483
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/direction/gabel_pooled.py", line 96, in <module>
+    if __name__=='__main__':complete()
+                            ^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/gabel_pooled.py", line 88, in complete
+    a=extract(r,m) if r.series=='GSE67292' else grouped(r,m)
+                                                ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/direction/gabel_pooled.py", line 25, in grouped
+    z={c:np.zeros((rec[3],2,3),dtype='i4') for c,rec in registry.items()}
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: only integer scalar arrays can be converted to a scalar index
+exit 1 at 2026-12-19T04:11:26Z

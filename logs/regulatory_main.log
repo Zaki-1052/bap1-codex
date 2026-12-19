@@ -1,0 +1,68 @@
+2026-12-19T03:38:57Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/regulatory_dna/match.py gain quadratic main 
+7175a00a2e185a2187fff239056d2fd4fe5f4bdf4de1945f7bd26aaf129622f3  research/investigations/regulatory_dna/match.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+acquisition /data2/codex/work/retained/acquisition/full_panel.parquet 8d77e533e71392b90a7399799899c29e252ad8940392ae9cf94acafe6eb19e45
+checked shared columns 64 (131550, 188)
+gain_quadratic_main 1 1 F core KR_vs_Ac 4
+gain_quadratic_main 1 1 F common KR_vs_Ac 14
+gain_quadratic_main 1 1 F atlas KR_vs_Ac 19
+gain_quadratic_main 1 1 F regional KR_vs_Ac 23
+gain_quadratic_main 1 1 M core KR_vs_Ac 27
+gain_quadratic_main 1 1 M common KR_vs_Ac 37
+gain_quadratic_main 1 1 M atlas KR_vs_Ac 42
+gain_quadratic_main 1 1 M regional KR_vs_Ac 46
+gain_quadratic_main 1 2 F core KR_vs_Ac 50
+gain_quadratic_main 1 2 F common KR_vs_Ac 60
+gain_quadratic_main 1 2 F atlas KR_vs_Ac 65
+gain_quadratic_main 1 2 F regional KR_vs_Ac 69
+gain_quadratic_main 1 2 M core KR_vs_Ac 73
+gain_quadratic_main 1 2 M common KR_vs_Ac 83
+gain_quadratic_main 1 2 M atlas KR_vs_Ac 88
+gain_quadratic_main 1 2 M regional KR_vs_Ac 92
+gain_quadratic_main 2 1 F core KR_vs_Ac 96
+gain_quadratic_main 2 1 F common KR_vs_Ac 106
+gain_quadratic_main 2 1 F atlas KR_vs_Ac 111
+gain_quadratic_main 2 1 F regional KR_vs_Ac 115
+gain_quadratic_main 2 1 M core KR_vs_Ac 119
+gain_quadratic_main 2 1 M common KR_vs_Ac 129
+gain_quadratic_main 2 1 M atlas KR_vs_Ac 134
+gain_quadratic_main 2 1 M regional KR_vs_Ac 138
+gain_quadratic_main 2 2 F core KR_vs_Ac 142
+gain_quadratic_main 2 2 F common KR_vs_Ac 152
+gain_quadratic_main 2 2 F atlas KR_vs_Ac 157
+gain_quadratic_main 2 2 F regional KR_vs_Ac 161
+gain_quadratic_main 2 2 M core KR_vs_Ac 165
+gain_quadratic_main 2 2 M common KR_vs_Ac 175
+gain_quadratic_main 2 2 M atlas KR_vs_Ac 180
+gain_quadratic_main 2 2 M regional KR_vs_Ac 184
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 3776114 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+endpoint                       ac_d  atac_d  hmc_adult  hmc_adult_ctrl   k4_d  mc_adult  ring_d  total_P12  total_P12_ctrl  total_adult  total_adult_ctrl  total_interaction   ub_d
+contrast mode     model                                                                                                                                                            
+KR_vs_Ac atlas    before      1.080   0.435     -1.015           0.368  1.303   -11.124   0.880     -2.280           0.131      -12.183            -0.088             -9.903 -0.011
+                  calibrated  1.238   0.462     -1.566          -0.160  1.363   -13.166   0.898     -2.378           0.092      -14.769            -0.054            -12.391 -0.097
+                  covered     1.310   0.466     -1.447          -8.724  1.367   -17.569   0.993     -2.227          -8.120      -19.048            -6.723            -16.822 -0.164
+                  full        0.712   0.000     -0.806           0.569  0.813    -4.472   0.705     -0.348           0.094       -5.293            -0.168             -4.946  0.000
+                  with_atlas  1.071   0.429     -1.046           0.358  1.293   -10.931   0.878     -2.275           0.136      -12.017            -0.105             -9.742 -0.009
+         common   He          1.205   0.415     -0.988           0.040  1.317   -12.186   0.880     -2.418           0.028      -13.198            -0.086            -10.779 -0.089
+                  active      0.848   0.000     -0.526           0.459  1.082    -7.704   0.774     -1.755           0.092       -8.242            -0.047             -6.487  0.000
+                  activity    1.082   0.394     -0.612           0.649  1.278   -10.709   0.861     -2.472           0.009      -11.345            -0.106             -8.873 -0.021
+                  calibrated  1.207   0.414     -0.915          -0.067  1.319   -12.279   0.883     -2.414           0.038      -13.218            -0.100            -10.804 -0.092
+                  control     0.972   0.378     -0.328           0.460  1.239    -9.411   0.818     -2.036           0.005       -9.755            -0.064             -7.719  0.030
+                  covered     1.275   0.415     -0.667          -8.459  1.321   -16.471   0.960     -2.335         -11.304      -17.164            -9.170            -14.829 -0.169
+                  full        0.721   0.000     -0.410           0.506  0.814    -4.314   0.731     -0.372          -0.002       -4.733            -0.118             -4.361  0.000
+                  normal      1.081   0.394     -0.538           0.389  1.272   -10.699   0.860     -2.436           0.028      -11.260            -0.072             -8.824 -0.018
+                  prior       1.067   0.392     -0.560           0.378  1.275   -10.311   0.864     -2.301           0.074      -10.894            -0.147             -8.592 -0.007
+                  ub          0.968   0.365     -0.427           0.442  1.225    -9.355   0.804     -1.989           0.017       -9.799            -0.077             -7.810  0.000
+         core     calibrated  1.207   0.413     -0.930          -0.067  1.317   -12.265   0.882     -2.345           0.053      -13.221            -0.083            -10.876 -0.092
+                  fine        1.216   0.419     -1.017          -0.061  1.322   -12.347   0.880     -2.343           0.051      -13.385            -0.108            -11.042 -0.097
+                  raw         1.275   0.414     -0.660          -8.457  1.319   -16.416   0.959     -2.281         -11.367      -17.103            -9.278            -14.822 -0.169
+                  screen      1.226   0.415     -0.753          -1.003  1.323   -12.932   0.901     -2.248          -0.152      -13.709            -0.311            -11.462 -0.101
+         regional calibrated  1.210   0.416     -0.936          -0.062  1.322   -12.303   0.884     -2.460           0.047      -13.262            -0.110            -10.803 -0.091
+                  covered     1.276   0.416     -0.704          -8.430  1.321   -16.471   0.962     -2.382         -11.228      -17.199            -9.147            -14.818 -0.168
+                  full        0.721   0.000     -0.487           0.509  0.811    -4.339   0.735     -0.418           0.003       -4.836            -0.120             -4.418  0.000
+                  region      0.706   0.000     -0.710           0.505  0.800    -4.082   0.734     -0.290          -0.004       -4.809            -0.124             -4.519  0.000
+verified each primary unadjusted arm against first mixture analysis
+exit 0 at 2026-12-19T03:40:04Z

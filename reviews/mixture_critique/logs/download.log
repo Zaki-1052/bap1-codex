@@ -1,0 +1,27 @@
+Sat Dec 19 02:48:21 UTC 2026
+4121af2b628cb7ed00baa83f4374b31aecf8c23017d0593d766e0468c9f216a9  download.py
++ /data2/codex/work/environments/astra/bin/python -u download.py
+pyBigWig 0.3.30
+{'sample': 'GSM9705183', 'metadata': 'https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9705183&targ=self&form=text&view=full', 'metadata_sha256': '35ff730d040571a6b417ab7f5751754bf5d9772e2946d3ea318e6ba81fbe56c8', 'title': 'GCP, P7, 5hmC', 'treatment': 'bisulfite-only', 'experiment_accession': 'SRX33154112', 'link': 'https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9705nnn/GSM9705183/suppl/GSM9705183_P7_GCP_5hmC_CpG.bw', 'track': 'GSM9705183_P7_GCP_5hmC_CpG.bw'}
+{'sample': 'GSM9705184', 'metadata': 'https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9705184&targ=self&form=text&view=full', 'metadata_sha256': 'd4e7d1439e146660d9ed382eea215a1d9265548199103627a9fd0b0cf9be4115', 'title': 'GCP, P7, 5mC', 'treatment': 'oxidation+bisulfite', 'experiment_accession': 'SRX33154113', 'link': 'https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9705nnn/GSM9705184/suppl/GSM9705184_P7_GCP_5mC_CpG.bw', 'track': 'GSM9705184_P7_GCP_5mC_CpG.bw'}
+{'sample': 'GSM9705185', 'metadata': 'https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9705185&targ=self&form=text&view=full', 'metadata_sha256': '88870733e18f2bfdc265dca8215ae62413cb0f1b4c0f9babdeb797dfaded32ce', 'title': 'GC, P21, 5hmC', 'treatment': 'bisulfite-only', 'experiment_accession': 'SRX33154114', 'link': 'https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9705nnn/GSM9705185/suppl/GSM9705185_P21_GC_5hmC_CpG.bw', 'track': 'GSM9705185_P21_GC_5hmC_CpG.bw'}
+{'sample': 'GSM9705186', 'metadata': 'https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9705186&targ=self&form=text&view=full', 'metadata_sha256': 'a01492218b08348ece1a6a2a5f3f3a4aaf2003b969f72e5979e24593b53e537c', 'title': 'GC, P21, 5mC', 'treatment': 'oxidation+bisulfite', 'experiment_accession': 'SRX33154115', 'link': 'https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9705nnn/GSM9705186/suppl/GSM9705186_P21_GC_5mC_CpG.bw', 'track': 'GSM9705186_P21_GC_5mC_CpG.bw'}
+https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&fields=study_accession%2Crun_accession%2Cexperiment_accession%2Csample_title%2Cfirst_public%2Clibrary_layout%2Cbase_count%2Cread_count%2Cfastq_bytes%2Cfastq_ftp%2Cfastq_md5%2Csra_bytes&format=tsv&query=study_accession%3D%22PRJNA1459361%22
+    sample run_accession  base_count  read_count             fastq_bytes  sra_bytes
+GSM9705183   SRR38318573 36646757156   121346878   8287416555;8923048569        NaN
+GSM9705183   SRR38318574 38058743056   126022328   8484481681;9081130573        NaN
+GSM9705184   SRR38318576 72041776860   238548930 15168241245;16154842711        NaN
+GSM9705184   SRR38318575 67500889458   223512879 14468792986;15457134354        NaN
+GSM9705185   SRR38318577 41702480568   138087684  9329040222;10061258749        NaN
+GSM9705185   SRR38318578 43172100450   142953975  9503443889;10209477972        NaN
+GSM9705186   SRR38318580 34620264374   114636637   7333209998;7832905870        NaN
+GSM9705186   SRR38318579 32674818728   108194764   7034630645;7543232975        NaN
+GSM9705183_P7_GCP_5hmC_CpG.bw 66959627 f09171003b8bae54a5e92413505a642c3d9203410d53b6b079dc1c8f314924dc {'version': 4, 'nLevels': 10, 'nBasesCovered': 15161876, 'minVal': 0, 'maxVal': 100, 'sumData': 140683301, 'sumSquared': 5742362013} ((3000827, 3000828, 50.0), (3001007, 3001008, 0.0), (3001018, 3001019, 0.0), (3003226, 3003227, 0.0), (3003339, 3003340, 0.0))
+GSM9705184_P7_GCP_5mC_CpG.bw 128748547 2b876a1476b506c20441b4ad5eddd20cfe842d66f637aaec945e2823ff043f58 {'version': 4, 'nLevels': 10, 'nBasesCovered': 30373246, 'minVal': 0, 'maxVal': 100, 'sumData': 2031359910, 'sumSquared': 173896820482} ((3001007, 3001008, 100.0), (3001018, 3001019, 100.0), (3001277, 3001278, 85.71428680419922), (3001628, 3001629, 87.5), (3001629, 3001630, 50.0))
+GSM9705185_P21_GC_5hmC_CpG.bw 100285912 78039821cd248f7baab526b059cca7075ce8506cd0a9fad37537994f19171e62 {'version': 4, 'nLevels': 9, 'nBasesCovered': 26532892, 'minVal': 0, 'maxVal': 100, 'sumData': 339335025, 'sumSquared': 17266430840} ((3001006, 3001007, 0.0), (3001007, 3001008, 0.0), (3001017, 3001018, 54.54545593261719), (3001018, 3001019, 0.0), (3001276, 3001277, 0.0))
+GSM9705186_P21_GC_5mC_CpG.bw 106292193 48e88bb573e6b2c7ce0070d63698cf5e577638fb5a7bb1e568a0ebd34515a76f {'version': 4, 'nLevels': 10, 'nBasesCovered': 22418970, 'minVal': 0, 'maxVal': 100, 'sumData': 1447840009, 'sumSquared': 123730309829} ((3000826, 3000827, 100.0), (3001007, 3001008, 100.0), (3001018, 3001019, 100.0), (3001629, 3001630, 85.71428680419922), (3003338, 3003339, 100.0))
++ status=0
++ date -u
+Sat Dec 19 02:49:01 UTC 2026
++ echo exit_code=0
+exit_code=0

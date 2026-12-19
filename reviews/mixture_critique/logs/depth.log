@@ -1,0 +1,59 @@
+Sat Dec 19 03:01:10 UTC 2026
+8c1a0cb15d521adf7f7bc2cc0b9a672d2bdb2676416fcf6e67fa24531143d0df  depth.py
++ /data2/codex/work/environments/astra/bin/python -u depth.py
+chr1 checked tile values and flanking depths 807
+chr2 checked tile values and flanking depths 944
+chr3 checked tile values and flanking depths 696
+chr4 checked tile values and flanking depths 999
+chr5 checked tile values and flanking depths 840
+chr6 checked tile values and flanking depths 658
+chr7 checked tile values and flanking depths 624
+chr8 checked tile values and flanking depths 635
+chr9 checked tile values and flanking depths 700
+chr10 checked tile values and flanking depths 729
+chr11 checked tile values and flanking depths 872
+chr12 checked tile values and flanking depths 619
+chr13 checked tile values and flanking depths 568
+chr14 checked tile values and flanking depths 534
+chr15 checked tile values and flanking depths 575
+chr16 checked tile values and flanking depths 569
+chr17 checked tile values and flanking depths 479
+chr18 checked tile values and flanking depths 507
+chr19 checked tile values and flanking depths 278
+Threshold discrepancies [{'chrom': 'chr8', 'start': np.int32(120229500), 'screen': '21', 'arm': 'other', 'original': np.float64(19.999999284744263), 'double': np.float64(20.000000000000004), 'used': np.False_}]
+                        contrast  center   near    far  unaffected_ratio  odds_fall_A  odds_rise_B    A_m    A_u    B_m    B_u
+age   pct group                                                                                                               
+P12   10  all              4.533   0.986  0.999  0.994             0.878        1.158        1.170  0.771  0.878  1.000  0.834
+          min5             5.510   0.999  1.005  0.994             0.868        1.149        1.223  0.769  0.868  1.000  0.807
+          stable_depth     4.792   1.000  1.004  0.997             0.886        1.158        1.183  0.769  0.886  1.000  0.826
+      100 all              2.281   0.992  0.996  0.997             0.956        1.037        1.068  0.928  0.956  1.000  0.923
+          min5             2.632   0.994  0.999  0.997             0.942        1.015        1.099  0.932  0.942  1.000  0.902
+          stable_depth     2.456   0.999  0.998  0.997             0.961        1.038        1.074  0.934  0.961  1.000  0.919
+adult 10  all             52.078   0.893  0.970  0.979             1.053        3.157        2.987  0.316  1.000  0.950  0.316
+          min5            53.799   0.922  0.970  0.980             1.115        3.264        3.170  0.304  1.000  0.897  0.283
+          stable_depth    51.698   0.989  0.984  0.982             1.162        3.184        2.957  0.319  1.000  0.861  0.286
+      100 all             17.103   0.954  0.981  0.985             1.102        1.523        1.418  0.673  1.000  0.908  0.632
+          min5            16.142   0.968  0.980  0.985             1.104        1.458        1.493  0.696  1.000  0.906  0.607
+          stable_depth    16.361   0.995  0.984  0.986             1.147        1.496        1.406  0.681  1.000  0.872  0.610
+ screen   age  batch    sex  pct group  n_A  n_B  contrast  odds_fall_A  odds_rise_B  unaffected_ratio  size_factor   A_m   A_u   B_m   B_u  center  near   far
+     11 adult      2 female  100   all 3138 7037    17.032        1.508        1.429             1.106        1.225 0.678 1.000 0.904 0.623   0.965 0.984 0.992
+     11 adult      2   male  100   all 3138 7037    16.380        1.473        1.428             1.093        1.212 0.693 1.000 0.915 0.630   0.964 0.990 0.991
+     11   P12      2 female  100   all 3138 7037     2.613        1.040        1.081             0.952        1.076 0.912 0.952 1.000 0.918   0.988 0.990 0.991
+     11   P12      2   male  100   all 3138 7037     2.214        1.044        1.058             0.959        1.045 0.923 0.959 1.000 0.925   0.990 0.998 1.001
+     12 adult      1 female  100   all 3032 6988    18.026        1.562        1.437             1.111        1.246 0.655 1.000 0.900 0.617   0.952 0.979 0.982
+     12 adult      1   male  100   all 3032 6988    16.940        1.554        1.374             1.102        1.220 0.666 1.000 0.908 0.655   0.937 0.972 0.974
+     12   P12      2 female  100   all 3032 6988     2.712        1.045        1.081             0.953        1.076 0.910 0.953 1.000 0.917   0.988 0.988 0.991
+     12   P12      2   male  100   all 3032 6988     2.216        1.045        1.057             0.954        1.044 0.917 0.954 1.000 0.926   0.984 0.998 1.000
+     21 adult      2 female  100   all 3173 7126    16.996        1.501        1.434             1.104        1.223 0.680 1.000 0.906 0.624   0.966 0.983 0.991
+     21 adult      2   male  100   all 3173 7126    16.314        1.466        1.431             1.086        1.205 0.697 1.000 0.921 0.633   0.961 0.989 0.993
+     21   P12      1 female  100   all 3173 7126     1.991        1.036        1.055             0.958        1.048 0.935 0.958 1.000 0.935   0.987 0.999 0.998
+     21   P12      1   male  100   all 3173 7126     2.214        1.024        1.075             0.959        1.045 0.951 0.959 1.000 0.914   1.006 0.999 1.000
+     22 adult      1 female  100   all 3041 7115    18.176        1.568        1.438             1.113        1.249 0.652 1.000 0.899 0.616   0.953 0.979 0.982
+     22 adult      1   male  100   all 3041 7115    16.964        1.554        1.372             1.100        1.218 0.665 1.000 0.909 0.656   0.937 0.972 0.976
+     22   P12      1 female  100   all 3041 7115     2.071        1.039        1.057             0.958        1.049 0.933 0.958 1.000 0.933   0.989 0.998 0.997
+     22   P12      1   male  100   all 3041 7115     2.218        1.024        1.076             0.956        1.046 0.946 0.956 1.000 0.913   1.003 0.998 1.000
++ status=0
++ date -u
+Sat Dec 19 03:01:58 UTC 2026
++ echo exit_code=0
+exit_code=0

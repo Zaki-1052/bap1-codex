@@ -1,0 +1,75 @@
+Sat Dec 19 03:59:25 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/match_audit/audit.py
+c80eb33325691f85a863e4cf2d3d78ebf08f307ca92fb6dcc5bd11b06c56185d  /data2/codex/research/reviews/match_audit/audit.py
+0730020c75e1b8f04dd49ccb00e7524579e326b65923919f95e80290208607f1  /data2/codex/research/reviews/match_audit/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python numpy 2.3.5 pandas 2.3.3 arrow 20.0.0
+scipy 1.18.1
+/data2/codex/research/reviews/match_audit/extract.py 7c50c8e3093efe35292eadf91bd86c27592c542d3fc81f3e6ca2a43f29bab228
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/scratch/match_audit/dyads.npz b32220ba06d4bf547d4bb56fc33ed43f802a5478fe19bc27e9d4aee1c1b63aef
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_assignments.tsv.gz 8e740ee9721d5c9cb60f1f9f7047aef3e3358912ef94ca0b59fc8702e0f05350
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+/data2/codex/research/investigations/regulatory_dna/results/calibration_gain_quadratic.tsv 782f4e842a59b70d28ed52d0bae9adcc2a37a21e79aa74c8cc35156f34aaa682
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_support.tsv.gz 1b40caff15a1f52075e0c36856f1da171338e354cf6d6d758b1b159f291832df
+/data2/codex/research/investigations/em_strands/release.py 494a6d6e51358536c69bd9c93b23aa4043b7c9508eff1e670439fbc5f66e06f0
+EM order by adult evoC offset ['ctrl_F1', 'ctrl_F2', 'ctrl_M1', 'ctrl_M2', 'mut_F1', 'mut_F2', 'mut_M1', 'mut_M2'] [2, 3, 0, 1, 6, 7, 4, 5]
+assignment 11 F [0, 2, 3] [8, 10, 11] evaluation 1 9
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/match_audit/audit.py", line 284, in <module>
+    main()
+  File "/data2/codex/research/reviews/match_audit/audit.py", line 246, in main
+    assert not by_cell.isna().any()
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 1580, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+exit_code=1
+Sat Dec 19 03:59:40 UTC 2026
+Sat Dec 19 03:59:45 UTC 2026
+/data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/match_audit/audit.py
+f3571d3cb54b8e102a38a6230cb9a53540c7370a90df12ae9c5876bb5d42b03e  /data2/codex/research/reviews/match_audit/audit.py
+0730020c75e1b8f04dd49ccb00e7524579e326b65923919f95e80290208607f1  /data2/codex/research/reviews/match_audit/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python numpy 2.3.5 pandas 2.3.3 arrow 20.0.0
+scipy 1.18.1
+/data2/codex/research/reviews/match_audit/extract.py 7c50c8e3093efe35292eadf91bd86c27592c542d3fc81f3e6ca2a43f29bab228
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/scratch/match_audit/dyads.npz b32220ba06d4bf547d4bb56fc33ed43f802a5478fe19bc27e9d4aee1c1b63aef
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_assignments.tsv.gz 8e740ee9721d5c9cb60f1f9f7047aef3e3358912ef94ca0b59fc8702e0f05350
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+/data2/codex/research/investigations/regulatory_dna/results/calibration_gain_quadratic.tsv 782f4e842a59b70d28ed52d0bae9adcc2a37a21e79aa74c8cc35156f34aaa682
+/data2/codex/research/investigations/regulatory_dna/results/gain_quadratic_main_support.tsv.gz 1b40caff15a1f52075e0c36856f1da171338e354cf6d6d758b1b159f291832df
+/data2/codex/research/investigations/em_strands/release.py 494a6d6e51358536c69bd9c93b23aa4043b7c9508eff1e670439fbc5f66e06f0
+EM order by adult evoC offset ['ctrl_F1', 'ctrl_F2', 'ctrl_M1', 'ctrl_M2', 'mut_F1', 'mut_F2', 'mut_M1', 'mut_M2'] [2, 3, 0, 1, 6, 7, 4, 5]
+assignment 11 F [0, 2, 3] [8, 10, 11] evaluation 1 9
+assignment 11 M [0, 1, 2] [8, 9, 10] evaluation 3 11
+assignment 12 F [0, 2, 3] [9, 10, 11] evaluation 1 8
+assignment 12 M [0, 1, 2] [8, 9, 11] evaluation 3 10
+assignment 21 F [1, 2, 3] [8, 10, 11] evaluation 0 9
+assignment 21 M [0, 1, 3] [8, 9, 10] evaluation 2 11
+assignment 22 F [1, 2, 3] [9, 10, 11] evaluation 0 8
+assignment 22 M [0, 1, 3] [8, 9, 11] evaluation 2 10
+measure               EM_adult  total_adult  total_adult_ctrl
+test                                                         
+common_calibrated          NaN      -13.218            -0.100
+common_full                NaN       -4.733            -0.118
+common_full_EM1         -5.045       -5.601             0.077
+common_full_EM3         -5.321       -5.307            -0.077
+common_full_EM5         -4.865       -4.760            -1.886
+common_normal              NaN      -11.260            -0.072
+core_calibrated            NaN      -13.221            -0.083
+core_calibrated_EM1    -13.121      -13.477             0.128
+core_calibrated_EM3    -13.331      -13.450             0.223
+core_calibrated_EM5    -13.199      -13.193            -0.754
+core_fine                  NaN      -13.385            -0.108
+depth5                     NaN      -13.071             0.343
+plain_word4_bin10          NaN      -16.645            -0.255
+plain_word8_bin10          NaN      -19.198             0.018
+plain_word8_bin20          NaN      -18.554            -0.272
+rank_high                  NaN      -14.641            -0.758
+rank_high_minus_low        NaN       -3.621            -0.995
+rank_low                   NaN      -11.020             0.238
+weighted_word4_bin10       NaN      -14.232            -0.226
+weighted_word8_bin10       NaN      -15.913            -0.107
+weighted_word8_bin20       NaN      -15.877            -0.282
+exit_code=0
+Sat Dec 19 04:00:41 UTC 2026

@@ -1,0 +1,62 @@
+2026-12-19T03:59:24Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/em_strands/rescale.py 
+12f0b77ad5a672b36de8cf1057f946b71311f42d3de67386942270aab616f9ce  research/investigations/em_strands/rescale.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+verified review gain M1 12 61920 -29.48799128620364
+verified review loss M1 12 12150 -8.084306839673053
+verified review gain M1 22 62816 -29.026551977590362
+verified review loss M1 22 12182 -8.094590938744425
+verified review gain M2 11 65660 -31.811287450686176
+verified review loss M2 11 12745 -11.178672534360409
+verified review gain M2 21 66328 -30.38284612933435
+verified review loss M2 21 12837 -15.471021051276022
+verified review gain F1 12 60889 -27.07263492872772
+verified review loss F1 12 11885 -10.193255891002664
+verified review gain F1 22 61877 -24.668390849104718
+verified review loss F1 22 11968 -10.4396237251494
+verified review gain F2 11 64213 -35.39525626491769
+verified review loss F2 11 12534 -16.77032962873165
+verified review gain F2 21 64849 -37.06902894062125
+verified review loss F2 21 12641 -10.412034525571658
+metric                         Cc_times_Mn  Mc_times_Cn  gap_C  gap_M  neighbor_C  neighbor_M  ratio_gap  ratio_neighbor  ratio_products  residual
+group             source                                                                                                                          
+gain              extra_both       108.620       73.668  5.937  4.080      18.153      17.869      0.688           0.984           0.679   -34.952
+                  extra_ctrl       100.374       69.760  5.810  3.950      17.750      17.036      0.680           0.960           0.696   -30.614
+                  extra_mut         88.052       61.909  4.903  3.562      17.564      17.736      0.730           1.010           0.707   -26.143
+                  nanopore         117.365       75.454  6.508  4.185      17.503      17.180      0.643           0.982           0.643   -41.910
+                  older             57.415       41.674  3.435  2.400      17.210      16.343      0.699           0.950           0.726   -15.742
+                  seven_weeks       79.898       53.343  5.141  3.293      16.502      15.770      0.641           0.956           0.670   -26.555
+gain_Aclow        extra_both        47.478       50.963  3.405  2.653      18.045      14.796      0.783           0.820           1.084     3.485
+                  extra_ctrl        39.804       44.711  3.108  2.409      17.814      13.926      0.782           0.782           1.176     4.907
+                  extra_mut         45.127       48.384  3.124  2.555      17.017      14.925      0.817           0.878           1.074     3.256
+                  nanopore          61.896       55.462  4.126  2.979      17.397      13.966      0.724           0.803           0.900    -6.434
+                  older             20.935       24.413  1.432  1.190      17.043      13.343      0.841           0.783           1.196     3.478
+                  seven_weeks       35.583       39.439  3.046  2.265      16.770      13.398      0.758           0.800           1.118     3.856
+gain_KR           extra_both        92.872       44.067  4.910  2.547      19.252      18.229      0.518           0.947           0.473   -48.805
+                  extra_ctrl        81.029       43.197  4.739  2.393      18.542      16.902      0.505           0.912           0.534   -37.833
+                  extra_mut         62.309       30.516  3.211  1.794      18.422      18.026      0.558           0.978           0.512   -31.793
+                  nanopore         106.794       44.347  6.044  2.455      18.559      17.884      0.406           0.964           0.413   -62.446
+                  older             39.869       21.340  2.404  1.234      18.823      16.680      0.511           0.886           0.530   -18.529
+                  seven_weeks       69.729       21.360  4.666  1.493      17.738      15.830      0.324           0.894           0.301   -48.369
+gain_neither_noac extra_both       118.047       80.841  6.375  4.517      17.673      17.822      0.709           1.009           0.686   -37.205
+                  extra_ctrl       109.833       77.201  6.251  4.395      17.269      17.023      0.703           0.986           0.703   -32.631
+                  extra_mut         97.278       67.617  5.366  3.956      17.201      17.668      0.741           1.027           0.700   -29.662
+                  nanopore         124.975       83.438  6.885  4.628      17.128      17.226      0.672           1.006           0.667   -41.537
+                  older             64.426       47.517  3.895  2.805      16.717      16.323      0.720           0.977           0.738   -16.909
+                  seven_weeks       87.232       60.168  5.530  3.728      15.881      15.628      0.675           0.984           0.691   -27.064
+loss              extra_both        33.970       23.120  1.493  0.988      21.331      21.629      0.668           1.014           0.685   -10.851
+                  extra_ctrl        28.517       17.186  1.366  0.765      20.977      20.652      0.563           0.985           0.605   -11.330
+                  extra_mut         22.743       16.361  0.962  0.825      20.771      21.523      0.858           1.036           0.738    -6.381
+                  nanopore          46.958       25.466  1.958  1.129      20.552      20.815      0.574           1.013           0.540   -21.491
+                  older             19.069       10.907  0.664  0.628      20.205      19.996      1.076           0.990           0.574    -8.162
+                  seven_weeks       16.769       17.191  0.850  0.958      18.953      18.913      1.195           0.998           1.112     0.423
+    group       source       endpoint  low  high    metric  value     lo     hi     M1     M2     F1     F2
+16   gain   extra_ctrl  strand_strand    2   499  residual -1.492 -3.485  0.501  2.243 -1.003 -0.979 -6.229
+96   gain    extra_mut  strand_strand    2   499  residual  0.975 -2.190  4.140  2.494  0.817 -1.376  1.964
+176  gain   extra_both  strand_strand    2   499  residual  1.026 -0.498  2.551  4.138  1.048  0.831 -1.911
+256  gain  seven_weeks  strand_strand    2   499  residual  2.411 -1.230  6.053  1.535  3.182  9.283 -4.357
+336  gain        older  strand_strand    2   499  residual -0.433 -3.889  3.022 -1.222 -0.807 -2.280  2.575
+416  gain     nanopore  strand_strand    2   499  residual  1.781 -0.985  4.547  1.606  4.354 -1.734  2.900
+exit 0 at 2026-12-19T04:00:11Z

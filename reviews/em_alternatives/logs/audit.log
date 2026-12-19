@@ -1,0 +1,51 @@
+2026-12-19T03:43:07Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u /data2/codex/research/reviews/em_alternatives/audit.py
+3dfa20a9858b454073ee3af22b97e86ef6aa7e8abdf16844c8e012059d3a5180  /data2/codex/research/reviews/em_alternatives/audit.py
+b202160e7ebe00d72573efbc4b5b5307ce2382a3c451344e52c5bd5e1c1c4123  /data2/codex/research/reviews/em_alternatives/controls.py
+cdfec742a167e97a1b1a524e304666b4efe94799d5550ae938639678e35e7287  /data2/codex/research/reviews/em_alternatives/latent.py
+0e633427a38c965a228142a659240424e5ce480ea5350fd62d21003f26a46313  /data2/codex/research/reviews/em_alternatives/links.py
+9ac082378fa47f6569e39332668cb392c06b5270f4bdc54695414194305b3436  /data2/codex/research/reviews/em_alternatives/local.py
+fe637da1254b60456d58586772578244f7f8d9b6d482a528fd7954b9a469f4f3  /data2/codex/research/reviews/em_alternatives/order.py
+3736940507a6b14d037fb7890d3f157e858c605a95c345bb19708625dff85531  /data2/codex/research/reviews/em_alternatives/ordered_changes.py
+18c880b788facbfae47bc0f46d3cb5c17137f0736f5c372f77f4171fd458cd5c  /data2/codex/research/reviews/em_alternatives/recovery.py
+1894bb7069fe03b8a59812f97b49ffb23489134663cb91b5cec10da5e1dedd80  /data2/codex/research/reviews/em_alternatives/sparse.py
+59b4448c286e94bde2744d5733aa090f5d8358a542fa15eeba72b6372810f49f  /data2/codex/research/reviews/em_alternatives/sparse_initial.py
+373ed06ff24b4ebf7e2d86bf7c8ce676651f39c3184fb0c0f843528c7393bbac  /data2/codex/research/reviews/em_alternatives/study.py
+ef333dcab1cbcadcfe64454282a5c5626bede5567a6a473a810aff2cc4d20637  /data2/codex/research/reviews/em_alternatives/run.sh
+494a6d6e51358536c69bd9c93b23aa4043b7c9508eff1e670439fbc5f66e06f0  /data2/codex/research/investigations/em_strands/release.py
+3359bacd570478c3a1774ce97e4e99e7020ddcb24766bb066f531a6e9d40e3aa  /data2/codex/research/investigations/em_strands/primary.py
+e3dde1252326f1564237fb76fbd3d996aa3f11e8007992557675e2d344facff1  /data2/codex/research/investigations/em_strands/join.py
+c2d9a39939c1cd0de233739c93db44724cc3c4685f74b9dffb6447f5d677ed2c  /data2/codex/research/investigations/direction/paired.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 2.3.5 1.18.1 2.3.3 20.0.0
+Archive ff7dab93e5788a15db3e032931d67f32f4343d01cadeebb7abebc2cf02ec7c7a
+Verified local all eight screens.
+Verified latent all eight screens.
+Verified hazard all eight screens.
+                         observed  binomial  residual   ratio
+group    batch genotype                                      
+gain     1     change    831.1613  826.7873    4.3740  1.0053
+               ctrl      464.1260  461.5580    2.5680  1.0056
+               mut       368.9721  365.2294    3.7428  1.0102
+         2     change    698.2139  690.3189    7.8949  1.0114
+               ctrl      408.4235  401.3369    7.0866  1.0177
+               mut       292.7474  288.9821    3.7653  1.0130
+loss     1     change    873.1165  883.4414  -10.3249  0.9883
+               ctrl      493.9643  507.1217  -13.1575  0.9741
+               mut       385.8687  376.3197    9.5490  1.0254
+         2     change    761.1323  763.0625   -1.9302  0.9975
+               ctrl      445.0973  443.0369    2.0603  1.0046
+               mut       316.3169  320.0255   -3.7086  0.9884
+stable   1     change    380.0697  381.2010   -1.1313  0.9970
+               ctrl      218.5459  218.1533    0.3926  1.0018
+               mut       163.7202  163.0477    0.6725  1.0041
+         2     change    331.0017  328.2156    2.7861  1.0085
+               ctrl      191.0661  187.4079    3.6582  1.0195
+               mut       141.4305  140.8078    0.6227  1.0044
+strong_A 1     change    812.7415  813.0995   -0.3580  0.9996
+               ctrl      458.4917  451.7127    6.7790  1.0150
+               mut       362.6273  361.3868    1.2405  1.0034
+         2     change    697.5310  682.0536   15.4774  1.0227
+               ctrl      407.0869  396.9743   10.1125  1.0255
+               mut       291.8723  285.0793    6.7930  1.0238
+exit 0 on 2026-12-19T03:43:25Z

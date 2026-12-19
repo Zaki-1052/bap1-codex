@@ -1,0 +1,60 @@
+Sat Dec 19 02:55:03 UTC 2026
+09f9a84900e5ea91d1b59ed6a19e423cdd0149092164187dd413b445b2e8e2b4  adversarial.py
++ /data2/codex/work/environments/astra/bin/python -u adversarial.py
+Analytic and simulated odds checks passed
+    offset_cap     side  ...  mut_other_A  mut_other_B
+0        100.0   either  ...         0.00      100.000
+1        100.0     ctrl  ...          NaN          NaN
+2        100.0      mut  ...         0.00      100.000
+3        100.0  bounded  ...        26.68       69.756
+8          1.0   either  ...         0.00      100.000
+9          1.0     ctrl  ...          NaN          NaN
+10         1.0      mut  ...         0.00      100.000
+11         1.0  bounded  ...        26.68       69.756
+16         0.0   either  ...         0.00      100.000
+17         0.0     ctrl  ...          NaN          NaN
+18         0.0      mut  ...         0.00      100.000
+19         0.0  bounded  ...        26.68       69.756
+
+[12 rows x 9 columns]
+                          0          4          40         44
+spec                 shared7    shared7   shared12   shared12
+screen                  mean       mean       mean       mean
+mixture                cells  cells_P12      cells  cells_P12
+tolerance                0.0        0.0        0.0        0.0
+target             17.248532  17.248532  17.039557  17.039557
+needed_R            4.880511   2.582293   4.899846   2.334222
+base                7.025909   7.025909    8.12959    8.12959
+span_at_1_25        7.138515   8.414253    8.68428   9.752087
+span_at_2           9.246447  13.590275  10.903343  14.876923
+span_at_4          15.275067  23.745746  15.647635  24.427648
+ctrl_class_1           Golgi      Golgi    Granule    Granule
+ctrl_class_2        Bergmann        P12   Bergmann        P12
+ctrl_arm_A_class1   0.714087   0.582394   0.822834    0.62173
+ctrl_arm_B_class1   0.338512   0.350676   0.486618   0.413193
+ctrl_extreme_d     -6.269161  -4.356111  -7.733554  -4.610028
+mut_class_1         Bergmann        P12   Bergmann        P12
+mut_class_2            Golgi   Purkinje      Golgi      Golgi
+mut_arm_A_class1    0.714087   0.481931   0.667876   0.481903
+mut_arm_B_class1    0.338512   0.264835   0.290984   0.284938
+mut_extreme_d     -23.517693 -21.604644 -24.773111 -21.649584
+        spec screen  ...  recovery_ratio_per_group  recovery_ratio_mutant_only
+0    shared7   mean  ...                  1.107659                    1.227072
+1    shared7   mean  ...                  1.147298                    1.316721
+2    shared7   mean  ...                  1.163555                    1.354450
+3    shared7   mean  ...                  1.171771                    1.373734
+4    shared7   mean  ...                  1.180047                    1.393303
+5    shared7   mean  ...                  1.188382                    1.413162
+30  shared12   mean  ...                  1.093206                    1.195205
+31  shared12   mean  ...                  1.138593                    1.296749
+32  shared12   mean  ...                  1.157279                    1.339818
+33  shared12   mean  ...                  1.166739                    1.361906
+34  shared12   mean  ...                  1.176278                    1.384372
+35  shared12   mean  ...                  1.185896                    1.407224
+
+[12 rows x 8 columns]
++ status=0
++ date -u
+Sat Dec 19 02:55:40 UTC 2026
++ echo exit_code=0
+exit_code=0

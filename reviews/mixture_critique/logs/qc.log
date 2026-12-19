@@ -1,0 +1,85 @@
+Sat Dec 19 03:13:57 UTC 2026
+8d2fbed6ea8c370dd7da83b4b8ddca64b5c088bcdff8d022ff5f7ad15f2d86c7  geoqc.py
++ /data2/codex/work/environments/astra/bin/python -u geoqc.py
+pyBigWig 0.3.30
+GSM9705183 {'version': 4, 'nLevels': 10, 'nBasesCovered': 15161876, 'minVal': 0, 'maxVal': 100, 'sumData': 140683301, 'sumSquared': 5742362013}
+GSM9705183 coverage relative to plus C at -1,0,+1,+2 [ 13251  23625 844414    413] extremes 0.0 100.0
+GSM9705184 {'version': 4, 'nLevels': 10, 'nBasesCovered': 30373246, 'minVal': 0, 'maxVal': 100, 'sumData': 2031359910, 'sumSquared': 173896820482}
+GSM9705184 coverage relative to plus C at -1,0,+1,+2 [ 14157 881894 881002  14228] extremes 0.0 100.0
+GSM9705185 {'version': 4, 'nLevels': 9, 'nBasesCovered': 26532892, 'minVal': 0, 'maxVal': 100, 'sumData': 339335025, 'sumSquared': 17266430840}
+GSM9705185 coverage relative to plus C at -1,0,+1,+2 [ 10125 666043 663714  10208] extremes 0.0 100.0
+GSM9705186 {'version': 4, 'nLevels': 10, 'nBasesCovered': 22418970, 'minVal': 0, 'maxVal': 100, 'sumData': 1447840009, 'sumSquared': 123730309829}
+GSM9705186 coverage relative to plus C at -1,0,+1,+2 [  8217 550750 548135   8349] extremes 0.0 100.0
+age   dyads  measured_h  measured_m  paired_strand  negatives  zeros  h_without_m  above_100  both_strands_BS5  shared_both_ages     added        BS  mean_difference  median_abs_difference  correlation
+ P7 1019291      868039     1762896         778838          0 509856        89201      24337             16590              3659 47.399438 38.646475         8.752963               8.846154     0.935101
+P21 1019291     1329757     1098885         818679          0 655430       511078      27847            180728              3659 46.661999 39.385118         7.276881               7.440475     0.937981
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1944, in _agg_py_fallback
+    res_values = self._grouper.agg_series(ser, alt, preserve_dtype=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/ops.py", line 873, in agg_series
+    result = self._aggregate_series_pure_python(obj, func)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/ops.py", line 894, in _aggregate_series_pure_python
+    res = func(group)
+          ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2461, in <lambda>
+    alt=lambda x: Series(x, copy=False).mean(numeric_only=numeric_only),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6570, in mean
+    return NDFrame.mean(self, axis, skipna, numeric_only, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 12485, in mean
+    return self._stat_function(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 12442, in _stat_function
+    return self._reduce(
+           ^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6478, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 404, in new_func
+    result = func(values, axis=axis, skipna=skipna, mask=mask, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 720, in nanmean
+    the_sum = _ensure_numeric(the_sum)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 1701, in _ensure_numeric
+    raise TypeError(f"Could not convert string '{x}' to numeric")
+TypeError: Could not convert string '11122122' to numeric
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/mixture_critique/geoqc.py", line 108, in <module>
+    if __name__=='__main__':test(deposited())
+                            ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/mixture_critique/geoqc.py", line 105, in test
+    print(table.groupby(['arm','pct']).mean().round(3).to_string())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2459, in mean
+    result = self._cython_agg_general(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2005, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/managers.py", line 1488, in grouped_reduce
+    applied = sb.apply(func)
+              ^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/blocks.py", line 395, in apply
+    result = func(self.values, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2002, in array_func
+    result = self._agg_py_fallback(how, values, ndim=data.ndim, alt=alt)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1948, in _agg_py_fallback
+    raise type(err)(msg) from err
+TypeError: agg function failed [how->mean,dtype->object]
++ status=1
++ date -u
+Sat Dec 19 03:16:29 UTC 2026
++ echo exit_code=1
+exit_code=1

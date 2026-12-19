@@ -1,0 +1,64 @@
+2026-12-19T03:35:23Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/em_strands/balance.py 
+6cee9169c5f66f3c5ddaa97746a62738a06e1c4cacdee9a8fca93536d87d3c02  research/investigations/em_strands/balance.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+11 gain stable 24
+11 gain loss 48
+11 gain_KR gain_Aclow 66
+11 gain_KR gain_neither_noac 84
+11 gain_Aclow gain_neither_noac 102
+12 gain stable 126
+12 gain loss 150
+12 gain_KR gain_Aclow 168
+12 gain_KR gain_neither_noac 186
+12 gain_Aclow gain_neither_noac 204
+21 gain stable 228
+21 gain loss 252
+21 gain_KR gain_Aclow 270
+21 gain_KR gain_neither_noac 288
+21 gain_Aclow gain_neither_noac 306
+22 gain stable 330
+22 gain loss 354
+22 gain_KR gain_Aclow 372
+22 gain_KR gain_neither_noac 390
+22 gain_Aclow gain_neither_noac 408
+/data2/codex/work/retained/em_strands/balance_weights.parquet 15849871 f87fb2b4cbd1728a060a6d9f97281bea1700474a46871360339620b556e4ac83
+endpoint                                        C       D  delta_A  delta_F_A  delta_M_A  delta_TM  mut_A  other_D  other_gap   wt_A
+case       other             model                                                                                                  
+gain       loss              independent    2.514  -6.248   -0.753     -0.643     -0.862     0.082  0.679   -3.683     -0.046  1.432
+                             joint          2.834  -3.343   -0.623     -0.523     -0.723     0.221  0.489   -0.000     -0.000  1.112
+                             level          0.247  -8.360   -1.164     -1.026     -1.301    -0.344  1.671   -8.120      0.072  2.835
+                             level_change   1.504  -2.536   -0.867     -0.710     -1.024    -0.197  1.086   -0.000     -0.000  1.953
+                             motif         33.271  -9.912   -1.221     -1.116     -1.325    -0.110  2.115  -11.774      0.130  3.336
+                             orientation    0.259  -8.307   -0.890     -0.721     -1.060    -0.311  1.030   -8.064     -0.000  1.920
+                             shared_motif  34.384 -10.041   -1.364     -1.243     -1.486     0.190  2.010  -11.658      0.019  3.375
+                             unweighted    33.358  -9.944   -1.214     -1.110     -1.318    -0.139  2.056  -11.800     -0.010  3.271
+           stable            independent    0.768  -1.175   -0.462     -0.516     -0.407     0.170  0.662   -0.522      0.093  1.123
+                             joint          0.853  -0.983   -0.372     -0.437     -0.308     0.098  0.443   -0.000     -0.000  0.815
+                             level         -0.692  -1.807   -0.756     -0.674     -0.837    -0.169  1.607   -2.571     -0.056  2.363
+                             level_change  -0.026  -0.503   -0.487     -0.408     -0.566    -0.233  0.929   -0.000      0.000  1.416
+                             motif         -7.317  -2.080   -1.197     -1.110     -1.285     0.437  2.368   -3.204     -0.081  3.566
+                             orientation   -0.671  -1.834   -0.525     -0.430     -0.621    -0.253  0.923   -2.591      0.000  1.449
+                             shared_motif  -6.177  -1.799   -1.207     -1.149     -1.265     0.738  2.202   -2.917     -0.086  3.409
+                             unweighted    -7.537  -2.068   -1.253     -1.168     -1.338     0.434  2.344   -3.209      0.012  3.596
+gain_Aclow gain_neither_noac level          0.114   6.846    0.451      0.509      0.392     0.547 -0.893    6.889     -0.018 -1.344
+                             level_change  -0.849   1.677    0.247      0.324      0.169     0.399 -0.377    0.000     -0.000 -0.624
+                             motif         -1.741   8.045    0.506      0.596      0.416     0.771 -1.242    8.476     -0.056 -1.748
+                             no_motif      -0.838   1.657    0.276      0.380      0.172     0.273 -0.412    0.000      0.000 -0.688
+                             orientation    0.113   6.782    0.304      0.372      0.237     0.510 -0.429    6.839     -0.000 -0.733
+                             unweighted    -1.783   8.061    0.486      0.613      0.359     0.702 -1.236    8.472      0.046 -1.722
+gain_KR    gain_Aclow        level         -0.294 -17.052   -0.764     -0.851     -0.677    -0.855 -0.102  -17.449      0.159  0.662
+                             level_change   1.937  -3.842   -0.288     -0.549     -0.027    -0.729 -0.060   -0.000      0.000  0.229
+                             motif        -10.359 -17.231   -1.209     -1.298     -1.120    -0.839  0.329  -17.649      0.066  1.538
+                             no_motif       1.933  -3.793   -0.454     -0.623     -0.284    -0.317 -0.086   -0.000     -0.000  0.367
+                             orientation   -0.304 -17.034   -0.661     -0.741     -0.582    -0.606 -0.204  -17.448     -0.000  0.457
+                             unweighted    -9.933 -17.837   -1.197     -1.259     -1.135    -0.706  0.150  -18.314     -0.268  1.347
+           gain_neither_noac level         -0.290  -9.254   -0.451     -0.448     -0.453    -0.171 -1.217   -9.649      0.023 -0.767
+                             level_change   1.278  -2.561   -0.453     -0.522     -0.384    -0.109 -0.711   -0.000     -0.000 -0.259
+                             motif        -11.883  -9.642   -0.764     -0.687     -0.841    -0.022 -1.037   -9.723     -0.012 -0.272
+                             no_motif       1.279  -2.516   -0.418     -0.483     -0.352    -0.082 -0.692   -0.000     -0.000 -0.274
+                             orientation   -0.290  -9.199   -0.593     -0.609     -0.578    -0.099 -0.921   -9.575     -0.000 -0.328
+                             unweighted   -11.716  -9.776   -0.711     -0.646     -0.776    -0.003 -1.086   -9.842     -0.223 -0.375
+exit 0 at 2026-12-19T03:37:16Z
