@@ -1,0 +1,9 @@
+cmd: python code/local_gst.py aug /data2/codex/work/scratch/opus_audit/gst_runs/aug_annotated.tsv.gz  ; 2026-12-19 20:09:21 UTC
+aug eligible genes 15348 with >=1 local clean GST peak 7508 gain 588
+table                                 method  n_bins  gain_joint  gain_n  rest_joint  rest_n  percent_gain  percent_rest  difference     low    high   odds  odds_low  odds_high
+  aug                                    all     1.0       290.0     588      2408.0    6920       49.3197       34.7977     14.5220  9.9726 19.0714 1.8235    1.5153     2.1942
+  aug    n_local_clean+width_bp+num_contexts    77.0       270.0     548      2329.0    6523       47.5093       32.6668     14.8425 10.1043 19.5806 1.8906    1.5465     2.3113
+  aug n_local_clean+width_bp+corrected_sites    77.0       270.0     548      2329.0    6523       47.5093       32.6645     14.8448 10.1038 19.5859 1.8908    1.5464     2.3120
+  aug          mean mc_delta gain minus rest     NaN         NaN     588         NaN    6920           NaN           NaN      1.5767  1.1683  1.9850    NaN       NaN        NaN
+  aug         mean hmc_delta gain minus rest     NaN         NaN     588         NaN    6920           NaN           NaN      0.0379 -0.2259  0.3018    NaN       NaN        NaN
+  aug        mean modc_delta gain minus rest     NaN         NaN     588         NaN    6920           NaN           NaN      1.6149  1.3971  1.8327    NaN       NaN        NaN

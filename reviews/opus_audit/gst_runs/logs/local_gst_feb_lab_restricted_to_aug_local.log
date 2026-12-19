@@ -1,0 +1,10 @@
+cmd: python code/local_gst.py feb_lab_restricted_to_aug_local /data2/codex/repos/mariner_hi-c/peaks/mecp2/MeCP2_annotated.txt /data2/codex/work/scratch/opus_audit/gst_runs/aug_local_genes.txt ; 2026-12-19 20:09:46 UTC
+restricted local universe from 14563 to 7406
+feb_lab_restricted_to_aug_local eligible genes 15348 with >=1 local clean GST peak 7406 gain 554
+                          table                                 method  n_bins  gain_joint  gain_n  rest_joint  rest_n  percent_gain  percent_rest  difference     low    high   odds  odds_low  odds_high
+feb_lab_restricted_to_aug_local                                    all     1.0       288.0     554      2380.0    6852       51.9856       34.7344     17.2512 11.8745 22.6279 2.0344    1.6338     2.5332
+feb_lab_restricted_to_aug_local    n_local_clean+width_bp+num_contexts    71.0       279.0     537      2107.0    5804       51.0716       35.5996     15.4721  9.9897 20.9545 1.9000    1.4973     2.4109
+feb_lab_restricted_to_aug_local n_local_clean+width_bp+corrected_sites    71.0       279.0     537      2106.0    5803       51.0717       35.5949     15.4768  9.9908 20.9629 1.9004    1.4974     2.4120
+feb_lab_restricted_to_aug_local          mean mc_delta gain minus rest     NaN         NaN     554         NaN    6852           NaN           NaN      1.7263  1.3020  2.1507    NaN       NaN        NaN
+feb_lab_restricted_to_aug_local         mean hmc_delta gain minus rest     NaN         NaN     554         NaN    6852           NaN           NaN     -0.0548 -0.3195  0.2100    NaN       NaN        NaN
+feb_lab_restricted_to_aug_local        mean modc_delta gain minus rest     NaN         NaN     554         NaN    6852           NaN           NaN      1.6713  1.4272  1.9153    NaN       NaN        NaN

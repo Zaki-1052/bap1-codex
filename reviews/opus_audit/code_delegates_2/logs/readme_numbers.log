@@ -1,0 +1,56 @@
+cmd: python code/readme_numbers.py (adds half-file summaries)
+Sat Dec 19 19:50:46 UTC 2026
+identity rows total: 114
+identity rows failing: 0
+manifest rows with SRR: 40
+manifest rows without public record (RING1B): 16
+spike library rows: 26
+sha256 rows: 24
+qname rows: 8
+other_assays compared values: 1286
+other_assays max abs diff: 5.24e-04
+adult H2AK119ub same-date same-label |me3_only - quiet| range: 0.050-0.220
+adult H2AK119ub same label (ctrl) |me3_only - quiet| by date: 2024-07-25: 0.220; 2024-07-25: 0.220; 2025-05-14: 0.218; 2025-05-14: 0.218
+adult H2AK119ub same label (mut) |me3_only - quiet| by date: 2024-07-25: 0.075; 2024-07-25: 0.075; 2025-05-14: 0.050; 2025-05-14: 0.050
+adult H3K27me3 same-date mutant |raw domain share| difference: 0.358
+same-label mean |adj| range over assays and cells: 0.006-0.313
+RING1B ctrl/ctrl and mut/mut mean |adj| range: 0.017-0.252
+overlay basis H2AK119ub_P12 ov_up adj mixed -> readable: +0.445 -> +0.426 (diff -0.019)
+overlay basis H2AK119ub_P12 ov_up raw mixed -> readable: +0.3402 -> +0.3406
+overlay basis H2AK119ub_P12 ov_down adj mixed -> readable: -0.429 -> -0.426 (diff +0.004)
+overlay basis H2AK119ub_P12 ov_down raw mixed -> readable: -0.1360 -> -0.1358
+overlay basis H2AK119ub_adult_reference ov_up adj mixed -> readable: +0.686 -> +0.670 (diff -0.016)
+overlay basis H2AK119ub_adult_reference ov_up raw mixed -> readable: +0.6952 -> +0.6952
+overlay basis H2AK119ub_adult_reference ov_down adj mixed -> readable: -1.110 -> -1.098 (diff +0.012)
+overlay basis H2AK119ub_adult_reference ov_down raw mixed -> readable: -0.5052 -> -0.5050
+overlay basis H3K27me3_P12 ov_up adj mixed -> readable: +0.954 -> +1.081 (diff +0.128)
+overlay basis H3K27me3_P12 ov_up raw mixed -> readable: +0.3121 -> +0.3106
+overlay basis H3K27me3_P12 ov_down adj mixed -> readable: -0.229 -> -0.229 (diff -0.000)
+overlay basis H3K27me3_P12 ov_down raw mixed -> readable: -0.3599 -> -0.3609
+overlay basis H3K27me3_adult ov_up adj mixed -> readable: +1.148 -> +1.165 (diff +0.017)
+overlay basis H3K27me3_adult ov_up raw mixed -> readable: +0.5548 -> +0.5538
+overlay basis H3K27me3_adult ov_down adj mixed -> readable: -0.166 -> -0.166 (diff -0.000)
+overlay basis H3K27me3_adult ov_down raw mixed -> readable: -0.1950 -> -0.1960
+overlay basis RING1B_adult ov_up adj mixed -> readable: +0.397 -> +0.398 (diff +0.001)
+overlay basis RING1B_adult ov_up raw mixed -> readable: +0.0605 -> +0.0605
+overlay basis RING1B_adult ov_down adj mixed -> readable: -0.203 -> -0.200 (diff +0.003)
+overlay basis RING1B_adult ov_down raw mixed -> readable: -0.4780 -> -0.4771
+spike mapq0 relative to primary, %: 0.35 to 0.96
+spike nomask relative to primary, %: 0.87 to 1.92
+spike margin0 relative to primary, %: 0.00 to 0.00
+spike strict_no_mm10 relative to primary, %: 0.00 to 0.00
+H3K27me3_adult share me3_only date-level: values: -0.253,-0.294,-0.201
+H3K27me3_adult share me3_only date-level mean [t(2) 95%]: -0.249 [-0.365, -0.134]
+H3K27me3_adult share me3_only library-level [t(4) 95%]: -0.237 [-0.507, +0.032]
+H3K27me3_adult me3_only - quiet date-level: values: -0.293,-0.457,-0.209
+H3K27me3_adult me3_only - quiet date-level mean [t(2) 95%]: -0.320 [-0.632, -0.007]
+H3K27me3_adult me3_only - quiet library-level [t(4) 95%]: -0.292 [-0.769, +0.185]
+H2AK119ub_adult_reference me3_only - quiet date-level: values: +0.036,-0.042,+0.013,-0.010
+H2AK119ub_adult_reference me3_only - quiet date-level mean [t(3) 95%]: -0.001 [-0.053, +0.052]
+H2AK119ub_adult_reference me3_only - quiet library-level [t(7) 95%]: +0.000 [-0.119, +0.120]
+opus half files: rows / full rows: 0.4973-0.5022
+opus half files: unique / full unique: 0.5005-0.7600
+orientation bias |log2 fwd/rev| max over classes and overlays: 0.0096
+orientation bias |log2 fwd/rev| max Hox: 0.0646
+opus half vs full: max |pair effect difference|: 0.0281
+opus half vs full: max |mean effect difference|: 0.0106

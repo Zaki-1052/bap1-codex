@@ -1,0 +1,45 @@
+start 2026-12-19T16:29:26Z cmd: python models.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+       assay                 split1                 split2         weight         r  n_seg
+0  H2AK119ub  2023-09-27;2024-01-03  2024-07-25;2025-05-14      territory  0.772736  63133
+1  H2AK119ub  2023-09-27;2024-01-03  2024-07-25;2025-05-14     unweighted  0.616241  63133
+2  H2AK119ub  2023-09-27;2024-01-03  2024-07-25;2025-05-14  segments>=1kb  0.832215  23225
+3    H3K27ac  2024-01-03;2025-04-01             2024-08-12      territory  0.854170  63133
+4    H3K27ac  2024-01-03;2025-04-01             2024-08-12     unweighted  0.684414  63133
+5    H3K27ac  2024-01-03;2025-04-01             2024-08-12  segments>=1kb  0.925874  23225
+pair 1 done
+pair 2 done
+pair 3 done
+pair 4 done
+pair                                                1      2      3      4
+model                     term                                            
+a0_overlay_only           ov_inv               -0.084 -0.078 -0.013 -0.068
+                          ov_up                 0.328  0.161  0.363  0.244
+a_overlay+cov             ac_change            -0.529 -0.348 -0.547 -0.422
+                          ac_ctrl              -0.272 -0.276 -0.331 -0.211
+                          me3_ctrl_adult_other -0.236 -0.350 -0.134 -0.172
+                          me3_ctrl_p12         -0.100 -0.079 -0.046 -0.106
+                          ov_inv               -0.007  0.013 -0.006 -0.007
+                          ov_up                 0.186  0.118  0.229  0.154
+b_ubchange+cov_noAcChange ac_ctrl              -0.116 -0.189 -0.168 -0.088
+                          me3_ctrl_adult_other -0.226 -0.341 -0.103 -0.157
+                          me3_ctrl_p12         -0.054 -0.049 -0.001 -0.066
+                          ub_change             0.523  0.297  0.583  0.423
+c_ubchange+acchange+cov   ac_change            -0.471 -0.340 -0.494 -0.381
+                          ac_ctrl              -0.285 -0.285 -0.359 -0.229
+                          me3_ctrl_adult_other -0.239 -0.348 -0.130 -0.171
+                          me3_ctrl_p12         -0.085 -0.076 -0.032 -0.094
+                          ub_change             0.280  0.118  0.347  0.241
+d_overlay+ubchange+cov    ac_change            -0.464 -0.332 -0.485 -0.374
+                          ac_ctrl              -0.281 -0.280 -0.351 -0.225
+                          me3_ctrl_adult_other -0.248 -0.353 -0.142 -0.180
+                          me3_ctrl_p12         -0.075 -0.071 -0.018 -0.085
+                          ov_inv               -0.014  0.012 -0.009 -0.009
+                          ov_up                 0.101  0.097  0.139  0.091
+                          ub_change             0.214  0.057  0.244  0.172
+e_acchange_only+cov_noUb  ac_change            -0.596 -0.393 -0.626 -0.481
+                          ac_ctrl              -0.238 -0.252 -0.308 -0.195
+                          me3_ctrl_adult_other -0.133 -0.287 -0.059 -0.116
+                          me3_ctrl_p12         -0.132 -0.095 -0.089 -0.132
+exit 0 2026-12-19T16:29:50Z

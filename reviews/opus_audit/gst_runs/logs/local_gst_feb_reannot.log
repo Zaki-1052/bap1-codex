@@ -1,0 +1,9 @@
+cmd: python code/local_gst.py feb_reannot /data2/codex/work/scratch/opus_audit/gst_runs/feb_reannotated.tsv.gz  ; 2026-12-19 20:09:30 UTC
+feb_reannot eligible genes 15348 with >=1 local clean GST peak 14563 gain 574
+      table                                 method  n_bins  gain_joint  gain_n  rest_joint  rest_n  percent_gain  percent_rest  difference     low    high   odds  odds_low  odds_high
+feb_reannot                                    all     1.0       298.0     574      4397.0   13989       51.9164       31.4318     20.4845 15.6349 25.3341 2.3554    1.9291     2.8758
+feb_reannot    n_local_clean+width_bp+num_contexts    74.0       289.0     558      3763.0   11199       50.8295       32.9193     17.9102 12.8037 23.0167 2.1337    1.7058     2.6691
+feb_reannot n_local_clean+width_bp+corrected_sites    74.0       289.0     558      3762.0   11197       50.8295       32.9186     17.9109 12.8030 23.0188 2.1338    1.7057     2.6694
+feb_reannot          mean mc_delta gain minus rest     NaN         NaN     574         NaN   13989           NaN           NaN      1.8930  1.4726  2.3134    NaN       NaN        NaN
+feb_reannot         mean hmc_delta gain minus rest     NaN         NaN     574         NaN   13989           NaN           NaN     -0.0914 -0.3410  0.1581    NaN       NaN        NaN
+feb_reannot        mean modc_delta gain minus rest     NaN         NaN     574         NaN   13989           NaN           NaN      1.8020  1.5550  2.0490    NaN       NaN        NaN

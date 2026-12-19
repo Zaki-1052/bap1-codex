@@ -1,0 +1,59 @@
+# 2026-12-19T19:55:24Z python code/background.py results/counts results/background
+2026-12-19T19:55:43Z windows H3K27acEarlyCtrl1
+2026-12-19T19:55:59Z windows H3K27acEarlyCtrl2
+2026-12-19T19:56:06Z windows H3K27acEarlyCtrl3
+2026-12-19T19:56:14Z windows H3K27acEarlyCtrl4
+2026-12-19T19:56:24Z windows H3K27acEarlyMut1
+2026-12-19T19:56:33Z windows H3K27acEarlyMut2
+2026-12-19T19:56:42Z windows H3K27acEarlyMut3
+2026-12-19T19:56:46Z windows H3K27acEarlyMut4
+2026-12-19T19:56:52Z windows H3K27acLateCtrl1
+2026-12-19T19:57:02Z windows H3K27acLateCtrl2
+2026-12-19T19:57:11Z windows H3K27acLateCtrl3
+2026-12-19T19:57:21Z windows H3K27acLateCtrl4
+2026-12-19T19:57:28Z windows H3K27acLateCtrl5
+2026-12-19T19:57:34Z windows H3K27acLateMut1
+2026-12-19T19:57:42Z windows H3K27acLateMut2
+2026-12-19T19:57:49Z windows H3K27acLateMut3
+2026-12-19T19:57:58Z windows H3K27acLateMut4
+2026-12-19T19:58:11Z windows H3K27acLateMut5
+ enrichment_all_clean_distal  enrichment_both_class  RoM_core  RoM_far_flank  RoM_bgsub  RoM_local_enrichment            sample stage   gt
+                       1.643                  2.068    -1.154         -0.081     -1.806                -1.073 H3K27acEarlyCtrl1   P12 ctrl
+                       1.580                  2.040    -1.109         -0.052     -1.800                -1.057 H3K27acEarlyCtrl2   P12 ctrl
+                       1.419                  1.938    -1.080         -0.033     -1.856                -1.047 H3K27acEarlyCtrl3   P12 ctrl
+                       1.516                  2.024    -1.298         -0.136     -2.107                -1.163 H3K27acEarlyCtrl4   P12 ctrl
+                       1.537                  1.994    -0.738          0.216     -1.358                -0.954  H3K27acEarlyMut1   P12  mut
+                       1.439                  1.914    -0.783          0.143     -1.434                -0.926  H3K27acEarlyMut2   P12  mut
+                       1.346                  1.826    -0.745          0.163     -1.430                -0.909  H3K27acEarlyMut3   P12  mut
+                       1.442                  1.916    -0.953          0.082     -1.693                -1.035  H3K27acEarlyMut4   P12  mut
+                       1.712                  2.089     3.002          2.162      3.704                 0.839  H3K27acLateCtrl1 adult ctrl
+                       1.593                  2.013     2.960          2.097      3.798                 0.863  H3K27acLateCtrl2 adult ctrl
+                       1.540                  2.033     2.794          1.971      3.643                 0.823  H3K27acLateCtrl3 adult ctrl
+                       1.641                  2.024     2.803          2.148      3.278                 0.654  H3K27acLateCtrl4 adult ctrl
+                       1.671                  2.026     2.908          2.263      3.366                 0.645  H3K27acLateCtrl5 adult ctrl
+                       1.611                  2.041     2.671          2.280      2.957                 0.391   H3K27acLateMut1 adult  mut
+                       1.406                  1.895     2.399          1.890      2.866                 0.509   H3K27acLateMut2 adult  mut
+                       1.302                  1.794     2.154          1.674      2.622                 0.481   H3K27acLateMut3 adult  mut
+                       1.544                  1.938     2.349          2.126      2.494                 0.223   H3K27acLateMut4 adult  mut
+                       1.599                  2.014     2.305          2.013      2.492                 0.293   H3K27acLateMut5 adult  mut
+                       statistic                adjust        term  delta    se     df     lo     hi  enrichment_coef
+     enrichment_all_clean_distal            collection         P12 -0.098 0.042  5.000 -0.205  0.009              NaN
+     enrichment_all_clean_distal            collection       adult -0.139 0.034  6.000 -0.223 -0.055              NaN
+     enrichment_all_clean_distal            collection interaction -0.041 0.054 10.202 -0.161  0.079              NaN
+           enrichment_both_class            collection         P12 -0.105 0.034  5.000 -0.192 -0.018              NaN
+           enrichment_both_class            collection       adult -0.101 0.035  6.000 -0.186 -0.015              NaN
+           enrichment_both_class            collection interaction  0.004 0.049 10.960 -0.103  0.111              NaN
+                        RoM_core            collection         P12  0.355 0.069  5.000  0.177  0.533              NaN
+                        RoM_core            collection       adult -0.518 0.071  6.000 -0.690 -0.345              NaN
+                        RoM_core            collection interaction -0.873 0.099 10.941 -1.090 -0.655              NaN
+                   RoM_far_flank            collection         P12  0.226 0.035  5.000  0.136  0.317              NaN
+                   RoM_far_flank            collection       adult -0.132 0.077  6.000 -0.321  0.058              NaN
+                   RoM_far_flank            collection interaction -0.358 0.085  8.316 -0.553 -0.163              NaN
+                       RoM_bgsub            collection         P12  0.413 0.083  5.000  0.200  0.627              NaN
+                       RoM_bgsub            collection       adult -0.872 0.067  6.000 -1.035 -0.709              NaN
+                       RoM_bgsub            collection interaction -1.285 0.106 10.041 -1.522 -1.048              NaN
+            RoM_local_enrichment            collection         P12  0.129 0.039  5.000  0.029  0.229              NaN
+            RoM_local_enrichment            collection       adult -0.386 0.022  6.000 -0.439 -0.332              NaN
+            RoM_local_enrichment            collection interaction -0.515 0.045  7.962 -0.618 -0.411              NaN
+RoM_core_adjusted_for_enrichment collection+enrichment         P12  0.239 0.079  4.000    NaN    NaN           -1.185
+RoM_core_adjusted_for_enrichment collection+enrichment       adult -0.310 0.102  5.000    NaN    NaN            1.495

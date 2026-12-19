@@ -1,0 +1,23 @@
+START 2026-12-19T21:09:54Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/dedup_check.R
+                  filter site_set n_sites     run       effect   welch_lo
+                  <char>   <char>   <int>  <char>        <num>      <num>
+1: q30u (auditor counts)   lab_up    6418 a250917  1.573289861  1.0808117
+2: q30u (auditor counts)   lab_up    6418 a250724  1.508233919 -1.0511084
+3: q30u (auditor counts)   lab_up    6418 a260404  1.994477687         NA
+4: q30u (auditor counts)   lab_up    6418     P13 -0.001292168 -0.1518909
+5: q30u (auditor counts)   lab_up    6418     P12  0.067162443 -0.2999591
+    welch_hi
+       <num>
+1: 2.0657681
+2: 4.0675763
+3:        NA
+4: 0.1493065
+5: 0.4342840
+                  filter        design calls    up  down  min_padj
+                  <char>        <char> <int> <int> <int>     <num>
+1: q30u (auditor counts) P13 5v5 ~cond     0     0     0 0.6240442
+                  filter            design calls    up  down     min_padj
+                  <char>            <char> <int> <int> <int>        <num>
+1: q30u (auditor counts) a250917 5v5 ~cond  8215  7449   766 1.142493e-41
+
+EXIT 0 2026-12-19T21:10:31Z

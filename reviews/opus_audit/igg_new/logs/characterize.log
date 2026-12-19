@@ -1,0 +1,168 @@
+CMD: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python -I code/characterize.py
+UTC 2026-12-19T19:36:48.252607+00:00
+== IgGnegCtrl1 /data2/codex/repos/new/igv/IgGnegCtrl1.bw
+header {'version': 4, 'nLevels': 6, 'nBasesCovered': 2730871774, 'minVal': 0, 'maxVal': 17950, 'sumData': 1429571589, 'sumSquared': 421703877607}
+n_contigs 66; first names ['chr1', 'chr10', 'chr11', 'chr12', 'chr13']; all start with 'chr': True
+track                                              IgGnegCtrl1
+md5_identical_to                     IgG_aligned_reads_ctrl.bw
+header_sumData                                      1429571589
+header_maxVal                                            17950
+n_contigs                                                   66
+n_intervals                                            9408666
+frac_inner_intervals_on_50bp_grid                     0.999993
+all_values_integer                                        True
+sum_autosomes                                     1344296750.0
+sum_chrX                                            73326800.0
+sum_chrY                                             4982950.0
+sum_chrM                                             2919863.0
+sum_random_Un                                        4045226.0
+chrX_over_auto                                        0.054547
+chrY_over_auto                                        0.003707
+approx_units_if_len_42                         14772491.758242
+approx_units_if_len_120                         7954418.639053
+approx_units_if_len_150                         6755260.050251
+approx_units_if_len_200                         5398782.128514
+approx_units_if_len_250                         4495975.752508
+== IgGnegCtrl2 /data2/codex/repos/new/igv/IgGnegCtrl2.bw
+header {'version': 4, 'nLevels': 6, 'nBasesCovered': 2730871774, 'minVal': 0, 'maxVal': 11998, 'sumData': 953236454, 'sumSquared': 189111635310}
+n_contigs 66; first names ['chr1', 'chr10', 'chr11', 'chr12', 'chr13']; all start with 'chr': True
+track                                             IgGnegCtrl2
+md5_identical_to                     IgG_aligned_reads_mut.bw
+header_sumData                                      953236454
+header_maxVal                                           11998
+n_contigs                                                  66
+n_intervals                                           7133991
+frac_inner_intervals_on_50bp_grid                    0.999991
+all_values_integer                                       True
+sum_autosomes                                     895783150.0
+sum_chrX                                           49802450.0
+sum_chrY                                            3340800.0
+sum_chrM                                            1521442.0
+sum_random_Un                                       2788612.0
+chrX_over_auto                                       0.055597
+chrY_over_auto                                       0.003729
+approx_units_if_len_42                         9843770.879121
+approx_units_if_len_120                        5300492.011834
+approx_units_if_len_150                        4501422.864322
+approx_units_if_len_200                        3597522.690763
+approx_units_if_len_250                        2995930.267559
+
+== isolated events IgGnegCtrl1: n=37277
+n_runs distribution: {1: 0.6362, 2: 0.2991, 3: 0.0618, 4: 0.003}
+single-run events: binhits distribution (top): {6.0: 0.2845, 3.0: 0.2771, 12.0: 0.1129, 9.0: 0.0843, 18.0: 0.0494, 15.0: 0.037, 24.0: 0.0237, 21.0: 0.0173, 30.0: 0.0119, 4.0: 0.0111}
+single-run events: maxv distribution: {2.0: 0.3309, 1.0: 0.3113, 4.0: 0.1194, 3.0: 0.113, 5.0: 0.0452}
+single-run events with maxv==1: extent bp quantiles: {0.05: 150.0, 0.25: 150.0, 0.5: 150.0, 0.75: 150.0, 0.95: 300.0}
+two-run events: extent quantiles: {0.05: 350.0, 0.25: 500.0, 0.5: 650.0, 0.75: 800.0, 0.95: 1000.0}
+
+== isolated events IgGnegCtrl2: n=59209
+n_runs distribution: {1: 0.6416, 2: 0.2955, 3: 0.0591, 4: 0.0038}
+single-run events: binhits distribution (top): {6.0: 0.3523, 3.0: 0.276, 12.0: 0.111, 9.0: 0.0665, 18.0: 0.038, 4.0: 0.0277, 15.0: 0.0239, 24.0: 0.0148, 2.0: 0.0111, 21.0: 0.0091}
+single-run events: maxv distribution: {2.0: 0.414, 1.0: 0.3169, 4.0: 0.1044, 3.0: 0.0984, 5.0: 0.0266}
+single-run events with maxv==1: extent bp quantiles: {0.05: 150.0, 0.25: 150.0, 0.5: 150.0, 0.75: 150.0, 0.95: 300.0}
+two-run events: extent quantiles: {0.05: 350.0, 0.25: 500.0, 0.5: 650.0, 0.75: 800.0, 0.95: 950.0}
+
+== top 50bp-grid intervals
+       track chrom     start       end   value
+IgGnegCtrl1  chr5  62214550  62214600 17950.0
+IgGnegCtrl1  chr5  62214600  62214650 17256.0
+IgGnegCtrl1  chr5  62214500  62214550 13458.0
+IgGnegCtrl1  chr8  75366500  75366550 13390.0
+IgGnegCtrl1  chr6  44756800  44756850 13382.0
+IgGnegCtrl1  chr6  44756850  44756900 12783.0
+IgGnegCtrl1  chr2  22551800  22551850 12660.0
+IgGnegCtrl1  chr5  62213800  62213850 12581.0
+IgGnegCtrl1  chr5  62213750  62213800 12522.0
+IgGnegCtrl1  chr8  75366450  75366500 11628.0
+IgGnegCtrl1  chr5  62213850  62213900 11478.0
+IgGnegCtrl1  chr5  62214050  62214100 11334.0
+IgGnegCtrl1  chr5  62214000  62214050 11046.0
+IgGnegCtrl1  chr8  75366550  75366600 10930.0
+IgGnegCtrl1  chr8 128803850 128803900 10929.0
+IgGnegCtrl1  chr8 128803900 128803950 10855.0
+IgGnegCtrl1  chr5  62213700  62213750 10672.0
+IgGnegCtrl1  chr5  62214100  62214150 10293.0
+IgGnegCtrl1  chr5  62213650  62213700  9944.0
+IgGnegCtrl1  chr2  22551850  22551900  9859.0
+IgGnegCtrl1  chr2  22551750  22551800  9834.0
+IgGnegCtrl1  chr5  62213900  62213950  9755.0
+IgGnegCtrl1  chr9   5944750   5944800  9590.0
+IgGnegCtrl1  chr9   5944700   5944750  9588.0
+IgGnegCtrl1  chr5  62214650  62214700  9491.0
+IgGnegCtrl2  chr5  62214550  62214600 11998.0
+IgGnegCtrl2  chr5  62214600  62214650 11270.0
+IgGnegCtrl2  chr5  62214500  62214550  9179.0
+IgGnegCtrl2  chr2  22551800  22551850  9076.0
+IgGnegCtrl2  chr6  44756800  44756850  8902.0
+IgGnegCtrl2  chr8  75366500  75366550  8664.0
+IgGnegCtrl2  chr6  44756850  44756900  8441.0
+IgGnegCtrl2  chr5  62213800  62213850  8388.0
+IgGnegCtrl2  chr5  62213750  62213800  8355.0
+IgGnegCtrl2  chr5  62214050  62214100  8145.0
+IgGnegCtrl2  chr5  62214000  62214050  7638.0
+IgGnegCtrl2  chr5  62213850  62213900  7524.0
+IgGnegCtrl2  chr8  75366450  75366500  7375.0
+IgGnegCtrl2  chr8 128803850 128803900  7370.0
+IgGnegCtrl2  chr5  62214100  62214150  7300.0
+IgGnegCtrl2  chr8  75366550  75366600  7290.0
+IgGnegCtrl2  chr8 128803900 128803950  7277.0
+IgGnegCtrl2  chr9   5944700   5944750  7051.0
+IgGnegCtrl2  chr2  22551750  22551800  7005.0
+IgGnegCtrl2  chr9   5944750   5944800  7004.0
+IgGnegCtrl2  chr5  62213700  62213750  6997.0
+IgGnegCtrl2  chr2  22551850  22551900  6951.0
+IgGnegCtrl2  chr5  62213650  62213700  6514.0
+IgGnegCtrl2  chr5  62213900  62213950  6139.0
+IgGnegCtrl2  chr5  62213950  62214000  6046.0
+
+== top 10 kb windows (autosomes)
+       track chrom     start       end        sum  share_of_autosomal
+IgGnegCtrl1  chr5  62210000  62220000 12819350.0            0.009536
+IgGnegCtrl1  chr8  75360000  75370000  5742050.0            0.004271
+IgGnegCtrl1  chr2  95150000  95160000  3853150.0            0.002866
+IgGnegCtrl1 chr18  88620000  88630000  3595700.0            0.002675
+IgGnegCtrl1  chr2  22550000  22560000  2670900.0            0.001987
+IgGnegCtrl1  chr6  44750000  44760000  2337650.0            0.001739
+IgGnegCtrl1  chr1 119940000 119950000  2257850.0            0.001680
+IgGnegCtrl1  chr9  37730000  37740000  1931800.0            0.001437
+IgGnegCtrl1  chr8 128800000 128810000  1892350.0            0.001408
+IgGnegCtrl1  chr6  82160000  82170000  1836650.0            0.001366
+IgGnegCtrl1 chr17  64220000  64230000  1804300.0            0.001342
+IgGnegCtrl1 chr12  60270000  60280000  1582900.0            0.001177
+IgGnegCtrl1  chr9   5940000   5950000  1524550.0            0.001134
+IgGnegCtrl1  chr7  47440000  47450000  1472850.0            0.001096
+IgGnegCtrl1  chr7   6550000   6560000  1292500.0            0.000961
+IgGnegCtrl1 chr14  50660000  50670000  1209400.0            0.000900
+IgGnegCtrl1 chr18  41550000  41560000  1099950.0            0.000818
+IgGnegCtrl1 chr12  13660000  13670000  1006600.0            0.000749
+IgGnegCtrl1  chr9  16600000  16610000   978000.0            0.000728
+IgGnegCtrl1 chr17  64210000  64220000   952350.0            0.000708
+IgGnegCtrl1  chr3 127770000 127780000   908000.0            0.000675
+IgGnegCtrl1 chr10  65940000  65950000   870400.0            0.000647
+IgGnegCtrl1 chr16  55380000  55390000   843900.0            0.000628
+IgGnegCtrl1  chr6  90140000  90150000   842550.0            0.000627
+IgGnegCtrl1  chr8  68660000  68670000   841800.0            0.000626
+IgGnegCtrl2  chr5  62210000  62220000  8508850.0            0.009499
+IgGnegCtrl2  chr8  75360000  75370000  3850450.0            0.004298
+IgGnegCtrl2  chr2  95150000  95160000  2597900.0            0.002900
+IgGnegCtrl2 chr18  88620000  88630000  2376400.0            0.002653
+IgGnegCtrl2  chr2  22550000  22560000  1859000.0            0.002075
+IgGnegCtrl2  chr6  44750000  44760000  1560150.0            0.001742
+IgGnegCtrl2  chr1 119940000 119950000  1492950.0            0.001667
+IgGnegCtrl2  chr9  37730000  37740000  1300400.0            0.001452
+IgGnegCtrl2  chr8 128800000 128810000  1256800.0            0.001403
+IgGnegCtrl2 chr17  64220000  64230000  1209000.0            0.001350
+IgGnegCtrl2  chr6  82160000  82170000  1160150.0            0.001295
+IgGnegCtrl2  chr9   5940000   5950000  1106150.0            0.001235
+IgGnegCtrl2 chr12  60270000  60280000  1007350.0            0.001125
+IgGnegCtrl2  chr7  47440000  47450000   959400.0            0.001071
+IgGnegCtrl2  chr7   6550000   6560000   884100.0            0.000987
+IgGnegCtrl2 chr14  50660000  50670000   802050.0            0.000895
+IgGnegCtrl2 chr12  13660000  13670000   709700.0            0.000792
+IgGnegCtrl2 chr18  41550000  41560000   690250.0            0.000771
+IgGnegCtrl2  chr9  16600000  16610000   610050.0            0.000681
+IgGnegCtrl2  chr6  90140000  90150000   598350.0            0.000668
+IgGnegCtrl2 chr17  64210000  64220000   591100.0            0.000660
+IgGnegCtrl2  chr3 127770000 127780000   584700.0            0.000653
+IgGnegCtrl2  chr8  68660000  68670000   579000.0            0.000646
+IgGnegCtrl2 chr16  55380000  55390000   568450.0            0.000635
+IgGnegCtrl2 chr10  65940000  65950000   561150.0            0.000626

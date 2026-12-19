@@ -1,0 +1,38 @@
+# 2026-12-19T19:40:34Z inside_genes_recompute.py (with weighted gene counts)
+block fraction of high nominations matching an internal block: 1.0
+ordinal fraction of high nominations matching an internal block: 0.0006
+eligible genes 1451 retained 1352
+mean retained weight fraction 0.9359
+   form       set  estimate      lo      hi
+0     T     adult   -0.0421 -0.1537  0.0695
+1     T  adult_b1   -0.0570     NaN     NaN
+2     T  adult_b2   -0.0271     NaN     NaN
+3     T       P12   -0.0839     NaN     NaN
+4     M     adult   -0.1249 -0.2669  0.0170
+5     M  adult_b1   -0.1386     NaN     NaN
+6     M  adult_b2   -0.1112     NaN     NaN
+7     M       P12   -0.0999     NaN     NaN
+8     H     adult    0.0822  0.0072  0.1571
+9     H  adult_b1    0.0789     NaN     NaN
+10    H  adult_b2    0.0854     NaN     NaN
+11    H       P12    0.0137     NaN     NaN
+12    S     adult    0.1799  0.0889  0.2708
+13    S  adult_b1    0.1848     NaN     NaN
+14    S  adult_b2    0.1749     NaN     NaN
+15    S       P12    0.0368     NaN     NaN
+  form  genes  positive  negative
+0    T   1352       697       655
+1    M   1352       640       712
+2    H   1352       732       620
+3    S   1352       769       583
+  form    high     low
+0    T  0.1406  0.1827
+1    M  1.6779  1.8028
+2    H -1.5353 -1.6174
+3    S -1.9873 -2.1672
+  form           method  positive  negative
+0    T  weight_weighted       658       694
+1    M  weight_weighted       604       748
+2    H  weight_weighted       746       606
+3    S  weight_weighted       794       558
+exit 0

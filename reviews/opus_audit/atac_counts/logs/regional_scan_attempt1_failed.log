@@ -1,0 +1,8 @@
+# 2026-12-19T20:05:45Z python code/regional_scan.py
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/atac_counts/code/regional_scan.py", line 32, in <module>
+    cache[n] = np.median(rng.choice(allf, size=(20000, n), replace=False) if n < 400 else
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 920, in numpy.random._generator.Generator.choice
+ValueError: Cannot take a larger sample than population when replace is False
+# exit 1 2026-12-19T20:05:50Z

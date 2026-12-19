@@ -1,0 +1,13 @@
+# 2026-12-19T20:36:21Z python code/small_checks.py
+lab fullpeak autosomal: N 74435 sig 13161 up 9075 down 4086
+lab fullpeak non-autosomal rows by contig: {'chrX': 1403, 'chrY': 29}
+up 4K/4L rows 7620 default_summits rows 7585 only in 4K/4L 35 of which in Cre windows 33 ; only in default_summits 0
+down 4K/4L rows 3744 default_summits rows 3724 only in 4K/4L 20 of which in Cre windows 20 ; only in default_summits 0
+summit run Atoh1_locus windows 0 up 0 down 0
+summit run Math1cre_insertion_site windows 1 up 1 down 0
+summit run Math1cre_haplotype_block windows 296 up 32 down 20
+# exit 0
+# Epi/ATAC_{ctrl,mut}.bed rule check (Methods-like multiinter>=2 per condition, merge, width filter, canonical contigs)
+ctrl 5 files rebuilt(>=200bp, chr1-19XY) 37320 lab 37179 identical 37179 rebuilt-only 141 lab-only 0
+ctrl 6 files rebuilt(>=200bp, chr1-19XY) 43747 lab 37179 identical 5635 rebuilt-only 38112 lab-only 31544
+mut 6 files rebuilt(>=200bp, chr1-19XY) 46257 lab 46077 identical 46077 rebuilt-only 180 lab-only 0

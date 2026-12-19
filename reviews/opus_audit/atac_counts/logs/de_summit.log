@@ -1,0 +1,67 @@
+# 2026-12-19T20:29:47Z OMP_NUM_THREADS=3 conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/de.R summit
+20:30:46 diffbind_full_library sig 10598 up 6982 down 3616 
+20:31:44 diffbind_full_library+date sig 11697 up 7739 down 3958 
+20:32:24 full_library_minus_chrM sig 11163 up 7422 down 3741 
+20:33:21 full_library_minus_chrM+date sig 11939 up 7971 down 3968 
+20:33:54 autosomal_fragments sig 11846 up 8134 down 3712 
+20:34:42 autosomal_fragments+date sig 12718 up 8747 down 3971 
+20:35:28 reads_in_peaks sig 15372 up 8717 down 6655 
+20:36:29 reads_in_peaks+date sig 18793 up 10702 down 8091 
+20:37:07 RLE_peaks sig 15456 up 7153 down 8303 
+20:38:02 RLE_peaks+date sig 18144 up 8304 down 9840 
+20:38:41 TMM_peaks sig 15461 up 7463 down 7998 
+20:39:28 TMM_peaks+date sig 18102 up 8683 down 9419 
+20:39:58 TMM_bins10k sig 5152 up 3718 down 1434 
+20:40:39 TMM_bins10k+date sig 5084 up 3696 down 1388 
+calibration Pearson r: conc_ctrl 0.9998925  conc_mut 0.9998494  (conc_mut-conc_ctrl) vs lab (Conc_mut-Conc_ctrl) 0.9994281  my DESeq2 lfc vs lab Fold 0.9636161 
+median (my conc - lab conc): ctrl -0.1385242  mut -0.1441289 
+    universe            size_factors         design     N   sig    up  down
+      <char>                  <char>         <char> <int> <int> <int> <int>
+ 1:   summit   diffbind_full_library      ~genotype 78558 10598  6982  3616
+ 2:   summit   diffbind_full_library ~date+genotype 78558 11697  7739  3958
+ 3:   summit full_library_minus_chrM      ~genotype 78558 11163  7422  3741
+ 4:   summit full_library_minus_chrM ~date+genotype 78558 11939  7971  3968
+ 5:   summit     autosomal_fragments      ~genotype 78558 11846  8134  3712
+ 6:   summit     autosomal_fragments ~date+genotype 78558 12718  8747  3971
+ 7:   summit          reads_in_peaks      ~genotype 78558 15372  8717  6655
+ 8:   summit          reads_in_peaks ~date+genotype 78558 18793 10702  8091
+ 9:   summit               RLE_peaks      ~genotype 78558 15456  7153  8303
+10:   summit               RLE_peaks ~date+genotype 78558 18144  8304  9840
+11:   summit               TMM_peaks      ~genotype 78558 15461  7463  7998
+12:   summit               TMM_peaks ~date+genotype 78558 18102  8683  9419
+13:   summit             TMM_bins10k      ~genotype 78558  5152  3718  1434
+14:   summit             TMM_bins10k ~date+genotype 78558  5084  3696  1388
+    pct_up pct_down up_share median_lfc lab_sig both_sig_same_dir lab_only
+     <num>    <num>    <num>      <num>   <int>             <int>    <int>
+ 1:   8.89     4.60    0.659     0.1393   11153             10534      619
+ 2:   9.85     5.04    0.662     0.1400   11153             10950      203
+ 3:   9.45     4.76    0.665     0.1406   11153             10952      201
+ 4:  10.15     5.05    0.668     0.1437   11153             11017      136
+ 5:  10.35     4.73    0.687     0.1529   11153             11055       98
+ 6:  11.13     5.05    0.688     0.1566   11153             11065       88
+ 7:  11.10     8.47    0.567     0.0673   11153             10820      333
+ 8:  13.62    10.30    0.569     0.0674   11153             11045      108
+ 9:   9.11    10.57    0.463     0.0029   11153             10420      733
+10:  10.57    12.53    0.458     0.0053   11153             10753      400
+11:   9.50    10.18    0.483     0.0149   11153             10573      580
+12:  11.05    11.99    0.480     0.0170   11153             10848      305
+13:   4.73     1.83    0.722     0.1769   11153              5145     6008
+14:   4.70     1.77    0.727     0.1843   11153              5057     6096
+    new_only lab_up_lost lab_down_lost sf_mut_over_ctrl_log2
+       <int>       <int>         <int>                 <num>
+ 1:       64         512           107               -0.0547
+ 2:      747         176            27               -0.0547
+ 3:      211         169            32               -0.0558
+ 4:      922         103            33               -0.0558
+ 5:      791          40            58               -0.0683
+ 6:     1653          50            38               -0.0683
+ 7:     4552         331             2                0.0362
+ 8:     7748         106             2                0.0362
+ 9:     5036         733             0                0.1032
+10:     7391         399             1                0.1032
+11:     4888         579             1                0.0911
+12:     7254         304             1                0.0911
+13:        7        3758          2250               -0.1242
+14:       27        3799          2297               -0.1242
+
+# exit 0 2026-12-19T20:40:41Z

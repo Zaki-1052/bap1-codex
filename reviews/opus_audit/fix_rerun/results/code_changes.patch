@@ -1,0 +1,190 @@
+diff --git a/code/opus/bam_fragments.py b/code/opus/bam_fragments.py
+index 7a3eebd..34d5454 100644
+--- a/code/opus/bam_fragments.py
++++ b/code/opus/bam_fragments.py
+@@ -2,13 +2,26 @@
+ """Convert a properly paired CUT&RUN BAM to a fragment parquet with the same columns
+ as the retained public-read fragment files (work/retained/fragments/*.parquet).
+ 
+-Fragment = leftmost mate POS-1 (0-based) and |TLEN|, from read-1 records of proper pairs
+-(samtools -f 0x42) with TLEN > 0 to count each pair once. Autosomes chr1-19 only.
+-MAPQ is the read-1 MAPQ (the retained public files use the pair minimum; record this difference).
++FIX, December 19, 2026 (Opus closing audit, register rows A2/U1/M1; tested replacement
++reviews/opus_audit/code_main/code/bam_fragments_fixed.py). The first version selected
++proper-pair read-1 records (samtools -f 66), which already gives one record per pair, and then
++kept only TLEN > 0. That second filter discarded every pair whose read 1 is the right-hand mate,
++i.e. a random half of all fragments (49.7-50.3% kept in all 32 libraries). The earlier half-pair
++outputs are kept in work/retained/opus/fragments_halfpair_superseded/; the original code is in
++research Git history (commit 7e47aaf and earlier).
++
++Fragment = one record per proper pair (read 1, -f 66; secondary/supplementary excluded with
++-F 2304), mates on the same chromosome (RNEXT "="), left = min(POS, PNEXT) - 1 (0-based),
++span = |TLEN| (outer span), 0 < span < 65535. Autosomes chr1-19 only.
++MAPQ is the read-1 MAPQ (the retained public files use the pair minimum; in all 32 lab libraries the
++read-1 MAPQ>=30 count equals the pair-minimum MAPQ>=30 count of an independent all-pair route).
++Columns: ch (uint8), left (uint32), span (uint16), mapq (uint8), tlen_pos (uint8; 1 if read 1 is
++the leftmost mate, i.e. the pairs the first version kept).
+ Usage: python bam_fragments.py BAM OUT.parquet
+ """
+ import subprocess
+ import sys
++from datetime import datetime, timezone
+ 
+ import numpy as np
+ import pandas as pd
+@@ -20,19 +33,23 @@ CHROMS = {f"chr{i}": i for i in range(1, 20)}
+ 
+ 
+ def main(bam, out):
+-    cmd = [SAMTOOLS, "view", "-f", "66", bam] + list(CHROMS)
++    cmd = [SAMTOOLS, "view", "-@", "2", "-f", "66", "-F", "2304", bam] + list(CHROMS)
+     proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, text=True, bufsize=1 << 20)
+-    awk = subprocess.Popen(["awk", "-F", "\t", "-v", "OFS=\t", "$9>0{print $3,$4-1,$9,$5}"],
++    # $7 == "=" for same-chromosome mates; left = min(POS, PNEXT) - 1; span = |TLEN|
++    awk = subprocess.Popen(["awk", "-F", "\t", "-v", "OFS=\t",
++                            '$7=="=" && $9!=0 {l=($4<$8?$4:$8); s=($9<0?-$9:$9); print $3,l-1,s,$5,($9>0)}'],
+                            stdin=proc.stdout, stdout=subprocess.PIPE, text=True, bufsize=1 << 20)
+     chunks = []
+-    for chunk in pd.read_csv(awk.stdout, sep="\t", header=None, names=["chrom", "left", "span", "mapq"],
+-                             chunksize=5_000_000, dtype={"chrom": str, "left": np.int64, "span": np.int64, "mapq": np.int64}):
+-        chunk = chunk[chunk.chrom.isin(CHROMS) & (chunk.span < 65535)]
++    for chunk in pd.read_csv(awk.stdout, sep="\t", header=None, names=["chrom", "left", "span", "mapq", "tlen_pos"],
++                             chunksize=5_000_000, dtype={"chrom": str, "left": np.int64, "span": np.int64, "mapq": np.int64,
++                                                         "tlen_pos": np.int64}):
++        chunk = chunk[chunk.chrom.isin(CHROMS) & (chunk.span > 0) & (chunk.span < 65535) & (chunk.left >= 0)]
+         chunks.append(pd.DataFrame({
+             "ch": chunk.chrom.map(CHROMS).astype(np.uint8),
+             "left": chunk.left.astype(np.uint32),
+             "span": chunk.span.astype(np.uint16),
+             "mapq": chunk.mapq.astype(np.uint8),
++            "tlen_pos": chunk.tlen_pos.astype(np.uint8),
+         }))
+     if proc.wait() != 0 or awk.wait() != 0:
+         raise SystemExit(f"samtools/awk failed for {bam}")
+@@ -40,7 +57,8 @@ def main(bam, out):
+     if df.empty:
+         raise SystemExit(f"no fragments from {bam}")
+     pq.write_table(pa.Table.from_pandas(df, preserve_index=False), out)
+-    print(bam, len(df), file=sys.stderr)
++    print(datetime.now(timezone.utc).isoformat(), bam, "rows", len(df), "tlen_pos", int(df.tlen_pos.sum()),
++          file=sys.stderr, flush=True)
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/investigations/temporal_order/code/level_strata.py b/investigations/temporal_order/code/level_strata.py
+index c60e3b3..2902ac8 100644
+--- a/investigations/temporal_order/code/level_strata.py
++++ b/investigations/temporal_order/code/level_strata.py
+@@ -1,6 +1,16 @@
+ # research/investigations/temporal_order/code/level_strata.py
+ """Adult ub/ac genotype effects at control H3K27ac elements by deciles of control H3K27ac level
+-(separate assay) and by control ub level measured on dates disjoint from the effect estimate."""
++(separate assay) and by control ub level measured on dates disjoint from the effect estimate.
++
++FIX, December 19, 2026 (Opus closing audit, code_main finding CM-F4): the H3K27ac stratifier and the
++H3K27ac change are now held out, as in panel D of figure_main.py. The first version took the level from
++all adult control H3K27ac libraries (E.ctrl_adult_ac_cpm) and the H3K27ac effect from all dates, which use
++the same control libraries (regression to the mean). Now, for each H3K27ac collection date, the level comes
++from that date's control libraries and the H3K27ac effect from the other H3K27ac dates. The stratifier is
++renamed `ctrl_ac_level_onedate`; its split label is "ub:<ub selection dates>|ac:<level date>".
++Not changed: the dev_ub/dev_ac columns (element_effects.tsv.gz, all adult controls) and the p12 columns;
++under the H3K27ac stratifier dev_ac still shares the level date's control libraries.
++"""
+ import numpy as np, pandas as pd
+ R = "/data2/codex/research/investigations/temporal_order/results/"
+ C = pd.read_csv(R + "peak_counts.tsv.gz", sep="\t", index_col=0)
+@@ -15,15 +25,21 @@ def eff(names):
+         v.append(np.log2(cpm[g[g.genotype == "mut"].name].mean(axis=1)) - np.log2(cpm[g[g.genotype == "ctrl"].name].mean(axis=1)))
+     return pd.concat(v, axis=1).mean(axis=1)
+ ub = L[(L.mark == "ub") & (L.age == "adult")]
++ac = L[(L.mark == "ac") & (L.age == "adult")]
+ A = ["2023-09-27", "2024-07-25"]; B = ["2024-01-03", "2025-05-14"]
+ out = []
+ for sel, hold in [(A, B), (B, A)]:
+     lvl_ub = np.log2(cpm[ub[ub.date.isin(sel) & (ub.genotype == "ctrl")].name].mean(axis=1))
+     e_ub = eff(list(ub[ub.date.isin(hold)].name))
+-    lvl_ac = np.log2(E.ctrl_adult_ac_cpm)
+-    for nm, lv in [("ctrl_ac_level", lvl_ac), ("ctrl_ub_level_seldates", lvl_ub)]:
++    strata = [("ctrl_ub_level_seldates", lvl_ub, E.adult_ac, "|".join(sel))]
++    # held-out H3K27ac stratifier (CM-F4 fix): level from one ac date's controls, ac effect from the other ac dates
++    for dsel in sorted(ac.date.unique()):
++        lvl_ac = np.log2(cpm[ac[(ac.date == dsel) & (ac.genotype == "ctrl")].name].mean(axis=1))
++        ac_h = eff(list(ac[ac.date != dsel].name))
++        strata.append(("ctrl_ac_level_onedate", lvl_ac, ac_h, "ub:" + "|".join(sel) + "|ac:" + dsel))
++    for nm, lv, ac_e, split in strata:
+         q = pd.qcut(lv, 10, labels=False)
+-        g = pd.DataFrame({"q": q, "ub_eff_heldout": e_ub, "ac_eff": E.adult_ac, "p12_ub": E.p12_ub, "p12_ac": E.p12_ac, "dev_ub": E.ctrl_dev_ub, "dev_ac": E.ctrl_dev_ac}).groupby("q").mean()
+-        g["stratifier"] = nm; g["split"] = "|".join(sel); out.append(g.reset_index())
++        g = pd.DataFrame({"q": q, "ub_eff_heldout": e_ub, "ac_eff": ac_e, "p12_ub": E.p12_ub, "p12_ac": E.p12_ac, "dev_ub": E.ctrl_dev_ub, "dev_ac": E.ctrl_dev_ac}).groupby("q").mean()
++        g["stratifier"] = nm; g["split"] = split; out.append(g.reset_index())
+ D = pd.concat(out); D.to_csv(R + "level_strata.tsv", sep="\t", index=False)
+ print(D.groupby(["stratifier", "q"]).mean(numeric_only=True).round(3).to_string())
+diff --git a/investigations/temporal_order/code/temporal.py b/investigations/temporal_order/code/temporal.py
+index bdffb18..f60fe16 100644
+--- a/investigations/temporal_order/code/temporal.py
++++ b/investigations/temporal_order/code/temporal.py
+@@ -7,6 +7,9 @@ midpoint counting. Share = count / readable-total (label classes 0-6, same as ub
+ Effect for a set of libraries = mean over dates of [log2 mean_mut CPM - log2 mean_ctrl CPM]
+ (CPM with a 0.5-count offset per library). Adult selection and adult measurement use disjoint
+ collection dates (two splits, both directions). P12 animals are independent of all adult ones.
++Rerun December 19, 2026 (Opus closing audit): the P12 parquets in OWN were regenerated with the fixed
++research/code/opus/bam_fragments.py (all proper pairs; the first version kept half), and the group
++ctrl_dev_* columns use held-out-date adult controls (see the CM-F3 comment in main()).
+ """
+ import itertools
+ import json
+@@ -112,12 +115,20 @@ def main():
+     ac_splits = [s for s in itertools.combinations(ac_dates, 1)] + [s for s in itertools.combinations(ac_dates, 2)]
+     p12_ub, _ = effect(cpm, meta, names("ub", "P12"))
+     p12_ac, _ = effect(cpm, meta, names("ac", "P12"))
++
+     # control developmental change (adult ctrl vs P12 ctrl), log2 of mean CPM
+-    dev = {}
+-    for mark in ["ub", "ac"]:
+-        a = cpm[[n for n in names(mark, "adult") if "Ctrl" in n]].mean(axis=1)
++    def dev_change(mark, adult_dates=None):
++        a = cpm[[n for n in names(mark, "adult", adult_dates) if "Ctrl" in n]].mean(axis=1)
+         p = cpm[[n for n in names(mark, "P12") if "Ctrl" in n]].mean(axis=1)
+-        dev[mark] = np.log2(a) - np.log2(p)
++        return np.log2(a) - np.log2(p)
++    # FIX, December 19, 2026 (Opus closing audit, code_main finding CM-F3): the group averages of the
++    # developmental change in heldout_groups.tsv now use only the adult controls of the HELD-OUT dates
++    # (hu for H2AK119ub, ha for H3K27ac; computed inside the split loop below). The first version used all
++    # adult controls, including the controls of the selection dates on which the groups were defined
++    # (sel_ub >= 0.5, sel_ac <= -0.5), which lets regression to the mean enter ctrl_dev.
++    # `dev` (all adult controls) is kept only for the per-element full-data table element_effects.tsv.gz,
++    # where no element is selected.
++    dev = {mark: dev_change(mark) for mark in ["ub", "ac"]}
+     base_ok = (C[names("ub", "adult")].sum(axis=1) >= 60) & (C[names("ac", "adult")].sum(axis=1) >= 60)
+     rows = []
+     for su in ub_splits:
+@@ -128,6 +139,7 @@ def main():
+             sel_ac, _ = effect(cpm, meta, names("ac", "adult", sa))
+             hold_ub, _ = effect(cpm, meta, names("ub", "adult", hu))
+             hold_ac, _ = effect(cpm, meta, names("ac", "adult", ha))
++            dev_h = {"ub": dev_change("ub", hu), "ac": dev_change("ac", ha)}  # held-out adult controls (CM-F3 fix)
+             groups = {
+                 "canonical_ubUp_acDown": (sel_ub >= 0.5) & (sel_ac <= -0.5),
+                 "ubUp_acFlat": (sel_ub >= 0.5) & (sel_ac.abs() < 0.15),
+@@ -145,7 +157,7 @@ def main():
+                     "ub_sel": "|".join(su), "ac_sel": "|".join(sa), "group": gname, "n": n,
+                     "adult_ub_heldout": hold_ub[mask].mean(), "adult_ac_heldout": hold_ac[mask].mean(),
+                     "p12_ub": p12_ub[mask].mean(), "p12_ac": p12_ac[mask].mean(),
+-                    "ctrl_dev_ub": dev["ub"][mask].mean(), "ctrl_dev_ac": dev["ac"][mask].mean(),
++                    "ctrl_dev_ub": dev_h["ub"][mask].mean(), "ctrl_dev_ac": dev_h["ac"][mask].mean(),
+                 })
+     R = pd.DataFrame(rows)
+     R.to_csv(OUT / "heldout_groups.tsv", sep="\t", index=False)
+diff --git a/investigations/ub_composition/code/compartment_axis.py b/investigations/ub_composition/code/compartment_axis.py
+index 8d29e23..2c8d347 100644
+--- a/investigations/ub_composition/code/compartment_axis.py
++++ b/investigations/ub_composition/code/compartment_axis.py
+@@ -6,6 +6,8 @@ For every library, fragments (unique, MAPQ>=30, autosomal midpoints) are tallied
+   oriented table; positive = A) x distance from the nearest control H3K27ac peak edge (strata).
+ Outputs a long count table; unit-paired log2 mutant/control shares are computed in summarize step.
+ Units: collection date (public CUT&RUN) or same-run pair (RING1B).
++Rerun December 19, 2026 (Opus closing audit): the P12 and RING1B parquets in OWN were regenerated with the
++fixed research/code/opus/bam_fragments.py (all proper pairs; the first version kept a random half). Logic unchanged.
+ """
+ import sys
+ from pathlib import Path

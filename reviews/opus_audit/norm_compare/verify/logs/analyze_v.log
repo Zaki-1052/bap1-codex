@@ -1,0 +1,97 @@
+Sat Dec 19 21:04:09 UTC 2026
+GATE N equal: True class max diff 83914 hox equal True far100 max rel diff 0.000699078305365426
+       shape                                    selection                  eval_dates   n_windows  mean_share_effect_selected  mean_share_effect_all  frac_chemo_selected  frac_chemo_all       split_range
+0       IgG1        in-sample, any of 12 libraries (unit)                       all 4  221.000000                   -0.457569              -0.120695             0.104072        0.006974               NaN
+1       IgG1          in-sample, any control library only                       all 4  187.000000                   -0.395307              -0.120695             0.069519        0.006974               NaN
+2       IgG1  held out: 2 selection dates, both genotypes  other 2 (mean of 6 splits)  201.833333                   -0.432664              -0.120695             0.096251        0.006974  -0.512 to -0.330
+3       IgG1   held out: 2 selection dates, controls only  other 2 (mean of 6 splits)  175.666667                   -0.381115              -0.120695             0.060533        0.006974  -0.457 to -0.290
+4  territory        in-sample, any of 12 libraries (unit)                       all 4  309.000000                   -0.536386              -0.119934             0.074434        0.006480               NaN
+5  territory          in-sample, any control library only                       all 4  242.000000                   -0.462070              -0.119934             0.082645        0.006480               NaN
+6  territory  held out: 2 selection dates, both genotypes  other 2 (mean of 6 splits)  248.833333                   -0.514598              -0.119934             0.083351        0.006480  -0.608 to -0.393
+7  territory   held out: 2 selection dates, controls only  other 2 (mean of 6 splits)  201.833333                   -0.454674              -0.119934             0.087601        0.006480  -0.547 to -0.335
+           cls      mean
+0  quiet_inter -0.126485
+1  quiet_genic -0.210121
+2        flank  0.161429
+3     ub_other  0.198659
+4       active  0.329583
+5     bivalent -0.154412
+6     me3_only -0.164553
+7        DB_up  0.711082
+8      DB_down -0.511782
+9          hox -0.622490
+         mark               method      mean  sd_dates
+0   H2AK119ub      M5_median_ratio  0.216978  0.046743
+1   H2AK119ub     M6a_far_unmarked  0.321688  0.069409
+2   H2AK119ub  M8_territory_q0.005  0.460315  0.111864
+3   H2AK119ub   M8_territory_q0.01  0.654056  0.112574
+4   H2AK119ub   M8_territory_q0.05  0.564152  0.068197
+5   H2AK119ub       M8_IgG1_q0.005  0.251561  0.072320
+6   H2AK119ub        M8_IgG1_q0.01  0.579740  0.058869
+7   H2AK119ub        M8_IgG1_q0.05  0.578299  0.062885
+8     H3K27ac      M5_median_ratio -0.126360  0.259510
+9     H3K27ac     M6a_far_unmarked -0.093400  0.473280
+10    H3K27ac  M8_territory_q0.005 -0.089797  0.698701
+11    H3K27ac   M8_territory_q0.01 -0.060558  0.784840
+12    H3K27ac   M8_territory_q0.05 -0.071333  0.670877
+13    H3K27ac       M8_IgG1_q0.005 -0.139828  0.551541
+14    H3K27ac        M8_IgG1_q0.01 -0.047099  0.770677
+15    H3K27ac        M8_IgG1_q0.05 -0.079994  0.666189
+16   H3K27me3      M5_median_ratio -0.136035  0.131668
+17   H3K27me3     M6a_far_unmarked  0.020009  0.086141
+18   H3K27me3  M8_territory_q0.005 -0.334551  0.182591
+19   H3K27me3   M8_territory_q0.01 -0.389145  0.180775
+20   H3K27me3   M8_territory_q0.05 -0.411068  0.183975
+21   H3K27me3       M8_IgG1_q0.005 -0.289181  0.196299
+22   H3K27me3        M8_IgG1_q0.01 -0.352784  0.160377
+23   H3K27me3        M8_IgG1_q0.05 -0.403959  0.186438
+         mark                 method     pair1     pair2
+0   H2AK119ub    truth_rx_with_input  1.434022  1.716128
+1   H2AK119ub         truth_fly_only  1.126310  1.408416
+2   H2AK119ub  truth_rx_table_factor  1.434022  1.716128
+3   H2AK119ub        M5_median_ratio -0.001357 -0.014678
+4   H2AK119ub       M6a_far_unmarked  0.264327  0.107175
+5   H2AK119ub    M8_territory_q0.005  0.411776  0.650766
+6   H2AK119ub     M8_territory_q0.01  0.383336  0.355310
+7   H2AK119ub     M8_territory_q0.05  0.309336  0.217807
+8    H3K27me3    truth_rx_with_input  0.458433  0.581339
+9    H3K27me3         truth_fly_only  0.150721  0.273628
+10   H3K27me3  truth_rx_table_factor  0.458433  0.581339
+11   H3K27me3        M5_median_ratio  0.021694  0.051010
+12   H3K27me3       M6a_far_unmarked  0.587424  0.571388
+13   H3K27me3    M8_territory_q0.005  0.703617  1.007583
+14   H3K27me3     M8_territory_q0.01  0.496598 -0.203470
+15   H3K27me3     M8_territory_q0.05  0.081561  0.175041
+16   H3K36me2    truth_rx_with_input  0.087521 -0.075461
+17   H3K36me2         truth_fly_only -0.220191 -0.383173
+18   H3K36me2  truth_rx_table_factor  0.087521 -0.075461
+19   H3K36me2        M5_median_ratio -0.006863 -0.007263
+20   H3K36me2       M6a_far_unmarked -0.259831 -0.256649
+21   H3K36me2    M8_territory_q0.005 -0.451425 -0.450180
+22   H3K36me2     M8_territory_q0.01 -0.211658 -0.103498
+23   H3K36me2     M8_territory_q0.05 -0.358499 -0.298361
+                  name        unit genotype         N   p99
+0    H2AK119ubLateMut6  2025-05-14      mut  11083674  12.0
+1    H2AK119ubLateMut5  2025-05-14      mut  13591905  14.0
+2    H2AK119ubLateMut4  2024-07-25      mut  20069505  21.0
+3    H2AK119ubLateMut3  2024-07-25      mut  23812144  25.0
+4    H2AK119ubLateMut2  2024-01-03      mut  14883991  16.0
+5    H2AK119ubLateMut1  2023-09-27      mut  17646694  15.0
+6   H2AK119ubLateCtrl6  2025-05-14     ctrl  12894033  13.0
+7   H2AK119ubLateCtrl5  2025-05-14     ctrl  14516566  13.0
+8   H2AK119ubLateCtrl4  2024-07-25     ctrl  16866492  16.0
+9   H2AK119ubLateCtrl3  2024-07-25     ctrl  17295366  15.0
+10  H2AK119ubLateCtrl2  2024-01-03     ctrl  17054556  15.0
+11  H2AK119ubLateCtrl1  2023-09-27     ctrl  27275201  17.0
+M2b recomputed per date {'2023-09-27': np.float64(-0.44761965390995684), '2024-01-03': np.float64(-0.28950517735336234), '2024-07-25': np.float64(-0.20856297340519347), '2025-05-14': np.float64(-0.15232896196005896)} mean -0.2745041916571429
+   d_mut  d_ctrl         S
+0     -1      -1 -0.435547
+1     -1       0 -0.348084
+2     -1       1 -0.265622
+3      0      -1 -0.535082
+4      0       0 -0.447620
+5      0       1 -0.365157
+6      1      -1 -0.628192
+7      1       0 -0.540729
+8      1       1 -0.458267
+Sat Dec 19 21:04:31 UTC 2026

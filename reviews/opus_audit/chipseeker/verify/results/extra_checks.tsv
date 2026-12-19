@@ -1,0 +1,69 @@
+check	label	quantity	est	lo	hi	note
+1	adult_H2AK119ub	promoter min distanceToTSS	-998.0			
+1	adult_H2AK119ub	promoter max distanceToTSS	1000.0			
+1	adult_H2AK119ub	non-promoter rows with -1999<=d<=1999	2030.0			
+1	adult_H2AK119ub	non-promoter rows with 1000<|d|<=1100	300.0			
+1	adult_H2AK119ub	non-promoter rows with |d|<=1000	0.0			
+1	adult_H3K27ac	promoter min distanceToTSS	-1000.0			
+1	adult_H3K27ac	promoter max distanceToTSS	1000.0			
+1	adult_H3K27ac	non-promoter rows with -1999<=d<=1999	1017.0			
+1	adult_H3K27ac	non-promoter rows with 1000<|d|<=1100	127.0			
+1	adult_H3K27ac	non-promoter rows with |d|<=1000	0.0			
+1	adult_H3K27me3	promoter min distanceToTSS	-1000.0			
+1	adult_H3K27me3	promoter max distanceToTSS	999.0			
+1	adult_H3K27me3	non-promoter rows with -1999<=d<=1999	790.0			
+1	adult_H3K27me3	non-promoter rows with 1000<|d|<=1100	108.0			
+1	adult_H3K27me3	non-promoter rows with |d|<=1000	0.0			
+1	adult_ATAC	promoter min distanceToTSS	-999.0			
+1	adult_ATAC	promoter max distanceToTSS	1000.0			
+1	adult_ATAC	non-promoter rows with -1999<=d<=1999	3118.0			
+1	adult_ATAC	non-promoter rows with 1000<|d|<=1100	370.0			
+1	adult_ATAC	non-promoter rows with |d|<=1000	0.0			
+1	P12_H2AK119ub	promoter min distanceToTSS	-999.0			
+1	P12_H2AK119ub	promoter max distanceToTSS	1000.0			
+1	P12_H2AK119ub	non-promoter rows with -1999<=d<=1999	1672.0			
+1	P12_H2AK119ub	non-promoter rows with 1000<|d|<=1100	230.0			
+1	P12_H2AK119ub	non-promoter rows with |d|<=1000	0.0			
+1	P12_H3K27ac	promoter min distanceToTSS	-997.0			
+1	P12_H3K27ac	promoter max distanceToTSS	1000.0			
+1	P12_H3K27ac	non-promoter rows with -1999<=d<=1999	1057.0			
+1	P12_H3K27ac	non-promoter rows with 1000<|d|<=1100	152.0			
+1	P12_H3K27ac	non-promoter rows with |d|<=1000	0.0			
+1	P12_H3K27me3	promoter min distanceToTSS	-1000.0			
+1	P12_H3K27me3	promoter max distanceToTSS	1000.0			
+1	P12_H3K27me3	non-promoter rows with -1999<=d<=1999	1202.0			
+1	P12_H3K27me3	non-promoter rows with 1000<|d|<=1100	138.0			
+1	P12_H3K27me3	non-promoter rows with |d|<=1000	0.0			
+2	adult_H2AK119ub	rows with |d|<=3000 (all chroms)	11387.0			auditor ChIPseeker +-3kb promoter = 11387
+2	adult_H3K27ac	rows with |d|<=3000 (all chroms)	10874.0			auditor ChIPseeker +-3kb promoter = 10874
+2	adult_H3K27me3	rows with |d|<=3000 (all chroms)	4235.0			auditor ChIPseeker +-3kb promoter = 4235
+2	adult_ATAC	rows with |d|<=3000 (all chroms)	26170.0			auditor ChIPseeker +-3kb promoter = 26170
+2	P12_H2AK119ub	rows with |d|<=3000 (all chroms)	10869.0			auditor ChIPseeker +-3kb promoter = 10869
+2	P12_H3K27ac	rows with |d|<=3000 (all chroms)	12332.0			auditor ChIPseeker +-3kb promoter = 12332
+2	P12_H3K27me3	rows with |d|<=3000 (all chroms)	6708.0			auditor ChIPseeker +-3kb promoter = 6708
+2	adult_H2AK119ub	+-3kb promoter down-unchanged (pts)	4.408690641636753	2.6364412411665894	6.180940042106916	
+2	adult_H2AK119ub	+-3kb promoter up-unchanged (pts)	-7.45011704037978	-9.925139822310214	-4.975094258449345	
+2	adult_ATAC	+-3kb promoter up-unchanged (pts)	-5.304525723053544	-6.9886940104193895	-3.6203574356876986	
+3	adult_H2AK119ub	OR cls[T.up] | prom1 ~ cls	0.7247404125709613	0.6472189506488116	0.8115471048661138	lab summit, full-peak width covariate
+3	adult_H2AK119ub	OR cls[T.down] | prom1 ~ cls	1.1029565314773828	1.0122186925691836	1.20182833932942	lab summit, full-peak width covariate
+3	adult_H2AK119ub	OR cls[T.up] | prom1 ~ cls + lw + I(lw**2)	0.7214939626599807	0.6419501038062604	0.8108940789452757	lab summit, full-peak width covariate
+3	adult_H2AK119ub	OR cls[T.down] | prom1 ~ cls + lw + I(lw**2)	0.9578100909630957	0.8799553313883405	1.0425531133532822	lab summit, full-peak width covariate
+3	adult_H2AK119ub	median full-peak width unchanged (bp)	2300.9999999999995			
+3	adult_H2AK119ub	median full-peak width up (bp)	2297.9999999999995			
+3	adult_H2AK119ub	median full-peak width down (bp)	2634.499952552667			
+3	adult_ATAC	OR cls[T.up] | prom1 ~ cls	0.7804260594023905	0.7148261774428918	0.8520460685604963	lab summit, full-peak width covariate
+3	adult_ATAC	OR cls[T.down] | prom1 ~ cls	0.2724615067505246	0.24337648375842458	0.30502237321520376	lab summit, full-peak width covariate
+3	adult_ATAC	OR cls[T.up] | prom1 ~ cls + lw + I(lw**2)	0.7704847868089533	0.7032729476496141	0.8441200655990622	lab summit, full-peak width covariate
+3	adult_ATAC	OR cls[T.down] | prom1 ~ cls + lw + I(lw**2)	0.25326140636259165	0.22384871469324608	0.28653879045343045	lab summit, full-peak width covariate
+3	adult_ATAC	median full-peak width unchanged (bp)	254.99999999999991			
+3	adult_ATAC	median full-peak width up (bp)	274.0			
+3	adult_ATAC	median full-peak width down (bp)	277.00000000000006			
+4	adult_ATAC	rows flagged merged or off-centre	4494.0			
+4	adult_ATAC	promoter share up after drop (n=8754)	22.915238748000913			
+4	adult_ATAC	promoter share down after drop (n=3998)	9.779889944972487			
+4	adult_ATAC	promoter share unchanged after drop (n=58389)	28.12687321242015			
+4	adult_ATAC	after drop: promoter up-unchanged (pts)	-5.211634464419237	-6.884011746744903	-3.5392571820935714	
+5	H3K27me3	TV adult down vs P12 down	0.08114068069275238	0.06416917728948197	0.09811218409602278	TV is biased upward by sampling noise; jackknife interval is approximate
+5	H3K27me3	TV adult up vs P12 up	0.1992258502776785	0.16304825851674123	0.23540344203861577	TV is biased upward by sampling noise; jackknife interval is approximate
+5	H3K27me3	TV adult unch vs P12 unch	0.056529174652565774	0.0404642460646114	0.07259410324052015	TV is biased upward by sampling noise; jackknife interval is approximate
+5	H3K27me3	TV adult down vs adult unch (same-age ref)	0.09197481473491104	0.05313126565956689	0.1308183638102552	TV is biased upward by sampling noise; jackknife interval is approximate

@@ -1,0 +1,46 @@
+Sat Dec 19 19:58:28 UTC 2026
+subset auto_no_chr8 peaks 15970
+Test 1: correlation of each 260810 library's deviation from the 260810 mean with the held-out genotype axes
+library  corr_with_p4_axis  corr_with_p4_axis_min20  corr_with_p3_axis  n_min20
+  ctrl1             -0.278                   -0.274             -0.383    15627
+   mut1              0.299                    0.299              0.257    15627
+  ctrl2             -0.269                   -0.265             -0.399    15627
+   mut2              0.221                    0.219              0.306    15627
+  ctrl3             -0.220                   -0.217                NaN    15627
+   mut3              0.113                    0.102                NaN    15627
+
+Test 2: correlation with the p4 (260430) centered LFC across 17,175 peaks
+                           contrast  corr_with_p4  corr_with_p4_nondiff_peaks
+           p1 labelled (mut1-ctrl1)         0.339                       0.248
+           p2 labelled (mut2-ctrl2)         0.280                       0.173
+           p3 labelled (mut3-ctrl3)         0.207                       0.105
+            null ctrl (ctrl2-ctrl1)        -0.024                      -0.009
+            null ctrl (ctrl3-ctrl1)        -0.006                       0.008
+            null ctrl (ctrl3-ctrl2)         0.012                       0.015
+               null mut (mut2-mut1)        -0.073                      -0.077
+mut3-mut1 (deleted minus undeleted)        -0.130                      -0.104
+mut3-mut2 (deleted minus undeleted)        -0.076                      -0.045
+                 mut1-ctrl2 (cross)         0.336                       0.243
+                 mut2-ctrl1 (cross)         0.278                       0.173
+
+Test 3: mean centered RING1B LFC at RING1B peaks whose summit lies in an adult H2AK119ub gain/loss
+ring_subset      all_peaks               ring_noncalled              
+ub_summit             gain   loss  other           gain   loss  other
+contrast                                                             
+null ctrl2-ctrl1    -0.028  0.114  0.005         -0.025  0.115  0.000
+null ctrl3-ctrl1    -0.021 -0.027 -0.010         -0.012 -0.033 -0.015
+null ctrl3-ctrl2     0.011 -0.123 -0.009          0.018 -0.130 -0.009
+null mut2-mut1       0.020 -0.127  0.012          0.016 -0.130  0.011
+p1                   0.239 -0.078 -0.085          0.146  0.023 -0.065
+p2                   0.278 -0.330 -0.087          0.177 -0.234 -0.063
+p3                   0.148 -0.287 -0.056          0.057 -0.200 -0.041
+p4                   0.139 -0.086 -0.086          0.071 -0.001 -0.073
+ub_summit    ring_subset    n
+     gain      all_peaks 5070
+     gain ring_noncalled 4495
+     loss      all_peaks 1025
+     loss ring_noncalled  883
+    other      all_peaks 9546
+    other ring_noncalled 8583
+exit 0
+Sat Dec 19 19:58:36 UTC 2026

@@ -1,0 +1,113 @@
+# 2026-12-19T20:36:40Z python assumptions.py
+== duplicate spread
+     mark                    method  n_duplicate_pairs  sd_duplicate  max_abs_duplicate_diff  mean_S  sd_S_across_dates
+H2AK119ub                  M1_depth                  4         0.000                   0.000   0.000              0.000
+H2AK119ub            M2a_lab_tracks                  4         0.072                   0.176  -0.276              0.119
+H2AK119ub    M2b_lab_rule_fragments                  4         0.080                   0.171  -0.275              0.128
+H2AK119ub              M3_tmm_peaks                  4         0.050                   0.112  -0.181              0.020
+H2AK119ub         M3r_tmm_peaks_rip                  4         0.051                   0.111  -0.206              0.042
+H2AK119ub           M4a_tmm_bins10k                  4         0.034                   0.081   0.221              0.026
+H2AK119ub  M4b_tmm_bins10k_peakfree                  4         0.048                   0.113   0.365              0.068
+H2AK119ub                   M7_csif                  4         0.248                   0.616  -0.084              0.406
+H2AK119ub   M5_median_ratio_bins10k                  4         0.033                   0.078   0.217              0.047
+H2AK119ub       M6a_unmarked_far100                  4         0.071                   0.163   0.322              0.069
+H2AK119ub  M6b_unmarked_far100_noDB                  4         0.075                   0.173   0.376              0.074
+H2AK119ub M8_bound_territory_q0.005                  4         0.144                   0.281   0.458              0.113
+H2AK119ub  M8_bound_territory_q0.01                  4         0.128                   0.288   0.653              0.114
+H2AK119ub  M8_bound_territory_q0.05                  4         0.089                   0.199   0.564              0.068
+H2AK119ub      M8_bound_IgG1_q0.005                  4         0.115                   0.245   0.251              0.072
+H2AK119ub       M8_bound_IgG1_q0.01                  4         0.124                   0.262   0.579              0.058
+H2AK119ub       M8_bound_IgG1_q0.05                  4         0.087                   0.196   0.578              0.063
+H2AK119ub      M8_bound_IgG2_q0.005                  4         0.127                   0.281   0.281              0.082
+H2AK119ub       M8_bound_IgG2_q0.01                  4         0.126                   0.244   0.579              0.061
+H2AK119ub       M8_bound_IgG2_q0.05                  4         0.088                   0.205   0.580              0.068
+H2AK119ub     M9a_invariant_heldout                  4         0.030                   0.063   0.035              0.014
+H2AK119ub     M9b_invariant_heldout                  4         0.026                   0.057  -0.000              0.016
+  H3K27ac                  M1_depth                  4         0.000                   0.000   0.000              0.000
+  H3K27ac            M2a_lab_tracks                  4         0.100                   0.275   0.149              0.190
+  H3K27ac    M2b_lab_rule_fragments                  4         0.129                   0.264   0.177              0.280
+  H3K27ac              M3_tmm_peaks                  4         0.089                   0.237   0.040              0.196
+  H3K27ac         M3r_tmm_peaks_rip                  4         0.089                   0.236  -0.034              0.202
+  H3K27ac           M4a_tmm_bins10k                  4         0.095                   0.164  -0.185              0.178
+  H3K27ac  M4b_tmm_bins10k_peakfree                  4         0.169                   0.298  -0.173              0.349
+  H3K27ac                   M7_csif                  4         0.254                   0.633   0.097              0.480
+  H3K27ac   M5_median_ratio_bins10k                  4         0.144                   0.247  -0.126              0.259
+  H3K27ac       M6a_unmarked_far100                  4         0.203                   0.430  -0.093              0.473
+  H3K27ac  M6b_unmarked_far100_noDB                  4         0.224                   0.473  -0.117              0.519
+  H3K27ac M8_bound_territory_q0.005                  4         0.308                   0.618  -0.101              0.676
+  H3K27ac  M8_bound_territory_q0.01                  4         0.332                   0.716  -0.061              0.784
+  H3K27ac  M8_bound_territory_q0.05                  4         0.308                   0.645  -0.071              0.671
+  H3K27ac      M8_bound_IgG1_q0.005                  4         0.198                   0.413  -0.137              0.555
+  H3K27ac       M8_bound_IgG1_q0.01                  4         0.320                   0.686  -0.047              0.773
+  H3K27ac       M8_bound_IgG1_q0.05                  4         0.308                   0.641  -0.080              0.667
+  H3K27ac      M8_bound_IgG2_q0.005                  4         0.246                   0.524  -0.114              0.557
+  H3K27ac       M8_bound_IgG2_q0.01                  4         0.298                   0.627  -0.056              0.750
+  H3K27ac       M8_bound_IgG2_q0.05                  4         0.309                   0.641  -0.074              0.669
+  H3K27ac     M9a_invariant_heldout                  4         0.062                   0.149  -0.071              0.172
+  H3K27ac     M9b_invariant_heldout                  4         0.040                   0.101  -0.144              0.174
+ H3K27me3                  M1_depth                  2         0.000                   0.000   0.000              0.000
+ H3K27me3            M2a_lab_tracks                  2         0.192                   0.373   0.233              0.127
+ H3K27me3    M2b_lab_rule_fragments                  2         0.218                   0.418   0.156              0.015
+ H3K27me3              M3_tmm_peaks                  2         0.172                   0.313   0.167              0.028
+ H3K27me3         M3r_tmm_peaks_rip                  2         0.171                   0.313   0.167              0.021
+ H3K27me3           M4a_tmm_bins10k                  2         0.153                   0.289  -0.124              0.111
+ H3K27me3  M4b_tmm_bins10k_peakfree                  2         0.281                   0.540  -0.022              0.139
+ H3K27me3                   M7_csif                  2         0.243                   0.411   0.119              0.117
+ H3K27me3   M5_median_ratio_bins10k                  2         0.204                   0.391  -0.136              0.132
+ H3K27me3       M6a_unmarked_far100                  2         0.170                   0.340   0.020              0.086
+ H3K27me3  M6b_unmarked_far100_noDB                  2         0.189                   0.376   0.054              0.087
+ H3K27me3 M8_bound_territory_q0.005                  2         0.608                   1.136  -0.330              0.190
+ H3K27me3  M8_bound_territory_q0.01                  2         0.595                   1.102  -0.388              0.182
+ H3K27me3  M8_bound_territory_q0.05                  2         0.548                   0.999  -0.412              0.185
+ H3K27me3      M8_bound_IgG1_q0.005                  2         0.562                   1.045  -0.293              0.198
+ H3K27me3       M8_bound_IgG1_q0.01                  2         0.602                   1.117  -0.359              0.158
+ H3K27me3       M8_bound_IgG1_q0.05                  2         0.540                   0.991  -0.405              0.186
+ H3K27me3      M8_bound_IgG2_q0.005                  2         0.548                   1.035  -0.271              0.158
+ H3K27me3       M8_bound_IgG2_q0.01                  2         0.567                   1.062  -0.340              0.190
+ H3K27me3       M8_bound_IgG2_q0.05                  2         0.548                   1.006  -0.397              0.172
+ H3K27me3     M9a_invariant_heldout                  2         0.078                   0.144   0.075              0.057
+ H3K27me3     M9b_invariant_heldout                  2         0.060                   0.118   0.049              0.053
+== ESC H3K36me2 null control
+                                S         error       
+unit                        pair1  pair2  pair1  pair2
+method                                                
+M1_depth                    0.000  0.000 -0.088  0.075
+M2b_lab_rule_fragments      0.011  0.012 -0.077  0.087
+M3_tmm_peaks                0.110  0.064  0.023  0.139
+M3r_tmm_peaks_rip           0.110  0.064  0.023  0.139
+M4a_tmm_bins10k            -0.029 -0.029 -0.117  0.046
+M4b_tmm_bins10k_peakfree   -0.077 -0.079 -0.164 -0.003
+M5_median_ratio_bins10k    -0.007 -0.007 -0.094  0.068
+M6a_unmarked_far100        -0.260 -0.257 -0.347 -0.181
+M6b_unmarked_far100_noDB   -0.260 -0.257 -0.347 -0.181
+M7_csif                    -0.175 -0.030 -0.263  0.046
+M8_bound_input_ctrl_q0.005 -0.188 -0.201 -0.275 -0.125
+M8_bound_input_ctrl_q0.01  -0.211 -0.203 -0.299 -0.128
+M8_bound_input_ctrl_q0.05  -0.164 -0.163 -0.251 -0.088
+M8_bound_input_mut_q0.005  -0.225 -0.221 -0.312 -0.145
+M8_bound_input_mut_q0.01   -0.212 -0.181 -0.299 -0.105
+M8_bound_input_mut_q0.05   -0.156 -0.153 -0.243 -0.078
+M8_bound_input_own_q0.005  -0.244 -0.285 -0.332 -0.210
+M8_bound_input_own_q0.01   -0.250 -0.242 -0.337 -0.166
+M8_bound_input_own_q0.05   -0.192 -0.194 -0.279 -0.119
+M8_bound_territory_q0.005  -0.451 -0.450 -0.539 -0.375
+M8_bound_territory_q0.01   -0.212 -0.103 -0.299 -0.028
+M8_bound_territory_q0.05   -0.358 -0.298 -0.446 -0.223
+M9a_invariant_heldout       0.328  0.324  0.241  0.400
+M9b_invariant_heldout       0.067  0.071 -0.021  0.146
+a_true                      0.088 -0.075  0.000  0.000
+== M8 bound windows
+                                                 group     n  mean_rf  frac_chemosensory  mean_share_effect  median_share_effect
+                                  all eligible windows 15903    0.637              0.007             -0.121               -0.153
+  windows at or below the 0.01 quantile in >=1 library   220    0.585              0.105             -0.457               -0.613
+windows at or below the 0.01 quantile in >=6 libraries   156    0.595              0.051             -0.390               -0.497
+    q  S_mean  S_min  S_max
+0.001   0.633  0.193  1.260
+0.002   0.416  0.304  0.551
+0.005   0.251  0.173  0.345
+0.008   0.449  0.389  0.527
+0.010   0.579  0.542  0.666
+0.020   0.635  0.596  0.737
+0.050   0.578  0.524  0.668
+0.100   0.508  0.440  0.584
+# exit 0

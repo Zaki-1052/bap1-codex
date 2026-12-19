@@ -1,0 +1,31 @@
+command: conda run --prefix /data2/codex/work/environments/mariner_env Rscript --vanilla mecp2_design.R
+2026-12-19 19:42:50 UTC start
+FILE /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/diffbind_object.rds class DBA 
+  top-level fields: peaks class chrmap config samples called summits blacklist peaks.blacklisted binding merged totalMerged attributes minOverlap masks SN design contrasts norm score maxFilter filterFun DESeq2 
+  design: ~Condition 
+  contrast 1 fields: group1 group2 name1 name2 contrast contrastType DESeq2 
+   name1: mut  name2: ctrl 
+   ID : P12ctrl1,P12mut1,P12ctrl2,P12mut2 
+   Condition : ctrl,mut,ctrl,mut 
+   Replicate : 1,1,2,2 
+   Treatment : ,,, 
+  norm fields: DESeq2 
+  DESeq2 norm: bSubControl filter.val filter.fun lib.method background lib.calc lib.sizes norm.method norm.calc lib.fun norm.facs  lib.method: full  norm.method: lib 
+  minOverlap: 2 
+  config$design: TRUE 
+FILE /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/diffbind_meCP2_object.rds class DBA 
+  top-level fields: peaks class chrmap config samples called summits blacklist peaks.blacklisted binding merged totalMerged attributes minOverlap masks SN design contrasts norm score maxFilter filterFun DESeq2 
+  design: ~Condition 
+  contrast 1 fields: group1 group2 name1 name2 contrast contrastType DESeq2 
+   name1: mut  name2: ctrl 
+   ID : P13ctrl1,P13mut1,P13ctrl2,P13mut2,P13ctrl3,P13mut3,P13ctrl4,P13mut4,P13ctrl5,P13mut5 
+   Condition : ctrl,mut,ctrl,mut,ctrl,mut,ctrl,mut,ctrl,mut 
+   Replicate : 1,1,2,2,3,3,4,4,5,5 
+   Treatment : ,,,,,,,,, 
+  norm fields: DESeq2 
+  DESeq2 norm: bSubControl filter.val filter.fun lib.method background lib.calc lib.sizes norm.method norm.calc lib.fun norm.facs  lib.method: full  norm.method: lib 
+  minOverlap: 2 
+  config$design: TRUE 
+2026-12-19 19:42:59 UTC done
+
+exit=0

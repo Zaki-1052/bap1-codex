@@ -1,0 +1,35 @@
+[2026-12-19 16:31:00 UTC] command: /data2/codex/work/environments/astra/bin/python -I gen_coverage.py
+wrote /data2/codex/research/reviews/opus_audit/coverage_matrix/coverage.tsv rows=76 cols=14 priority_counts={'medium': 20, 'high': 4, 'done': 13, 'high (owned by sibling)': 10, 'low': 26, 'done (sibling)': 2, 'medium (owned by sibling)': 1}
+wave3 units referenced: ['W3-01', 'W3-02', 'W3-03', 'W3-04', 'W3-05', 'W3-06', 'W3-07', 'W3-09', 'W3-10', 'W3-11', 'W3-12', 'W3-13', 'W3-14', 'W3-15']
+exit=0
+[2026-12-19 16:31:00 UTC] done
+[2026-12-19 16:31:15 UTC] command: /data2/codex/work/environments/astra/bin/python -I gen_coverage.py (after unit renumbering)
+wrote /data2/codex/research/reviews/opus_audit/coverage_matrix/coverage.tsv rows=76 cols=14 priority_counts={'medium': 20, 'high': 4, 'done': 13, 'high (owned by sibling)': 10, 'low': 26, 'done (sibling)': 2, 'medium (owned by sibling)': 1}
+wave3 units referenced: ['W3-01', 'W3-02', 'W3-03', 'W3-04', 'W3-05', 'W3-06', 'W3-07', 'W3-08', 'W3-09', 'W3-10', 'W3-11', 'W3-12', 'W3-13', 'W3-14', 'W3-15']
+exit=0
+[2026-12-19 19:27:41 UTC] command: /data2/codex/work/environments/astra/bin/python -I gen_coverage.py (with REVISE/NEW after advisor review)
+wrote /data2/codex/research/reviews/opus_audit/coverage_matrix/coverage.tsv rows=82 cols=14
+TALLY	priority=done	rows=15
+TALLY	priority=done (sibling)	rows=2
+TALLY	priority=high	rows=3
+TALLY	priority=high (owned by sibling)	rows=10
+TALLY	priority=low	rows=28
+TALLY	priority=medium	rows=22
+TALLY	priority=medium (owned by sibling)	rows=2
+TALLY	rows_with_a_wave3_unit=32	rows_without=50	rows_naming_a_sibling_and_not_done=32
+WAVE3	W3-01	UP2
+WAVE3	W3-02	UP3,UP4,BS1D,B1B,B1C,B2A,B3A
+WAVE3	W3-03	M1
+WAVE3	W3-04	M4,M4b
+WAVE3	W3-05	M5b,M5c,M5d
+WAVE3	W3-06	B4C,B4H,BS6G
+WAVE3	W3-07	BS6B
+WAVE3	W3-08	M1b,M1c
+WAVE3	W3-09	UP1
+WAVE3	W3-10	B1D
+WAVE3	W3-11	A10,A12
+WAVE3	W3-12	A5,A6,A13
+WAVE3	W3-13	A4
+WAVE3	W3-14	B2C,X4
+WAVE3	W3-15	H2,H3
+exit=0

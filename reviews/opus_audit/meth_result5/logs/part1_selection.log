@@ -1,0 +1,75 @@
+# 2026-12-19T19:39:50Z /data2/codex/work/environments/astra/bin/python part1_selection.py
+  wrote results/p1_direction_selected_vs_all.tsv (2 rows)
+                                         0          1
+mark                                   5mC       5hmC
+n_tested                             20969      20969
+n_sig                                10775      11484
+sig_pct_increased (03b)          69.726218  17.093347
+sig_n_increased                       7513       1963
+sig_n_decreased                       3262       9521
+sig_mean_pp (07 subtitle)         1.717249  -1.660414
+sig_median_pp                     2.031282  -1.831067
+all_pct_positive                 58.266966  27.483428
+all_n_positive                       12218       5763
+all_n_negative                        8729      15145
+all_n_zero                              22         61
+all_mean_pp                       0.839535  -0.978473
+all_median_pp                     0.429861  -0.689516
+all_q25_pp                       -0.743182  -2.053902
+all_q75_pp                        2.277561   0.069835
+nonsig_mean_pp                   -0.088204   -0.15281
+nonsig_pct_positive              46.154601  40.063258
+sig_min_abs_pp                    0.158707   0.083444
+sig_pct_abs_lt_1pp               10.774942  19.017764
+all_pct_abs_lt_1pp               38.657065   49.07244
+all_n_ge_+2pp                         5931        472
+all_n_le_-2pp                         1940       5437
+all_n_ge_+5pp                         1407         38
+all_n_le_-5pp                          315        315
+sig_hyper_mean_pp (07 subtitle)   3.453004        NaN
+auto_mean_pp                      0.874311  -0.992664
+auto_mean_lo                      0.806803  -1.057997
+auto_mean_hi                      0.942985  -0.923692
+auto_pct_pos                     58.699656  27.321153
+auto_pct_pos_lo                   57.57832  25.967547
+auto_pct_pos_hi                  59.875085   28.64396
+sig_hypo_mean_pp (07 subtitle)         NaN  -2.289865
+  wrote results/p1_significance_by_effect_bin.tsv (14 rows)
+  wrote results/p1_quadrants_selected_vs_all.tsv (5 rows)
+                                                                         0                     1                    2                        3                                                          4
+population                            co-significant (05, interval-paired)  all tested intervals  neither significant  exactly one significant  co-significant (05 lab: symbol join, independent q dedup)
+n                                                                     8383                 20991                 7086                     5522                                                       8371
+rho_spearman                                                     -0.752313             -0.685225             -0.23874                -0.449202                                                        NaN
+pct_mC_up                                                        80.078731             58.272593            40.587073                47.863093                                                  80.097957
+pct_hmC_down                                                     83.597757             72.226192              61.6709                68.507787                                                  83.622028
+pct_Q4_expected_if_signs_independent                             66.944023             42.088075            25.030413                32.789946                                                  66.979537
+n_Q4 mC up/hmC down                                                   6597                 10895                 2021                     2277                                                       6589
+pct_Q4 mC up/hmC down                                            78.694978             51.903197            28.521027                 41.23506                                                  78.712221
+n_Q2 mC down/hmC up                                                 1259.0                4447.0               1815.0                   1373.0                                                        NaN
+pct_Q2 mC down/hmC up                                             15.01849              21.18527            25.613887                 24.86418                                                        NaN
+n_Q1 both up                                                         116.0                1318.0                836.0                    366.0                                                        NaN
+pct_Q1 both up                                                    1.383753              6.278881            11.797911                 6.628033                                                        NaN
+n_Q3 both down                                                       411.0                4262.0               2345.0                   1506.0                                                        NaN
+pct_Q3 both down                                                  4.902779              20.30394            33.093424                27.272727                                                        NaN
+n_on an axis                                                           0.0                  69.0                 69.0                      0.0                                                        NaN
+pct_on an axis                                                         0.0              0.328712             0.973751                      0.0                                                        NaN
+  wrote results/p1_per_pair_distribution.tsv (12 rows)
+    mark  pair  n_genes  mean_diff_pp  median_diff_pp  pct_positive
+0     mc     F    20109      1.025203        0.694707     59.406236
+1     mc     M    20109      0.975100        0.753545     62.305435
+2     mc  F-B2    20109      0.695776        0.404353     56.148988
+3     mc  M-B2    20109      0.802995        0.544880     59.714556
+4    hmc     F    20109     -1.235651       -0.961538     26.177334
+5    hmc     M    20109     -1.034721       -0.794897     29.265503
+6    hmc  F-B2    20109     -0.996859       -0.759621     29.424636
+7    hmc  M-B2    20109     -0.705106       -0.520261     34.372669
+8   modc     F    20109     -0.214076       -0.332454     41.722612
+9   modc     M    20109     -0.051128       -0.137468     46.461783
+10  modc  F-B2    20109     -0.306226       -0.364970     40.210851
+11  modc  M-B2    20109      0.095208       -0.014767     49.351037
+  wrote results/p1_edger_directions.tsv (3 rows)
+   mark  n_tested_analysis_set  n_q05  n_q05_up  n_q05_down  pct_up_of_calls  all_pct_delta_positive  all_mean_delta_pp
+0    mc                  18589   7738      5823        1915        75.252003               58.873527           0.889227
+1   hmc                  18589   9665      1542        8123        15.954475               27.102050          -1.006685
+2  modc                  18589   4093      1838        2255        44.905937               40.879014          -0.118109
+exit 0

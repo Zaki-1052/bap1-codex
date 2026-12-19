@@ -1,0 +1,47 @@
+START 2026-12-19T20:12:59Z
+CMD: python -B code/ring1b_matched.py results/ring1b_matched_
+Anchor: half-pair me3_only all must reproduce archived -0.42414 to 1e-9; tolerance on auditor full-pair -0.415 +/-0.005
+half RING1B_260430_10_mut 1745872
+half RING1B_260430_9_ctrl 1782515
+half RING1B_260810_1_ctrl 6655156
+half RING1B_260810_2_mut 3548594
+half RING1B_260810_3_ctrl 4409975
+half RING1B_260810_4_mut 2780042
+half RING1B_260810_5_ctrl 3139102
+half RING1B_260810_6_mut 2810329
+full RING1B_260430_10_mut 2597149
+full RING1B_260430_9_ctrl 2723455
+full RING1B_260810_1_ctrl 11117413
+full RING1B_260810_2_mut 4756098
+full RING1B_260810_3_ctrl 6302379
+full RING1B_260810_4_mut 3922426
+full RING1B_260810_5_ctrl 4129652
+full RING1B_260810_6_mut 4234970
+        unit  contrast  cells kind    focal
+260430_pair5 -0.385562     18 half me3_only
+260810_pair1  0.226172     19 half me3_only
+260810_pair2 -0.377642     18 half me3_only
+260810_pair3 -1.159530     18 half me3_only
+260430_pair5 -0.644410     19 half   active
+260810_pair1 -0.098470     19 half   active
+260810_pair2 -0.272946     19 half   active
+260810_pair3 -0.988791     19 half   active
+260430_pair5 -0.395957     18 full me3_only
+260810_pair1  0.249735     19 full me3_only
+260810_pair2 -0.355956     18 full me3_only
+260810_pair3 -1.158603     18 full me3_only
+260430_pair5 -0.649787     19 full   active
+260810_pair1 -0.053991     19 full   active
+260810_pair2 -0.263771     19 full   active
+260810_pair3 -1.026047     19 full   active
+                 mean     min     max  n_neg
+focal    kind                               
+active   full -0.4984 -1.0260 -0.0540      4
+         half -0.5012 -0.9888 -0.0985      4
+me3_only full -0.4152 -1.1586  0.2497      3
+         half -0.4241 -1.1595  0.2262      3
+archived:
+   focal  pc      mean       min       max  n_neg
+me3_only all -0.424141 -1.159530  0.226172      3
+  active all -0.501155 -0.988791 -0.098470      4
+EXIT 0 2026-12-19T20:14:47Z

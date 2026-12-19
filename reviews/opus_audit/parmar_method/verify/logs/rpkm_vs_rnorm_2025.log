@@ -1,0 +1,17 @@
+CMD: python -I code/rpkm_vs_rnorm_2025.py
+2026-12-19T20:57:12Z
+      kind   lib        T_all   T_readable  p99_nonzero
+rpkm_input Ctrl5 3.301160e+09 3.250567e+09    14.741700
+rpkm_input Ctrl6 3.531558e+09 3.478198e+09    17.146099
+rpkm_input  Mut5 3.428447e+09 3.376392e+09    18.071899
+rpkm_input  Mut6 3.570006e+09 3.515486e+09    19.279100
+percentile Ctrl5 2.130766e+09 2.098095e+09     9.510000
+percentile Ctrl6 2.018010e+09 1.987488e+09     9.800000
+percentile  Mut5 1.849149e+09 1.821133e+09     9.750000
+percentile  Mut6 1.761925e+09 1.735004e+09     9.510000
+rpkm_input T_all: log2 mean(mut)/mean(ctrl) (geometric) = +0.0351
+rpkm_input T_readable: log2 mean(mut)/mean(ctrl) (geometric) = +0.0351
+percentile T_all: log2 mean(mut)/mean(ctrl) (geometric) = -0.2001
+percentile T_readable: log2 mean(mut)/mean(ctrl) (geometric) = -0.2001
+percentile/input total ratio per lib: {'Ctrl5': 0.6455, 'Ctrl6': 0.5714, 'Mut5': 0.5394, 'Mut6': 0.4935}
+exit 0

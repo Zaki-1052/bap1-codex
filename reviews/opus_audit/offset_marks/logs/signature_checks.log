@@ -1,0 +1,36 @@
+2026-12-19T20:05:15Z /data2/codex/work/environments/astra/bin/python code/signature_checks.py results/signatures.tsv results/sets.tsv results/sets_proxy.tsv
+results/sets.tsv done
+results/sets_proxy.tsv done
+layer    kind                       
+base     RPKM-like (integer x v_min)    151
+         neither                          1
+         rnorm-like (2-dp grid)           8
+plotted  RPKM-like (integer x v_min)     14
+         neither                          4
+         rnorm-like (2-dp grid)         220
+                 set_id             track   layer  frac_on_0p01_grid  frac_integer_multiple_of_vmin  v_min
+extra_H3K4me3pAG_260404      extra_pAGold    base             0.0046                         0.9895 0.3228
+           proxy_k36me3 proxy_k36me3_ctrl plotted             0.1604                         0.0202 0.1100
+           proxy_k36me3  proxy_k36me3_mut plotted             0.1592                         0.0257 0.0833
+            proxy_mecp2  proxy_mecp2_ctrl plotted             0.1414                         0.0447 0.0750
+            proxy_mecp2   proxy_mecp2_mut plotted             0.1372                         0.0324 0.0437
+      set_id                 track  frac_on_0p01_grid  frac_integer_multiple_of_vmin
+  adult_atac adult_atac_ctrl_all_1             0.0006                         0.9983
+  adult_atac adult_atac_ctrl_all_2             0.0009                         0.9962
+  adult_atac adult_atac_ctrl_all_3             0.0005                         0.9999
+  adult_atac adult_atac_ctrl_all_4             0.0013                         0.9991
+  adult_atac adult_atac_ctrl_all_5             0.0014                         0.9999
+  adult_atac adult_atac_ctrl_all_6             0.0013                         0.9991
+  adult_atac  adult_atac_mut_all_1             0.0010                         0.9979
+  adult_atac  adult_atac_mut_all_2             0.0024                         0.9968
+  adult_atac  adult_atac_mut_all_3             0.0014                         0.9999
+  adult_atac  adult_atac_mut_all_4             0.0397                         0.9997
+  adult_atac  adult_atac_mut_all_5             0.0015                         1.0000
+  adult_atac  adult_atac_mut_all_6             0.0011                         0.9999
+      P12_k4     P12_k4_ctrl_ref_1             0.0032                         1.0000
+      P12_k4     P12_k4_ctrl_ref_2             0.0053                         1.0000
+proxy_k36me3     proxy_k36me3_ctrl             0.1604                         0.0202
+proxy_k36me3      proxy_k36me3_mut             0.1592                         0.0257
+ proxy_mecp2      proxy_mecp2_ctrl             0.1414                         0.0447
+ proxy_mecp2       proxy_mecp2_mut             0.1372                         0.0324
+exit 0

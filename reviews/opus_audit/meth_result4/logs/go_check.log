@@ -1,0 +1,158 @@
+# 2026-12-19T19:58:29Z /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/go_check.R
+Warning message:
+In bitr(unique(g$name), fromType = "SYMBOL", toType = "ENTREZID",  :
+  10.15% of input gene IDs are fail to map...
+autosomal tested genes with Entrez IDs: 18048  lab hyper: 7117  edgeR hyper: 6039 
+      lab_hyper
+decile FALSE TRUE
+    1   1617  188
+    2   1413  393
+    3   1239  565
+    4   1166  638
+    5   1038  767
+    6    946  859
+    7    889  915
+    8    826  979
+    9    847  958
+    10   950  855
+lab hyper, default background (as section 08) genes 7117 significant BP terms 2749 secs 150 
+lab hyper, tested universe genes 7117 significant BP terms 732 secs 48 
+edgeR hyper, tested universe genes 6039 significant BP terms 700 secs 49 
+matched random 1 genes 7117 significant BP terms 0 secs 52 
+matched random 1 default background genes 7117 significant BP terms 3334 secs 79 
+matched random 2 genes 7117 significant BP terms 0 secs 69 
+matched random 2 default background genes 7117 significant BP terms 3415 secs 87 
+matched random 3 genes 7117 significant BP terms 0 secs 68 
+matched random 3 default background genes 7117 significant BP terms 3498 secs 97 
+matched random 4 genes 7117 significant BP terms 0 secs 51 
+matched random 5 genes 7117 significant BP terms 0 secs 43 
+matched random 6 genes 7117 significant BP terms 1 secs 48 
+matched random 7 genes 7117 significant BP terms 2 secs 56 
+matched random 8 genes 7117 significant BP terms 0 secs 45 
+matched random 9 genes 7117 significant BP terms 6 secs 41 
+matched random 10 genes 7117 significant BP terms 0 secs 39 
+matched random 11 genes 7117 significant BP terms 0 secs 41 
+matched random 12 genes 7117 significant BP terms 0 secs 45 
+                                     analysis genes significant_terms
+1  lab hyper, default background (section 08)  7117              2749
+2                  lab hyper, tested universe  7117               732
+3                edgeR hyper, tested universe  6039               700
+4       matched random set 1, tested universe  7117                 0
+5       matched random set 2, tested universe  7117                 0
+6       matched random set 3, tested universe  7117                 0
+7       matched random set 4, tested universe  7117                 0
+8       matched random set 5, tested universe  7117                 0
+9       matched random set 6, tested universe  7117                 1
+10      matched random set 7, tested universe  7117                 2
+11      matched random set 8, tested universe  7117                 0
+12      matched random set 9, tested universe  7117                 6
+13     matched random set 10, tested universe  7117                 0
+14     matched random set 11, tested universe  7117                 0
+15     matched random set 12, tested universe  7117                 0
+                   ID                                        Description
+GO:0008380 GO:0008380                                       RNA splicing
+GO:0048193 GO:0048193                            Golgi vesicle transport
+GO:0022613 GO:0022613               ribonucleoprotein complex biogenesis
+GO:0051656 GO:0051656            establishment of organelle localization
+GO:0016050 GO:0016050                               vesicle organization
+GO:0016236 GO:0016236                                     macroautophagy
+GO:0016197 GO:0016197                                endosomal transport
+GO:0072594 GO:0072594 establishment of protein localization to organelle
+GO:0006913 GO:0006913                        nucleocytoplasmic transport
+GO:0051169 GO:0051169                                  nuclear transport
+GO:0051648 GO:0051648                               vesicle localization
+GO:0099003 GO:0099003              vesicle-mediated transport in synapse
+GO:1990778 GO:1990778             protein localization to cell periphery
+GO:0000209 GO:0000209                         protein polyubiquitination
+GO:0051650 GO:0051650              establishment of vesicle localization
+           GeneRatio   BgRatio     p.adjust sig_tested_universe
+GO:0008380  270/6898 464/28928 2.176173e-53                TRUE
+GO:0048193  193/6898 293/28928 2.156761e-49                TRUE
+GO:0022613  258/6898 452/28928 3.891924e-49                TRUE
+GO:0051656  271/6898 500/28928 7.209351e-46                TRUE
+GO:0016050  224/6898 385/28928 1.755573e-44                TRUE
+GO:0016236  197/6898 323/28928 2.782327e-43                TRUE
+GO:0016197  179/6898 284/28928 4.151972e-42                TRUE
+GO:0072594  247/6898 459/28928 3.555161e-41                TRUE
+GO:0006913  209/6898 366/28928 6.342292e-40                TRUE
+GO:0051169  209/6898 366/28928 6.342292e-40                TRUE
+GO:0051648  146/6898 225/28928 2.135791e-36                TRUE
+GO:0099003  184/6898 317/28928 2.259743e-36                TRUE
+GO:1990778  218/6898 409/28928 1.721017e-35                TRUE
+GO:0000209  164/6898 271/28928 1.735911e-35                TRUE
+GO:0051650  134/6898 203/28928 1.249758e-34                TRUE
+           sig_edger_tested_universe frac_matched_random_sig_tested_universe
+GO:0008380                      TRUE                                       0
+GO:0048193                      TRUE                                       0
+GO:0022613                      TRUE                                       0
+GO:0051656                      TRUE                                       0
+GO:0016050                      TRUE                                       0
+GO:0016236                      TRUE                                       0
+GO:0016197                      TRUE                                       0
+GO:0072594                      TRUE                                       0
+GO:0006913                      TRUE                                       0
+GO:0051169                      TRUE                                       0
+GO:0051648                      TRUE                                       0
+GO:0099003                      TRUE                                       0
+GO:1990778                      TRUE                                       0
+GO:0000209                      TRUE                                       0
+GO:0051650                      TRUE                                       0
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] org.Mm.eg.db_3.20.0    AnnotationDbi_1.68.0   IRanges_2.40.0        
+[4] S4Vectors_0.44.0       Biobase_2.66.0         BiocGenerics_0.52.0   
+[7] clusterProfiler_4.14.6
+
+loaded via a namespace (and not attached):
+ [1] ggiraph_0.9.2           tidyselect_1.2.1        dplyr_1.1.4            
+ [4] farver_2.1.2            blob_1.2.4              R.utils_2.13.0         
+ [7] Biostrings_2.74.0       S7_0.2.0                lazyeval_0.2.2         
+[10] fastmap_1.2.0           fontquiver_0.2.1        digest_0.6.37          
+[13] lifecycle_1.0.4         KEGGREST_1.46.0         tidytree_0.4.6         
+[16] RSQLite_2.4.4           magrittr_2.0.4          compiler_4.4.2         
+[19] rlang_1.1.6             tools_4.4.2             igraph_2.2.1           
+[22] data.table_1.17.8       ggtangle_0.0.8          htmlwidgets_1.6.4      
+[25] bit_4.6.0               gson_0.1.0              plyr_1.8.9             
+[28] RColorBrewer_1.1-3      aplot_0.2.9             BiocParallel_1.40.0    
+[31] purrr_1.2.0             R.oo_1.27.1             grid_4.4.2             
+[34] GOSemSim_2.32.0         gdtools_0.4.4           enrichplot_1.26.6      
+[37] GO.db_3.20.0            ggplot2_4.0.0           scales_1.4.0           
+[40] dichromat_2.0-1         cli_3.6.5               crayon_1.5.3           
+[43] treeio_1.30.0           generics_0.1.4          ggtree_4.1.1           
+[46] httr_1.4.7              reshape2_1.4.4          DBI_1.2.3              
+[49] qvalue_2.38.0           ape_5.8-1               cachem_1.1.0           
+[52] DOSE_4.0.1              stringr_1.6.0           zlibbioc_1.52.0        
+[55] splines_4.4.2           parallel_4.4.2          ggplotify_0.1.3        
+[58] XVector_0.46.0          yulab.utils_0.2.1       vctrs_0.6.5            
+[61] Matrix_1.7-4            fontBitstreamVera_0.1.1 jsonlite_2.0.0         
+[64] gridGraphics_0.5-1      patchwork_1.3.2         bit64_4.6.0-1          
+[67] ggrepel_0.9.6           systemfonts_1.3.1       tidyr_1.3.1            
+[70] glue_1.8.0              codetools_0.2-20        cowplot_1.2.0          
+[73] stringi_1.8.7           gtable_0.3.6            GenomeInfoDb_1.42.0    
+[76] UCSC.utils_1.2.0        tibble_3.3.0            pillar_1.11.1          
+[79] htmltools_0.5.8.1       rappdirs_0.3.3          fgsea_1.32.4           
+[82] GenomeInfoDbData_1.2.13 R6_2.6.1                lattice_0.22-7         
+[85] R.methodsS3_1.8.2       png_0.1-8               memoise_2.0.1          
+[88] fontLiberation_0.1.0    ggfun_0.2.0             Rcpp_1.1.2             
+[91] fastmatch_1.1-6         nlme_3.1-168            fs_1.6.6               
+[94] pkgconfig_2.0.3        
+# exit 0 2026-12-19T20:18:14Z

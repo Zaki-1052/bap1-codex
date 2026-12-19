@@ -1,0 +1,37 @@
+# /data2/codex/work/environments/astra/bin/python -I code/v_background_hox.py results/counts_me3_adult.tsv results/me3_adult  (only the Hox block is used for me3)
+start 2026-12-19T19:53:55Z
+t_D 0.030732 t_U 0.698570 t_hox 0.0003735
+          library       date  readable       sD       sU       sH
+H3K27me3LateCtrl1 2024-01-03   5312075 0.333652 0.372870 0.004975
+H3K27me3LateCtrl2 2024-07-25   8265489 0.398134 0.306981 0.008135
+H3K27me3LateCtrl3 2025-04-01  14579110 0.326587 0.368923 0.005555
+H3K27me3LateCtrl4 2025-04-01   7935442 0.298787 0.392871 0.005197
+ H3K27me3LateMut1 2024-01-03   5564148 0.280014 0.383362 0.005102
+ H3K27me3LateMut2 2024-07-25   5951011 0.324672 0.343548 0.006973
+ H3K27me3LateMut3 2025-04-01  12365965 0.307609 0.349654 0.006064
+ H3K27me3LateMut4 2025-04-01   7973432 0.240021 0.419239 0.004453
+date 2024-01-03 -0.3098
+date 2024-07-25 -0.4756
+date 2025-04-01 -0.2174
+date-level SD 0.1308 SE 0.0755
+               pooling   Y_ctrl    Y_mut  log2_mut_over_ctrl
+mean_of_library_shares 0.626900 0.507424           -0.305045
+         summed_counts 0.623892 0.512350           -0.284166
+      date_paired_mean      NaN      NaN           -0.334268
+log2 sD mut/ctrl (first-order term) -0.2361; pure-background b_ctrl 0.5159 b_mut 0.5353
+pure-background point: exact -0.3050 first-order -0.2893
+equal b=0.050: exact -0.2372 (first-order -0.2361)
+equal b=0.100: exact -0.2384 (first-order -0.2361)
+equal b=0.300: exact -0.2432 (first-order -0.2361)
+equal b=0.500: exact -0.2483 (first-order -0.2361)
+equal b=0.516: exact -0.2487 (first-order -0.2361)
+error range over b in [0.1, pure-background bound] (ctrl bound 0.516, mut bound 0.535): -0.072 to 0.054
+  max |error| where |log2(bc/bm)|<=0.6: 0.038
+      date  pair  e_hox_ctrl  e_hox_mut  raw_log2  R_hox  R_quiet     adj  quiet_raw_log2
+2024-01-03     1     13.3195    13.6607    0.0365 1.0277   0.9678  0.0867          0.0400
+2024-07-25     2     21.7807    18.6713   -0.2222 0.8504   0.9066 -0.0924          0.1624
+2025-04-01     3     14.8740    16.2375    0.1265 1.0983   1.0585  0.0533         -0.0774
+2025-04-01     4     13.9164    11.9219   -0.2232 0.8456   0.9137 -0.1118          0.0937
+mean adj -0.0161; n negative 2/4; mean raw -0.0706; dilution-null Hox-minus-quiet -0.1253
+end 2026-12-19T19:53:56Z
+exit 0

@@ -1,0 +1,51 @@
+START 2026-12-19T20:01:23Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/interaction.R adult
+ [1] "ga250724"         "ga250917"         "ga260404"         "gP13"            
+ [5] "gP12"             "ga250724.genomut" "ga250917.genomut" "ga260404.genomut"
+ [9] "gP13.genomut"     "gP12.genomut"    
+adult lib young_mean 0 0 0 
+adult lib adult_mean 10131 8502 1629 
+adult lib adult_minus_young 6282 5948 334 
+adult lib a250917_minus_P13 4516 4300 216 
+adult lib a260404_minus_P12 1745 1744 1 
+adult lib P13 0 0 0 
+adult lib P12 0 0 0 
+adult TMM young_mean 0 0 0 
+adult TMM adult_mean 11062 7824 3238 
+adult TMM adult_minus_young 5662 4598 1064 
+adult TMM a250917_minus_P13 4341 3850 491 
+adult TMM a260404_minus_P12 242 235 7 
+adult TMM P13 0 0 0 
+adult TMM P12 0 0 0 
+       set   norm          contrast n_tested n_fdr05   pos   neg      min_fdr
+    <char> <char>            <char>    <int>   <int> <int> <int>        <num>
+ 1:  adult    lib        young_mean    36413       0     0     0 1.704335e-01
+ 2:  adult    lib        adult_mean    36413   10131  8502  1629 2.320099e-20
+ 3:  adult    lib adult_minus_young    36413    6282  5948   334 5.355072e-15
+ 4:  adult    lib a250917_minus_P13    36413    4516  4300   216 9.336536e-13
+ 5:  adult    lib a260404_minus_P12    36413    1745  1744     1 3.287183e-05
+ 6:  adult    lib               P13    36413       0     0     0 8.474725e-02
+ 7:  adult    lib               P12    36413       0     0     0 9.999386e-01
+ 8:  adult    TMM        young_mean    36413       0     0     0 1.854077e-01
+ 9:  adult    TMM        adult_mean    36413   11062  7824  3238 2.171186e-21
+10:  adult    TMM adult_minus_young    36413    5662  4598  1064 6.939079e-15
+11:  adult    TMM a250917_minus_P13    36413    4341  3850   491 1.207241e-12
+12:  adult    TMM a260404_minus_P12    36413     242   235     7 6.374503e-04
+13:  adult    TMM               P13    36413       0     0     0 8.138309e-02
+14:  adult    TMM               P12    36413       0     0     0 9.999709e-01
+    common_disp prior_df
+          <num>    <num>
+ 1:  0.05510476 57.56705
+ 2:  0.05510476 57.56705
+ 3:  0.05510476 57.56705
+ 4:  0.05510476 57.56705
+ 5:  0.05510476 57.56705
+ 6:  0.05510476 57.56705
+ 7:  0.05510476 57.56705
+ 8:  0.04726027 49.96303
+ 9:  0.04726027 49.96303
+10:  0.04726027 49.96303
+11:  0.04726027 49.96303
+12:  0.04726027 49.96303
+13:  0.04726027 49.96303
+14:  0.04726027 49.96303
+EXIT 0 2026-12-19T20:04:37Z

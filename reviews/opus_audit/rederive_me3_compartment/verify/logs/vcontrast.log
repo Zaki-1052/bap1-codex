@@ -1,0 +1,208 @@
+cmd: /data2/codex/work/environments/astra/bin/python -B vcontrast.py /data2/codex/work/scratch/opus_audit/rederive_me3_compartment_verify/vlabels.npz /data2/codex/work/scratch/opus_audit/rederive_me3_compartment_verify/counts results
+start 2026-12-19T19:51:45.513385+00:00
+
+(a) per-library shares
+              name unit genotype  readable   n_up  n_none     s_up   s_none   ex_tot  ex_up  ex_none    sx_up  sx_none
+ H3K27me3LateMut4   p4      mut   7973432  78250   74212 0.009814 0.009307  7973432  76846    71528 0.009638 0.008971
+ H3K27me3LateMut3   p3      mut  12365965 117277   82584 0.009484 0.006678 12365965 114976    78891 0.009298 0.006380
+ H3K27me3LateMut2   p2      mut   5951011  71718   62296 0.012051 0.010468  5951011  70546    60628 0.011854 0.010188
+ H3K27me3LateMut1   p1      mut   5564148  58888   37497 0.010583 0.006739  5564148  57814    36237 0.010390 0.006513
+H3K27me3LateCtrl4   p4     ctrl   7935442  39176   56099 0.004937 0.007069  7935442  38380    53819 0.004837 0.006782
+H3K27me3LateCtrl3   p3     ctrl  14579110  62847   81692 0.004311 0.005603 14579110  61405    78122 0.004212 0.005358
+H3K27me3LateCtrl2   p2     ctrl   8265489  39575   44978 0.004788 0.005442  8265489  38875    43469 0.004703 0.005259
+H3K27me3LateCtrl1   p1     ctrl   5312075  26566   28832 0.005001 0.005428  5312075  26047    27718 0.004903 0.005218
+
+(a) effects
+            pairing           unit     definition     up    none  up_minus_none
+          numbered     Ctrl1/Mut1            bin 1.0815  0.3122         0.7693
+          numbered     Ctrl1/Mut1 exact_midpoint 1.0834  0.3198         0.7637
+          numbered     Ctrl2/Mut2            bin 1.3317  0.9439         0.3878
+          numbered     Ctrl2/Mut2 exact_midpoint 1.3337  0.9540         0.3797
+          numbered     Ctrl3/Mut3            bin 1.1375  0.2532         0.8843
+          numbered     Ctrl3/Mut3 exact_midpoint 1.1424  0.2517         0.8908
+          numbered     Ctrl4/Mut4            bin 0.9912  0.3968         0.5944
+          numbered     Ctrl4/Mut4 exact_midpoint 0.9947  0.4035         0.5912
+swapped_2025-04-01     Ctrl1/Mut1            bin 1.0815  0.3122         0.7693
+swapped_2025-04-01     Ctrl1/Mut1 exact_midpoint 1.0834  0.3198         0.7637
+swapped_2025-04-01     Ctrl2/Mut2            bin 1.3317  0.9439         0.3878
+swapped_2025-04-01     Ctrl2/Mut2 exact_midpoint 1.3337  0.9540         0.3797
+swapped_2025-04-01     Ctrl3/Mut4            bin 1.1869  0.7321         0.4548
+swapped_2025-04-01     Ctrl3/Mut4 exact_midpoint 1.1942  0.7434         0.4508
+swapped_2025-04-01     Ctrl4/Mut3            bin 0.9419 -0.0821         1.0240
+swapped_2025-04-01     Ctrl4/Mut3 exact_midpoint 0.9429 -0.0882         1.0312
+   date_2025-04-01 Ctrl3+4/Mut3+4            bin 1.0644  0.3250         0.7394
+   date_2025-04-01 Ctrl3+4/Mut3+4 exact_midpoint 1.0686  0.3276         0.7410
+
+(a) comparison (numbered pairs, bin-level)
+       unit  verifier_up  opus_up  auditor_up  verifier_none  opus_none  auditor_none
+Ctrl1/Mut1      1.08151  1.08150     1.08151        0.31222    0.31222       0.31222
+Ctrl2/Mut2      1.33171  1.33170     1.33171        0.94389    0.94389       0.94389
+Ctrl3/Mut3      1.13753  1.13750     1.13753        0.25320    0.25320       0.25320
+Ctrl4/Mut4      0.99123  0.99123     0.99123        0.39679    0.39679       0.39679
+max |verifier-opus| up/none: 3.2143703329490236e-05 4.682132841438147e-06
+means numbered bin: up 1.1355 none 0.4765
+
+(b) means
+        assay quintiles        weights side    mean  n_units  n_neg
+   me1_adult        qt ctrl_fragments    A -0.0059        2      1
+   me1_adult        qt ctrl_fragments    B -0.0985        2      2
+   me1_adult        qt ctrl_fragments  all -0.0385        2      1
+   me1_adult        qt      territory    A -0.0073        2      1
+   me1_adult        qt      territory    B -0.0997        2      2
+   me1_adult        qt      territory  all -0.0443        2      1
+   me1_adult        qu ctrl_fragments    A -0.0119        2      1
+   me1_adult        qu ctrl_fragments    B -0.1197        2      2
+   me1_adult        qu ctrl_fragments  all -0.0401        2      1
+   me1_adult        qu      territory    A -0.0134        2      1
+   me1_adult        qu      territory    B -0.1196        2      2
+   me1_adult        qu      territory  all -0.0457        2      1
+   me3_adult        qt ctrl_fragments    A -0.4417        4      4
+   me3_adult        qt ctrl_fragments    B -0.2019        4      3
+   me3_adult        qt ctrl_fragments  all -0.2889        4      4
+   me3_adult        qt      territory    A -0.4448        4      4
+   me3_adult        qt      territory    B -0.2028        4      3
+   me3_adult        qt      territory  all -0.2915        4      4
+   me3_adult        qu ctrl_fragments    A -0.4113        4      4
+   me3_adult        qu ctrl_fragments    B -0.2024        4      3
+   me3_adult        qu ctrl_fragments  all -0.2901        4      4
+   me3_adult        qu      territory    A -0.4144        4      4
+   me3_adult        qu      territory    B -0.2031        4      3
+   me3_adult        qu      territory  all -0.2927        4      4
+me3_p12_full        qt ctrl_fragments    A -0.5275        2      2
+me3_p12_full        qt ctrl_fragments    B -0.5029        2      2
+me3_p12_full        qt ctrl_fragments  all -0.5297        2      2
+me3_p12_full        qt      territory    A -0.5354        2      2
+me3_p12_full        qt      territory    B -0.5015        2      2
+me3_p12_full        qt      territory  all -0.5305        2      2
+me3_p12_full        qu ctrl_fragments    A -0.5441        2      2
+me3_p12_full        qu ctrl_fragments    B -0.4945        2      2
+me3_p12_full        qu ctrl_fragments  all -0.5312        2      2
+me3_p12_full        qu      territory    A -0.5511        2      2
+me3_p12_full        qu      territory    B -0.4934        2      2
+me3_p12_full        qu      territory  all -0.5306        2      2
+me3_p12_half        qt ctrl_fragments    A -0.5336        2      2
+me3_p12_half        qt ctrl_fragments    B -0.5080        2      2
+me3_p12_half        qt ctrl_fragments  all -0.5363        2      2
+me3_p12_half        qt      territory    A -0.5419        2      2
+me3_p12_half        qt      territory    B -0.5064        2      2
+me3_p12_half        qt      territory  all -0.5370        2      2
+me3_p12_half        qu ctrl_fragments    A -0.5494        2      2
+me3_p12_half        qu ctrl_fragments    B -0.4980        2      2
+me3_p12_half        qu ctrl_fragments  all -0.5376        2      2
+me3_p12_half        qu      territory    A -0.5565        2      2
+me3_p12_half        qu      territory    B -0.4969        2      2
+me3_p12_half        qu      territory  all -0.5369        2      2
+ ring1b_full        qt ctrl_fragments    A -0.6051        4      3
+ ring1b_full        qt ctrl_fragments    B -0.2670        4      3
+ ring1b_full        qt ctrl_fragments  all -0.4835        4      3
+ ring1b_full        qt      territory    A -0.5997        4      3
+ ring1b_full        qt      territory    B -0.2269        4      3
+ ring1b_full        qt      territory  all -0.4151        4      3
+ ring1b_full        qu ctrl_fragments    A -0.5804        4      3
+ ring1b_full        qu ctrl_fragments    B -0.1923        4      3
+ ring1b_full        qu ctrl_fragments  all -0.4837        4      3
+ ring1b_full        qu      territory    A -0.5797        4      3
+ ring1b_full        qu      territory    B -0.1725        4      3
+ ring1b_full        qu      territory  all -0.4152        4      3
+ ring1b_half        qt ctrl_fragments    A -0.6208        4      3
+ ring1b_half        qt ctrl_fragments    B -0.2720        4      3
+ ring1b_half        qt ctrl_fragments  all -0.4954        4      3
+ ring1b_half        qt      territory    A -0.6159        4      3
+ ring1b_half        qt      territory    B -0.2311        4      3
+ ring1b_half        qt      territory  all -0.4242        4      3
+ ring1b_half        qu ctrl_fragments    A -0.5950        4      3
+ ring1b_half        qu ctrl_fragments    B -0.1952        4      3
+ ring1b_half        qu ctrl_fragments  all -0.4952        4      3
+ ring1b_half        qu      territory    A -0.5946        4      3
+ ring1b_half        qu      territory    B -0.1755        4      3
+ ring1b_half        qu      territory  all -0.4241        4      3
+    ub_adult        qt ctrl_fragments    A -0.1544        4      4
+    ub_adult        qt ctrl_fragments    B  0.1800        4      0
+    ub_adult        qt ctrl_fragments  all -0.0183        4      2
+    ub_adult        qt      territory    A -0.1566        4      4
+    ub_adult        qt      territory    B  0.1883        4      0
+    ub_adult        qt      territory  all  0.0097        4      1
+    ub_adult        qu ctrl_fragments    A -0.1465        4      4
+    ub_adult        qu ctrl_fragments    B  0.2069        4      0
+    ub_adult        qu ctrl_fragments  all -0.0192        4      2
+    ub_adult        qu      territory    A -0.1479        4      4
+    ub_adult        qu      territory    B  0.2123        4      0
+    ub_adult        qu      territory  all  0.0092        4      1
+
+(b) vs Opus matched_contrasts means
+        assay side  opus_mean  verifier_opus_spec  verifier_territory_quintiles  opus_n_neg  verifier_n_neg  diff_opus_spec  diff_territory_vs_opus
+    ub_adult  all     0.0092              0.0092                        0.0097           1               1             0.0                  0.0005
+    ub_adult    B     0.2122              0.2123                        0.1883           0               0             0.0                 -0.0240
+    ub_adult    A    -0.1479             -0.1479                       -0.1566           4               4             0.0                 -0.0087
+ ring1b_half  all    -0.4241             -0.4241                       -0.4242           3               3             0.0                 -0.0001
+ ring1b_half    B    -0.1755             -0.1755                       -0.2311           3               3             0.0                 -0.0556
+ ring1b_half    A    -0.5946             -0.5946                       -0.6159           3               3             0.0                 -0.0213
+me3_p12_half  all    -0.5369             -0.5369                       -0.5370           2               2             0.0                 -0.0001
+me3_p12_half    B    -0.4969             -0.4969                       -0.5064           2               2             0.0                 -0.0095
+me3_p12_half    A    -0.5565             -0.5565                       -0.5419           2               2             0.0                  0.0146
+   me1_adult  all    -0.0457             -0.0457                       -0.0443           1               1            -0.0                  0.0014
+   me1_adult    B    -0.1196             -0.1196                       -0.0997           2               2            -0.0                  0.0199
+   me1_adult    A    -0.0134             -0.0134                       -0.0073           1               1            -0.0                  0.0060
+auditor wide-table units: ['2023-08-15', '2023-09-27', '2024-01-03', '2024-07-25', '2024-08-12', '2024-10-25', '2024-12-06', '2025-05-14', '260430_pair5', '260810_pair1', '260810_pair2', '260810_pair3']
+
+(b) unit comparison with auditor: n = 36 max |qu - auditor Opus replica| = 4.1069111419933524e-05 max |qt - auditor blind primary| = 0.008198836779628849
+       assay side         unit      qu  replica_opus      qt  blind_primary
+   me1_adult    A   2024-08-12 -0.1380       -0.1380 -0.1392        -0.1413
+   me1_adult    A   2024-10-25  0.1113        0.1113  0.1245         0.1194
+   me1_adult    B   2024-08-12 -0.1566       -0.1566 -0.1431        -0.1438
+   me1_adult    B   2024-10-25 -0.0827       -0.0826 -0.0564        -0.0588
+   me1_adult  all   2024-08-12 -0.1275       -0.1275 -0.1244        -0.1250
+   me1_adult  all   2024-10-25  0.0362        0.0362  0.0359         0.0330
+me3_p12_half    A   2023-08-15 -0.1750       -0.1750 -0.1546        -0.1533
+me3_p12_half    A   2024-12-06 -0.9380       -0.9380 -0.9292        -0.9256
+me3_p12_half    B   2023-08-15 -0.1146       -0.1147 -0.1232        -0.1234
+me3_p12_half    B   2024-12-06 -0.8791       -0.8791 -0.8896        -0.8894
+me3_p12_half  all   2023-08-15 -0.1589       -0.1589 -0.1586        -0.1581
+me3_p12_half  all   2024-12-06 -0.9149       -0.9149 -0.9154        -0.9139
+ ring1b_half    A 260430_pair5 -0.5629       -0.5629 -0.5840        -0.5849
+ ring1b_half    A 260810_pair1  0.0863        0.0863  0.0711         0.0665
+ ring1b_half    A 260810_pair2 -0.5206       -0.5206 -0.5467        -0.5480
+ ring1b_half    A 260810_pair3 -1.3812       -1.3812 -1.4039        -1.4040
+ ring1b_half    B 260430_pair5 -0.1446       -0.1446 -0.1930        -0.1914
+ ring1b_half    B 260810_pair1  0.4059        0.4059  0.3666         0.3668
+ ring1b_half    B 260810_pair2 -0.1457       -0.1457 -0.2113        -0.2094
+ ring1b_half    B 260810_pair3 -0.8177       -0.8177 -0.8868        -0.8838
+ ring1b_half  all 260430_pair5 -0.3856       -0.3856 -0.3849        -0.3839
+ ring1b_half  all 260810_pair1  0.2262        0.2262  0.2301         0.2289
+ ring1b_half  all 260810_pair2 -0.3776       -0.3776 -0.3800        -0.3795
+ ring1b_half  all 260810_pair3 -1.1595       -1.1595 -1.1622        -1.1607
+    ub_adult    A   2023-09-27 -0.1346       -0.1346 -0.1436        -0.1361
+    ub_adult    A   2024-01-03 -0.2105       -0.2105 -0.2293        -0.2211
+    ub_adult    A   2024-07-25 -0.0962       -0.0962 -0.0983        -0.0923
+    ub_adult    A   2025-05-14 -0.1503       -0.1503 -0.1553        -0.1487
+    ub_adult    B   2023-09-27  0.2643        0.2642  0.2350         0.2360
+    ub_adult    B   2024-01-03  0.1503        0.1503  0.1343         0.1353
+    ub_adult    B   2024-07-25  0.1902        0.1902  0.1690         0.1696
+    ub_adult    B   2025-05-14  0.2443        0.2443  0.2148         0.2153
+    ub_adult  all   2023-09-27  0.0328        0.0328  0.0337         0.0372
+    ub_adult  all   2024-01-03 -0.0405       -0.0405 -0.0397        -0.0360
+    ub_adult  all   2024-07-25  0.0270        0.0270  0.0271         0.0298
+    ub_adult  all   2025-05-14  0.0174        0.0174  0.0177         0.0207
+
+F1 full minus half (Opus spec, per unit)
+ side         unit    half    full  full_minus_half   assay
+ all 260430_pair5 -0.3856 -0.3960          -0.0104  ring1b
+   B 260430_pair5 -0.1446 -0.1528          -0.0081  ring1b
+   A 260430_pair5 -0.5629 -0.5661          -0.0032  ring1b
+ all 260810_pair1  0.2262  0.2497           0.0236  ring1b
+   B 260810_pair1  0.4059  0.4123           0.0064  ring1b
+   A 260810_pair1  0.0863  0.1232           0.0369  ring1b
+ all 260810_pair2 -0.3776 -0.3559           0.0217  ring1b
+   B 260810_pair2 -0.1457 -0.1327           0.0130  ring1b
+   A 260810_pair2 -0.5206 -0.4943           0.0263  ring1b
+ all 260810_pair3 -1.1595 -1.1586           0.0009  ring1b
+   B 260810_pair3 -0.8177 -0.8169           0.0008  ring1b
+   A 260810_pair3 -1.3812 -1.3816          -0.0004  ring1b
+ all   2023-08-15 -0.1589 -0.1574           0.0015 me3_p12
+   B   2023-08-15 -0.1146 -0.1155          -0.0009 me3_p12
+   A   2023-08-15 -0.1750 -0.1733           0.0017 me3_p12
+ all   2024-12-06 -0.9149 -0.9038           0.0111 me3_p12
+   B   2024-12-06 -0.8791 -0.8713           0.0078 me3_p12
+   A   2024-12-06 -0.9380 -0.9288           0.0092 me3_p12
+max |full-half| per unit: 0.03685425468296355 n beyond 0.03: 1 of 18
+end 2026-12-19T19:51:48.934799+00:00

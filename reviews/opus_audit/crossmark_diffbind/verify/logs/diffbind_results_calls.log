@@ -1,0 +1,15 @@
+Sat Dec 19 20:58:04 UTC 2026
+## pv.DESeq2 
+    res$de <- DESeq2::results(res$DEdata)
+
+## pv.DESeq2ContrastResults 
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+
+## pv.DESeq2design 
+    res$names <- DESeq2::resultsNames(res$DEdata)
+
+## pv.DESeq2ResultsNames 
+        names <- DESeq2::resultsNames(res)
+
+

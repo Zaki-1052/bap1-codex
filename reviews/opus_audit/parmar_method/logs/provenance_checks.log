@@ -1,0 +1,74 @@
+Sat Dec 19 20:40:16 UTC 2026
+CMD: python -I code/provenance_checks.py /data2/codex/work/scratch/opus_audit/parmar_method .
+== 1. S3 coordinates vs lab BEDs (key = chrom:start+off-end)
+220310index29H3K27me3LatePeakRegions.bed	start+0	3D	n_sheet=15790	n_bed=15809	shared=0
+220310index29H3K27me3LatePeakRegions.bed	start+0	S5B	n_sheet=15809	n_bed=15809	shared=0
+220310index29H3K27me3LatePeakRegions.bed	start+0	3B late	n_sheet=15790	n_bed=15809	shared=0
+220310index29H3K27me3LatePeakRegions.bed	start+0	3B early	n_sheet=12452	n_bed=15809	shared=45
+220310index29H3K27me3LatePeakRegions.bed	start+1	3D	n_sheet=15790	n_bed=15809	shared=15790
+220310index29H3K27me3LatePeakRegions.bed	start+1	S5B	n_sheet=15809	n_bed=15809	shared=15809
+220310index29H3K27me3LatePeakRegions.bed	start+1	3B late	n_sheet=15790	n_bed=15809	shared=15790
+220310index29H3K27me3LatePeakRegions.bed	start+1	3B early	n_sheet=12452	n_bed=15809	shared=16
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+0	3D	n_sheet=15790	n_bed=15788	shared=0
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+0	S5B	n_sheet=15809	n_bed=15788	shared=0
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+0	3B late	n_sheet=15790	n_bed=15788	shared=0
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+0	3B early	n_sheet=12452	n_bed=15788	shared=45
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+1	3D	n_sheet=15790	n_bed=15788	shared=15788
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+1	S5B	n_sheet=15809	n_bed=15788	shared=15788
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+1	3B late	n_sheet=15790	n_bed=15788	shared=15788
+220310index29H3K27me3LatePeakRegions_subtracted.bed	start+1	3B early	n_sheet=12452	n_bed=15788	shared=16
+3B late and 3D rows identical in order: True
+
+== 2. 3D vs S5B
+rows 3D 15790 S5B 15809 shared 15790
+corr log10 adj.P: 1.0
+max |adj.P 3D - adj.P S5B| on shared rows: 0.0 ; rows exactly equal: 15790
+3D log2 FC == log2 ratio of means: max abs diff 4.440892098500626e-16
+S5B logFC vs mean-of-log2 difference (limma coefficient): max abs diff 1.8859534847093853
+S5B logFC - 3D log2 FC: median 0.07334000635923323 max abs 2.9358081951134385
+3D n 15790 down 6238 up 2786 down1.5x 5321 up1.5x 1967
+S5B n 15809 down 6238 up 2791 down1.5x 3764 up1.5x 988
+
+== 3. Parmar S2 blacklist vs code mask
+S2 rows 272 bp 2165691 | mask rows 158 bp 1001500
+mask intervals identical to an S2 row: 158 of 158
+S2 rows with no mask overlap: 113 ; on chr1-19/X: 64 bp 394868
+
+== 4. computeMatrix headers of lab matrices
+/data/rs_256/genomewide_plots/Bullarda__h2ak119ub_h3k4me3late/matrix_Bullarda__h2ak119ub_h3k4me3late.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=23040	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4,H2AK119ubCtrl5,H2AK119ubMut5,H2AK119ubCtrl6,H2AK119ubMut6
+/data/rs_256/genomewide_plots/Bullarda__h2ak119ub_state12_activeenhancer/matrix_Bullarda__h2ak119ub_state12_activeenhancer.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=28110	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4,H2AK119ubCtrl5,H2AK119ubMut5,H2AK119ubCtrl6,H2AK119ubMut6
+/data/rs_256/genomewide_plots/Bullarda__h2ak119ub_state12_activepromotor/matrix_Bullarda__h2ak119ub_state12_activepromotor.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=21465	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4,H2AK119ubCtrl5,H2AK119ubMut5,H2AK119ubCtrl6,H2AK119ubMut6
+/data/rs_256/genomewide_plots/Bullarda__h2ak119ub_state12_bivalent/matrix_Bullarda__h2ak119ub_state12_bivalent.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=11901	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4,H2AK119ubCtrl5,H2AK119ubMut5,H2AK119ubCtrl6,H2AK119ubMut6
+/data/rs_256/genomewide_plots/Bullarda__h2ak119ub_state2_facultativeheterchromatin/matrix_Bullarda__h2ak119ub_state2_facultativeheterchromatin.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=141479	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4,H2AK119ubCtrl5,H2AK119ubMut5,H2AK119ubCtrl6,H2AK119ubMut6
+/data/rs_256/genomewide_plots/Bullarda__h2ak119ub_state3_bivalent/matrix_Bullarda__h2ak119ub_state3_bivalent.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=11901	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4,H2AK119ubCtrl5,H2AK119ubMut5,H2AK119ubCtrl6,H2AK119ubMut6
+/data/rs_256/genomewide_plots/abullard_h2ak119ub_down/matrix_abullard_h2ak119ub_down.gz	reference-point(center)	body=0	up=10000	down=10000	bin=10	mdz=True	skipz=False	n_regions=2237	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data/rs_256/genomewide_plots/abullard_h2ak119ub_invariant/matrix_abullard_h2ak119ub_invariant.gz	reference-point(center)	body=0	up=10000	down=10000	bin=10	mdz=True	skipz=False	n_regions=18655	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data/rs_256/genomewide_plots/abullard_h2ak119ub_up/matrix_abullard_h2ak119ub_up.gz	reference-point(center)	body=0	up=10000	down=10000	bin=10	mdz=True	skipz=False	n_regions=2585	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data/rs_256/genomewide_plots/addison_h2ak119ub_state12_activeenhancer/matrix_addison_h2ak119ub_state12_activeenhancer.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=28110	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4
+/data/rs_256/genomewide_plots/addison_h2ak119ub_state12_activepromotor/matrix_addison_h2ak119ub_state12_activepromotor.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=21465	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4
+/data/rs_256/genomewide_plots/addison_h2ak119ub_state2_heterochromatin/matrix_addison_h2ak119ub_state2_heterochromatin.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=141479	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4
+/data/rs_256/genomewide_plots/addison_h2ak119ub_state3_bivalent/matrix_addison_h2ak119ub_state3_bivalent.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=True	skipz=False	n_regions=11901	samples=H2AK119ubCtrl1,H2AK119ubMut1,H2AK119ubCtrl2,H2AK119ubMut2,H2AK119ubCtrl3,H2AK119ubMut3,H2AK119ubCtrl4,H2AK119ubMut4
+/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blue_h2ak119ub_atac_down.gz	reference-point(center)	body=0	up=1500	down=1500	bin=10	mdz=False	skipz=False	n_regions=3744	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blues_h2ak119ub_atac_down.gz	reference-point(center)	body=0	up=1500	down=1500	bin=10	mdz=False	skipz=False	n_regions=3744	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blues_h2ak119ub_atac_up.gz	reference-point(center)	body=0	up=1500	down=1500	bin=10	mdz=False	skipz=False	n_regions=7620	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_h2ak119ub_atac_up.gz	reference-point(center)	body=0	up=1500	down=1500	bin=10	mdz=False	skipz=False	n_regions=7620	samples=H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+/data2/rs_256/genomewide_plots/matrix_addison_bap1_h2aub_sigdown.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=False	skipz=False	n_regions=5086	samples=sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam_norm_rnorm,sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam_norm_rnorm,sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam_norm_rnorm,sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam_norm_rnorm,sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam_norm_rnorm,sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam_norm_rnorm
+/data2/rs_256/genomewide_plots/matrix_addison_bap1_h2uab_sigup.gz	reference-point(center)	body=0	up=5000	down=5000	bin=10	mdz=False	skipz=False	n_regions=16710	samples=sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam_norm_rnorm,sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam_norm_rnorm,sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam_norm_rnorm,sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam_norm_rnorm,sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam_norm_rnorm,sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam_norm_rnorm
+/data2/rs_256/genomewide_plots/260417_ap_h2az_genotype_quant_upreg/matrix_260417_ap_h2az_genotype_quant.gz	scale-regions	body=20000	up=0	down=0	bin=10	mdz=True	skipz=True	n_regions=575	samples=sorted_H2AZ_ctrl_1_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_mut_1_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_ctrl_2_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_mut_2_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_ctrl_3_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_mut_3_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_ctrl_4_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_mut_4_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_ctrl_5_late_aligned_reads.bam_norm_rnorm,sorted_H2AZ_mut_5_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_ctrl_1_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_mut_1_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_ctrl_2_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_mut_2_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_ctrl_3_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_mut_3_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_ctrl_4_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_mut_4_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_ctrl_5_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_mut_5_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_ctrl_6_late_aligned_reads.bam_norm_rnorm,sorted_H2AZac_mut_6_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_ctrl_1_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_mut_1_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_ctrl_2_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_mut_2_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_ctrl_3_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_mut_3_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_ctrl_4_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_mut_4_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_ctrl_5_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_mut_5_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_ctrl_6_late_aligned_reads.bam_norm_rnorm,sorted_H2AZub_mut_6_late_aligned_reads.bam_norm_rnorm
+
+== 5. Chromosome tabulation of kept rows
+me3late
+              in_bed   kept
+autosome       15378  15378
+chrX             416    416
+chrY               7      7
+other contig       6      6
+chrM               2      2
+pcgenes
+              in_bed   kept
+autosome       19995  19994
+chrX             900    900
+chrY              76     76
+other contig    1626     23
+exit 0
+Sat Dec 19 20:40:24 UTC 2026

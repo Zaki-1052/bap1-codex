@@ -1,0 +1,23 @@
+cmd: python code/identity_checks.py
+Sat Dec 19 16:30:14 UTC 2026
+                             count  sum
+source                                 
+H2AK119ub_P12_pairs.tsv          8    8
+H2AK119ub_P12_samtools.tsv       8    8
+H3K27me3_P12_pairs.tsv           8    8
+H3K27me3_adult_pairs.tsv         8    8
+H3K27me3_adult_samtools.tsv      8    8
+RING1B_adult_pairs.tsv           8    8
+RING1B_adult_samtools.tsv        8    8
+align_records                   16   16
+bam_pairs_records                8    8
+expansion_libraries.tsv         20   20
+pilot_libraries.tsv              6    6
+qname_prefixes                   8    8
+failures: 0
+                                 route  fragments  max_span  frac_gt_500  min_span  chroms  mapq_max  frac_mapq30
+adult H2AK119ub (fastp + Bowtie 2.5.4)   33116886       500          0.0        20      19        42     0.942137
+ adult H3K27me3 (fastp + Bowtie 2.5.4)    6300295       500          0.0        21      19        42     0.962388
+        RING1B (lab BAM, Bowtie 2.4.2)   20543730       500          0.0        25      19        42     0.948006
+ P12 H2AK119ub (lab BAM, Bowtie 2.4.2)   13686703       500          0.0        25      19        42     0.943930
+  P12 H3K27me3 (lab BAM, Bowtie 2.4.2)   13383813       500          0.0        25      19        42     0.934063

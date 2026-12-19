@@ -1,0 +1,43 @@
+2026-12-19T19:23:11Z CMD: python code/heldout_ub_union.py
+U_A ['c240103', 'c240725_1'] ub_other bins 996104 bins differing from archived labels 21127
+U_B ['c230927', 'c250514_1'] ub_other bins 976100 bins differing from archived labels 1452765
+U_C ['c230927', 'c250514_2'] ub_other bins 934686 bins differing from archived labels 1403978
+H2AK119ubLateMut6
+H2AK119ubLateMut5
+H2AK119ubLateMut4
+H2AK119ubLateMut3
+H2AK119ubLateMut2
+H2AK119ubLateMut1
+H2AK119ubLateCtrl6
+H2AK119ubLateCtrl5
+H2AK119ubLateCtrl4
+H2AK119ubLateCtrl3
+H2AK119ubLateCtrl2
+H2AK119ubLateCtrl1
+      date labels      role  quiet_inter  quiet_genic  flank  ub_other  active  bivalent  me3_only   quiet  me3_only_minus_quiet
+2023-09-27   orig  archived      -0.0977      -0.1891 0.1670    0.2506  0.1534   -0.2325   -0.1021 -0.1381                0.0360
+2023-09-27    U_A  held_out      -0.0999      -0.1906 0.1679    0.2515  0.1534   -0.2325   -0.1021 -0.1400                0.0379
+2023-09-27    U_B in_sample      -0.0903      -0.1771 0.1736    0.1718  0.1534   -0.2325   -0.1021 -0.1284                0.0263
+2023-09-27    U_C     other      -0.0885      -0.1770 0.1742    0.1753  0.1534   -0.2325   -0.1021 -0.1274                0.0253
+2025-05-14   orig  archived      -0.0891      -0.1995 0.1298    0.1502  0.2823   -0.1818   -0.1497 -0.1396               -0.0101
+2025-05-14    U_A  held_out      -0.0910      -0.2010 0.1305    0.1515  0.2823   -0.1818   -0.1497 -0.1413               -0.0084
+2025-05-14    U_B in_sample      -0.0847      -0.1938 0.1327    0.1047  0.2823   -0.1818   -0.1497 -0.1343               -0.0153
+2025-05-14    U_C     other      -0.0836      -0.1938 0.1326    0.1117  0.2823   -0.1818   -0.1497 -0.1338               -0.0159
+2024-01-03   orig  archived      -0.1829      -0.2306 0.2081    0.2419  0.5146   -0.1011   -0.2453 -0.2036               -0.0417
+2024-01-03    U_A in_sample      -0.1853      -0.2319 0.2086    0.2421  0.5146   -0.1011   -0.2453 -0.2056               -0.0397
+2024-01-03    U_B  held_out      -0.1810      -0.2274 0.2010    0.2414  0.5146   -0.1011   -0.2453 -0.2011               -0.0442
+2024-01-03    U_C  held_out      -0.1791      -0.2263 0.2024    0.2448  0.5146   -0.1011   -0.2453 -0.1996               -0.0457
+2024-07-25   orig  archived      -0.1362      -0.2213 0.1409    0.1519  0.3681   -0.1022   -0.1611 -0.1744                0.0133
+2024-07-25    U_A in_sample      -0.1386      -0.2228 0.1416    0.1534  0.3681   -0.1022   -0.1611 -0.1764                0.0153
+2024-07-25    U_B  held_out      -0.1356      -0.2202 0.1346    0.1455  0.3681   -0.1022   -0.1611 -0.1733                0.0122
+2024-07-25    U_C  held_out      -0.1339      -0.2197 0.1358    0.1486  0.3681   -0.1022   -0.1611 -0.1722                0.0111
+
+in-sample minus held-out (same rule, same size), by date:
+             quiet  ub_other   flank  me3_only_minus_quiet
+date                                                      
+2023-09-27  0.0115   -0.0797  0.0057               -0.0115
+2024-01-03 -0.0053   -0.0010  0.0069                0.0053
+2024-07-25 -0.0037    0.0064  0.0064                0.0037
+2025-05-14  0.0070   -0.0468  0.0022               -0.0070
+mean over dates: {'quiet': 0.0024, 'ub_other': -0.0303, 'flank': 0.0053, 'me3_only_minus_quiet': -0.0024}
+2026-12-19T19:25:42Z exit 0

@@ -1,0 +1,70 @@
+# 2026-12-19T20:02:08Z cmd: /data2/codex/work/environments/astra/bin/python code/v1_intervals.py (after renaming global C to ME3_PATH; it shadowed patsy's C())
+2026-12-19T20:02:13.083425+00:00 start
+                                                 quantity                                   source        subset                                  model     est      lo      hi     df  resid_sd                                 values  fraction_of_ESC_at_lower_bound
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts)        all 12                           date-level t -0.0006 -0.0535  0.0523 3.0000       NaN        +0.0360,-0.0417,+0.0133,-0.0101                          0.1217
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts)        all 12                            library OLS  0.0001 -0.1195  0.1198 7.0000    0.0876                                    NaN                          0.2719
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts)        all 12                         pure-error GLS  0.0001 -0.1826  0.1829 4.0000       NaN sd_ctrl=0.1140;sd_mut=0.1140;pe_df=2+2                          0.4154
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts)        all 12 pure-error GLS (genotype-specific var)  0.0001 -0.2475  0.2478 2.3342       NaN sd_ctrl=0.1548;sd_mut=0.0449;pe_df=2+2                          0.5632
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts) without Ctrl3                           date-level t -0.0281 -0.1167  0.0605 3.0000       NaN        +0.0360,-0.0417,-0.0965,-0.0101                          0.2654
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts) without Ctrl3                            library OLS -0.0290 -0.1408  0.0829 6.0000    0.0747                                    NaN                          0.3204
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts) without Ctrl3                         pure-error GLS -0.0290 -0.2167  0.1588 3.0000       NaN sd_ctrl=0.0963;sd_mut=0.0963;pe_df=1+2                          0.4931
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)      primary library_shares (n_* counts) without Ctrl3 pure-error GLS (genotype-specific var) -0.0250 -0.6927  0.6427 1.1538       NaN sd_ctrl=0.1543;sd_mut=0.0449;pe_df=1+2                          1.5762
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts)        all 12                           date-level t -0.0007 -0.0539  0.0525 3.0000       NaN        +0.0360,-0.0421,+0.0135,-0.0102                          0.1226
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts)        all 12                            library OLS  0.0001 -0.1197  0.1199 7.0000    0.0877                                    NaN                          0.2723
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts)        all 12                         pure-error GLS  0.0001 -0.1828  0.1830 4.0000       NaN sd_ctrl=0.1141;sd_mut=0.1141;pe_df=2+2                          0.4158
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts)        all 12 pure-error GLS (genotype-specific var)  0.0001 -0.2476  0.2478 2.3356       NaN sd_ctrl=0.1549;sd_mut=0.0450;pe_df=2+2                          0.5634
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts) without Ctrl3                           date-level t -0.0281 -0.1167  0.0604 3.0000       NaN        +0.0360,-0.0421,-0.0963,-0.0102                          0.2654
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts) without Ctrl3                            library OLS -0.0290 -0.1410  0.0829 6.0000    0.0747                                    NaN                          0.3208
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts) without Ctrl3                         pure-error GLS -0.0290 -0.2170  0.1590 3.0000       NaN sd_ctrl=0.0965;sd_mut=0.0965;pe_df=1+2                          0.4939
+H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) blind verify library_shares (n_* counts) without Ctrl3 pure-error GLS (genotype-specific var) -0.0251 -0.6931  0.6428 1.1543       NaN sd_ctrl=0.1545;sd_mut=0.0450;pe_df=1+2                          1.5769
+                              H3K27me3 adult domain share              other_assays library_shares         all 8                           date-level t -0.2494 -0.3653 -0.1335 2.0000       NaN                -0.2528,-0.2943,-0.2012                             NaN
+                              H3K27me3 adult domain share              other_assays library_shares         all 8                            library OLS -0.2374 -0.5068  0.0321 4.0000    0.1372                                    NaN                             NaN
+                              H3K27me3 adult domain share              other_assays library_shares         all 8                         pure-error GLS -0.2374 -0.8158  0.3411 2.0000       NaN sd_ctrl=0.1901;sd_mut=0.1901;pe_df=1+1                             NaN
+                              H3K27me3 adult domain share              other_assays library_shares         all 8 pure-error GLS (genotype-specific var) -0.2374 -1.3121  0.8374 1.2530       NaN sd_ctrl=0.0908;sd_mut=0.2531;pe_df=1+1                             NaN
+                           H3K27me3 adult domains - quiet              other_assays library_shares         all 8                           date-level t -0.3196 -0.6321 -0.0071 2.0000       NaN                -0.2929,-0.4566,-0.2093                             NaN
+                           H3K27me3 adult domains - quiet              other_assays library_shares         all 8                            library OLS -0.2920 -0.7694  0.1853 4.0000    0.2431                                    NaN                             NaN
+                           H3K27me3 adult domains - quiet              other_assays library_shares         all 8                         pure-error GLS -0.2920 -1.2920  0.7080 2.0000       NaN sd_ctrl=0.3287;sd_mut=0.3287;pe_df=1+1                             NaN
+                           H3K27me3 adult domains - quiet              other_assays library_shares         all 8 pure-error GLS (genotype-specific var) -0.2920 -2.1683  1.5843 1.2461       NaN sd_ctrl=0.1549;sd_mut=0.4383;pe_df=1+1                             NaN
+                                                              pairing                                                                                                                 effects  n_negative      mean
+H3K27me3LateCtrl3:H3K27me3LateMut3;H3K27me3LateCtrl4:H3K27me3LateMut4 2024-01-03=-0.253,2024-07-25=-0.294,H3K27me3LateCtrl3-H3K27me3LateMut3=-0.086,H3K27me3LateCtrl4-H3K27me3LateMut4=-0.316           4 -0.237361
+H3K27me3LateCtrl3:H3K27me3LateMut4;H3K27me3LateCtrl4:H3K27me3LateMut3 2024-01-03=-0.253,2024-07-25=-0.294,H3K27me3LateCtrl3-H3K27me3LateMut4=-0.444,H3K27me3LateCtrl4-H3K27me3LateMut3=+0.042           3 -0.237361
+per-library L (primary):
+               name       date genotype       L
+H2AK119ubLateCtrl1 2023-09-27     ctrl -2.7431
+ H2AK119ubLateMut1 2023-09-27      mut -2.7071
+H2AK119ubLateCtrl2 2024-01-03     ctrl -2.4019
+ H2AK119ubLateMut2 2024-01-03      mut -2.4436
+H2AK119ubLateCtrl3 2024-07-25     ctrl -2.3909
+H2AK119ubLateCtrl4 2024-07-25     ctrl -2.1713
+ H2AK119ubLateMut3 2024-07-25      mut -2.2305
+ H2AK119ubLateMut4 2024-07-25      mut -2.3051
+H2AK119ubLateCtrl5 2025-05-14     ctrl -2.5439
+H2AK119ubLateCtrl6 2025-05-14     ctrl -2.3257
+ H2AK119ubLateMut5 2025-05-14      mut -2.4699
+ H2AK119ubLateMut6 2025-05-14      mut -2.4199
+per-library L (blind):
+  name       date genotype       L
+Ctrl1 2023-09-27     ctrl -2.7434
+ Mut1 2023-09-27      mut -2.7074
+Ctrl2 2024-01-03     ctrl -2.4016
+ Mut2 2024-01-03      mut -2.4437
+Ctrl3 2024-07-25     ctrl -2.3904
+Ctrl4 2024-07-25     ctrl -2.1707
+ Mut3 2024-07-25      mut -2.2297
+ Mut4 2024-07-25      mut -2.3044
+Ctrl5 2025-05-14     ctrl -2.5432
+Ctrl6 2025-05-14     ctrl -2.3247
+ Mut5 2025-05-14      mut -2.4693
+ Mut6 2025-05-14      mut -2.41902026-12-19T20:02:13.604629+00:00 done
+
+adult H3K27me3:
+            sample       date genotype  share_dom  dom_minus_quiet
+H3K27me3LateCtrl1 2024-01-03     ctrl    -1.5836          -0.1603
+H3K27me3LateCtrl2 2024-07-25     ctrl    -1.3287           0.3751
+H3K27me3LateCtrl3 2025-04-01     ctrl    -1.6145          -0.1759
+H3K27me3LateCtrl4 2025-04-01     ctrl    -1.7428          -0.3949
+ H3K27me3LateMut1 2024-01-03      mut    -1.8364          -0.4532
+ H3K27me3LateMut2 2024-07-25      mut    -1.6229          -0.0815
+ H3K27me3LateMut3 2025-04-01      mut    -1.7008          -0.1848
+ H3K27me3LateMut4 2025-04-01      mut    -2.0588          -0.8046
+# exit 0 2026-12-19T20:02:14Z

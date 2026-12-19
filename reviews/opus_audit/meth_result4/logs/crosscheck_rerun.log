@@ -1,0 +1,33 @@
+# 2026-12-19T20:23:53Z rerun after precision reduction
+   mark   method  n_here  n_astra  delta_max_abs_diff  calls_here  calls_astra  call_disagreements
+0    mc    edgeR   20109    20109            0.000050        8366         8366                   0
+1    mc     asin   20109    20109            0.000050        8371         8371                   0
+2    mc  percent   20109    20109            0.000050        8081         8081                   0
+3   hmc    edgeR   20109    20109            0.000047       10458        10458                   0
+4   hmc     asin   20109    20109            0.000047       10375        10375                   0
+5   hmc  percent   20109    20109            0.000047        9533         9533                   0
+6  modc    edgeR   20109    20109            0.000050        4505         4505                   0
+7  modc     asin   20109    20109            0.000050        4393         4393                   0
+8  modc  percent   20109    20109            0.000050        3965         3965                   0
+      context  tested       ref     used      n   used_pct
+0         cgi   False    446585        0   6815   0.000000
+1         cgi    True    602208    98834   8724  16.411937
+2       genes   False     95189        0    484   0.000000
+3       genes    True  10256913  8267872  20109  80.607801
+4   promoters   False     30009        0    979   0.000000
+5   promoters    True    493078   222465  19614  45.117608
+6     shelves   False     12148        0    768   0.000000
+7     shelves    True    580073   499589  28246  86.125195
+8      shores   False     32633        0   1292   0.000000
+9      shores    True    956888   698721  31668  73.020144
+10        tss   False    230658        0   7002   0.000000
+11        tss    True    224194    74199  13591  33.095890
+  mark                 count  total  genes_shores_shelves  share_pct
+0   mc   lab_mc_sig_allchrom  29881                 27555  92.215789
+1   mc       lab_mc_sig_auto  29487                 27196  92.230474
+2   mc     edgeR_mc_sig_auto  21044                 19882  94.478236
+3   mc      asin_mc_sig_auto  20122                 19080  94.821588
+4  hmc  lab_hmc_sig_allchrom  21470                 20837  97.051700
+5  hmc      lab_hmc_sig_auto  21070                 20434  96.981490
+6  hmc    edgeR_hmc_sig_auto  17933                 17609  98.193275
+7  hmc     asin_hmc_sig_auto  17147                 16781  97.865516

@@ -1,0 +1,260 @@
+start reads 2026-12-19T21:11:06Z
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 12 BAM files                                     ||
+||                           o sorted_ATACctrl1_aligned_reads.bam             ||
+||                           o sorted_ATACctrl2_aligned_reads.bam             ||
+||                           o sorted_ATACctrl3_aligned_reads.bam             ||
+||                           o sorted_ATACctrl4_aligned_reads.bam             ||
+||                           o sorted_ATACctrl5_aligned_reads.bam             ||
+||                           o sorted_ATACctrl6_aligned_reads.bam             ||
+||                           o sorted_ATACmut1_aligned_reads.bam              ||
+||                           o sorted_ATACmut2_aligned_reads.bam              ||
+||                           o sorted_ATACmut3_aligned_reads.bam              ||
+||                           o sorted_ATACmut4_aligned_reads.bam              ||
+||                           o sorted_ATACmut5_aligned_reads.bam              ||
+||                           o sorted_ATACmut6_aligned_reads.bam              ||
+||                                                                            ||
+||             Output file : fc_reads.txt                                     ||
+||                 Summary : fc_reads.txt.summary                             ||
+||              Annotation : fullpeak.saf (SAF)                               ||
+||      Dir for temp files : /data2/codex/work/scratch/opus_audit/atac_co ... ||
+||                                                                            ||
+||                 Threads : 3                                                ||
+||                   Level : meta-feature level                               ||
+||              Paired-end : no                                               ||
+||      Multimapping reads : not counted                                      ||
+||     Multiple alignments : primary alignment only                           ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file fullpeak.saf ...                                      ||
+||    Features : 75867                                                        ||
+||    Meta-features : 75867                                                   ||
+||    Chromosomes/contigs : 21                                                ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl1_aligned_reads.bam...                     ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 101234516                                            ||
+||    Successfully assigned alignments : 21627997 (21.4%)                     ||
+||    Running time : 0.60 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl2_aligned_reads.bam...                     ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 93945842                                             ||
+||    Successfully assigned alignments : 40967609 (43.6%)                     ||
+||    Running time : 0.48 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl3_aligned_reads.bam...                     ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 48667378                                             ||
+||    Successfully assigned alignments : 10741424 (22.1%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl4_aligned_reads.bam...                     ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 43284058                                             ||
+||    Successfully assigned alignments : 14029008 (32.4%)                     ||
+||    Running time : 0.28 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl5_aligned_reads.bam...                     ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 40435100                                             ||
+||    Successfully assigned alignments : 12263604 (30.3%)                     ||
+||    Running time : 0.25 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl6_aligned_reads.bam...                     ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 41901298                                             ||
+||    Successfully assigned alignments : 15673763 (37.4%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut1_aligned_reads.bam...                      ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 143654340                                            ||
+||    Successfully assigned alignments : 34778414 (24.2%)                     ||
+||    Running time : 0.86 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut2_aligned_reads.bam...                      ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 56812298                                             ||
+||    Successfully assigned alignments : 23936318 (42.1%)                     ||
+||    Running time : 0.30 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut3_aligned_reads.bam...                      ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 38955278                                             ||
+||    Successfully assigned alignments : 15928655 (40.9%)                     ||
+||    Running time : 0.21 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut4_aligned_reads.bam...                      ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 41345166                                             ||
+||    Successfully assigned alignments : 13878646 (33.6%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut5_aligned_reads.bam...                      ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 40699614                                             ||
+||    Successfully assigned alignments : 12550894 (30.8%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut6_aligned_reads.bam...                      ||
+||    WARNING: Paired-end reads were found.                                   ||
+||    Total alignments : 43250106                                             ||
+||    Successfully assigned alignments : 13433196 (31.1%)                     ||
+||    Running time : 0.27 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/data2/codex/work/scrat  ||
+|| ch/opus_audit/atac_counts_verify/fc_reads.txt.summary"                     ||
+||                                                                            ||
+\\============================================================================//
+
+start frags 2026-12-19T21:15:25Z
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 12 BAM files                                     ||
+||                           o sorted_ATACctrl1_aligned_reads.bam             ||
+||                           o sorted_ATACctrl2_aligned_reads.bam             ||
+||                           o sorted_ATACctrl3_aligned_reads.bam             ||
+||                           o sorted_ATACctrl4_aligned_reads.bam             ||
+||                           o sorted_ATACctrl5_aligned_reads.bam             ||
+||                           o sorted_ATACctrl6_aligned_reads.bam             ||
+||                           o sorted_ATACmut1_aligned_reads.bam              ||
+||                           o sorted_ATACmut2_aligned_reads.bam              ||
+||                           o sorted_ATACmut3_aligned_reads.bam              ||
+||                           o sorted_ATACmut4_aligned_reads.bam              ||
+||                           o sorted_ATACmut5_aligned_reads.bam              ||
+||                           o sorted_ATACmut6_aligned_reads.bam              ||
+||                                                                            ||
+||             Output file : fc_frags.txt                                     ||
+||                 Summary : fc_frags.txt.summary                             ||
+||              Annotation : fullpeak.saf (SAF)                               ||
+||      Dir for temp files : /data2/codex/work/scratch/opus_audit/atac_co ... ||
+||                                                                            ||
+||                 Threads : 3                                                ||
+||                   Level : meta-feature level                               ||
+||              Paired-end : yes                                              ||
+||      Multimapping reads : not counted                                      ||
+||     Multiple alignments : primary alignment only                           ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+||          Chimeric reads : counted                                          ||
+||        Both ends mapped : not required                                     ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file fullpeak.saf ...                                      ||
+||    Features : 75867                                                        ||
+||    Meta-features : 75867                                                   ||
+||    Chromosomes/contigs : 21                                                ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl1_aligned_reads.bam...                     ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 50617258                                             ||
+||    Successfully assigned alignments : 11000249 (21.7%)                     ||
+||    Running time : 0.59 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl2_aligned_reads.bam...                     ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 46972921                                             ||
+||    Successfully assigned alignments : 20903137 (44.5%)                     ||
+||    Running time : 0.62 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl3_aligned_reads.bam...                     ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 24333689                                             ||
+||    Successfully assigned alignments : 5483794 (22.5%)                      ||
+||    Running time : 0.28 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl4_aligned_reads.bam...                     ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 21642029                                             ||
+||    Successfully assigned alignments : 7229947 (33.4%)                      ||
+||    Running time : 0.28 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl5_aligned_reads.bam...                     ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 20217550                                             ||
+||    Successfully assigned alignments : 6334116 (31.3%)                      ||
+||    Running time : 0.27 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACctrl6_aligned_reads.bam...                     ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 20950649                                             ||
+||    Successfully assigned alignments : 8067199 (38.5%)                      ||
+||    Running time : 0.27 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut1_aligned_reads.bam...                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 71827170                                             ||
+||    Successfully assigned alignments : 17876919 (24.9%)                     ||
+||    Running time : 0.89 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut2_aligned_reads.bam...                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 28406149                                             ||
+||    Successfully assigned alignments : 12215659 (43.0%)                     ||
+||    Running time : 0.38 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut3_aligned_reads.bam...                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 19477639                                             ||
+||    Successfully assigned alignments : 8112793 (41.7%)                      ||
+||    Running time : 0.24 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut4_aligned_reads.bam...                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 20672583                                             ||
+||    Successfully assigned alignments : 7178381 (34.7%)                      ||
+||    Running time : 0.27 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut5_aligned_reads.bam...                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 20349807                                             ||
+||    Successfully assigned alignments : 6544153 (32.2%)                      ||
+||    Running time : 0.27 minutes                                             ||
+||                                                                            ||
+|| Process BAM file sorted_ATACmut6_aligned_reads.bam...                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 21625053                                             ||
+||    Successfully assigned alignments : 6961396 (32.2%)                      ||
+||    Running time : 0.28 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/data2/codex/work/scrat  ||
+|| ch/opus_audit/atac_counts_verify/fc_frags.txt.summary"                     ||
+||                                                                            ||
+\\============================================================================//
+
+end 2026-12-19T21:20:05Z

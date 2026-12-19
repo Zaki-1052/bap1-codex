@@ -1,0 +1,30 @@
+# 2026-12-19T20:24:06Z python -I code/recompute_numbers.py (re-run with per-date block 3b)
+== 1. class shares (mean of 4 dates) and per-genome read change at x
+                        class  share_change  break_even_x                        per_date  lab -0.276  depth 0  E. coli +0.225  bg-bin RLE  bg-bin TMM  ESC 1.5x, b=0  ESC 1.5x, b=0.5
+        DiffBind-gained peaks        0.7111       -0.7111    [0.718, 0.799, 0.651, 0.676]       0.435    0.711           0.936       0.919       0.949          1.296            1.033
+         Control active sites        0.3296       -0.3296    [0.153, 0.515, 0.368, 0.282]       0.054    0.330           0.555       0.538       0.567          0.915            0.652
+Control H3K27me3-only domains       -0.1646        0.1646 [-0.102, -0.245, -0.161, -0.15]      -0.441   -0.165           0.060       0.043       0.073          0.420            0.157
+          DiffBind-lost peaks       -0.5118        0.5118  [-0.514, -0.55, -0.44, -0.544]      -0.788   -0.512          -0.287      -0.304      -0.274          0.073           -0.190
+        Quiet chromatin (all)       -0.1639        0.1639 [-0.138, -0.204, -0.174, -0.14]      -0.440   -0.164           0.061       0.044       0.074          0.421            0.158
+   x values: {'lab -0.276': -0.276, 'depth 0': 0.0, 'E. coli +0.225': 0.225, 'bg-bin RLE': np.float64(0.2079), 'bg-bin TMM': np.float64(0.2376), 'ESC 1.5x, b=0': np.float64(0.585), 'ESC 1.5x, b=0.5': np.float64(0.3219)}
+== 2. conversions
+   E. coli ratio CI 0.95-1.44 -> log2 -0.074 0.526 ; point 1.17 -> 0.227
+   blot +/-25% -> log2 -0.415 0.322
+   lab offset -0.276 -> mutant/control total 0.8259 = 17.4 % less
+   Fursova 1.5x/2x -> 0.585 1.0 ; Kolovos 3x -> 1.585
+== 3. x implied by an epitope fold change F when control background fraction is b
+   F=1.5: b=0.0 x=0.585, b=0.2 x=0.485, b=0.4 x=0.379, b=0.5 x=0.322, b=0.6 x=0.263
+   F=2.0: b=0.0 x=1.000, b=0.2 x=0.848, b=0.4 x=0.678, b=0.5 x=0.585, b=0.6 x=0.485
+   F=3.0: b=0.0 x=1.585, b=0.2 x=1.379, b=0.4 x=1.138, b=0.5 x=1.000, b=0.6 x=0.848
+   F=1.5: lost peaks (share -0.512) stop falling only if x >= 0.512, i.e. b <= 0.148
+   F=2.0: lost peaks (share -0.512) stop falling only if x >= 0.512, i.e. b <= 0.574
+== 3b. per-date per-genome changes: lab scale (track offsets) and background-bin RLE scale (15 kb)
+   2023-09-27: lab active -0.146, lab domains -0.401; bg-RLE x +0.216: domains +0.114, quiet +0.078, lost -0.298
+   2024-01-03: lab active +0.080, lab domains -0.680; bg-RLE x +0.266: domains +0.021, quiet +0.063, lost -0.283
+   2024-07-25: lab active +0.198, lab domains -0.331; bg-RLE x +0.191: domains +0.030, quiet +0.017, lost -0.248
+   2025-05-14: lab active +0.082, lab domains -0.350; bg-RLE x +0.159: domains +0.009, quiet +0.019, lost -0.386
+== 4. paired t power, 6 within-date comparisons, alpha 0.05 two-sided, 80% power
+   10%: log2 0.1375; required SD of within-date difference 0.096; per-reaction SD 0.068
+   15%: log2 0.2016; required SD of within-date difference 0.141; per-reaction SD 0.099
+   standardized effect needed d = 1.435
+exit 0

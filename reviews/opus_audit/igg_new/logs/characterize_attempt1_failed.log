@@ -1,0 +1,96 @@
+CMD: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python -I code/characterize.py
+UTC 2026-12-19T19:35:27.050217+00:00
+== IgGnegCtrl1 /data2/codex/repos/new/igv/IgGnegCtrl1.bw
+header {'version': 4, 'nLevels': 6, 'nBasesCovered': 2730871774, 'minVal': 0, 'maxVal': 17950, 'sumData': 1429571589, 'sumSquared': 421703877607}
+n_contigs 66; first names ['chr1', 'chr10', 'chr11', 'chr12', 'chr13']; all start with 'chr': True
+track                                              IgGnegCtrl1
+md5_identical_to                     IgG_aligned_reads_ctrl.bw
+header_sumData                                      1429571589
+header_maxVal                                            17950
+n_contigs                                                   66
+n_intervals                                            9408666
+frac_inner_intervals_on_50bp_grid                     0.999993
+all_values_integer                                        True
+sum_autosomes                                     1344296750.0
+sum_chrX                                            73326800.0
+sum_chrY                                             4982950.0
+sum_chrM                                             2919863.0
+sum_random_Un                                        4045226.0
+chrX_over_auto                                        0.054547
+chrY_over_auto                                        0.003707
+approx_units_if_len_42                         14772491.758242
+approx_units_if_len_120                         7954418.639053
+approx_units_if_len_150                         6755260.050251
+approx_units_if_len_200                         5398782.128514
+approx_units_if_len_250                         4495975.752508
+== IgGnegCtrl2 /data2/codex/repos/new/igv/IgGnegCtrl2.bw
+header {'version': 4, 'nLevels': 6, 'nBasesCovered': 2730871774, 'minVal': 0, 'maxVal': 11998, 'sumData': 953236454, 'sumSquared': 189111635310}
+n_contigs 66; first names ['chr1', 'chr10', 'chr11', 'chr12', 'chr13']; all start with 'chr': True
+track                                             IgGnegCtrl2
+md5_identical_to                     IgG_aligned_reads_mut.bw
+header_sumData                                      953236454
+header_maxVal                                           11998
+n_contigs                                                  66
+n_intervals                                           7133991
+frac_inner_intervals_on_50bp_grid                    0.999991
+all_values_integer                                       True
+sum_autosomes                                     895783150.0
+sum_chrX                                           49802450.0
+sum_chrY                                            3340800.0
+sum_chrM                                            1521442.0
+sum_random_Un                                       2788612.0
+chrX_over_auto                                       0.055597
+chrY_over_auto                                       0.003729
+approx_units_if_len_42                         9843770.879121
+approx_units_if_len_120                        5300492.011834
+approx_units_if_len_150                        4501422.864322
+approx_units_if_len_200                        3597522.690763
+approx_units_if_len_250                        2995930.267559
+
+== isolated events IgGnegCtrl1: n=37277
+n_runs distribution: {1: 0.6362, 2: 0.2991, 3: 0.0618, 4: 0.003}
+single-run events: binhits distribution (top): {6.0: 0.2845, 3.0: 0.2771, 12.0: 0.1129, 9.0: 0.0843, 18.0: 0.0494, 15.0: 0.037, 24.0: 0.0237, 21.0: 0.0173, 30.0: 0.0119, 4.0: 0.0111}
+single-run events: maxv distribution: {2.0: 0.3309, 1.0: 0.3113, 4.0: 0.1194, 3.0: 0.113, 5.0: 0.0452}
+single-run events with maxv==1: extent bp quantiles: {0.05: 150.0, 0.25: 150.0, 0.5: 150.0, 0.75: 150.0, 0.95: 300.0}
+two-run events: extent quantiles: {0.05: 350.0, 0.25: 500.0, 0.5: 650.0, 0.75: 800.0, 0.95: 1000.0}
+
+== isolated events IgGnegCtrl2: n=59209
+n_runs distribution: {1: 0.6416, 2: 0.2955, 3: 0.0591, 4: 0.0038}
+single-run events: binhits distribution (top): {6.0: 0.3523, 3.0: 0.276, 12.0: 0.111, 9.0: 0.0665, 18.0: 0.038, 4.0: 0.0277, 15.0: 0.0239, 24.0: 0.0148, 2.0: 0.0111, 21.0: 0.0091}
+single-run events: maxv distribution: {2.0: 0.414, 1.0: 0.3169, 4.0: 0.1044, 3.0: 0.0984, 5.0: 0.0266}
+single-run events with maxv==1: extent bp quantiles: {0.05: 150.0, 0.25: 150.0, 0.5: 150.0, 0.75: 150.0, 0.95: 300.0}
+two-run events: extent quantiles: {0.05: 350.0, 0.25: 500.0, 0.5: 650.0, 0.75: 800.0, 0.95: 950.0}
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/igg_new/code/characterize.py", line 108, in <module>
+    main()
+  File "/data2/codex/research/reviews/opus_audit/igg_new/code/characterize.py", line 100, in main
+    T10["share_of_autosomal"] = T10.sum / T10.track.map(tot)
+                                ~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/common.py", line 76, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/arraylike.py", line 214, in __rtruediv__
+    return self._arith_method(other, roperator.rtruediv)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+             ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+           ^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/roperator.py", line 27, in rtruediv
+    return right / left
+           ~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for /: 'method' and 'float'

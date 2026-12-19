@@ -1,0 +1,370 @@
+Sat Dec 19 19:31:55 UTC 2026
+command: python analyze.py (without FASTQ counts; FASTQ stage still running)
+k_raw 6.245; k_col Polycomb factors 21.278; k_col histone 7.241
+iteration 0: flagged controls ['H2AZ_adult_ctrl5']
+iteration 1: flagged controls ['H2AZ_adult_ctrl5']
+== ATAC|adult|counts
+ATAC_ctrl1 ctrl 38 213  0.771   0.505  1.16     intact     intact                  2.53   1.55   4.1   control_level 3.06 cre_neg_like batch 
+ATAC_ctrl2 ctrl 42 158    1.3   0.857  1.94     intact     intact                  3.77   2.32  6.09   control_level 3.09 cre_neg_like batch 
+ATAC_ctrl3 ctrl 43 193   1.04   0.689  1.54     intact     intact                  3.16   1.96  5.06 flanks_disagree 4.29 cre_neg_like batch 
+ATAC_ctrl4 ctrl 21  83   1.19   0.677  2.01     intact     intact                  3.59   1.93  6.49   control_level 3.99 cre_neg_like batch 
+ATAC_ctrl5 ctrl 17  57   1.42   0.751  2.55     intact     intact                  4.23   2.12   8.1   control_level 4.48 cre_neg_like batch 
+ATAC_ctrl6 ctrl  8  75  0.466   0.191 0.994    deleted unresolved partly_resolved  1.51  0.593   3.4    mutant_level  2.9 cre_neg_like batch 
+ ATAC_mut1  mut 28 222  0.581   0.365 0.899 unresolved unresolved      too_sparse  3.09   1.59  6.14         between 5.43 cre_neg_like batch 
+ ATAC_mut2  mut  8  99  0.372   0.154 0.783    deleted    deleted                  1.18  0.459  2.67    mutant_level 13.3     cre_like batch 
+ ATAC_mut3  mut  2  75  0.123  0.0145 0.468    deleted    deleted                 0.349 0.0402  1.39    mutant_level   13     cre_like batch 
+ ATAC_mut4  mut  3  83  0.167  0.0333 0.515    deleted    deleted                 0.478 0.0927  1.55    mutant_level 15.6     cre_like batch 
+ ATAC_mut5  mut  3  67  0.206  0.0411 0.642    deleted    deleted                 0.609  0.118  1.99    mutant_level 12.7     cre_like batch 
+ ATAC_mut6  mut  1  92 0.0501 0.00125 0.291    deleted    deleted                 0.135 0.0033 0.814 flanks_disagree 13.3     cre_like batch 
+== CTCF|adult|bigwig
+CTCF_NEB_260417_i31_adult_ctrl2 ctrl 12 58  0.89   0.319  2.53 unresolved unresolved too_sparse  4.76    1.35   21 control_level  1.9 cre_neg_like batch F
+CTCF_PCI_260417_i25_adult_ctrl1 ctrl 10 43  1.12   0.395  3.14 unresolved unresolved too_sparse  5.35    1.42 24.4 control_level 1.95 cre_neg_like batch M
+ CTCF_NEB_260417_i32_adult_mut2  mut  3 51  0.27  0.0497 0.968 unresolved unresolved too_sparse  2.41   0.184  130  mutant_level 15.1     cre_like batch F
+ CTCF_PCI_260417_i26_adult_mut1  mut  1 41 0.112 0.00265 0.746    deleted    deleted            0.415 0.00771 5.43  mutant_level   10     cre_like batch M
+== DNMT3A|adult|bigwig
+DNMT3A_260430_i14_adult_mut mut 0 12 NaN NaN NaN no_reference no_reference no_same_mark_control NaN NaN NaN no_reference 7.46  group 
+== EZH2|adult|bigwig
+  EZH2_260430_i1_adult_ctrl ctrl 5 23 0.625    0.14 2.58 unresolved unresolved too_sparse 4.67  0.683 51.6    unresolved 2.99 cre_neg_like group M
+EZH2_260522_i29_adult_ctrl1 ctrl 5  9  2.57   0.521 11.6     intact     intact            11.9   1.55  136 control_level 1.76 cre_neg_like batch F
+EZH2_260522_i31_adult_ctrl2 ctrl 3 14 0.686   0.106 3.27 unresolved unresolved too_sparse 4.61  0.463 58.6    unresolved 2.38 cre_neg_like batch F
+   EZH2_260430_i2_adult_mut  mut 1 20 0.177 0.00397 1.36 unresolved unresolved too_sparse 1.15  0.014 94.1    unresolved 14.3     cre_like group M
+ EZH2_260522_i30_adult_mut1  mut 0 13     0       0 1.37 unresolved unresolved too_sparse    0      0 13.3    unresolved 15.9     cre_like batch F
+ EZH2_260522_i32_adult_mut2  mut 1 10 0.354 0.00758 2.97 unresolved unresolved too_sparse  3.3 0.0382  267    unresolved 10.5     cre_like batch F
+== GST-MeCP2|P12|counts
+GST_260404_i17_P12_ctrl1 ctrl 65 254 0.941  0.618  1.44  intact  intact   6.65  3.59 13.1 control_level 3.69 cre_neg_like batch 
+GST_260404_i19_P12_ctrl2 ctrl 56 206  1.06  0.696  1.62  intact  intact   7.07  3.76 14.1 control_level 2.67 cre_neg_like batch 
+ GST_260404_i18_P12_mut1  mut  8 155 0.196 0.0811 0.412 deleted deleted    1.8 0.534 6.41  mutant_level 11.7     cre_like batch 
+ GST_260404_i20_P12_mut2  mut  6 209 0.109 0.0387 0.251 deleted deleted  0.556 0.156 1.87  mutant_level 11.4     cre_like batch 
+== GST-MeCP2|P13|counts
+GST_260226_i27_P13_ctrl1 ctrl 25 115 0.885  0.516  1.48     intact     intact             4.12  2.18 7.77 control_level 2.62 cre_neg_like batch F
+GST_260226_i29_P13_ctrl2 ctrl 20  62  1.43  0.778  2.56     intact     intact             6.12  3.02 12.2 control_level 1.81 cre_neg_like batch F
+GST_260226_i31_P13_ctrl3 ctrl 20  94 0.868   0.48  1.51     intact     intact             4.03  2.03 7.89 control_level 2.62 cre_neg_like batch M
+GST_260226_i33_P13_ctrl4 ctrl 23  80  1.26  0.714  2.17     intact     intact             5.45   2.8 10.5 control_level 3.19 cre_neg_like batch M
+GST_260226_i35_P13_ctrl5 ctrl 19  98 0.773  0.423  1.36 unresolved unresolved too_sparse  3.68  1.83 7.24 control_level 2.98 cre_neg_like batch F
+ GST_260226_i28_P13_mut1  mut  4  91 0.184 0.0482 0.506    deleted    deleted            0.802 0.195 2.46  mutant_level 9.75     cre_like batch M
+ GST_260226_i30_P13_mut2  mut  6 101 0.249 0.0872 0.584    deleted    deleted             1.17 0.371 3.14  mutant_level 11.2     cre_like batch F
+ GST_260226_i32_P13_mut3  mut  4  83 0.202 0.0528 0.557    deleted    deleted            0.897 0.218 2.76  mutant_level 10.6     cre_like batch M
+ GST_260226_i34_P13_mut4  mut  3  84  0.15 0.0298 0.468    deleted    deleted            0.633 0.119 2.18  mutant_level 8.97     cre_like batch F
+ GST_260226_i36_P13_mut5  mut  8 115 0.292   0.12 0.621    deleted    deleted             1.47 0.534  3.7  mutant_level 11.9     cre_like batch F
+== GST-MeCP2|adult|counts
+GST_250724_i41_adult_ctrl1 ctrl 13  73  0.782   0.388  1.47 unresolved unresolved too_sparse  4.44   2.02 9.25 control_level 3.04 cre_neg_like batch F
+GST_250724_i43_adult_ctrl2 ctrl  9  64   0.61   0.262  1.27 unresolved unresolved too_sparse  3.51   1.39 8.01 control_level 2.38 cre_neg_like batch F
+ GST_250917_i1_adult_ctrl1 ctrl 18  79   1.02   0.561  1.78     intact     intact             5.68   2.83 11.1 control_level 2.96 cre_neg_like batch M
+ GST_250917_i3_adult_ctrl2 ctrl 14  69  0.901   0.457  1.67     intact     intact             5.06   2.35 10.4 control_level 3.08 cre_neg_like batch M
+ GST_250917_i5_adult_ctrl3 ctrl 36 131   1.29   0.829  1.97     intact     intact             6.85   3.92   12 control_level 3.51 cre_neg_like batch M
+ GST_250917_i7_adult_ctrl4 ctrl 27 130  0.918   0.562  1.46     intact     intact             5.18   2.84 9.37 control_level 3.44 cre_neg_like batch F
+ GST_250917_i9_adult_ctrl5 ctrl 32 109   1.38   0.868  2.16     intact     intact             7.32    4.1   13 control_level  4.1 cre_neg_like batch F
+GST_260404_i21_adult_ctrl1 ctrl 28 138  0.892   0.551  1.41     intact     intact             5.06    2.8  9.1 control_level  2.3 cre_neg_like group M
+ GST_250724_i42_adult_mut1  mut  0  35      0       0 0.504    deleted    deleted                0      0 2.81  mutant_level 9.67     cre_like batch F
+ GST_250724_i44_adult_mut2  mut  4  61  0.294  0.0766 0.808 unresolved unresolved too_sparse  1.74  0.425 5.26  mutant_level 9.72     cre_like batch F
+ GST_250917_i10_adult_mut5  mut  2  95 0.0943  0.0112 0.357    deleted    deleted             0.49 0.0556    2  mutant_level 11.8     cre_like batch F
+  GST_250917_i2_adult_mut1  mut  1  51 0.0878 0.00217  0.52    deleted    deleted            0.471 0.0113 2.97  mutant_level 9.34     cre_like batch M
+  GST_250917_i4_adult_mut2  mut  3 110  0.122  0.0246 0.374    deleted    deleted            0.643  0.123 2.15  mutant_level 13.4     cre_like batch M
+  GST_250917_i6_adult_mut3  mut  9 130   0.31   0.136 0.624    deleted    deleted             2.05  0.803 4.84  mutant_level 13.6     cre_like batch M
+  GST_250917_i8_adult_mut4  mut  5 126  0.178   0.056 0.436    deleted    deleted            0.987  0.289 2.71  mutant_level 15.8     cre_like batch F
+ GST_260404_i22_adult_mut1  mut  5 115  0.195  0.0612 0.479    deleted    deleted              1.1  0.322 3.03  mutant_level 7.72     cre_like group M
+== H2AK119ub_WTdev|P12|counts
+H2AK119ub_WTdev_early1 wt_dev  2 36  0.35 0.0384 1.54 unresolved unresolved too_sparse NaN NaN NaN no_reference 9.46  group 
+H2AK119ub_WTdev_early2 wt_dev 11 48  2.18  0.829 5.55     intact     intact            NaN NaN NaN no_reference 8.24  group 
+H2AK119ub_WTdev_early3 wt_dev  7 56 0.868   0.29 2.33 unresolved unresolved too_sparse NaN NaN NaN no_reference   14  group 
+H2AK119ub_WTdev_early4 wt_dev  5 41 0.854  0.236 2.54 unresolved unresolved too_sparse NaN NaN NaN no_reference 9.92  group 
+== H2AK119ub_WTdev|adult|counts
+H2AK119ub_WTdev_late1 wt_dev  4  62 0.686 0.166 2.13 unresolved unresolved too_sparse NaN NaN NaN no_reference 14.6  group 
+H2AK119ub_WTdev_late2 wt_dev 10  84  1.58 0.613 3.87     intact     intact            NaN NaN NaN no_reference 19.3  group 
+H2AK119ub_WTdev_late3 wt_dev  8 105 0.808 0.294 2.04 unresolved unresolved too_sparse NaN NaN NaN no_reference 53.2  group 
+H2AK119ub_WTdev_late4 wt_dev  4  45  1.01 0.243 3.19 unresolved unresolved too_sparse NaN NaN NaN no_reference 19.5  group 
+== H2AK119ub|P12|counts
+H2AK119ubEarlyCtrl1 ctrl 15  75  1.51   0.724     3     intact     intact              8.8   3.07 28.5 control_level 8.46 cre_neg_like batch F
+H2AK119ubEarlyCtrl2 ctrl  7  64 0.701   0.255  1.67 unresolved unresolved too_sparse  4.81   1.33 17.9 control_level 7.81 cre_neg_like batch F
+H2AK119ubEarlyCtrl3 ctrl  9  72 0.815   0.333   1.8 unresolved unresolved too_sparse   5.5   1.67 19.3 control_level 7.54 cre_neg_like batch M
+H2AK119ubEarlyCtrl4 ctrl 20 135  1.01   0.522  1.91     intact     intact             6.52   2.44 20.2 control_level 9.33 cre_neg_like batch F
+ H2AK119ubEarlyMut1  mut  2 116 0.117  0.0136 0.458    deleted    deleted            0.638 0.0569 4.55  mutant_level 28.2     cre_like batch F
+ H2AK119ubEarlyMut2  mut  1  56 0.121 0.00296  0.74    deleted    deleted            0.743 0.0154 6.84  mutant_level 31.4     cre_like batch F
+ H2AK119ubEarlyMut3  mut  3  57 0.357  0.0691  1.17 unresolved unresolved too_sparse  3.63  0.471 27.7    unresolved 28.3     cre_like batch M
+ H2AK119ubEarlyMut4  mut  0  35     0       0 0.786    deleted    deleted                0      0  5.8  mutant_level   33     cre_like batch F
+== H2AK119ub|adult|counts
+H2AK119ubLateCtrl1 ctrl 29 158   1.35   0.813  2.18     intact     intact                  6.02    3.02 12.4   control_level 14.4           cre_neg_like group 
+H2AK119ubLateCtrl2 ctrl 19  84   1.66   0.904  2.93     intact     intact                  7.42    3.41 16.3   control_level 16.7           cre_neg_like group 
+H2AK119ubLateCtrl3 ctrl 11 132  0.514   0.241     1 unresolved unresolved      too_sparse  2.73    1.11 6.53         between 38.6               cre_like batch 
+H2AK119ubLateCtrl4 ctrl 13  82   1.09   0.533  2.07     intact     intact                   5.2    2.18 12.2   control_level 20.2 marker_not_informative batch 
+H2AK119ubLateCtrl5 ctrl 16 127  0.829   0.439  1.48     intact unresolved partly_resolved  4.13    1.85 9.21   control_level 16.7           cre_neg_like batch 
+H2AK119ubLateCtrl6 ctrl 14 110  0.843   0.427  1.56     intact unresolved partly_resolved  4.17     1.8 9.55   control_level   20           cre_neg_like batch 
+ H2AK119ubLateMut1  mut  1  75 0.0906 0.00224 0.534    deleted    deleted                 0.397 0.00927 2.69    mutant_level 24.4               cre_like group 
+ H2AK119ubLateMut2  mut  3  63  0.324  0.0639  1.02 unresolved unresolved      too_sparse   1.7     0.3 6.54 flanks_disagree 27.9               cre_like group 
+ H2AK119ubLateMut3  mut  6 121  0.337   0.118 0.784    deleted    deleted                  2.04   0.585 6.57    mutant_level 38.6 marker_not_informative batch 
+ H2AK119ubLateMut4  mut  3  86  0.237  0.0471 0.739    deleted    deleted                  1.18   0.209  4.5    mutant_level 41.4 marker_not_informative batch 
+ H2AK119ubLateMut5  mut  1  79  0.086 0.00213 0.506    deleted    deleted                 0.373 0.00872 2.53    mutant_level   29               cre_like batch 
+ H2AK119ubLateMut6  mut  1  68 0.0999 0.00247 0.591    deleted    deleted                 0.445  0.0104 3.02    mutant_level 31.2               cre_like batch 
+== H2AZac|P12|counts
+H2AZac_early_ctrl1 ctrl 20 122  0.87  0.455  1.63     intact     intact                  3.75   1.82 7.77   control_level 10.5 marker_not_informative batch M
+H2AZac_early_ctrl2 ctrl  7  61  0.59  0.215   1.4 unresolved unresolved      too_sparse  2.63  0.887 6.92      unresolved 24.4 marker_not_informative batch F
+H2AZac_early_ctrl3 ctrl 13  59   1.3  0.602  2.66     intact     intact                  5.04   2.14 11.5   control_level 21.1 marker_not_informative batch F
+H2AZac_early_ctrl4 ctrl 16  71  1.36  0.671  2.66     intact     intact                  5.16   2.33 11.2   control_level 20.1 marker_not_informative batch F
+ H2AZac_early_mut1  mut  3  73  0.23 0.0448  0.74    deleted    deleted                 0.929  0.168 3.41    mutant_level 19.8 marker_not_informative batch M
+ H2AZac_early_mut2  mut  2  54 0.207 0.0238 0.828    deleted unresolved partly_resolved 0.829   0.09 3.69    mutant_level 27.8 marker_not_informative batch F
+ H2AZac_early_mut3  mut  8 163 0.274   0.11 0.598 unresolved    deleted partly_resolved  1.22   0.41 3.52 flanks_disagree 14.7 marker_not_informative batch M
+ H2AZac_early_mut4  mut  3  61 0.275 0.0534 0.892    deleted unresolved partly_resolved  1.15  0.207 4.24    mutant_level 27.2 marker_not_informative batch F
+ H2AZac_early_mut5  mut  2  61 0.183 0.0212 0.729    deleted    deleted                 0.719 0.0784 3.19    mutant_level 27.5 marker_not_informative batch M
+== H2AZac|adult|counts
+H2AZac_adult_ctrl1 ctrl 11  43  1.29  0.577  2.69     intact     intact                  4.13  1.71 9.36   control_level  6.4 cre_neg_like batch M
+H2AZac_adult_ctrl2 ctrl 22 124 0.835  0.471  1.43     intact     intact                  2.87  1.49 5.45   control_level 8.76 cre_neg_like batch F
+H2AZac_adult_ctrl3 ctrl 26 108  1.26  0.729  2.12     intact     intact                  3.89  2.07 7.26 flanks_disagree 7.32 cre_neg_like batch M
+H2AZac_adult_ctrl4 ctrl  5  34 0.709  0.211  1.89    deleted unresolved partly_resolved  2.38 0.668 6.84 flanks_disagree 10.7 cre_neg_like batch F
+H2AZac_adult_ctrl5 ctrl 11  80 0.634  0.291  1.27 unresolved unresolved      too_sparse  2.22 0.949 4.87      unresolved 5.11 cre_neg_like batch F
+H2AZac_adult_ctrl6 ctrl 18  69  1.35  0.715  2.46     intact     intact                  4.21  2.05 8.45   control_level  6.3 cre_neg_like batch F
+ H2AZac_adult_mut1  mut  3  62 0.238 0.0469 0.756 unresolved    deleted partly_resolved 0.753 0.141 2.61    mutant_level 16.8     cre_like batch F
+ H2AZac_adult_mut2  mut  7  45 0.766  0.283  1.78 unresolved unresolved      too_sparse  3.07  1.03 8.14 flanks_disagree 19.2     cre_like batch F
+ H2AZac_adult_mut3  mut  3  70 0.211 0.0417 0.666    deleted    deleted                 0.652 0.122 2.25    mutant_level 19.6     cre_like batch M
+ H2AZac_adult_mut4  mut  0  33     0      0 0.597    deleted    deleted                     0     0 1.89 flanks_disagree 28.9     cre_like batch F
+ H2AZac_adult_mut5  mut  6  82  0.36  0.125 0.854 unresolved unresolved      too_sparse  1.24 0.393 3.32    mutant_level 19.3     cre_like batch M
+ H2AZac_adult_mut6  mut  7 128 0.269  0.103 0.598 unresolved    deleted partly_resolved  0.84 0.291 2.15    mutant_level 17.5     cre_like batch F
+== H2AZub|P12|counts
+H2AZub_early_ctrl1 ctrl 16 109  0.71  0.361  1.34 unresolved unresolved too_sparse  3.31  1.54 6.96 control_level 3.38 cre_neg_like batch M
+H2AZub_early_ctrl2 ctrl 18  92  1.06  0.549  1.96     intact     intact             4.41   2.1 9.14 control_level 6.61 cre_neg_like batch F
+H2AZub_early_ctrl3 ctrl 17  81  1.16  0.591  2.18     intact     intact             4.73  2.22 9.94 control_level 4.82 cre_neg_like batch F
+H2AZub_early_ctrl4 ctrl 15  69   1.2  0.591  2.33     intact     intact              4.9  2.21 10.6 control_level 5.95 cre_neg_like batch F
+ H2AZub_early_mut1  mut  5 127 0.209 0.0645 0.532    deleted    deleted             0.85 0.237 2.53  mutant_level 14.2     cre_like batch M
+ H2AZub_early_mut2  mut  2  68 0.156 0.0182 0.615    deleted    deleted            0.626 0.069 2.71  mutant_level 21.3     cre_like batch M
+ H2AZub_early_mut3  mut  3  78 0.205 0.0402 0.652    deleted    deleted            0.844 0.155 3.02  mutant_level 15.5     cre_like batch F
+ H2AZub_early_mut4  mut  4  81 0.263 0.0677 0.737    deleted    deleted             1.14 0.271 3.67  mutant_level 18.1     cre_like batch F
+ H2AZub_early_mut5  mut  6  97 0.329  0.113 0.788    deleted    deleted             1.56 0.479 4.47  mutant_level 18.8     cre_like batch M
+== H2AZub|adult|counts
+H2AZub_adult_ctrl1 ctrl 17 102  0.663   0.354  1.18 unresolved unresolved too_sparse   6.8   2.83 17.1 control_level 2.49 cre_neg_like batch F
+H2AZub_adult_ctrl2 ctrl 16  56   1.26   0.647  2.36     intact     intact             11.7   4.67   30 control_level 3.35 cre_neg_like batch F
+H2AZub_adult_ctrl3 ctrl 19  65   1.31   0.704  2.34     intact     intact             11.9   4.98 29.8 control_level 2.69 cre_neg_like batch M
+H2AZub_adult_ctrl4 ctrl 19  64   1.33   0.716  2.38     intact     intact             12.1   5.05 30.3 control_level 2.37 cre_neg_like batch F
+H2AZub_adult_ctrl5 ctrl 21  88   1.03   0.575  1.78     intact     intact             9.74   4.19 23.9 control_level 2.96 cre_neg_like batch M
+H2AZub_adult_ctrl6 ctrl 18  97  0.756   0.409  1.34 unresolved unresolved too_sparse  7.57   3.18 18.9 control_level 3.66 cre_neg_like batch F
+ H2AZub_adult_mut1  mut  2  80  0.107  0.0126 0.412    deleted    deleted             1.02  0.104 5.27  mutant_level 13.4     cre_like batch F
+ H2AZub_adult_mut2  mut  2  47  0.183  0.0212 0.717    deleted    deleted             1.92  0.193   10  mutant_level 11.3     cre_like batch F
+ H2AZub_adult_mut3  mut  0  57      0       0 0.293    deleted    deleted                0      0 2.83  mutant_level 10.1     cre_like batch M
+ H2AZub_adult_mut4  mut  1  69 0.0622 0.00154 0.368    deleted    deleted            0.546 0.0123 4.06  mutant_level 13.7     cre_like batch F
+ H2AZub_adult_mut5  mut  4  80  0.215   0.056 0.591    deleted    deleted             2.73  0.552 11.8  mutant_level 13.9     cre_like batch M
+ H2AZub_adult_mut6  mut  1  75 0.0572 0.00142 0.337    deleted    deleted            0.493 0.0111 3.66  mutant_level 15.5     cre_like batch F
+== H2AZ|P12|counts
+H2AZ_early_ctrl1 ctrl 33 115   2.45     1.3  4.67     intact     intact                  11.7   5.42 27.4 above_controls 12.1 marker_not_informative batch M
+H2AZ_early_ctrl2 ctrl  9  88  0.468   0.193  1.03 unresolved unresolved      too_sparse  4.18   1.45 11.8  control_level   20 marker_not_informative batch F
+H2AZ_early_ctrl3 ctrl  3  49  0.294  0.0566 0.972    deleted unresolved partly_resolved   2.5  0.427 10.1   mutant_level 24.1 marker_not_informative batch F
+H2AZ_early_ctrl4 ctrl  9  42    1.2    0.48  2.73 unresolved     intact partly_resolved  8.76   2.95 25.3  control_level 24.9 marker_not_informative batch F
+ H2AZ_early_mut1  mut  4 115  0.189  0.0488 0.533    deleted    deleted                   1.7  0.347 7.33   mutant_level 15.5 marker_not_informative batch M
+ H2AZ_early_mut2  mut  2 102  0.107  0.0124 0.419    deleted    deleted                 0.752 0.0767 3.86   mutant_level 16.6 marker_not_informative batch M
+ H2AZ_early_mut3  mut  1  61 0.0893 0.00218 0.543    deleted    deleted                 0.634 0.0142 4.72   mutant_level   22 marker_not_informative batch F
+ H2AZ_early_mut4  mut  2  73  0.149  0.0173 0.591    deleted    deleted                  1.15  0.117 5.93   mutant_level 24.6 marker_not_informative batch F
+ H2AZ_early_mut5  mut  1  58 0.0939 0.00229 0.572    deleted    deleted                 0.672 0.0151 5.02   mutant_level 25.2 marker_not_informative batch M
+== H2AZ|adult|counts
+H2AZ_adult_ctrl1 ctrl 7 33  1.36    0.45  3.69     intact     intact                       7   1.64 34.1   control_level   28 cre_neg_like group 
+H2AZ_adult_ctrl2 ctrl 6 39 0.902   0.279  2.51 unresolved unresolved         too_sparse 5.08   1.13 25.5   control_level 22.8 cre_neg_like batch 
+H2AZ_adult_ctrl3 ctrl 9 62  0.81   0.303  2.02 unresolved unresolved         too_sparse 4.79   1.27 21.9   control_level 26.6 cre_neg_like batch 
+H2AZ_adult_ctrl4 ctrl 6 34  1.07    0.33  3.02 unresolved unresolved         too_sparse 5.82   1.28 29.3   control_level 17.4 cre_neg_like group 
+H2AZ_adult_ctrl5 ctrl 0 33     0       0 0.766    deleted    deleted control_not_intact    0      0 6.32    mutant_level 18.6 cre_neg_like batch 
+ H2AZ_adult_mut1  mut 0 14     0       0  1.94    deleted unresolved    partly_resolved    0      0 13.9 flanks_disagree   58     cre_like group 
+ H2AZ_adult_mut2  mut 0 28     0       0 0.911    deleted unresolved    partly_resolved    0      0 5.92    mutant_level 60.5     cre_like batch 
+ H2AZ_adult_mut3  mut 1 27 0.222 0.00524  1.47 unresolved unresolved         too_sparse  1.3 0.0238 16.9      unresolved 43.7     cre_like batch 
+ H2AZ_adult_mut4  mut 3 34 0.529  0.0977  1.87 unresolved unresolved         too_sparse 8.65  0.656  458 flanks_disagree 34.4     cre_like batch 
+ H2AZ_adult_mut5  mut 0 29     0       0 0.878 unresolved unresolved         too_sparse    0      0 5.66    mutant_level 31.7     cre_like batch 
+== H3K27ac|P12|counts
+H3K27acEarlyCtrl1 ctrl 12  91  0.972   0.449  1.96     intact unresolved partly_resolved  6.79   2.27 22.6   control_level 6.69 marker_not_informative batch F
+H3K27acEarlyCtrl2 ctrl 16 143  0.765   0.387  1.45 unresolved unresolved      too_sparse  5.76   2.08 18.3   control_level 6.98 marker_not_informative batch F
+H3K27acEarlyCtrl3 ctrl 16 101   1.24   0.623  2.37     intact     intact                  8.16   2.92   26   control_level 10.3 marker_not_informative batch M
+H3K27acEarlyCtrl4 ctrl 14  95   1.12   0.544  2.19     intact     intact                  7.59   2.63 24.6   control_level 11.7 marker_not_informative batch F
+ H3K27acEarlyMut1  mut  1  81 0.0915 0.00225 0.549    deleted    deleted                 0.563 0.0118 5.15    mutant_level 9.84 marker_not_informative batch F
+ H3K27acEarlyMut2  mut  2  70  0.212  0.0246 0.835 unresolved unresolved      too_sparse  1.71  0.151 12.2 flanks_disagree 8.42 marker_not_informative batch F
+ H3K27acEarlyMut3  mut  2 104  0.143  0.0166 0.556    deleted    deleted                 0.986 0.0878 7.01    mutant_level 13.2 marker_not_informative batch M
+ H3K27acEarlyMut4  mut  1  54  0.137 0.00336 0.834 unresolved unresolved      too_sparse 0.944 0.0196 8.69    mutant_level 13.1 marker_not_informative batch F
+== H3K27ac|adult|counts
+H3K27acLateCtrl1 ctrl  2 25 0.516  0.0568  2.24 unresolved unresolved too_sparse  1.88   0.196 8.91      unresolved 4.28 cre_neg_like group 
+H3K27acLateCtrl2 ctrl  5 37 0.905   0.258  2.58 unresolved unresolved too_sparse  3.18   0.843 9.98      unresolved 2.96 cre_neg_like batch 
+H3K27acLateCtrl3 ctrl 10 64  1.09    0.44   2.5 unresolved unresolved too_sparse  3.67    1.39 9.31   control_level  3.1 cre_neg_like batch 
+H3K27acLateCtrl4 ctrl  9 68 0.865   0.339  2.03 unresolved unresolved too_sparse  3.11    1.13 8.06   control_level 2.59 cre_neg_like batch 
+H3K27acLateCtrl5 ctrl  9 44  1.53   0.586  3.65     intact     intact             4.81    1.72 12.7   control_level  2.9 cre_neg_like batch 
+ H3K27acLateMut1  mut  2 22 0.618  0.0677  2.71 unresolved unresolved too_sparse  2.33   0.238 11.5      unresolved 7.39     cre_like group 
+ H3K27acLateMut2  mut  1 81 0.084 0.00204 0.519    deleted    deleted            0.236 0.00548 1.62    mutant_level 7.47     cre_like batch 
+ H3K27acLateMut3  mut  3 83 0.246  0.0473 0.814 unresolved unresolved too_sparse 0.808   0.142 3.16 flanks_disagree  8.4     cre_like batch 
+ H3K27acLateMut4  mut  1 63 0.108 0.00262 0.672    deleted    deleted            0.325 0.00752 2.24    mutant_level  7.9     cre_like batch 
+ H3K27acLateMut5  mut  7 80 0.595   0.215  1.43 unresolved unresolved too_sparse  3.11   0.898 10.7 flanks_disagree 6.33     cre_like batch 
+== H3K27me1|adult|counts
+H3K27me1LateCtrl1 ctrl 50 142 0.963  0.659  1.39  intact  intact   4.43  2.89  6.72 control_level  1.38 cre_neg_like batch 
+H3K27me1LateCtrl2 ctrl 64 177 0.995  0.705  1.39  intact  intact   4.55  3.07   6.7 control_level  1.72 cre_neg_like batch 
+H3K27me1LateCtrl3 ctrl 70 219 0.839  0.603  1.16  intact  intact   4.02  2.76  5.85 control_level  0.37 cre_neg_like batch 
+H3K27me1LateCtrl4 ctrl 89 214  1.22   0.89  1.65  intact  intact   5.23  3.65  7.48 control_level 0.786 cre_neg_like batch 
+ H3K27me1LateMut1  mut 22 195 0.311  0.186 0.497 deleted deleted    1.6   0.9  2.76  mutant_level  4.04     cre_like batch 
+ H3K27me1LateMut2  mut 11 240 0.126 0.0613 0.235 deleted deleted  0.501 0.234 0.981 below_mutants   5.9     cre_like batch 
+ H3K27me1LateMut3  mut 21 269 0.215  0.128 0.344 deleted deleted  0.974 0.546  1.68  mutant_level  2.44     cre_like batch 
+ H3K27me1LateMut4  mut 19 214 0.245  0.142 0.401 deleted deleted   1.16 0.633  2.04  mutant_level  2.85     cre_like batch 
+== H3K27me3|P12|counts
+H3K27me3EarlyCtrl1 ctrl 15 84 0.843  0.388  1.78 unresolved unresolved      too_sparse 5.45 1.65 23.2   control_level 19.5 cre_neg_like batch F
+H3K27me3EarlyCtrl2 ctrl 11 81 0.567  0.242  1.25 unresolved unresolved      too_sparse 4.14 1.17 18.3   control_level   29 cre_neg_like batch F
+H3K27me3EarlyCtrl3 ctrl 11 27  2.46  0.985   5.8     intact     intact                 12.4 3.29 56.4   control_level 61.9 cre_neg_like batch M
+H3K27me3EarlyCtrl4 ctrl  3 10  1.56  0.262  6.43 unresolved unresolved      too_sparse 9.15 1.14   61   control_level 60.7 cre_neg_like batch F
+ H3K27me3EarlyMut1  mut  4 67 0.301 0.0758 0.883 unresolved unresolved      too_sparse  NaN  NaN  NaN    no_reference  130     cre_like batch F
+ H3K27me3EarlyMut2  mut  0 17     0      0  1.29 unresolved unresolved      too_sparse    0    0 10.1      unresolved  200     cre_like batch F
+ H3K27me3EarlyMut3  mut  0 21     0      0  1.02    deleted unresolved partly_resolved    0    0 7.76 flanks_disagree  194     cre_like batch M
+ H3K27me3EarlyMut4  mut  0 17     0      0  1.29 unresolved unresolved      too_sparse    0    0 10.1      unresolved  267     cre_like batch F
+== H3K27me3|adult|counts
+H3K27me3LateCtrl1 ctrl 1  4  1.44  0.0234 20.9 unresolved unresolved too_sparse 8.25 0.0842 666   unresolved 65.7 cre_neg_like group 
+H3K27me3LateCtrl2 ctrl 0  2     0       0 30.9 unresolved unresolved too_sparse    0      0 663   unresolved  223     cre_like group 
+H3K27me3LateCtrl3 ctrl 1 12 0.312 0.00587 3.86 unresolved unresolved too_sparse 2.75 0.0324 222   unresolved 68.3 cre_neg_like batch 
+H3K27me3LateCtrl4 ctrl 3  9     3   0.278 40.6 unresolved unresolved too_sparse   11  0.729 594   unresolved 63.5 cre_neg_like batch 
+ H3K27me3LateMut1  mut 0  3     0       0 16.3 unresolved unresolved too_sparse    0      0 403   unresolved  112     cre_like group 
+ H3K27me3LateMut2  mut 0  5     0       0 8.01 unresolved unresolved too_sparse    0      0 226   unresolved  142     cre_like group 
+ H3K27me3LateMut3  mut 0  9     0       0 3.97 unresolved unresolved too_sparse    0      0 108   unresolved  200     cre_like batch 
+ H3K27me3LateMut4  mut 1 16 0.338 0.00672 3.49 unresolved unresolved too_sparse  NaN    NaN NaN no_reference  130     cre_like batch 
+== H3K36me2|adult|bigwig
+H3K36me2_260221_i14_adult_ctrl1 ctrl 7 62  2.67   0.852 7.69     intact     intact             3.74   1.07   13 flanks_disagree  0.97 cre_neg_like batch 
+H3K36me2_260221_i16_adult_ctrl2 ctrl 1 41 0.413 0.00969 2.76 unresolved unresolved too_sparse 0.808 0.0175 6.57      unresolved 0.761 cre_neg_like batch 
+H3K36me2_260221_i18_adult_ctrl3 ctrl 1 53 0.307 0.00724 2.03 unresolved unresolved too_sparse 0.625 0.0136 5.04      unresolved  0.77 cre_neg_like batch 
+H3K36me2_260221_i20_adult_ctrl4 ctrl 1 38  0.45  0.0105 3.02 unresolved unresolved too_sparse 0.872 0.0189 7.11      unresolved 0.725 cre_neg_like batch 
+H3K36me2_260221_i21_adult_ctrl4 ctrl 2 46 0.767  0.0834 3.41 unresolved unresolved too_sparse  1.44  0.142 7.89      unresolved  1.81     cre_like batch 
+H3K36me2_260221_i22_adult_ctrl5 ctrl 3 66 0.795   0.144  2.9 unresolved unresolved too_sparse  1.51  0.244 6.82      unresolved 0.614 cre_neg_like batch 
+H3K36me2_260221_i24_adult_ctrl6 ctrl 4 40  2.04   0.469 6.82     intact     intact             3.31  0.676 13.7      unresolved 0.813 cre_neg_like batch 
+ H3K36me2_260221_i15_adult_mut1  mut 1 71 0.256 0.00609 1.67 unresolved unresolved too_sparse 0.378 0.0081 3.21      unresolved  2.63     cre_like batch 
+ H3K36me2_260221_i17_adult_mut2  mut 2 37 0.984   0.107 4.35 unresolved unresolved too_sparse  2.11  0.193 13.4      unresolved   1.7     cre_like batch 
+ H3K36me2_260221_i19_adult_mut3  mut 1 37 0.492  0.0115 3.28 unresolved unresolved too_sparse 0.878 0.0186 7.58      unresolved  2.17     cre_like batch 
+ H3K36me2_260221_i23_adult_mut5  mut 2 41 0.888   0.097  3.9 unresolved unresolved too_sparse  1.86  0.171 11.8      unresolved  2.23     cre_like batch 
+ H3K36me2_260221_i25_adult_mut6  mut 1 46 0.396 0.00933 2.62 unresolved unresolved too_sparse 0.674 0.0143 5.78      unresolved  1.81     cre_like batch 
+== H3K36me3|adult|bigwig
+H3K36me3_260221_i37_adult_ctrl1 ctrl 61 148  0.842  0.594   1.18  intact  intact  4.47  2.99  6.65   control_level  7.6 cre_neg_like batch M
+H3K36me3_260221_i39_adult_ctrl2 ctrl 49 143  0.677  0.465  0.974  intact  intact  3.71  2.42  5.65 flanks_disagree 9.18 cre_neg_like batch M
+H3K36me3_260221_i41_adult_ctrl3 ctrl 58  90   1.43  0.982   2.08  intact  intact  6.98  4.54  10.7   control_level 14.3 cre_neg_like batch M
+H3K36me3_260221_i43_adult_ctrl4 ctrl 66 103   1.44      1   2.04  intact  intact  6.94   4.6  10.4 flanks_disagree 7.53 cre_neg_like batch F
+H3K36me3_260221_i45_adult_ctrl5 ctrl 70 139   1.08   0.77    1.5  intact  intact  5.46  3.69  8.05   control_level 7.89 cre_neg_like batch F
+H3K36me3_260221_i47_adult_ctrl6 ctrl 39 101  0.791  0.519   1.19  intact  intact  4.18  2.61  6.61   control_level 9.47 cre_neg_like batch F
+ H3K36me3_260221_i38_adult_mut1  mut 24 142  0.357  0.217  0.565 deleted deleted  2.23  1.27  3.84         between 68.4     cre_like batch M
+ H3K36me3_260221_i40_adult_mut2  mut 15 152  0.208  0.112  0.362 deleted deleted  1.09 0.557  2.01    mutant_level  108     cre_like batch M
+ H3K36me3_260221_i42_adult_mut3  mut 16 123  0.275   0.15  0.473 deleted deleted  1.52  0.79  2.79    mutant_level 86.7     cre_like batch M
+ H3K36me3_260221_i44_adult_mut4  mut  7 151 0.0979 0.0383   0.21 deleted deleted  0.45 0.171  1.01    mutant_level 56.1     cre_like batch F
+ H3K36me3_260221_i46_adult_mut5  mut 12 146  0.173 0.0865  0.318 deleted deleted  0.87 0.416  1.68    mutant_level 67.3     cre_like batch F
+ H3K36me3_260221_i48_adult_mut6  mut  0  88      0      0 0.0912 deleted deleted     0     0 0.425   below_mutants 32.7     cre_like batch F
+== H3K4me3|adult|bigwig
+ H3K4me3_260221_i1_adult_ctrl1 ctrl  1  1  3.58 0.0433  285 unresolved unresolved too_sparse NaN NaN NaN no_reference 34.4 marker_not_informative group M
+H3K4me3_260221_i26_adult_ctrl1 ctrl  0  2     0      0 18.6 unresolved unresolved too_sparse NaN NaN NaN no_reference 57.8 marker_not_informative group F
+H3K4me3_260404_i23_adult_ctrl1 ctrl  8 40 0.483  0.152 1.49 unresolved unresolved too_sparse NaN NaN NaN no_reference   47 marker_not_informative group M
+H3K4me3_260404_i24_adult_ctrl1 ctrl 11 26  2.02  0.655  6.3     intact     intact            NaN NaN NaN no_reference 65.2 marker_not_informative group M
+  H3K4me3_260430_i12_adult_mut  mut  0  5     0      0 4.09 unresolved unresolved too_sparse NaN NaN NaN no_reference 49.3                        group M
+== H3K4me3|adult|counts
+H3K4me3Ctrl1 ctrl 0  3     0       0  8.14 unresolved unresolved      too_sparse     0      0 80.2      unresolved 79.8 marker_not_informative group 
+H3K4me3Ctrl2 ctrl 4  7  2.23   0.392  10.9     intact unresolved partly_resolved  13.7   1.81  107   control_level 68.6 marker_not_informative group 
+H3K4me3Ctrl3 ctrl 4 15 0.827   0.163  3.51 unresolved unresolved      too_sparse   6.4  0.948   47      unresolved 71.3 marker_not_informative batch 
+H3K4me3Ctrl4 ctrl 6 21 0.893   0.218  3.49 unresolved unresolved      too_sparse  6.86    1.3 44.9   control_level 62.6 marker_not_informative batch 
+ H3K4me3Mut1  mut 0  9     0       0  1.93 unresolved unresolved      too_sparse     0      0 18.9      unresolved 97.8 marker_not_informative group 
+ H3K4me3Mut2  mut 1 26 0.126 0.00288 0.939 unresolved unresolved      too_sparse 0.885 0.0144 17.8 flanks_disagree 94.5 marker_not_informative batch 
+ H3K4me3Mut3  mut 2 37 0.178  0.0187 0.862 unresolved unresolved      too_sparse  1.89 0.0938  115 flanks_disagree 79.4 marker_not_informative batch 
+== JARID2|adult|bigwig
+  JARID2_260430_i5_adult_ctrl ctrl 4 21  4.95   0.433  253 unresolved unresolved too_sparse 8.95  0.796 450   unresolved 2.59 cre_neg_like group M
+JARID2_260522_i37_adult_ctrl1 ctrl 0 16     0       0 2.41 unresolved unresolved too_sparse    0      0 117   unresolved 2.14 cre_neg_like batch F
+JARID2_260522_i39_adult_ctrl2 ctrl 1 10 0.925  0.0171 10.9 unresolved unresolved too_sparse  4.7 0.0545 377   unresolved 3.35 cre_neg_like batch F
+   JARID2_260430_i6_adult_mut  mut 1 24 0.392 0.00795 3.83 unresolved unresolved too_sparse  NaN    NaN NaN no_reference 8.78     cre_like group M
+ JARID2_260522_i38_adult_mut1  mut 0 11     0       0 5.37 unresolved unresolved too_sparse    0      0 131   unresolved 8.27     cre_like batch F
+ JARID2_260522_i40_adult_mut2  mut 0 12     0       0 4.88 unresolved unresolved too_sparse    0      0 117   unresolved 9.35     cre_like batch F
+== RING1A|adult|bigwig
+RING1A_260430_i8_adult_mut mut 0 17 NaN NaN NaN no_reference no_reference no_same_mark_control NaN NaN NaN no_reference 20.7  group 
+== RING1B|adult|bigwig
+RING1B_260522_i41_adult_ctrl1 ctrl 2 18 0.333  0.0287 2.47 unresolved unresolved too_sparse  1.72  0.114 25.4 unresolved 4.38 cre_neg_like batch 
+RING1B_260522_i43_adult_ctrl2 ctrl 5 15     3   0.405 34.9 unresolved unresolved too_sparse  5.17  0.717 58.2 unresolved 2.69 cre_neg_like batch 
+ RING1B_260522_i42_adult_mut1  mut 1 10 0.471 0.00952 4.52 unresolved unresolved too_sparse   2.1 0.0243  173 unresolved 35.8     cre_like batch 
+ RING1B_260522_i44_adult_mut2  mut 1 21 0.224 0.00476 1.99 unresolved unresolved too_sparse 0.476 0.0058 41.1 unresolved 20.2     cre_like batch 
+== RING1B|adult|counts
+RING1B_260430_i9_ctrl ctrl 4 18 0.889   0.195 3.19 unresolved unresolved      too_sparse  1.93   0.387 7.86      unresolved 74.8 marker_not_informative group M
+RING1B_260810_i1_ctrl ctrl 7 42 0.533   0.168 1.56 unresolved unresolved      too_sparse  1.44   0.423 4.71      unresolved  193           cre_neg_like batch M
+RING1B_260810_i3_ctrl ctrl 7 16  2.16   0.633 6.77 unresolved     intact partly_resolved  3.79    1.02 13.3 flanks_disagree  283               cre_like batch F
+RING1B_260810_i5_ctrl ctrl 4 14  1.21   0.258 4.48 unresolved unresolved      too_sparse  2.48   0.484 10.4      unresolved  207           cre_neg_like batch F
+RING1B_260430_i10_mut  mut 1 24  0.17 0.00397 1.18 unresolved unresolved      too_sparse 0.281 0.00609 2.33      unresolved  116           cre_neg_like group M
+ RING1B_260810_i2_mut  mut 4 12  1.36   0.292 5.08 unresolved unresolved      too_sparse   4.4   0.743 23.4      unresolved  392 marker_not_informative batch M
+ RING1B_260810_i4_mut  mut 2  9 0.909  0.0896 4.86 unresolved unresolved      too_sparse  2.19   0.192 14.1      unresolved  407 marker_not_informative batch F
+ RING1B_260810_i6_mut  mut 2 33 0.248   0.027 1.11 unresolved unresolved      too_sparse  0.39  0.0376 2.25      unresolved  152           cre_neg_like batch F
+== SUZ12|adult|bigwig
+  SUZ12_260430_i3_adult_ctrl ctrl 2 13 0.615 0.0569 3.74 unresolved unresolved      too_sparse 2.85 0.184 42.1   unresolved 6.44     cre_like group M
+SUZ12_260522_i33_adult_ctrl1 ctrl 6 19  2.05  0.414 11.2     intact unresolved partly_resolved 5.84 0.904 62.7   unresolved 2.23 cre_neg_like batch F
+SUZ12_260522_i35_adult_ctrl2 ctrl 2 13 0.615 0.0569 3.74 unresolved unresolved      too_sparse 2.85 0.184 42.1   unresolved 1.79 cre_neg_like batch F
+   SUZ12_260430_i4_adult_mut  mut 0 18     0      0 1.27 unresolved unresolved      too_sparse    0     0 6.18   unresolved   46     cre_like group M
+ SUZ12_260522_i34_adult_mut1  mut 0  8     0      0 3.17 unresolved unresolved      too_sparse    0     0 21.4   unresolved 13.9     cre_like batch F
+ SUZ12_260522_i36_adult_mut2  mut 2 11 0.818 0.0768 4.75 unresolved unresolved      too_sparse  NaN   NaN  NaN no_reference 9.75     cre_like batch F
+                 group  n_ctrl  n_mut  pooled_mut_retB      lo    hi  ctrl_core  ctrl_flankB  mut_core  mut_flankB
+     ATAC|adult|counts       6      6            0.325   0.225 0.463        169          779        45         638
+     CTCF|adult|bigwig       2      2              0.2  0.0485 0.622         22          101         4          92
+     EZH2|adult|bigwig       3      3            0.165  0.0173 0.803         13           46         2          43
+  GST-MeCP2|P12|counts       2      2            0.146  0.0764 0.261        121          460        14         364
+  GST-MeCP2|P13|counts       5      5            0.221   0.135 0.353        107          449        25         474
+GST-MeCP2|adult|counts       8      8             0.18   0.116 0.271        177          793        29         723
+  H2AK119ub|P12|counts       4      4            0.154  0.0534 0.368         51          346         6         264
+H2AK119ub|adult|counts       6      6            0.207   0.111 0.364        102          693        15         492
+     H2AZac|P12|counts       4      5            0.244   0.133 0.432         56          313        18         412
+   H2AZac|adult|counts       6      6            0.305   0.186 0.487         93          458        26         420
+     H2AZub|P12|counts       4      5            0.236   0.133 0.403         66          351        20         451
+   H2AZub|adult|counts       6      6            0.105  0.0485 0.205        110          472        10         408
+       H2AZ|P12|counts       4      5            0.133  0.0596  0.27         54          294        10         409
+     H2AZ|adult|counts       4      5            0.182  0.0454  0.54         28          168         4         132
+    H3K27ac|P12|counts       4      4            0.144  0.0502 0.339         58          430         6         309
+  H3K27ac|adult|counts       5      5            0.289   0.141 0.567         35          238        14         329
+ H3K27me1|adult|counts       4      4            0.219   0.164  0.29        273          752        73         918
+   H3K27me3|P12|counts       4      4            0.166  0.0421 0.476         40          202         4         122
+ H3K27me3|adult|counts       4      4            0.164 0.00336  1.63          5           27         1          33
+ H3K36me2|adult|bigwig       7      5            0.549   0.192  1.39         19          346         7         232
+ H3K36me3|adult|bigwig       6      6            0.195   0.147 0.257        343          724        74         802
+  H3K4me3|adult|bigwig       4      1                0       0  4.09         20           69         0           5
+  H3K4me3|adult|counts       4      3            0.137  0.0243 0.535         14           46         3          72
+   JARID2|adult|bigwig       3      3              0.2 0.00414  1.91          5           47         1          47
+   RING1B|adult|bigwig       2      2            0.304  0.0292  1.79          7           33         2          31
+   RING1B|adult|counts       4      4            0.472   0.181  1.15         22           90         9          78
+    SUZ12|adult|bigwig       3      3            0.243  0.0248  1.26         10           45         2          37
+flag counts: {'': 120, 'too_sparse': 104, 'partly_resolved': 18, 'no_same_mark_control': 2, 'control_not_intact': 1}
+class2 counts by label:
+ class2  above_controls  below_mutants  between  control_level  flanks_disagree  mutant_level  no_reference  unresolved
+label                                                                                                                 
+ctrl                 1              0        1             74                7             3             4          29
+mut                  0              2        2              0               13            67             7          27
+wt_dev               0              0        0              0                0             0             8           0
+                       animal_group   labels  n_strata  mh_retention      lo    hi      state
+K36 mouse 3192 (F, prep label ctrl)     ctrl         2          1.06   0.775  1.44     intact
+ K36 mouse 3193 (F, prep label mut) ctrl,mut         2          0.13  0.0664 0.255    deleted
+ K36 mouse 3194 (F, prep label mut)      mut         2        0.0297 0.00466  0.19    deleted
+K36 mouse 3196 (F, prep label ctrl)     ctrl         2         0.859   0.591  1.25     intact
+K36 mouse 3197 (F, prep label ctrl)     ctrl         2          1.37   0.984  1.91     intact
+ K36 mouse 3198 (F, prep label mut)      mut         2         0.205   0.118 0.358    deleted
+K36 mouse 3200 (M, prep label ctrl)     ctrl         2         0.933   0.682  1.27     intact
+ K36 mouse 3201 (M, prep label mut)      mut         2         0.349   0.225 0.543    deleted
+K36 mouse 3202 (M, prep label ctrl)     ctrl         2         0.664   0.469  0.94     intact
+ K36 mouse 3203 (M, prep label mut)      mut         2         0.239   0.143 0.398    deleted
+ K36 mouse 3237 (M, prep label mut)      mut         2         0.285   0.169 0.479    deleted
+K36 mouse 3238 (M, prep label ctrl)     ctrl         2          1.32   0.934  1.87     intact
+                    260430 ctrl set     ctrl         4         0.925   0.461  1.86     intact
+                     260430 mut set      mut         5         0.151  0.0457   0.5    deleted
+                   260522 ctrl1 set     ctrl         4          1.05    0.49  2.26     intact
+                   260522 ctrl2 set     ctrl         4         0.995    0.44  2.25 unresolved
+                    260522 mut1 set      mut         4          0.11  0.0142 0.858 unresolved
+                    260522 mut2 set      mut         4          0.37   0.124   1.1 unresolved
+        P12 2023-08-15 female ctrl1     ctrl         3          1.08   0.729  1.59     intact
+        P12 2023-08-15 female ctrl2     ctrl         3         0.683   0.452  1.03     intact
+         P12 2023-08-15 female mut1      mut         3         0.165  0.0759  0.36    deleted
+         P12 2023-08-15 female mut2      mut         3         0.142  0.0446 0.453    deleted
+        P12 2024-12-06 female ctrl4     ctrl         3           1.1   0.721  1.67     intact
+         P12 2024-12-06 female mut4      mut         3        0.0632 0.00875 0.457    deleted
+          P12 2024-12-06 male ctrl3     ctrl         3          1.28    0.85  1.92     intact
+           P12 2024-12-06 male mut3      mut         3         0.189  0.0762 0.467    deleted
+       2024-07-25 Cre-like controls     ctrl         2         0.503   0.262 0.967 unresolved
+            pair                 convention flank  mut_core  mut_flank  ctrl_core  ctrl_flank  odds_ratio      lo    hi      state
+ p1 260810 i1/i2 reads_both_mates_with_dups     A        22        458         20         548        1.32   0.676  2.58     intact
+ p1 260810 i1/i2 reads_both_mates_with_dups     B        22         90         20         160        1.96   0.958     4     intact
+ p1 260810 i1/i2              fragments_raw     A        11        229         10         270         1.3    0.49  3.47     intact
+ p1 260810 i1/i2              fragments_raw     B        11         45         10          75        1.83   0.646  5.22     intact
+ p1 260810 i1/i2        fragments_collapsed     A         4         51          7         155        1.74   0.357  7.14 unresolved
+ p1 260810 i1/i2        fragments_collapsed     B         4         12          7          42           2   0.362  9.47 unresolved
+ p2 260810 i3/i4 reads_both_mates_with_dups     A        12        210         30         465       0.886   0.405  1.82 unresolved
+ p2 260810 i3/i4 reads_both_mates_with_dups     B        12         48         30          99       0.825   0.353  1.84 unresolved
+ p2 260810 i3/i4              fragments_raw     A         6        105         15         222       0.846   0.261  2.39 unresolved
+ p2 260810 i3/i4              fragments_raw     B         6         24         15          45        0.75   0.211  2.39 unresolved
+ p2 260810 i3/i4        fragments_collapsed     A         2         35          7          79       0.645  0.0626  3.63 unresolved
+ p2 260810 i3/i4        fragments_collapsed     B         2          9          7          16       0.508  0.0435  3.59 unresolved
+ p3 260810 i5/i6 reads_both_mates_with_dups     A         6        338         40         517       0.229  0.0787 0.553    deleted
+ p3 260810 i5/i6 reads_both_mates_with_dups     B         6        182         40         169       0.139  0.0472 0.343    deleted
+ p3 260810 i5/i6              fragments_raw     A         3        165         20         256       0.233  0.0437 0.805 unresolved
+ p3 260810 i5/i6              fragments_raw     B         3         87         20          82       0.141  0.0262 0.507    deleted
+ p3 260810 i5/i6        fragments_collapsed     A         2         65          4          37       0.285  0.0249  2.12 unresolved
+ p3 260810 i5/i6        fragments_collapsed     B         2         33          4          14       0.212  0.0179  1.73 unresolved
+p4 260430 i9/i10 reads_both_mates_with_dups     A         6        168         18         146        0.29  0.0919  0.79    deleted
+p4 260430 i9/i10 reads_both_mates_with_dups     B         6        116         18          90       0.259  0.0811 0.719    deleted
+p4 260430 i9/i10              fragments_raw     A         3         84          9          73        0.29   0.049  1.23 unresolved
+p4 260430 i9/i10              fragments_raw     B         3         58          9          45       0.259  0.0431  1.13 unresolved
+p4 260430 i9/i10        fragments_collapsed     A         1         34          4          31       0.228  0.0045  2.51 unresolved
+p4 260430 i9/i10        fragments_collapsed     B         1         24          4          18       0.188 0.00366  2.18 unresolved
+exit 0

@@ -1,0 +1,15 @@
+Sat Dec 19 20:53:49 UTC 2026
+CMD: python -I code/s3_export_check.py <scratch>/dl/s003.xlsx /data2/codex/work/scratch/opus_audit/parmar_method_verify
+3B early peak regions: 12452 rows, columns ['Coordinates', 'H2AK119ubearly1', 'H2AK119ubearly2', 'H2AK119ubearly3', 'H2AK119ubearly4', 'H2AK119ublate1', 'H2AK119ublate2', 'H2AK119ublate3', 'H2AK119ublate4']
+3B late peak regions: 15790 rows, columns ['Coordinate', 'H2AK119ub_UbHis_early1', 'H2AK119ub_UbHis_early2', 'H2AK119ub_UbHis_early3', 'H2AK119ub_UbHis_early4', 'H2AK119ub_UbHis_late1', 'H2AK119ub_UbHis_late2', 'H2AK119ub_UbHis_late3', 'H2AK119ub_UbHis_late4']
+3D: 15790 rows, columns ['Coordinate', 'log2 FC', 'adj.P.Val']
+S5B: 15809 rows, columns ['Coordinate', 'logFC', 'adj.P.Val']
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/parmar_method/verify/code/s3_export_check.py", line 25, in <module>
+    c = sheets[k].Coordinate
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'Coordinate'. Did you mean: 'Coordinates'?
+exit 1

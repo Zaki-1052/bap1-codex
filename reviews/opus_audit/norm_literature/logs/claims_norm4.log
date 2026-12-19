@@ -1,0 +1,42 @@
+### MAnorm PMC3439967
+  > Moreover, common peaks may show differential binding between the samples being compared, while other peaks may be identified as unique to one sample simply because they fall below an arbitrary cutoff in the other sample.
+  > The underlying assumption of this method is that the genome-wide distribution of read densities has equal mean value and variance across samples [ 12 ].
+  > A potential problem with this approach is that global symmetry will be introduced after normalization, an assumption that may not be valid when comparing biological samples with different numbers of binding sites.
+  > To circumvent the issue of differences in S/N ratio between samples, we focused on ChIP-enriched regions (peaks), and introduced a novel idea, that ChIP-Seq common peaks could serve as a reference to build the rescaling model for normalization.
+  > This approach is based on the empirical assumption that if a chromatin-associated protein has a substantial number of peaks shared in two conditions, the binding at these common regions will tend to be determined by similar mechanisms, and thus should exhibit similar global binding intensities across samples.
+  > Here we borrow the idea of the MA plot and propose a novel method for quantitative comparison of ChIP-Seq data sets based on two empirical assumptions.
+### MAnorm2 PMC7849384
+  > MAnorm2 uses a hierarchical strategy for normalization of ChIP-seq data and assesses within-group variability of ChIP-seq signals based on an empirical Bayes framework.
+  > In this framework, MAnorm2 allows for abundant differential ChIP-seq signals between groups of samples as well as very different global within-group variability between groups.
+  > Using a number of real ChIP-seq data sets, we observed that MAnorm2 clearly outperformed existing tools for differential ChIP-seq analysis, especially when the groups of samples being compared had distinct global within-group variability.
+  > It alleviates the problem of S/N ratio by using only common peaks of the two samples to infer a scale relationship between them ( Shao et al. 2012 ).
+  > In MAnorm2, we extend MAnorm to normalization of any number of samples and further use a hierarchical strategy that takes advantage of the similarity structure among samples.
+  > Another problem is that the RNA-seq methods do not explicitly model the difference in global within-group variability between different groups of samples.
+  > Specifically, we resolve the two problems by deriving mean and variance estimates separately within each group of samples, adjusting the variance estimates from different groups based on the global within-group variability of each group, and pooling the resulting mean-variance pairs into a regression process.
+  > Results Hierarchical normalization for groups of ChIP-seq samples To facilitate the understanding of the working principle of MAnorm2, we first give a brief description of some basic concepts.
+### Dickson 2020 siQ PMC7681007
+  > There is a perceived challenge to define a quantitative scale for ChIP-Seq data, and as such, several approaches making use of exogenous additives, or “spike-ins,” have recently been developed.
+  > We report a significant increase in immunoprecipitation of presumed off-target histone PTMs after inhibitor treatment, a trend predicted by the model but contrary to spike-in–based indications.
+  > Our work also identifies a sensitivity issue in spike-in normalization that has not been considered in the literature, placing limitations on its utility and trustworthiness.
+  > ChIP-Seq ChIP normalization quantitative ChIP antibody specificity ChIP-sequencing epigenetics biophysics chromatin immunoprecipitation (ChiP) mathematical modeling quantitative ChIP-Seq spike-in Foundation for the National Institutes of Health (FNIH) 10.13039/100000009 1F99CA245821 Vaughan Robert M.
+  > In the siQ-ChIP context, two or more ChIP-Seq results can be quantified and compared by relationship to the isotherm if the axioms of siQ-ChIP are satisfied by the experimental design: 1) ChIP-Seq IPs must be carried out in equal volumes with 2) equal total chromatin concentration and 3) equal antibody load.
+  > Fig. 1 b describes the antibody capture step, immunoprecipitation (IP), as a competitive binding reaction and is subject to the typical mass conservation laws.
+  > All variables are defined under “Results and discussion.” a , cellular chromatin and illustrative species distributions ( o i ( x ) ) at genomic interval x . b , immunoprecipitation and input and the mass conservation laws satisfied in the binding reaction.
+  > The total mass of antibody and epitope species is conserved in the binding reaction.
+  > The “input” sequencing histogram is then given by the proportionality, i n p u t ( x ) ∝ ∑ i n i t ( x ) .
+  > The “input” is a small-volume aliquot of the chromatin, removed just before the chromatin is reacted with antibody, and is assumed to be a representative sample of all particles present in the intervals x .
+  > We express the number of fragments captured on x as the expectation against the distribution o i ( x ) , given the assumption that antibody is unbiased with respect to x .
+  > It is always assumed that the antibody is not biased by genomic location, meaning the antibody has no more preference for target fragments from chromosome 1 than it has for target fragments from chromosome 11.
+### Dickson 2023 siQ v2 PMC10169836
+  > The scale itself was determined directly from measurements routinely made on sequencing samples without additional reagents or spike-ins.
+  > We called this approach sans spike-in quantitative ChIP, or siQ-ChIP.
+  > Second, we reveal a normalization constraint implied by the quantitative scale and introduce a new scheme for generating ‘tracks’.
+  > The constraint requires that tracks are probability distributions so that quantified ChIP-seq is analogous to a mass distribution.
+  > Third, we introduce some whole-genome analyses that allow us, for example, to project the IP mass (immunoprecipitated mass) onto the genome to evaluate how much of any genomic interval was captured in the IP.
+  > As such, the chromatin community has developed modifications to ChIP-seq protocols involving the introduction of spike-in reagents at various stages of sample preparation to establish relative scales 5 – 9 .
+  > The goal of these signal normalization approaches is to enable direct comparison of ChIP-seq results across samples and provide an accurate means of determining, for example, how cellular perturbations impact the distribution of histone PTMs and chromatin-associated proteins across genomes.
+  > Moreover, a lack of method standardization and bookkeeping practice makes it impossible to directly compare ChIP-seq datasets from experiment to experiment within the same lab, across different labs, and from datasets compiled as part of large-scale consortium initiatives like the EnCODE Project 10 even when spike-ins are used 11 .
+  > If the reaction conditions are different enough to change antibody distribution, then clearly no global normalizer (or spike-in) can correct for this.
+  > We recently introduced sans spike-in quantitative ChIP-seq 11 (siQ-ChIP), a method that emerged from the concept that ChIP-seq is itself inherently quantitative on an absolute scale by virtue of the equilibrium binding reaction in the IP of chromatin fragments.
+  > The theoretical model of this equilibrium binding reaction, as introduced in our prior work, proposed that the captured IP mass would follow a sigmoidal isotherm if the reaction was governed by classical mass conservation laws.
+  > This new expression highlights a novel normalization constraint, ignored by the community, related to how sequenced fragments are aggregated into visual representations.

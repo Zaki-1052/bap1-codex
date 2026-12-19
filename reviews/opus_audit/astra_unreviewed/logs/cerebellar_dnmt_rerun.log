@@ -1,0 +1,32 @@
+# 2026-12-19T19:59:56Z cerebellar_dnmt_recompute.py (rerun with score table used as oriented differences)
+              windows      grid  exact_big  exact_little
+group                                                   
+all_clean     1486012  11838557   11827266      11827222
+gain            83834    658194     657921        657921
+loss            16318    127800     127772        127772
+stable_clean   876454   7322550    7314654       7314639
+stable_wide    871583   7280809    7273811       7273794
+lib            del1   del2  flox1  flox2
+group                                   
+all_clean     59.52  60.17  68.21  67.18
+gain          23.03  23.53  58.83  56.94
+loss          33.50  33.05  36.70  36.14
+stable_clean  64.59  65.38  69.17  68.23
+stable_wide   64.53  65.34  69.13  68.18
+              effect     lo     hi
+group                             
+all_clean      -7.85  -8.35  -7.35
+gain          -34.60 -35.33 -33.87
+loss           -3.14  -4.45  -1.83
+stable_clean   -3.72  -4.10  -3.33
+stable_wide    -3.72  -4.10  -3.34
+gain - stable_wide -30.89  gain - stable_clean -30.89
+per-library A (mean over screens): {'del1': 0.68, 'del2': -1.2, 'flox1': 3.47, 'flox2': 7.02}
+paired dyads per lib & screen: screen   11   12   21   22
+lib                       
+del1    264  247  277  262
+del2    390  371  383  387
+flox1   357  336  350  317
+flox2   439  417  432  397
+A slope deletion - control: -5.51 [-9.61, -1.40]
+exit 0

@@ -1,0 +1,21 @@
+cmd: Rscript code/handoff_param.R /data2/codex /data2/codex/work/scratch/opus_audit/gst_runs/handoff/H4_feb_lab_restricted_to_aug_genes_source '' source '/data2/codex/work/scratch/opus_audit/gst_runs/aug_gst_symbols.txt' ; 2026-12-19 20:06:13 UTC
+GST table: /data2/codex/repos/mariner_hi-c/peaks/mecp2/MeCP2_annotated.txt  tie rule: source 
+Restricting the §74 universe to 11229 listed symbols; before 16886, after 9277 
+GST assigned symbols 21195
+DNA interval records 20991, coordinated 6597, ambiguous-symbol records 42
+DNA unique symbols 20949, coordinated 6580. Both assays measured 9277
+                                         population
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+                        comparison a_and_b a_only b_only neither    n        OR
+ GST nearest gain x CG coordinated      44     45   3685    5503 9277 1.4600701
+     Any GST gain x CG coordinated     759    726   2970    4822 9277 1.6972001
+         Neuronal x CG coordinated    1010   1638   2719    3910 9277 0.8867085
+       Neuronal x GST nearest gain      30   2618     59    6570 9277 1.2760391
+     CI_lo     CI_hi      p_value
+ 0.9392903 2.2684678 8.213402e-02
+ 1.5157330 1.9007871 1.818454e-20
+ 0.8074023 0.9735333 1.133440e-02
+ 0.7916809 2.0179968 2.890175e-01

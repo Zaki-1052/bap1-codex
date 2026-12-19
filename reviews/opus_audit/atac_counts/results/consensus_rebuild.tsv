@@ -1,0 +1,14 @@
+rule	n	n_autosome	n_lt150	n_rebuilt	n_lab
+DiffBind-like merge of 12 files, minOverlap=1	150746	147034.0	29532.0		
+DiffBind-like merge of 12 files, minOverlap=2	84534	82327.0	5902.0		
+DiffBind-like merge of 12 files, minOverlap=3	72592	70837.0	2700.0		
+table peaks identical to a DiffBind-like minOverlap=2 interval (BED start = Peak_Start-1)	111				
+Methods-like ctrl: multiinter>=2 of 6 files, merge, >=150 bp	53945				
+Methods-like ctrl: multiinter>=2 of 5 files, merge, >=150 bp	46100				
+Methods-like mut: multiinter>=2 of 6 files, merge, >=150 bp	56582				
+lab file Epi/ATAC_ctrl.bed	37179		0.0		
+lab file Epi/ATAC_mut.bed	46077		0.0		
+lab file Epi/ATAC_consensus.bed	48048		0.0		
+identical intervals: rebuilt Methods ctrl (all) vs lab Epi/ATAC_ctrl.bed	5635			53945.0	37179.0
+identical intervals: rebuilt Methods ctrl (no_ctrl2) vs lab Epi/ATAC_ctrl.bed	37179			46100.0	37179.0
+identical intervals: rebuilt Methods mut (all) vs lab Epi/ATAC_mut.bed	46077			56582.0	46077.0

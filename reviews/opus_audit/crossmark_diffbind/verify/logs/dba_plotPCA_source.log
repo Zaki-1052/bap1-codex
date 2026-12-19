@@ -1,0 +1,68 @@
+Sat Dec 19 20:46:15 UTC 2026
+function (DBA, attributes, minval, maxval, contrast, method = DBA$config$AnalysisMethod, 
+    th = DBA$config$th, bUsePval = DBA$config$bUsePval, report, 
+    score, bLog = TRUE, mask, sites, label, cor = FALSE, b3D = FALSE, 
+    vColors, dotSize, labelSize, labelCols, components = 1:3, 
+    ...) 
+{
+    DBA <- pv.check(DBA, bCheckEmpty = TRUE)
+    mask <- pv.setMask(DBA, mask, contrast)
+    if (missing(contrast) && !missing(score)) {
+        saveCorPlot <- DBA$config$bCorPlot
+        DBA$config$bCorPlot <- FALSE
+        DBA <- dba.count(DBA, peaks = NULL, score = score)
+        DBA$config$bCorPlot <- saveCorPlot
+    }
+    else if (!missing(score)) {
+        warning("score parameter ignored when contrast is specified")
+    }
+    if (missing(label)) {
+        label <- NULL
+    }
+    else {
+        if (missing(labelSize)) {
+            labelSize = 0.8
+        }
+        if (missing(labelCols)) {
+            labelCols = "black"
+        }
+    }
+    if (!missing(contrast)) {
+        if (missing(attributes)) {
+            attributes <- DBA_GROUP
+        }
+        if (missing(dotSize)) {
+            dotSize <- NULL
+        }
+        if (!missing(report)) {
+            report <- pv.DataType2Peaks(report)
+        }
+        DBA <- pv.getPlotData(DBA, attributes = attributes, contrast = contrast, 
+            report = report, method = method, th = th, bUsePval = bUsePval, 
+            bNormalized = TRUE, bPCA = TRUE, minval = minval, 
+            maxval = maxval, mask = mask, bLog = FALSE)
+        if (attributes[1] == PV_GROUP) {
+            if (length(unique(DBA$class[PV_ID, ])) != ncol(DBA$class)) {
+                attributes <- PV_ID
+            }
+            else {
+                attributes <- pv.attributePCA(DBA)
+            }
+        }
+        res <- pv.plotPCA(DBA, attributes = attributes, size = dotSize, 
+            cor = cor, b3D = b3D, vColors = vColors, label = label, 
+            bLog = bLog, labelSize = labelSize, labelCols = labelCols, 
+            comps = components, ...)
+    }
+    else {
+        if (missing(attributes)) {
+            attributes <- pv.attributePCA(DBA)
+        }
+        res <- pv.plotPCA(DBA, attributes = attributes, size = dotSize, 
+            mask = mask, sites = sites, b3D = b3D, vColors = vColors, 
+            label = label, bLog = bLog, labelSize = labelSize, 
+            labelCols = labelCols, comps = components, ...)
+    }
+    invisible(res)
+}
+

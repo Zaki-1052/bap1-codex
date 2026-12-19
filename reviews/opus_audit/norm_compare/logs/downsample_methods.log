@@ -1,0 +1,174 @@
+# 2026-12-19T20:15:41Z Rscript r_factors.R _ds1p45M_s1
+	Enabling parallel computing ( 2 cores)...
+CPM was parsed.
+	 /data2/codex/work/scratch/opus_audit/norm_compare/csif/adult_H2AK119ub_ds1p45M_s1_parsedMatrix.txt [saved]                                 name a_M3_tmm_peaks a_M4a_tmm_bins10k
+H2AK119ubLateMut6   H2AK119ubLateMut6    -0.12676949        0.02436713
+H2AK119ubLateMut5   H2AK119ubLateMut5    -0.11236357        0.02458130
+H2AK119ubLateMut4   H2AK119ubLateMut4    -0.18496489        0.05188685
+H2AK119ubLateMut3   H2AK119ubLateMut3    -0.18623681        0.05074211
+H2AK119ubLateMut2   H2AK119ubLateMut2    -0.07459577        0.10322642
+H2AK119ubLateMut1   H2AK119ubLateMut1     0.01393578        0.03128022
+H2AK119ubLateCtrl6 H2AK119ubLateCtrl6     0.02677318       -0.03100316
+H2AK119ubLateCtrl5 H2AK119ubLateCtrl5     0.11865501       -0.05830406
+H2AK119ubLateCtrl4 H2AK119ubLateCtrl4    -0.02508322       -0.02285751
+H2AK119ubLateCtrl3 H2AK119ubLateCtrl3     0.08126996       -0.04934030
+H2AK119ubLateCtrl2 H2AK119ubLateCtrl2     0.22583724       -0.04984226
+H2AK119ubLateCtrl1 H2AK119ubLateCtrl1     0.24354257       -0.07473675
+                   a_M4b_tmm_bins10k_peakfree  a_M7_csif csif_QC
+H2AK119ubLateMut6                  0.14390428 -0.2599994    pass
+H2AK119ubLateMut5                  0.11786140  0.0000000    pass
+H2AK119ubLateMut4                  0.20566525 -0.3174783    pass
+H2AK119ubLateMut3                  0.19489437 -0.5569814    pass
+H2AK119ubLateMut2                  0.14594602 -0.5538905    pass
+H2AK119ubLateMut1                  0.02853268 -0.1682159    pass
+H2AK119ubLateCtrl6                -0.08609762 -0.6126548    pass
+H2AK119ubLateCtrl5                -0.12661182 -0.3340911    pass
+H2AK119ubLateCtrl4                -0.05198668 -0.5706087    pass
+H2AK119ubLateCtrl3                -0.12978588 -0.1286875    pass
+H2AK119ubLateCtrl2                -0.22520587 -0.1814305    pass
+H2AK119ubLateCtrl1                -0.21711613 -0.2042135    pass
+edgeR 4.4.0 
+R version 4.4.2 (2024-10-31)
+# exit 0
+# 2026-12-19T20:16:53Z python methods.py _ds1p45M_s1
+adult H2AK119ub M9a invariant bins per split: [3563, 3489, 3476, 3324, 3336, 3291]
+adult H2AK119ub M9b invariant bins per split: [19890, 19890, 19890, 19890, 19890, 19890]
+system      mark                    method   mean   std    min    max  count
+ adult H2AK119ub                  M1_depth  0.000 0.000  0.000  0.000      4
+ adult H2AK119ub    M2b_lab_rule_fragments -0.365 0.280 -0.585 -0.000      4
+ adult H2AK119ub              M3_tmm_peaks -0.234 0.047 -0.300 -0.192      4
+ adult H2AK119ub         M3r_tmm_peaks_rip -0.221 0.033 -0.269 -0.194      4
+ adult H2AK119ub           M4a_tmm_bins10k  0.104 0.036  0.069  0.153      4
+ adult H2AK119ub  M4b_tmm_bins10k_peakfree  0.286 0.061  0.237  0.371      4
+ adult H2AK119ub   M5_median_ratio_bins10k  0.054 0.027  0.031  0.093      4
+ adult H2AK119ub       M6a_unmarked_far100  0.319 0.070  0.256  0.416      4
+ adult H2AK119ub  M6b_unmarked_far100_noDB  0.372 0.075  0.306  0.476      4
+ adult H2AK119ub                   M7_csif -0.020 0.297 -0.372  0.343      4
+ adult H2AK119ub      M8_bound_IgG1_q0.005  0.372 0.124  0.211  0.513      4
+ adult H2AK119ub       M8_bound_IgG1_q0.01  0.650 0.100  0.581  0.797      4
+ adult H2AK119ub       M8_bound_IgG1_q0.05  0.581 0.068  0.524  0.671      4
+ adult H2AK119ub      M8_bound_IgG2_q0.005  0.399 0.110  0.277  0.542      4
+ adult H2AK119ub       M8_bound_IgG2_q0.01  0.619 0.060  0.536  0.680      4
+ adult H2AK119ub       M8_bound_IgG2_q0.05  0.578 0.074  0.508  0.679      4
+ adult H2AK119ub M8_bound_territory_q0.005  0.516 0.174  0.342  0.742      4
+ adult H2AK119ub  M8_bound_territory_q0.01  0.696 0.081  0.623  0.812      4
+ adult H2AK119ub  M8_bound_territory_q0.05  0.564 0.070  0.502  0.654      4
+ adult H2AK119ub     M9a_invariant_heldout  0.051 0.007  0.042  0.059      4
+ adult H2AK119ub     M9b_invariant_heldout -0.027 0.006 -0.035 -0.019      4
+# exit 0
+# 2026-12-19T20:20:17Z Rscript r_factors.R _ds1p45M_s2
+	Enabling parallel computing ( 2 cores)...
+CPM was parsed.
+	 /data2/codex/work/scratch/opus_audit/norm_compare/csif/adult_H2AK119ub_ds1p45M_s2_parsedMatrix.txt [saved]                                 name a_M3_tmm_peaks a_M4a_tmm_bins10k
+H2AK119ubLateMut6   H2AK119ubLateMut6    -0.12378534        0.02511942
+H2AK119ubLateMut5   H2AK119ubLateMut5    -0.11029414        0.02652675
+H2AK119ubLateMut4   H2AK119ubLateMut4    -0.18332103        0.05649072
+H2AK119ubLateMut3   H2AK119ubLateMut3    -0.18284260        0.04621784
+H2AK119ubLateMut2   H2AK119ubLateMut2    -0.07466729        0.10586101
+H2AK119ubLateMut1   H2AK119ubLateMut1     0.01633370        0.03204992
+H2AK119ubLateCtrl6 H2AK119ubLateCtrl6     0.02679183       -0.03054831
+H2AK119ubLateCtrl5 H2AK119ubLateCtrl5     0.12256983       -0.06464844
+H2AK119ubLateCtrl4 H2AK119ubLateCtrl4    -0.03703841       -0.01948590
+H2AK119ubLateCtrl3 H2AK119ubLateCtrl3     0.08227509       -0.05093465
+H2AK119ubLateCtrl2 H2AK119ubLateCtrl2     0.22814253       -0.04820774
+H2AK119ubLateCtrl1 H2AK119ubLateCtrl1     0.23583583       -0.07844063
+                   a_M4b_tmm_bins10k_peakfree   a_M7_csif csif_QC
+H2AK119ubLateMut6                  0.13600137  0.00000000    pass
+H2AK119ubLateMut5                  0.13865487 -0.02061522    pass
+H2AK119ubLateMut4                  0.18713325 -0.32488263    pass
+H2AK119ubLateMut3                  0.18643604 -0.55868092    pass
+H2AK119ubLateMut2                  0.13501523 -0.57230118    pass
+H2AK119ubLateMut1                  0.03975595 -0.18843037    pass
+H2AK119ubLateCtrl6                -0.09397704 -0.61416096    pass
+H2AK119ubLateCtrl5                -0.14800154 -0.32144078    pass
+H2AK119ubLateCtrl4                -0.02435759 -0.98794548    pass
+H2AK119ubLateCtrl3                -0.13449333 -0.38929555    pass
+H2AK119ubLateCtrl2                -0.21599533 -0.35329513    pass
+H2AK119ubLateCtrl1                -0.20617190 -0.20453349    pass
+edgeR 4.4.0 
+R version 4.4.2 (2024-10-31)
+# exit 0
+# 2026-12-19T20:21:35Z python methods.py _ds1p45M_s2
+adult H2AK119ub M9a invariant bins per split: [3584, 3500, 3492, 3263, 3324, 3311]
+adult H2AK119ub M9b invariant bins per split: [19893, 19890, 19890, 19890, 19890, 19890]
+system      mark                    method   mean   std    min    max  count
+ adult H2AK119ub                  M1_depth  0.000 0.000  0.000  0.000      4
+ adult H2AK119ub    M2b_lab_rule_fragments -0.365 0.279 -0.584 -0.001      4
+ adult H2AK119ub              M3_tmm_peaks -0.230 0.050 -0.303 -0.192      4
+ adult H2AK119ub         M3r_tmm_peaks_rip -0.228 0.051 -0.304 -0.196      4
+ adult H2AK119ub           M4a_tmm_bins10k  0.106 0.035  0.073  0.154      4
+ adult H2AK119ub  M4b_tmm_bins10k_peakfree  0.280 0.048  0.246  0.351      4
+ adult H2AK119ub   M5_median_ratio_bins10k  0.052 0.027  0.029  0.089      4
+ adult H2AK119ub       M6a_unmarked_far100  0.325 0.072  0.260  0.423      4
+ adult H2AK119ub  M6b_unmarked_far100_noDB  0.378 0.077  0.310  0.484      4
+ adult H2AK119ub                   M7_csif  0.125 0.292 -0.219  0.457      4
+ adult H2AK119ub      M8_bound_IgG1_q0.005  0.333 0.058  0.279  0.403      4
+ adult H2AK119ub       M8_bound_IgG1_q0.01  0.620 0.095  0.503  0.735      4
+ adult H2AK119ub       M8_bound_IgG1_q0.05  0.587 0.065  0.515  0.669      4
+ adult H2AK119ub      M8_bound_IgG2_q0.005  0.334 0.060  0.256  0.390      4
+ adult H2AK119ub       M8_bound_IgG2_q0.01  0.615 0.060  0.571  0.700      4
+ adult H2AK119ub       M8_bound_IgG2_q0.05  0.588 0.060  0.529  0.668      4
+ adult H2AK119ub M8_bound_territory_q0.005  0.550 0.063  0.491  0.614      4
+ adult H2AK119ub  M8_bound_territory_q0.01  0.686 0.048  0.647  0.754      4
+ adult H2AK119ub  M8_bound_territory_q0.05  0.569 0.065  0.505  0.657      4
+ adult H2AK119ub     M9a_invariant_heldout  0.051 0.010  0.044  0.066      4
+ adult H2AK119ub     M9b_invariant_heldout -0.024 0.008 -0.032 -0.012      4
+# exit 0
+# 2026-12-19T20:24:53Z Rscript r_factors.R _ds1p45M_s3
+	Enabling parallel computing ( 2 cores)...
+CPM was parsed.
+	 /data2/codex/work/scratch/opus_audit/norm_compare/csif/adult_H2AK119ub_ds1p45M_s3_parsedMatrix.txt [saved]                                 name a_M3_tmm_peaks a_M4a_tmm_bins10k
+H2AK119ubLateMut6   H2AK119ubLateMut6    -0.12759713        0.03174006
+H2AK119ubLateMut5   H2AK119ubLateMut5    -0.10838945        0.02954688
+H2AK119ubLateMut4   H2AK119ubLateMut4    -0.17828090        0.05004412
+H2AK119ubLateMut3   H2AK119ubLateMut3    -0.18605558        0.05039483
+H2AK119ubLateMut2   H2AK119ubLateMut2    -0.06989064        0.09033833
+H2AK119ubLateMut1   H2AK119ubLateMut1     0.01532110        0.04746250
+H2AK119ubLateCtrl6 H2AK119ubLateCtrl6     0.02209282       -0.03021978
+H2AK119ubLateCtrl5 H2AK119ubLateCtrl5     0.12110538       -0.06458377
+H2AK119ubLateCtrl4 H2AK119ubLateCtrl4    -0.03919900       -0.01951189
+H2AK119ubLateCtrl3 H2AK119ubLateCtrl3     0.08338970       -0.05415754
+H2AK119ubLateCtrl2 H2AK119ubLateCtrl2     0.23259854       -0.05068041
+H2AK119ubLateCtrl1 H2AK119ubLateCtrl1     0.23490516       -0.08037334
+                   a_M4b_tmm_bins10k_peakfree    a_M7_csif csif_QC
+H2AK119ubLateMut6                  0.14795544  0.000000000    pass
+H2AK119ubLateMut5                  0.12214498 -0.022534863    pass
+H2AK119ubLateMut4                  0.20748462 -0.555561225    pass
+H2AK119ubLateMut3                  0.19281827 -0.329409397    pass
+H2AK119ubLateMut2                  0.14534090 -0.557250124    pass
+H2AK119ubLateMut1                  0.03078558 -0.188149199    pass
+H2AK119ubLateCtrl6                -0.08509268 -0.610546500    pass
+H2AK119ubLateCtrl5                -0.12446488 -0.005220691    pass
+H2AK119ubLateCtrl4                -0.05241841 -0.573038682    pass
+H2AK119ubLateCtrl3                -0.12769337 -0.135054257    pass
+H2AK119ubLateCtrl2                -0.22753981 -0.354929389    pass
+H2AK119ubLateCtrl1                -0.22932064 -0.209611941    pass
+edgeR 4.4.0 
+R version 4.4.2 (2024-10-31)
+# exit 0
+# 2026-12-19T20:25:59Z python methods.py _ds1p45M_s3
+adult H2AK119ub M9a invariant bins per split: [3598, 3506, 3488, 3346, 3333, 3385]
+adult H2AK119ub M9b invariant bins per split: [19893, 19890, 19890, 19890, 19890, 19890]
+system      mark                    method   mean   std    min    max  count
+ adult H2AK119ub                  M1_depth  0.000 0.000  0.000  0.000      4
+ adult H2AK119ub    M2b_lab_rule_fragments -0.365 0.279 -0.585 -0.002      4
+ adult H2AK119ub              M3_tmm_peaks -0.229 0.051 -0.302 -0.190      4
+ adult H2AK119ub         M3r_tmm_peaks_rip -0.207 0.023 -0.238 -0.183      4
+ adult H2AK119ub           M4a_tmm_bins10k  0.108 0.031  0.078  0.141      4
+ adult H2AK119ub  M4b_tmm_bins10k_peakfree  0.291 0.059  0.240  0.373      4
+ adult H2AK119ub   M5_median_ratio_bins10k  0.053 0.025  0.030  0.087      4
+ adult H2AK119ub       M6a_unmarked_far100  0.323 0.069  0.259  0.414      4
+ adult H2AK119ub  M6b_unmarked_far100_noDB  0.378 0.073  0.310  0.476      4
+ adult H2AK119ub                   M7_csif  0.007 0.214 -0.202  0.297      4
+ adult H2AK119ub      M8_bound_IgG1_q0.005  0.311 0.053  0.274  0.389      4
+ adult H2AK119ub       M8_bound_IgG1_q0.01  0.669 0.079  0.607  0.784      4
+ adult H2AK119ub       M8_bound_IgG1_q0.05  0.592 0.066  0.530  0.675      4
+ adult H2AK119ub      M8_bound_IgG2_q0.005  0.337 0.121  0.243  0.515      4
+ adult H2AK119ub       M8_bound_IgG2_q0.01  0.650 0.066  0.596  0.744      4
+ adult H2AK119ub       M8_bound_IgG2_q0.05  0.593 0.069  0.520  0.676      4
+ adult H2AK119ub M8_bound_territory_q0.005  0.613 0.061  0.554  0.699      4
+ adult H2AK119ub  M8_bound_territory_q0.01  0.730 0.058  0.664  0.797      4
+ adult H2AK119ub  M8_bound_territory_q0.05  0.581 0.073  0.505  0.667      4
+ adult H2AK119ub     M9a_invariant_heldout  0.053 0.013  0.041  0.068      4
+ adult H2AK119ub     M9b_invariant_heldout -0.024 0.007 -0.031 -0.016      4
+# exit 0

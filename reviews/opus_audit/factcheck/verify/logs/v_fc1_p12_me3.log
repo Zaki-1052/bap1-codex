@@ -1,0 +1,41 @@
+2026-12-19T19:31:43Z
+python -B code/v_fc1_p12_me3.py v_fc1_p12_me3.tsv
+               sample           pair  geno   quiet  bound_all4  me3_only
+0  H3K27me3EarlyCtrl1  2023-08-15_p1  ctrl  0.4562      0.3398    0.2218
+1  H3K27me3EarlyCtrl2  2023-08-15_p2  ctrl  0.4058      0.3850    0.2631
+2  H3K27me3EarlyCtrl3  2024-12-06_p3  ctrl  0.2826      0.5247    0.3773
+3  H3K27me3EarlyCtrl4  2024-12-06_p4  ctrl  0.2662      0.5411    0.4009
+4   H3K27me3EarlyMut1  2023-08-15_p1   mut  0.4659      0.3253    0.1977
+5   H3K27me3EarlyMut2  2023-08-15_p2   mut  0.4031      0.3847    0.2431
+6   H3K27me3EarlyMut3  2024-12-06_p3   mut  0.3790      0.4061    0.2440
+7   H3K27me3EarlyMut4  2024-12-06_p4   mut  0.3374      0.4520    0.2938
+               quiet  flank  ub_other  active  bivalent  me3_only  bound_all4  me3_bound  ov_up  ov_down
+pair                                                                                                    
+2023-08-15_p1  0.031  0.034     0.129   0.115     0.012    -0.166      -0.063     -0.156  0.237   -0.149
+2023-08-15_p2 -0.010  0.020     0.216   0.231     0.162    -0.114      -0.001     -0.099  0.370   -0.110
+2024-12-06_p3  0.423  0.158     0.213   0.255    -0.501    -0.629      -0.370     -0.621  0.353   -0.709
+2024-12-06_p4  0.342  0.128     0.168   0.318    -0.211    -0.448      -0.259     -0.435  0.289   -0.471
+pair means:
+ quiet         0.196
+flank         0.085
+ub_other      0.181
+active        0.230
+bivalent     -0.135
+me3_only     -0.339
+bound_all4   -0.173
+me3_bound    -0.328
+ov_up         0.312
+ov_down      -0.360
+exit 0
+2026-12-19T19:31:43Z
+2026-12-19T19:36:30Z
+python -B code/v_fc1_p12_me3.py v_fc1_p12_me3.tsv (rerun with appended enrichment block)
+ov_down      -0.360
+control enrichment over territory, quiet: {'2023-08-15_p1': 0.65, '2023-08-15_p2': 0.58, '2024-12-06_p3': 0.4, '2024-12-06_p4': 0.38}
+control enrichment over territory, flank: {'2023-08-15_p1': 1.09, '2023-08-15_p2': 1.12, '2024-12-06_p3': 1.03, '2024-12-06_p4': 1.03}
+control enrichment over territory, ub_other: {'2023-08-15_p1': 1.48, '2023-08-15_p2': 1.59, '2024-12-06_p3': 1.74, '2024-12-06_p4': 1.73}
+control enrichment over territory, active: {'2023-08-15_p1': 1.15, '2023-08-15_p2': 1.11, '2024-12-06_p3': 1.32, '2024-12-06_p4': 1.19}
+control enrichment over territory, bivalent: {'2023-08-15_p1': 8.26, '2023-08-15_p2': 9.5, '2024-12-06_p3': 16.68, '2024-12-06_p4': 15.9}
+control enrichment over territory, me3_only: {'2023-08-15_p1': 7.22, '2023-08-15_p2': 8.56, '2024-12-06_p3': 12.28, '2024-12-06_p4': 13.05}
+exit 0
+2026-12-19T19:36:31Z

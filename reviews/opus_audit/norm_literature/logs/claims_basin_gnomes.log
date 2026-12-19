@@ -1,0 +1,52 @@
+### BASIN
+  > Gregory Matera For correspondence: hsalzler{at}email.unc.edu matera{at}unc.edu Abstract Full Text Info/History Metrics Supplementary material Data/Code Preview PDF Abstract Quantitative comparison of CUT&RUN and CUT&Tag datasets is complicated when a perturbation changes the global abundance of the profiled chromatin feature or when there is substantial variability between replicates.
+  > Read-depth normalization removes global differences by design, whereas exogenous spike-in normalization can introduce substantial technical variability.
+  > We developed Background-Anchored SIgnal Normalization (BASIN), an endogenous-reference framework that exploits recurrent, peak-like background in IgG controls as a quantitative internal reference.
+  > BASIN Anchor Regions (BARs) act as reproducible read sinks whose representation rises as specific signal falls, allowing global differences to be inferred from the balance between specific and nonspecific reads.
+  > BASIN comprises three pipelines: OVERTURE identifies and evaluates BAR panels, HARMONY derives and applies robust sample-specific scale factors from trimmed BAR signal, and CODA determines whether the assumptions supporting normalization are satisfied.
+  > We tested BASIN against independent expectations and compared its performance with spike-in normalization.
+  > BASIN remained quantitatively stable across a >100-fold cell-input titration and detected global depletion of H3K36me3 in Set2 mutants that read-depth normalization concealed.
+  > Applied to a variety of profiling experiments, CODA distinguished normalization failures arising from both biological and technical causes.
+  > BASIN thus converts reproducible background from a nuisance signal into an internal reference standard, enabling spike-in-free quantification of global chromatin changes while providing an explicit framework to test when and why that normalization can or cannot be trusted.
+  > When total signal differs between conditions, scaling libraries to equal depth therefore conceals the global difference and can introduce apparent changes of opposite sign at regions that were unaffected ( Chen et al., 2015 ; Orlando et al., 2014 ).
+  > When the target is globally depleted and libraries are nonetheless sequenced to similar depth, the remaining target fragments are sampled more deeply and the depletion is masked.
+  > Existing strategies fall into four classes, each of which resolves the problem in a way that is vulnerable to specific failure modes ( Fig. 1A ) ( Ambani et al., 2026 ; Patel et al., 2024 ).
+  > Relative structure within a sample is retained while absolute levels cannot be compared between samples ( Bonhoure et al., 2014 ; Hicks & Irizarry, 2015 ).
+  > (A) Schematic comparison of read-depth (CPM/RPGC), distribution-based, internal-reference, and spike-in normalization, illustrated with idealized coverage.
+  > OVERTURE defines BASIN Anchor Regions (BARs) from IgG datasets; a universal Drosophila melanogaster dm6 panel is provided with the software, and users may also generate universal panels for other organisms, or experiment-specific panels.
+  > CODA evaluates whether the assumptions underlying BASIN normalization were satisfied in a given experiment and returns sample– and experiment-level quality recommendations.
+  > Spike-in normalization addresses the global problem directly, scaling each sample by reads derived from an externally-derived reference ( Bonhoure et al., 2014 ; Orlando et al., 2014 ).
+  > In principle this preserves both local structure and true global differences.
+  > Additionally, spike-in approaches that control for antibody binding efficiency are limited to targets that are shared between the two species, and if the two species are closely related, this can result in a significant proportion of reads discarded due to multi-mapping ( Orlando et al., 2014 ; Patel et al., 2026 ).
+  > Consistent with these concerns, a recent benchmark found spike-in to be the least reliable of five normalization strategies for CUT&RUN ( Ambani et al., 2026 ).
+  > A fourth class has recently emerged as a promising alternative to read-depth, spike-in, and distribution-based normalization.
+  > These methods require no exogenous material and retain the capacity to preserve global changes.
+  > Therefore, they are not subject to the technical failure modes considered above, instead performance is largely determined by the appropriateness of the reference regions.
+  > Hence, this study describes Background-Anchored Signal Normalization (BASIN), an internal-reference based method in which reference regions are defined empirically from read sinks that recur in IgG controls, selected for recurrence across assays and biological contexts, and high dynamic range.
+  > BASIN also includes an explicit QC framework that evaluates whether its assumptions were met in a given experiment, which to our knowledge other CUT&RUN and CUT&Tag normalization workflows do not provide comprehensively.
+  > Finally, CODA evaluates whether BASIN’s core assumptions were satisfied, identifies specific failure modes, and assesses whether normalized output files are satisfactory at both the sample and experimental level.
+  > In Drosophila mutants expected to lose H3K36me3 genome-wide, BASIN recovered depletion of signal in Set2Δ that was not detectable after read-depth normalization.
+  > Across a cell-input titration in which chromatin state was held constant, BASIN-normalized signal remained independent of input, as predicted.
+  > Applied across a variety of experiments, CODA separated normalization failures with distinct causes.
+  > Together, these analyses indicate that peak-like IgG background can serve as an internal reference for quantitative comparison of CUT&RUN and CUT&Tag data, and that the assumptions upon which it rests can be examined in each experiment.
+### GNOMES
+  > While exogeneous spike-in normalization can address some issues, robust spike-in controls are not always available, and may introduce additional experimental burden and computational complexity.
+  > The tool implements a robust genome-wide normalization strategy based on percentile scaling of signal local maxima, enabling stable normalization between biological replicates and conditions.
+  > Furthermore, in most cases, differential testing is performed directly on the raw count matrices and normalized signal tracks suitable for visualization in genome browsers are not generated, making difficult for users to visually inspect region with significant changes, limiting the ability to validate results through visual inspection [ 10 ].
+  > GNOMES implements a normalization strategy based on percentile scaling of signal local maxima, enabling robust normalization across datasets without requiring exogeneous spike-in controls [ 11 ].
+  > Briefly, the method rescales signal intensities so that the upper signal distribution (defined by local maxima percentiles) becomes comparable across samples, reducing differences in global signal magnitude between samples.
+  > To illustrate GNOMES performance, we analyzed H3K27me3 ChIP-seq data generated from mouse cerebellum at postnatal day 12 (P12) and postnatal day 21 (P21) [ 12 ].
+  > Differentially H3K27me3 enriched regions identified by GNOMES were associated with nearby genes and integrated with gene expression data to assess correlation between histone mark binding and gene expression.
+  > This integrative analysis provides a biological validation of GNOMES by testing whether regions showing differential enrichment correspond to expected expression changes of associated genes.
+  > The diff module also generates quality-control plots and metrics, including tables of differentially bound regions with fold-change and q-value statistics, BED files of regions showing gain or loss of signal, and diagnostic PCA and heatmap plots to assess similarity of peak signals across samples.
+  > Finally, the diff module performs differential binding testing within the selected regions using DESeq2 or edgeR and produces statistical result tables, diagnostic plots, and BED files describing regions showing gain or loss of signal.
+  > Signal normalization GNOMES applies a percentile-based normalization strategy to stabilize signal distributions across samples without assuming equal total chromatin occupancy between conditions [ 11 ] ( Figure2 ).
+  > From these files, GNOMES identifies all local maxima using a custom Python script.
+  > A local maximum is defined as a genomic bin with its signal value greater than that of the immediate upstream and downstream bins.
+  > GNOMES then computes the 99 th percentile (P99) of local maximum signal intensity for each sample.
+  > This value is used as a robust estimate of the upper signal distribution, while excluding the influence of extreme outliers from the 100 th percentile.
+  > By default, intermediate files such as local maxima and bedGraph files are removed after normalization to reduce storage usage, but they can be retained using –keep-temp.
+  > Local signal maxima are then identified using a custom Python script, and the 99th percentile (P99) of the local maxima distribution is calculated for each sample.
+  > Allowing this step to be disabled is particularly useful in cases where large and unidirectional global changes in chromatin binding are expected (e.g., near-complete signal loss), as the assumption of balanced gains and losses may not hold for all epigenomic datasets [ 5 ].
+  > GNOMES then generates tables of differentially bound regions, together with BED files of regions showing gain or loss of signal between conditions.
+  > Differentially bound regions are reported with genomic coordinates, fold-change, and adjusted p-value; and are additionally exported as BED files of regions showing significant gain or loss of signal to facilitate rapid inspection in genome browser.

@@ -1,0 +1,16 @@
+# start 2026-12-19T21:04:20Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/diffbind Rscript code/v_age_contrasts.R {ctrl,mut} (sequential)
+ctrl columns: P90ctrl1:250724:adult P90ctrl2:250724:adult adult_ctrl1:250917:adult adult_ctrl2:250917:adult adult_ctrl3:250917:adult adult_ctrl4:250917:adult adult_ctrl5:250917:adult adult_ctrl6:260404:adult P13_ctrl1:260226:young P13_ctrl2:260226:young P13_ctrl3:260226:young P13_ctrl4:260226:young P13_ctrl5:260226:young P12_ctrl1:260404:young P12_ctrl2:260404:young 
+[ctrl] M0 ~age: calls 13752 (adult-higher 10930, young-higher 2822); lab 13752 (10930/2822); label mismatches 0
+[ctrl] B 260226 P13 vs 260404 P12: calls 0 (260226-higher 0, 260404-higher 0)
+[ctrl] C 250917 adult vs 250724 P90: calls 6958 (250917-higher 180, P90-higher 6778)
+[ctrl] C calls overlapping lab age calls: same-direction-as-age (P90-higher & adult-higher) 5152
+elapsed 7.121548 mins DESeq2 1.46.0 
+
+mut columns: P90_mut1:250724:adult P90_mut2:250724:adult adult_mut1:250917:adult adult_mut2:250917:adult adult_mut3:250917:adult adult_mut4:250917:adult adult_mut5:250917:adult adult_mut6:260404:adult P13_mut1:260226:young P13_mut2:260226:young P13_mut3:260226:young P13_mut4:260226:young P13_mut5:260226:young P12_mut1:260404:young P12_mut2:260404:young 
+[mut] M0 ~age: calls 33767 (adult-higher 23117, young-higher 10650); lab 33763 (23117/10646); label mismatches 4
+[mut] B 260226 P13 vs 260404 P12: calls 0 (260226-higher 0, 260404-higher 0)
+[mut] C 250917 adult vs 250724 P90: calls 1033 (250917-higher 3, P90-higher 1030)
+[mut] C calls overlapping lab age calls: same-direction-as-age (P90-higher & adult-higher) 982
+elapsed 6.961523 mins DESeq2 1.46.0 
+
+# exit 0 end 2026-12-19T21:19:18Z

@@ -1,0 +1,104 @@
+2026-12-19T19:27:18Z
+/data2/codex/work/environments/astra/bin/python -B code/extra_checks.py /data2/codex/work/scratch/opus_audit/factcheck/frozen factcheck.tsv coverage.tsv
+## 1. Offset for 2024-07-25 and 2025-05-14: log of mean totals vs mean of log totals (readable autosomes, lab tracks)
+2023-09-27 n=1v1 log2(mean mut/mean ctrl) = -0.2969 | mean log2 mut - mean log2 ctrl = -0.2969
+2024-01-03 n=1v1 log2(mean mut/mean ctrl) = -0.4351 | mean log2 mut - mean log2 ctrl = -0.4351
+2024-07-25 n=2v2 log2(mean mut/mean ctrl) = -0.1721 | mean log2 mut - mean log2 ctrl = -0.1694
+2025-05-14 n=2v2 log2(mean mut/mean ctrl) = -0.1997 | mean log2 mut - mean log2 ctrl = -0.1996
+verify_lab_scale.py uses log2(mean/mean) (line 53); reviews/opus_redteam/code/claim1_gate.py uses mean of log2 (lines 93-94).
+
+## 2. Power: 0% vs +12% at CV 10%
+power 0.8 n per group 11.94
+power 0.9 n per group 15.62
+2^0.16 = 1.1173 | 2^-0.164 = 0.8925
+
+## 3. Hox genes in the adult nuclear RNA model
+protein-coding-style Hox symbols: 39 | in model: 2
+gene_symbol  baseMean  log2FoldChange     padj
+     Hoxd11  7.335184       -0.100991 0.968199
+      Hoxc9  8.017410       -0.209055 0.926922
+
+## 4. deepTools matrix sample labels (H2AK119ub heatmaps)
+Bullarda__h2ak119ub_h3k4me3late 12 H2AK119ubCtrl1 ... H2AK119ubMut6
+Bullarda__h2ak119ub_state12_activeenhancer 12 H2AK119ubCtrl1 ... H2AK119ubMut6
+Bullarda__h2ak119ub_state12_activepromotor 12 H2AK119ubCtrl1 ... H2AK119ubMut6
+Bullarda__h2ak119ub_state12_bivalent 12 H2AK119ubCtrl1 ... H2AK119ubMut6
+Bullarda__h2ak119ub_state2_facultativeheterchromatin 12 H2AK119ubCtrl1 ... H2AK119ubMut6
+Bullarda__h2ak119ub_state3_bivalent 12 H2AK119ubCtrl1 ... H2AK119ubMut6
+abullard_h2ak119ub_down 12 H2AK119ubCtrl1-ab ... H2AK119ubMut6-ab
+abullard_h2ak119ub_invariant 12 H2AK119ubCtrl1-ab ... H2AK119ubMut6-ab
+abullard_h2ak119ub_up 12 H2AK119ubCtrl1-ab ... H2AK119ubMut6-ab
+addison_h2ak119ub_state12_activeenhancer 8 H2AK119ubCtrl1 ... H2AK119ubMut4
+addison_h2ak119ub_state12_activepromotor 8 H2AK119ubCtrl1 ... H2AK119ubMut4
+addison_h2ak119ub_state2_heterochromatin 8 H2AK119ubCtrl1 ... H2AK119ubMut4
+addison_h2ak119ub_state3_bivalent 8 H2AK119ubCtrl1 ... H2AK119ubMut4
+
+## 5. Astra's records since her last commit
+ README.md                   |   2 +
+ literature/README.md        |   2 +
+ memory/hypotheses.md        | 120 ++++++++++++++++++++++++++++++++++++++++++++
+ memory/opus_instructions.md |  17 +++++++
+ 4 files changed, 141 insertions(+)
+
+## 6. Full-text [F] sources in literature/opus_novelty.md
+10 ['Campagne', 'Conway', 'Egan', 'Fursova', 'Kang', 'Kolovos', 'Lovén', 'Parmar', 'Reske', 'Wang']
+
+## 7. Hox clusters against the +/-250 kb surround (K27me3 peak bins)
+          mean  n_negative_of_4
+cluster                        
+HoxA    -0.288                4
+HoxB    -0.180                3
+HoxC    -0.035                2
+HoxD    -0.061                3
+
+## 8. P12 H3K27me3 by pair; 'bound' = ub_other + active + bivalent + me3_only (other_assays/code/summarize_other.py l.34)
+         unit  quiet  bound  me3_only  bivalent  ub_other  active  flank  ov_up  ov_down
+2023-08-15_p1  0.031 -0.063    -0.166     0.012     0.129   0.115  0.034  0.237   -0.149
+2023-08-15_p2 -0.010 -0.001    -0.114     0.162     0.216   0.231  0.020  0.370   -0.110
+2024-12-06_p3  0.423 -0.370    -0.629    -0.501     0.213   0.255  0.158  0.353   -0.709
+2024-12-06_p4  0.342 -0.259    -0.448    -0.211     0.168   0.318  0.128  0.289   -0.471
+pair means: {'quiet': 0.196, 'bound': -0.173, 'me3_only': -0.339, 'bivalent': -0.135, 'ub_other': 0.181, 'active': 0.23, 'flank': 0.085, 'ov_up': 0.312, 'ov_down': -0.36}
+
+## 9. Quiet intergenic >500 kb (quiet_only_no_diffbind), per date
+      date  log2_mut_ctrl
+2023-09-27        -0.2477
+2024-01-03        -0.3875
+2024-07-25        -0.2904
+2025-05-14        -0.2135 | mean -0.2848
+
+## 10. ESC H3K27me3 domains: share, rx (fly + input) and fly-only
+pair    group  log2_share  log2_rx  log2_fly
+rep1 me3_only      -0.582   -0.123    -0.431
+rep1    quiet      -0.059    0.400     0.092
+rep1 readable       0.000    0.458     0.151
+rep2 me3_only      -0.355    0.227    -0.081
+rep2    quiet      -0.103    0.478     0.171
+rep2 readable       0.000    0.581     0.274
+
+## 11. Coverage: value-bearing lines of the frozen report vs factcheck.tsv locations
+value-bearing report lines: 77 | with a factcheck row: 74 | without: 3
+ line        values                                                                                                                                         text
+  132 +0.16  +0.24  * **H3K27me3 and H3K27ac (Figures 2–3).** These tracks carry offsets of about +0.16 and +0.24 in mutants, so changes away from the strongest
+  172           1.1                                                          - H3K4me3 and CxxC-domain occupancy (KDM2B–PRC1.1, CFP1) go with unmethylated CpGs;
+  177       74  26  * **Correction register.** High value: the Hi-C 1C/2E backgrounds, the §74 odds ratio, the §26 TET comparison and the binomial DMR variance.
+exit 0
+2026-12-19T19:27:20Z
+2026-12-19T19:27:55Z
+/data2/codex/work/environments/astra/bin/python -B code/extra_checks.py ... (rerun: added all distance strata)
+## 9. Quiet intergenic >500 kb (quiet_only_no_diffbind), per date
+      date  log2_mut_ctrl
+2023-09-27        -0.2477
+2024-01-03        -0.3875
+2024-07-25        -0.2904
+2025-05-14        -0.2135 | mean -0.2848
+all strata (sensitivity README table: +0.36 +0.19 +0.04 -0.10 -0.21 -0.27 -0.29): {'5-10kb': 0.364, '10-20kb': 0.1876, '20-50kb': 0.0353, '50-100kb': -0.0973, '100-200kb': -0.2064, '200-500kb': -0.2717, '>500kb': -0.2848}
+
+## 10. ESC H3K27me3 domains: share, rx (fly + input) and fly-only
+2026-12-19T19:27:57Z
+2026-12-19T19:28:27Z
+coverage rerun
+## 11. Coverage: value-bearing lines of the frozen report vs factcheck.tsv locations
+value-bearing report lines: 77 | with a factcheck row: 76 | without: 1
+ line values                                                                                text
+  172    1.1 - H3K4me3 and CxxC-domain occupancy (KDM2B–PRC1.1, CFP1) go with unmethylated CpGs;
+2026-12-19T19:28:29Z

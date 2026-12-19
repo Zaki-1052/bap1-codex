@@ -1,0 +1,29 @@
+Sat Dec 19 19:45:31 UTC 2026
+2:"""O5: class shares of cerebellar IgG CUT&RUN (raw coverage tracks, provenance partly unknown) and what they
+3:imply for the background fraction of H2AK119ub libraries; IgG mut/ctrl megabase map vs the ub map.
+4:IgG tracks: /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_{ctrl,mut}.bw (ctrl identical in size to /media/rs_256/pearson_corr copy) (coverage; summed signal x bp per class).
+23:    bw = pyBigWig.open(f"/media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_{g}.bw")
+39:T = pd.DataFrame({"territory": terr, "IgG_ctrl": shares["ctrl"], "IgG_mut": shares["mut"], "ub_ctrl": ubc, "ub_mut": ubm})
+40:T["IgG_ctrl_enrich"] = T.IgG_ctrl / T.territory; T["ub_ctrl_enrich"] = T.ub_ctrl / T.territory
+41:T.loc["quiet"] = T.loc[["quiet_inter", "quiet_genic"]].sum(); T.loc["quiet", ["IgG_ctrl_enrich", "ub_ctrl_enrich"]] = [T.loc["quiet", "IgG_ctrl"] / T.loc["quiet", "territory"], T.loc["quiet", "ub_ctrl"] / T.loc["quiet", "territory"]]
+42:T["IgG_mut_vs_ctrl_log2"] = np.log2(T.IgG_mut / T.IgG_ctrl)
+44:# bound on background fraction with IgG shape: b <= min_c ub_ctrl_c / IgG_ctrl_c
+45:ratio = (T.ub_ctrl / T.IgG_ctrl).drop("quiet"); print("b bound (min ub/IgG share ratio):", ratio.round(3).to_dict(), "->", round(ratio.min(), 3))
+---
+ctrl readable signal 1321934100.0
+[urlOpen] Couldn't open /media/rs_256/pearson_corr/IgG_aligned_reads_mut.bw for reading
+[urlOpen] Couldn't open /media/rs_256/pearson_corr/IgG_aligned_reads_mut.bw for reading
+[pyBwOpen] bw is NULL!
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ub_composition/code/igg_background.py", line 23, in <module>
+    bw = pyBigWig.open(f"/media/rs_256/pearson_corr/IgG_aligned_reads_{g}.bw")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Received an error during file opening! Unknown error during file opening.
+--- find other copies
+/media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw
+--- md5
+a803d4e2b49b59c43e864af04b767dc0  /media/rs_256/pearson_corr/IgG_aligned_reads_ctrl.bw
+a803d4e2b49b59c43e864af04b767dc0  /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_ctrl.bw
+84c59a53b55cc07c278adf44f003e015  /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw
+a803d4e2b49b59c43e864af04b767dc0  /data2/codex/repos/new/igv/IgGnegCtrl1.bw
+84c59a53b55cc07c278adf44f003e015  /data2/codex/repos/new/igv/IgGnegCtrl2.bw

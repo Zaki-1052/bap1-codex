@@ -1,0 +1,124 @@
+2026-12-19T16:20:16Z CMD: /data2/codex/work/environments/astra/bin/python code/consensus_provenance.py
+/home/ubuntu/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /data2/codex/work/scratch/matplotlib-8zppodox because there was an issue with the default path (/home/ubuntu/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+=== K27me3: consensus ctrl 15198 intervals 44628767 bp; ctrl libs 5; mut libs 5; unassigned []
+    230927_i_5_BAP1_P56_ctrl_H3K27me3_S7_aligned_reads_treat.stringent.sort_subtracted.bed 17769
+    240103_index_5_BAP1_P68_ctrl_1_H3K27me3_S14_L001_aligned_reads_treat.stringent.sort_subtracted.bed 10542
+    240725-index-9-BAP1-P51-ctrl-1-H3K27me3_S5_L007_aligned_reads_treat.stringent.sort_subtracted.bed 11139
+    250401_index_5_Bap1_P60_ctrl3_H3K27me3_S35_L006_aligned_reads_treat.stringent.sort_subtracted.bed 16981
+    250401_index_7_Bap1_P60_ctrl4_H3K27me3_S37_L006_aligned_reads_treat.stringent.sort_subtracted.bed 15082
+    230927_i_6_BAP1_P56_mut_H3K27me3_S8_aligned_reads_treat.stringent.sort_subtracted.bed 18911
+    240103_index_6_BAP1_P68_mut_1_H3K27me3_S15_L001_aligned_reads_treat.stringent.sort_subtracted.bed 11760
+    240725-index-10-BAP1-P51-mut-1-H3K27me3_S6_L007_aligned_reads_treat.stringent.sort_subtracted.bed 10371
+    250401_index_6_Bap1_P60_mut3_H3K27me3_S36_L006_aligned_reads_treat.stringent.sort_subtracted.bed 15416
+    250401_index_8_Bap1_P60_mut4_H3K27me3_S38_L006_aligned_reads_treat.stringent.sort_subtracted.bed 16858
+   rule merge k>=1: 35831 intervals, bp Jaccard 0.3929, consensus intervals matched +-1bp 467/15198
+   rule multi k>=1: 35831 intervals, bp Jaccard 0.3929, consensus intervals matched +-1bp 467/15198
+   rule merge k>=2: 13988 intervals, bp Jaccard 0.8569, consensus intervals matched +-1bp 467/15198
+   rule multi k>=2: 15292 intervals, bp Jaccard 0.9945, consensus intervals matched +-1bp 15147/15198
+   rule merge k>=3: 10231 intervals, bp Jaccard 0.7538, consensus intervals matched +-1bp 410/15198
+   rule multi k>=3: 11843 intervals, bp Jaccard 0.7348, consensus intervals matched +-1bp 426/15198
+   rule merge k>=4: 7036 intervals, bp Jaccard 0.6246, consensus intervals matched +-1bp 312/15198
+   rule multi k>=4: 8517 intervals, bp Jaccard 0.4961, consensus intervals matched +-1bp 8/15198
+   rule merge k>=5: 33 intervals, bp Jaccard 0.0055, consensus intervals matched +-1bp 0/15198
+   rule multi k>=5: 29 intervals, bp Jaccard 0.0013, consensus intervals matched +-1bp 0/15198
+ summary: {'mark': 'K27me3', 'consensus_file': '/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27me3_ctrl.bed', 'n_intervals': 15198, 'bp': 44628767, 'n_ctrl_libs': 5, 'n_mut_libs': 5, 'frac_cons_bp_covered_by_ctrl_union': 1.0, 'frac_cons_bp_only_in_mut_peaks': 0.0, 'support_ctrl_min': 2, 'support_ctrl_median': 3.0, 'frac_intervals_ctrl_support_0': 0.0, 'frac_intervals_ctrl_support_1': 0.0, 'frac_intervals_ctrl_support_ge2': 1.0, 'mut_consensus_jaccard_vs_ctrl': 0.617634434848895, 'best_rule': 'multi_k2', 'best_jaccard': 0.9944520830982038}
+
+=== K27ac: consensus ctrl 19463 intervals 50914534 bp; ctrl libs 6; mut libs 6; unassigned []
+    230927_i_7_BAP1_P56_ctrl_H3K27ac_S9_aligned_reads_treat.stringent.sort_subtracted.bed 19218
+    240103_index_9_BAP1_P68_ctrl_1_H3K27ac_S18_L001_aligned_reads_treat.stringent.sort_subtracted.bed 15152
+    240812-index-31-BAP1-P63-ctrl-1-H3K27ac_S23_L007_aligned_reads_treat.stringent.sort_subtracted.bed 18229
+    240812-index-33-BAP1-P63-ctrl-2-H3K27ac_S25_L007_aligned_reads_treat.stringent.sort_subtracted.bed 21785
+    250401_index_1_Bap1_P60_ctrl3_H3K27ac_S31_L006_aligned_reads_treat.stringent.sort_subtracted.bed 17053
+    250401_index_3_Bap1_P60_ctrl4_H3K27ac_S33_L006_aligned_reads_treat.stringent.sort_subtracted.bed 14076
+    230927_i_8_BAP1_P56_mut_H3K27ac_S10_aligned_reads_treat.stringent.sort_subtracted.bed 20187
+    240103_index_10_BAP1_P68_mut_1_H3K27ac_S19_L001_aligned_reads_treat.stringent.sort_subtracted.bed 13165
+    240812-index-32-BAP1-P63-mut-1-H3K27ac_S24_L007_aligned_reads_treat.stringent.sort_subtracted.bed 23792
+    240812-index-34-BAP1-P63-mut-2-H3K27ac_S26_L007_aligned_reads_treat.stringent.sort_subtracted.bed 25999
+    250401_index_2_Bap1_P60_mut3_H3K27ac_S32_L006_aligned_reads_treat.stringent.sort_subtracted.bed 15710
+    250401_index_4_Bap1_P60_mut4_H3K27ac_S34_L006_aligned_reads_treat.stringent.sort_subtracted.bed 21501
+   rule merge k>=1: 42181 intervals, bp Jaccard 0.4104, consensus intervals matched +-1bp 910/19463
+   rule multi k>=1: 42181 intervals, bp Jaccard 0.4104, consensus intervals matched +-1bp 910/19463
+   rule merge k>=2: 19047 intervals, bp Jaccard 0.8590, consensus intervals matched +-1bp 910/19463
+   rule multi k>=2: 19671 intervals, bp Jaccard 0.9899, consensus intervals matched +-1bp 19352/19463
+   rule merge k>=3: 16147 intervals, bp Jaccard 0.8090, consensus intervals matched +-1bp 886/19463
+   rule multi k>=3: 16927 intervals, bp Jaccard 0.8130, consensus intervals matched +-1bp 970/19463
+   rule merge k>=4: 13594 intervals, bp Jaccard 0.7382, consensus intervals matched +-1bp 823/19463
+   rule multi k>=4: 14521 intervals, bp Jaccard 0.6537, consensus intervals matched +-1bp 111/19463
+   rule merge k>=5: 11226 intervals, bp Jaccard 0.6564, consensus intervals matched +-1bp 755/19463
+   rule multi k>=5: 12160 intervals, bp Jaccard 0.5072, consensus intervals matched +-1bp 11/19463
+   rule merge k>=6: 61 intervals, bp Jaccard 0.0048, consensus intervals matched +-1bp 0/19463
+   rule multi k>=6: 52 intervals, bp Jaccard 0.0023, consensus intervals matched +-1bp 0/19463
+ summary: {'mark': 'K27ac', 'consensus_file': '/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed', 'n_intervals': 19463, 'bp': 50914534, 'n_ctrl_libs': 6, 'n_mut_libs': 6, 'frac_cons_bp_covered_by_ctrl_union': 1.0, 'frac_cons_bp_only_in_mut_peaks': 0.0, 'support_ctrl_min': 2, 'support_ctrl_median': 5.0, 'frac_intervals_ctrl_support_0': 0.0, 'frac_intervals_ctrl_support_1': 0.0, 'frac_intervals_ctrl_support_ge2': 1.0, 'mut_consensus_jaccard_vs_ctrl': 0.6218580564087559, 'best_rule': 'multi_k2', 'best_jaccard': 0.9898650230913915}
+
+=== K4me3: consensus ctrl 9605 intervals 25971737 bp; ctrl libs 4; mut libs 4; unassigned ['240927_index_11_adult_1_H3K4me3_S11_L007_aligned_reads_treat.stringent.sort_subtracted.bed', '240927_index_12_adult_2_H3K4me3_S12_L007_aligned_reads_treat.stringent.sort_subtracted.bed']
+    240103_index_15_BAP1_P68_ctrl_2_H3K4me3_S24_L001_aligned_reads_treat.stringent.sort_subtracted.bed 7349
+    240725-index-15-BAP1-P51-ctrl-2-H3K4me3_S11_L007_aligned_reads_treat.stringent.sort_subtracted.bed 8049
+    250514_index_37_Bap1_P60_ctrl1_H3K4me3_S9_L002_aligned_reads_treat.stringent.sort_subtracted.bed 9133
+    250514_index_39_Bap1_P60_ctrl2_H3K4me3_S11_L002_aligned_reads_treat.stringent.sort_subtracted.bed 12412
+    240103_index_16_BAP1_P68_mut_2_H3K4me3_S25_L001_aligned_reads_treat.stringent.sort_subtracted.bed 7114
+    240725-index-16-BAP1-P51-mut-2-H3K4me3_S12_L007_aligned_reads_treat.stringent.sort_subtracted.bed 5654
+    250514_index_38_Bap1_P60_mut1_H3K4me3_S10_L002_aligned_reads_treat.stringent.sort_subtracted.bed 11882
+    250514_index_40_Bap1_P60_mut2_H3K4me3_S12_L002_aligned_reads_treat.stringent.sort_subtracted.bed 16286
+   rule merge k>=1: 12131 intervals, bp Jaccard 0.7535, consensus intervals matched +-1bp 213/9605
+   rule multi k>=1: 12131 intervals, bp Jaccard 0.7535, consensus intervals matched +-1bp 213/9605
+   rule merge k>=2: 9433 intervals, bp Jaccard 0.8545, consensus intervals matched +-1bp 213/9605
+   rule multi k>=2: 9652 intervals, bp Jaccard 0.9950, consensus intervals matched +-1bp 9605/9605
+   rule merge k>=3: 8009 intervals, bp Jaccard 0.7913, consensus intervals matched +-1bp 171/9605
+   rule multi k>=3: 8262 intervals, bp Jaccard 0.7922, consensus intervals matched +-1bp 163/9605
+   rule merge k>=4: 6654 intervals, bp Jaccard 0.7089, consensus intervals matched +-1bp 137/9605
+   rule multi k>=4: 6898 intervals, bp Jaccard 0.5982, consensus intervals matched +-1bp 1/9605
+ summary: {'mark': 'K4me3', 'consensus_file': '/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K4me3_ctrl.bed', 'n_intervals': 9605, 'bp': 25971737, 'n_ctrl_libs': 4, 'n_mut_libs': 4, 'frac_cons_bp_covered_by_ctrl_union': 1.0, 'frac_cons_bp_only_in_mut_peaks': 0.0, 'support_ctrl_min': 2, 'support_ctrl_median': 4.0, 'frac_intervals_ctrl_support_0': 0.0, 'frac_intervals_ctrl_support_1': 0.0, 'frac_intervals_ctrl_support_ge2': 1.0, 'mut_consensus_jaccard_vs_ctrl': 0.7572028236244132, 'best_rule': 'multi_k2', 'best_jaccard': 0.9949844948722649}
+
+=== K119ub: consensus ctrl 33258 intervals 101421245 bp; ctrl libs 6; mut libs 6; unassigned []
+    230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed 35682
+    240103_index_1_BAP1_P68_ctrl_1_H2AK119ub_S10_L001_aligned_reads_treat.stringent.sort_subtracted.bed 24080
+    240725-index-1-BAP1-P51-ctrl-1-H2AK119ub_S1_L007_aligned_reads_treat.stringent.sort_subtracted.bed 26629
+    240725-index-3-BAP1-P51-ctrl-2-H2AK119ub_S3_L007_aligned_reads_treat.stringent.sort_subtracted.bed 26797
+    250514_index_33_Bap1_P60_ctrl1_H2AK119ub_S5_L002_aligned_reads_treat.stringent.sort_subtracted.bed 27416
+    250514_index_35_Bap1_P60_ctrl2_H2AK119ub_S7_L002_aligned_reads_treat.stringent.sort_subtracted.bed 23539
+    230927_i_4_BAP1_P56_mut_H2AK119ub_S6_aligned_reads_treat.stringent.sort_subtracted.bed 28687
+    240103_index_2_BAP1_P68_mut_1_H2AK119ub_S11_L001_aligned_reads_treat.stringent.sort_subtracted.bed 24991
+    240725-index-2-BAP1-P51-mut-1-H2AK119ub_S2_L007_aligned_reads_treat.stringent.sort_subtracted.bed 24854
+    240725-index-4-BAP1-P51-mut-2-H2AK119ub_S4_L007_aligned_reads_treat.stringent.sort_subtracted.bed 24273
+    250514_index_34_Bap1_P60_mut1_H2AK119ub_S6_L002_aligned_reads_treat.stringent.sort_subtracted.bed 24792
+    250514_index_36_Bap1_P60_mut2_H2AK119ub_S8_L002_aligned_reads_treat.stringent.sort_subtracted.bed 22426
+   rule merge k>=1: 46853 intervals, bp Jaccard 0.7281, consensus intervals matched +-1bp 10730/33258
+   rule multi k>=1: 46853 intervals, bp Jaccard 0.7281, consensus intervals matched +-1bp 10730/33258
+   rule merge k>=2: 33079 intervals, bp Jaccard 0.7463, consensus intervals matched +-1bp 6276/33258
+   rule multi k>=2: 34934 intervals, bp Jaccard 0.7305, consensus intervals matched +-1bp 3952/33258
+   rule merge k>=3: 25989 intervals, bp Jaccard 0.7077, consensus intervals matched +-1bp 4610/33258
+   rule multi k>=3: 28160 intervals, bp Jaccard 0.6408, consensus intervals matched +-1bp 1840/33258
+   rule merge k>=4: 20957 intervals, bp Jaccard 0.6499, consensus intervals matched +-1bp 3603/33258
+   rule multi k>=4: 23052 intervals, bp Jaccard 0.5367, consensus intervals matched +-1bp 784/33258
+   rule merge k>=5: 16556 intervals, bp Jaccard 0.5735, consensus intervals matched +-1bp 2831/33258
+   rule multi k>=5: 18402 intervals, bp Jaccard 0.4204, consensus intervals matched +-1bp 184/33258
+   rule merge k>=6: 11379 intervals, bp Jaccard 0.4483, consensus intervals matched +-1bp 2021/33258
+   rule multi k>=6: 12741 intervals, bp Jaccard 0.2763, consensus intervals matched +-1bp 8/33258
+ summary: {'mark': 'K119ub', 'consensus_file': '/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K119ub_ctrl.bed', 'n_intervals': 33258, 'bp': 101421245, 'n_ctrl_libs': 6, 'n_mut_libs': 6, 'frac_cons_bp_covered_by_ctrl_union': 1.0, 'frac_cons_bp_only_in_mut_peaks': 0.0, 'support_ctrl_min': 1, 'support_ctrl_median': 5.0, 'frac_intervals_ctrl_support_0': 0.0, 'frac_intervals_ctrl_support_1': 0.1339226652234049, 'frac_intervals_ctrl_support_ge2': 0.8660773347765951, 'mut_consensus_jaccard_vs_ctrl': 0.5150085064015664, 'best_rule': 'merge_k2', 'best_jaccard': 0.7462530312186806}
+
+=== ATAC: consensus ctrl 37093 intervals 15997716 bp; ctrl libs 5; mut libs 6; unassigned []
+    250310_ATAC_N702_N501_BAP1_MATH1_Ctr1_P100_S1_L006_aligned_reads_peaks.narrowPeak_subtracted.bed 68462
+    250310_ATAC_N703_N501_BAP1_MATH1_Ctr3_P100_S5_L006_aligned_reads_peaks.narrowPeak_subtracted.bed 52801
+    250731_ATAC__N701_N501_BAP1_MATH1_Ctr1_3037_S41_L007_aligned_reads_peaks.narrowPeak_subtracted.bed 53553
+    250731_ATAC__N701_N503_BAP1_MATH1_Ctr2_3093_S43_L007_aligned_reads_peaks.narrowPeak_subtracted.bed 50052
+    250731_ATAC__N702_N501_BAP1_MATH1_Ctr3_3374_S45_L007_aligned_reads_peaks.narrowPeak_subtracted.bed 57058
+    250310_ATAC_N702_N502_BAP1_MATH1_mut1_P100_S2_L006_aligned_reads_peaks.narrowPeak_subtracted.bed 77611
+    250310_ATAC_N702_N504_BAP1_MATH1_Mut2_P100_S4_L006_aligned_reads_peaks.narrowPeak_subtracted.bed 70679
+    250310_ATAC_N703_N502_BAP1_MATH1_Mut3_P100_S6_L006_aligned_reads_peaks.narrowPeak_subtracted.bed 64900
+    250731_ATAC__N701_N502_BAP1_MATH1_mut1_3036_S42_L007_aligned_reads_peaks.narrowPeak_subtracted.bed 56440
+    250731_ATAC__N701_N504_BAP1_MATH1_Mut2_3092_S44_L007_aligned_reads_peaks.narrowPeak_subtracted.bed 57795
+    250731_ATAC__N702_N502_BAP1_MATH1_Mut3_3372_S46_L007_aligned_reads_peaks.narrowPeak_subtracted.bed 61203
+   rule merge k>=1: 97322 intervals, bp Jaccard 0.4885, consensus intervals matched +-1bp 850/37093
+   rule multi k>=1: 97322 intervals, bp Jaccard 0.4885, consensus intervals matched +-1bp 850/37093
+   rule merge k>=2: 56739 intervals, bp Jaccard 0.6644, consensus intervals matched +-1bp 850/37093
+   rule multi k>=2: 58711 intervals, bp Jaccard 0.8437, consensus intervals matched +-1bp 37093/37093
+   rule merge k>=3: 46946 intervals, bp Jaccard 0.7222, consensus intervals matched +-1bp 849/37093
+   rule multi k>=3: 48730 intervals, bp Jaccard 0.7818, consensus intervals matched +-1bp 1388/37093
+   rule merge k>=4: 40144 intervals, bp Jaccard 0.7452, consensus intervals matched +-1bp 833/37093
+   rule multi k>=4: 42062 intervals, bp Jaccard 0.6884, consensus intervals matched +-1bp 118/37093
+   rule merge k>=5: 33511 intervals, bp Jaccard 0.7337, consensus intervals matched +-1bp 788/37093
+   rule multi k>=5: 35078 intervals, bp Jaccard 0.5650, consensus intervals matched +-1bp 12/37093
+ summary: {'mark': 'ATAC', 'consensus_file': '/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/ATAC_ctrl.bed', 'n_intervals': 37093, 'bp': 15997716, 'n_ctrl_libs': 5, 'n_mut_libs': 6, 'frac_cons_bp_covered_by_ctrl_union': 1.0, 'frac_cons_bp_only_in_mut_peaks': 0.0, 'support_ctrl_min': 2, 'support_ctrl_median': 5.0, 'frac_intervals_ctrl_support_0': 0.0, 'frac_intervals_ctrl_support_1': 0.0, 'frac_intervals_ctrl_support_ge2': 1.0, 'mut_consensus_jaccard_vs_ctrl': 0.6854835420677726, 'best_rule': 'multi_k2', 'best_jaccard': 0.8437201408981745}
+2026-12-19T16:21:07Z exit 0

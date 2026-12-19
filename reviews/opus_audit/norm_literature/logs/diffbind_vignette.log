@@ -1,0 +1,124 @@
+# DiffBind 3.16.0 vignette source (/home/ubuntu/miniconda3/envs/diffbind/lib/R/library/DiffBind/doc/DiffBind.Rnw), excerpts, 2026-12-19T19:49:54Z
+<<frip,eval=TRUE,echo=TRUE,results=verbatim>>=
+dba.show(tamoxifen,attributes=c(DBA_ID,DBA_FRIP))
+@
+
+It is largely for this reason that the default normalization in \DBA 
+uses library size normalization based on full library sizes.
+
+\subsection{Background normalization}
+
+In the previous section, we saw how a library-size normalization based
+on the full library size, rather than on the reads
+in the enriched areas designated by the consensus peaks set,
+enabled an analysis that avoided making assumption
+about the changes in binding patterns (specifically, assumptions
+that binding changes are roughly balanced). 
+Another way to do this, while gaining some of the
+benefits of the native normalization methods,
+is to use \emph{background normalization}.
+Given the difficulty in differentiating between technical biases and 
+biological signal when attempting to normalize ChIP-seq
+data, the idea is to normalize based on a more neutral sample
+of reads.
+
+The core background normalization technique is to divide the
+genome into large bins and count overlapping reads\footnote{
+This method is used in the \Rpackage{THOR}
+differential analysis tool\code{allhoff2016thor},
+and is discussed in the User Guide for the \Rpackage{csaw}
+package\cite{lun2016csaw}.
+Internally, \DBA uses the \Rpackage{csaw} methods to compute
+background reads}.
+As the enrichment expected in ChIP-seq (and ATAC-seq) is expected
+to occur over relatively narrow intervals (roughly between 100bp and 600bp),
+it is expected that there should not be systematic differences in signals
+over much larger intervals (on the order of 10,000bp and greater).
+Any differences seen should be technical rather than biological, so
+it is safer to normalize based these differences.
+
+Note also that this type of background normalization
+is one of the methods recommended for 
+ATAC-seq analysis \cite{reske2020atac}.
+
+By specifying \Rcode{background=TRUE} in \Rcode{dba.normalize},
+all chromosomes that contains peaks in the consensus set are divided
+into non-overlapping bins (default size 15,000bp) and overlapping reads counted.
+These can then be normalized using any of the normalization methods.
+While generally doing a library size based normalization will yield the same
+result as on the full library size\footnote{The only difference is that
+the "full" library size includes the total number of reads in the supplied
+bam files, while the background normalization, by default, 
+counts the reads on chromosomes which contain peaks in the peakset.},
+the native normalization methods can be applied to the background bins.
+
+For the example, we can compare to a \DESeq analysis
+with \Rcode{RLE} normalization, as well as a \edgeR analyses
+normalization methods developed for RNA-seq count matrices
+on the consensus reads
+will not alter biological signals; 
+it is probably a good idea to
+avoid using the consensus count matrix (Reads in Peaks) 
+for normalizing unless there is a good prior reason 
+to expect balanced changes in binding.
+
+\subsection{Spike-in normalization}
+
+An alternative for avoiding the use of the consensus count matrix
+when normalizing ChIP-seq data is to use
+\emph{spike-in} data, where exogenous chromatin 
+(usually from \emph{Drosophila melanogaster})
+is "spiked in" to the ChIP.
+If the amount of spiked-in chromatin can be precisely controlled,
+then we can use the relative amounts of reads that map
+to the alternative reference genome for each sample.
+\DBA allows for spike-in reads to be included in the experiment,
+either as an additional set of sequencing reads (bam) files, or
+included in the primary reads (assuming a hybrid
+reference genome, where the exogenous reads align to different
+chromosome names than do the consensus peaks).
+Counting these reads then forms a background we can use
+in the same manner as background normalization discussed previously
+(either a library size adjustment using the total number of exogenous reads
+for each sample, or a native RNA-seq method (\Rcode{TMM} or \Rcode{RLE})
+taking into account how those reads are distributed).
+
+To illustrate this, a example dataset has been included in the \DBA package.
+This dataset is derived from that used in \cite{guertin2018parallel}\footnote{
+the data, including the sequencing reads, are available to install
+from github at \Rcode{andrewholding/Brundle"} and 
+\Rcode{andrewholding/BrundleData"}.}.
+In this dataset, which also looks at ER binding,
+the signal is highly unbalanced between conditions.
+In this case we know that this is the result of a genuine biological
+phenomenon, as the condition treated with Fulvestrant is known
+to block ER binding.
+We are looking to normalize the data while preserving the 
+bias toward binding in the non-Fulvestrant condition.
+\subsection{Parallel factor normalization}
+
+Another method related to spike-ins is supported in \DBA,
+whereby an antibody for a "parallel factor" is also
+pulled down in the ChIP samples, and consensus peaks from this
+second factor are  used instead of the consensus peaks of the primary factor.
+This idea behind this \emph{parallel factor normalization}
+is that while we may not know the
+true biological properties of the "foreground" factor being studied,
+we can perform a ChIP on the same sample for an alternative
+factor that is known not to change its binding patterns under
+the conditions of our experiment.
+In \cite{guertin2018parallel}, the transcription factor
+\textbf{CTCF} is identified as an appropriate
+such parallel factor\footnote{Note that the version
+of parallel factor normalization supported directly in \DBA
+is not the same as that discussed in \cite{guertin2018parallel},
+where a more sophisticated modeling approach is used.}.
+
+Alternatively, if there are sites for the primary pull-down that
+are known to not change binding affinity, these can be used
+without performing a second pull down.
+This can be seen in the \Rpackage{THOR} tool, where the "housekeeping"
+normalization is based on focusing on histone marks
+such as H3K4me3 that should be consistently bound in the 
+promoter regions associated with housekeeping genes\cite{allhoff2016thor}.
+

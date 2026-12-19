@@ -1,0 +1,17 @@
+# 2026-12-19T16:29:59Z cmd: /data2/codex/work/environments/astra/bin/python -B code/small_checks.py
+1. DiffBind up peaks: 16710 | ends non-monotone after sorting by start: 0 | overlapping neighbours: 0
+   genes whose own-peak flag differs between versions: 0 of 20672
+2. region-set composition by control label:
+         set  Mb_after_exclusion  frac_me3_only  frac_quiet  frac_flank  frac_ub_other  Mb_quiet
+ ctrl_adult             41.3734         1.0000      0.0000      0.0000         0.0000    0.0000
+  mut_adult             40.5240         0.7761      0.0460      0.0715         0.1065    1.8626
+   p12_ctrl             44.8633         0.6558      0.0761      0.1664         0.1018    3.4128
+me3late2022             48.7488         0.7436      0.0502      0.1147         0.0915    2.4459
+3. map_rna_quintiles:
+  map_q    n  mean_lfc  frac_down_sig  median_len_kb     map  frac_down  frac_up
+     0 3902    0.0315         0.0425        12.1835 -0.4560     0.0120   0.0305
+     1 3886    0.0210         0.0535        14.7605 -0.3055     0.0250   0.0286
+     2 3892   -0.0081         0.0735        18.1010 -0.1837     0.0380   0.0355
+     3 3894   -0.0280         0.0681        18.0345 -0.0428     0.0426   0.0254
+     4 3883   -0.1075         0.1246        18.4970  0.2153     0.0932   0.0314
+# exit 0 2026-12-19T16:30:03Z

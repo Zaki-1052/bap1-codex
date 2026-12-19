@@ -1,0 +1,10 @@
+# 2026-12-19T19:44:50Z cmd: /data2/codex/work/environments/astra/bin/python -B code/sign_checks.py
+1. adult_change - (adult_mut - adult_ctrl): max abs 0; corr with (ctrl - mut) -1.000
+1. P13_change - (P13_mut - P13_ctrl): max abs 0; corr with (ctrl - mut) -1.000
+2. RNA columns: ['gene_id', 'gene_id_unversioned', 'gene_symbol', 'chrom', 'start', 'end', 'strand', 'biotype', 'baseMean', 'log2FoldChange', 'lfcSE', 'stat', 'pvalue', 'padj']
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/code_main/code/sign_checks.py", line 16, in <module>
+    nc = name_col[0]
+         ~~~~~~~~^^^
+IndexError: list index out of range
+# exit 1 2026-12-19T19:44:52Z

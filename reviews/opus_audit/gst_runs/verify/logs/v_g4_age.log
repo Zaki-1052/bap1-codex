@@ -1,0 +1,105 @@
+# start 2026-12-19T20:50:55Z cmd: OMP_NUM_THREADS=3 python -I code/v_g4_age.py
+[ctrl] rows 397170; lab calls FDR<.05: 13752 (adult-higher 10930, young-higher 2822)
+[ctrl] sign(Fold)==sign(Conc_young-Conc_adult): 0.9700; among calls 1.0000
+[ctrl] P90ctrl1: factor 1.648615 max deviation from integer 1.14e-12 libsize-equivalent sum 1617491
+[ctrl] P90ctrl2: factor 1.456433 max deviation from integer 1.36e-12 libsize-equivalent sum 1908051
+[ctrl] adult_ctrl1: factor 1.460120 max deviation from integer 3.41e-13 libsize-equivalent sum 1791760
+[ctrl] adult_ctrl2: factor 1.456947 max deviation from integer 5.12e-13 libsize-equivalent sum 1601926
+[ctrl] adult_ctrl3: factor 1.045468 max deviation from integer 7.39e-13 libsize-equivalent sum 2419768
+[ctrl] adult_ctrl4: factor 1.027985 max deviation from integer 1.88e-12 libsize-equivalent sum 2679943
+[ctrl] adult_ctrl5: factor 1.140347 max deviation from integer 9.09e-13 libsize-equivalent sum 2370338
+[ctrl] adult_ctrl6: factor 0.648927 max deviation from integer 7.96e-13 libsize-equivalent sum 3757627
+[ctrl] P13_ctrl1: factor 1.041942 max deviation from integer 5.83e-13 libsize-equivalent sum 2746154
+[ctrl] P13_ctrl2: factor 1.162219 max deviation from integer 5.97e-13 libsize-equivalent sum 2421945
+[ctrl] P13_ctrl3: factor 1.131483 max deviation from integer 1.17e-12 libsize-equivalent sum 2579222
+[ctrl] P13_ctrl4: factor 1.295365 max deviation from integer 7.39e-13 libsize-equivalent sum 2153439
+[ctrl] P13_ctrl5: factor 1.085232 max deviation from integer 1.02e-12 libsize-equivalent sum 2709137
+[ctrl] P12_ctrl1: factor 0.514023 max deviation from integer 1.14e-12 libsize-equivalent sum 5154773
+[ctrl] P12_ctrl2: factor 0.607713 max deviation from integer 1.02e-12 libsize-equivalent sum 4112069
+[ctrl] partial (strength deciles from P90 pair removed): slope 0.448 r 0.355
+[ctrl] partial (strength deciles from all 15 removed): slope 0.838 r 0.642
+genotype  P90_strength_decile    n  mean_S  mean_D  mean_W  slope      r  n_D_gt1  W_pos_at_D_gt1  W_pos_decile_baseline
+    ctrl                    1 3439   2.519  -0.190  -0.752 -0.008 -0.006       25           0.080                  0.103
+    ctrl                    2 3590   3.089  -0.147  -0.712 -0.041 -0.030       21           0.143                  0.127
+    ctrl                    3 3332   3.377  -0.113  -0.612 -0.063 -0.046       30           0.167                  0.177
+    ctrl                    4 3309   3.622  -0.112  -0.533  0.061  0.043       34           0.353                  0.212
+    ctrl                    5 3349   3.863  -0.082  -0.393  0.241  0.163       46           0.652                  0.283
+    ctrl                    6 3386   4.153   0.036  -0.103  0.463  0.326      131           0.794                  0.440
+    ctrl                    7 3408   4.488   0.274   0.279  0.610  0.453      384           0.880                  0.636
+    ctrl                    8 3404   4.883   0.617   0.724  0.657  0.527      945           0.960                  0.805
+    ctrl                    9 3391   5.390   1.071   1.199  0.658  0.564     1862           0.981                  0.913
+    ctrl                   10 3401   6.508   2.004   2.040  0.702  0.694     3010           0.995                  0.978
+[ctrl] D>1: n 6488, W>0 6223 (0.959); strength-matched baseline 0.884; overall baseline 0.466
+[ctrl] nulls n=60: slope range -0.192..0.236 median -0.016; r range -0.274..0.284; |slope| max 0.236
+[ctrl] pair SD log2 P90ctrl1 vs P90ctrl2: 1.003
+[ctrl] pair SD log2 adult_ctrl1 vs adult_ctrl2: 0.935
+[ctrl] pair SD log2 adult_ctrl3 vs adult_ctrl4: 0.667
+[ctrl] pair SD log2 P13_ctrl1 vs P13_ctrl2: 1.050
+[ctrl] pair SD log2 P12_ctrl1 vs P12_ctrl2: 0.533
+[ctrl] C (250917 vs P90) median -0.270 SD 0.838; corr with D -0.477
+[mut] rows 395715; lab calls FDR<.05: 33763 (adult-higher 23117, young-higher 10646)
+[mut] sign(Fold)==sign(Conc_young-Conc_adult): 0.9787; among calls 1.0000
+[mut] P90_mut1: factor 1.519537 max deviation from integer 6.82e-13 libsize-equivalent sum 1776319
+[mut] P90_mut2: factor 1.534173 max deviation from integer 1.25e-12 libsize-equivalent sum 1761702
+[mut] adult_mut1: factor 1.348573 max deviation from integer 4.55e-13 libsize-equivalent sum 1953358
+[mut] adult_mut2: factor 1.182500 max deviation from integer 5.12e-13 libsize-equivalent sum 2151870
+[mut] adult_mut3: factor 1.054721 max deviation from integer 6.82e-13 libsize-equivalent sum 2530683
+[mut] adult_mut4: factor 0.965901 max deviation from integer 5.97e-13 libsize-equivalent sum 2771306
+[mut] adult_mut5: factor 1.266834 max deviation from integer 5.57e-12 libsize-equivalent sum 2076560
+[mut] adult_mut6: factor 0.593364 max deviation from integer 6.14e-12 libsize-equivalent sum 4505215
+[mut] P13_mut1: factor 1.148754 max deviation from integer 1.34e-12 libsize-equivalent sum 2512110
+[mut] P13_mut2: factor 1.043202 max deviation from integer 4.83e-13 libsize-equivalent sum 2592566
+[mut] P13_mut3: factor 1.110164 max deviation from integer 7.96e-13 libsize-equivalent sum 2502766
+[mut] P13_mut4: factor 1.294278 max deviation from integer 4.26e-13 libsize-equivalent sum 2146729
+[mut] P13_mut5: factor 0.943841 max deviation from integer 6.25e-13 libsize-equivalent sum 2834498
+[mut] P12_mut1: factor 0.673836 max deviation from integer 6.82e-13 libsize-equivalent sum 3641672
+[mut] P12_mut2: factor 0.625482 max deviation from integer 6.82e-13 libsize-equivalent sum 3993012
+[mut] partial (strength deciles from P90 pair removed): slope 0.616 r 0.523
+[mut] partial (strength deciles from all 15 removed): slope 0.854 r 0.736
+genotype  P90_strength_decile    n  mean_S  mean_D  mean_W  slope     r  n_D_gt1  W_pos_at_D_gt1  W_pos_decile_baseline
+     mut                    1 3303   2.585  -0.214  -0.268  0.271 0.160        6           1.000                  0.346
+     mut                    2 3330   3.200  -0.163  -0.021  0.418 0.238       23           1.000                  0.483
+     mut                    3 3259   3.550  -0.031   0.245  0.637 0.382       94           0.989                  0.616
+     mut                    4 3216   3.845   0.164   0.618  0.775 0.527      285           0.986                  0.771
+     mut                    5 3275   4.140   0.474   1.075  0.718 0.577      686           0.996                  0.899
+     mut                    6 3273   4.430   0.816   1.459  0.622 0.595     1255           0.997                  0.963
+     mut                    7 3263   4.733   1.191   1.878  0.615 0.603     1934           0.999                  0.992
+     mut                    8 3270   5.077   1.530   2.230  0.579 0.601     2515           1.000                  0.997
+     mut                    9 3276   5.555   2.012   2.661  0.561 0.618     3002           1.000                  0.997
+     mut                   10 3270   6.552   2.997   3.513  0.691 0.733     3233           1.000                  0.998
+[mut] D>1: n 13033, W>0 13018 (0.999); strength-matched baseline 0.979; overall baseline 0.805
+[mut] nulls n=60: slope range -0.351..0.484 median -0.025; r range -0.515..0.563; |slope| max 0.484
+[mut] pair SD log2 P90_mut1 vs P90_mut2: 0.916
+[mut] pair SD log2 adult_mut1 vs adult_mut2: 1.081
+[mut] pair SD log2 adult_mut3 vs adult_mut4: 0.690
+[mut] pair SD log2 P13_mut1 vs P13_mut2: 1.084
+[mut] pair SD log2 P12_mut1 vs P12_mut2: 0.668
+[mut] C (250917 vs P90) median -0.286 SD 0.672; corr with D -0.444
+genotype                                       filter  pseudocount      n  slope     r  n_D_gt1  W_pos_at_D_gt1  n_D_gt2  W_pos_at_D_gt2  W_pos_baseline
+    ctrl                    mean all15 >=10 (auditor)          1.0  34009  0.918 0.709     6488            6223   2120.0          2116.0           0.466
+    ctrl                    mean all15 >=10 (auditor)          0.5  34009  0.920 0.706     6787            6468   2385.0          2378.0           0.466
+    ctrl                    mean all15 >=10 (auditor)          5.0  34009  0.902 0.723     4469            4398    888.0           888.0           0.466
+    ctrl                             mean D-libs >=10          1.0  38769  0.856 0.670     5182            4918   1895.0          1893.0           0.360
+    ctrl                             mean D-libs >=10          0.5  38769  0.860 0.664     5395            5073   2078.0          2074.0           0.360
+    ctrl                             mean D-libs >=10          5.0  38769  0.843 0.699     3834            3766    881.0           881.0           0.360
+    ctrl                                mean P90 >=10          1.0  52970  0.770 0.600     8697            8202   2331.0          2321.0           0.579
+    ctrl                                mean P90 >=10          0.5  52970  0.765 0.592     9360            8754   2770.0          2750.0           0.579
+    ctrl                                mean P90 >=10          5.0  52970  0.791 0.640     4867            4785    888.0           888.0           0.579
+    ctrl                                  all regions          1.0 397170  0.195 0.140    11968            9459   2359.0          2340.0           0.412
+    ctrl                                  all regions          0.5 397170  0.182 0.127    14120           10566   2892.0          2819.0           0.412
+    ctrl                                  all regions          5.0 397170  0.276 0.210     4940            4806    888.0           888.0           0.412
+    ctrl mean all15>=10, partial P90-strength deciles          1.0  34009  0.448 0.355     6488            6223      NaN             NaN           0.884
+     mut                    mean all15 >=10 (auditor)          1.0  32735  0.992 0.846    13033           13018   6150.0          6150.0           0.805
+     mut                    mean all15 >=10 (auditor)          0.5  32735  0.987 0.843    13381           13358   6624.0          6624.0           0.805
+     mut                    mean all15 >=10 (auditor)          5.0  32735  1.016 0.857    10368           10365   3154.0          3154.0           0.805
+     mut                             mean D-libs >=10          1.0  36490  1.068 0.850    10994           10973   5671.0          5671.0           0.655
+     mut                             mean D-libs >=10          0.5  36490  1.066 0.846    11226           11195   6012.0          6012.0           0.655
+     mut                             mean D-libs >=10          5.0  36490  1.080 0.866     9239            9235   3141.0          3141.0           0.655
+     mut                                mean P90 >=10          1.0  48818  0.986 0.806    16742           16669   6717.0          6716.0           0.799
+     mut                                mean P90 >=10          0.5  48818  0.978 0.798    17574           17482   7492.0          7490.0           0.799
+     mut                                mean P90 >=10          5.0  48818  1.028 0.836    11497           11492   3155.0          3155.0           0.799
+     mut                                  all regions          1.0 395715  0.788 0.535    19833           18926   6844.0          6842.0           0.323
+     mut                                  all regions          0.5 395715  0.775 0.513    21880           20414   7773.0          7756.0           0.323
+     mut                                  all regions          5.0 395715  0.877 0.621    11722           11713   3155.0          3155.0           0.323
+     mut mean all15>=10, partial P90-strength deciles          1.0  32735  0.616 0.523    13033           13018      NaN             NaN           0.979
+# exit 0 end 2026-12-19T20:52:49Z

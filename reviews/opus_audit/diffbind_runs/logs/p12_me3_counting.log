@@ -1,0 +1,38 @@
+== multicov.log
+command: nice -n 10 bedtools multicov -q 15 -bams <8 public-SRR P12 H3K27me3 BAMs> -bed windows.bed (windows = K27me3_P12_08052025_CT 401 bp windows, 0-based)
+Sat Dec 19 19:57:30 UTC 2026
+exit=143
+Sat Dec 19 19:59:18 UTC 2026
+493 counts.tsv
+killed slow multicov (pid 22941, started by this unit) at Sat Dec 19 19:59:19 UTC 2026; replaced by pysam window counts
+== count_windows.log
+command: /data2/codex/work/environments/astra/bin/python -I /data2/codex/research/reviews/opus_audit/diffbind_runs/code/count_windows.py windows.bed counts_pysam.tsv <8 BAMs from bams.txt> (3 worker processes)
+[2026-12-19 19:59:24 UTC] counting 8 BAMs
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/diffbind_runs/code/count_windows.py", line 24, in <module>
+    with ProcessPoolExecutor(max_workers=3) as ex:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 747, in __init__
+    self._call_queue = _SafeQueue(
+                       ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 177, in __init__
+    super().__init__(max_size, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 43, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+exit=1
+second attempt (sequential; two shell processes of four BAMs each): Sat Dec 19 19:59:39 UTC 2026
+[2026-12-19 19:59:40 UTC] counting 4 BAMs
+[2026-12-19 19:59:40 UTC] counting 4 BAMs
+part2 exit=143
+part1 exit=143
+stopped pysam counting (pids 27025, 27026, started by this unit) at Sat Dec 19 20:20:19 UTC 2026: superseded by per-sample normalized counts of the matching full-peak runs (partition_from_fullpeak.py)

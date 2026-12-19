@@ -1,0 +1,67 @@
+START 2026-12-19T20:21:28Z
+CMD: bash code/up2_static_checks.sh
+== grep (unfiltered, case-insensitive) for cre|blacklist|clean|artifact in the four O1/O2/O3 scripts
+/data2/codex/research/investigations/ub_composition/code/compartment_axis.py:56:    pc = pd.read_parquet(PC1, columns=["chrom", "start", "end", "adult_ctrl", "P13_ctrl", "clean"])
+== same grep restricted to whole-word cre / blacklist / clean / artifact
+/data2/codex/research/investigations/ub_composition/code/compartment_axis.py:56:    pc = pd.read_parquet(PC1, columns=["chrom", "start", "end", "adult_ctrl", "P13_ctrl", "clean"])
+== Epi control consensus intervals in the three Cre regions
+K27me3_ctrl.bed total=15198 block=0 insert=0 atoh1=0
+K27ac_ctrl.bed total=19463 block=0 insert=0 atoh1=0
+K4me3_ctrl.bed total=9605 block=0 insert=0 atoh1=0
+ATAC_ctrl.bed total=37179 block=0 insert=0 atoh1=0
+K119ub_ctrl.bed total=33265 block=0 insert=0 atoh1=0
+== per-library H2AK119ub and H3K27me3 calls in the chr8 30-43 Mb block
+230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed 147
+230927_i_4_BAP1_P56_mut_H2AK119ub_S6_aligned_reads_treat.stringent.sort_subtracted.bed 186
+240103_index_1_BAP1_P68_ctrl_1_H2AK119ub_S10_L001_aligned_reads_treat.stringent.sort_subtracted.bed 114
+240103_index_2_BAP1_P68_mut_1_H2AK119ub_S11_L001_aligned_reads_treat.stringent.sort_subtracted.bed 169
+240725-index-1-BAP1-P51-ctrl-1-H2AK119ub_S1_L007_aligned_reads_treat.stringent.sort_subtracted.bed 94
+240725-index-2-BAP1-P51-mut-1-H2AK119ub_S2_L007_aligned_reads_treat.stringent.sort_subtracted.bed 124
+240725-index-3-BAP1-P51-ctrl-2-H2AK119ub_S3_L007_aligned_reads_treat.stringent.sort_subtracted.bed 98
+240725-index-4-BAP1-P51-mut-2-H2AK119ub_S4_L007_aligned_reads_treat.stringent.sort_subtracted.bed 145
+250514_index_33_Bap1_P60_ctrl1_H2AK119ub_S5_L002_aligned_reads_treat.stringent.sort_subtracted.bed 93
+250514_index_34_Bap1_P60_mut1_H2AK119ub_S6_L002_aligned_reads_treat.stringent.sort_subtracted.bed 142
+250514_index_35_Bap1_P60_ctrl2_H2AK119ub_S7_L002_aligned_reads_treat.stringent.sort_subtracted.bed 76
+250514_index_36_Bap1_P60_mut2_H2AK119ub_S8_L002_aligned_reads_treat.stringent.sort_subtracted.bed 122
+230927_i_5_BAP1_P56_ctrl_H3K27me3_S7_aligned_reads_treat.stringent.sort_subtracted.bed 81
+230927_i_6_BAP1_P56_mut_H3K27me3_S8_aligned_reads_treat.stringent.sort_subtracted.bed 66
+240103_index_5_BAP1_P68_ctrl_1_H3K27me3_S14_L001_aligned_reads_treat.stringent.sort_subtracted.bed 48
+240103_index_6_BAP1_P68_mut_1_H3K27me3_S15_L001_aligned_reads_treat.stringent.sort_subtracted.bed 62
+240725-index-10-BAP1-P51-mut-1-H3K27me3_S6_L007_aligned_reads_treat.stringent.sort_subtracted.bed 46
+240725-index-9-BAP1-P51-ctrl-1-H3K27me3_S5_L007_aligned_reads_treat.stringent.sort_subtracted.bed 37
+250401_index_5_Bap1_P60_ctrl3_H3K27me3_S35_L006_aligned_reads_treat.stringent.sort_subtracted.bed 60
+250401_index_6_Bap1_P60_mut3_H3K27me3_S36_L006_aligned_reads_treat.stringent.sort_subtracted.bed 72
+250401_index_7_Bap1_P60_ctrl4_H3K27me3_S37_L006_aligned_reads_treat.stringent.sort_subtracted.bed 39
+250401_index_8_Bap1_P60_mut4_H3K27me3_S38_L006_aligned_reads_treat.stringent.sort_subtracted.bed 68
+== file times
+2026-07-11 19:55:57.619980801 +0000 /data2/rs_256/workdir/Func_annotation_v2/chr6_chr8_artifacts.bed
+2026-07-11 20:03:04.109639395 +0000 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/ATAC_ctrl.bed
+2026-07-11 20:03:04.733636152 +0000 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K119ub_ctrl.bed
+2026-07-11 20:03:05.277633324 +0000 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed
+2026-07-11 20:03:05.533631994 +0000 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27me3_ctrl.bed
+2026-07-11 20:03:05.705631100 +0000 /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K4me3_ctrl.bed
+== K119ub_ctrl.bed rows per chromosome
+   2757 chr1
+   2982 chr2
+   1884 chr3
+   2421 chr4
+   1790 chr5
+   2182 chr6
+   1324 chr7
+   1843 chr8
+   1289 chr9
+   1669 chr10
+   1465 chr11
+   1781 chr12
+   1672 chr13
+   1648 chr14
+   1848 chr15
+   1174 chr16
+   1202 chr17
+   1448 chr18
+    607 chr19
+      1 chrM
+    272 chrX
+      6 chrY
+rows excluding chrM and chrY: 33258
+EXIT 0 2026-12-19T20:21:30Z

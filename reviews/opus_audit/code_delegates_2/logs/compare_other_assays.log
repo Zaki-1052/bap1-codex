@@ -1,0 +1,44 @@
+cmd: python code/compare_other_assays.py
+Sat Dec 19 16:18:33 UTC 2026
+compared values: 1286
+                                             count       max
+source            assay                                     
+class_overlay_snr H2AK119ub_P12                163  0.000053
+                  H2AK119ub_adult_reference    248  0.000052
+                  H3K27me3_P12                 152  0.000431
+                  H3K27me3_adult               148  0.000406
+                  RING1B_adult                 154  0.000524
+pair_table        H2AK119ub_P12                 79  0.000058
+                  H2AK119ub_adult_reference    120  0.000049
+                  H3K27me3_P12                  72  0.000061
+                  H3K27me3_adult                74  0.000057
+                  RING1B_adult                  76  0.000053
+values differing by more than 0.001 : 0
+H3K27me3_adult               raw::me3_only                mean -0.2374 pairs [-0.253, -0.294, -0.086, -0.316]
+H3K27me3_adult               raw::ov_up                   mean +0.5548 pairs [0.54, 0.521, 0.625, 0.534]
+H3K27me3_adult               raw::active                  mean +0.6410 pairs [0.535, 1.001, 0.522, 0.507]
+H3K27me3_adult               raw::quiet                   mean +0.0547 pairs [0.04, 0.162, -0.077, 0.094]
+H3K27me3_adult               raw::active__up              mean +1.1355 pairs [1.082, 1.332, 1.138, 0.991]
+H3K27me3_adult               raw::active__none            mean +0.4765 pairs [0.312, 0.944, 0.253, 0.397]
+H3K27me3_adult               raw::ub_other__up            mean +0.9045 pairs [0.89, 0.933, 0.961, 0.835]
+H3K27me3_adult               raw::ub_other__invariant     mean +0.1983 pairs [0.11, 0.324, 0.218, 0.141]
+H3K27me3_adult               adj::me3_only                mean -0.2047 pairs [-0.234, -0.18, -0.178, -0.227]
+H3K27me3_adult               closure_me3_only             mean +0.1085 pairs [0.112, 0.166, 0.04, 0.116]
+RING1B_adult                 adj::ov_up                   mean +0.3973 pairs [0.338, 0.311, 0.527, 0.413]
+RING1B_adult                 adj::hox                     mean -0.3429 pairs [-0.095, -0.121, -0.567, -0.588]
+RING1B_adult                 adj::ov_down                 mean -0.2028 pairs [-0.086, -0.043, -0.289, -0.392]
+RING1B_adult                 adj::me3_only                mean -0.0510 pairs [0.049, 0.105, -0.13, -0.229]
+RING1B_adult                 R_quiet                      mean +0.8095 pairs [0.7, 1.037, 0.907, 0.593]
+RING1B_adult                 raw::quiet                   mean +0.1862 pairs [0.134, -0.056, 0.196, 0.47]
+RING1B_adult                 adj::bivalent__down          mean -0.5700 pairs [-0.663, -0.388, -0.538, -0.691]
+RING1B_adult                 adj::me3_only__up            mean +0.8139 pairs [0.752, 0.837, 0.896, 0.771]
+H2AK119ub_adult_reference    adj::me3_only                mean -0.5727 pairs [-0.507, -0.828, -0.497, -0.602, -0.473, -0.53]
+H2AK119ub_adult_reference    raw::me3_only                mean -0.1615 pairs [-0.102, -0.245, -0.062, -0.26, -0.092, -0.208]
+H2AK119ub_adult_reference    raw::quiet                   mean -0.1616 pairs [-0.138, -0.204, -0.222, -0.127, -0.166, -0.114]
+H2AK119ub_adult_reference    adj::hox                     mean -1.1643 pairs [-1.137, -1.293, -0.891, -1.181, -1.254, -1.23]
+H2AK119ub_P12                raw::ov_up                   mean +0.3402 pairs [0.255, 0.277, 0.494, 0.335]
+H2AK119ub_P12                raw::ov_down                 mean -0.1360 pairs [-0.225, -0.056, -0.116, -0.147]
+H2AK119ub_P12                raw::hox                     mean -0.4448 pairs [-0.479, -0.551, -0.363, -0.386]
+H2AK119ub_P12                adj::hox                     mean -0.8809 pairs [-0.83, -1.24, -0.731, -0.723]
+H3K27me3_P12                 raw::me3_only                mean -0.3393 pairs [-0.166, -0.114, -0.629, -0.448]
+H3K27me3_P12                 adj::hox                     mean -0.2714 pairs [-0.098, -0.22, -0.48, -0.288]

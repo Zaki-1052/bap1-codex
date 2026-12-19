@@ -1,0 +1,63 @@
+2026-12-19T19:32:52Z
+python -B code/v_fc2_panelB.py v_fc2_panelB_effects.tsv v_fc2_panelB_composition.tsv
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/arraylike.py:399: RuntimeWarning: divide by zero encountered in log2
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+Per-date-mean log2 mut/ctrl, intergenic:
+       set      dist    mean     min     max
+panelB_set   in_peak  0.3508  0.0844  0.5472
+panelB_set   0-0.5kb  0.7803  0.6729  1.0244
+panelB_set   0.5-1kb  0.8377  0.7356  1.0248
+panelB_set     1-2kb  0.7323  0.6320  0.8759
+panelB_set     2-5kb  0.5125  0.4424  0.6056
+panelB_set    5-10kb  0.3169  0.2723  0.3724
+panelB_set   10-20kb  0.1843  0.1560  0.2066
+panelB_set   20-50kb  0.0610  0.0504  0.0732
+panelB_set  50-100kb -0.0408 -0.0625 -0.0198
+panelB_set 100-200kb -0.1284 -0.1748 -0.1004
+panelB_set 200-500kb -0.1958 -0.2635 -0.1492
+panelB_set    >500kb -0.2350 -0.3276 -0.1678
+quiet_only   in_peak     NaN     NaN     NaN
+quiet_only   0-0.5kb     NaN     NaN     NaN
+quiet_only   0.5-1kb     NaN     NaN     NaN
+quiet_only     1-2kb     NaN     NaN     NaN
+quiet_only     2-5kb     NaN     NaN     NaN
+quiet_only    5-10kb  0.3640  0.3233  0.4102
+quiet_only   10-20kb  0.1876  0.1667  0.2163
+quiet_only   20-50kb  0.0353  0.0177  0.0653
+quiet_only  50-100kb -0.0973 -0.1319 -0.0650
+quiet_only 100-200kb -0.2064 -0.2679 -0.1685
+quiet_only 200-500kb -0.2717 -0.3535 -0.2172
+quiet_only    >500kb -0.2848 -0.3875 -0.2135
+max |mine - delegate| over 96 date rows: 8.326672684688674e-17
+Fraction of the panel-B set that is not quiet-without-DiffBind (6 control libraries pooled):
+        gs      dist  frac_not_quiet  terr_frac_not_quiet
+     genic   in_peak          1.0000               1.0000
+     genic   0-0.5kb          1.0000               1.0000
+     genic   0.5-1kb          1.0000               1.0000
+     genic     1-2kb          1.0000               1.0000
+     genic     2-5kb          1.0000               1.0000
+     genic    5-10kb          0.3973               0.2754
+     genic   10-20kb          0.3774               0.2484
+     genic   20-50kb          0.3877               0.2482
+     genic  50-100kb          0.3795               0.2446
+     genic 100-200kb          0.3695               0.2308
+     genic 200-500kb          0.3203               0.1865
+     genic    >500kb          0.2118               0.1113
+intergenic   in_peak          1.0000               1.0000
+intergenic   0-0.5kb          1.0000               1.0000
+intergenic   0.5-1kb          1.0000               1.0000
+intergenic     1-2kb          1.0000               1.0000
+intergenic     2-5kb          1.0000               1.0000
+intergenic    5-10kb          0.4208               0.3096
+intergenic   10-20kb          0.3834               0.2756
+intergenic   20-50kb          0.3821               0.2647
+intergenic  50-100kb          0.3508               0.2288
+intergenic 100-200kb          0.3022               0.1785
+intergenic 200-500kb          0.2320               0.1230
+intergenic    >500kb          0.1139               0.0501
+5-100 kb range of frac_not_quiet (both gene sets): 0.3508 0.4208
+>500kb:         gs   dist  frac_not_quiet  terr_frac_not_quiet
+     genic >500kb          0.2118               0.1113
+intergenic >500kb          0.1139               0.0501
+exit 0
+2026-12-19T19:32:54Z

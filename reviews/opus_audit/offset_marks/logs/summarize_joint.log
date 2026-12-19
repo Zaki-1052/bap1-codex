@@ -1,0 +1,23 @@
+2026-12-19T19:35:58Z /data2/codex/work/environments/astra/bin/python code/summarize.py results/sets_joint results/sets_joint.tsv results/p99_joint.tsv results/offsets_joint.tsv
+         set_id         scheme     batch  n_ctrl  n_mut  log2_offset  percentile_term
+       ctcf_NEB         pooled       all     1.0    1.0       -0.449           -0.452
+       ctcf_NEB    paired_mean 1 batches     NaN    NaN       -0.449           -0.452
+       ctcf_PCI         pooled       all     1.0    1.0       -0.305           -0.305
+       ctcf_PCI    paired_mean 1 batches     NaN    NaN       -0.305           -0.305
+gst_260404_all6         pooled       all     3.0    3.0       -0.223           -0.203
+gst_260404_all6    paired_mean 1 batches     NaN    NaN       -0.223           -0.203
+gst_260404_all6 primary_pooled       all     2.0    2.0        0.022            0.018
+gst_adult_all16         pooled       all     8.0    8.0       -0.211           -0.204
+gst_adult_all16    paired_mean 3 batches     NaN    NaN       -0.323           -0.307
+gst_adult_all16 primary_pooled       all     7.0    7.0       -0.127           -0.129
+                 p99_min  p99_max  spread
+set_id                                   
+ctcf_NEB            8.07     8.07  0.0000
+ctcf_PCI            7.49     7.49  0.0000
+gst_260404_all6     7.44     9.58  0.2876
+gst_adult_all16     9.58     9.58  0.0000
+exit 0
+2026-12-19T19:55:23Z rerun final script
+exit 0
+2026-12-19T19:56:22Z /data2/codex/work/environments/astra/bin/python code/summarize.py results/sets_joint results/sets_joint.tsv results/p99_joint.tsv results/offsets_joint.tsv (rerun: ratio merge keyed on set_id+track)
+exit 0

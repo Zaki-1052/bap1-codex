@@ -1,0 +1,20 @@
+Sat Dec 19 16:31:07 UTC 2026
+/data2/codex/research/reviews/opus_audit/code_delegates_1/code/c11_offset_prediction.py:31: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  print("RMS residual original vs share:", r.groupby("type").apply(lambda x: pd.Series({"orig": np.sqrt((x.resid_original ** 2).mean()), "share": np.sqrt((x.resid_share ** 2).mean())})).round(3).to_string())
+     type       date  observed_offset  predicted_original_per_fragment  predicted_share_scale  resid_original  resid_share
+ frag_all 2023-09-27           -0.299                           -0.480                 -0.280           0.181       -0.019
+ frag_all 2024-01-03           -0.435                           -0.312                 -0.413          -0.123       -0.022
+ frag_all 2024-07-25           -0.170                           -0.162                 -0.130          -0.008       -0.040
+ frag_all 2025-05-14           -0.200                           -0.137                 -0.132          -0.063       -0.068
+frag_q30u 2023-09-27           -0.299                           -0.446                 -0.252           0.148       -0.046
+frag_q30u 2024-01-03           -0.435                           -0.291                 -0.399          -0.144       -0.036
+frag_q30u 2024-07-25           -0.170                           -0.209                 -0.179           0.040        0.010
+frag_q30u 2025-05-14           -0.200                           -0.153                 -0.148          -0.048       -0.052
+           observed_offset  predicted_original_per_fragment  predicted_share_scale
+type                                                                              
+frag_all            -0.276                           -0.273                 -0.239
+frag_q30u           -0.276                           -0.275                 -0.245
+RMS residual original vs share:             orig  share
+type                   
+frag_all   0.114  0.042
+frag_q30u  0.108  0.039

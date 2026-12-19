@@ -1,0 +1,26 @@
+/data2/codex/research/reviews/opus_audit/provenance/code/bigwig_summary.py:32: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("UTC", datetime.datetime.utcnow().isoformat())
+[bwOpen] bwg->idx is NULL bwg->hdr->dataOffset 0x8b4!
+[pyBwOpen] bw is NULL!
+UTC 2026-12-19T16:14:28.035296
+== /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_ctrl.bw
+header: {'version': 4, 'nLevels': 6, 'nBasesCovered': 2730871774, 'minVal': 0, 'maxVal': 17950, 'sumData': 1429571589, 'sumSquared': 421703877607}
+n_chroms=66 chroms_sample=['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr1_GL456210_random', 'chr1_GL456211_random', 'chr1_GL456212_random', 'chr1_GL456213_random', 'chr1_GL456221_random', 'chr2', 'chr3', 'chr4', 'chr4_GL456216_random', 'chr4_GL456350_random', 'chr4_JH584292_random', 'chr4_JH584293_random', 'chr4_JH584294_random', 'chr4_JH584295_random', 'chr5', 'chr5_GL456354_random', 'chr5_JH584296_random', 'chr5_JH584297_random', 'chr5_JH584298_random']
+autosomes=19 has_chrX=True has_chrY=True has_chrM=True
+n_intervals=9408666 covered_bases(value>0)=613645875 signal_sum=1.42957e+09
+value min=0 max=1.795e+04 median=1 distinct_first200k=241 first_values=[ 0.  1.  2.  3.  4.  5.  6.  7.  8.  9. 10. 11.]
+span counts among first 1000 intervals per chrom: {6: 1, 7: 1, 11: 1, 14: 1, 35: 1, 49: 1, 50: 16266, 95: 1, 100: 6430, 121: 1}
+== /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw
+header: {'version': 4, 'nLevels': 6, 'nBasesCovered': 2730871774, 'minVal': 0, 'maxVal': 11998, 'sumData': 953236454, 'sumSquared': 189111635310}
+n_chroms=66 chroms_sample=['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr1_GL456210_random', 'chr1_GL456211_random', 'chr1_GL456212_random', 'chr1_GL456213_random', 'chr1_GL456221_random', 'chr2', 'chr3', 'chr4', 'chr4_GL456216_random', 'chr4_GL456350_random', 'chr4_JH584292_random', 'chr4_JH584293_random', 'chr4_JH584294_random', 'chr4_JH584295_random', 'chr5', 'chr5_GL456354_random', 'chr5_JH584296_random', 'chr5_JH584297_random', 'chr5_JH584298_random']
+autosomes=19 has_chrX=True has_chrY=True has_chrM=True
+n_intervals=7133991 covered_bases(value>0)=472740070 signal_sum=9.53236e+08
+value min=0 max=1.2e+04 median=1 distinct_first200k=192 first_values=[ 0.  1.  2.  3.  4.  5.  6.  7.  8.  9. 10. 11.]
+span counts among first 1000 intervals per chrom: {6: 1, 21: 1, 49: 1, 50: 13833, 61: 1, 95: 1, 100: 6210, 114: 1, 140: 1, 150: 5042}
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/provenance/code/bigwig_summary.py", line 34, in <module>
+    summ(p)
+  File "/data2/codex/research/reviews/opus_audit/provenance/code/bigwig_summary.py", line 6, in summ
+    bw = pyBigWig.open(path)
+         ^^^^^^^^^^^^^^^^^^^
+RuntimeError: Received an error during file opening! Unknown error during file opening.

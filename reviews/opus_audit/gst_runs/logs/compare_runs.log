@@ -1,0 +1,46 @@
+cmd: python -I code/compare_runs.py  2026-12-19 19:51:49 UTC
+2026-12-19 19:51:53 UTC start
+feb rows 202650 autosomal 199515 calls up/down 7686 1200 sign(Fold)==sign(Conc_mut-Conc_ctrl): 0.9743 among calls: 1.0
+aug rows 36804 autosomal 36413 calls up/down 6483 1765 sign(Fold)==sign(Conc_mut-Conc_ctrl): 0.9923 among calls: 1.0
+autosomes Aug calls whose Feb windows include both up and down calls: 0
+Cre blacklist removes Feb 757 Aug 134
+autosomes minus Cre blacklist Aug calls whose Feb windows include both up and down calls: 0
+                          set direction           group      n  not_tested  tested_not_called  called_same  called_opposite  called_(ref_not_called)  called_mixed
+                    autosomes  Feb->Aug          Feb up   7571        2665                 97         4809                0                        0           NaN
+                    autosomes  Feb->Aug        Feb down   1195         406                 63          726                0                        0           NaN
+                    autosomes  Feb->Aug Feb all windows 199515      162977              28350         5535                0                     2653           NaN
+                    autosomes  Aug->Feb          Aug up   6418          10               1605         4803                0                        0           0.0
+                    autosomes  Aug->Feb        Aug down   1757           3               1028          726                0                        0           0.0
+                    autosomes  Aug->Feb Aug all regions  36413          37              30686         5529                0                      161           0.0
+autosomes minus Cre blacklist  Feb->Aug          Feb up   7518        2645                 96         4777                0                        0           NaN
+autosomes minus Cre blacklist  Feb->Aug        Feb down   1194         405                 63          726                0                        0           NaN
+autosomes minus Cre blacklist  Feb->Aug Feb all windows 198758      162354              28261         5503                0                     2640           NaN
+autosomes minus Cre blacklist  Aug->Feb          Aug up   6374          10               1593         4771                0                        0           0.0
+autosomes minus Cre blacklist  Aug->Feb        Aug down   1756           3               1027          726                0                        0           0.0
+autosomes minus Cre blacklist  Aug->Feb Aug all regions  36279          37              30585         5497                0                      160           0.0
+                          set                                     group   feb_statistic     n  sign_agree  pearson  spearman  slope_aug_on_feb  median_aug  median_feb
+                    autosomes                            jointly tested feb_fold_minfdr 36376      0.8664   0.9556    0.9044            0.9108     -0.0200     -0.0014
+                    autosomes                            jointly tested   feb_fold_mean 36376      0.8665   0.9556    0.9046            0.9115     -0.0200     -0.0013
+                    autosomes                            jointly tested  feb_dconc_mean 36376      0.8662   0.9531    0.9020            0.8130     -0.0512     -0.0118
+                    autosomes                          called in either feb_fold_minfdr  8323      0.9983   0.9469    0.9348            0.8797      1.0162      0.9829
+                    autosomes                          called in either   feb_fold_mean  8323      0.9983   0.9468    0.9350            0.8802      1.0162      0.9790
+                    autosomes                          called in either  feb_dconc_mean  8323      0.9983   0.9689    0.9372            0.8444      1.1469      1.3383
+                    autosomes                            called in both feb_fold_minfdr  5529      1.0000   0.9653    0.9245            0.8756      1.3728      1.4956
+                    autosomes                            called in both   feb_fold_mean  5529      1.0000   0.9650    0.9244            0.8758      1.3728      1.4942
+                    autosomes                            called in both  feb_dconc_mean  5529      1.0000   0.9690    0.9209            0.8406      1.4783      1.7466
+                    autosomes called in both, Feb windows single-signed feb_fold_minfdr  5529      1.0000   0.9653    0.9245            0.8756      1.3728      1.4956
+                    autosomes called in both, Feb windows single-signed   feb_fold_mean  5529      1.0000   0.9650    0.9244            0.8758      1.3728      1.4942
+                    autosomes called in both, Feb windows single-signed  feb_dconc_mean  5529      1.0000   0.9690    0.9209            0.8406      1.4783      1.7466
+autosomes minus Cre blacklist                            jointly tested feb_fold_minfdr 36242      0.8663   0.9556    0.9041            0.9111     -0.0202     -0.0015
+autosomes minus Cre blacklist                            jointly tested   feb_fold_mean 36242      0.8664   0.9556    0.9043            0.9118     -0.0202     -0.0015
+autosomes minus Cre blacklist                            jointly tested  feb_dconc_mean 36242      0.8661   0.9530    0.9017            0.8130     -0.0519     -0.0129
+autosomes minus Cre blacklist                          called in either feb_fold_minfdr  8277      0.9983   0.9470    0.9350            0.8802      1.0151      0.9794
+autosomes minus Cre blacklist                          called in either   feb_fold_mean  8277      0.9983   0.9469    0.9352            0.8807      1.0151      0.9777
+autosomes minus Cre blacklist                          called in either  feb_dconc_mean  8277      0.9983   0.9689    0.9374            0.8446      1.1461      1.3360
+autosomes minus Cre blacklist                            called in both feb_fold_minfdr  5497      1.0000   0.9653    0.9246            0.8759      1.3728      1.4956
+autosomes minus Cre blacklist                            called in both   feb_fold_mean  5497      1.0000   0.9651    0.9245            0.8761      1.3728      1.4942
+autosomes minus Cre blacklist                            called in both  feb_dconc_mean  5497      1.0000   0.9691    0.9210            0.8408      1.4783      1.7466
+autosomes minus Cre blacklist called in both, Feb windows single-signed feb_fold_minfdr  5497      1.0000   0.9653    0.9246            0.8759      1.3728      1.4956
+autosomes minus Cre blacklist called in both, Feb windows single-signed   feb_fold_mean  5497      1.0000   0.9651    0.9245            0.8761      1.3728      1.4942
+autosomes minus Cre blacklist called in both, Feb windows single-signed  feb_dconc_mean  5497      1.0000   0.9691    0.9210            0.8408      1.4783      1.7466
+2026-12-19 19:52:35 UTC done

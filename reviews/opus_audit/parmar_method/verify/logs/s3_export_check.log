@@ -1,0 +1,18 @@
+Sat Dec 19 20:54:02 UTC 2026
+CMD: python -I code/s3_export_check.py <scratch>/dl/s003.xlsx /data2/codex/work/scratch/opus_audit/parmar_method_verify
+3B early peak regions: 12452 rows, columns ['Coordinates', 'H2AK119ubearly1', 'H2AK119ubearly2', 'H2AK119ubearly3', 'H2AK119ubearly4', 'H2AK119ublate1', 'H2AK119ublate2', 'H2AK119ublate3', 'H2AK119ublate4']
+3B late peak regions: 15790 rows, columns ['Coordinate', 'H2AK119ub_UbHis_early1', 'H2AK119ub_UbHis_early2', 'H2AK119ub_UbHis_early3', 'H2AK119ub_UbHis_early4', 'H2AK119ub_UbHis_late1', 'H2AK119ub_UbHis_late2', 'H2AK119ub_UbHis_late3', 'H2AK119ub_UbHis_late4']
+3D: 15790 rows, columns ['Coordinate', 'log2 FC', 'adj.P.Val']
+S5B: 15809 rows, columns ['Coordinate', 'logFC', 'adj.P.Val']
+3D vs 3B early peak regions: same row order on first 15790 rows: False; set overlap 16/15790
+3D vs 3B late peak regions: same row order on first 15790 rows: True; set overlap 15790/15790
+3D vs S5B: same row order on first 15790 rows: False; set overlap 15790/15790
+late BED (start+0) vs 3D: 0/15790 sheet coords in BED; BED rows 15809
+late BED (start+0) vs S5B: 0/15809 sheet coords in BED; BED rows 15809
+late BED (start+0) vs 3B early peak regions: 45/12452 sheet coords in BED; BED rows 15809
+late BED (start+0) vs 3B late peak regions: 0/15790 sheet coords in BED; BED rows 15809
+late BED (start+1) vs 3D: 15790/15790 sheet coords in BED; BED rows 15809
+late BED (start+1) vs S5B: 15809/15809 sheet coords in BED; BED rows 15809
+late BED (start+1) vs 3B early peak regions: 16/12452 sheet coords in BED; BED rows 15809
+late BED (start+1) vs 3B late peak regions: 15790/15790 sheet coords in BED; BED rows 15809
+exit 0

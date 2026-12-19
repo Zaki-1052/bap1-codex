@@ -1,0 +1,36 @@
+# cmd: python v2_region_midpoint_stats.py /data2/codex/work/scratch/opus_audit/code_delegates_1_verify results/v2_region_midpoint_stats.tsv
+2026-12-19T19:32:47Z
+2026-12-19T19:32:47Z start
+        srr        public_name       date genotype
+SRR37101575 H2AK119ubLateCtrl1 2023-09-27     ctrl
+SRR37101568  H2AK119ubLateMut1 2023-09-27      mut
+SRR37101574 H2AK119ubLateCtrl2 2024-01-03     ctrl
+SRR37101567  H2AK119ubLateMut2 2024-01-03      mut
+SRR37101573 H2AK119ubLateCtrl3 2024-07-25     ctrl
+SRR37101572 H2AK119ubLateCtrl4 2024-07-25     ctrl
+SRR37101566  H2AK119ubLateMut3 2024-07-25      mut
+SRR37101565  H2AK119ubLateMut4 2024-07-25      mut
+SRR37101570 H2AK119ubLateCtrl5 2025-05-14     ctrl
+SRR37101569 H2AK119ubLateCtrl6 2025-05-14     ctrl
+SRR37101564  H2AK119ubLateMut5 2025-05-14      mut
+SRR37101563  H2AK119ubLateMut6 2025-05-14      mut
+{'set': 'me3late', 'rows_in_file': 15369, 'n_regions': 15369, 'denominator': 'readable', 'n_tested': 15337, 'median_lfc': -0.2393656375762499, 'frac_negative': 0.7273260741996479, 'ros_6v6': -0.171351304391701, 'ros_mean_dates': -0.17518391835285474, 'ros_per_date': '-0.142;-0.240;-0.156;-0.163'}
+{'set': 'me3late', 'rows_in_file': 15369, 'n_regions': 15369, 'denominator': 'unique', 'n_tested': 15337, 'median_lfc': -0.2391202530968964, 'frac_negative': 0.7270000652017996, 'ros_6v6': -0.1710502686295992, 'ros_mean_dates': -0.17501216999623015, 'ros_per_date': '-0.143;-0.238;-0.156;-0.163'}
+{'set': 'me3ctrl', 'rows_in_file': 15091, 'n_regions': 15091, 'denominator': 'readable', 'n_tested': 15061, 'median_lfc': -0.2349707711359979, 'frac_negative': 0.7144279928291614, 'ros_6v6': -0.1633386288627458, 'ros_mean_dates': -0.1639727223309082, 'ros_per_date': '-0.112;-0.235;-0.156;-0.153'}
+{'set': 'me3ctrl', 'rows_in_file': 15091, 'n_regions': 15091, 'denominator': 'unique', 'n_tested': 15061, 'median_lfc': -0.23460985818165409, 'frac_negative': 0.7142951995219441, 'ros_6v6': -0.16302860696083712, 'ros_mean_dates': -0.16380097397428983, 'ros_per_date': '-0.113;-0.234;-0.156;-0.152'}
+{'set': 'pcgenes', 'rows_in_file': 19995, 'n_regions': 19992, 'denominator': 'readable', 'n_tested': 19788, 'median_lfc': -0.250261525706423, 'frac_negative': 0.7245300181928441, 'ros_6v6': -0.04338693210257139, 'ros_mean_dates': -0.04204200900080668, 'ros_per_date': '-0.054;-0.022;-0.037;-0.055'}
+{'set': 'pcgenes', 'rows_in_file': 19995, 'n_regions': 19992, 'denominator': 'unique', 'n_tested': 19788, 'median_lfc': -0.25006782680567785, 'frac_negative': 0.7242268041237113, 'ros_6v6': -0.043155755573211003, 'ros_mean_dates': -0.04187026064417321, 'ros_per_date': '-0.056;-0.021;-0.036;-0.054'}
+{'set': 'quietwin', 'rows_in_file': 15000, 'n_regions': 15000, 'denominator': 'readable', 'n_tested': 14888, 'median_lfc': -0.4189592229218714, 'frac_negative': 0.8004433100483611, 'ros_6v6': -0.18221268573211014, 'ros_mean_dates': -0.1828514819286573, 'ros_per_date': '-0.140;-0.231;-0.197;-0.164'}
+{'set': 'quietwin', 'rows_in_file': 15000, 'n_regions': 15000, 'denominator': 'unique', 'n_tested': 14888, 'median_lfc': -0.41849055051660444, 'frac_negative': 0.8001746372917786, 'ros_6v6': -0.18195036595559455, 'ros_mean_dates': -0.18267973357202516, 'ros_per_date': '-0.141;-0.229;-0.196;-0.164'}
+     set  rows_in_file  n_regions denominator  n_tested  median_lfc  frac_negative  ros_6v6  ros_mean_dates                ros_per_date
+ me3late         15369      15369    readable     15337     -0.2394         0.7273  -0.1714         -0.1752 -0.142;-0.240;-0.156;-0.163
+ me3late         15369      15369      unique     15337     -0.2391         0.7270  -0.1711         -0.1750 -0.143;-0.238;-0.156;-0.163
+ me3ctrl         15091      15091    readable     15061     -0.2350         0.7144  -0.1633         -0.1640 -0.112;-0.235;-0.156;-0.153
+ me3ctrl         15091      15091      unique     15061     -0.2346         0.7143  -0.1630         -0.1638 -0.113;-0.234;-0.156;-0.152
+ pcgenes         19995      19992    readable     19788     -0.2503         0.7245  -0.0434         -0.0420 -0.054;-0.022;-0.037;-0.055
+ pcgenes         19995      19992      unique     19788     -0.2501         0.7242  -0.0432         -0.0419 -0.056;-0.021;-0.036;-0.054
+quietwin         15000      15000    readable     14888     -0.4190         0.8004  -0.1822         -0.1829 -0.140;-0.231;-0.197;-0.164
+quietwin         15000      15000      unique     14888     -0.4185         0.8002  -0.1820         -0.1827 -0.141;-0.229;-0.196;-0.164
+2026-12-19T19:33:11Z done
+exit 0
+2026-12-19T19:33:11Z

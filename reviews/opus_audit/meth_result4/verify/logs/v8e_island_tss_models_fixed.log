@@ -1,0 +1,30 @@
+cmd: /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/v8e_island_tss_models_fixed.R
+start 2026-12-19 20:48:56 UTC
+ context mark     n limma_asin_calls limma_asin_pct edgeR_QL_calls edgeR_QL_pct
+ islands   mc  8724              200           2.29            163         1.87
+ islands  hmc  8724              139           1.59             52         0.60
+     tss   mc 13581               76           0.56             98         0.72
+     tss  hmc 13581               26           0.19             19         0.14
+ edgeR_fit limma_fit median_ctrl_pct
+      4830      4830             0.0
+      4989      4989             0.0
+     10066     10066            10.5
+     10034     10034             1.4
+ context mark pseudo n_fit S_calls X_calls S_p001 X_p001
+ islands   mc    GxS  4830      46      13     60     38
+ islands   mc    GxB  4830      46       8     60     21
+ islands   mc    BxS  4830      45       4     58     33
+ islands   mc  GxBxS  4830      44      10     57     33
+ islands  hmc    GxS  4989       0       3     17     15
+ islands  hmc    GxB  4989       0       0     17     18
+ islands  hmc    BxS  4989       0       1     18      8
+ islands  hmc  GxBxS  4989       0       4     17     19
+     tss   mc    GxS 10066       0       0     17     10
+     tss   mc    GxB 10066       8       0     26     20
+     tss   mc    BxS 10066       6       3     26     19
+     tss   mc  GxBxS 10066       9       0     38     28
+     tss  hmc    GxS 10034       0       0     14     19
+     tss  hmc    GxB 10034       0       3     24     35
+     tss  hmc    BxS 10034       0       1     14     30
+     tss  hmc  GxBxS 10034       1       2     29     38
+end 2026-12-19 20:49:12 UTC

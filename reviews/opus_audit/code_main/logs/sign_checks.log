@@ -1,0 +1,11 @@
+# 2026-12-19T19:44:57Z cmd: /data2/codex/work/environments/astra/bin/python -B code/sign_checks.py (attempt 2; attempt 1 failed on the gene-name column, see sign_checks_attempt1_failed.log)
+1. adult_change - (adult_mut - adult_ctrl): max abs 0; corr with (ctrl - mut) -1.000
+1. P13_change - (P13_mut - P13_ctrl): max abs 0; corr with (ctrl - mut) -1.000
+2. RNA columns: ['gene_id', 'gene_id_unversioned', 'gene_symbol', 'chrom', 'start', 'end', 'strand', 'biotype', 'baseMean', 'log2FoldChange', 'lfcSE', 'stat', 'pvalue', 'padj']
+gene_symbol  log2FoldChange         padj
+      Dnmt1        0.315862 3.879745e-03
+      Eomes       -1.453637 2.331576e-18
+       Bap1       -0.097880 8.093152e-01
+3. count_all.py columns referenced: []
+3. claim2_activity.py columns referenced: ['base_ok', 'ctrl_adult_ac_cpm']
+# exit 0 2026-12-19T19:44:59Z

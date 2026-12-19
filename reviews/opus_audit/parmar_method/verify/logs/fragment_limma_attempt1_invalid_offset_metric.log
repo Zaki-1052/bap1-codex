@@ -1,0 +1,37 @@
+CMD: Rscript code/fragment_limma.R results
+2026-12-19 20:55:31 UTC 
+Per-date log2 mut/ctrl of percentile-track totals (equal-track-total offset):
+2023-09-27 2024-01-03 2024-07-25 2025-05-14 
+   -0.2987    -0.4348    -0.1695    -0.2001 
+Per-date log2 mut/ctrl of track total per unique fragment (offset vs fragment-count depth):
+2023-09-27 2024-01-03 2024-07-25 2025-05-14 
+    0.3281    -0.2371    -0.5251    -0.0432 
+Unpaired: track totals -0.2455 ; per unique fragment -0.1743 ; unique fragments themselves -0.0712
+Welch t-test of log2(T/N) by genotype:
+
+	Welch Two Sample t-test
+
+data:  log2((T/N)[7:12]) and log2((T/N)[1:6])
+t = -0.88882, df = 9.4445, p-value = 0.3962
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.6146358  0.2661013
+sample estimates:
+mean of x mean of y 
+ 6.785268  6.959535 
+
+Paired-by-date signs of log2(T/N) mut-ctrl: 1 -1 -1 -1 
+Warning messages:
+1: Partial NA coefficients for 7 probe(s) 
+2: Partial NA coefficients for 41 probe(s) 
+               set                                 scale n_tested down   up
+ me3late_autosomes fragment_count_per_million_unique_q30    15346 5102 1169
+ pcgenes_autosomes fragment_count_per_million_unique_q30    19787 5879 1812
+ down_1.5x up_1.5x  median_FC frac_FC_neg median_counts_ctrl rows_with_any_zero
+      2611     387 -0.2394037   0.7272194           76.16667                 40
+      2797     658 -0.2519043   0.7226145          126.16667                899
+exit 0
+
+# NOTE (verifier, 2026-12-19T20:56:14Z): the "per unique fragment" offset T/N in this attempt is invalid. The lab tracks are already
+# RPKM (per mapped read), so dividing their totals by fragment counts double-normalizes depth. Superseded by fragment_limma.log,
+# which compares region-level percentile signal with fragment counts per million. The limma call table in this attempt is unaffected.

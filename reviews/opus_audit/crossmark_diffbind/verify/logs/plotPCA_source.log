@@ -1,0 +1,143 @@
+Sat Dec 19 20:45:58 UTC 2026
+3.16.0 
+function (pv, attributes = PV_ID, second, third, fourth, size, 
+    mask, numSites, sites, cor = FALSE, comps = 1:3, b3D = TRUE, 
+    vColors, label = NULL, bLog = TRUE, labelSize = 0.8, labelCols = "black", 
+    ...) 
+{
+    pv <- pv.check(pv)
+    if (length(comps) == 1) {
+        c1 <- comps
+        c2 <- comps + 1
+        c3 <- comps + 2
+    }
+    else {
+        c1 <- comps[1]
+        c2 <- comps[2]
+        if (length(comps) == 2) {
+            c3 <- comps[2] + 1
+        }
+        else {
+            c3 <- comps[3]
+        }
+    }
+    compnums <- c(c1, c2, c3)
+    class <- attributes[1]
+    if (length(attributes) > 1) {
+        second <- attributes[2]
+        if (length(attributes) > 2) {
+            third <- attributes[3]
+        }
+        if (length(attributes) > 3) {
+            fourth <- attributes[4]
+        }
+    }
+    if (missing(sites)) 
+        sites <- NULL
+    if (missing(numSites)) {
+        numSites <- do.nrow(pv$binding)
+    }
+    config <- pv$config
+    if (!missing(mask) || !missing(numSites)) {
+        if (missing(mask)) {
+            mask <- rep(TRUE, ncol(pv$class))
+        }
+        pv <- pv.pcmask(pv, numSites, mask, sites, cor = cor, 
+            bLog = bLog)
+    }
+    pv$config <- config
+    pc <- pv$pc
+    if (is.null(pc)) {
+        warning("Unable to perform PCA. Make sure there aren't fewer sites than there are samples.", 
+            call. = FALSE)
+        return(NULL)
+    }
+    classes <- pv$class[, mask]
+    if (max(class) > nrow(classes)) {
+        return(FALSE)
+    }
+    vr <- rep(0, length(pc$sdev))
+    for (i in 1:length(vr)) {
+        vr[i] <- pc$sdev[i]^2
+    }
+    if (b3D) {
+        pvar <- sum(vr[compnums[1:3]])/sum(vr) * 100
+    }
+    else {
+        pvar <- sum(vr[compnums[1:2]])/sum(vr) * 100
+    }
+    c1p <- vr[c1]/sum(vr) * 100
+    c2p <- vr[c2]/sum(vr) * 100
+    c3p <- vr[c3]/sum(vr) * 100
+    if (!missing(second)) {
+        if (!missing(third)) {
+            if (!missing(fourth)) {
+                classvec <- sprintf("%s:%s:%s:%s", classes[class, 
+                  ], classes[second, ], classes[third, ], classes[fourth, 
+                  ])
+                thetitle <- sprintf("PCA: %s+%s+%s+%s", pv.attname(class, 
+                  pv), pv.attname(second, pv), pv.attname(third, 
+                  pv), pv.attname(fourth, pv))
+            }
+            else {
+                classvec <- sprintf("%s:%s:%s", classes[class, 
+                  ], classes[second, ], classes[third, ])
+                thetitle <- sprintf("PCA: %s+%s+%s", pv.attname(class, 
+                  pv), pv.attname(second, pv), pv.attname(third, 
+                  pv))
+            }
+        }
+        else {
+            classvec <- sprintf("%s:%s", classes[class, ], classes[second, 
+                ])
+            thetitle <- sprintf("PCA: %s+%s", pv.attname(class, 
+                pv), pv.attname(second, pv))
+        }
+    }
+    else {
+        classvec <- classes[class, ]
+        thetitle <- sprintf("PCA: %s", pv.attname(class, pv))
+    }
+    if (!is.null(label)) {
+        addlabels <- classes[label, ]
+    }
+    else addlabels <- NULL
+    numsamps <- ncol(classes)
+    if (numsamps <= 10) {
+        sval <- 2.25
+    }
+    else if (numsamps <= 25) {
+        sval <- 1.75
+    }
+    else {
+        sval <- 1.5
+    }
+    if (!missing(size)) {
+        if (!is.null(size)) {
+            sval <- size
+        }
+    }
+    if (missing(vColors)) {
+        vColors <- pv.colsv
+    }
+    if (b3D) {
+        if (requireNamespace("rgl", quietly = TRUE)) {
+            rgl::plot3d(pc$x[, compnums[c(1, 3, 2)]], col = pv.colorv(classvec, 
+                vColors), type = "s", size = sval, xlab = sprintf("PC #%d [%2.0f%%]", 
+                c1, c1p), ylab = sprintf("PC #%d [%2.0f%%]", 
+                c3, c3p), zlab = sprintf("PC #%d [%2.0f%%]", 
+                c2, c2p), aspect = c(1, 1, 1), main = thetitle, 
+                ...)
+            uclass <- unique(classvec)
+            p <- matrix(vColors[1:length(uclass)], length(uclass), 
+                1)
+            rownames(p) <- uclass
+            colnames(p) <- "Legend"
+            for (i in 1:nrow(p)) {
+                if (p[i] == crukBlue) 
+                  p[i] <- "crukBlue"
+                if (p[i] == crukMagenta) 
+                  p[i] <- "crukMagenta"
+                if (p[i] == crukCyan) 
+                  p[i] <- "crukCyan"
+

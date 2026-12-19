@@ -6,6 +6,8 @@ For every library, fragments (unique, MAPQ>=30, autosomal midpoints) are tallied
   oriented table; positive = A) x distance from the nearest control H3K27ac peak edge (strata).
 Outputs a long count table; unit-paired log2 mutant/control shares are computed in summarize step.
 Units: collection date (public CUT&RUN) or same-run pair (RING1B).
+Rerun December 19, 2026 (Opus closing audit): the P12 and RING1B parquets in OWN were regenerated with the
+fixed research/code/opus/bam_fragments.py (all proper pairs; the first version kept a random half). Logic unchanged.
 """
 import sys
 from pathlib import Path

@@ -1,0 +1,7 @@
+Identity check commands (verifier igg_new/verify). Run in /data2/codex/work/scratch/opus_audit/igg_new_verify at 2026-12-19T20:19:11Z (date -u printed to the terminal before the md5sum call; not captured in md5.log).
+md5sum /data2/codex/repos/new/igv/*.bw /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_*.bw /media/rs_256/pearson_corr/IgG_aligned_reads_*.bw /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_ctrl.bw  > md5.log
+cmp /data2/codex/repos/new/igv/IgGnegCtrl1.bw /media/rs_256/pearson_corr/IgG_aligned_reads_ctrl.bw && echo SAME1
+cmp /data2/codex/repos/new/igv/IgGnegCtrl2.bw /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw && echo SAME2
+ls -la /media/rs_256/pearson_corr/IgG*   (only IgG_aligned_reads_ctrl.bw exists there)
+find /media/rs_256 /data/rs_256 /data2/rs_256 -maxdepth 4 -iname '*igg*'   (output in cmp.log)
+The bap1_core_intervals.log snippet (run inline at 20:35:11Z) is reproduced by code/followup_checks.py part (1); see logs/followup_checks.log.

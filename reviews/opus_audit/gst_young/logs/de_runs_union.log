@@ -1,0 +1,126 @@
+START 2026-12-19T19:47:16Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/de_runs.R union
+union adult14 DESeq2 8413 6512 1901 
+union adult14 lib 7497 5979 1518 disp 0.1088002 
+union adult14 TMM 6990 6036 954 disp 0.1223272 
+union adult14_run DESeq2 10228 7725 2503 
+union adult14_run lib 9966 7594 2372 disp 0.06647077 
+union adult14_run TMM 9893 8219 1674 disp 0.06876735 
+union adult16_run DESeq2 11063 8978 2085 
+union adult16_run lib 11033 8929 2104 disp 0.0723261 
+union adult16_run TMM 11335 9804 1531 disp 0.07112677 
+union a250917_5v5 DESeq2 7606 6885 721 
+union a250917_5v5 lib 7876 7136 740 disp 0.05788132 
+union a250917_5v5 TMM 7958 7344 614 disp 0.05924861 
+union a250724_2v2 DESeq2 4264 2899 1365 
+union a250724_2v2 lib 4411 3043 1368 disp 0.07907225 
+union a250724_2v2 TMM 3488 2908 580 disp 0.09293572 
+union P13_5v5 DESeq2 0 0 0 
+union P13_5v5 lib 0 0 0 disp 0.0711688 
+union P13_5v5 TMM 0 0 0 disp 0.06790395 
+union P12_2v2 DESeq2 0 0 0 
+union P12_2v2 lib 118 4 114 disp 0.02772485 
+union P12_2v2 TMM 123 8 115 disp 0.02498669 
+union young7v7_run DESeq2 48 1 47 
+union young7v7_run lib 66 0 66 disp 0.06900829 
+union young7v7_run TMM 38 1 37 disp 0.06657824 
+       set       design               method n_ctrl n_mut n_regions n_calls
+    <char>       <char>               <char>  <int> <int>     <int>   <int>
+ 1:  union      adult14 DESeq2_lib(DiffBind)      7     7    237711    8413
+ 2:  union      adult14         edgeR_QL_lib      7     7     38703    7497
+ 3:  union      adult14         edgeR_QL_TMM      7     7     38377    6990
+ 4:  union  adult14_run DESeq2_lib(DiffBind)      7     7    237711   10228
+ 5:  union  adult14_run         edgeR_QL_lib      7     7     46386    9966
+ 6:  union  adult14_run         edgeR_QL_TMM      7     7     44880    9893
+ 7:  union  adult16_run DESeq2_lib(DiffBind)      8     8    237712   11063
+ 8:  union  adult16_run         edgeR_QL_lib      8     8     80176   11033
+ 9:  union  adult16_run         edgeR_QL_TMM      8     8     84950   11335
+10:  union  a250917_5v5 DESeq2_lib(DiffBind)      5     5    237703    7606
+11:  union  a250917_5v5         edgeR_QL_lib      5     5     44000    7876
+12:  union  a250917_5v5         edgeR_QL_TMM      5     5     44846    7958
+13:  union  a250724_2v2 DESeq2_lib(DiffBind)      2     2    237065    4264
+14:  union  a250724_2v2         edgeR_QL_lib      2     2     38810    4411
+15:  union  a250724_2v2         edgeR_QL_TMM      2     2     39232    3488
+16:  union      P13_5v5 DESeq2_lib(DiffBind)      5     5    237715       0
+17:  union      P13_5v5         edgeR_QL_lib      5     5     49349       0
+18:  union      P13_5v5         edgeR_QL_TMM      5     5     49318       0
+19:  union      P12_2v2 DESeq2_lib(DiffBind)      2     2    237705       0
+20:  union      P12_2v2         edgeR_QL_lib      2     2    174147     118
+21:  union      P12_2v2         edgeR_QL_TMM      2     2    177657     123
+22:  union young7v7_run DESeq2_lib(DiffBind)      7     7    237715      48
+23:  union young7v7_run         edgeR_QL_lib      7     7     85594      66
+24:  union young7v7_run         edgeR_QL_TMM      7     7     88590      38
+       set       design               method n_ctrl n_mut n_regions n_calls
+       up  down      min_fdr common_disp      secs
+    <int> <int>        <num>       <num>     <num>
+ 1:  6512  1901 9.366547e-42          NA 304.69879
+ 2:  5979  1518 4.342985e-10  0.10880024        NA
+ 3:  6036   954 5.788193e-08  0.12232715        NA
+ 4:  7725  2503 7.778880e-64          NA 252.36221
+ 5:  7594  2372 2.354784e-24  0.06647077        NA
+ 6:  8219  1674 1.042392e-15  0.06876735        NA
+ 7:  8978  2085 8.070937e-77          NA 364.37867
+ 8:  8929  2104 1.331687e-56  0.07232610        NA
+ 9:  9804  1531 1.023656e-31  0.07112677        NA
+10:  6885   721 1.050875e-44          NA 230.27433
+11:  7136   740 7.600939e-16  0.05788132        NA
+12:  7344   614 3.100762e-10  0.05924861        NA
+13:  2899  1365 1.315994e-21          NA 100.26409
+14:  3043  1368 4.479660e-13  0.07907225        NA
+15:  2908   580 1.432352e-09  0.09293572        NA
+16:     0     0 7.073182e-01          NA 175.28866
+17:     0     0 2.864921e-01  0.07116880        NA
+18:     0     0 3.478761e-01  0.06790395        NA
+19:     0     0 9.999946e-01          NA  80.57341
+20:     4   114 1.715055e-03  0.02772485        NA
+21:     8   115 1.587812e-04  0.02498669        NA
+22:     1    47 2.270257e-04          NA 209.48730
+23:     0    66 1.881691e-03  0.06900829        NA
+24:     1    37 3.119595e-03  0.06657824        NA
+       up  down      min_fdr common_disp      secs
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] data.table_1.17.0           edgeR_4.4.0                
+ [3] limma_3.62.1                DESeq2_1.46.0              
+ [5] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [7] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+ [9] GenomicRanges_1.58.0        GenomeInfoDb_1.42.0        
+[11] IRanges_2.40.0              S4Vectors_0.44.0           
+[13] BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] generics_0.1.4          SparseArray_1.6.0       lattice_0.22-6         
+ [4] magrittr_2.0.3          grid_4.4.2              RColorBrewer_1.1-3     
+ [7] R.oo_1.27.1             jsonlite_2.0.0          Matrix_1.7-3           
+[10] R.utils_2.13.0          httr_1.4.7              UCSC.utils_1.2.0       
+[13] scales_1.4.0            codetools_0.2-20        abind_1.4-8            
+[16] cli_3.6.5               rlang_1.1.6             crayon_1.5.3           
+[19] XVector_0.46.0          R.methodsS3_1.8.2       splines_4.4.2          
+[22] DelayedArray_0.32.0     S4Arrays_1.6.0          tools_4.4.2            
+[25] parallel_4.4.2          BiocParallel_1.40.0     dplyr_1.1.4            
+[28] colorspace_2.1-1        ggplot2_3.5.2           locfit_1.5-9.12        
+[31] GenomeInfoDbData_1.2.13 vctrs_0.6.5             R6_2.6.1               
+[34] lifecycle_1.0.4         zlibbioc_1.52.0         pkgconfig_2.0.3        
+[37] pillar_1.11.0           gtable_0.3.6            glue_1.8.0             
+[40] Rcpp_1.1.0              statmod_1.5.0           tibble_3.3.0           
+[43] tidyselect_1.2.1        dichromat_2.0-0.1       farver_2.1.2           
+[46] compiler_4.4.2         
+EXIT 0 2026-12-19T20:29:26Z

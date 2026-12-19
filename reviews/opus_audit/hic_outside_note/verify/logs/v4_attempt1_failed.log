@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/hic_outside_note/verify/code/v4_symmetric_selection.py", line 13, in <module>
+    import sys, numpy as np, pandas as pd, cooler, cooltools, bioframe
+  File "/home/ubuntu/miniconda3/envs/cooltools/lib/python3.12/site-packages/cooler/__init__.py", line 11, in <module>
+    from . import fileops, parallel
+  File "/home/ubuntu/miniconda3/envs/cooltools/lib/python3.12/site-packages/cooler/parallel.py", line 48, in <module>
+    lock = Lock()
+           ^^^^^^
+  File "/home/ubuntu/miniconda3/envs/cooltools/lib/python3.12/site-packages/multiprocess/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/cooltools/lib/python3.12/site-packages/multiprocess/synchronize.py", line 175, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/home/ubuntu/miniconda3/envs/cooltools/lib/python3.12/site-packages/multiprocess/synchronize.py", line 63, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system

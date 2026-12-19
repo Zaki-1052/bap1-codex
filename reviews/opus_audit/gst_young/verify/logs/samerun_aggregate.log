@@ -1,0 +1,15 @@
+START 2026-12-19T21:14:12Z cmd: python code/samerun_aggregate.py
+                                          contrast  a260404       P12  difference  pooled_lib_sd  df       lo        hi
+0  a260404 minus P12 (same run), lab_up, lib scale  2.02267  0.065444    1.957226       0.233036  16  1.10157  2.812883
+EXIT 0 2026-12-19T21:14:13Z
+START 2026-12-19T21:17:28Z cmd: python code/samerun_aggregate.py (rerun: rel scale and run-specific SDs added)
+a260404 unchanged-peak lib-scale genotype effect 0.5595120138181544
+P12 unchanged-peak lib-scale genotype effect -0.2251251745100804
+a250917 unchanged-peak lib-scale genotype effect 0.09644242242777823
+P13 unchanged-peak lib-scale genotype effect -0.04793224183373024
+  scale   a260404       P12  difference                                       sd_model        se         df        lo        hi  sd_pooled  sd_adult250917    sd_P13
+0   lib  2.022670  0.065444    1.957226                      pooled SD (P13 + a250917)  0.403630  16.000000  1.101570  2.812883   0.233036        0.314264  0.099245
+1   lib  2.022670  0.065444    1.957226  adult SD for 260404 side, P13 SD for P12 side  0.455382   8.795861  0.923425  2.991028   0.233036        0.314264  0.099245
+2   rel  1.463158  0.290569    1.172589                      pooled SD (P13 + a250917)  0.408465  16.000000  0.306682  2.038496   0.235827        0.314984  0.109610
+3   rel  1.463158  0.290569    1.172589  adult SD for 260404 side, P13 SD for P12 side  0.458742   8.965226  0.134230  2.210949   0.235827        0.314984  0.109610
+EXIT 0 2026-12-19T21:17:29Z

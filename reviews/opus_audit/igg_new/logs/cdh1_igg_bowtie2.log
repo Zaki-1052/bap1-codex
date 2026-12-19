@@ -1,0 +1,85 @@
+CMD (run 19:34 UTC): ls -la and cat of /data/rs_256/workdir/logs/{,merged_}221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2 and merged_221121_index_47_young_CDH1_ctrl_1_IgG_S34_L002.bowtie2; ls /data/rs_256/workdir/logs | grep -E '221121|221129'; grep fastq_sequence_length /data/rs_256/workdir/current_config.json
+2026-12-19T19:34:41Z
+== /data/rs_256/workdir/logs/221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+-rw-rw-r-- 1 ubuntu ubuntu 627 2023-01-12 23:39:41.424051106 +0000 /data/rs_256/workdir/logs/221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+5815639 reads; of these:
+  5815639 (100.00%) were paired; of these:
+    3833366 (65.91%) aligned concordantly 0 times
+    1701736 (29.26%) aligned concordantly exactly 1 time
+    280537 (4.82%) aligned concordantly >1 times
+    ----
+    3833366 pairs aligned concordantly 0 times; of these:
+      25892 (0.68%) aligned discordantly 1 time
+    ----
+    3807474 pairs aligned 0 times concordantly or discordantly; of these:
+      7614948 mates make up the pairs; of these:
+        7092266 (93.14%) aligned 0 times
+        469488 (6.17%) aligned exactly 1 time
+        53194 (0.70%) aligned >1 times
+39.02% overall alignment rate
+== /data/rs_256/workdir/logs/merged_221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+-rw-rw-r-- 1 ubuntu ubuntu 638 2023-02-01 05:03:51.099797197 +0000 /data/rs_256/workdir/logs/merged_221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+23011291 reads; of these:
+  23011291 (100.00%) were paired; of these:
+    15243440 (66.24%) aligned concordantly 0 times
+    6669858 (28.99%) aligned concordantly exactly 1 time
+    1097993 (4.77%) aligned concordantly >1 times
+    ----
+    15243440 pairs aligned concordantly 0 times; of these:
+      187179 (1.23%) aligned discordantly 1 time
+    ----
+    15056261 pairs aligned 0 times concordantly or discordantly; of these:
+      30112522 mates make up the pairs; of these:
+        27744522 (92.14%) aligned 0 times
+        2111956 (7.01%) aligned exactly 1 time
+        256044 (0.85%) aligned >1 times
+39.72% overall alignment rate
+== /data/rs_256/workdir/logs/merged_221121_index_47_young_CDH1_ctrl_1_IgG_S34_L002.bowtie2
+-rw-rw-r-- 1 ubuntu ubuntu 638 2023-02-06 22:54:27.158195766 +0000 /data/rs_256/workdir/logs/merged_221121_index_47_young_CDH1_ctrl_1_IgG_S34_L002.bowtie2
+23197866 reads; of these:
+  23197866 (100.00%) were paired; of these:
+    15739105 (67.85%) aligned concordantly 0 times
+    6393785 (27.56%) aligned concordantly exactly 1 time
+    1064976 (4.59%) aligned concordantly >1 times
+    ----
+    15739105 pairs aligned concordantly 0 times; of these:
+      263511 (1.67%) aligned discordantly 1 time
+    ----
+    15475594 pairs aligned 0 times concordantly or discordantly; of these:
+      30951188 mates make up the pairs; of these:
+        28409239 (91.79%) aligned 0 times
+        2251655 (7.27%) aligned exactly 1 time
+        290294 (0.94%) aligned >1 times
+38.77% overall alignment rate
+== same-run libraries
+221121_index_39_young_CDH1_ctrl_1_H3K27me3_S26_L002.bowtie2
+221121_index_40_young_CDH1_mut_1_H3K27me3_S27_L002.bowtie2
+221121_index_41_young_CDH1_ctrl_2_H3K27me3_S28_L002.bowtie2
+221121_index_42_young_CDH1_mut_2_H3K27me3_S29_L002.bowtie2
+221129_index_1_young_CDH1_ctrl_1_H3S10ph_CST_S1_L002.bowtie2
+221129_index_2_young_CDH1_mut_1_H3S10ph_CST_S2_L002.bowtie2
+221129_index_3_young_CDH1_ctrl_1_H3S10ph_Millipore_S3_L002.bowtie2
+221129_index_4_young_CDH1_mut_1_H3S10ph_Millipore_S4_L002.bowtie2
+221129_index_5_young_CDH1_ctrl_1_H3S10ph_Active_Motif_S5_L002.bowtie2
+221129_index_6_young_CDH1_mut_1_H3S10ph_Active_Motif_S6_L002.bowtie2
+221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+221129_index_8_young_CDH1_mut_1_H3K27me3_S8_L002.bowtie2
+merged_221121_index_39_young_CDH1_ctrl_1_H3K27me3_S26_L002.bowtie2
+merged_221121_index_40_young_CDH1_mut_1_H3K27me3_S27_L002.bowtie2
+merged_221121_index_41_young_CDH1_ctrl_2_H3K27me3_S28_L002.bowtie2
+merged_221121_index_42_young_CDH1_mut_2_H3K27me3_S29_L002.bowtie2
+merged_221121_index_43_young_CDH1_ctrl_1_H2AK119ub_S30_L002.bowtie2
+merged_221121_index_44_young_CDH1_mut_1_H2AK119ub_S31_L002.bowtie2
+merged_221121_index_45_young_CDH1_ctrl_2_H2AK119ub_S32_L002.bowtie2
+merged_221121_index_46_young_CDH1_mut_2_H2AK119ub_S33_L002.bowtie2
+merged_221121_index_47_young_CDH1_ctrl_1_IgG_S34_L002.bowtie2
+merged_221129_index_1_young_CDH1_ctrl_1_H3S10ph_CST_S1_L002.bowtie2
+merged_221129_index_1_young_CDH1_ctrl_1_H3S10ph_CST_S1_L002_R2_001.fastq.gz.bowtie2
+merged_221129_index_2_young_CDH1_mut_1_H3S10ph_CST_S2_L002.bowtie2
+merged_221129_index_3_young_CDH1_ctrl_1_H3S10ph_Millipore_S3_L002.bowtie2
+merged_221129_index_4_young_CDH1_mut_1_H3S10ph_Millipore_S4_L002.bowtie2
+merged_221129_index_5_young_CDH1_ctrl_1_H3S10ph_Active_Motif_S5_L002.bowtie2
+merged_221129_index_6_young_CDH1_mut_1_H3S10ph_Active_Motif_S6_L002.bowtie2
+merged_221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+== config read length
+        "fastq_sequence_length": 42,

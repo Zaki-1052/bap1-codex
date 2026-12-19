@@ -1,0 +1,17 @@
+CMD: Rscript code/fragment_limma.R results
+2026-12-19 20:56:23 UTC 
+Per-date log2 mut/ctrl of percentile-track totals (equal-track-total offset):
+2023-09-27 2024-01-03 2024-07-25 2025-05-14 
+   -0.2987    -0.4348    -0.1695    -0.2001 
+me3late: per-date log2 mut/ctrl of percentile signal per CPM: -0.3141 -0.4056 -0.1657 -0.2002 ; unpaired -0.2419
+pcgenes: per-date log2 mut/ctrl of percentile signal per CPM: -0.294 -0.4259 -0.167 -0.1947 ; unpaired -0.2406
+Warning messages:
+1: Partial NA coefficients for 7 probe(s) 
+2: Partial NA coefficients for 41 probe(s) 
+               set                                 scale n_tested down   up
+ me3late_autosomes fragment_count_per_million_unique_q30    15346 5102 1169
+ pcgenes_autosomes fragment_count_per_million_unique_q30    19787 5879 1812
+ down_1.5x up_1.5x  median_FC frac_FC_neg median_counts_ctrl rows_with_any_zero
+      2611     387 -0.2394037   0.7272194           76.16667                 40
+      2797     658 -0.2519043   0.7226145          126.16667                899
+exit 0

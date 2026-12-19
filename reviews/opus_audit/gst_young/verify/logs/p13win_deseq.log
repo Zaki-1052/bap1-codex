@@ -1,0 +1,90 @@
+START 2026-12-19T21:05:13Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/p13win_deseq.R
+P13 windows 91074 
+Key: <lib>
+              lib      lab         f diffbind_libsize f_from_libsize
+           <char>   <char>     <num>            <num>          <num>
+ 1: a250724_ctrl1 S47ctrl1 0.7641347          6619185      0.7641347
+ 2: a250724_ctrl2 S49ctrl2 0.8649651          7492611      0.8649651
+ 3:  a250724_mut1  S48mut1 0.8250479          7146834      0.8250479
+ 4:  a250724_mut2  S50mut2 0.8171771          7078655      0.8171771
+ 5: a250917_ctrl1  S1ctrl1 0.8627810          7473691      0.8627810
+ 6: a250917_ctrl2  S3ctrl2 0.8646605          7489972      0.8646605
+ 7: a250917_ctrl3  S5ctrl3 1.2049768         10437903      1.2049768
+ 8: a250917_ctrl4  S7ctrl4 1.2254698         10615420      1.2254698
+ 9: a250917_ctrl5  S9ctrl5 1.1047203          9569449      1.1047203
+10:  a250917_mut1   S2mut1 0.9296427          8052869      0.9296427
+11:  a250917_mut2   S4mut2 1.0602038          9183832      1.0602038
+12:  a250917_mut3   S6mut3 1.1886463         10296443      1.1886463
+13:  a250917_mut4   S8mut4 1.2979494         11243262      1.2979494
+14:  a250917_mut5  S10mut5 0.9896247          8572453      0.9896247
+         rel_diff
+            <num>
+ 1: -1.776357e-15
+ 2:  1.332268e-15
+ 3: -2.553513e-15
+ 4:  3.108624e-15
+ 5: -1.887379e-15
+ 6: -3.885781e-15
+ 7:  4.440892e-16
+ 8:  2.220446e-16
+ 9: -5.551115e-16
+10:  3.552714e-15
+11: -1.443290e-15
+12:  1.110223e-15
+13: -5.551115e-16
+14:  2.442491e-15
+max |rel diff| diffbind_libsize vs lab size factors: 3.885781e-15 
+                    region_set  libsize       design n_tested calls    up  down
+                        <char>   <char>       <char>    <num> <num> <num> <num>
+1: lab P13 windows (autosomal) diffbind adult14_cond    91070   974   737   237
+      min_padj
+         <num>
+1: 1.08325e-35
+                    region_set  libsize           design n_tested calls    up
+                        <char>   <char>           <char>    <num> <num> <num>
+1: lab P13 windows (autosomal) diffbind adult14_run_cond    91070  1205   895
+    down     min_padj
+   <num>        <num>
+1:   310 8.410127e-49
+                    region_set  libsize   design n_tested calls    up  down
+                        <char>   <char>   <char>    <num> <num> <num> <num>
+1: lab P13 windows (autosomal) diffbind P13_cond    91074     0     0     0
+    min_padj
+       <num>
+1: 0.3660082
+                    region_set libsize       design n_tested calls    up  down
+                        <char>  <char>       <char>    <num> <num> <num> <num>
+1: lab P13 windows (autosomal)  fc_q15 adult14_cond    91070   943   752   191
+       min_padj
+          <num>
+1: 5.582777e-34
+                    region_set libsize           design n_tested calls    up
+                        <char>  <char>           <char>    <num> <num> <num>
+1: lab P13 windows (autosomal)  fc_q15 adult14_run_cond    91070  1232   941
+    down     min_padj
+   <num>        <num>
+1:   291 2.128296e-48
+                    region_set libsize   design n_tested calls    up  down
+                        <char>  <char>   <char>    <num> <num> <num> <num>
+1: lab P13 windows (autosomal)  fc_q15 P13_cond    91074     0     0     0
+    min_padj
+       <num>
+1: 0.3641367
+                    region_set  libsize           design n_tested calls    up
+                        <char>   <char>           <char>    <num> <num> <num>
+1: lab P13 windows (autosomal) diffbind     adult14_cond    91070   974   737
+2: lab P13 windows (autosomal) diffbind adult14_run_cond    91070  1205   895
+3: lab P13 windows (autosomal) diffbind         P13_cond    91074     0     0
+4: lab P13 windows (autosomal)   fc_q15     adult14_cond    91070   943   752
+5: lab P13 windows (autosomal)   fc_q15 adult14_run_cond    91070  1232   941
+6: lab P13 windows (autosomal)   fc_q15         P13_cond    91074     0     0
+    down     min_padj
+   <num>        <num>
+1:   237 1.083250e-35
+2:   310 8.410127e-49
+3:     0 3.660082e-01
+4:   191 5.582777e-34
+5:   291 2.128296e-48
+6:     0 3.641367e-01
+
+EXIT 0 2026-12-19T21:09:35Z

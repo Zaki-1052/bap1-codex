@@ -1,0 +1,7 @@
+START 2026-12-19T16:25:04Z cmd: python code/count_peaks.py
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/gst_scale/code/count_peaks.py", line 21, in <module>
+    pk = pd.read_csv(ANN, sep="\t", quote="", low_memory=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: read_csv() got an unexpected keyword argument 'quote'
+EXIT 1 2026-12-19T16:25:05Z

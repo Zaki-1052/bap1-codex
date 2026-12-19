@@ -1,0 +1,54 @@
+start 2026-12-19T20:36:44Z
+Loading required package: GenomicRanges
+Loading required package: stats4
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: S4Vectors
+
+Attaching package: ‘S4Vectors’
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+Loading required package: GenomeInfoDb
+GRanges object with 3435 ranges and 1 metadata column:
+         seqnames            ranges strand |               name
+            <Rle>         <IRanges>  <Rle> |        <character>
+     [1]    chr10         1-3135400      * | High Signal Region
+     [2]    chr10   3218901-3276600      * |    Low Mappability
+     [3]    chr10   3576901-3627700      * |    Low Mappability
+     [4]    chr10   4191101-4197600      * |    Low Mappability
+     [5]    chr10   4613501-4615400      * | High Signal Region
+     ...      ...               ...    ... .                ...
+  [3431]     chrY   6530201-6663200      * | High Signal Region
+  [3432]     chrY   6760201-6835800      * | High Signal Region
+  [3433]     chrY   6984101-8985400      * | High Signal Region
+  [3434]     chrY 10638501-41003800      * | High Signal Region
+  [3435]     chrY 41159201-91744600      * | High Signal Region
+  -------
+  seqinfo: 21 sequences from an unspecified genome; no seqlengths
+exit 0
+identical to inline export
+d0971de13b816af5fda7b2f973ab446292d20b5265487c4e03e922d3e4c77d3a  results/mm10_blacklist_greylistchip.bed
+end 2026-12-19T20:36:50Z

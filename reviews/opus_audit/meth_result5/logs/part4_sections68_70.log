@@ -1,0 +1,38 @@
+# 2026-12-19T19:59:06Z python -u part4_sections68_70.py
+genes 16909 with overlap flags 16909
+  wrote results/p4_sections69_70_correlations.tsv (4 rows)
+                                                        0                          1                       2         3
+mark_category                         K27ac only (Active)  K27me3 + K27ac (Bivalent)  K27me3 only (Fac. Het)   Neither
+n_genes_all                                          5929                        477                    3073      7430
+n_genes_sec70                                           0                          0                       0         0
+n_dots_sec70                                            0                          0                       0         0
+rho_pooled_dots (sec70 reproduction)                  NaN                        NaN                     NaN       NaN
+rho_5mC_sig5mC_only                                   NaN                        NaN                     NaN       NaN
+rho_5hmC_sig5hmC_only                                 NaN                        NaN                     NaN       NaN
+rho_5mC_all_genes (sec69)                        0.160367                   0.304615                0.143623 -0.009114
+rho_5hmC_all_genes (sec69)                      -0.060295                   0.032488                0.056811  0.081545
+archived70_n_genes                                   5354                        415                    2133      4579
+archived70_n_dots                                    9464                        676                    3114      6991
+archived70_rho                                   0.044238                   0.190671                0.138693   0.04126
+archived69_rho_5mC                               0.160367                   0.304615                0.143623 -0.009114
+archived69_rho_5hmC                             -0.060295                   0.032488                0.056811  0.081545
+exit 0
+# 2026-12-19T19:59:18Z rerun after fixing boolean parse of mc_sig/hmc_sig (pandas reads TRUE as True)
+genes 16909 with overlap flags 16909
+  wrote results/p4_sections69_70_correlations.tsv (4 rows)
+                                                        0                          1                       2         3
+mark_category                         K27ac only (Active)  K27me3 + K27ac (Bivalent)  K27me3 only (Fac. Het)   Neither
+n_genes_all                                          5929                        477                    3073      7430
+n_genes_sec70                                        5354                        415                    2133      4579
+n_dots_sec70                                         9464                        676                    3114      6991
+rho_pooled_dots (sec70 reproduction)             0.044238                   0.190671                0.138693   0.04126
+rho_5mC_sig5mC_only                                0.1697                   0.355548                0.180801 -0.013017
+rho_5hmC_sig5hmC_only                           -0.072369                   0.016879                0.073704   0.09309
+rho_5mC_all_genes (sec69)                        0.160367                   0.304615                0.143623 -0.009114
+rho_5hmC_all_genes (sec69)                      -0.060295                   0.032488                0.056811  0.081545
+archived70_n_genes                                   5354                        415                    2133      4579
+archived70_n_dots                                    9464                        676                    3114      6991
+archived70_rho                                   0.044238                   0.190671                0.138693   0.04126
+archived69_rho_5mC                               0.160367                   0.304615                0.143623 -0.009114
+archived69_rho_5hmC                             -0.060295                   0.032488                0.056811  0.081545
+exit 0

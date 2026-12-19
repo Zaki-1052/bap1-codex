@@ -1,0 +1,104 @@
+2026-12-19T19:24:30Z CMD: python code/inline_checks.py
+A. public-read parquets: 37 | sha256 ok: 37 | label ok: 37 | sex ok: 31
+             label       date          route  proper_frac  mapq30_frac  median_span  fastp_q30  fastp_dup_rate  chrY_over_chrX meta_sex  sex_ok
+ H2AK119ubLateMut6 2025-05-14       original       0.5158       0.9562        163.0     0.9413          0.0778          0.0499   female    True
+ H2AK119ubLateMut5 2025-05-14       original       0.5271       0.9564        154.0     0.9232          0.0599          0.0478   female    True
+ H2AK119ubLateMut4 2024-07-25       original       0.5029       0.9599        151.0     0.9523          0.1605          0.1018     male    True
+ H2AK119ubLateMut3 2024-07-25 normalized_sra       0.4962       0.9591        150.0     0.9513          0.1712          0.1229     male    True
+ H2AK119ubLateMut2 2024-01-03 normalized_sra       0.5173       0.9533        148.0     0.9410          0.0668          0.1019     male    True
+ H2AK119ubLateMut1 2023-09-27       original       0.5366       0.9478        132.0     0.9202          0.0572          0.0482   female    True
+H2AK119ubLateCtrl6 2025-05-14       original       0.5078       0.9511        167.0     0.9380          0.0859          0.0458   female    True
+H2AK119ubLateCtrl5 2025-05-14       original       0.5131       0.9470        150.0     0.9108          0.0590          0.0461   female    True
+H2AK119ubLateCtrl4 2024-07-25       original       0.5025       0.9557        145.0     0.9399          0.1566          0.1323     male    True
+H2AK119ubLateCtrl3 2024-07-25       original       0.4798       0.9495        148.0     0.9489          0.1681          0.1748     male    True
+H2AK119ubLateCtrl2 2024-01-03       original       0.4972       0.9455        157.0     0.9474          0.1001          0.1338     male    True
+H2AK119ubLateCtrl1 2023-09-27 normalized_sra       0.5459       0.9421         87.0     0.8988          0.0496          0.0463   female    True
+
+B. lab BAMs: 32 | references: ['/home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10']
+                 out                                                                fastq1  genotype_consistent replicate_consistent  chrY_over_chrX sex_call   meta_sex  meta_date sex_ok
+ H2AK119ubEarlyCtrl2            index_28_early_ctrl_2_H2AK119ub_S40_L001_1.paired.fastq.gz                 True                 True          0.0603   female     female 2023-08-15   True
+  H2AK119ubEarlyMut4             index_34_early_mut_4_H2AK119ub_S46_L001_1.paired.fastq.gz                 True                 True          0.0663   female     female 2024-12-06   True
+ H2AK119ubEarlyCtrl4            index_30_early_ctrl_4_H2AK119ub_S42_L001_1.paired.fastq.gz                 True                 True          0.0663   female     female 2024-12-06   True
+ H2AK119ubEarlyCtrl1            index_27_early_ctrl_1_H2AK119ub_S39_L001_1.paired.fastq.gz                 True                 True          0.0503   female     female 2023-08-15   True
+  H2AK119ubEarlyMut1             index_31_early_mut_1_H2AK119ub_S43_L001_1.paired.fastq.gz                 True                 True          0.0561   female     female 2023-08-15   True
+ H2AK119ubEarlyCtrl3            index_29_early_ctrl_3_H2AK119ub_S41_L001_1.paired.fastq.gz                 True                 True          0.3526     male       male 2024-12-06   True
+  H2AK119ubEarlyMut2             index_32_early_mut_2_H2AK119ub_S44_L001_1.paired.fastq.gz                 True                 True          0.0532   female     female 2023-08-15   True
+  H2AK119ubEarlyMut3             index_33_early_mut_3_H2AK119ub_S45_L001_1.paired.fastq.gz                 True                 True          0.1963     male       male 2024-12-06   True
+   H3K27acEarlyCtrl1                       H3K27acEarlyCtrl1_SRR37101517_1.paired.fastq.gz                 True                 None          0.0491   female     female 2023-08-15   True
+   H3K27acEarlyCtrl2                       H3K27acEarlyCtrl2_SRR37101515_1.paired.fastq.gz                 True                 None          0.0472   female     female 2023-08-15   True
+   H3K27acEarlyCtrl3                       H3K27acEarlyCtrl3_SRR37101514_1.paired.fastq.gz                 True                 None          0.2421     male       male 2024-12-06   True
+   H3K27acEarlyCtrl4                       H3K27acEarlyCtrl4_SRR37101513_1.paired.fastq.gz                 True                 None          0.0553   female     female 2024-12-06   True
+    H3K27acEarlyMut1                        H3K27acEarlyMut1_SRR37101512_1.paired.fastq.gz                 True                 None          0.0452   female     female 2023-08-15   True
+    H3K27acEarlyMut2                        H3K27acEarlyMut2_SRR37101511_1.paired.fastq.gz                 True                 None          0.0509   female     female 2023-08-15   True
+    H3K27acEarlyMut3                        H3K27acEarlyMut3_SRR37101510_1.paired.fastq.gz                 True                 None          0.1981     male       male 2024-12-06   True
+    H3K27acEarlyMut4                        H3K27acEarlyMut4_SRR37101509_1.paired.fastq.gz                 True                 None          0.0525   female     female 2024-12-06   True
+RING1B_260810_1_ctrl       260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_1.paired.fastq.gz                 True                 None          0.2671     male not public not public   None
+ RING1B_260810_2_mut       260810_index_2_Bap1Math1_adult_mut_RING1B_S10_1.paired.fastq.gz                 True                 None          0.2520     male not public not public   None
+RING1B_260810_3_ctrl      260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_1.paired.fastq.gz                 True                 None          0.0463   female not public not public   None
+ RING1B_260810_4_mut       260810_index_4_Bap1Math1_adult_mut_RING1B_S12_1.paired.fastq.gz                 True                 None          0.0533   female not public not public   None
+RING1B_260810_5_ctrl      260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_1.paired.fastq.gz                 True                 None          0.0549   female not public not public   None
+ RING1B_260810_6_mut       260810_index_6_Bap1Math1_adult_mut_RING1B_S14_1.paired.fastq.gz                 True                 None          0.0726   female not public not public   None
+RING1B_260430_9_ctrl 260430_index_9_Bap1Math1_adult_ctrl_RING1B_S39_L002_1.paired.fastq.gz                 True                 None          0.4214     male not public not public   None
+RING1B_260430_10_mut 260430_index_10_Bap1Math1_adult_mut_RING1B_S40_L002_1.paired.fastq.gz                 True                 None          0.4602     male not public not public   None
+  H3K27me3EarlyCtrl1                      H3K27me3EarlyCtrl1_SRR37101508_1.paired.fastq.gz                 True                 None          0.0353   female     female 2023-08-15   True
+  H3K27me3EarlyCtrl2                      H3K27me3EarlyCtrl2_SRR37101507_1.paired.fastq.gz                 True                 None          0.0286   female     female 2023-08-15   True
+  H3K27me3EarlyCtrl3                      H3K27me3EarlyCtrl3_SRR37101506_1.paired.fastq.gz                 True                 None          0.2076     male       male 2024-12-06   True
+  H3K27me3EarlyCtrl4                      H3K27me3EarlyCtrl4_SRR37101607_1.paired.fastq.gz                 True                 None          0.0161   female     female 2024-12-06   True
+   H3K27me3EarlyMut1                       H3K27me3EarlyMut1_SRR37101606_1.paired.fastq.gz                 True                 None          0.0493   female     female 2023-08-15   True
+   H3K27me3EarlyMut2                       H3K27me3EarlyMut2_SRR37101605_1.paired.fastq.gz                 True                 None          0.0434   female     female 2023-08-15   True
+   H3K27me3EarlyMut3                       H3K27me3EarlyMut3_SRR37101604_1.paired.fastq.gz                 True                 None          0.1606     male       male 2024-12-06   True
+   H3K27me3EarlyMut4                       H3K27me3EarlyMut4_SRR37101603_1.paired.fastq.gz                 True                 None          0.0339   female     female 2024-12-06   True
+
+C. adult H3K27me3 fragment copies:
+                                                                    file                                                     polycomb_copy  exists  identical_sha256     rows
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101543.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101543.parquet    True              True  8798860
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101544.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101544.parquet    True              True 13867885
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101545.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101545.parquet    True              True 10573389
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101546.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101546.parquet    True              True  6578026
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101547.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101547.parquet    True              True  8828355
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101548.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101548.parquet    True              True 16317407
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101550.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101550.parquet    True              True 11423256
+/data2/codex/work/retained/opus/fragments_me3_adult/SRR37101551.parquet /data2/codex/work/retained/polycomb/fragments/SRR37101551.parquet    True              True  6300295
+
+D. peaks overlapping Cre regions:
+                  Atoh1_locus         Math1cre_insertion_site         Math1cre_haplotype_block           
+                         min max sum                     min max sum                      min  max   sum
+set                                                                                                     
+DiffBind overlay           0   0   0                       0   1   2                        5  146   202
+Epi consensus              0   0   0                       0   2   4                        0   82   219
+per-library call           0   0   0                       0   9  61                       28  328  6067
+             set                          file  Atoh1_locus  Math1cre_insertion_site  Math1cre_haplotype_block
+   Epi consensus            ATAC_consensus.bed            0                        0                         0
+   Epi consensus                 ATAC_ctrl.bed            0                        0                         0
+   Epi consensus                  ATAC_mut.bed            0                        0                         0
+   Epi consensus          K119ub_consensus.bed            0                        0                         0
+   Epi consensus       K119ub_consensus_v3.bed            0                        0                         0
+   Epi consensus               K119ub_ctrl.bed            0                        0                         0
+   Epi consensus            K119ub_ctrl_v3.bed            0                        0                         0
+   Epi consensus                K119ub_mut.bed            0                        0                         0
+   Epi consensus             K119ub_mut_v3.bed            0                        0                         0
+   Epi consensus           K27ac_consensus.bed            0                        0                         0
+   Epi consensus                K27ac_ctrl.bed            0                        0                         0
+   Epi consensus                 K27ac_mut.bed            0                        0                         0
+   Epi consensus          K27me3_consensus.bed            0                        0                         0
+   Epi consensus               K27me3_ctrl.bed            0                        0                         0
+   Epi consensus                K27me3_mut.bed            0                        0                         0
+   Epi consensus           K4me3_consensus.bed            0                        0                         0
+   Epi consensus                K4me3_ctrl.bed            0                        0                         0
+   Epi consensus                 K4me3_mut.bed            0                        0                         0
+   Epi consensus    adult_consensus_Ring1B.bed            0                        2                        82
+   Epi consensus         adult_ctrl_Ring1B.bed            0                        0                        66
+   Epi consensus          adult_mut_Ring1B.bed            0                        2                        71
+DiffBind overlay        K119ub_fullpeak_up.bed            0                        1                       146
+DiffBind overlay      K119ub_fullpeak_down.bed            0                        0                         5
+DiffBind overlay K119ub_fullpeak_invariant.bed            0                        1                        51
+
+E. copies:
+                                                                                          a                                                                                                                                   b  identical
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27me3_ctrl.bed                                                          /data2/rs_256/hic/cool/paper/reference/peaks/consensus/Epi/K27me3_ctrl.bed       True
+ /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed                                                           /data2/rs_256/hic/cool/paper/reference/peaks/consensus/Epi/K27ac_ctrl.bed       True
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K119ub_ctrl.bed                                                          /data2/rs_256/hic/cool/paper/reference/peaks/consensus/Epi/K119ub_ctrl.bed       True
+/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K119ub_ctrl.bed                                                                         /data2/codex/repos/emseq-repo/data/diffbind/K119ub_ctrl.bed      False
+                    /data2/codex/repos/early-modality/data/PI/adult/K119ub_fullpeak_up.bed   /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/fullpeak_summits/adult_H2AK119ub_fullpeak_up.bed       True
+                  /data2/codex/repos/early-modality/data/PI/adult/K119ub_fullpeak_down.bed /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/fullpeak_summits/adult_H2AK119ub_fullpeak_down.bed      False
+2026-12-19T19:24:49Z exit 0

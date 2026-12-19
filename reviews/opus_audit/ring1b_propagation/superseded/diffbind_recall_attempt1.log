@@ -1,0 +1,97 @@
+cmd: conda run --prefix /home/ubuntu/miniconda3/envs/diffbind Rscript /data2/codex/research/reviews/opus_audit/ring1b_propagation/code/diffbind_recall.R /data2/codex/research/reviews/opus_audit/ring1b_propagation/results/diffbind 4
+Sat Dec 19 16:30:58 UTC 2026
+start 2026-12-19 16:31:19 UTC 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Computing summits...
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 382 of 17558 intervals.
+Removed 382 (of 17558) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+library sizes (3rep):
+     ID Condition    Reads
+1 ctrl1      ctrl 39987092
+2  mut1       mut 44265360
+3 ctrl2      ctrl 39202826
+4  mut2       mut 29562672
+5 ctrl3      ctrl 48043756
+6  mut3       mut 21816622
+$norm.method
+[1] "lib"
+
+$norm.factors
+[1] 1.0764732 1.1916464 1.0553604 0.7958424 1.2933628 0.5873148
+
+$lib.method
+[1] "full"
+
+$lib.sizes
+[1] 39987092 44265360 39202826 29562672 48043756 21816622
+
+$control.subtract
+[1] TRUE
+
+$filter.value
+[1] 1
+
+lab rows 17175 repro rows 17175 matched 17175 
+max |Fold diff| 4.884981e-15  max |log10 FDR diff| 2.109424e-15 
+calls lab up/down 789 1061  repro up/down 789 1061 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+ctrl4  Ring1B ctrl  4 bed
+mut4  Ring1B mut  4 bed
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+Reads will be counted as Paired-end.
+     ID Condition Replicate    Reads
+1 ctrl1      ctrl         1 19993546
+2  mut1       mut         1 22132680
+3 ctrl2      ctrl         2 19601413
+4  mut2       mut         2 14781336
+5 ctrl3      ctrl         3 24021878
+6  mut3       mut         3 10908311
+7 ctrl4      ctrl         4  6240324
+8  mut4       mut         4  6935910
+         id cond pair   prep    group
+ctrl1 ctrl1 ctrl   p1 260810     ctrl
+mut1   mut1  mut   p1 260810 mutUndel
+ctrl2 ctrl2 ctrl   p2 260810     ctrl
+mut2   mut2  mut   p2 260810 mutUndel
+ctrl3 ctrl3 ctrl   p3 260810     ctrl
+mut3   mut3  mut   p3 260810   mutDel
+ctrl4 ctrl4 ctrl   p4 260430     ctrl
+mut4   mut4  mut   p4 260430   mutDel
+3rep_labelled lib                up  1448 down    82 (padj<.05)
+3rep_labelled rle                up  1483 down   711 (padj<.05)
+all8_labelled_prep lib           up   785 down   146 (padj<.05)
+deleted_p3p4_paired lib          up    46 down    16 (padj<.05)
+deleted_p3p4_paired rle          up   104 down   128 (padj<.05)
+undeleted_p1p2_paired lib        up   681 down   104 (padj<.05)
+undeleted_p1p2_paired rle        up   915 down   211 (padj<.05)
+all8_group_del_vs_ctrl lib       up   226 down   150 (padj<.05)
+all8_group_undel_vs_ctrl lib     up   620 down    38 (padj<.05)
+all8_group_del_vs_undel lib      up     0 down     0 (padj<.05)
+end 2026-12-19 16:42:30 UTC 
+exit 0
+Sat Dec 19 16:42:30 UTC 2026

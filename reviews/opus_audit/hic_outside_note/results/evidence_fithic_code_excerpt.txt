@@ -1,0 +1,106 @@
+# Excerpt of /home/ubuntu/miniconda3/envs/cooltools/lib/python3.12/site-packages/fithic/fithic.py (FitHiC2 v2.0.8, installed in /home/ubuntu/miniconda3/envs/cooltools), copied 2026-12-19T20:45:05Z
+## read_biases (lines 798-835)
+def read_biases(infilename):
+    global biasLowerBound
+    global biasUpperBound
+    startt = time.time()
+    biasDic={}
+
+    rawBiases=[]
+    with gzip.open(infilename, 'rt') as infile:
+        for line in infile:
+            words=line.rstrip().split()
+            chrom=words[0]; midPoint=int(words[1]); bias=float(words[2])
+            if bias!=1.0:
+               rawBiases.append(bias)
+        botQ,med,topQ=mquantiles(rawBiases,prob=[0.05,0.5,0.95])
+        with open(logfile, 'a') as log:
+            log.write("5th quantile of biases: "+str(botQ)+"\n")
+            log.write("50th quantile of biases: "+str(med)+"\n")
+            log.write("95th quantile of biases: "+str(topQ)+"\n")
+    totalC=0
+    discardC=0
+    with gzip.open(infilename, 'rt') as infile:
+        for line in infile:
+            words=line.rstrip().split()
+            chrom=words[0]; midPoint=int(words[1]); bias=float(words[2]);
+            if bias<biasLowerBound or math.isnan(bias):
+                bias=-1 #botQ
+                discardC+=1
+            elif bias>biasUpperBound:
+                bias=-1 #topQ
+                discardC+=1
+            totalC+=1
+            if chrom not in biasDic:
+                biasDic[chrom]={}
+            if midPoint not in biasDic[chrom]:
+                biasDic[chrom][midPoint]=bias
+    with open(logfile, 'a') as log:
+        log.write("Out of " + str(totalC) + " loci " +str(discardC) +" were discarded with biases not in range [0.5 2]\n\n" )
+    endt = time.time()
+## p-value branch (lines 1058-1110)
+            prior_p=1.0
+            p_val=1.0
+            discardCount+=1
+            # add - sourya
+            # computing expected contact count
+            expected_CC = 0
+            # end add - sourya            
+        elif interactionType=='intraInRange' and not interOnly:
+            distToLookUp=max(interxn.getDistance(),min(x))
+            distToLookUp=min(distToLookUp,max(x))
+            i=min(bisect.bisect_left(splineX, distToLookUp),len(splineX)-1)
+            prior_p=newSplineY[i]*(bias1*bias2) 
+            p_val=scsp.bdtrc(interxn.getCount()-1,observedIntraInRangeSum,prior_p)
+            # add - sourya
+            # computing expected contact count
+            # if bias values both are positive then use the probability multiplied by the bias values
+            # otherwise, use the probability value only
+            if ((bias1 >= biasLowerBound) and (bias1 <= biasUpperBound) and (bias2 >= biasLowerBound) and (bias2 <= biasUpperBound)):
+                expected_CC = (observedIntraInRangeSum * prior_p)
+            else:
+                expected_CC = 0
+            # end add - sourya
+            intraInRangeCount +=1
+        elif interactionType =='intraShort' and not interOnly:
+            prior_p=1.0
+            p_val=1.0
+            intraVeryProximalCount += 1
+            # add - sourya
+            # computing expected contact count
+            expected_CC = 0
+            # end add - sourya
+        elif interactionType =='intraLong' and not interOnly:
+            prior_p=1.0
+            #p_val=scsp.bdtrc(interxn.getCount()-1, observedIntraAllSum,prior_p) ##RUNBY
+            p_val=1.0
+            intraOutOfRangeCount += 1
+            # add - sourya
+            # computing expected contact count
+            expected_CC = 0
+            # end add - sourya            
+        else:
+            if allReg or interOnly:
+                prior_p=interChrProb*(bias1*bias2)
+                p_val=scsp.bdtrc(interxn.getCount()-1,observedInterAllSum,prior_p)
+                interCount += 1
+                # add - sourya
+                # computing expected contact count
+                if ((bias1 >= biasLowerBound) and (bias1 <= biasUpperBound) and (bias2 >= biasLowerBound) and (bias2 <= biasUpperBound)):
+                    expected_CC = (observedInterAllSum * prior_p)
+                else:
+                    expected_CC = 0
+                # end add - sourya                
+            else:
+## interChrProb (lines 662-672)
+        try:
+            # modification -sourya
+            if 0:
+                interChrProb=1.0/possibleInterAllCount
+            else:
+                # sourya - tried using inter-chromosomal locus pairs with nonzero contact count
+                if 1:
+                    if (observedInterAllCount > 0):
+                        interChrProb=1.0/observedInterAllCount
+                    else:
+                        interChrProb=0

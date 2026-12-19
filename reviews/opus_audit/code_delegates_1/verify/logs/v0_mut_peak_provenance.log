@@ -1,0 +1,34 @@
+2026-12-19T19:33:56Z
+# cmd: bedtools intersect -u of Epi K119ub mut/consensus sets with union of 6 adult mutant H2AK119ub per-library SEACR files
+K119ub_mut n=28355 hit_by_mut6=27404 hit_by_ctrl6=24894 hit_by_neither=148
+K119ub_mut_v3 n=25980 hit_by_mut6=25029 hit_by_ctrl6=23536 hit_by_neither=148
+K119ub_consensus n=39528 hit_by_mut6=29709 hit_by_ctrl6=36067 hit_by_neither=148
+K119ub_consensus_v3 n=34088 hit_by_mut6=27234 hit_by_ctrl6=31644 hit_by_neither=148
+DiffBind up n=16710 hit_by_mut6=16384 hit_by_ctrl6=12041
+DiffBind down n=5086 hit_by_mut6=1831 hit_by_ctrl6=5086
+DiffBind invariant n=19558 hit_by_mut6=13370 hit_by_ctrl6=19382
+2026-12-19T19:33:59Z
+
+# RERUN: the glob *_mut*H2AK119ub* above missed the two hyphenated 240725 mutant files (only 4 of 6 used). Corrected file list:
+2026-12-19T19:34:56Z
+230927_i_4_BAP1_P56_mut_H2AK119ub_S6_aligned_reads_treat.stringent.sort_subtracted.bed
+240103_index_2_BAP1_P68_mut_1_H2AK119ub_S11_L001_aligned_reads_treat.stringent.sort_subtracted.bed
+240725-index-2-BAP1-P51-mut-1-H2AK119ub_S2_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+240725-index-4-BAP1-P51-mut-2-H2AK119ub_S4_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+250514_index_34_Bap1_P60_mut1_H2AK119ub_S6_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+250514_index_36_Bap1_P60_mut2_H2AK119ub_S8_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+240103_index_1_BAP1_P68_ctrl_1_H2AK119ub_S10_L001_aligned_reads_treat.stringent.sort_subtracted.bed
+240725-index-1-BAP1-P51-ctrl-1-H2AK119ub_S1_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+240725-index-3-BAP1-P51-ctrl-2-H2AK119ub_S3_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+250514_index_33_Bap1_P60_ctrl1_H2AK119ub_S5_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+250514_index_35_Bap1_P60_ctrl2_H2AK119ub_S7_L002_aligned_reads_treat.stringent.sort_subtracted.bed
+K119ub_mut n=28355 hit_by_mut6=28355 hit_by_ctrl6=24894 hit_by_neither=0
+K119ub_mut_v3 n=25980 hit_by_mut6=25980 hit_by_ctrl6=23536 hit_by_neither=0
+K119ub_consensus n=39528 hit_by_mut6=32015 hit_by_ctrl6=36067 hit_by_neither=0
+K119ub_consensus_v3 n=34088 hit_by_mut6=29519 hit_by_ctrl6=31644 hit_by_neither=0
+K119ub_ctrl n=33265 hit_by_mut6=25752 hit_by_ctrl6=33265 hit_by_neither=0
+DiffBind up n=16710 hit_by_mut6=16654 hit_by_ctrl6=12041 hit_by_neither=0
+DiffBind down n=5086 hit_by_mut6=2301 hit_by_ctrl6=5086 hit_by_neither=0
+DiffBind invariant n=19558 hit_by_mut6=15206 hit_by_ctrl6=19382 hit_by_neither=0
+2026-12-19T19:35:00Z

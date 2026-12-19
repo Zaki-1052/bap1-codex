@@ -1,0 +1,16 @@
+START 2026-12-19T20:17:43Z
+CMD: python -B code/o2_ranges.py (attempt 2: corrected result paths to results/o2/)
+                group kind  n_min  n_max  p12_ub_min  p12_ub_max  p12_ac_min  p12_ac_max  ctrl_dev_ub_min  ctrl_dev_ub_max  ctrl_dev_ac_min  ctrl_dev_ac_max
+        acDown_ubFlat half    327   1120      0.1066      0.1684     -0.2683     -0.1421           0.1962           0.3105           0.8845           1.0949
+canonical_ubUp_acDown half   3052   4751      0.4228      0.4806     -0.4506     -0.3845           0.3840           0.4502           1.3627           1.4895
+              neither half    576   1525      0.0408      0.1077     -0.0550      0.0681           0.0686           0.2225           0.5864           1.0099
+          ubUp_acFlat half    456   1623      0.2692      0.3716     -0.1652     -0.0089          -0.0349           0.2329           0.4884           1.0528
+            ubUp_acUp half     21    719      0.1105      0.3450     -0.0016      0.2387          -0.1904           0.2430           0.2021           1.0720
+        acDown_ubFlat full    327   1120      0.1080      0.1763     -0.2671     -0.1461           0.2274           0.3267           0.8998           1.1063
+canonical_ubUp_acDown full   3052   4751      0.4189      0.4714     -0.4580     -0.3917           0.4107           0.4783           1.3730           1.4991
+              neither full    576   1525      0.0354      0.1187     -0.0575      0.0681           0.0943           0.2525           0.6030           1.0231
+          ubUp_acFlat full    456   1623      0.2743      0.3754     -0.1548     -0.0042          -0.0003           0.2650           0.5054           1.0669
+            ubUp_acUp full     21    719      0.0990      0.3297      0.0058      0.2433          -0.1492           0.3477           0.2297           1.0959
+half canonical P12/adult held-out: ub 0.4567 ac 0.3286 | ctrl_dev_ub canonical - neither 0.2885 | ctrl_dev_ac canonical - neither 0.6136
+full canonical P12/adult held-out: ub 0.4500 ac 0.3347 | ctrl_dev_ub canonical - neither 0.2879 | ctrl_dev_ac canonical - neither 0.6098
+EXIT 0 2026-12-19T20:17:44Z

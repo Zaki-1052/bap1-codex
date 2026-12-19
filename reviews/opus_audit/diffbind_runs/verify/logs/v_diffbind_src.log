@@ -1,0 +1,52 @@
+start 2026-12-19T20:52:48Z
+DiffBind 3.16.0 
+dba.count formals summits = 200 
+dba.plotPCA formals:
+ [1] "DBA"        "attributes" "minval"     "maxval"     "contrast"  
+ [6] "method"     "th"         "bUsePval"   "report"     "score"     
+[11] "bLog"       "mask"       "sites"      "label"      "cor"       
+[16] "b3D"        "vColors"    "dotSize"    "labelSize"  "labelCols" 
+[21] "components" "..."       
+    mask <- pv.setMask(DBA, mask, contrast)
+    if (missing(contrast) && !missing(score)) {
+        warning("score parameter ignored when contrast is specified")
+    if (!missing(contrast)) {
+        DBA <- pv.getPlotData(DBA, attributes = attributes, contrast = contrast, 
+            report = report, method = method, th = th, bUsePval = bUsePval, 
+            if (length(unique(DBA$class[PV_ID, ])) != ncol(DBA$class)) {
+
+--- DiffBind:::pv.getPlotData lines mentioning contrast / threshold ---
+function (pv, attributes = PV_GROUP, contrast = 1, method = DBA_DESEQ2, 
+    th = 0.05, bUsePval = FALSE, bNormalized = TRUE, report, 
+    if (contrast > length(pv$contrasts)) {
+        stop("Specified contrast number is greater than number of contrasts", 
+    con <- pv$contrasts[[contrast]]
+            attributes, contrast = contrast, method = method, 
+        report <- pv.DBAreport(pv, contrast = contrast, method = method, 
+            th = th, bUsePval = bUsePval, bNormalized = bNormalized, 
+            stop("Unable to plot -- no sites within threshold", 
+            if (max(mask) > length(pv$peaks)) {
+            temp <- rep(FALSE, length(pv$peaks))
+        sites <- as.numeric(rownames(report))
+        numsamps <- length(allsamps)
+        domap <- matrix(0, length(sites), 0)
+            domap <- cbind(domap, pv$binding[sites, 3 + which(group1)])
+            domap <- cbind(domap, pv$binding[sites, 3 + which(group2)])
+            domap <- cbind(domap, pv$binding[sites, 3 + which(extra)])
+        for (i in 1:length(peaks)) {
+            peaks[[i]] <- peaks[[i]][sites, ]
+        if (length(repcols) < (numsamps + 9)) {
+            stop("Report does not have count data, re-run dba.report with bCounts=TRUE", 
+            if (length(repcols) < (numsamps + 11)) {
+                stop("Report does not have count data, re-run dba.report with bCounts=TRUE", 
+        sites <- as.numeric(rownames(report))
+        for (i in 1:length(peaks)) {
+            peaks[[i]] <- peaks[[i]][sites, ]
+    pv$called <- pv$called[sites, allsamps]
+    pv$contrasts <- list(pv$contrasts[[contrast]])
+    pv$contrasts[[1]]$group1 <- rep(FALSE, ncol(pv$class))
+    pv$contrasts[[1]]$group2 <- rep(FALSE, ncol(pv$class))
+        pv$contrasts[[1]]$group1[1:sum(con$group1)] <- TRUE
+        pv$contrasts[[1]]$group2[(sum(con$group1) + 1):(sum(con$group1) + 
+
+exit 0

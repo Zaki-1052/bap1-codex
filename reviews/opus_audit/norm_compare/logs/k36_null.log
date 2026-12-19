@@ -1,0 +1,65 @@
+# 2026-12-19T20:34:33Z ESC H3K36me2 null control: count_pass --tag _k36, aggregate, export, lab_percentile, r_factors, methods
+{"name": "WT-plus-EV-input", "system": "esc", "mark": "input", "run": "SRR13204623", "unit": "pair1", "genotype": "ctrl", "n_loaded": 1315480, "n_kept": 1315480, "n_readable": 1285728, "downsample": n
+{"name": "WT-EV-H3K36me2-rep1", "system": "esc", "mark": "H3K36me2", "run": "SRR14552224", "unit": "pair1", "genotype": "ctrl", "n_loaded": 1366302, "n_kept": 1366302, "n_readable": 1336705, "downsamp
+{"name": "WT-EV-H3K36me2-rep2", "system": "esc", "mark": "H3K36me2", "run": "SRR14552225", "unit": "pair2", "genotype": "ctrl", "n_loaded": 1364966, "n_kept": 1364966, "n_readable": 1335420, "downsamp
+{"name": "BAP1-KO-plus-EV-input", "system": "esc", "mark": "input", "run": "SRR13204624", "unit": "pair1", "genotype": "mut", "n_loaded": 1316548, "n_kept": 1316548, "n_readable": 1288460, "downsample
+{"name": "Bap1KO-EV-H3K36me2-rep1", "system": "esc", "mark": "H3K36me2", "run": "SRR14552194", "unit": "pair1", "genotype": "mut", "n_loaded": 1374674, "n_kept": 1374674, "n_readable": 1346688, "downs
+{"name": "Bap1KO-EV-H3K36me2-rep2", "system": "esc", "mark": "H3K36me2", "run": "SRR14552195", "unit": "pair2", "genotype": "mut", "n_loaded": 1374280, "n_kept": 1374280, "n_readable": 1346555, "downs
+esc_input_k36 exported
+esc_H3K36me2_k36 exported
+esc H3K36me2                    name  p99_cov  frac_bins_at_p99  a_lab_frag
+    WT-EV-H3K36me2-rep1      3.0            0.0125     18.7653
+    WT-EV-H3K36me2-rep2      3.0            0.0127     18.7639
+Bap1KO-EV-H3K36me2-rep1      3.0            0.0116     18.7760
+Bap1KO-EV-H3K36me2-rep2      3.0            0.0106     18.7759
+# exit 0
+# 2026-12-19T20:35:10Z Rscript r_factors.R _k36
+	Enabling parallel computing ( 2 cores)...
+CPM was parsed.
+	 /data2/codex/work/scratch/opus_audit/norm_compare/csif/esc_H3K36me2_k36_parsedMatrix.txt [saved]                                           name a_M3_tmm_peaks
+WT-EV-H3K36me2-rep1         WT-EV-H3K36me2-rep1   -0.084169920
+WT-EV-H3K36me2-rep2         WT-EV-H3K36me2-rep2   -0.002748544
+Bap1KO-EV-H3K36me2-rep1 Bap1KO-EV-H3K36me2-rep1    0.025950386
+Bap1KO-EV-H3K36me2-rep2 Bap1KO-EV-H3K36me2-rep2    0.060968077
+                        a_M4a_tmm_bins10k a_M4b_tmm_bins10k_peakfree  a_M7_csif
+WT-EV-H3K36me2-rep1            0.01551473                 0.03939145  0.0000000
+WT-EV-H3K36me2-rep2            0.01363095                 0.03829701 -0.1632076
+Bap1KO-EV-H3K36me2-rep1       -0.01378963                -0.03721399 -0.1754859
+Bap1KO-EV-H3K36me2-rep2       -0.01535605                -0.04047448 -0.1928531
+                        csif_QC
+WT-EV-H3K36me2-rep1        pass
+WT-EV-H3K36me2-rep2        pass
+Bap1KO-EV-H3K36me2-rep1    pass
+Bap1KO-EV-H3K36me2-rep2    pass
+edgeR 4.4.0 
+R version 4.4.2 (2024-10-31)
+# exit 0
+# 2026-12-19T20:35:37Z python methods.py _k36
+esc H3K36me2 M9a invariant bins per split: [15290, 15290]
+esc H3K36me2 M9b invariant bins per split: [30970, 31354]
+system     mark                     method   mean   std    min    max  count
+   esc H3K36me2                   M1_depth  0.000 0.000  0.000  0.000      2
+   esc H3K36me2     M2b_lab_rule_fragments  0.011 0.001  0.011  0.012      2
+   esc H3K36me2               M3_tmm_peaks  0.087 0.033  0.064  0.110      2
+   esc H3K36me2          M3r_tmm_peaks_rip  0.087 0.033  0.064  0.110      2
+   esc H3K36me2            M4a_tmm_bins10k -0.029 0.000 -0.029 -0.029      2
+   esc H3K36me2   M4b_tmm_bins10k_peakfree -0.078 0.002 -0.079 -0.077      2
+   esc H3K36me2    M5_median_ratio_bins10k -0.007 0.000 -0.007 -0.007      2
+   esc H3K36me2        M6a_unmarked_far100 -0.258 0.002 -0.260 -0.257      2
+   esc H3K36me2   M6b_unmarked_far100_noDB -0.258 0.002 -0.260 -0.257      2
+   esc H3K36me2                    M7_csif -0.103 0.103 -0.175 -0.030      2
+   esc H3K36me2 M8_bound_input_ctrl_q0.005 -0.194 0.009 -0.201 -0.188      2
+   esc H3K36me2  M8_bound_input_ctrl_q0.01 -0.207 0.006 -0.211 -0.203      2
+   esc H3K36me2  M8_bound_input_ctrl_q0.05 -0.163 0.001 -0.164 -0.163      2
+   esc H3K36me2  M8_bound_input_mut_q0.005 -0.223 0.003 -0.225 -0.221      2
+   esc H3K36me2   M8_bound_input_mut_q0.01 -0.196 0.022 -0.212 -0.181      2
+   esc H3K36me2   M8_bound_input_mut_q0.05 -0.154 0.002 -0.156 -0.153      2
+   esc H3K36me2  M8_bound_input_own_q0.005 -0.265 0.029 -0.285 -0.244      2
+   esc H3K36me2   M8_bound_input_own_q0.01 -0.246 0.006 -0.250 -0.242      2
+   esc H3K36me2   M8_bound_input_own_q0.05 -0.193 0.002 -0.194 -0.192      2
+   esc H3K36me2  M8_bound_territory_q0.005 -0.451 0.001 -0.451 -0.450      2
+   esc H3K36me2   M8_bound_territory_q0.01 -0.158 0.076 -0.212 -0.103      2
+   esc H3K36me2   M8_bound_territory_q0.05 -0.328 0.043 -0.358 -0.298      2
+   esc H3K36me2      M9a_invariant_heldout  0.326 0.003  0.324  0.328      2
+   esc H3K36me2      M9b_invariant_heldout  0.069 0.003  0.067  0.071      2
+# exit 0

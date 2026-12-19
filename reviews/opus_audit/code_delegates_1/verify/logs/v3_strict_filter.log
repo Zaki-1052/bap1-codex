@@ -1,0 +1,46 @@
+# cmd: python v3_strict_filter.py results
+2026-12-19T19:35:05Z
+2026-12-19T19:35:05Z start
+{'2023-09-27': ['230927_i_4_BAP1_P56_mut_H2AK119ub_S6_ali'], '2024-01-03': ['240103_index_2_BAP1_P68_mut_1_H2AK119ub_'], '2024-07-25': ['240725-index-2-BAP1-P51-mut-1-H2AK119ub_', '240725-index-4-BAP1-P51-mut-2-H2AK119ub_'], '2025-05-14': ['250514_index_34_Bap1_P60_mut1_H2AK119ub_', '250514_index_36_Bap1_P60_mut2_H2AK119ub_']}
+                         group  n_windows  2023-09-27  2024-01-03  2024-07-25  2025-05-14  mean_dates
+                           all      15000      -0.140      -0.231      -0.198      -0.164      -0.183
+                  strict5_kept      13813      -0.190      -0.300      -0.253      -0.211      -0.239
+              touch_ub_outcome        444       0.555       0.530       0.384       0.421       0.473
+            other_only_removed        743      -0.172      -0.130      -0.111      -0.169      -0.146
+kept_without_ub_outcome_filter      14136      -0.149      -0.253      -0.217      -0.175      -0.198
+            selection                         group  n_windows  ros_eval_mean
+2023-09-27+2024-01-03 near_selection_date_mut_peaks        410          0.555
+2023-09-27+2024-01-03           kept_heldout_filter      13726         -0.251
+2023-09-27+2024-07-25 near_selection_date_mut_peaks        394          0.556
+2023-09-27+2024-07-25           kept_heldout_filter      13742         -0.270
+2023-09-27+2025-05-14 near_selection_date_mut_peaks        380          0.537
+2023-09-27+2025-05-14           kept_heldout_filter      13756         -0.290
+2024-01-03+2024-07-25 near_selection_date_mut_peaks        344          0.649
+2024-01-03+2024-07-25           kept_heldout_filter      13792         -0.210
+2024-01-03+2025-05-14 near_selection_date_mut_peaks        333          0.644
+2024-01-03+2025-05-14           kept_heldout_filter      13803         -0.231
+2024-07-25+2025-05-14 near_selection_date_mut_peaks        277          0.625
+2024-07-25+2025-05-14           kept_heldout_filter      13859         -0.240
+                               n_windows               ros_eval_mean              
+                                    mean    min    max          mean    min    max
+group                                                                             
+kept_heldout_filter            13779.667  13726  13859        -0.249 -0.290 -0.210
+near_selection_date_mut_peaks    356.333    277    410         0.594  0.537  0.649
+    quiet_subset  decile  n_splits  ros_me3  ros_quiet  diff_mean  diff_min  diff_max  n_quiet
+             all       4         6   -0.603     -0.193     -0.410    -0.475    -0.306 2864.667
+             all       5         6   -0.498     -0.053     -0.445    -0.540    -0.359 2085.167
+             all       6         6   -0.390      0.091     -0.481    -0.529    -0.430  769.167
+             all       7         6   -0.230      0.207     -0.437    -0.475    -0.381  186.667
+heldout_mutpeaks       4         6   -0.601     -0.225     -0.377    -0.441    -0.279 2723.833
+heldout_mutpeaks       5         6   -0.488     -0.107     -0.381    -0.493    -0.281 1783.333
+heldout_mutpeaks       6         6   -0.372      0.008     -0.380    -0.445    -0.328  497.833
+      other_only       4         6   -0.602     -0.188     -0.414    -0.473    -0.310 2758.333
+      other_only       5         6   -0.488     -0.047     -0.441    -0.540    -0.352 1859.833
+      other_only       6         6   -0.377      0.099     -0.476    -0.530    -0.427  588.167
+      other_only       7         5   -0.226      0.196     -0.421    -0.461    -0.396  122.400
+         strict5       4         6   -0.601     -0.218     -0.383    -0.432    -0.289 2727.000
+         strict5       5         6   -0.487     -0.091     -0.396    -0.485    -0.312 1793.000
+         strict5       6         6   -0.373      0.034     -0.407    -0.465    -0.361  507.000
+2026-12-19T19:35:09Z done
+exit 0
+2026-12-19T19:35:09Z

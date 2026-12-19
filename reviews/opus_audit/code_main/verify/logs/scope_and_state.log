@@ -1,0 +1,59 @@
+start 2026-12-19T20:29:55Z
+== mtimes
+-rw-rw-r-- 1 ubuntu ubuntu 27475 2026-12-19 14:32:00.859285803 +0000 /data2/codex/research/OPUS_REPORT.md
+-rw-rw-r-- 1 ubuntu ubuntu  3559 2026-12-19 20:29:53.514767773 +0000 /data2/codex/research/code/opus/bam_fragments.py
+-rw-rw-r-- 1 ubuntu ubuntu  1870 2026-12-19 10:25:15.965563894 +0000 /data2/codex/research/investigations/temporal_order/code/level_strata.py
+-rw-rw-r-- 1 ubuntu ubuntu  8172 2026-12-19 10:19:57.245846530 +0000 /data2/codex/research/investigations/temporal_order/code/temporal.py
+-rw-rw-r-- 1 ubuntu ubuntu  6593 2026-12-19 10:57:21.172507218 +0000 /data2/codex/research/investigations/ub_composition/code/compartment_axis.py
+-rw-rw-r-- 1 ubuntu ubuntu  9746 2026-12-19 10:03:08.015700949 +0000 /data2/codex/research/investigations/ub_composition/code/composition.py
+-rw-rw-r-- 1 ubuntu ubuntu  8240 2026-12-19 14:32:00.859285803 +0000 /data2/codex/research/investigations/ub_composition/code/figure_main.py
+-rw-rw-r-- 1 ubuntu ubuntu  4539 2026-12-19 20:04:20.337456667 +0000 /data2/codex/research/investigations/ub_composition/code/p99_other_marks.py
+-rw-rw-r-- 1 ubuntu ubuntu   491 2026-12-19 20:22:33.500645094 +0000 /data2/codex/research/investigations/ub_composition/results/p99_other_marks_offsets.tsv
+-rw-rw-r-- 1 ubuntu ubuntu   495 2026-12-19 12:18:38.665872100 +0000 /data2/codex/research/investigations/ub_composition/results/superseded/p99_other_marks_offsets.float32_swapped.tsv
+== OPUS_REPORT line 60 and 109
+     - Expressed instead as the domains' share of the signal pool, background models give anything from −0.57 to +0.44, depending on the fractions assumed ([O
+| Lab-scale offset, H2AK119ub | −0.276 (dates −0.299, −0.435, −0.170, −0.200) | Verified three times |
+== F1 consumers: readers of retained/opus/fragments (excluding fragments_me3_adult, opus_audit)
+/data2/codex/research/code/opus/bam_fragments.py:10:outputs are kept in work/retained/opus/fragments_halfpair_superseded/; the original code is in
+/data2/codex/research/investigations/ub_composition/code/compartment_axis.py:23:OWN = Path("/data2/codex/work/retained/opus/fragments")
+/data2/codex/research/investigations/temporal_order/code/temporal.py:24:OWN = Path("/data2/codex/work/retained/opus/fragments")
+== other_assays input roots
+/data2/codex/research/investigations/ub_composition/other_assays/code/align_me3.py:33:PAIRS = Path("/data2/codex/work/retained/fragments/pairs")  # Astra's compiled pairs.cpp, executed read-only
+/data2/codex/research/investigations/ub_composition/other_assays/code/align_me3.py:35:SCRATCH = Path("/data2/codex/work/scratch/opus/other_assays")
+/data2/codex/research/investigations/ub_composition/other_assays/code/align_me3.py:36:WORKDIR = SCRATCH / "align"
+/data2/codex/research/investigations/ub_composition/other_assays/code/align_me3.py:37:FRAGS = SCRATCH / "fragments"
+/data2/codex/research/investigations/ub_composition/other_assays/code/bam_pairs.py:20:PAIRS = "/data2/codex/work/retained/fragments/pairs"
+/data2/codex/research/investigations/ub_composition/other_assays/code/bam_pairs.py:21:SCRATCH = Path("/data2/codex/work/scratch/opus/other_assays")
+/data2/codex/research/investigations/ub_composition/other_assays/code/bam_pairs.py:37:    out = SCRATCH / "fragments" / f"{sample}.parquet"
+/data2/codex/research/investigations/ub_composition/other_assays/code/bam_pairs.py:42:    tmp = SCRATCH / "collate" / sample
+/data2/codex/research/investigations/ub_composition/other_assays/code/bam_pairs.py:44:    packed = SCRATCH / "collate" / f"{sample}.bin"
+/data2/codex/research/investigations/ub_composition/other_assays/code/class_overlay.py:18:REF_FRAGS = Path("/data2/codex/work/retained/fragments")
+/data2/codex/research/investigations/ub_composition/other_assays/code/class_overlay.py:33:                  pair=f"{r.collection_date}_p{r.public_name[-1]}", path=str(REF_FRAGS / f"{r.run_accession}.parquet"))
+/data2/codex/research/investigations/ub_composition/other_assays/code/hox.py:18:REF_FRAGS = Path("/data2/codex/work/retained/fragments")
+/data2/codex/research/investigations/ub_composition/other_assays/code/hox.py:54:                  pair=f"{r.collection_date}_p{r.public_name[-1]}", path=str(REF_FRAGS / f"{r.run_accession}.parquet"))
+== hox_snr_check / figure_polycomb inputs
+/data2/codex/research/investigations/ub_composition/code/hox_snr_check.py:5:H = pd.read_csv("other_assays/results/hox_pair_effects.tsv", sep="\t")
+/data2/codex/research/investigations/ub_composition/code/hox_snr_check.py:6:S = pd.read_csv("other_assays/results/snr_diagnostic.tsv", sep="\t", dtype={"unit": str})
+/data2/codex/research/investigations/ub_composition/code/figure_polycomb.py:20:hox = pd.read_csv(R + "other_assays/results/hox_pair_effects.tsv", sep="\t")
+/data2/codex/research/investigations/ub_composition/code/figure_polycomb.py:21:U = pd.read_csv(R + "other_assays/results/unit_effects.tsv", sep="\t", dtype={"unit": str})
+/data2/codex/research/investigations/ub_composition/code/figure_polycomb.py:25:    L = pd.read_csv(R + "results/library_shares.tsv", sep="\t", dtype={"date": str})
+/data2/codex/research/investigations/ub_composition/code/figure_polycomb.py:63:S = pd.read_csv(R + "results/me3_selection_check.tsv", sep="\t")
+== F2 consumers: scripts reading genomewide_plots
+/data2/codex/research/code/core/common.py
+/data2/codex/research/code/core/track_catalog.py
+/data2/codex/research/code/review/grant_materials.py
+/data2/codex/research/investigations/ub_composition/code/verify_lab_scale.py
+/data2/codex/research/investigations/ub_composition/code/lab_scale_other_marks.py
+/data2/codex/research/investigations/ub_composition/code/p99_other_marks.py
+/data2/codex/research/investigations/ub_composition/lab_trace/code/trace_rnorm.py
+/data2/codex/research/investigations/ub_composition/lab_trace/code/region_stats.py
+/data2/codex/research/investigations/ub_composition/lab_trace/code/quiet_windows.py
+/data2/codex/research/reviews/opus_redteam/code/claim1_quantiles.py
+/data2/codex/research/reviews/opus_redteam/code/claim1_gate.py
+== quotes of the swapped per-date H3K27me3 labels (+0.374)
+/data2/codex/research/memory/hypotheses.md:577:- *Percentile rule in other marks, traced (O1, 12:14 UTC).* [p99](../investigations/ub_composition/results/p99_other_marks.tsv) · [Date-paired offsets](
+/data2/codex/research/investigations/polycomb/questions.md:67:After separating the H3K36me2 change measured elsewhere in the same gene (B) and the extra change at its active summit (F = summit minus B
+/data2/codex/research/investigations/state_mixture/README.md:48:* **Normal gain, both versus neither.** Adult ratios still rise by +0.374 or +0.368. In the held-out atlas, even allowing complete subst
+/data2/codex/research/investigations/state_mixture/handoff.md:9:* **ATAC differences persist after balancing normal profiles.** The scheduled check used no ATAC responses in defining the groups. Among
+end 2026-12-19T20:29:56Z
+exit 0

@@ -1,0 +1,11 @@
+# 2026-12-19T19:39:16Z OMP_NUM_THREADS=3 python code/estimate.py results/counts results/estimates
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/code/estimate.py", line 315, in <module>
+    run(sys.argv[1], sys.argv[2])
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/code/estimate.py", line 252, in run
+    eff = effects(vals, libs)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/code/estimate.py", line 114, in effects
+    mut = libs.gt.eq('mut').to_numpy()[m]
+          ^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'eq'

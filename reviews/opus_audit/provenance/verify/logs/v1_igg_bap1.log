@@ -1,0 +1,23 @@
+CMD: python -I code/v1_igg_bap1.py  (rerun after replacing the slow whole-chromosome values() total; first run killed by me, PID 11943)
+UTC 2026-12-19T19:51:24.402111+00:00
+track	deleted_sum	flank_sum	density_ratio
+IgG_ctrl	2718.0	2251.0	2.093	autosomal_total=1.344e+09
+IgG_mut	4532.0	3050.0	2.575	autosomal_total=8.958e+08
+plotted_H2AK119ubCtrl1	2459.0	5096.2	0.836
+plotted_H2AK119ubCtrl2	2422.1	2262.6	1.855
+plotted_H2AK119ubCtrl3	1297.7	4808.0	0.468
+plotted_H2AK119ubCtrl4	1287.0	2132.2	1.046
+plotted_H2AK119ubCtrl5	2089.0	4335.7	0.835
+plotted_H2AK119ubCtrl6	2414.5	3470.0	1.206
+plotted_H2AK119ubMut1	93.5	1302.4	0.124
+plotted_H2AK119ubMut2	391.5	900.8	0.753
+plotted_H2AK119ubMut3	324.5	2868.7	0.196
+plotted_H2AK119ubMut4	252.5	1865.0	0.235
+plotted_H2AK119ubMut5	63.0	2768.8	0.039
+plotted_H2AK119ubMut6	136.0	3187.2	0.074
+
+plotted H2AK119ub (bigWig scale): ctrl ratios [0.836, 1.855, 0.468, 1.046, 0.835, 1.206] range 0.468-1.855; mut [0.124, 0.753, 0.196, 0.235, 0.039, 0.074] range 0.039-0.753
+plotted H2AK119ub mean mut/ctrl ratio-of-ratios = 0.228
+IgG mut/ctrl ratio-of-ratios = 1.231
+signal per pair ~180; pair-equivalents ctrl deleted 15.1 flank 12.5; mut deleted 25.1 flank 16.9
+observed mut deleted fraction 25/42 = 0.595; ctrl IgG fraction 0.547; expected under deletion 0.216; P(X>=25 | deletion model) = 1.09e-07

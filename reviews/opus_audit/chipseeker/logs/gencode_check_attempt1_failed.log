@@ -1,0 +1,17 @@
+UTC 2026-12-19T20:09:13Z
+/home/ubuntu/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /data2/codex/work/scratch/matplotlib-0gv_n26d because there was an issue with the default path (/home/ubuntu/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/chipseeker/code/gencode_check.py", line 38, in <module>
+    r["tss1kb"] = 0; r.iloc[near, r.columns.get_loc("tss1kb")] = 1
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 912, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1943, in _setitem_with_indexer
+    self._setitem_with_indexer_split_path(indexer, value, name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1971, in _setitem_with_indexer_split_path
+    lplane_indexer = length_of_indexer(pi, self.obj.index)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexers/utils.py", line 329, in length_of_indexer
+    raise AssertionError("cannot find the length of the indexer")
+AssertionError: cannot find the length of the indexer

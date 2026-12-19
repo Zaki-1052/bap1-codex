@@ -1,0 +1,31 @@
+# 2026-12-19T19:56:37Z python check_63_states.py
+subsample peaks 5000 matched 5000
+mecp2_class agree 5000
+chromatin_state agree 5000
+chromatin_state_audit  Active_Enhancer  ...  Unmarked
+chromatin_state_lab                     ...          
+Active_Enhancer                    509  ...         0
+Active_Promoter                      0  ...         0
+Bivalent_Promoter                    0  ...         0
+Poised_Enhancer                      0  ...         0
+Polycomb                             0  ...         0
+Repressed_Promoter                   0  ...         0
+Unmarked                             0  ...      3291
+
+[7 rows x 7 columns]
+             sum  count      mean
+mecp2_class                      
+MeCP2 Down   166    694  0.239193
+MeCP2 Up      85   4306  0.019740
+  wrote results/p3_section63_subsample_polycomb_share.tsv (2 rows)
+  wrote results/p3_section63_clusters_polycomb.tsv (8 rows)
+     cluster mecp2_class  sum  count
+0  Cluster 1  MeCP2 Down    1    115
+1  Cluster 1    MeCP2 Up    4   1759
+2  Cluster 2  MeCP2 Down    9     71
+3  Cluster 2    MeCP2 Up   11   1621
+4  Cluster 3  MeCP2 Down  152    474
+5  Cluster 3    MeCP2 Up   67    590
+6  Cluster 4  MeCP2 Down    4     34
+7  Cluster 4    MeCP2 Up    3    336
+exit 0

@@ -1,0 +1,154 @@
+cmd: python -B compare_opus.py
+2026-12-19T19:26:15Z 1. Opus aggregation re-implemented on Opus's own counts
+      mark    age side    value     mean  abs_diff
+0      me1  adult    A -0.01336 -0.01336       0.0
+1      me1  adult    B -0.11960 -0.11960       0.0
+2      me1  adult  all -0.04566 -0.04566       0.0
+3      me3    P12    A -0.55648 -0.55648       0.0
+4      me3    P12    B -0.49690 -0.49690       0.0
+5      me3    P12  all -0.53690 -0.53690       0.0
+6   ring1b  adult    A -0.59459 -0.59459       0.0
+7   ring1b  adult    B -0.17553 -0.17553       0.0
+8   ring1b  adult  all -0.42414 -0.42414       0.0
+9       ub  adult    A -0.14789 -0.14789       0.0
+10      ub  adult    B  0.21225  0.21225       0.0
+11      ub  adult  all  0.00921  0.00921       0.0
+2026-12-19T19:26:15Z max |re-implemented mean - Opus matched_contrasts mean| = 1.11e-16
+2026-12-19T19:26:15Z 2. specifications on blind counts
+2026-12-19T19:26:23Z spec replica_opus done
+2026-12-19T19:26:23Z spec replica_but_zero_filled done
+2026-12-19T19:26:23Z spec replica_but_no_pseudo_thin10 done
+2026-12-19T19:26:31Z spec replica_but_dist_split_20_50_100 done
+2026-12-19T19:26:40Z spec replica_but_quintiles_bins50 done
+2026-12-19T19:26:48Z spec blind_primary done
+spec                            opus_reported  replica_opus  blind_primary  diff_replica_opus  diff_blind_primary
+mark   age   side unit                                                                                           
+me1    adult A    2024-08-12          -0.1380       -0.1380        -0.1413               -0.0             -0.0033
+                  2024-10-25           0.1113        0.1113         0.1194               -0.0              0.0081
+             B    2024-08-12          -0.1566       -0.1566        -0.1438                0.0              0.0128
+                  2024-10-25          -0.0827       -0.0826        -0.0588                0.0              0.0239
+             all  2024-08-12          -0.1275       -0.1275        -0.1250               -0.0              0.0024
+                  2024-10-25           0.0362        0.0362         0.0330               -0.0             -0.0032
+me3    P12   A    2023-08-15          -0.1750       -0.1750        -0.1533               -0.0              0.0217
+                  2024-12-06          -0.9380       -0.9380        -0.9256               -0.0              0.0123
+             B    2023-08-15          -0.1147       -0.1147        -0.1234                0.0             -0.0088
+                  2024-12-06          -0.8791       -0.8791        -0.8894               -0.0             -0.0103
+             all  2023-08-15          -0.1589       -0.1589        -0.1581               -0.0              0.0008
+                  2024-12-06          -0.9149       -0.9149        -0.9139               -0.0              0.0010
+ring1b adult A    260430_pair5        -0.5629       -0.5629        -0.5849                0.0             -0.0221
+                  260810_pair1         0.0863        0.0863         0.0665               -0.0             -0.0198
+                  260810_pair2        -0.5206       -0.5206        -0.5480               -0.0             -0.0275
+                  260810_pair3        -1.3812       -1.3812        -1.4040               -0.0             -0.0228
+             B    260430_pair5        -0.1446       -0.1446        -0.1914               -0.0             -0.0468
+                  260810_pair1         0.4059        0.4059         0.3668                0.0             -0.0391
+                  260810_pair2        -0.1457       -0.1457        -0.2094                0.0             -0.0637
+                  260810_pair3        -0.8177       -0.8177        -0.8838               -0.0             -0.0661
+             all  260430_pair5        -0.3856       -0.3856        -0.3839                0.0              0.0016
+                  260810_pair1         0.2262        0.2262         0.2289               -0.0              0.0027
+                  260810_pair2        -0.3776       -0.3776        -0.3795               -0.0             -0.0018
+                  260810_pair3        -1.1595       -1.1595        -1.1607               -0.0             -0.0012
+ub     adult A    2023-09-27          -0.1346       -0.1346        -0.1361                0.0             -0.0015
+                  2024-01-03          -0.2105       -0.2105        -0.2211                0.0             -0.0105
+                  2024-07-25          -0.0962       -0.0962        -0.0923               -0.0              0.0038
+                  2025-05-14          -0.1503       -0.1503        -0.1487                0.0              0.0016
+             B    2023-09-27           0.2642        0.2642         0.2360                0.0             -0.0282
+                  2024-01-03           0.1503        0.1503         0.1353               -0.0             -0.0150
+                  2024-07-25           0.1902        0.1902         0.1696               -0.0             -0.0206
+                  2025-05-14           0.2443        0.2443         0.2153                0.0             -0.0289
+             all  2023-09-27           0.0328        0.0328         0.0372                0.0              0.0044
+                  2024-01-03          -0.0405       -0.0405        -0.0360                0.0              0.0045
+                  2024-07-25           0.0270        0.0270         0.0298               -0.0              0.0028
+                  2025-05-14           0.0174        0.0174         0.0207               -0.0              0.0033
+                                                      mean  <lambda_0>  size
+spec                             mark   age   side                          
+blind_primary                    me1    adult A    -0.0110           1     2
+                                              B    -0.1013           2     2
+                                              all  -0.0460           1     2
+                                 me3    P12   A    -0.5395           2     2
+                                              B    -0.5064           2     2
+                                              all  -0.5360           2     2
+                                 ring1b adult A    -0.6176           3     4
+                                              B    -0.2295           3     4
+                                              all  -0.4238           3     4
+                                 ub     adult A    -0.1496           4     4
+                                              B     0.1891           0     4
+                                              all   0.0129           1     4
+opus_reported                    me1    adult A    -0.0134           1     2
+                                              B    -0.1196           2     2
+                                              all  -0.0457           1     2
+                                 me3    P12   A    -0.5565           2     2
+                                              B    -0.4969           2     2
+                                              all  -0.5369           2     2
+                                 ring1b adult A    -0.5946           3     4
+                                              B    -0.1755           3     4
+                                              all  -0.4241           3     4
+                                 ub     adult A    -0.1479           4     4
+                                              B     0.2122           0     4
+                                              all   0.0092           1     4
+replica_but_dist_split_20_50_100 me1    adult A    -0.0168           1     2
+                                              B    -0.1200           2     2
+                                              all  -0.0474           1     2
+                                 me3    P12   A    -0.5543           2     2
+                                              B    -0.4967           2     2
+                                              all  -0.5358           2     2
+                                 ring1b adult A    -0.5957           3     4
+                                              B    -0.1752           3     4
+                                              all  -0.4244           3     4
+                                 ub     adult A    -0.1424           4     4
+                                              B     0.2130           0     4
+                                              all   0.0122           1     4
+replica_but_no_pseudo_thin10     me1    adult A    -0.0133           1     2
+                                              B    -0.1196           2     2
+                                              all  -0.0456           1     2
+                                 me3    P12   A    -0.5565           2     2
+                                              B    -0.4969           2     2
+                                              all  -0.5369           2     2
+                                 ring1b adult A    -0.5946           3     4
+                                              B    -0.1756           3     4
+                                              all  -0.4242           3     4
+                                 ub     adult A    -0.1479           4     4
+                                              B     0.2122           0     4
+                                              all   0.0092           1     4
+replica_but_quintiles_bins50     me1    adult A    -0.0074           1     2
+                                              B    -0.0999           2     2
+                                              all  -0.0443           1     2
+                                 me3    P12   A    -0.5420           2     2
+                                              B    -0.5067           2     2
+                                              all  -0.5370           2     2
+                                 ring1b adult A    -0.6159           3     4
+                                              B    -0.2309           3     4
+                                              all  -0.4242           3     4
+                                 ub     adult A    -0.1566           4     4
+                                              B     0.1881           0     4
+                                              all   0.0097           1     4
+replica_but_zero_filled          me1    adult A    -0.0134           1     2
+                                              B    -0.1196           2     2
+                                              all  -0.0457           1     2
+                                 me3    P12   A    -0.5565           2     2
+                                              B    -0.4969           2     2
+                                              all  -0.5369           2     2
+                                 ring1b adult A    -0.5946           3     4
+                                              B    -0.1755           3     4
+                                              all  -0.4241           3     4
+                                 ub     adult A    -0.1479           4     4
+                                              B     0.2123           0     4
+                                              all   0.0092           1     4
+replica_opus                     me1    adult A    -0.0134           1     2
+                                              B    -0.1196           2     2
+                                              all  -0.0457           1     2
+                                 me3    P12   A    -0.5565           2     2
+                                              B    -0.4969           2     2
+                                              all  -0.5369           2     2
+                                 ring1b adult A    -0.5946           3     4
+                                              B    -0.1755           3     4
+                                              all  -0.4241           3     4
+                                 ub     adult A    -0.1479           4     4
+                                              B     0.2122           0     4
+                                              all   0.0092           1     4
+2026-12-19T19:26:48Z max |replica_opus - opus| per unit = 0.0000; units beyond 0.03: 0/36
+2026-12-19T19:26:48Z max |replica_but_zero_filled - opus| per unit = 0.0000; units beyond 0.03: 0/36
+2026-12-19T19:26:48Z max |replica_but_no_pseudo_thin10 - opus| per unit = 0.0001; units beyond 0.03: 0/36
+2026-12-19T19:26:48Z max |replica_but_dist_split_20_50_100 - opus| per unit = 0.0062; units beyond 0.03: 0/36
+2026-12-19T19:26:48Z max |replica_but_quintiles_bins50 - opus| per unit = 0.0692; units beyond 0.03: 4/36
+2026-12-19T19:26:48Z max |blind_primary - opus| per unit = 0.0661; units beyond 0.03: 4/36
+exit 0

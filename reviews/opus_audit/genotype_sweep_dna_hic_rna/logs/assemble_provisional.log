@@ -1,0 +1,47 @@
+2026-12-19T19:43:59Z start (provisional, without EarlyMut2)
+adult: mutant 5|13:5|6 odds 2.00; DNA r 0.782; implied k 0.56; het odds 0.36
+p12: mutant 5|13:5|6 odds 2.02; DNA r 0.726; implied k 0.76; het odds 0.44
+  adult  RNAseqLateCtrl1 control                  1.016                      1.072      0.815   0.472   1.408                0               4                        0.000                    1.432                            0.239     intact;single_het_cre
+  adult  RNAseqLateCtrl2 control                  1.375                      1.358      1.161   0.695   1.939                0               6                        0.000                    2.148                            0.117                    intact
+  adult  RNAseqLateCtrl3 control                  1.477                      1.530      1.261   0.753   2.113                0               8                        0.000                    2.864                            0.057                    intact
+  adult  RNAseqLateCtrl4 control                  0.997                      1.031      0.797   0.462   1.376                0               9                        0.000                    3.222                            0.040     intact;single_het_cre
+  adult  RNAseqLateCtrl5 control                  1.212                      1.275      1.002   0.595   1.685                0              17                        0.000                    6.085                            0.002     intact;single_het_cre
+  adult  RNAseqLateCtrl6 control                  0.922                      0.901      0.728   0.431   1.230                0               8                        0.000                    2.864                            0.057     intact;single_het_cre
+  adult  RNAseqLateCtrl7 control                  1.655                      1.602      1.441   0.866   2.396                0              15                        0.000                    5.369                            0.005                    intact
+P11_P12 RNAseqEarlyCtrl1 control                  1.535                        NaN      1.030   0.884   1.200                0              28                          NaN                   12.184                            0.000                    intact
+P11_P12 RNAseqEarlyCtrl2 control                  1.571                        NaN      1.060   0.922   1.218                0              51                          NaN                   22.192                            0.000                    intact
+P11_P12 RNAseqEarlyCtrl3 control                  1.415                        NaN      0.930   0.798   1.084                0              34                          NaN                   14.795                            0.000                    intact
+P11_P12 RNAseqEarlyCtrl4 control                  1.471                        NaN      0.976   0.831   1.147                0              19                          NaN                    8.268                            0.000                    intact
+P11_P12 RNAseqEarlyCtrl5 control                  1.510                        NaN      1.009   0.874   1.165                0              48                          NaN                   20.887                            0.000                    intact
+           nuclear_RNA   adult         RNAseqLateMut2  mutant      0.424   0.252   0.714 consistent_low_precision                               cannot exclude fl/+;Cre (0.67); exon 5|13 junction reads 10
+           nuclear_RNA   adult         RNAseqLateMut3  mutant      0.282   0.165   0.483               consistent                                                               exon 5|13 junction reads 22
+           nuclear_RNA   adult         RNAseqLateMut4  mutant      0.276   0.154   0.495               consistent                                                                exon 5|13 junction reads 2
+           nuclear_RNA   adult         RNAseqLateMut5  mutant      0.233   0.127   0.429               consistent                                                                exon 5|13 junction reads 3
+           nuclear_RNA   adult         RNAseqLateMut6  mutant      0.328   0.189   0.572               consistent                                                               exon 5|13 junction reads 13
+           nuclear_RNA   adult         RNAseqLateMut7  mutant      0.492   0.281   0.859 consistent_low_precision                                cannot exclude fl/+;Cre (0.67); exon 5|13 junction reads 5
+           nuclear_RNA P11_P12       RNAseqEarlyCtrl1 control      1.030   0.884   1.200               consistent                                exon 5|13 junction reads 0 (P(<= 0 | fl/+;Cre) = 5.11e-06)
+           nuclear_RNA P11_P12       RNAseqEarlyCtrl2 control      1.060   0.922   1.218               consistent                                 exon 5|13 junction reads 0 (P(<= 0 | fl/+;Cre) = 2.3e-10)
+           nuclear_RNA P11_P12       RNAseqEarlyCtrl3 control      0.930   0.798   1.084               consistent                                exon 5|13 junction reads 0 (P(<= 0 | fl/+;Cre) = 3.76e-07)
+           nuclear_RNA P11_P12       RNAseqEarlyCtrl4 control      0.977   0.831   1.147               consistent                                exon 5|13 junction reads 0 (P(<= 0 | fl/+;Cre) = 0.000257)
+           nuclear_RNA P11_P12       RNAseqEarlyCtrl5 control      1.009   0.874   1.165               consistent                                exon 5|13 junction reads 0 (P(<= 0 | fl/+;Cre) = 8.49e-10)
+           nuclear_RNA P11_P12        RNAseqEarlyMut1  mutant      0.258   0.205   0.325               consistent                                                                exon 5|13 junction reads 8
+           nuclear_RNA P11_P12        RNAseqEarlyMut3  mutant      0.341   0.283   0.411               consistent                                                               exon 5|13 junction reads 35
+           nuclear_RNA P11_P12        RNAseqEarlyMut4  mutant      0.267   0.213   0.336               consistent                                                               exon 5|13 junction reads 21
+           nuclear_RNA P11_P12        RNAseqEarlyMut5  mutant      0.331   0.272   0.402               consistent                                                               exon 5|13 junction reads 23
+         pilot_WGBS_CG   adult               mut_3201  mutant        NaN     NaN     NaN                   sparse                                               zero core observations; retention undefined
+assay                   label    call                    
+HiC                     control  consistent                   6
+                        mutant   consistent                   6
+deep_EMseq_CH_features  control  consistent                   4
+                        mutant   consistent                   4
+evoC_CG                 control  consistent                   8
+                        mutant   consistent                   8
+nuclear_RNA             control  consistent                  12
+                        mutant   consistent                   8
+                                 consistent_low_precision     3
+pilot_EM_CH_sites       control  consistent                   2
+                        mutant   sparse                       2
+pilot_WGBS_CG           control  sparse                       2
+                        mutant   sparse                       2
+exit 0
+2026-12-19T19:44:05Z end

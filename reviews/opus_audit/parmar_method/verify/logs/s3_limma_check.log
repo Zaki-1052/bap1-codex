@@ -1,0 +1,22 @@
+CMD: Rscript code/s3_limma_check.R /data2/codex/work/scratch/opus_audit/parmar_method_verify
+2026-12-19 20:54:32 UTC ; rows 15790 ; zeros 6 in 2 rows
+                      candidate     agree n_sig n_pub_sig max_abs_dadjP
+ log2(x), nonfinite->NA, eBayes 1.0000000  9024      9024  0.0004521497
+            log2(x), trend=TRUE 0.9671944  9102      9024  0.2339884397
+                      log2(x+1) 0.9981634  9013      9024  0.9044358703
+    edgeR cpm(log) library size 0.8055731  9150      9024  0.9012184824
+             edgeR TMM cpm(log) 0.7781507  9217      9024  0.9032541577
+ median_abs_dadjP
+     3.262862e-05
+     3.820962e-03
+     3.503361e-04
+     4.977393e-02
+     5.887147e-02
+published 3D 'log2 FC' minus log2(mean late/mean early): max abs 1.110223e-15 
+published 3D 'log2 FC' minus limma coefficient: median abs 0.01248188 max abs 4.821762 
+S5B rows matched to 3D: 15790 ; identical adj.P on shared rows: 15790 
+S5B logFC minus limma coef: max abs 1.885953 
+S5B logFC minus 3D log2 FC: median abs 0.1622511 max abs 2.935808 
+3D calls: down 6238 up 2786 ; with 1.5x: down 5321 up 1967 
+limma 3.62.1 edgeR 4.4.0 
+exit 0

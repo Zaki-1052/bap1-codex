@@ -1,0 +1,76 @@
+spec	pair1	pair2	pair3	pair4	note	mean	n_positive
+active:up-vs-invariant raw	0.982	0.589	0.919	0.770		0.815	4
+active:up-vs-invariant cem3	0.810	0.456	0.684	0.574	ESS comparator 1272; treated territory kept 0.97; jackknife SE 0.043-0.065	0.631	4
+active:up-vs-invariant raw	0.982	0.589	0.919	0.770		0.815	4
+active:up-vs-invariant ebal	0.419	0.223	0.448	0.338	ESS comparator 539; treated territory kept 1.00; jackknife SE 0.044-0.174	0.357	4
+active:up-vs-none raw	0.769	0.388	0.884	0.594		0.659	4
+active:up-vs-none cem3	0.276	0.305	0.492	0.360	ESS comparator 788; treated territory kept 0.80; jackknife SE 0.046-0.109	0.358	4
+active:up-vs-none raw	0.769	0.388	0.884	0.594		0.659	4
+active:up-vs-none ebal	0.121	0.117	0.187	0.100	ESS comparator 235; treated territory kept 1.00; jackknife SE 0.083-0.140	0.131	4
+active_acpeak:up-vs-invariant raw	0.938	0.423	0.956	0.692		0.752	4
+active_acpeak:up-vs-invariant cem3	0.807	0.351	0.616	0.476	ESS comparator 1111; treated territory kept 0.94; jackknife SE 0.050-0.086	0.563	4
+active_acpeak:up-vs-invariant raw	0.938	0.423	0.956	0.692		0.752	4
+active_acpeak:up-vs-invariant ebal	0.388	0.168	0.392	0.299	ESS comparator 419; treated territory kept 1.00; jackknife SE 0.054-0.195	0.312	4
+active_acpeak:up-vs-none raw	0.776	0.345	0.994	0.571		0.672	4
+active_acpeak:up-vs-none cem3	0.270	0.265	0.419	0.242	ESS comparator 643; treated territory kept 0.75; jackknife SE 0.070-0.193	0.299	4
+active_acpeak:up-vs-none raw	0.776	0.345	0.994	0.571		0.672	4
+active_acpeak:up-vs-none ebal	-0.034	0.080	0.030	-0.078	ESS comparator 161; treated territory kept 1.00; jackknife SE 0.120-0.208	-0.001	2
+GLM a0_overlay_only ov_up (log2 per unit)	0.769	0.388	0.884	0.594		0.659	4
+GLM a0_overlay_only ov_up (log2 per SD)	0.328	0.161	0.363	0.244		0.274	4
+GLM a_overlay+cov ac_change (log2 per unit)	-0.773	-0.507	-0.708	-0.549		-0.634	0
+GLM a_overlay+cov ac_change (log2 per SD)	-0.529	-0.348	-0.547	-0.422		-0.462	0
+GLM a_overlay+cov ov_up (log2 per unit)	0.437	0.284	0.557	0.377		0.414	4
+GLM a_overlay+cov ov_up (log2 per SD)	0.186	0.118	0.229	0.154		0.172	4
+GLM b_ubchange+cov_noAcChange ub_change (log2 per unit)	0.945	0.486	1.027	0.747		0.801	4
+GLM b_ubchange+cov_noAcChange ub_change (log2 per SD)	0.523	0.297	0.583	0.423		0.457	4
+GLM c_ubchange+acchange+cov ac_change (log2 per unit)	-0.688	-0.495	-0.639	-0.495		-0.579	0
+GLM c_ubchange+acchange+cov ac_change (log2 per SD)	-0.471	-0.340	-0.494	-0.381		-0.421	0
+GLM c_ubchange+acchange+cov ub_change (log2 per unit)	0.506	0.192	0.611	0.426		0.434	4
+GLM c_ubchange+acchange+cov ub_change (log2 per SD)	0.280	0.118	0.347	0.241		0.247	4
+GLM d_overlay+ubchange+cov ac_change (log2 per unit)	-0.678	-0.483	-0.628	-0.487		-0.569	0
+GLM d_overlay+ubchange+cov ac_change (log2 per SD)	-0.464	-0.332	-0.485	-0.374		-0.414	0
+GLM d_overlay+ubchange+cov ov_up (log2 per unit)	0.237	0.233	0.339	0.222		0.258	4
+GLM d_overlay+ubchange+cov ov_up (log2 per SD)	0.101	0.097	0.139	0.091		0.107	4
+GLM d_overlay+ubchange+cov ub_change (log2 per unit)	0.386	0.092	0.430	0.304		0.303	4
+GLM d_overlay+ubchange+cov ub_change (log2 per SD)	0.214	0.057	0.244	0.172		0.172	4
+GLM e_acchange_only+cov_noUb ac_change (log2 per unit)	-0.871	-0.572	-0.810	-0.626		-0.720	0
+GLM e_acchange_only+cov_noUb ac_change (log2 per SD)	-0.596	-0.393	-0.626	-0.481		-0.524	0
+ebal active:up-vs-invariant all_but:acetylation	0.882	0.465	0.921	0.705	comparator ub change 0.00 (treated 0.76); ESS 3035	0.743	4
+ebal active:up-vs-invariant all_but:composition	0.446	0.260	0.494	0.384	comparator ub change 0.07 (treated 0.76); ESS 556	0.396	4
+ebal active:up-vs-invariant all_but:me3_baseline	0.520	0.249	0.417	0.320	comparator ub change 0.06 (treated 0.76); ESS 995	0.377	4
+ebal active:up-vs-invariant all_but:size	0.413	0.221	0.448	0.333	comparator ub change 0.08 (treated 0.76); ESS 538	0.354	4
+ebal active:up-vs-invariant all_but:ub_level	0.408	0.219	0.440	0.327	comparator ub change 0.07 (treated 0.76); ESS 548	0.349	4
+ebal active:up-vs-invariant all_first_moments	0.439	0.221	0.470	0.359	comparator ub change 0.07 (treated 0.76); ESS 436	0.372	4
+ebal active:up-vs-invariant all_with_squares	0.419	0.223	0.448	0.338	comparator ub change 0.08 (treated 0.76); ESS 539	0.357	4
+ebal active:up-vs-invariant only:ac_change_only	0.585	0.293	0.467	0.374	comparator ub change 0.03 (treated 0.76); ESS 1238	0.430	4
+ebal active:up-vs-invariant only:ac_level_only	0.939	0.515	0.934	0.736	comparator ub change -0.03 (treated 0.76); ESS 4227	0.781	4
+ebal active:up-vs-invariant only:acetylation	0.596	0.296	0.493	0.385	comparator ub change 0.04 (treated 0.76); ESS 1088	0.443	4
+ebal active:up-vs-invariant only:composition	0.936	0.551	0.909	0.725	comparator ub change -0.04 (treated 0.76); ESS 4520	0.780	4
+ebal active:up-vs-invariant only:me3_baseline	0.853	0.431	0.904	0.690	comparator ub change -0.01 (treated 0.76); ESS 3038	0.719	4
+ebal active:up-vs-invariant only:size	0.977	0.575	0.915	0.766	comparator ub change -0.04 (treated 0.76); ESS 5701	0.808	4
+ebal active:up-vs-invariant only:ub_level	0.934	0.531	0.890	0.722	comparator ub change -0.03 (treated 0.76); ESS 4631	0.769	4
+ebal active:up-vs-invariant unadjusted	0.982	0.589	0.919	0.770	comparator ub change -0.04 (treated 0.76); ESS 5344	0.815	4
+ebal active:up-vs-none all_but:acetylation	0.507	0.249	0.622	0.404	comparator ub change 0.13 (treated 0.76); ESS 219	0.446	4
+ebal active:up-vs-none all_but:composition	0.144	0.193	0.281	0.167	comparator ub change 0.29 (treated 0.76); ESS 224	0.196	4
+ebal active:up-vs-none all_but:me3_baseline	0.136	0.072	0.102	0.014	comparator ub change 0.31 (treated 0.76); ESS 185	0.081	4
+ebal active:up-vs-none all_but:size	0.408	0.321	0.544	0.315	comparator ub change 0.33 (treated 0.76); ESS 1353	0.397	4
+ebal active:up-vs-none all_but:ub_level	0.484	0.396	0.512	0.363	comparator ub change 0.32 (treated 0.76); ESS 1103	0.439	4
+ebal active:up-vs-none all_first_moments	0.066	0.064	0.284	0.082	comparator ub change 0.33 (treated 0.76); ESS 159	0.124	4
+ebal active:up-vs-none all_with_squares	0.121	0.117	0.187	0.100	comparator ub change 0.32 (treated 0.76); ESS 235	0.131	4
+ebal active:up-vs-none only:ac_change_only	0.458	0.286	0.628	0.356	comparator ub change 0.35 (treated 0.76); ESS 13706	0.432	4
+ebal active:up-vs-none only:ac_level_only	0.723	0.322	0.893	0.553	comparator ub change 0.17 (treated 0.76); ESS 17311	0.623	4
+ebal active:up-vs-none only:acetylation	0.474	0.271	0.651	0.352	comparator ub change 0.38 (treated 0.76); ESS 12821	0.437	4
+ebal active:up-vs-none only:composition	0.729	0.307	0.885	0.558	comparator ub change 0.13 (treated 0.76); ESS 18142	0.620	4
+ebal active:up-vs-none only:me3_baseline	0.822	0.479	0.908	0.704	comparator ub change 0.12 (treated 0.76); ESS 24352	0.728	4
+ebal active:up-vs-none only:size	0.716	0.339	0.906	0.555	comparator ub change 0.06 (treated 0.76); ESS 8370	0.629	4
+ebal active:up-vs-none only:ub_level	0.811	0.553	0.813	0.662	comparator ub change 0.08 (treated 0.76); ESS 12592	0.710	4
+ebal active:up-vs-none unadjusted	0.769	0.388	0.884	0.594	comparator ub change 0.11 (treated 0.76); ESS 21451	0.659	4
+stable ac: up minus invariant	0.407	0.392	0.569	0.462		0.457	4
+stable ac: up minus none	0.326	0.237	0.639	0.379		0.395	4
+invariant: ac loss minus stable ac	0.380	0.208	0.460	0.418		0.367	4
+none: ac loss minus stable ac	0.556	0.046	0.435	0.410		0.362	4
+quiet_inter: up minus none	1.021	0.971	1.143	0.897		1.008	4
+quiet_genic: up minus none	0.990	0.922	1.061	0.832		0.951	4
+ub_other: up minus none	0.697	0.699	0.766	0.675		0.709	4
+flank: up minus none	1.056	1.080	1.106	0.992		1.058	4
+active: up minus none	0.769	0.388	0.884	0.594		0.659	4

@@ -1,0 +1,24 @@
+Sat Dec 19 20:15:10 UTC 2026
+command: python ring1b_pooled.py (with direct contrast)
+2026-12-19 20:15:14 UTC
+                convention flank                          set  mut_core  mut_flank  ctrl_core  ctrl_flank  pooled_or     lo    hi  mh_pairs_or  mh_lo  mh_hi
+       fragments_collapsed     A i2+i4 (no apparent deletion)         6         86         22         302      0.958  0.308  2.54         1.14  0.426   3.04
+       fragments_collapsed     A   i6+i10 (apparent deletion)         3         99         22         302      0.417 0.0782  1.43        0.259 0.0654   1.03
+       fragments_collapsed     B i2+i4 (no apparent deletion)         6         21         22          90       1.17  0.344  3.48         1.12  0.386   3.26
+       fragments_collapsed     B   i6+i10 (apparent deletion)         3         57         22          90      0.217 0.0398 0.771        0.201 0.0486  0.831
+             fragments_raw     A i2+i4 (no apparent deletion)        17        334         54         821      0.774  0.414  1.38         1.07  0.561   2.03
+             fragments_raw     A   i6+i10 (apparent deletion)         6        249         54         821      0.367  0.127 0.865        0.254  0.103   0.63
+             fragments_raw     B i2+i4 (no apparent deletion)        17         69         54         247       1.13  0.574  2.13         1.23  0.618   2.45
+             fragments_raw     B   i6+i10 (apparent deletion)         6        145         54         247       0.19 0.0651 0.456        0.181 0.0723  0.451
+reads_both_mates_with_dups     A i2+i4 (no apparent deletion)        34        668        108        1676       0.79  0.515  1.18          1.1  0.698   1.73
+reads_both_mates_with_dups     A   i6+i10 (apparent deletion)        12        506        108        1676      0.368  0.183 0.677        0.252  0.133  0.479
+reads_both_mates_with_dups     B i2+i4 (no apparent deletion)        34        138        108         518       1.18  0.745  1.84         1.33  0.818   2.16
+reads_both_mates_with_dups     B   i6+i10 (apparent deletion)        12        298        108         518      0.193 0.0953 0.359        0.179 0.0937  0.341
+                convention flank  i2i4_core  i2i4_flank  i6i10_core  i6i10_flank  or_i2i4_vs_i6i10    lo   hi
+       fragments_collapsed     A          6          86           3           99               2.3 0.473 14.6
+       fragments_collapsed     B          6          21           3           57              5.43  1.02 35.8
+             fragments_raw     A         17         334           6          249              2.11  0.78 6.63
+             fragments_raw     B         17          69           6          145              5.95  2.11 19.1
+reads_both_mates_with_dups     A         34         668          12          506              2.15  1.07  4.6
+reads_both_mates_with_dups     B         34         138          12          298              6.12  2.97 13.3
+exit 0

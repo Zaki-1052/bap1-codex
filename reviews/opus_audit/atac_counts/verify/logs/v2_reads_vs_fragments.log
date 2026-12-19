@@ -1,0 +1,43 @@
+start 2026-12-19T21:07:52Z
+cmd: python -I code/v2_reads_vs_fragments.py results/v2_sample_counts.tsv
+/data2/codex/research/reviews/opus_audit/atac_counts/verify/code/v2_reads_vs_fragments.py:27: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  samp = auto.groupby("wbin", observed=True, group_keys=False).apply(
+sampled regions per width bin: {Interval(0, 150, closed='left'): 150, Interval(150, 300, closed='left'): 150, Interval(300, 600, closed='left'): 150, Interval(600, 1200, closed='left'): 150, Interval(1200, 1000000000, closed='left'): 150}
+idxstats mapped reads: {'ATACctrl1': 61524375, 'ATACctrl2': 69734516, 'ATACctrl3': 30419104, 'ATACctrl4': 30103914, 'ATACctrl5': 28645610, 'ATACctrl6': 29754796, 'ATACmut1': 88893443, 'ATACmut2': 42093347, 'ATACmut3': 28501722, 'ATACmut4': 29535886, 'ATACmut5': 27755422, 'ATACmut6': 29862995}
+done ATACctrl1
+done ATACctrl2
+done ATACctrl3
+done ATACctrl4
+done ATACctrl5
+done ATACctrl6
+done ATACmut1
+done ATACmut2
+done ATACmut3
+done ATACmut4
+done ATACmut5
+done ATACmut6
+regions with finite offsets and lab Conc>3: 747 of 750
+
+Median lab Conc minus recomputed Conc, by width bin:
+                    off_reads  off_reads_pp  off_frags
+wbin                                                  
+[0, 150)                0.070         0.121      1.035
+[150, 300)              0.026         0.064      1.021
+[300, 600)              0.009         0.035      1.013
+[600, 1200)             0.005         0.034      1.023
+[1200, 1000000000)      0.004         0.051      1.041
+
+All sampled regions: median offsets {'off_reads': 0.01, 'off_reads_pp': 0.054, 'off_frags': 1.028}
+Pearson r(lab Conc, recomputed): {'reads': np.float64(0.9997), 'frags': np.float64(0.9996)}
+ctrl median offsets reads/frags: 0.01 1.028
+mut median offsets reads/frags: 0.008 1.03
+
+reads/fragments ratio by width bin (pooled libraries):
+wbin
+[0, 150)              1.938
+[150, 300)            1.980
+[300, 600)            1.999
+[600, 1200)           2.015
+[1200, 1000000000)    2.039
+exit 0
+end 2026-12-19T21:08:17Z

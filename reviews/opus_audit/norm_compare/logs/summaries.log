@@ -1,0 +1,131 @@
+# 2026-12-19T20:08:36Z python summaries.py
+ESC benchmark: S per pair (a_true = fly ChIP-Rx)
+mark                       H2AK119ub        H3K27me3       
+unit                           pair1  pair2    pair1  pair2
+method                                                     
+M1_depth                       0.000  0.000    0.000  0.000
+M2b_lab_rule_fragments         0.061  0.066    0.497  0.060
+M3_tmm_peaks                   0.128  0.102    0.232  0.109
+M3r_tmm_peaks_rip              0.127  0.088    0.256  0.107
+M4a_tmm_bins10k                0.005 -0.009   -0.005  0.053
+M4b_tmm_bins10k_peakfree       0.056 -0.002    0.148  0.156
+M5_median_ratio_bins10k       -0.001 -0.015    0.022  0.051
+M6a_unmarked_far100            0.264  0.107    0.587  0.571
+M6b_unmarked_far100_noDB       0.264  0.107    0.587  0.571
+M7_csif                        0.923  0.661    1.130  0.476
+M8_bound_input_ctrl_q0.005     0.326  0.329    0.297 -0.568
+M8_bound_input_ctrl_q0.01      0.320  0.286    0.085 -0.403
+M8_bound_input_ctrl_q0.05      0.240  0.137   -0.176 -0.009
+M8_bound_input_mut_q0.005      0.318  0.249    0.279 -0.525
+M8_bound_input_mut_q0.01       0.308  0.202    0.048 -0.410
+M8_bound_input_mut_q0.05       0.218  0.132   -0.227 -0.086
+M8_bound_input_own_q0.005      0.301  0.270    0.293 -0.550
+M8_bound_input_own_q0.01       0.297  0.225    0.055 -0.420
+M8_bound_input_own_q0.05       0.188  0.106   -0.226 -0.071
+M8_bound_territory_q0.005      0.412  0.651    0.704  1.008
+M8_bound_territory_q0.01       0.383  0.355    0.497 -0.203
+M8_bound_territory_q0.05       0.309  0.218    0.082  0.175
+M9a_invariant_heldout          0.197  0.206    0.237  0.236
+M9b_invariant_heldout         -0.024 -0.012    0.099  0.074
+a_true                         1.434  1.716    0.458  0.581
+
+Adult S by date
+mark                       H2AK119ub                                     H3K27ac                         H3K27me3                      
+unit                      2023-09-27 2024-01-03 2024-07-25 2025-05-14 2024-01-03 2024-08-12 2025-04-01 2024-01-03 2024-07-25 2025-04-01
+method                                                                                                                                 
+M0_ecoli_carryover            -0.016      0.317      0.423      0.177        NaN        NaN        NaN        NaN        NaN        NaN
+M1_depth                       0.000      0.000      0.000      0.000      0.000      0.000      0.000      0.000      0.000      0.000
+M2a_lab_tracks                -0.299     -0.435     -0.170     -0.200     -0.046      0.334      0.161      0.379      0.159      0.160
+M2b_lab_rule_fragments        -0.448     -0.290     -0.209     -0.152     -0.116      0.441      0.207      0.166      0.163      0.139
+M3_tmm_peaks                  -0.162     -0.204     -0.191     -0.167     -0.186      0.168      0.137      0.180      0.186      0.135
+M3r_tmm_peaks_rip             -0.186     -0.269     -0.192     -0.179     -0.265      0.110      0.051      0.187      0.170      0.145
+M4a_tmm_bins10k                0.248      0.235      0.211      0.190      0.020     -0.274     -0.301     -0.062     -0.253     -0.059
+M4b_tmm_bins10k_peakfree       0.351      0.461      0.348      0.302      0.229     -0.370     -0.379      0.074     -0.181      0.041
+M5_median_ratio_bins10k        0.227      0.276      0.199      0.166      0.170     -0.310     -0.239     -0.060     -0.288     -0.060
+M6a_unmarked_far100            0.285      0.417      0.327      0.258      0.453     -0.374     -0.360      0.031     -0.071      0.101
+M6b_unmarked_far100_noDB       0.336      0.477      0.381      0.309      0.483     -0.402     -0.431      0.062     -0.037      0.137
+M7_csif                       -0.447     -0.410      0.171      0.352     -0.374      0.586      0.080      0.015      0.247      0.095
+M8_bound_IgG1_q0.005           0.173      0.345      0.228      0.260      0.501     -0.403     -0.509     -0.481     -0.311     -0.087
+M8_bound_IgG1_q0.01            0.666      0.547      0.542      0.563      0.841     -0.415     -0.566     -0.509     -0.375     -0.195
+M8_bound_IgG1_q0.05            0.668      0.571      0.550      0.524      0.689     -0.437     -0.493     -0.409     -0.589     -0.217
+M8_bound_IgG2_q0.005           0.214      0.396      0.285      0.231      0.524     -0.361     -0.504     -0.445     -0.233     -0.136
+M8_bound_IgG2_q0.01            0.667      0.571      0.532      0.543      0.807     -0.422     -0.552     -0.547     -0.297     -0.174
+M8_bound_IgG2_q0.05            0.673      0.583      0.548      0.514      0.697     -0.432     -0.488     -0.405     -0.565     -0.222
+M8_bound_territory_q0.005      0.506      0.588      0.333      0.403      0.677     -0.436     -0.544     -0.526     -0.318     -0.145
+M8_bound_territory_q0.01       0.819      0.560      0.606      0.629      0.844     -0.489     -0.539     -0.575     -0.378     -0.212
+M8_bound_territory_q0.05       0.660      0.564      0.527      0.506      0.703     -0.433     -0.484     -0.422     -0.592     -0.222
+M9a_invariant_heldout          0.038      0.051      0.032      0.018     -0.265      0.062     -0.010      0.138      0.026      0.061
+M9b_invariant_heldout         -0.007      0.024     -0.010     -0.008     -0.340     -0.003     -0.090      0.068      0.090     -0.010
+
+Cross-mark S on shared dates
+      date                    method  H2AK119ub  H3K27ac  H3K27me3
+2024-01-03        M0_ecoli_carryover      0.317      NaN       NaN
+2024-01-03                  M1_depth      0.000    0.000     0.000
+2024-01-03            M2a_lab_tracks     -0.435   -0.046     0.379
+2024-01-03    M2b_lab_rule_fragments     -0.290   -0.116     0.166
+2024-01-03              M3_tmm_peaks     -0.204   -0.186     0.180
+2024-01-03         M3r_tmm_peaks_rip     -0.269   -0.265     0.187
+2024-01-03           M4a_tmm_bins10k      0.235    0.020    -0.062
+2024-01-03  M4b_tmm_bins10k_peakfree      0.461    0.229     0.074
+2024-01-03   M5_median_ratio_bins10k      0.276    0.170    -0.060
+2024-01-03       M6a_unmarked_far100      0.417    0.453     0.031
+2024-01-03  M6b_unmarked_far100_noDB      0.477    0.483     0.062
+2024-01-03                   M7_csif     -0.410   -0.374     0.015
+2024-01-03      M8_bound_IgG1_q0.005      0.345    0.501    -0.481
+2024-01-03       M8_bound_IgG1_q0.01      0.547    0.841    -0.509
+2024-01-03       M8_bound_IgG1_q0.05      0.571    0.689    -0.409
+2024-01-03      M8_bound_IgG2_q0.005      0.396    0.524    -0.445
+2024-01-03       M8_bound_IgG2_q0.01      0.571    0.807    -0.547
+2024-01-03       M8_bound_IgG2_q0.05      0.583    0.697    -0.405
+2024-01-03 M8_bound_territory_q0.005      0.588    0.677    -0.526
+2024-01-03  M8_bound_territory_q0.01      0.560    0.844    -0.575
+2024-01-03  M8_bound_territory_q0.05      0.564    0.703    -0.422
+2024-01-03     M9a_invariant_heldout      0.051   -0.265     0.138
+2024-01-03     M9b_invariant_heldout      0.024   -0.340     0.068
+2024-07-25        M0_ecoli_carryover      0.423      NaN       NaN
+2024-07-25                  M1_depth      0.000      NaN     0.000
+2024-07-25            M2a_lab_tracks     -0.170      NaN     0.159
+2024-07-25    M2b_lab_rule_fragments     -0.209      NaN     0.163
+2024-07-25              M3_tmm_peaks     -0.191      NaN     0.186
+2024-07-25         M3r_tmm_peaks_rip     -0.192      NaN     0.170
+2024-07-25           M4a_tmm_bins10k      0.211      NaN    -0.253
+2024-07-25  M4b_tmm_bins10k_peakfree      0.348      NaN    -0.181
+2024-07-25   M5_median_ratio_bins10k      0.199      NaN    -0.288
+2024-07-25       M6a_unmarked_far100      0.327      NaN    -0.071
+2024-07-25  M6b_unmarked_far100_noDB      0.381      NaN    -0.037
+2024-07-25                   M7_csif      0.171      NaN     0.247
+2024-07-25      M8_bound_IgG1_q0.005      0.228      NaN    -0.311
+2024-07-25       M8_bound_IgG1_q0.01      0.542      NaN    -0.375
+2024-07-25       M8_bound_IgG1_q0.05      0.550      NaN    -0.589
+2024-07-25      M8_bound_IgG2_q0.005      0.285      NaN    -0.233
+2024-07-25       M8_bound_IgG2_q0.01      0.532      NaN    -0.297
+2024-07-25       M8_bound_IgG2_q0.05      0.548      NaN    -0.565
+2024-07-25 M8_bound_territory_q0.005      0.333      NaN    -0.318
+2024-07-25  M8_bound_territory_q0.01      0.606      NaN    -0.378
+2024-07-25  M8_bound_territory_q0.05      0.527      NaN    -0.592
+2024-07-25     M9a_invariant_heldout      0.032      NaN     0.026
+2024-07-25     M9b_invariant_heldout     -0.010      NaN     0.090
+2025-04-01        M0_ecoli_carryover        NaN      NaN       NaN
+2025-04-01                  M1_depth        NaN    0.000     0.000
+2025-04-01            M2a_lab_tracks        NaN    0.161     0.160
+2025-04-01    M2b_lab_rule_fragments        NaN    0.207     0.139
+2025-04-01              M3_tmm_peaks        NaN    0.137     0.135
+2025-04-01         M3r_tmm_peaks_rip        NaN    0.051     0.145
+2025-04-01           M4a_tmm_bins10k        NaN   -0.301    -0.059
+2025-04-01  M4b_tmm_bins10k_peakfree        NaN   -0.379     0.041
+2025-04-01   M5_median_ratio_bins10k        NaN   -0.239    -0.060
+2025-04-01       M6a_unmarked_far100        NaN   -0.360     0.101
+2025-04-01  M6b_unmarked_far100_noDB        NaN   -0.431     0.137
+2025-04-01                   M7_csif        NaN    0.080     0.095
+2025-04-01      M8_bound_IgG1_q0.005        NaN   -0.509    -0.087
+2025-04-01       M8_bound_IgG1_q0.01        NaN   -0.566    -0.195
+2025-04-01       M8_bound_IgG1_q0.05        NaN   -0.493    -0.217
+2025-04-01      M8_bound_IgG2_q0.005        NaN   -0.504    -0.136
+2025-04-01       M8_bound_IgG2_q0.01        NaN   -0.552    -0.174
+2025-04-01       M8_bound_IgG2_q0.05        NaN   -0.488    -0.222
+2025-04-01 M8_bound_territory_q0.005        NaN   -0.544    -0.145
+2025-04-01  M8_bound_territory_q0.01        NaN   -0.539    -0.212
+2025-04-01  M8_bound_territory_q0.05        NaN   -0.484    -0.222
+2025-04-01     M9a_invariant_heldout        NaN   -0.010     0.061
+2025-04-01     M9b_invariant_heldout        NaN   -0.090    -0.010
+# exit 0

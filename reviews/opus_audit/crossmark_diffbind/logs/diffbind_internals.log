@@ -1,0 +1,79 @@
+== pv.DESeq2design 
+       res$facs <- DESeq2::sizeFactors(res$DEdata)
+           else if (!is.null(pv$config$DESeq2$fitType)) {
+               if (pv$config$DESeq2$fitType != existing$fitType) {
+           if (!is.null(pv$config$DESeq2$fitType)) {
+               fittype <- pv$config$DESeq2$fitType
+               fitType = fittype)
+           res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+           res$fitType <- fittype
+== pv.DESeq2ContrastResults 
+           res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+           res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+               res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+               res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+               res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+           res$de$padj, res$de$log2FoldChange)
+== pv.allDESeq2 
+   
+== pv.DEinitDESeq2 
+               DESeq2::sizeFactors(res) <- pv$norm$DESeq2$norm.facs
+               DESeq2::sizeFactors(res) <- libsize/min(libsize)
+    }
+    if (is.null(existing$DEdata)) {
+        if (!is.null(pv$config$DESeq2$fitType)) {
+            fittype <- pv$config$DESeq2$fitType
+        }
+        else {
+            fittype <- "local"
+-----
+            fittype <- pv$config$DESeq2$fitType
+        }
+        else {
+            fittype <- "local"
+        }
+        res$DEdata <- DESeq2::estimateDispersions(res$DEdata, 
+            fitType = fittype)
+-----
+        else {
+            fittype <- "local"
+        }
+        res$DEdata <- DESeq2::estimateDispersions(res$DEdata, 
+            fitType = fittype)
+        res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+        res$bSubControl <- bSubControl
+-----
+            fittype <- "local"
+        }
+        res$DEdata <- DESeq2::estimateDispersions(res$DEdata, 
+            fitType = fittype)
+        res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+        res$bSubControl <- bSubControl
+        res$bFullLibrarySize <- bFullLibrarySize
+-----
+            lfcThreshold = lfc)
+    }
+    else {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    if (shrink) {
+        if (contrast$contrastType == "byname") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else if (contrast$contrastType == "results1") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast[[1]], lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                contrast = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "ashr"))
+        }
+    }
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+

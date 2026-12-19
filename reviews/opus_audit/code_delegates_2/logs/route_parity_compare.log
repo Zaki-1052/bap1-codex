@@ -1,0 +1,29 @@
+cmd: python code/route_parity_compare.py (adds within-200bp identity metric)
+Sat Dec 19 19:22:17 UTC 2026
+           library  realigned_read1_q30  lab_read1_q30  common  same_position  frac_same  same_chrom_within_200bp  frac_within_200bp
+H3K27me3EarlyCtrl1               905967         895882  892976         679911   0.761399                   892976                1.0
+ H3K27me3EarlyMut1               906907         895731  892544         730303   0.818226                   892544                1.0
+           library                   route  quiet_inter  quiet_genic   flank  ub_other  active  bivalent  me3_only   quiet   ov_up  ov_down     hox  n_unique  readable
+H3K27me3EarlyCtrl1 realigned_fastp_bt2.5.4      0.26338      0.19546 0.20373   0.05377 0.05169   0.01189   0.22009 0.45884 0.04470  0.09186 0.00606    870888    869715
+H3K27me3EarlyCtrl1 lab_trimmomatic_bt2.4.2      0.26312      0.19528 0.20357   0.05382 0.05167   0.01190   0.22064 0.45840 0.04478  0.09205 0.00607    865449    864286
+ H3K27me3EarlyMut1 realigned_fastp_bt2.5.4      0.27041      0.19558 0.20904   0.05912 0.05581   0.01195   0.19808 0.46599 0.05256  0.08307 0.00552    862105    860808
+ H3K27me3EarlyMut1 lab_trimmomatic_bt2.4.2      0.27022      0.19538 0.20883   0.05913 0.05585   0.01200   0.19858 0.46560 0.05256  0.08335 0.00556    857338    855987
+route                 lab_trimmomatic_bt2.4.2  realigned_fastp_bt2.5.4  realigned_minus_lab
+quiet_inter                            0.0384                   0.0380              -0.0004
+quiet_genic                            0.0008                   0.0009               0.0001
+flank                                  0.0368                   0.0372               0.0003
+ub_other                               0.1357                   0.1370               0.0013
+active                                 0.1122                   0.1108              -0.0014
+bivalent                               0.0127                   0.0073              -0.0054
+me3_only                              -0.1520                  -0.1520              -0.0001
+quiet                                  0.0225                   0.0223              -0.0002
+ov_up                                  0.2310                   0.2337               0.0026
+ov_down                               -0.1433                  -0.1451              -0.0018
+hox                                   -0.1264                  -0.1338              -0.0074
+me3_only_minus_quiet                  -0.1745                  -0.1743               0.0001
+
+log2 share realigned / lab, per library
+                     quiet_inter  quiet_genic   flank  ub_other  active  bivalent  me3_only   quiet   ov_up  ov_down     hox
+library                                                                                                                    
+H3K27me3EarlyCtrl1       0.0014       0.0013  0.0011   -0.0015  0.0006   -0.0016   -0.0036  0.0014 -0.0025  -0.0030 -0.0016
+H3K27me3EarlyMut1        0.0010       0.0015  0.0015   -0.0001 -0.0009   -0.0070   -0.0037  0.0012  0.0001  -0.0048 -0.0090

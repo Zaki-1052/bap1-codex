@@ -1,0 +1,72 @@
+Sat Dec 19 20:05:44 UTC 2026
+--- bap1-paper.md line 499
+For displaying locus-level data, we normalized CUT&RUN data using a percentile-based method we described previously \( ^{8} \) . After parsing the genome into 50 bp bins, we identified local maxima an
+d generated a blacklist of 271 intergenic peaks representing spurious alignment artifacts. We quantified the height of the leftover authentic peaks and recorded the value of the height for the 99th pe
+rcentile peak recorded. The ratio of the values of the 99th percentile peaks between samples served as a scaling factor by which the height of every bin in one sample could be multiplied to normalize 
+samples to one another. Across the datasets reported here, these scaling factors were small, generally requiring corrections of less than 10%. We chose this data-driven approach over exogenous spike-i
+n normalization for two reasons specific to chromatin profiling of neuronal nuclei. First, spike-in strategies assume proportional recovery of endogenous and exogenous chromatin, an assumption that is
+ difficult to satisfy when neuronal nuclei lyse and aggregate over the course of a two-day CUT&RUN protocol, because sample loss is not experienced equally by the two chromatin pools and is uneven bet
+ween replicates. Second, the number of biological replicates required here exceeded what could be processed in a single batch, and spike-in ratios are themselves sensitive to batch-to-batch variation 
+in the amount and quality of added chromatin. Percentile normalization was applied to the CUT&RUN tracks, to genome-wide aggregate and metagene heatmaps, and to the quantitation of signal within prede
+fined regions using edgeR and limma. Significantly differential peak regions identified by DiffBind were called from non-normalized BAM files (see DiffBind analysis) and therefore do not depend on the
+ percentile scaling; at the loci reported, these DiffBind analyses recovered the same direction of change as the analyses of normalized data. Several further observations indicate that the scaling did
+ not generate the bidirectional changes we report. Immunoblot analysis of nuclear lysates showed that total H2Aub was unchanged between genotypes at both ages (Figure S1C), so the scaling is not compe
+nsating for a global shift in modification abundance. In addition, each sample was scaled by a single genome-wide factor, which cannot produce concordant, locus-specific changes across independently p
+rofiled modifications; yet loci that lost H2Aub also lost Ring1B (Figure S2C), and decreases in H2Aub coincided with decreases in H3K27me3 and increases in H3K27ac (Figure 4M).
+--- young_CDH1 / IgG Bowtie2 logs
+-rw-rw-r--  1 ubuntu ubuntu   627 2023-01-12 23:39:41.424051106 +0000 221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+-rw-rw-r--  1 ubuntu ubuntu   638 2023-02-06 22:54:27.158195766 +0000 merged_221121_index_47_young_CDH1_ctrl_1_IgG_S34_L002.bowtie2
+-rw-rw-r--  1 ubuntu ubuntu   638 2023-02-01 05:03:51.099797197 +0000 merged_221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+== /data/rs_256/workdir/logs/merged_221121_index_47_young_CDH1_ctrl_1_IgG_S34_L002.bowtie2
+23197866 reads; of these:
+  23197866 (100.00%) were paired; of these:
+    15739105 (67.85%) aligned concordantly 0 times
+    6393785 (27.56%) aligned concordantly exactly 1 time
+    1064976 (4.59%) aligned concordantly >1 times
+    ----
+    15739105 pairs aligned concordantly 0 times; of these:
+      263511 (1.67%) aligned discordantly 1 time
+    ----
+    15475594 pairs aligned 0 times concordantly or discordantly; of these:
+      30951188 mates make up the pairs; of these:
+        28409239 (91.79%) aligned 0 times
+        2251655 (7.27%) aligned exactly 1 time
+        290294 (0.94%) aligned >1 times
+38.77% overall alignment rate
+== /data/rs_256/workdir/logs/merged_221129_index_7_young_CDH1_ctrl_1_IgG_S7_L002.bowtie2
+23011291 reads; of these:
+  23011291 (100.00%) were paired; of these:
+    15243440 (66.24%) aligned concordantly 0 times
+    6669858 (28.99%) aligned concordantly exactly 1 time
+    1097993 (4.77%) aligned concordantly >1 times
+    ----
+    15243440 pairs aligned concordantly 0 times; of these:
+      187179 (1.23%) aligned discordantly 1 time
+    ----
+    15056261 pairs aligned 0 times concordantly or discordantly; of these:
+      30112522 mates make up the pairs; of these:
+        27744522 (92.14%) aligned 0 times
+        2111956 (7.01%) aligned exactly 1 time
+        256044 (0.85%) aligned >1 times
+39.72% overall alignment rate
+--- any index 48 log
+220714_index_48_mutHIGH_H3K9me3_S36_L001.bowtie2
+250514_index_48_Bap1_P60_mut2_H2AZac_S20_L002.bowtie2
+250626_index_48_Bap1_Math1_P62_mut4_H2AZac_S52_L007.bowtie2
+--- search_hits listing
+total 20
+drwxrwxr-x 2 ubuntu ubuntu  278 Dec 19 19:34 .
+drwxrwxr-x 3 ubuntu ubuntu  120 Dec 19 19:42 ..
+-rw-rw-r-- 1 ubuntu ubuntu 2806 Dec 19 19:34 code_files_mentioning_limma_voom_lmFit_eBayes.txt
+-rw-rw-r-- 1 ubuntu ubuntu 3255 Dec 19 19:34 code_files_using_edgeR_functions_excluding_methylation_repos.txt
+-rw-rw-r-- 1 ubuntu ubuntu 3930 Dec 19 19:34 igg_named_files.txt
+-rw-rw-r-- 1 ubuntu ubuntu  220 Dec 19 19:34 search_universe_sizes.txt
+-rw-rw-r-- 1 ubuntu ubuntu    0 Dec 19 19:34 table_headers_with_adjPVal_or_AveExpr.txt
+-rw-rw-r-- 1 ubuntu ubuntu 3014 Dec 19 19:34 young_cdh1_named_files.txt
+   32 /data2/codex/research/reviews/opus_audit/provenance/results/search_hits/code_files_mentioning_limma_voom_lmFit_eBayes.txt
+   42 /data2/codex/research/reviews/opus_audit/provenance/results/search_hits/code_files_using_edgeR_functions_excluding_methylation_repos.txt
+   41 /data2/codex/research/reviews/opus_audit/provenance/results/search_hits/igg_named_files.txt
+    4 /data2/codex/research/reviews/opus_audit/provenance/results/search_hits/search_universe_sizes.txt
+    0 /data2/codex/research/reviews/opus_audit/provenance/results/search_hits/table_headers_with_adjPVal_or_AveExpr.txt
+   33 /data2/codex/research/reviews/opus_audit/provenance/results/search_hits/young_cdh1_named_files.txt
+  152 total

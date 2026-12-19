@@ -1,0 +1,8 @@
+pileup_verify.py started 2026-12-19 20:06:46 UTC: OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=3 /data2/codex/work/environments/astra/bin/python -I pileup_verify.py > logs/pileup_verify.log 2>&1
+readcount_identity.py run 2026-12-19 20:02:48 UTC (attempt 1, logs/readcount_identity_attempt1.log) and 20:03:16 UTC: /data2/codex/work/environments/astra/bin/python -I readcount_identity.py > logs/readcount_identity.log 2>&1
+pileup_verify.py finished 2026-12-19 20:25:35 UTC, exit 0 (logs/pileup_verify.log)
+rederive_auditor_tables.py run 2026-12-19 20:08:06 UTC: /data2/codex/work/environments/astra/bin/python -I rederive_auditor_tables.py > logs/rederive_auditor_tables.log 2>&1
+sheet_versions.py run 2026-12-19 20:07:38 UTC (attempt 1 reported BAM-only sheets as empty Peaks, logs/sheet_versions_attempt1.log) and 20:07:49 UTC: /data2/codex/work/environments/astra/bin/python -I sheet_versions.py > logs/sheet_versions.log 2>&1
+summarize.py run 2026-12-19 20:27:27 UTC: /data2/codex/work/environments/astra/bin/python -I summarize.py > logs/summarize.log 2>&1
+scratch smoke tests (not part of results): /data2/codex/work/scratch/opus_audit/seacr_adult_verify/smoke.py, smoke2.py (difference array vs point method on chr19, identical for all 5 variants)
+mapq_thresholds.py started 2026-12-19 20:31:12 UTC: OMP_NUM_THREADS=3 /data2/codex/work/environments/astra/bin/python -I mapq_thresholds.py > logs/mapq_thresholds.log 2>&1

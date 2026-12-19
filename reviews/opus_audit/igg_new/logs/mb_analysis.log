@@ -1,0 +1,64 @@
+CMD: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python -I code/mb_analysis.py (run 2: exact b-change fit also on mappable megabases)
+UTC 2026-12-19T19:58:40.810484+00:00
+dates ['2023-09-27', '2024-01-03', '2024-07-25', '2025-05-14'] ctrl readable totals {'2023-09-27': 27275201, '2024-01-03': 17054556, '2024-07-25': 34161858, '2025-05-14': 27410599}
+quiet bp mask agreement: max |diff| 0 over 2473 Mb
+megabases kept (quiet_bp >= 200 kb, all dates present): 2343
+
+megabase correlations (quiet chromatin):
+                   a            b    n  pearson_log_scale  spearman
+        IgGnegCtrl1  IgGnegCtrl2 2343              0.716     0.601
+           IgG_mean ub_frag_ctrl 2343              0.149     0.371
+           IgG_mean  ub_cov_ctrl 2343              0.304     0.411
+           IgG_mean       ub_map 2343             -0.027     0.049
+IgG2_over_IgG1_log2       ub_map 2343              0.022     0.026
+       ub_frag_ctrl       ub_map 2343              0.515     0.614
+         log2_r_igg       ub_map 2343             -0.525    -0.645
+        log2_r_terr       ub_map 2343             -0.515    -0.614
+           IgG_mean      mean_rf 2343              0.361     0.495
+       ub_frag_ctrl      mean_rf 2343              0.614     0.596
+       ub_frag_ctrl  ub_cov_ctrl 2343              0.888     0.971
+
+IgG shape spread (log2, quiet): sd IgG1 0.112 IgG2 0.111; ub_frag_ctrl sd 0.724
+
+map explained by background-fraction-change predictors (disjoint dates):
+             map_dates                         predictor  R2_on_A  R2_on_B  r_residuals_A_vs_B  r_raw_maps    n
+2023-09-27+2024-01-03         territory_bg: log density    0.242    0.381               0.879       0.979 2343
+2023-09-27+2024-01-03          IgG_bg: log(IgG/density)    0.282    0.425               0.857       0.979 2343
+2023-09-27+2024-01-03 both: spline(density)+spline(IgG)    0.279    0.424               0.854       0.979 2343
+2023-09-27+2024-07-25         territory_bg: log density    0.364    0.294               0.971       0.978 2343
+2023-09-27+2024-07-25          IgG_bg: log(IgG/density)    0.413    0.338               0.971       0.978 2343
+2023-09-27+2024-07-25 both: spline(density)+spline(IgG)    0.417    0.338               0.971       0.978 2343
+2023-09-27+2025-05-14         territory_bg: log density    0.392    0.274               0.947       0.943 2343
+2023-09-27+2025-05-14          IgG_bg: log(IgG/density)    0.443    0.316               0.948       0.943 2343
+2023-09-27+2025-05-14 both: spline(density)+spline(IgG)    0.450    0.311               0.948       0.943 2343
+
+exact b-change fit on the date-mean map:
+   subset background  b_ctrl  b_mut     R2  b_ctrl_max_allowed  spline_R2_upper    n
+     all   IgG_mean  0.0027 0.0000 0.0171              0.0048           0.3767 2343
+     all  territory  0.0028 0.0000 0.0196              0.0046           0.3382 2343
+mappable   IgG_mean  0.2260 0.0050 0.2382              0.3092           0.2700 2062
+mappable  territory  0.4266 0.2962 0.2026              0.4376           0.2204 2062
+
+megabase bound on b: quantiles of s_k/g_k over 1 Mb windows with >= 300 kb readable:
+       shape         source  n_mb  q005   q01   q05  median  minimum
+IgGnegCtrl1 H2AK119ubCtrl1  2367 0.253 0.300 0.488   0.985    0.196
+IgGnegCtrl1 H2AK119ubCtrl2  2367 0.171 0.223 0.462   0.966    0.118
+IgGnegCtrl1 H2AK119ubCtrl3  2367 0.211 0.253 0.407   0.971    0.170
+IgGnegCtrl1 H2AK119ubCtrl4  2367 0.132 0.177 0.355   0.968    0.084
+IgGnegCtrl1 H2AK119ubCtrl5  2367 0.239 0.278 0.397   0.962    0.162
+IgGnegCtrl1 H2AK119ubCtrl6  2367 0.178 0.232 0.362   0.958    0.124
+IgGnegCtrl1      territory  2367 0.226 0.345 0.761   1.090    0.040
+IgGnegCtrl2 H2AK119ubCtrl1  2367 0.241 0.294 0.475   0.987    0.189
+IgGnegCtrl2 H2AK119ubCtrl2  2367 0.165 0.225 0.458   0.965    0.113
+IgGnegCtrl2 H2AK119ubCtrl3  2367 0.211 0.242 0.405   0.969    0.164
+IgGnegCtrl2 H2AK119ubCtrl4  2367 0.131 0.169 0.350   0.970    0.081
+IgGnegCtrl2 H2AK119ubCtrl5  2367 0.230 0.269 0.391   0.963    0.156
+IgGnegCtrl2 H2AK119ubCtrl6  2367 0.177 0.219 0.357   0.958    0.120
+IgGnegCtrl2      territory  2367 0.224 0.347 0.762   1.095    0.040
+  territory H2AK119ubCtrl1  2367 0.222 0.268 0.423   0.929    0.150
+  territory H2AK119ubCtrl2  2367 0.149 0.208 0.400   0.919    0.090
+  territory H2AK119ubCtrl3  2367 0.189 0.227 0.355   0.925    0.131
+  territory H2AK119ubCtrl4  2367 0.118 0.164 0.309   0.918    0.064
+  territory H2AK119ubCtrl5  2367 0.213 0.245 0.335   0.912    0.124
+  territory H2AK119ubCtrl6  2367 0.165 0.207 0.305   0.915    0.095
+UTC done 2026-12-19T19:58:54.176344+00:00

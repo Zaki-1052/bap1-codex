@@ -1,0 +1,19 @@
+# 2026-12-19T20:52:14Z python code/consensus_rules.py (v3: adds union rule and containment tests)
+                   target                                                                                     rule  n_rule  identical  table_rows
+75,867-row DiffBind table                                               all 12 files, regions in >=2 files, merged   88234    17087.0       75867
+75,867-row DiffBind table                                     all 11 files (no Ctr2), regions in >=2 files, merged   81381    24250.0       75867
+75,867-row DiffBind table                       union of per-condition >=2-file regions, 6 ctrl incl. rebuilt Ctr2   81173    46357.0       75867
+75,867-row DiffBind table                                          union of per-condition >=2-file regions, 5 ctrl   76181    30134.0       75867
+        Epi/ATAC_ctrl.bed                                     ctrl: >=2 files, merged, width >=200 bp, chr1-19/X/Y   37320    37179.0       37179
+        Epi/ATAC_ctrl.bed                   ctrl_with_rebuilt_Ctr2: >=2 files, merged, width >=200 bp, chr1-19/X/Y   43747     5635.0       37179
+         Epi/ATAC_mut.bed                                      mut: >=2 files, merged, width >=200 bp, chr1-19/X/Y   46257    46077.0       46077
+75,867-row DiffBind table union extent of overlapping peaks from 12 files, >=2 files (DiffBind minOverlap=2 style)   84534      405.0       75867
+ 75,867-row table regions                                           entirely contained in: union extent, >=2 files   75867        NaN       75867
+ 75,867-row table regions                                 entirely contained in: union extent, >=1 file (any peak)   75867        NaN       75867
+ 75,867-row table regions                      entirely contained in: per-condition >=2-file regions union, 6 ctrl   61548        NaN       75867
+ 75,867-row table regions                                    entirely contained in: all 12 files, >=2-file regions   75867        NaN       75867
+80,061 summit-run windows                                           entirely contained in: union extent, >=2 files   19078        NaN       80061
+80,061 summit-run windows                                 entirely contained in: union extent, >=1 file (any peak)   19078        NaN       80061
+80,061 summit-run windows                      entirely contained in: per-condition >=2-file regions union, 6 ctrl   11072        NaN       80061
+80,061 summit-run windows                                    entirely contained in: all 12 files, >=2-file regions   12296        NaN       80061
+# exit 0 2026-12-19T20:53:04Z

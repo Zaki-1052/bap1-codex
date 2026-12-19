@@ -1,0 +1,19 @@
+sites counted: 17153 of 17176 (unplaced-contig sites dropped)
+  column  pearson_r  median_ratio  implied_size_factor  frac_within_0.5pct  frac_within_5pct  frac_sites_zero_mine  libsize_Q15  emulated_size_factor
+0  ctrl1        1.0        1.8579               0.5382              0.7391            0.9929                0.0001   19993546.0                1.0765
+1   mut1        1.0        1.6784               0.5958              0.8705            0.9892                0.0002   22132680.0                1.1916
+2  ctrl2        1.0        1.8951               0.5277              0.8855            0.9946                0.0001   19601413.0                1.0554
+3   mut2        1.0        2.5131               0.3979              0.8804            0.9902                0.0001   14781336.0                0.7958
+4  ctrl3        1.0        1.5464               0.6467              0.8878            0.9878                0.0001   24021878.0                1.2934
+5   mut3        1.0        3.4053               0.2937              0.8649            0.9844                0.0000   10908311.0                0.5873
+WARNING: 1 count-table sites absent from the lab results table: [{'chrom': 'chrUn_JH584304', 'start': 33862, 'end': 33874}]; treated as not called
+lab: 17176 sites, 1850 FDR<0.05 (789 up, 1061 down)
+lab calls on uncounted (unplaced-contig) sites: 1
+  setting  n_calls  n_up  n_down  calls_shared_with_Q15  jaccard_vs_Q15  sign_disagree_vs_Q15  calls_shared_with_lab  jaccard_vs_lab  sign_disagree_vs_lab  lost_vs_Q15  gained_vs_Q15  spearman_lfc_vs_Q15  spearman_lfc_vs_labFold  median_abs_lfc_change_vs_Q15
+0      Q0     1570   703     867                   1566           0.874                     0                   1564           0.843                     0          221              4                0.999                    0.992                         0.009
+1     Q10     1776   778     998                   1776           0.994                     0                   1764           0.947                     0           11              0                1.000                    0.992                         0.000
+2     Q15     1787   781    1006                   1787           1.000                     0                   1770           0.948                     0            0              0                1.000                    0.992                         0.000
+3     Q30     1813   796    1017                   1782           0.980                     0                   1781           0.946                     0            5             31                0.999                    0.992                         0.001
+4     Q0D      849   462     387                    816           0.448                     0                    810           0.429                     0          971             33                0.946                    0.937                         0.088
+5    Q15D     1017   558     459                    957           0.518                     0                    953           0.498                     0          830             60                0.947                    0.938                         0.085
+6    Q30D     1009   556     453                    949           0.514                     0                    945           0.494                     0          838             60                0.946                    0.937                         0.085

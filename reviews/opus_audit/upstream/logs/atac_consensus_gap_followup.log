@@ -1,0 +1,5 @@
+kept min width 200 | dropped with width>=200: 141
+of those, inside Cre regions: 140
+chrom    start      end  in_consensus  width  lib0  lib1  lib2  lib3  lib4  n_batch1  n_batch2
+ chr5 36630420 36630785         False    365  True  True  True  True  True         2         3
+rule width>=200 & not Cre reproduces kept set exactly: False

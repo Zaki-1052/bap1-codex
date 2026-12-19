@@ -1,0 +1,46 @@
+15:               mapQCth=DBA$config$mapQCth, filterFun=max, minCount=0, 
+16-               bLog=FALSE, bUseSummarizeOverlaps=TRUE, 
+17-               readFormat=DBA_READS_DEFAULT, bParallel=DBA$config$RunParallel) 
+18-     
+19-Arguments:
+20-
+21-     DBA: DBA object
+22-
+23-   peaks: If GRanges, RangedData, dataframe, or matrix, this parameter
+--
+87:  filter: value to use for filtering intervals with low read counts.
+88-          The ‘filterFun’ will be applied to the counts for each
+89-          interval, and if it returns a value below the ‘filter’ value,
+90-          the interval will be removed from further analysis. If
+91-          ‘peaks’ is ‘NULL’, will remove sites from existing DBA object
+92-          without recounting.  If filter is a vector of values,
+93-          ‘dba.count’ will return a vector of the same length,
+94-          indicating how many intervals will be retained for each
+95-          specified ‘filter’ level.
+--
+135: mapQCth: for filtering by mapping quality (mapqc).  Only alignments
+136-          with mapping scores of at least this value will be included.
+137-          Only applicable for bam files when
+138-          ‘bUseSummarizeOverlaps=FALSE’ (setting
+139-          ‘DBA$config$scanbamparam’ appropriately to filter on quality
+140-          scores when using ‘summarizeOverlaps’.)
+141-
+142:filterFun: function that will be invoked for each interval with a
+143-          vector of scores for each sample.  Returns a score that will
+144-          be evaluated against the ‘filter’ value (only intervals with
+145-          a score at least as high as ‘filter’ will be kept). Default
+146-          is ‘max’, indicating that at least one sample should have a
+147-          score of at least ‘filter’; other useful values include ‘sum’
+148-          (indicating that all the scores added together should be at
+149-          least ‘filter’) and ‘mean’ (setting a minimum mean normalized
+150-          count level).  Users can supply their own function as well.
+--
+152:minCount: minimum read count value.  Any interval with fewer than this
+153-          many overlapping reads will be set to have this count. Also
+154-          applies to scores.
+155-
+156-    bLog: logical indicating whether log2 of score should be used (only
+157-          applies to DBA_SCORE_RPKM_FOLD and DBA_SCORE_READS_FOLD).
+158-
+159-bUseSummarizeOverlaps: logical indicating that ‘summarizeOverlaps’
+160-          should be used for counting instead of the built-in counting

@@ -1,0 +1,276 @@
+DiffBind 3.16.0 DESeq2 1.46.0 
+$peaks
+
+
+$minOverlap
+[1] 2
+
+$score
+DBA_SCORE_NORMALIZED
+
+$fragmentSize
+DBA$config$fragmentSize
+
+$summits
+[1] 200
+
+$filter
+[1] 1
+
+$bRemoveDuplicates
+[1] FALSE
+
+$bScaleControl
+[1] TRUE
+
+$mapQCth
+DBA$config$mapQCth
+
+$filterFun
+max
+
+$minCount
+[1] 0
+
+$bSubControl
+is.null(DBA$greylist)
+
+$bUseSummarizeOverlaps
+[1] TRUE
+
+$DBA
+
+
+$method
+DBA$config$AnalysisMethod
+
+$design
+
+
+$bBlacklist
+DBA$config$doBlacklist
+
+$bGreylist
+DBA$config$doGreylist
+
+$bRetrieveAnalysis
+[1] FALSE
+
+$bReduceObjects
+[1] TRUE
+
+$bParallel
+DBA$config$RunParallel
+
+$DBA
+
+
+$method
+DBA$config$AnalysisMethod
+
+$normalize
+DBA_NORM_DEFAULT
+
+$library
+DBA_LIBSIZE_DEFAULT
+
+$background
+[1] FALSE
+
+$spikein
+[1] FALSE
+
+$offsets
+[1] FALSE
+
+$libFun
+mean
+
+$bRetrieve
+[1] FALSE
+
+$...
+
+
+
+DiffBind 3.16.0 edgeR 4.4.0 DESeq2 1.46.0 
+    config = data.frame(RunParallel = FALSE), caller = "raw", 
+            if (length(model$config$fragmentSize) > 1) {
+                model$config$fragmentSize <- model$config$fragmentSize[mask]
+            x <- config$RunParallel
+                  config$RunParallel = FALSE
+                  config$RunParallel = TRUE
+    if (is.null(config$AnalysisMethod)) {
+        config$AnalysisMethod <- DBA_DESEQ2
+    else if (is.character(config$AnalysisMethod[1])) {
+        x <- strsplit(config$AnalysisMethod[1], ",")
+            config$AnalysisMethod <- pv.getMethod(config$AnalysisMethod)
+            config$AnalysisMethod <- pv.getMethod(x[[1]][1])
+    config = data.frame(AnalysisMethod = DBA_DESEQ2, th = 0.05, 
+        bUsePval = FALSE, design = TRUE, doBlacklist = TRUE, 
+        doGreylist = TRUE), peakCaller = "raw", peakFormat, scoreCol, 
+        samplesheet = sampleSheet, config = config, caller = peakCaller, 
+    if (is.null(res$config$DataType)) {
+        res$config$DataType <- DBA_DATA_DEFAULT
+        res$config$RunParallel <- FALSE
+        res$config$parallelPackage <- 0
+    if (is.null(res$config$RunParallel)) {
+        res$config$RunParallel <- TRUE
+        if (is.null(res$config$parallelPackage)) {
+            res$config$parallelPackage <- DBA_PARALLEL_MULTICORE
+    if (is.null(res$config$parallelPackage)) {
+        res$config$parallelPackage <- 0
+    if (is.null(res$config$AnalysisMethod)) {
+        res$config$AnalysisMethod <- DBA_DESEQ2
+    if (is.null(res$config$bCorPlot)) {
+        res$config$bCorPlot <- FALSE
+    if (is.null(res$config$th)) {
+        res$config$th <- 0.05
+    if (is.null(res$config$bUsePval)) {
+        res$config$bUsePval <- FALSE
+    if (is.null(res$config$cores)) {
+        res$config$cores <- dba.multicore.setCores()
+    if (is.null(res$config$doBlacklist)) {
+        res$config$doBlacklist <- TRUE
+    if (is.null(res$config$doGreylist)) {
+        res$config$doGreylist <- TRUE
+    if (is.null(DBA$config$reportInit)) {
+        res$config$reportInit <- "DBA"
+        res$config$reportInit <- DBA$config$reportInit
+    if (res$config$bCorPlot) {
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+dba
+  :
+          DataType = DBA_DATA_GRANGES, RunParallel = TRUE, minQCth = 15, 
+dba.load
+  :
+          res$config$mapQCth <- 15
+dba.normalize
+  :
+      library = DBA_LIBSIZE_DEFAULT, background = FALSE, spikein = FALSE, 
+      if (length(library) == 1 && library[1] == DBA_LIBSIZE_DEFAULT) {
+pv.check
+  :
+          pv$config$mapQCth <- 15
+pv.readParams
+  :
+      if (!is.null(pv$config$minQCth)) {
+          minq <- pv$config$minQCth
+
+constants: default full default lib 
+[1] "tamoxifen (tamoxifen_analysis)"         
+[2] "tamoxifen (tamoxifen_counts)"           
+[3] "tamoxifen (tamoxifen_peaks)"            
+[4] "tamoxifen.greylist (tamoxifen_greylist)"
+
+function (DBA, method = DBA$config$AnalysisMethod, normalize = DBA_NORM_DEFAULT, 
+    library = DBA_LIBSIZE_DEFAULT, background = FALSE, spikein = FALSE, 
+    offsets = FALSE, libFun = mean, bRetrieve = FALSE, ...) 
+{
+    DBA <- pv.check(DBA, TRUE)
+    pre3 <- FALSE
+    if (is.null(DBA$design) && !is.null(DBA$contrasts)) {
+        pre3 <- TRUE
+    }
+    if (!is.null(DBA$config$design)) {
+        if (DBA$config$design == FALSE) {
+            pre3 <- TRUE
+        }
+    }
+        defback <- FALSE
+    }
+    if (length(library) == 1 && library[1] == DBA_LIBSIZE_DEFAULT) {
+        library <- deflib
+    }
+    if (length(normalize) == 1 && normalize[1] == DBA_NORM_DEFAULT) {
+        normalize <- defnorm
+        missnorm <- TRUE
+    }
+    else {
+        missnorm <- FALSE
+    }
+    if (missing(background)) {
+        background <- defback
+    }
+-----
+pv.blacklist
+  :
+          mm10.blacklist <- mm9.blacklist <- NULL
+          else if (blacklist == PV_BLACKLIST_MM10) {
+              load(system.file("data/mm10.blacklist.RData", package = "GreyListChIP"), 
+              blacklist <- mm10.blacklist
+
+        }
+    }
+    if (pre3 == TRUE) {
+        deflib <- DBA_LIBSIZE_FULL
+        defnorm <- DBA_NORM_DEFAULT
+        defback <- FALSE
+    }
+    }
+    if (pre3 == TRUE) {
+        deflib <- DBA_LIBSIZE_FULL
+        defnorm <- DBA_NORM_DEFAULT
+        defback <- FALSE
+    }
+    else {
+    if (pre3 == TRUE) {
+        deflib <- DBA_LIBSIZE_FULL
+        defnorm <- DBA_NORM_DEFAULT
+        defback <- FALSE
+    }
+    else {
+        deflib <- DBA_LIBSIZE_BACKGROUND
+        defback <- FALSE
+    }
+    else {
+        deflib <- DBA_LIBSIZE_BACKGROUND
+        if (is(background, "logical")) {
+            if (background == FALSE) {
+                deflib <- DBA_LIBSIZE_FULL
+        deflib <- DBA_LIBSIZE_BACKGROUND
+        if (is(background, "logical")) {
+            if (background == FALSE) {
+                deflib <- DBA_LIBSIZE_FULL
+            }
+        }
+        defnorm <- DBA_NORM_LIB
+                deflib <- DBA_LIBSIZE_FULL
+            }
+        }
+        defnorm <- DBA_NORM_LIB
+        defback <- FALSE
+    }
+    if (length(library) == 1 && library[1] == DBA_LIBSIZE_DEFAULT) {
+            }
+        }
+        defnorm <- DBA_NORM_LIB
+        defback <- FALSE
+    }
+    if (length(library) == 1 && library[1] == DBA_LIBSIZE_DEFAULT) {
+        library <- deflib
+GRanges object with 3435 ranges and 1 metadata column:
+         seqnames            ranges strand |               name
+            <Rle>         <IRanges>  <Rle> |        <character>
+     [1]    chr10         1-3135400      * | High Signal Region
+     [2]    chr10   3218901-3276600      * |    Low Mappability
+     [3]    chr10   3576901-3627700      * |    Low Mappability
+     [4]    chr10   4191101-4197600      * |    Low Mappability
+     [5]    chr10   4613501-4615400      * | High Signal Region
+     ...      ...               ...    ... .                ...
+  [3431]     chrY   6530201-6663200      * | High Signal Region
+  [3432]     chrY   6760201-6835800      * | High Signal Region
+  [3433]     chrY   6984101-8985400      * | High Signal Region
+  [3434]     chrY 10638501-41003800      * | High Signal Region
+  [3435]     chrY 41159201-91744600      * | High Signal Region
+  -------
+  seqinfo: 21 sequences from an unspecified genome; no seqlengths
+

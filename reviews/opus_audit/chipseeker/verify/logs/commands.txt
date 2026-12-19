@@ -1,0 +1,6 @@
+2026-12-19T20:20:41Z python -I code/extract_workbooks.py
+2026-12-19T20:23:45Z python -I code/verify_stats.py
+2026-12-19T20:26:19Z OMP_NUM_THREADS=3 python -I code/verify_extra.py
+2026-12-19T20:27:21Z python -I -c export adult_H2AK119ub/adult_ATAC parquet to tsv.gz for R
+2026-12-19T20:27:28Z R_LIBS_SITE=/data2/codex/work/environments/mariner_env/lib/R/library R_LIBS_USER=/data2/codex/work/environments/mariner_env/astra-R R_LIBS= OMP_NUM_THREADS=1 /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/rerun_chipseeker.R /data2/codex/work/scratch/opus_audit/chipseeker_verify results
+2026-12-19T20:29:18Z python -I code/verify_tss3k.py

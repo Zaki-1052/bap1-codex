@@ -1,0 +1,56 @@
+START 2026-12-19T20:50:49Z cmd: python code/lab_counts.py
+libraries ['S47ctrl1', 'S48mut1', 'S49ctrl2', 'S50mut2', 'S1ctrl1', 'S2mut1', 'S3ctrl2', 'S4mut2', 'S5ctrl3', 'S6mut3', 'S7ctrl4', 'S8mut4', 'S9ctrl5', 'S10mut5']
+         lib         f  max_dev_from_integer  n_zero  total_raw  f_over_mean
+0   S47ctrl1  0.764135          2.501110e-12      18  1003310.0     0.864073
+1    S48mut1  0.825048          7.503331e-12       8  1346806.0     0.932953
+2   S49ctrl2  0.864965          5.115908e-12       5  1616712.0     0.978091
+3    S50mut2  0.817177          7.275958e-12       3  1323305.0     0.924053
+4    S1ctrl1  0.862781          1.364242e-12       6   926687.0     0.975621
+5     S2mut1  0.929643          8.185452e-12       2  1396610.0     1.051227
+6    S3ctrl2  0.864660          1.989520e-12      11   658797.0     0.977746
+7     S4mut2  0.530102          5.000000e-01       1   597189.0     0.599432
+8    S5ctrl3  1.204977          7.389644e-13       7  1222333.0     1.362572
+9     S6mut3  0.594323          5.000000e-01       1   772460.0     0.672053
+10   S7ctrl4  1.225470          6.821210e-13       5  1312322.0     1.385745
+11    S8mut4  1.297949          9.094947e-13       1  1544484.0     1.467704
+12   S9ctrl5  1.104720          5.911716e-12       4  1272262.0     1.249203
+13   S10mut5  0.494812          5.000000e-01       0   611811.0     0.559527
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/gst_young/verify/code/lab_counts.py", line 37, in <module>
+    assert F.max_dev_from_integer.max() < 1e-3, "normalized counts are not integer multiples"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: normalized counts are not integer multiples
+EXIT 1 2026-12-19T20:50:50Z
+START 2026-12-19T20:50:58Z cmd: python code/lab_counts.py (rerun after first attempt failed: min positive value was raw count 2 in three libraries)
+libraries ['S47ctrl1', 'S48mut1', 'S49ctrl2', 'S50mut2', 'S1ctrl1', 'S2mut1', 'S3ctrl2', 'S4mut2', 'S5ctrl3', 'S6mut3', 'S7ctrl4', 'S8mut4', 'S9ctrl5', 'S10mut5']
+         lib         f  max_dev_from_integer  n_zero  total_raw  f_over_mean
+0   S47ctrl1  0.764135          2.501110e-12      18  1003310.0     0.764135
+1    S48mut1  0.825048          7.503331e-12       8  1346806.0     0.825048
+2   S49ctrl2  0.864965          5.115908e-12       5  1616712.0     0.864965
+3    S50mut2  0.817177          7.275958e-12       3  1323305.0     0.817177
+4    S1ctrl1  0.862781          1.364242e-12       6   926687.0     0.862781
+5     S2mut1  0.929643          8.185452e-12       2  1396610.0     0.929643
+6    S3ctrl2  0.864660          1.989520e-12      11   658797.0     0.864660
+7     S4mut2  1.060204          1.250555e-12       1  1182737.0     1.060204
+8    S5ctrl3  1.204977          7.389644e-13       7  1222333.0     1.204977
+9     S6mut3  1.188646          5.229595e-12       1  1556828.0     1.188646
+10   S7ctrl4  1.225470          6.821210e-13       5  1312322.0     1.225470
+11    S8mut4  1.297949          9.094947e-13       1  1544484.0     1.297949
+12   S9ctrl5  1.104720          5.911716e-12       4  1272262.0     1.104720
+13   S10mut5  0.989625          2.160050e-12       0  1239108.0     0.989625
+         lib            auditor_track  lab_sum  auditor_sum     ratio  pearson_log  frac_identical
+0   S47ctrl1  adult_gst_ctrl_250724_1   993414       993857  1.000446     0.999921        0.993958
+1    S48mut1   adult_gst_mut_250724_1  1333627      1255535  0.941444     0.992641        0.565210
+2   S49ctrl2  adult_gst_ctrl_250724_2  1600832      1601570  1.000461     0.999946        0.992146
+3    S50mut2   adult_gst_mut_250724_2  1310488      1311042  1.000423     0.999947        0.993409
+4    S1ctrl1  adult_gst_ctrl_250917_1   919460       919944  1.000526     0.999892        0.993381
+5     S2mut1   adult_gst_mut_250917_1  1384010      1384760  1.000542     0.999935        0.991898
+6    S3ctrl2  adult_gst_ctrl_250917_2   654063       654321  1.000394     0.999895        0.995221
+7     S4mut2   adult_gst_mut_250917_2  1173319      1173855  1.000457     0.999914        0.992832
+8    S5ctrl3  adult_gst_ctrl_250917_3  1213305      1213801  1.000409     0.999910        0.993629
+9     S6mut3   adult_gst_mut_250917_3  1544310      1545012  1.000455     0.999921        0.992448
+10   S7ctrl4  adult_gst_ctrl_250917_4  1295756      1296370  1.000474     0.999894        0.993107
+11    S8mut4   adult_gst_mut_250917_4  1526446      1527083  1.000417     0.999928        0.992283
+12   S9ctrl5  adult_gst_ctrl_250917_5  1255645      1256203  1.000444     0.999918        0.992585
+13   S10mut5   adult_gst_mut_250917_5  1225610      1226112  1.000410     0.999918        0.993656
+EXIT 0 2026-12-19T20:50:59Z

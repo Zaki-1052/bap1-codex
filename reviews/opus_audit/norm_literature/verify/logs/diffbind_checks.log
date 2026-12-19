@@ -1,0 +1,33 @@
+# 2026-12-19T20:07:17Z DiffBind vignette and lab DPA script checks
+3:Version: 3.16.0
+1781:uses library size normalization based on full library sizes.
+1808:to occur over relatively narrow intervals (roughly between 100bp and 600bp),
+1820:into non-overlapping bins (default size 15,000bp) and overlapping reads counted.
+2166:to expect balanced changes in binding.
+## lab DPA scripts: dba.normalize / spikein / analyze calls (2026-12-19T20:07:27Z)
+### /data2/rs_256/workdir/DPA
+/data2/rs_256/workdir/DPA/ap_ml_diffbind.R
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R
+/data2/rs_256/workdir/DPA/diffbind.R
+/data2/rs_256/workdir/DPA/diffbind_html.R
+/data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R
+/data2/rs_256/workdir/DPA/diffbind_plotunsig.R
+/data2/rs_256/workdir/DPA/diffbind_summits_false.R
+/data2/rs_256/workdir/DPA/ap_ml_diffbind.R:43:dbAnalyze <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R:38:dbAnalyze <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R:38:dbAnalyze <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/diffbind.R:37:dbAnalyze <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/diffbind_html.R:46:dbAnalyze <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R:38:dbAnalyze <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/diffbind_plotunsig.R:185:  dbObj <- dba.analyze(dbObj)
+/data2/rs_256/workdir/DPA/diffbind_plotunsig.R:226:      method = DBA_DESEQ2
+/data2/rs_256/workdir/DPA/diffbind_summits_false.R:38:dbAnalyze <- dba.analyze(dbObj)
+### /data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind.R
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind_peaklist.R
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind_peaklist_edgeR.R
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind.R:37:dbAnalyze <- dba.analyze(dbObj)
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind_peaklist.R:38:dbAnalyze <- dba.analyze(dbObj)
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind_peaklist_edgeR.R:37:db <- dba.normalize(db,
+/data2/codex/repos/mariner_hi-c/lab/pipeline-scripts/DPA/diffbind_peaklist_edgeR.R:43:dbAnalyze <- dba.analyze(db, method = DBA_EDGER)

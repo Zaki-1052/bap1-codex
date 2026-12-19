@@ -1,0 +1,158 @@
+START 2026-12-19T19:57:37Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/diffbind Rscript code/diffbind_defaults.R
+DiffBind 3.16.0 
+$normalize
+DBA_NORM_DEFAULT
+
+$library
+DBA_LIBSIZE_DEFAULT
+
+$background
+[1] FALSE
+
+$method
+DBA$config$AnalysisMethod
+
+DBA_NORM_DEFAULT= default  DBA_LIBSIZE_DEFAULT= default 
+$summits
+[1] 200
+
+$bRemoveDuplicates
+[1] FALSE
+
+$minOverlap
+[1] 2
+
+$score
+DBA_SCORE_NORMALIZED
+
+$mapQCth
+DBA$config$mapQCth
+
+$bUseSummarizeOverlaps
+[1] TRUE
+
+$method
+DBA$config$AnalysisMethod
+
+$bBlacklist
+DBA$config$doBlacklist
+
+$bGreylist
+DBA$config$doGreylist
+
+--- pv.normalize lines 1-3, 145-170
+function (pv, method = DBA_ALL_METHODS, libSizes = PV_LIBSIZE_FULL, 
+    normalize = PV_NORM_DEFAULT, filter = 0, filterFun = max, 
+    background = FALSE, offsets = FALSE, spikein = FALSE, libFun = PV_NORM_LIBFUN, 
+        bin.size <- pv$norm$background$bin.size
+        back.calc <- pv$norm.background$back.calc
+    }
+    if (length(normalize) == 1) {
+        if (normalize == PV_NORM_DEFAULT) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                if (norm$lib.method != "Reads in peaks") {
+                  normalize <- PV_NORM_LIB
+                }
+                else {
+                  normalize <- PV_NORM_RLE
+                }
+            }
+        }
+        else if (normalize == PV_NORM_NATIVE) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                normalize <- PV_NORM_RLE
+            }
+        }
+        if (normalize == DBA_NORM_TMM || normalize == DBA_NORM_RLE || 
+--- pv.getCountsLowMem
+function (bamfile, intervals, bWithoutDups = FALSE, mode = "IntersectionNotEmpty", 
+    yieldSize = 5e+06, singleEnd = TRUE, fragments = FALSE, params = NULL, 
+    minCount = 0, minQC = 0, interfeature = TRUE) 
+{
+    intervals <- pv.peaks2DataType(intervals, DBA_DATA_GRANGES)
+    bf <- pv.BamFile(bamfile)
+    bfl <- Rsamtools::BamFileList(bf, yieldSize = yieldSize)
+    if (is.null(params)) {
+        if (bWithoutDups == FALSE) {
+            Dups <- NA
+        }
+        else {
+            Dups <- FALSE
+        }
+        params <- Rsamtools::ScanBamParam(flag = Rsamtools::scanBamFlag(isDuplicate = Dups), 
+            mapqFilter = minQC)
+    }
+    counts <- assay(GenomicAlignments::summarizeOverlaps(features = intervals, 
+        reads = bfl, ignore.strand = TRUE, singleEnd = singleEnd, 
+        mode = mode, inter.feature = interfeature, fragments = fragments, 
+        param = params))
+    counts[counts < minCount] <- minCount
+    libsize <- Rsamtools::countBam(bfl, param = params)$records
+    if (singleEnd == FALSE) {
+        libsize <- libsize/2
+    }
+    rpkm <- (counts/(width(intervals)/1000))/(libsize/1e+06)
+    return(list(counts = counts, rpkm = rpkm, libsize = libsize))
+}
+--- pv.DEinitDESeq2 (size factors)
+            libsize <- as.numeric(pv$class[PV_READS, ])
+            libsize <- colSums(counts)
+        libsize <- bFullLibrarySize
+            DESeq2::sizeFactors(res) <- pv$norm$DESeq2$norm.facs
+            DESeq2::sizeFactors(res) <- libsize/min(libsize)
+--- pv.DESeq2ContrastResults head
+function (pv, contrast, shrink = TRUE, lfc = 0) 
+{
+    if (is.null(pv$DESeq2)) {
+        stop("Can not test contrast: model has not been run", 
+            call. = FALSE)
+    }
+    res <- NULL
+    if (contrast$contrastType != "byname") {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    else {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    if (shrink) {
+        if (contrast$contrastType == "byname") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else if (contrast$contrastType == "results1") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast[[1]], lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                contrast = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "ashr"))
+        }
+    }
+--- /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/diffbind_meCP2_object.rds 
+      P13ctrl1   P13mut1   P13ctrl2   P13mut2    P13ctrl3   P13mut3  
+ID    "P13ctrl1" "P13mut1" "P13ctrl2" "P13mut2"  "P13ctrl3" "P13mut3"
+Reads "10473219" "9453617" "9389360"  "10410137" "9644411"  "9782231"
+      P13ctrl4   P13mut4   P13ctrl5   P13mut5   
+ID    "P13ctrl4" "P13mut4" "P13ctrl5" "P13mut5" 
+Reads "8424259"  "8390686" "10055448" "11506050"
+lib.method full norm.method lib 
+summits 200  config doBlacklist: TRUE 
+--- /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/diffbind_object.rds 
+      P12ctrl1   P12mut1    P12ctrl2   P12mut2   
+ID    "P12ctrl1" "P12mut1"  "P12ctrl2" "P12mut2" 
+Reads "21229555" "16116506" "17956644" "17362403"
+lib.method full norm.method lib 
+summits 200  config doBlacklist: TRUE 
+
+EXIT 0 2026-12-19T19:58:23Z

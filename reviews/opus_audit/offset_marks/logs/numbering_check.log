@@ -1,0 +1,20 @@
+2026-12-19T16:27:48Z python code/numbering_check.py results/me3_numbering.tsv
+               H3K27me3LateCtrl1  H3K27me3LateCtrl2  H3K27me3LateCtrl3  H3K27me3LateCtrl4  H3K27me3LateMut1  H3K27me3LateMut2  H3K27me3LateMut3  H3K27me3LateMut4
+H3K27me3ctrl1              0.253              0.496             -0.018              0.096            -0.091            -0.054            -0.407            -0.270
+H3K27me3ctrl2              0.604              0.201              0.129              0.109            -0.148            -0.209            -0.392            -0.297
+H3K27me3ctrl3              0.237              0.265              0.517              0.301            -0.357            -0.284            -0.357            -0.313
+H3K27me3ctrl4              0.088              0.119              0.319              0.606            -0.399            -0.289            -0.256            -0.165
+H3K27me3mut1              -0.237             -0.152             -0.267             -0.314             0.195             0.464             0.225             0.080
+H3K27me3mut2              -0.178             -0.213             -0.292             -0.349             0.579             0.156             0.193             0.085
+H3K27me3mut3              -0.304             -0.294             -0.307             -0.294             0.207             0.202             0.565             0.209
+H3K27me3mut4              -0.392             -0.360             -0.028             -0.129            -0.025             0.013             0.381             0.546
+        track       best_public   r_best  r_second   expected_public  matches
+H3K27me3ctrl1 H3K27me3LateCtrl2 0.495931  0.253217 H3K27me3LateCtrl1    False
+H3K27me3ctrl2 H3K27me3LateCtrl1 0.603836  0.200677 H3K27me3LateCtrl2    False
+H3K27me3ctrl3 H3K27me3LateCtrl3 0.516768  0.301090 H3K27me3LateCtrl3     True
+H3K27me3ctrl4 H3K27me3LateCtrl4 0.605727  0.319337 H3K27me3LateCtrl4     True
+ H3K27me3mut1  H3K27me3LateMut2 0.463919  0.224585  H3K27me3LateMut1    False
+ H3K27me3mut2  H3K27me3LateMut1 0.579134  0.192618  H3K27me3LateMut2    False
+ H3K27me3mut3  H3K27me3LateMut3 0.565272  0.209311  H3K27me3LateMut3     True
+ H3K27me3mut4  H3K27me3LateMut4 0.546063  0.380787  H3K27me3LateMut4     True
+2026-12-19T16:27:58Z exit 0

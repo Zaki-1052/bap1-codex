@@ -1,0 +1,36 @@
+# 2026-12-19T20:51:41Z conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/de_extra.R
+20:52:19 library size as run (250310 all q15 reads, 250731 proper-pair q15 reads) 
+20:52:45 as run, counts doubled (each mate counted) 
+20:53:12 proper-pair q15 library size, all samples 
+                                                                    variant
+                                                                     <char>
+1: library size as run (250310 all q15 reads, 250731 proper-pair q15 reads)
+2:                               as run, counts doubled (each mate counted)
+3:                                proper-pair q15 library size, all samples
+       N   sig    up  down up_share median_lfc lab_sig recovered_same_sign
+   <int> <int> <int> <int>    <num>      <num>   <int>               <int>
+1: 74435 11778  7933  3845    0.674     0.1578   13161               11495
+2: 74435 13083  8992  4091    0.687     0.1649   13161               12350
+3: 74435 12112  8285  3827    0.684     0.1644   13161               11750
+      library   date offset_full_library offset_RLE chrM_share_q15
+       <char> <char>               <num>      <num>          <num>
+ 1: ATACctrl1 250310             -0.2751     0.0152         0.0124
+ 2: ATACctrl2 250310              0.3626     0.0011         0.0103
+ 3: ATACctrl3 250310             -0.2923     0.0314         0.0067
+ 4: ATACctrl4 250731             -0.0945     0.0235         0.1025
+ 5: ATACctrl5 250731             -0.1741     0.0272         0.1466
+ 6: ATACctrl6 250731              0.0763     0.0175         0.0607
+ 7:  ATACmut1 250310             -0.0791     0.0079         0.0260
+ 8:  ATACmut2 250310              0.3416     0.0083         0.0195
+ 9:  ATACmut3 250310              0.3557     0.0163         0.0211
+10:  ATACmut4 250731              0.0260     0.0233         0.1099
+11:  ATACmut5 250731             -0.0052     0.0247         0.0772
+12:  ATACmut6 250731             -0.0215     0.0240         0.0945
+     date genotype mean_offset_full
+   <char>   <char>            <num>
+1: 250310     ctrl    -0.0682666667
+2: 250731     ctrl    -0.0641000000
+3: 250310      mut     0.2060666667
+4: 250731      mut    -0.0002333333
+
+# exit 0 2026-12-19T20:53:13Z

@@ -1,0 +1,87 @@
+start 2026-12-19T20:28:58Z
+cmd: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python -I code/bap1_check.py
+non-N bp core 2704 of 2758 ; flanks 15433 of 20000
+IgG1 core runs 7 sum_max 16.0 integral/150 18.1 integral/300 9.1
+IgG1 flank runs 21 sum_max 51.0 integral/150 68.0 integral/300 34.0
+IgG1 core runs: [(31254033, 31254150, 1.0), (31254450, 31254700, 2.0), (31255000, 31255200, 2.0), (31255250, 31255400, 1.0), (31255700, 31255950, 5.0), (31256000, 31256400, 3.0), (31256450, 31256600, 2.0)]
+  IgG1 runs: core 7 flank 21 ratio 1.90 CI [0.68,4.65]  P(core>=obs | R=0.35) = 8.65e-04
+  IgG1 runs: core 7 flank 21 ratio 1.90 CI [0.68,4.65]  P(core>=obs | R=0.5) = 5.73e-03
+  IgG1 sum_max: core 16 flank 51 ratio 1.79 CI [0.95,3.19]  P(core>=obs | R=0.35) = 1.02e-06
+  IgG1 sum_max: core 16 flank 51 ratio 1.79 CI [0.95,3.19]  P(core>=obs | R=0.5) = 6.55e-05
+  IgG1 int300: core 9 flank 34 ratio 1.51 CI [0.64,3.22]  P(core>=obs | R=0.35) = 6.71e-04
+  IgG1 int300: core 9 flank 34 ratio 1.51 CI [0.64,3.22]  P(core>=obs | R=0.5) = 6.48e-03
+IgG2 core runs 5 sum_max 22.0 integral/150 30.2 integral/300 15.1
+IgG2 flank runs 24 sum_max 56.0 integral/150 67.3 integral/300 33.7
+IgG2 core runs: [(31254100, 31254550, 9.0), (31254600, 31255100, 3.0), (31255500, 31255850, 3.0), (31255950, 31256200, 2.0), (31256400, 31256791, 5.0)]
+  IgG2 runs: core 5 flank 24 ratio 1.19 CI [0.35,3.18]  P(core>=obs | R=0.35) = 2.39e-02
+  IgG2 runs: core 5 flank 24 ratio 1.19 CI [0.35,3.18]  P(core>=obs | R=0.5) = 7.95e-02
+  IgG2 sum_max: core 22 flank 56 ratio 2.24 CI [1.30,3.73]  P(core>=obs | R=0.35) = 3.41e-10
+  IgG2 sum_max: core 22 flank 56 ratio 2.24 CI [1.30,3.73]  P(core>=obs | R=0.5) = 1.40e-07
+  IgG2 int300: core 15 flank 34 ratio 2.52 CI [1.27,4.75]  P(core>=obs | R=0.35) = 6.38e-08
+  IgG2 int300: core 15 flank 34 ratio 2.52 CI [1.27,4.75]  P(core>=obs | R=0.5) = 4.32e-06
+P12 parquet columns: ['ch', 'left', 'span', 'mapq'] {'ch': dtype('uint8'), 'left': dtype('uint32'), 'span': dtype('uint16'), 'mapq': dtype('uint8')}
+              track                group     core     flank      unit  ratio
+               IgG1                  IgG 2717.000 10200.000  value*bp  1.520
+               IgG2                  IgG 4532.000 10100.000  value*bp  2.561
+          ATACctrl1      adult_ATAC_ctrl 2860.005 41284.457    bigwig  0.395
+          ATACctrl2      adult_ATAC_ctrl 3254.916 50706.570    bigwig  0.366
+          ATACctrl3      adult_ATAC_ctrl 7916.076 59041.832    bigwig  0.765
+          ATACctrl4      adult_ATAC_ctrl 4345.613 54311.871    bigwig  0.457
+          ATACctrl5      adult_ATAC_ctrl 5014.377 47476.717    bigwig  0.603
+          ATACctrl6      adult_ATAC_ctrl 2407.678 60292.774    bigwig  0.228
+           ATACmut1       adult_ATAC_mut 1647.922 40711.844    bigwig  0.231
+           ATACmut2       adult_ATAC_mut  934.590 54664.225    bigwig  0.098
+           ATACmut3       adult_ATAC_mut  491.198 47821.674    bigwig  0.059
+           ATACmut4       adult_ATAC_mut  587.082 60773.512    bigwig  0.055
+           ATACmut5       adult_ATAC_mut  648.522 54619.967    bigwig  0.068
+           ATACmut6       adult_ATAC_mut  188.862 60107.838    bigwig  0.018
+     H2AK119ubCtrl1 adult_H2AK119ub_ctrl 2457.870 18368.000    bigwig  0.764
+     H2AK119ubCtrl2 adult_H2AK119ub_ctrl 2421.780 14504.000    bigwig  0.953
+     H2AK119ubCtrl3 adult_H2AK119ub_ctrl 1297.400 22483.000    bigwig  0.329
+     H2AK119ubCtrl4 adult_H2AK119ub_ctrl 1286.450 12462.000    bigwig  0.589
+     H2AK119ubCtrl5 adult_H2AK119ub_ctrl 2086.240 21281.000    bigwig  0.560
+     H2AK119ubCtrl6 adult_H2AK119ub_ctrl 2414.530 19466.500    bigwig  0.708
+      H2AK119ubMut1  adult_H2AK119ub_mut   93.500 12435.500    bigwig  0.043
+      H2AK119ubMut2  adult_H2AK119ub_mut  391.500 10361.500    bigwig  0.216
+      H2AK119ubMut3  adult_H2AK119ub_mut  324.500 13726.500    bigwig  0.135
+      H2AK119ubMut4  adult_H2AK119ub_mut  252.500 11289.500    bigwig  0.128
+      H2AK119ubMut5  adult_H2AK119ub_mut   63.000 13915.500    bigwig  0.026
+      H2AK119ubMut6  adult_H2AK119ub_mut  136.000 14602.000    bigwig  0.053
+H2AK119ubEarlyCtrl1   P12_H2AK119ub_ctrl    6.000    52.000 fragments  0.659
+H2AK119ubEarlyCtrl2   P12_H2AK119ub_ctrl    3.000    44.000 fragments  0.389
+H2AK119ubEarlyCtrl3   P12_H2AK119ub_ctrl    4.000    48.000 fragments  0.476
+H2AK119ubEarlyCtrl4   P12_H2AK119ub_ctrl   12.000    78.000 fragments  0.878
+ H2AK119ubEarlyMut1    P12_H2AK119ub_mut    2.000    78.000 fragments  0.146
+ H2AK119ubEarlyMut2    P12_H2AK119ub_mut    1.000    39.000 fragments  0.146
+ H2AK119ubEarlyMut3    P12_H2AK119ub_mut    2.000    45.000 fragments  0.254
+ H2AK119ubEarlyMut4    P12_H2AK119ub_mut    0.000    30.000 fragments  0.000
+  H3K27acEarlyCtrl1     P12_H3K27ac_ctrl    5.000    91.000 fragments  0.314
+  H3K27acEarlyCtrl2     P12_H3K27ac_ctrl    9.000   165.000 fragments  0.311
+  H3K27acEarlyCtrl3     P12_H3K27ac_ctrl    6.000    98.000 fragments  0.349
+  H3K27acEarlyCtrl4     P12_H3K27ac_ctrl    8.000   115.000 fragments  0.397
+   H3K27acEarlyMut1      P12_H3K27ac_mut    1.000    73.000 fragments  0.078
+   H3K27acEarlyMut2      P12_H3K27ac_mut    1.000    61.000 fragments  0.094
+   H3K27acEarlyMut3      P12_H3K27ac_mut    2.000   105.000 fragments  0.109
+   H3K27acEarlyMut4      P12_H3K27ac_mut    0.000    62.000 fragments  0.000
+ H3K27me3EarlyCtrl1    P12_H3K27me3_ctrl    9.000    56.000 fragments  0.917
+ H3K27me3EarlyCtrl2    P12_H3K27me3_ctrl    4.000    62.000 fragments  0.368
+ H3K27me3EarlyCtrl3    P12_H3K27me3_ctrl    8.000    27.000 fragments  1.691
+ H3K27me3EarlyCtrl4    P12_H3K27me3_ctrl    2.000     3.000 fragments  3.805
+  H3K27me3EarlyMut1     P12_H3K27me3_mut    2.000    40.000 fragments  0.285
+  H3K27me3EarlyMut2     P12_H3K27me3_mut    0.000    12.000 fragments  0.000
+  H3K27me3EarlyMut3     P12_H3K27me3_mut    0.000    14.000 fragments  0.000
+  H3K27me3EarlyMut4     P12_H3K27me3_mut    0.000    10.000 fragments  0.000
+                      median    min    max  count
+group                                            
+IgG                    2.041  1.520  2.561      2
+P12_H2AK119ub_ctrl     0.567  0.389  0.878      4
+P12_H2AK119ub_mut      0.146  0.000  0.254      4
+P12_H3K27ac_ctrl       0.332  0.311  0.397      4
+P12_H3K27ac_mut        0.086  0.000  0.109      4
+P12_H3K27me3_ctrl      1.304  0.368  3.805      4
+P12_H3K27me3_mut       0.000  0.000  0.285      4
+adult_ATAC_ctrl        0.426  0.228  0.765      6
+adult_ATAC_mut         0.063  0.018  0.231      6
+adult_H2AK119ub_ctrl   0.649  0.329  0.953      6
+adult_H2AK119ub_mut    0.090  0.026  0.216      6
+exit 0 end 2026-12-19T20:30:09Z

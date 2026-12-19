@@ -1,0 +1,34 @@
+check	value	note
+5mC genes tested (dedup)	20969	
+5mC n significant	10775	
+5mC sig increased	7513/10775 = 69.73%	
+5mC all >0	12218/20969 = 58.27%	
+5mC mean pp sig / all	+1.717 / +0.840	
+5mC median pp sig / all	+2.031 / +0.430	
+5mC mean pp non-sig	-0.088 (pct>0 46.2%)	
+5hmC genes tested (dedup)	20969	
+5hmC n significant	11484	
+5hmC sig increased	1963/11484 = 17.09%	
+5hmC all >0	5763/20969 = 27.48%	
+5hmC mean pp sig / all	-1.660 / -0.978	
+5hmC median pp sig / all	-1.831 / -0.690	
+5hmC mean pp non-sig	-0.153 (pct>0 40.1%)	
+section05 co-significant (symbol join)	6589/8371 = 78.71% Q4	
+quadrant Q4 co-significant intervals	6597/8383 = 78.69%	expected if independent 66.9%, rho -0.752
+quadrant Q4 all tested intervals	10895/20991 = 51.90%	expected if independent 42.1%, rho -0.685
+pool-pair rho, genotype, matched sex x batch	n_contrasts=4 range [-0.617, -0.574] median -0.587	
+pool-pair rho, genotype, unmatched	n_contrasts=12 range [-0.621, -0.553] median -0.592	
+pool-pair rho, within genotype	n_contrasts=12 range [-0.384, -0.321] median -0.351	
+gene bodies with TSS distance 0	20181/20969	<=2kb: 20274
+promoter records unique intervals	20404	<=2kb from tx TSS: 20397
+GST peaks tested	202650	{'NS': 193764, 'Up': 7686, 'Down': 1200}
+GST Down vs NS, pc_broad	281/1200 (23.4%) vs 17265/193764 (8.9%) OR 3.126	Down share among flagged 1.60%
+GST Down vs Up, pc_broad	281/1200 vs 151/7686 OR 15.26	Down share among significant flagged 65.0%
+GST Down vs NS, k27me3	280/1200 (23.3%) vs 17288/193764 (8.9%) OR 3.107	Down share among flagged 1.59%
+GST Down vs Up, k27me3	280/1200 vs 151/7686 OR 15.19	Down share among significant flagged 65.0%
+GST Down peaks outside Polycomb-like states	919/1200	
+GST Down per state	{'Unmarked': 735, 'Polycomb': 205, 'Poised_Enhancer': 158, 'Repressed_Promoter': 70, 'Active_Enhancer': 18, 'Active_Promoter': 8, 'Bivalent_Promoter': 6}	
+logit OR Down vs NS, pc_broad, unadjusted / Conc spline df6	3.126 / 1.787	95% CI adj [1.555, 2.052] (peaks as units)
+median Conc pc_broad / Unmarked	2.713 / 2.426	
+GST Down vs NS pc_broad, start+1 convention	281/1200 vs 17265/193764 OR 3.126	
+agreement with auditor's GST peak states (row order)	100.000%	

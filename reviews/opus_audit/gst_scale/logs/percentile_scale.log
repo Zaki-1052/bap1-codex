@@ -1,0 +1,97 @@
+START 2026-12-19T19:21:47Z cmd: python code/percentile_scale.py
+mask bins 19987
+readable autosomal bins 26925460
+                      track  stage   batch genotype    nf_obs    nf_q01    nf_q99    n_bins
+0     P12_gst_ctrl_260404_1    P12  260404     ctrl  0.999587  0.997140  1.003530  18019686
+1     P12_gst_ctrl_260404_2    P12  260404     ctrl  0.935790  0.933993  0.937141  16401274
+2      P12_gst_mut_260404_1    P12  260404      mut  0.959387  0.955782  0.959392  20379528
+3      P12_gst_mut_260404_2    P12  260404      mut  0.952761  0.950933  0.954138  16516757
+4     P13_gst_ctrl_260226_1    P13  260226     ctrl  1.000193  0.997982  1.002413  15223296
+5     P13_gst_ctrl_260226_2    P13  260226     ctrl  0.972515  0.972512  0.974508  14842003
+6     P13_gst_ctrl_260226_3    P13  260226     ctrl  0.950853  0.950853  0.952799  14882944
+7     P13_gst_ctrl_260226_4    P13  260226     ctrl  1.037592  1.037590  1.040516  13492073
+8     P13_gst_ctrl_260226_5    P13  260226     ctrl  1.017044  1.014797  1.019307  14908638
+9      P13_gst_mut_260226_1    P13  260226      mut  1.017055  1.017053  1.019139  14191013
+10     P13_gst_mut_260226_2    P13  260226      mut  0.942908  0.942905  0.944836  15390755
+11     P13_gst_mut_260226_3    P13  260226      mut  0.945702  0.945699  0.947639  15081073
+12     P13_gst_mut_260226_4    P13  260226      mut  0.951700  0.950401  0.953323  13567562
+13     P13_gst_mut_260226_5    P13  260226      mut  0.932131  0.930066  0.934200  16261744
+14  adult_gst_ctrl_250724_1  adult  250724     ctrl  1.441948  1.438642  1.441950  11974698
+15  adult_gst_ctrl_250724_2  adult  250724     ctrl  1.723363  1.723359  1.728765  11710629
+16  adult_gst_ctrl_250917_1  adult  250917     ctrl  0.991244  0.990312  0.994981  17340241
+17  adult_gst_ctrl_250917_2  adult  250917     ctrl  0.899462  0.899458  0.901967  16820465
+18  adult_gst_ctrl_250917_3  adult  250917     ctrl  0.910500  0.908411  0.910500  14592635
+19  adult_gst_ctrl_250917_4  adult  250917     ctrl  0.966806  0.966804  0.969837  14899041
+20  adult_gst_ctrl_250917_5  adult  250917     ctrl  0.996856  0.994569  0.996856  13770977
+21  adult_gst_ctrl_260404_1  adult  260404     ctrl  0.782162  0.782161  0.784779  19872914
+22   adult_gst_mut_250724_1  adult  250724      mut  1.719557  1.716447  1.723456  11364987
+23   adult_gst_mut_250724_2  adult  250724      mut  1.651952  1.645236  1.651952  11774503
+24   adult_gst_mut_250917_1  adult  250917      mut  1.203656  1.203654  1.207426  12145091
+25   adult_gst_mut_250917_2  adult  250917      mut  1.033825  1.031454  1.033828  13354782
+26   adult_gst_mut_250917_3  adult  250917      mut  0.991396  0.991394  0.994502  14165080
+27   adult_gst_mut_250917_4  adult  250917      mut  1.003629  1.001816  1.005905  15084216
+28   adult_gst_mut_250917_5  adult  250917      mut  0.999964  0.998229  1.001704  12751087
+29   adult_gst_mut_260404_1  adult  260404      mut  1.261534  1.260486  1.266434  13021198
+batch 250724 done
+batch 250917 done
+batch 260226 done
+batch 260404 done
+age_batch P12_260404 done
+age_batch P13_260226 done
+age_batch adult_250724 done
+age_batch adult_250917 done
+age_batch adult_260404 done
+adult_fall2025 P12_260404 done
+adult_fall2025 P13_260226 done
+adult_fall2025 adult_260404 done
+adult_fall2025 fall2025 done
+adult_all P12_260404 done
+adult_all P13_260226 done
+adult_all adult done
+all30 all done
+          grouping         group  n_set           best_reference  max_abs_log2_error_relative_nf  rnorm_p99_min  rnorm_p99_max
+0        adult_all    P12_260404      4    P12_gst_ctrl_260404_2                        0.003047           7.44           7.44
+1        adult_all    P13_260226     10     P13_gst_mut_260226_2                        0.001966           9.77           9.77
+2        adult_all         adult     16   adult_gst_mut_260404_1                        0.003451           9.58           9.58
+3   adult_fall2025    P12_260404      4    P12_gst_ctrl_260404_2                        0.003047           7.44           7.44
+4   adult_fall2025    P13_260226     10     P13_gst_mut_260226_2                        0.001966           9.77           9.77
+5   adult_fall2025  adult_260404      2  adult_gst_ctrl_260404_1                        0.012175          10.18          10.29
+6   adult_fall2025      fall2025     14  adult_gst_ctrl_250724_2                        0.099885           9.58          10.32
+7        age_batch    P12_260404      4    P12_gst_ctrl_260404_2                        0.003047           7.44           7.44
+8        age_batch    P13_260226     10     P13_gst_mut_260226_2                        0.001966           9.77           9.77
+9        age_batch  adult_250724      4  adult_gst_ctrl_250724_2                        0.080435          10.32          11.06
+10       age_batch  adult_250917     10   adult_gst_mut_250917_5                        0.002507           9.58           9.58
+11       age_batch  adult_260404      2  adult_gst_ctrl_260404_1                        0.012175          10.18          10.29
+12           all30           all     30   adult_gst_mut_250917_2                        0.229591           7.44           9.77
+13           batch        250724      4  adult_gst_ctrl_250724_2                        0.080435          10.32          11.06
+14           batch        250917     10   adult_gst_mut_250917_5                        0.002507           9.58           9.58
+15           batch        260226     10     P13_gst_mut_260226_2                        0.001966           9.77           9.77
+16           batch        260404      6    P12_gst_ctrl_260404_1                        0.367881           7.44           9.58
+    stage   batch    kind  n_ctrl  n_mut  log2_mut_over_ctrl
+0     P12  260404    norm       2      2            0.004669
+1     P12  260404   rnorm       2      2            0.022319
+2     P13  260226    norm       5      5           -0.002863
+3     P13  260226   rnorm       5      5            0.052851
+4   adult  250724    norm       2      2            0.036445
+5   adult  250724   rnorm       2      2           -0.065031
+6   adult  250917    norm       5      5           -0.014979
+7   adult  250917   rnorm       5      5           -0.145152
+8   adult  260404    norm       1      1           -0.070670
+9   adult  260404   rnorm       1      1           -0.758724
+10  adult  pooled  pooled       1      1           -0.210972
+             pooled             candidate  n_tracks     slope         r  rel_rmse  max_abs_resid
+0  pooled_MeCP2Ctrl     mean_rnorm_250917         5  0.922669  0.994555  0.315777      48.941161
+1  pooled_MeCP2Ctrl   mean_rnorm_fall2025         7  1.048019  0.998580  0.161761      31.837796
+2  pooled_MeCP2Ctrl  mean_rnorm_adult_all         8  1.000000  1.000000  0.000002       0.000665
+3  pooled_MeCP2Ctrl      mean_norm_250917         5  0.970433  0.994605  0.314313      48.658213
+4  pooled_MeCP2Ctrl    mean_norm_fall2025         7  0.977705  0.997098  0.231176      48.625180
+5  pooled_MeCP2Ctrl   mean_norm_adult_all         8  0.977326  0.998968  0.137814      35.125654
+            pooled             candidate  n_tracks     slope         r  rel_rmse  max_abs_resid
+0  pooled_MeCP2Mut     mean_rnorm_250917         5  0.861701  0.995140  0.295998      57.446737
+1  pooled_MeCP2Mut   mean_rnorm_fall2025         7  0.961799  0.999271  0.115289      11.601758
+2  pooled_MeCP2Mut  mean_rnorm_adult_all         8  1.000000  1.000000  0.000006       0.004307
+3  pooled_MeCP2Mut      mean_norm_250917         5  0.827443  0.995364  0.289369      53.819221
+4  pooled_MeCP2Mut    mean_norm_fall2025         7  0.817252  0.998806  0.147150      21.019545
+5  pooled_MeCP2Mut   mean_norm_adult_all         8  0.843840  0.999344  0.108458      29.972099
+done
+EXIT 0 2026-12-19T19:26:54Z

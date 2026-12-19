@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/chipseeker/code/summit_qc.py", line 39, in <module>
+    rows.append(dict(source="workbook", label=lab, cls=c, n=len(g), window_401=int((g.width == 401).sum()),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 251, in wrapper
+    raise TypeError(f"cannot convert the series to {converter}")
+TypeError: cannot convert the series to <class 'int'>

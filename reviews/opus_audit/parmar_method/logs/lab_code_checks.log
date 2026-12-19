@@ -1,0 +1,51 @@
+Sat Dec 19 20:43:39 UTC 2026
+CMD: diff cut-run-repo/scripts/bigwig_normalization.r pipeline-scripts/media_normalization/backup_backupnormalization.r
+4c4
+< dir<-"../example_data/"
+---
+> dir<-"/media/rs_256/normalization/"
+6,18c6,8
+< cat("Enter the number of BigWigs: ")
+< num_bw <- readLines("stdin", n=1)
+< num_bw <- as.integer(num_bw)
+< samples <- c()
+< for (i in 1 : num_bw)
+< {
+< 	cat("Enter BigWig number ", i, " without .bw : ")
+< 	samples <- append(samples, readLines("stdin", n=1))
+< 	cat("\n")
+< }
+< cat(samples)
+< # sample prefix and chromosome name lists
+< cat("\n")
+---
+> 
+> # sample prefix and chromosome name list
+> samples<-c("H2AK119ubCtrl1","H2AK119ubCtrl2", "H2AK119ubCtrl3", "H2AK119ubCtrl4", "H2AK119ubCtrl5", "H2AK119ubCtrl6","H2AK119ubMut1", "H2AK119ubMut2", "H2AK119ubMut3", "H2AK119ubMut4", "H2AK119ubMut5", "H2AK119ubMut6")
+exit 1
+
+CMD: diff -rq repos copy vs /data2/rs_256 copy of cut-run-repo
+Only in /data2/codex/repos/mariner_hi-c/lab/cut-run-repo: .DS_Store
+
+CMD: grep -n quantile/nf/round in bigwig_normalization.r
+59:#combine controls and find local maxima
+132:z<-apply(covgf,2,function(x) quantile(x,.99))
+136:nf<-z/z[1]
+170:  sbw@elementMetadata$score<-round(mcols(sbw)$score / nf[s],2) #two-step normalization!
+
+CMD: grep -n 2001 / range(2000) in tally scripts
+/data2/codex/repos/mariner_hi-c/lab/cut-run-repo/scripts/count_features_ctrlmut.py:27:    # Iterate over chunks of 2000 columns
+/data2/codex/repos/mariner_hi-c/lab/cut-run-repo/scripts/count_features_ctrlmut.py:29:        end_idx = min(start_idx + 2001, len(df.columns))
+/data2/rs_256/hic/cool/mariner_hi-c/lab/pipeline-scripts/media_ap_tests/tally_signal_ctrlmut.py:27:    # Iterate over chunks of 2000 columns
+/data2/rs_256/hic/cool/mariner_hi-c/lab/pipeline-scripts/media_ap_tests/tally_signal_ctrlmut.py:29:        end_idx = min(start_idx + 2001, len(df.columns))
+
+CMD: grep -n computeMatrix flags in apQuant.sh and apQuantGenotype.sh
+/data2/rs_256/genomewide_plots/apQuant.sh:83:	--outFileNameMatrix ${directory}/${modification}.tab
+/data2/rs_256/genomewide_plots/apQuant.sh-84-	--missingDataAsZero --skipZeros
+--
+/data2/rs_256/genomewide_plots/apQuantGenotype.sh:73:    --outFileNameMatrix "${directory}/${modification}.tab" \
+/data2/rs_256/genomewide_plots/apQuantGenotype.sh-74-    --outFileSortedRegions "${directory}/${modification}.bed" \
+
+CMD: python -m py_compile repo count_features_ctrlmut.py (copy in scratch)
+Sorry: TabError: inconsistent use of tabs and spaces in indentation (cfc_check.py, line 85)exit 0
+Sat Dec 19 20:43:39 UTC 2026

@@ -1,0 +1,75 @@
+Sat Dec 19 20:30:37 UTC 2026
+cmd: python code/phenotype_check.py
+         core_all  flank_all  core_dedup  flank_dedup  mapped_reads
+library                                                            
+ctrl1          10        270           7          155      42488994
+mut1           11        229           4           51      46781852
+ctrl2          15        222           7           79      41067046
+mut2            6        105           2           35      31118470
+ctrl3          20        256           4           37      51194288
+mut3            3        165           2           65      23906110
+ctrl4           9         73           4           31      13815190
+mut4            3         84           1           34      15481306
+counts      test                     ref  core  flank  ref_core  ref_flank    OR    lo    hi
+   all mut1+mut2       ctrl2+ctrl3+ctrl4    17    334        44        551 0.638 0.336 1.161
+   all     ctrl1       ctrl2+ctrl3+ctrl4    10    270        44        551 0.464 0.205 0.954
+   all mut1+mut2 ctrl1+ctrl2+ctrl3+ctrl4    17    334        54        821 0.774 0.414 1.380
+   all mut3+mut4 ctrl1+ctrl2+ctrl3+ctrl4     6    249        54        821 0.367 0.127 0.865
+   all mut3+mut4       ctrl2+ctrl3+ctrl4     6    249        44        551 0.302 0.104 0.724
+   all      mut1                   ctrl1    11    229        10        270 1.296 0.490 3.472
+   all      mut2                   ctrl2     6    105        15        222 0.846 0.261 2.390
+   all      mut3                   ctrl3     3    165        20        256 0.233 0.044 0.805
+   all      mut4                   ctrl4     3     84         9         73 0.292 0.049 1.226
+ dedup mut1+mut2       ctrl2+ctrl3+ctrl4     6     86        15        147 0.685 0.210 1.955
+ dedup     ctrl1       ctrl2+ctrl3+ctrl4     7    155        15        147 0.444 0.149 1.196
+ dedup mut1+mut2 ctrl1+ctrl2+ctrl3+ctrl4     6     86        22        302 0.958 0.308 2.537
+ dedup mut3+mut4 ctrl1+ctrl2+ctrl3+ctrl4     3     99        22        302 0.417 0.078 1.431
+ dedup mut3+mut4       ctrl2+ctrl3+ctrl4     3     99        15        147 0.298 0.054 1.093
+ dedup      mut1                   ctrl1     4     51         7        155 1.732 0.357 7.144
+ dedup      mut2                   ctrl2     2     35         7         79 0.647 0.063 3.633
+ dedup      mut3                   ctrl3     2     65         4         37 0.288 0.025 2.120
+ dedup      mut4                   ctrl4     1     34         4         31 0.232 0.004 2.514
+    counts         contrast  n_gain  mean_gain  mean_loss  mean_other  gain_minus_other
+  frag_all    p1 mut1-ctrl1    5190      0.388      0.010       0.074             0.314
+  frag_all    p2 mut2-ctrl2    5190      0.418     -0.265       0.017             0.401
+  frag_all    p3 mut3-ctrl3    5190      0.231     -0.303       0.012             0.219
+  frag_all    p4 mut4-ctrl4    5190      0.217     -0.024       0.017             0.200
+  frag_all null ctrl2-ctrl1    5190     -0.032      0.126       0.007            -0.038
+  frag_all null ctrl3-ctrl1    5190     -0.023     -0.013      -0.023             0.000
+  frag_all null ctrl3-ctrl2    5190      0.019     -0.124      -0.019             0.038
+  frag_all   null mut2-mut1    5190      0.008     -0.114      -0.036             0.045
+  frag_all        mut3-mut1    5190     -0.119     -0.173      -0.011            -0.108
+  frag_all        mut3-mut2    5190     -0.130     -0.080       0.020            -0.150
+  frag_all cross mut1-ctrl2    5190      0.410     -0.134       0.056             0.354
+  frag_all cross mut1-ctrl3    5190      0.400      0.002       0.085             0.315
+  frag_all cross mut2-ctrl1    5190      0.388     -0.123       0.028             0.360
+  frag_all cross mut2-ctrl3    5190      0.401     -0.131       0.040             0.362
+frag_dedup    p1 mut1-ctrl1    5190      0.320     -0.022       0.057             0.263
+frag_dedup    p2 mut2-ctrl2    5190      0.355     -0.276       0.007             0.348
+frag_dedup    p3 mut3-ctrl3    5190      0.250     -0.217       0.032             0.217
+frag_dedup    p4 mut4-ctrl4    5190      0.211     -0.031       0.034             0.177
+frag_dedup null ctrl2-ctrl1    5190     -0.047      0.088      -0.004            -0.043
+frag_dedup null ctrl3-ctrl1    5190     -0.057     -0.103      -0.049            -0.008
+frag_dedup null ctrl3-ctrl2    5190     -0.000     -0.176      -0.034             0.034
+frag_dedup   null mut2-mut1    5190      0.009     -0.122      -0.029             0.039
+frag_dedup        mut3-mut1    5190     -0.073     -0.170      -0.009            -0.064
+frag_dedup        mut3-mut2    5190     -0.083     -0.072       0.016            -0.099
+frag_dedup cross mut1-ctrl2    5190      0.365     -0.113       0.059             0.306
+frag_dedup cross mut1-ctrl3    5190      0.374      0.076       0.103             0.271
+frag_dedup cross mut2-ctrl1    5190      0.309     -0.180       0.006             0.304
+frag_dedup cross mut2-ctrl3    5190      0.367     -0.065       0.057             0.310
+    counts library  corr_with_p4_axis  corr_with_p4_axis_ubgain_only
+  frag_all   ctrl1             -0.294                         -0.321
+  frag_all    mut1              0.321                          0.337
+  frag_all   ctrl2             -0.292                         -0.329
+  frag_all    mut2              0.239                          0.281
+  frag_all   ctrl3             -0.245                         -0.283
+  frag_all    mut3              0.152                          0.216
+frag_dedup   ctrl1             -0.295                         -0.344
+frag_dedup    mut1              0.360                          0.398
+frag_dedup   ctrl2             -0.328                         -0.384
+frag_dedup    mut2              0.290                          0.348
+frag_dedup   ctrl3             -0.333                         -0.378
+frag_dedup    mut3              0.205                          0.275
+exit 0
+Sat Dec 19 20:30:42 UTC 2026

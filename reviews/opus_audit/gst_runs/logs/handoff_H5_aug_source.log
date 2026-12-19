@@ -1,0 +1,20 @@
+cmd: Rscript code/handoff_param.R /data2/codex /data2/codex/work/scratch/opus_audit/gst_runs/handoff/H5_aug_source '/data2/codex/work/scratch/opus_audit/gst_runs/aug_annotated.tsv.gz' source '' ; 2026-12-19 20:07:07 UTC
+GST table: /data2/codex/work/scratch/opus_audit/gst_runs/aug_annotated.tsv.gz  tie rule: source 
+GST assigned symbols 11229
+DNA interval records 20991, coordinated 6597, ambiguous-symbol records 42
+DNA unique symbols 20949, coordinated 6580. Both assays measured 9363
+                                         population
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+                        comparison a_and_b a_only b_only neither    n        OR
+ GST nearest gain x CG coordinated     240    261   3528    5334 9363 1.3901777
+     Any GST gain x CG coordinated     729    745   3039    4850 9363 1.5615126
+         Neuronal x CG coordinated    1017   1644   2751    3951 9363 0.8884669
+       Neuronal x GST nearest gain     158   2503    343    6359 9363 1.1702411
+     CI_lo     CI_hi      p_value
+ 1.1556925 1.6717979 3.673538e-04
+ 1.3942578 1.7490336 6.208043e-15
+ 0.8093368 0.9751333 1.241998e-02
+ 0.9575286 1.4254690 1.146177e-01

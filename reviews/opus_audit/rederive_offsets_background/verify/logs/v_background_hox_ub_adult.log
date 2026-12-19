@@ -1,0 +1,44 @@
+# /data2/codex/work/environments/astra/bin/python -I code/v_background_hox.py results/counts_ub_adult.tsv results/ub_adult
+start 2026-12-19T19:45:49Z
+t_D 0.030732 t_U 0.698570 t_hox 0.0003735
+           library       date  readable       sD       sU       sH
+H2AK119ubLateCtrl1 2023-09-27  27275201 0.077201 0.516876 0.001493
+H2AK119ubLateCtrl2 2024-01-03  17054556 0.097512 0.515363 0.001901
+H2AK119ubLateCtrl3 2024-07-25  17295366 0.092317 0.484194 0.001904
+H2AK119ubLateCtrl4 2024-07-25  16866492 0.101078 0.455276 0.002237
+H2AK119ubLateCtrl5 2025-05-14  14516566 0.083849 0.488984 0.001855
+H2AK119ubLateCtrl6 2025-05-14  12894033 0.093739 0.469914 0.002135
+ H2AK119ubLateMut1 2023-09-27  17646694 0.071926 0.469685 0.001014
+ H2AK119ubLateMut2 2024-01-03  14883991 0.082264 0.447516 0.001228
+ H2AK119ubLateMut3 2024-07-25  23812144 0.088448 0.415078 0.001465
+ H2AK119ubLateMut4 2024-07-25  20069505 0.084383 0.417014 0.001325
+ H2AK119ubLateMut5 2025-05-14  13591905 0.078691 0.435956 0.001152
+ H2AK119ubLateMut6 2025-05-14  11083674 0.081166 0.434337 0.001242
+date 2023-09-27 0.0508
+date 2024-01-03 -0.0545
+date 2024-07-25 0.0164
+date 2025-05-14 -0.0156
+date-level SD 0.045 SE 0.0225
+               pooling   Y_ctrl    Y_mut  log2_mut_over_ctrl
+mean_of_library_shares 0.099346 0.099105           -0.003506
+         summed_counts 0.096599 0.100622            0.058867
+      date_paired_mean      NaN      NaN           -0.000731
+log2 sD mut/ctrl (first-order term) -0.1645; pure-background b_ctrl 0.6992 b_mut 0.6250
+pure-background point: exact -0.0035 first-order -0.0027
+equal b=0.050: exact -0.1675 (first-order -0.1645)
+equal b=0.100: exact -0.1706 (first-order -0.1645)
+equal b=0.300: exact -0.1843 (first-order -0.1645)
+equal b=0.500: exact -0.2004 (first-order -0.1645)
+equal b=0.699: exact -0.2195 (first-order -0.1645)
+error range over b in [0.1, pure-background bound] (ctrl bound 0.699, mut bound 0.625): -0.340 to 0.333
+  max |error| where |log2(bc/bm)|<=0.6: 0.173
+      date  pair  e_hox_ctrl  e_hox_mut  raw_log2  R_hox  R_quiet     adj  quiet_raw_log2
+2023-09-27     1      3.9963     2.7163   -0.5570 0.5728   1.2597 -1.1370         -0.1381
+2024-01-03     2      5.0899     3.2869   -0.6309 0.5591   1.3703 -1.2932         -0.2036
+2024-07-25     3      5.0978     3.9229   -0.3780 0.7133   1.3224 -0.8906         -0.2222
+2024-07-25     4      5.9903     3.5465   -0.7562 0.5103   1.1573 -1.1813         -0.1266
+2025-05-14     5      4.9676     3.0844   -0.6876 0.5254   1.2530 -1.2540         -0.1656
+2025-05-14     6      5.7177     3.3248   -0.7822 0.4928   1.1556 -1.2296         -0.1136
+mean adj -1.1643; n negative 6/6; mean raw -0.6320; dilution-null Hox-minus-quiet -0.4703
+end 2026-12-19T19:45:50Z
+exit 0

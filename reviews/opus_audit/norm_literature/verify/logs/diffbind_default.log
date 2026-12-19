@@ -1,0 +1,105 @@
+DiffBind 3.16.0 
+$method
+DBA$config$AnalysisMethod
+
+$normalize
+DBA_NORM_DEFAULT
+
+$library
+DBA_LIBSIZE_DEFAULT
+
+$background
+[1] FALSE
+
+$spikein
+[1] FALSE
+
+$offsets
+[1] FALSE
+
+   1: function (pv, method = DBA_ALL_METHODS, libSizes = PV_LIBSIZE_FULL, 
+   3:     background = FALSE, offsets = FALSE, spikein = FALSE, libFun = PV_NORM_LIBFUN, 
+ 155:                   normalize <- PV_NORM_LIB
+ 173:                 if (libSizes == DBA_LIBSIZE_FULL) {
+ 190:         if (libSizes == PV_LIBSIZE_FULL) {
+ 239:         if (normalize == PV_NORM_LIB) {
+DBA_NORM_DEFAULT = default ; DBA_NORM_LIB = lib ; DBA_LIBSIZE_DEFAULT = default ; DBA_LIBSIZE_FULL = full 
+---- pv.normalize lines 130-200 ----
+ 130:                 call. = FALSE)
+ 131:         }
+ 132:     }
+ 133:     else {
+ 134:         stop("offsets must be a logical, matrix, or SummarizedExperiment", 
+ 135:             call. = FALSE)
+ 136:     }
+ 137:     if (dobackground) {
+ 138:         norm.background <- pv.getBackground(pv, background, spikein)
+ 139:         binned <- norm.background$binned
+ 140:         bin.size <- norm.background$bin.size
+ 141:         back.calc <- norm.background$back.calc
+ 142:     }
+ 143:     else {
+ 144:         binned <- pv$norm$background$binned
+ 145:         bin.size <- pv$norm$background$bin.size
+ 146:         back.calc <- pv$norm.background$back.calc
+ 147:     }
+ 148:     if (length(normalize) == 1) {
+ 149:         if (normalize == PV_NORM_DEFAULT) {
+ 150:             if (method == DBA_EDGER) {
+ 151:                 normalize <- PV_NORM_TMM
+ 152:             }
+ 153:             else if (method == DBA_DESEQ2) {
+ 154:                 if (norm$lib.method != "Reads in peaks") {
+ 155:                   normalize <- PV_NORM_LIB
+ 156:                 }
+ 157:                 else {
+ 158:                   normalize <- PV_NORM_RLE
+ 159:                 }
+ 160:             }
+ 161:         }
+ 162:         else if (normalize == PV_NORM_NATIVE) {
+ 163:             if (method == DBA_EDGER) {
+ 164:                 normalize <- PV_NORM_TMM
+ 165:             }
+ 166:             else if (method == DBA_DESEQ2) {
+ 167:                 normalize <- PV_NORM_RLE
+ 168:             }
+ 169:         }
+ 170:         if (normalize == DBA_NORM_TMM || normalize == DBA_NORM_RLE || 
+ 171:             doOffsets == TRUE) {
+ 172:             if (is(libSizes, "character")) {
+ 173:                 if (libSizes == DBA_LIBSIZE_FULL) {
+ 174:                   libSizes <- DBA_LIBSIZE_PEAKREADS
+ 175:                 }
+ 176:             }
+ 177:         }
+ 178:         norm$lib.method <- libSizes
+ 179:         norm$background <- FALSE
+ 180:     }
+ 181:     if (is.null(back.calc)) {
+ 182:         back.calc <- ""
+ 183:     }
+ 184:     if (length(libSizes) == ncol(pv$class)) {
+ 185:         norm$lib.calc <- "User supplied"
+ 186:         norm$lib.sizes <- libSizes
+ 187:         norm$lib.method <- PV_LIBSIZE_USER
+ 188:     }
+ 189:     else if (length(libSizes) == 1) {
+ 190:         if (libSizes == PV_LIBSIZE_FULL) {
+ 191:             norm$lib.calc <- "Full library"
+ 192:             norm$lib.sizes <- as.numeric(pv$class[PV_READS, ])
+ 193:         }
+ 194:         else if (libSizes == PV_LIBSIZE_PEAKREADS) {
+ 195:             norm$lib.calc <- "Reads in peaks"
+ 196:             norm$lib.sizes <- pv.readsInPeaks(pv, bSubControl = bSubControl, 
+ 197:                 filter = filter, filterFun = filterFun)
+ 198:         }
+ 199:         else if (libSizes == PV_LIBSIZE_CHRREADS) {
+ 200:             norm$lib.calc <- "Reads in Background"
+---- default AnalysisMethod in dba() config ----
+data.frame(AnalysisMethod = DBA_DESEQ2, th = 0.05, DataType = DBA_DATA_GRANGES, 
+    RunParallel = TRUE, minQCth = 15, fragmentSize = 125, bCorPlot = FALSE, 
+    reportInit = "DBA", bUsePval = FALSE, design = TRUE, doBlacklist = TRUE, 
+    doGreylist = TRUE)
+DBA_DESEQ2 = DESeq2 ; DBA_EDGER = edgeRGLM 
+

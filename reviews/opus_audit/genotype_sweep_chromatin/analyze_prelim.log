@@ -1,0 +1,281 @@
+Sat Dec 19 19:25:45 UTC 2026
+command: python analyze.py (before FASTQ counts)
+k_raw 6.245; k_col Polycomb factors 21.278; k_col histone 7.241
+iteration 0: flagged controls ['H2AZ_adult_ctrl5']
+iteration 1: flagged controls ['H2AZ_adult_ctrl5']
+                        library                        group  label  core  flank_B   retA   retB  retB_lo  retB_hi       stateA       stateB                 flag  atoh1_ratio             atoh1_call
+                     ATAC_ctrl1            ATAC|adult|counts   ctrl    38      213   0.99  0.771    0.505     1.16       intact       intact                              3.06           cre_neg_like
+                     ATAC_ctrl2            ATAC|adult|counts   ctrl    42      158  0.819    1.3    0.857     1.94       intact       intact                              3.09           cre_neg_like
+                     ATAC_ctrl3            ATAC|adult|counts   ctrl    43      193   1.78   1.04    0.689     1.54       intact       intact                              4.29           cre_neg_like
+                     ATAC_ctrl4            ATAC|adult|counts   ctrl    21       83   1.15   1.19    0.677     2.01       intact       intact                              3.99           cre_neg_like
+                     ATAC_ctrl5            ATAC|adult|counts   ctrl    17       57   1.02   1.42    0.751     2.55       intact       intact                              4.48           cre_neg_like
+                     ATAC_ctrl6            ATAC|adult|counts   ctrl     8       75  0.378  0.466    0.191    0.994      deleted   unresolved      partly_resolved          2.9           cre_neg_like
+                      ATAC_mut1            ATAC|adult|counts    mut    28      222   0.55  0.581    0.365    0.899   unresolved   unresolved           too_sparse         5.43           cre_neg_like
+                      ATAC_mut2            ATAC|adult|counts    mut     8       99  0.233  0.372    0.154    0.783      deleted      deleted                              13.3               cre_like
+                      ATAC_mut3            ATAC|adult|counts    mut     2       75  0.093  0.123   0.0145    0.468      deleted      deleted                                13               cre_like
+                      ATAC_mut4            ATAC|adult|counts    mut     3       83  0.148  0.167   0.0333    0.515      deleted      deleted                              15.6               cre_like
+                      ATAC_mut5            ATAC|adult|counts    mut     3       67   0.18  0.206   0.0411    0.642      deleted      deleted                              12.7               cre_like
+                      ATAC_mut6            ATAC|adult|counts    mut     1       92 0.0538 0.0501  0.00125    0.291      deleted      deleted                              13.3               cre_like
+CTCF_NEB_260417_i31_adult_ctrl2            CTCF|adult|bigwig   ctrl    12       58  0.851   0.89    0.319     2.53   unresolved   unresolved           too_sparse          1.9           cre_neg_like
+CTCF_PCI_260417_i25_adult_ctrl1            CTCF|adult|bigwig   ctrl    10       43   1.18   1.12    0.395     3.14   unresolved   unresolved           too_sparse         1.95           cre_neg_like
+ CTCF_NEB_260417_i32_adult_mut2            CTCF|adult|bigwig    mut     3       51   0.23   0.27   0.0497    0.968   unresolved   unresolved           too_sparse         15.1               cre_like
+ CTCF_PCI_260417_i26_adult_mut1            CTCF|adult|bigwig    mut     1       41  0.112  0.112  0.00265    0.746      deleted      deleted                                10               cre_like
+    DNMT3A_260430_i14_adult_mut          DNMT3A|adult|bigwig    mut     0       12    NaN    NaN      NaN      NaN no_reference no_reference no_same_mark_control         7.46                       
+      EZH2_260430_i1_adult_ctrl            EZH2|adult|bigwig   ctrl     5       23  0.556  0.625     0.14     2.58   unresolved   unresolved           too_sparse         2.99           cre_neg_like
+    EZH2_260522_i29_adult_ctrl1            EZH2|adult|bigwig   ctrl     5        9   2.41   2.57    0.521     11.6       intact       intact                              1.76           cre_neg_like
+    EZH2_260522_i31_adult_ctrl2            EZH2|adult|bigwig   ctrl     3       14  0.833  0.686    0.106     3.27   unresolved   unresolved           too_sparse         2.38           cre_neg_like
+       EZH2_260430_i2_adult_mut            EZH2|adult|bigwig    mut     1       20  0.159  0.177  0.00397     1.36   unresolved   unresolved           too_sparse         14.3               cre_like
+     EZH2_260522_i30_adult_mut1            EZH2|adult|bigwig    mut     0       13      0      0        0     1.37   unresolved   unresolved           too_sparse         15.9               cre_like
+     EZH2_260522_i32_adult_mut2            EZH2|adult|bigwig    mut     1       10  0.402  0.354  0.00758     2.97   unresolved   unresolved           too_sparse         10.5               cre_like
+       GST_260404_i17_P12_ctrl1         GST-MeCP2|P12|counts   ctrl    65      254  0.917  0.941    0.618     1.44       intact       intact                              3.69           cre_neg_like
+       GST_260404_i19_P12_ctrl2         GST-MeCP2|P12|counts   ctrl    56      206   1.09   1.06    0.696     1.62       intact       intact                              2.67           cre_neg_like
+        GST_260404_i18_P12_mut1         GST-MeCP2|P12|counts    mut     8      155  0.187  0.196   0.0811    0.412      deleted      deleted                              11.7               cre_like
+        GST_260404_i20_P12_mut2         GST-MeCP2|P12|counts    mut     6      209  0.114  0.109   0.0387    0.251      deleted      deleted                              11.4               cre_like
+       GST_260226_i27_P13_ctrl1         GST-MeCP2|P13|counts   ctrl    25      115  0.908  0.885    0.516     1.48       intact       intact                              2.62           cre_neg_like
+       GST_260226_i29_P13_ctrl2         GST-MeCP2|P13|counts   ctrl    20       62   1.41   1.43    0.778     2.56       intact       intact                              1.81           cre_neg_like
+       GST_260226_i31_P13_ctrl3         GST-MeCP2|P13|counts   ctrl    20       94  0.894  0.868     0.48     1.51       intact       intact                              2.62           cre_neg_like
+       GST_260226_i33_P13_ctrl4         GST-MeCP2|P13|counts   ctrl    23       80   1.35   1.26    0.714     2.17       intact       intact                              3.19           cre_neg_like
+       GST_260226_i35_P13_ctrl5         GST-MeCP2|P13|counts   ctrl    19       98    0.7  0.773    0.423     1.36   unresolved   unresolved           too_sparse         2.98           cre_neg_like
+        GST_260226_i28_P13_mut1         GST-MeCP2|P13|counts    mut     4       91  0.177  0.184   0.0482    0.506      deleted      deleted                              9.75               cre_like
+        GST_260226_i30_P13_mut2         GST-MeCP2|P13|counts    mut     6      101  0.251  0.249   0.0872    0.584      deleted      deleted                              11.2               cre_like
+        GST_260226_i32_P13_mut3         GST-MeCP2|P13|counts    mut     4       83  0.203  0.202   0.0528    0.557      deleted      deleted                              10.6               cre_like
+        GST_260226_i34_P13_mut4         GST-MeCP2|P13|counts    mut     3       84  0.148   0.15   0.0298    0.468      deleted      deleted                              8.97               cre_like
+        GST_260226_i36_P13_mut5         GST-MeCP2|P13|counts    mut     8      115  0.291  0.292     0.12    0.621      deleted      deleted                              11.9               cre_like
+     GST_250724_i41_adult_ctrl1       GST-MeCP2|adult|counts   ctrl    13       73  0.862  0.782    0.388     1.47   unresolved   unresolved           too_sparse         3.04           cre_neg_like
+     GST_250724_i43_adult_ctrl2       GST-MeCP2|adult|counts   ctrl     9       64  0.715   0.61    0.262     1.27   unresolved   unresolved           too_sparse         2.38           cre_neg_like
+      GST_250917_i1_adult_ctrl1       GST-MeCP2|adult|counts   ctrl    18       79   1.09   1.02    0.561     1.78       intact       intact                              2.96           cre_neg_like
+      GST_250917_i3_adult_ctrl2       GST-MeCP2|adult|counts   ctrl    14       69  0.911  0.901    0.457     1.67       intact       intact                              3.08           cre_neg_like
+      GST_250917_i5_adult_ctrl3       GST-MeCP2|adult|counts   ctrl    36      131   1.32   1.29    0.829     1.97       intact       intact                              3.51           cre_neg_like
+      GST_250917_i7_adult_ctrl4       GST-MeCP2|adult|counts   ctrl    27      130  0.859  0.918    0.562     1.46       intact       intact                              3.44           cre_neg_like
+      GST_250917_i9_adult_ctrl5       GST-MeCP2|adult|counts   ctrl    32      109   1.21   1.38    0.868     2.16       intact       intact                               4.1           cre_neg_like
+     GST_260404_i21_adult_ctrl1       GST-MeCP2|adult|counts   ctrl    28      138  0.873  0.892    0.551     1.41       intact       intact                               2.3           cre_neg_like
+      GST_250724_i42_adult_mut1       GST-MeCP2|adult|counts    mut     0       35      0      0        0    0.504      deleted      deleted                              9.67               cre_like
+      GST_250724_i44_adult_mut2       GST-MeCP2|adult|counts    mut     4       61  0.296  0.294   0.0766    0.808   unresolved   unresolved           too_sparse         9.72               cre_like
+      GST_250917_i10_adult_mut5       GST-MeCP2|adult|counts    mut     2       95 0.0981 0.0943   0.0112    0.357      deleted      deleted                              11.8               cre_like
+       GST_250917_i2_adult_mut1       GST-MeCP2|adult|counts    mut     1       51 0.0858 0.0878  0.00217     0.52      deleted      deleted                              9.34               cre_like
+       GST_250917_i4_adult_mut2       GST-MeCP2|adult|counts    mut     3      110  0.127  0.122   0.0246    0.374      deleted      deleted                              13.4               cre_like
+       GST_250917_i6_adult_mut3       GST-MeCP2|adult|counts    mut     9      130  0.335   0.31    0.136    0.624      deleted      deleted                              13.6               cre_like
+       GST_250917_i8_adult_mut4       GST-MeCP2|adult|counts    mut     5      126  0.168  0.178    0.056    0.436      deleted      deleted                              15.8               cre_like
+      GST_260404_i22_adult_mut1       GST-MeCP2|adult|counts    mut     5      115  0.167  0.195   0.0612    0.479      deleted      deleted                              7.72               cre_like
+         H2AK119ub_WTdev_early1   H2AK119ub_WTdev|P12|counts wt_dev     2       36  0.348   0.35   0.0384     1.54   unresolved   unresolved           too_sparse         9.46                       
+         H2AK119ub_WTdev_early2   H2AK119ub_WTdev|P12|counts wt_dev    11       48   1.97   2.18    0.829     5.55       intact       intact                              8.24                       
+         H2AK119ub_WTdev_early3   H2AK119ub_WTdev|P12|counts wt_dev     7       56   0.88  0.868     0.29     2.33   unresolved   unresolved           too_sparse           14                       
+         H2AK119ub_WTdev_early4   H2AK119ub_WTdev|P12|counts wt_dev     5       41  0.949  0.854    0.236     2.54   unresolved   unresolved           too_sparse         9.92                       
+          H2AK119ub_WTdev_late1 H2AK119ub_WTdev|adult|counts wt_dev     4       62  0.725  0.686    0.166     2.13   unresolved   unresolved           too_sparse         14.6                       
+          H2AK119ub_WTdev_late2 H2AK119ub_WTdev|adult|counts wt_dev    10       84   1.56   1.58    0.613     3.87       intact       intact                              19.3                       
+          H2AK119ub_WTdev_late3 H2AK119ub_WTdev|adult|counts wt_dev     8      105  0.827  0.808    0.294     2.04   unresolved   unresolved           too_sparse         53.2                       
+          H2AK119ub_WTdev_late4 H2AK119ub_WTdev|adult|counts wt_dev     4       45  0.931   1.01    0.243     3.19   unresolved   unresolved           too_sparse         19.5                       
+            H2AK119ubEarlyCtrl1         H2AK119ub|P12|counts   ctrl    15       75   1.49   1.51    0.724        3       intact       intact                              8.46           cre_neg_like
+            H2AK119ubEarlyCtrl2         H2AK119ub|P12|counts   ctrl     7       64  0.693  0.701    0.255     1.67   unresolved   unresolved           too_sparse         7.81           cre_neg_like
+            H2AK119ubEarlyCtrl3         H2AK119ub|P12|counts   ctrl     9       72  0.843  0.815    0.333      1.8   unresolved   unresolved           too_sparse         7.54           cre_neg_like
+            H2AK119ubEarlyCtrl4         H2AK119ub|P12|counts   ctrl    20      135      1   1.01    0.522     1.91       intact       intact                              9.33           cre_neg_like
+             H2AK119ubEarlyMut1         H2AK119ub|P12|counts    mut     2      116   0.11  0.117   0.0136    0.458      deleted      deleted                              28.2               cre_like
+             H2AK119ubEarlyMut2         H2AK119ub|P12|counts    mut     1       56  0.122  0.121  0.00296     0.74      deleted      deleted                              31.4               cre_like
+             H2AK119ubEarlyMut3         H2AK119ub|P12|counts    mut     3       57  0.319  0.357   0.0691     1.17   unresolved   unresolved           too_sparse         28.3               cre_like
+             H2AK119ubEarlyMut4         H2AK119ub|P12|counts    mut     0       35      0      0        0    0.786      deleted      deleted                                33               cre_like
+             H2AK119ubLateCtrl1       H2AK119ub|adult|counts   ctrl    29      158    1.2   1.35    0.813     2.18       intact       intact                              14.4           cre_neg_like
+             H2AK119ubLateCtrl2       H2AK119ub|adult|counts   ctrl    19       84   1.62   1.66    0.904     2.93       intact       intact                              16.7           cre_neg_like
+             H2AK119ubLateCtrl3       H2AK119ub|adult|counts   ctrl    11      132  0.482  0.514    0.241        1   unresolved   unresolved           too_sparse         38.6               cre_like
+             H2AK119ubLateCtrl4       H2AK119ub|adult|counts   ctrl    13       82   1.09   1.09    0.533     2.07       intact       intact                              20.2           cre_neg_like
+             H2AK119ubLateCtrl5       H2AK119ub|adult|counts   ctrl    16      127  0.906  0.829    0.439     1.48       intact   unresolved      partly_resolved         16.7           cre_neg_like
+             H2AK119ubLateCtrl6       H2AK119ub|adult|counts   ctrl    14      110  0.993  0.843    0.427     1.56       intact   unresolved      partly_resolved           20           cre_neg_like
+              H2AK119ubLateMut1       H2AK119ub|adult|counts    mut     1       75 0.0752 0.0906  0.00224    0.534      deleted      deleted                              24.4               cre_like
+              H2AK119ubLateMut2       H2AK119ub|adult|counts    mut     3       63  0.293  0.324   0.0639     1.02   unresolved   unresolved           too_sparse         27.9               cre_like
+              H2AK119ubLateMut3       H2AK119ub|adult|counts    mut     6      121  0.284  0.337    0.118    0.784      deleted      deleted                              38.6               cre_like
+              H2AK119ubLateMut4       H2AK119ub|adult|counts    mut     3       86  0.202  0.237   0.0471    0.739      deleted      deleted                              41.4               cre_like
+              H2AK119ubLateMut5       H2AK119ub|adult|counts    mut     1       79 0.0838  0.086  0.00213    0.506      deleted      deleted                                29               cre_like
+              H2AK119ubLateMut6       H2AK119ub|adult|counts    mut     1       68 0.0967 0.0999  0.00247    0.591      deleted      deleted                              31.2               cre_like
+             H2AZac_early_ctrl1            H2AZac|P12|counts   ctrl    20      122   1.59   0.87    0.455     1.63       intact       intact                              10.5 marker_not_informative
+             H2AZac_early_ctrl2            H2AZac|P12|counts   ctrl     7       61  0.459   0.59    0.215      1.4   unresolved   unresolved           too_sparse         24.4 marker_not_informative
+             H2AZac_early_ctrl3            H2AZac|P12|counts   ctrl    13       59  0.958    1.3    0.602     2.66       intact       intact                              21.1 marker_not_informative
+             H2AZac_early_ctrl4            H2AZac|P12|counts   ctrl    16       71   1.11   1.36    0.671     2.66       intact       intact                              20.1 marker_not_informative
+              H2AZac_early_mut1            H2AZac|P12|counts    mut     3       73  0.204   0.23   0.0448     0.74      deleted      deleted                              19.8 marker_not_informative
+              H2AZac_early_mut2            H2AZac|P12|counts    mut     2       54  0.164  0.207   0.0238    0.828      deleted   unresolved      partly_resolved         27.8 marker_not_informative
+              H2AZac_early_mut3            H2AZac|P12|counts    mut     8      163  0.745  0.274     0.11    0.598   unresolved      deleted      partly_resolved         14.7 marker_not_informative
+              H2AZac_early_mut4            H2AZac|P12|counts    mut     3       61  0.244  0.275   0.0534    0.892      deleted   unresolved      partly_resolved         27.2 marker_not_informative
+              H2AZac_early_mut5            H2AZac|P12|counts    mut     2       61  0.165  0.183   0.0212    0.729      deleted      deleted                              27.5 marker_not_informative
+             H2AZac_adult_ctrl1          H2AZac|adult|counts   ctrl    11       43   1.32   1.29    0.577     2.69       intact       intact                               6.4           cre_neg_like
+             H2AZac_adult_ctrl2          H2AZac|adult|counts   ctrl    22      124   1.18  0.835    0.471     1.43       intact       intact                              8.76           cre_neg_like
+             H2AZac_adult_ctrl3          H2AZac|adult|counts   ctrl    26      108   1.68   1.26    0.729     2.12       intact       intact                              7.32           cre_neg_like
+             H2AZac_adult_ctrl4          H2AZac|adult|counts   ctrl     5       34  0.225  0.709    0.211     1.89      deleted   unresolved      partly_resolved         10.7           cre_neg_like
+             H2AZac_adult_ctrl5          H2AZac|adult|counts   ctrl    11       80  0.653  0.634    0.291     1.27   unresolved   unresolved           too_sparse         5.11           cre_neg_like
+             H2AZac_adult_ctrl6          H2AZac|adult|counts   ctrl    18       69   1.48   1.35    0.715     2.46       intact       intact                               6.3           cre_neg_like
+              H2AZac_adult_mut1          H2AZac|adult|counts    mut     3       62  0.279  0.238   0.0469    0.756   unresolved      deleted      partly_resolved         16.8               cre_like
+              H2AZac_adult_mut2          H2AZac|adult|counts    mut     7       45  0.556  0.766    0.283     1.78   unresolved   unresolved           too_sparse         19.2               cre_like
+              H2AZac_adult_mut3          H2AZac|adult|counts    mut     3       70  0.197  0.211   0.0417    0.666      deleted      deleted                              19.6               cre_like
+              H2AZac_adult_mut4          H2AZac|adult|counts    mut     0       33      0      0        0    0.597      deleted      deleted                              28.9               cre_like
+              H2AZac_adult_mut5          H2AZac|adult|counts    mut     6       82  0.418   0.36    0.125    0.854   unresolved   unresolved           too_sparse         19.3               cre_like
+              H2AZac_adult_mut6          H2AZac|adult|counts    mut     7      128  0.451  0.269    0.103    0.598   unresolved      deleted      partly_resolved         17.5               cre_like
+             H2AZub_early_ctrl1            H2AZub|P12|counts   ctrl    16      109  0.755   0.71    0.361     1.34   unresolved   unresolved           too_sparse         3.38           cre_neg_like
+             H2AZub_early_ctrl2            H2AZub|P12|counts   ctrl    18       92   1.01   1.06    0.549     1.96       intact       intact                              6.61           cre_neg_like
+             H2AZub_early_ctrl3            H2AZub|P12|counts   ctrl    17       81   1.21   1.16    0.591     2.18       intact       intact                              4.82           cre_neg_like
+             H2AZub_early_ctrl4            H2AZub|P12|counts   ctrl    15       69   1.11    1.2    0.591     2.33       intact       intact                              5.95           cre_neg_like
+              H2AZub_early_mut1            H2AZub|P12|counts    mut     5      127  0.235  0.209   0.0645    0.532      deleted      deleted                              14.2               cre_like
+              H2AZub_early_mut2            H2AZub|P12|counts    mut     2       68 0.0637  0.156   0.0182    0.615      deleted      deleted                              21.3               cre_like
+              H2AZub_early_mut3            H2AZub|P12|counts    mut     3       78  0.197  0.205   0.0402    0.652      deleted      deleted                              15.5               cre_like
+              H2AZub_early_mut4            H2AZub|P12|counts    mut     4       81  0.231  0.263   0.0677    0.737      deleted      deleted                              18.1               cre_like
+              H2AZub_early_mut5            H2AZub|P12|counts    mut     6       97  0.312  0.329    0.113    0.788      deleted      deleted                              18.8               cre_like
+             H2AZub_adult_ctrl1          H2AZub|adult|counts   ctrl    17      102  0.704  0.663    0.354     1.18   unresolved   unresolved           too_sparse         2.49           cre_neg_like
+             H2AZub_adult_ctrl2          H2AZub|adult|counts   ctrl    16       56   1.27   1.26    0.647     2.36       intact       intact                              3.35           cre_neg_like
+             H2AZub_adult_ctrl3          H2AZub|adult|counts   ctrl    19       65   1.18   1.31    0.704     2.34       intact       intact                              2.69           cre_neg_like
+             H2AZub_adult_ctrl4          H2AZub|adult|counts   ctrl    19       64   1.28   1.33    0.716     2.38       intact       intact                              2.37           cre_neg_like
+             H2AZub_adult_ctrl5          H2AZub|adult|counts   ctrl    21       88    1.1   1.03    0.575     1.78       intact       intact                              2.96           cre_neg_like
+             H2AZub_adult_ctrl6          H2AZub|adult|counts   ctrl    18       97  0.746  0.756    0.409     1.34   unresolved   unresolved           too_sparse         3.66           cre_neg_like
+              H2AZub_adult_mut1          H2AZub|adult|counts    mut     2       80 0.0945  0.107   0.0126    0.412      deleted      deleted                              13.4               cre_like
+              H2AZub_adult_mut2          H2AZub|adult|counts    mut     2       47  0.166  0.183   0.0212    0.717      deleted      deleted                              11.3               cre_like
+              H2AZub_adult_mut3          H2AZub|adult|counts    mut     0       57      0      0        0    0.293      deleted      deleted                              10.1               cre_like
+              H2AZub_adult_mut4          H2AZub|adult|counts    mut     1       69 0.0591 0.0622  0.00154    0.368      deleted      deleted                              13.7               cre_like
+              H2AZub_adult_mut5          H2AZub|adult|counts    mut     4       80  0.183  0.215    0.056    0.591      deleted      deleted                              13.9               cre_like
+              H2AZub_adult_mut6          H2AZub|adult|counts    mut     1       75 0.0497 0.0572  0.00142    0.337      deleted      deleted                              15.5               cre_like
+               H2AZ_early_ctrl1              H2AZ|P12|counts   ctrl    33      115   4.49   2.45      1.3     4.67       intact       intact                              12.1 marker_not_informative
+               H2AZ_early_ctrl2              H2AZ|P12|counts   ctrl     9       88  0.551  0.468    0.193     1.03   unresolved   unresolved           too_sparse           20 marker_not_informative
+               H2AZ_early_ctrl3              H2AZ|P12|counts   ctrl     3       49  0.214  0.294   0.0566    0.972      deleted   unresolved      partly_resolved         24.1 marker_not_informative
+               H2AZ_early_ctrl4              H2AZ|P12|counts   ctrl     9       42  0.572    1.2     0.48     2.73   unresolved       intact      partly_resolved         24.9 marker_not_informative
+                H2AZ_early_mut1              H2AZ|P12|counts    mut     4      115  0.268  0.189   0.0488    0.533      deleted      deleted                              15.5 marker_not_informative
+                H2AZ_early_mut2              H2AZ|P12|counts    mut     2      102  0.127  0.107   0.0124    0.419      deleted      deleted                              16.6 marker_not_informative
+                H2AZ_early_mut3              H2AZ|P12|counts    mut     1       61 0.0692 0.0893  0.00218    0.543      deleted      deleted                                22 marker_not_informative
+                H2AZ_early_mut4              H2AZ|P12|counts    mut     2       73  0.103  0.149   0.0173    0.591      deleted      deleted                              24.6 marker_not_informative
+                H2AZ_early_mut5              H2AZ|P12|counts    mut     1       58 0.0812 0.0939  0.00229    0.572      deleted      deleted                              25.2 marker_not_informative
+               H2AZ_adult_ctrl1            H2AZ|adult|counts   ctrl     7       33   1.36   1.36     0.45     3.69       intact       intact                                28           cre_neg_like
+               H2AZ_adult_ctrl2            H2AZ|adult|counts   ctrl     6       39  0.737  0.902    0.279     2.51   unresolved   unresolved           too_sparse         22.8           cre_neg_like
+               H2AZ_adult_ctrl3            H2AZ|adult|counts   ctrl     9       62  0.862   0.81    0.303     2.02   unresolved   unresolved           too_sparse         26.6           cre_neg_like
+               H2AZ_adult_ctrl4            H2AZ|adult|counts   ctrl     6       34   1.26   1.07     0.33     3.02   unresolved   unresolved           too_sparse         17.4           cre_neg_like
+               H2AZ_adult_ctrl5            H2AZ|adult|counts   ctrl     0       33      0      0        0    0.766      deleted      deleted   control_not_intact         18.6           cre_neg_like
+                H2AZ_adult_mut1            H2AZ|adult|counts    mut     0       14      0      0        0     1.94      deleted   unresolved      partly_resolved           58               cre_like
+                H2AZ_adult_mut2            H2AZ|adult|counts    mut     0       28      0      0        0    0.911      deleted   unresolved      partly_resolved         60.5               cre_like
+                H2AZ_adult_mut3            H2AZ|adult|counts    mut     1       27  0.181  0.222  0.00524     1.47   unresolved   unresolved           too_sparse         43.7               cre_like
+                H2AZ_adult_mut4            H2AZ|adult|counts    mut     3       34  0.513  0.529   0.0977     1.87   unresolved   unresolved           too_sparse         34.4           cre_neg_like
+                H2AZ_adult_mut5            H2AZ|adult|counts    mut     0       29      0      0        0    0.878   unresolved   unresolved           too_sparse         31.7           cre_neg_like
+              H3K27acEarlyCtrl1           H3K27ac|P12|counts   ctrl    12       91      1  0.972    0.449     1.96       intact   unresolved      partly_resolved         6.69 marker_not_informative
+              H3K27acEarlyCtrl2           H3K27ac|P12|counts   ctrl    16      143  0.784  0.765    0.387     1.45   unresolved   unresolved           too_sparse         6.98 marker_not_informative
+              H3K27acEarlyCtrl3           H3K27ac|P12|counts   ctrl    16      101   1.32   1.24    0.623     2.37       intact       intact                              10.3               cre_like
+              H3K27acEarlyCtrl4           H3K27ac|P12|counts   ctrl    14       95  0.993   1.12    0.544     2.19       intact       intact                              11.7               cre_like
+               H3K27acEarlyMut1           H3K27ac|P12|counts    mut     1       81 0.0912 0.0915  0.00225    0.549      deleted      deleted                              9.84           cre_neg_like
+               H3K27acEarlyMut2           H3K27ac|P12|counts    mut     2       70  0.261  0.212   0.0246    0.835   unresolved   unresolved           too_sparse         8.42           cre_neg_like
+               H3K27acEarlyMut3           H3K27ac|P12|counts    mut     2      104  0.163  0.143   0.0166    0.556      deleted      deleted                              13.2 marker_not_informative
+               H3K27acEarlyMut4           H3K27ac|P12|counts    mut     1       54  0.147  0.137  0.00336    0.834   unresolved   unresolved           too_sparse         13.1 marker_not_informative
+               H3K27acLateCtrl1         H3K27ac|adult|counts   ctrl     2       25  0.465  0.516   0.0568     2.24   unresolved   unresolved           too_sparse         4.28           cre_neg_like
+               H3K27acLateCtrl2         H3K27ac|adult|counts   ctrl     5       37   0.82  0.905    0.258     2.58   unresolved   unresolved           too_sparse         2.96           cre_neg_like
+               H3K27acLateCtrl3         H3K27ac|adult|counts   ctrl    10       64   1.06   1.09     0.44      2.5   unresolved   unresolved           too_sparse          3.1           cre_neg_like
+               H3K27acLateCtrl4         H3K27ac|adult|counts   ctrl     9       68   1.05  0.865    0.339     2.03   unresolved   unresolved           too_sparse         2.59           cre_neg_like
+               H3K27acLateCtrl5         H3K27ac|adult|counts   ctrl     9       44   1.43   1.53    0.586     3.65       intact       intact                               2.9           cre_neg_like
+                H3K27acLateMut1         H3K27ac|adult|counts    mut     2       22  0.412  0.618   0.0677     2.71   unresolved   unresolved           too_sparse         7.39               cre_like
+                H3K27acLateMut2         H3K27ac|adult|counts    mut     1       81   0.11  0.084  0.00204    0.519      deleted      deleted                              7.47               cre_like
+                H3K27acLateMut3         H3K27ac|adult|counts    mut     3       83  0.323  0.246   0.0473    0.814   unresolved   unresolved           too_sparse          8.4               cre_like
+                H3K27acLateMut4         H3K27ac|adult|counts    mut     1       63  0.128  0.108  0.00262    0.672      deleted      deleted                               7.9               cre_like
+                H3K27acLateMut5         H3K27ac|adult|counts    mut     7       80  0.787  0.595    0.215     1.43   unresolved   unresolved           too_sparse         6.33               cre_like
+              H3K27me1LateCtrl1        H3K27me1|adult|counts   ctrl    50      142  0.962  0.963    0.659     1.39       intact       intact                              1.38           cre_neg_like
+              H3K27me1LateCtrl2        H3K27me1|adult|counts   ctrl    64      177  0.949  0.995    0.705     1.39       intact       intact                              1.72               cre_like
+              H3K27me1LateCtrl3        H3K27me1|adult|counts   ctrl    70      219  0.851  0.839    0.603     1.16       intact       intact                              0.37           cre_neg_like
+              H3K27me1LateCtrl4        H3K27me1|adult|counts   ctrl    89      214   1.25   1.22     0.89     1.65       intact       intact                             0.786           cre_neg_like
+               H3K27me1LateMut1        H3K27me1|adult|counts    mut    22      195  0.328  0.311    0.186    0.497      deleted      deleted                              4.04               cre_like
+               H3K27me1LateMut2        H3K27me1|adult|counts    mut    11      240  0.132  0.126   0.0613    0.235      deleted      deleted                               5.9               cre_like
+               H3K27me1LateMut3        H3K27me1|adult|counts    mut    21      269  0.237  0.215    0.128    0.344      deleted      deleted                              2.44               cre_like
+               H3K27me1LateMut4        H3K27me1|adult|counts    mut    19      214  0.258  0.245    0.142    0.401      deleted      deleted                              2.85               cre_like
+             H3K27me3EarlyCtrl1          H3K27me3|P12|counts   ctrl    15       84  0.923  0.843    0.388     1.78   unresolved   unresolved           too_sparse         19.5           cre_neg_like
+             H3K27me3EarlyCtrl2          H3K27me3|P12|counts   ctrl    11       81  0.602  0.567    0.242     1.25   unresolved   unresolved           too_sparse           29           cre_neg_like
+             H3K27me3EarlyCtrl3          H3K27me3|P12|counts   ctrl    11       27   1.95   2.46    0.985      5.8       intact       intact                              61.9           cre_neg_like
+             H3K27me3EarlyCtrl4          H3K27me3|P12|counts   ctrl     3       10   1.35   1.56    0.262     6.43   unresolved   unresolved           too_sparse         60.7           cre_neg_like
+              H3K27me3EarlyMut1          H3K27me3|P12|counts    mut     4       67  0.318  0.301   0.0758    0.883   unresolved   unresolved           too_sparse          130               cre_like
+              H3K27me3EarlyMut2          H3K27me3|P12|counts    mut     0       17      0      0        0     1.29   unresolved   unresolved           too_sparse          200               cre_like
+              H3K27me3EarlyMut3          H3K27me3|P12|counts    mut     0       21      0      0        0     1.02      deleted   unresolved      partly_resolved          194               cre_like
+              H3K27me3EarlyMut4          H3K27me3|P12|counts    mut     0       17      0      0        0     1.29   unresolved   unresolved           too_sparse          267               cre_like
+              H3K27me3LateCtrl1        H3K27me3|adult|counts   ctrl     1        4    1.6   1.44   0.0234     20.9   unresolved   unresolved           too_sparse         65.7           cre_neg_like
+              H3K27me3LateCtrl2        H3K27me3|adult|counts   ctrl     0        2      0      0        0     30.9   unresolved   unresolved           too_sparse          223               cre_like
+              H3K27me3LateCtrl3        H3K27me3|adult|counts   ctrl     1       12  0.411  0.312  0.00587     3.86   unresolved   unresolved           too_sparse         68.3           cre_neg_like
+              H3K27me3LateCtrl4        H3K27me3|adult|counts   ctrl     3        9   4.05      3    0.278     40.6   unresolved   unresolved           too_sparse         63.5           cre_neg_like
+               H3K27me3LateMut1        H3K27me3|adult|counts    mut     0        3      0      0        0     16.3   unresolved   unresolved           too_sparse          112               cre_like
+               H3K27me3LateMut2        H3K27me3|adult|counts    mut     0        5      0      0        0     8.01   unresolved   unresolved           too_sparse          142               cre_like
+               H3K27me3LateMut3        H3K27me3|adult|counts    mut     0        9      0      0        0     3.97   unresolved   unresolved           too_sparse          200               cre_like
+               H3K27me3LateMut4        H3K27me3|adult|counts    mut     1       16  0.411  0.338  0.00672     3.49   unresolved   unresolved           too_sparse          130               cre_like
+H3K36me2_260221_i14_adult_ctrl1        H3K36me2|adult|bigwig   ctrl     7       62   2.38   2.67    0.852     7.69       intact       intact                              0.97           cre_neg_like
+H3K36me2_260221_i16_adult_ctrl2        H3K36me2|adult|bigwig   ctrl     1       41  0.393  0.413  0.00969     2.76   unresolved   unresolved           too_sparse        0.761           cre_neg_like
+H3K36me2_260221_i18_adult_ctrl3        H3K36me2|adult|bigwig   ctrl     1       53  0.306  0.307  0.00724     2.03   unresolved   unresolved           too_sparse         0.77           cre_neg_like
+H3K36me2_260221_i20_adult_ctrl4        H3K36me2|adult|bigwig   ctrl     1       38   0.51   0.45   0.0105     3.02   unresolved   unresolved           too_sparse        0.725           cre_neg_like
+H3K36me2_260221_i21_adult_ctrl4        H3K36me2|adult|bigwig   ctrl     2       46  0.756  0.767   0.0834     3.41   unresolved   unresolved           too_sparse         1.81               cre_like
+H3K36me2_260221_i22_adult_ctrl5        H3K36me2|adult|bigwig   ctrl     3       66   0.87  0.795    0.144      2.9   unresolved   unresolved           too_sparse        0.614           cre_neg_like
+H3K36me2_260221_i24_adult_ctrl6        H3K36me2|adult|bigwig   ctrl     4       40   2.04   2.04    0.469     6.82       intact       intact                             0.813           cre_neg_like
+ H3K36me2_260221_i15_adult_mut1        H3K36me2|adult|bigwig    mut     1       71  0.274  0.256  0.00609     1.67   unresolved   unresolved           too_sparse         2.63               cre_like
+ H3K36me2_260221_i17_adult_mut2        H3K36me2|adult|bigwig    mut     2       37   1.15  0.984    0.107     4.35   unresolved   unresolved           too_sparse          1.7               cre_like
+ H3K36me2_260221_i19_adult_mut3        H3K36me2|adult|bigwig    mut     1       37  0.513  0.492   0.0115     3.28   unresolved   unresolved           too_sparse         2.17               cre_like
+ H3K36me2_260221_i23_adult_mut5        H3K36me2|adult|bigwig    mut     2       41  0.795  0.888    0.097      3.9   unresolved   unresolved           too_sparse         2.23               cre_like
+ H3K36me2_260221_i25_adult_mut6        H3K36me2|adult|bigwig    mut     1       46  0.368  0.396  0.00933     2.62   unresolved   unresolved           too_sparse         1.81               cre_like
+H3K36me3_260221_i37_adult_ctrl1        H3K36me3|adult|bigwig   ctrl    61      148  0.887  0.842    0.594     1.18       intact       intact                               7.6           cre_neg_like
+H3K36me3_260221_i39_adult_ctrl2        H3K36me3|adult|bigwig   ctrl    49      143  0.718  0.677    0.465    0.974       intact       intact                              9.18           cre_neg_like
+H3K36me3_260221_i41_adult_ctrl3        H3K36me3|adult|bigwig   ctrl    58       90    1.4   1.43    0.982     2.08       intact       intact                              14.3           cre_neg_like
+H3K36me3_260221_i43_adult_ctrl4        H3K36me3|adult|bigwig   ctrl    66      103   1.36   1.44        1     2.04       intact       intact                              7.53           cre_neg_like
+H3K36me3_260221_i45_adult_ctrl5        H3K36me3|adult|bigwig   ctrl    70      139   1.02   1.08     0.77      1.5       intact       intact                              7.89           cre_neg_like
+H3K36me3_260221_i47_adult_ctrl6        H3K36me3|adult|bigwig   ctrl    39      101  0.789  0.791    0.519     1.19       intact       intact                              9.47           cre_neg_like
+ H3K36me3_260221_i38_adult_mut1        H3K36me3|adult|bigwig    mut    24      142  0.345  0.357    0.217    0.565      deleted      deleted                              68.4               cre_like
+ H3K36me3_260221_i40_adult_mut2        H3K36me3|adult|bigwig    mut    15      152  0.217  0.208    0.112    0.362      deleted      deleted                               108               cre_like
+ H3K36me3_260221_i42_adult_mut3        H3K36me3|adult|bigwig    mut    16      123  0.281  0.275     0.15    0.473      deleted      deleted                              86.7               cre_like
+ H3K36me3_260221_i44_adult_mut4        H3K36me3|adult|bigwig    mut     7      151  0.102 0.0979   0.0383     0.21      deleted      deleted                              56.1               cre_like
+ H3K36me3_260221_i46_adult_mut5        H3K36me3|adult|bigwig    mut    12      146  0.179  0.173   0.0865    0.318      deleted      deleted                              67.3               cre_like
+ H3K36me3_260221_i48_adult_mut6        H3K36me3|adult|bigwig    mut     0       88      0      0        0   0.0912      deleted      deleted                              32.7               cre_like
+  H3K4me3_260221_i1_adult_ctrl1         H3K4me3|adult|bigwig   ctrl     1        1  0.892   3.58   0.0433      285   unresolved   unresolved           too_sparse         34.4 marker_not_informative
+ H3K4me3_260221_i26_adult_ctrl1         H3K4me3|adult|bigwig   ctrl     0        2      0      0        0     18.6   unresolved   unresolved           too_sparse         57.8 marker_not_informative
+ H3K4me3_260404_i23_adult_ctrl1         H3K4me3|adult|bigwig   ctrl     8       40  0.987  0.483    0.152     1.49   unresolved   unresolved           too_sparse           47 marker_not_informative
+ H3K4me3_260404_i24_adult_ctrl1         H3K4me3|adult|bigwig   ctrl    11       26   1.85   2.02    0.655      6.3       intact       intact                              65.2 marker_not_informative
+   H3K4me3_260430_i12_adult_mut         H3K4me3|adult|bigwig    mut     0        5      0      0        0     4.09   unresolved   unresolved           too_sparse         49.3                       
+                   H3K4me3Ctrl1         H3K4me3|adult|counts   ctrl     0        3      0      0        0     8.14   unresolved   unresolved           too_sparse         79.8 marker_not_informative
+                   H3K4me3Ctrl2         H3K4me3|adult|counts   ctrl     4        7   3.57   2.23    0.392     10.9       intact   unresolved      partly_resolved         68.6 marker_not_informative
+                   H3K4me3Ctrl3         H3K4me3|adult|counts   ctrl     4       15  0.574  0.827    0.163     3.51   unresolved   unresolved           too_sparse         71.3 marker_not_informative
+                   H3K4me3Ctrl4         H3K4me3|adult|counts   ctrl     6       21   1.05  0.893    0.218     3.49   unresolved   unresolved           too_sparse         62.6 marker_not_informative
+                    H3K4me3Mut1         H3K4me3|adult|counts    mut     0        9      0      0        0     1.93   unresolved   unresolved           too_sparse         97.8 marker_not_informative
+                    H3K4me3Mut2         H3K4me3|adult|counts    mut     1       26  0.172  0.126  0.00288    0.939   unresolved   unresolved           too_sparse         94.5 marker_not_informative
+                    H3K4me3Mut3         H3K4me3|adult|counts    mut     2       37   0.28  0.178   0.0187    0.862   unresolved   unresolved           too_sparse         79.4 marker_not_informative
+    JARID2_260430_i5_adult_ctrl          JARID2|adult|bigwig   ctrl     4       21    4.4   4.95    0.433      253   unresolved   unresolved           too_sparse         2.59           cre_neg_like
+  JARID2_260522_i37_adult_ctrl1          JARID2|adult|bigwig   ctrl     0       16      0      0        0     2.41   unresolved   unresolved           too_sparse         2.14           cre_neg_like
+  JARID2_260522_i39_adult_ctrl2          JARID2|adult|bigwig   ctrl     1       10  0.875  0.925   0.0171     10.9   unresolved   unresolved           too_sparse         3.35           cre_neg_like
+     JARID2_260430_i6_adult_mut          JARID2|adult|bigwig    mut     1       24  0.382  0.392  0.00795     3.83   unresolved   unresolved           too_sparse         8.78               cre_like
+   JARID2_260522_i38_adult_mut1          JARID2|adult|bigwig    mut     0       11      0      0        0     5.37   unresolved   unresolved           too_sparse         8.27               cre_like
+   JARID2_260522_i40_adult_mut2          JARID2|adult|bigwig    mut     0       12      0      0        0     4.88   unresolved   unresolved           too_sparse         9.35               cre_like
+     RING1A_260430_i8_adult_mut          RING1A|adult|bigwig    mut     0       17    NaN    NaN      NaN      NaN no_reference no_reference no_same_mark_control         20.7                       
+  RING1B_260522_i41_adult_ctrl1          RING1B|adult|bigwig   ctrl     2       18  0.323  0.333   0.0287     2.47   unresolved   unresolved           too_sparse         4.38           cre_neg_like
+  RING1B_260522_i43_adult_ctrl2          RING1B|adult|bigwig   ctrl     5       15    3.1      3    0.405     34.9   unresolved   unresolved           too_sparse         2.69           cre_neg_like
+   RING1B_260522_i42_adult_mut1          RING1B|adult|bigwig    mut     1       10   0.48  0.471  0.00952     4.52   unresolved   unresolved           too_sparse         35.8               cre_like
+   RING1B_260522_i44_adult_mut2          RING1B|adult|bigwig    mut     1       21  0.249  0.224  0.00476     1.99   unresolved   unresolved           too_sparse         20.2               cre_like
+          RING1B_260430_i9_ctrl          RING1B|adult|counts   ctrl     4       18   1.94  0.889    0.195     3.19   unresolved   unresolved           too_sparse         74.8 marker_not_informative
+          RING1B_260810_i1_ctrl          RING1B|adult|counts   ctrl     7       42  0.443  0.533    0.168     1.56   unresolved   unresolved           too_sparse          193 marker_not_informative
+          RING1B_260810_i3_ctrl          RING1B|adult|counts   ctrl     7       16   1.32   2.16    0.633     6.77   unresolved       intact      partly_resolved          283 marker_not_informative
+          RING1B_260810_i5_ctrl          RING1B|adult|counts   ctrl     4       14   1.59   1.21    0.258     4.48   unresolved   unresolved           too_sparse          207 marker_not_informative
+          RING1B_260430_i10_mut          RING1B|adult|counts    mut     1       24  0.404   0.17  0.00397     1.18   unresolved   unresolved           too_sparse          116           cre_neg_like
+           RING1B_260810_i2_mut          RING1B|adult|counts    mut     4       12   1.08   1.36    0.292     5.08   unresolved   unresolved           too_sparse          392 marker_not_informative
+           RING1B_260810_i4_mut          RING1B|adult|counts    mut     2        9  0.784  0.909   0.0896     4.86   unresolved   unresolved           too_sparse          407 marker_not_informative
+           RING1B_260810_i6_mut          RING1B|adult|counts    mut     2       33  0.422  0.248    0.027     1.11   unresolved   unresolved           too_sparse          152           cre_neg_like
+     SUZ12_260430_i3_adult_ctrl           SUZ12|adult|bigwig   ctrl     2       13    0.5  0.615   0.0569     3.74   unresolved   unresolved           too_sparse         6.44               cre_like
+   SUZ12_260522_i33_adult_ctrl1           SUZ12|adult|bigwig   ctrl     6       19   2.17   2.05    0.414     11.2       intact   unresolved      partly_resolved         2.23           cre_neg_like
+   SUZ12_260522_i35_adult_ctrl2           SUZ12|adult|bigwig   ctrl     2       13  0.721  0.615   0.0569     3.74   unresolved   unresolved           too_sparse         1.79           cre_neg_like
+      SUZ12_260430_i4_adult_mut           SUZ12|adult|bigwig    mut     0       18      0      0        0     1.27   unresolved   unresolved           too_sparse           46               cre_like
+    SUZ12_260522_i34_adult_mut1           SUZ12|adult|bigwig    mut     0        8      0      0        0     3.17   unresolved   unresolved           too_sparse         13.9               cre_like
+    SUZ12_260522_i36_adult_mut2           SUZ12|adult|bigwig    mut     2       11   0.88  0.818   0.0768     4.75   unresolved   unresolved           too_sparse         9.75               cre_like
+                 group  n_ctrl  n_mut  pooled_mut_retB      lo    hi  ctrl_core  ctrl_flankB  mut_core  mut_flankB
+     ATAC|adult|counts       6      6            0.325   0.225 0.463        169          779        45         638
+     CTCF|adult|bigwig       2      2              0.2  0.0485 0.622         22          101         4          92
+     EZH2|adult|bigwig       3      3            0.165  0.0173 0.803         13           46         2          43
+  GST-MeCP2|P12|counts       2      2            0.146  0.0764 0.261        121          460        14         364
+  GST-MeCP2|P13|counts       5      5            0.221   0.135 0.353        107          449        25         474
+GST-MeCP2|adult|counts       8      8             0.18   0.116 0.271        177          793        29         723
+  H2AK119ub|P12|counts       4      4            0.154  0.0534 0.368         51          346         6         264
+H2AK119ub|adult|counts       6      6            0.207   0.111 0.364        102          693        15         492
+     H2AZac|P12|counts       4      5            0.244   0.133 0.432         56          313        18         412
+   H2AZac|adult|counts       6      6            0.305   0.186 0.487         93          458        26         420
+     H2AZub|P12|counts       4      5            0.236   0.133 0.403         66          351        20         451
+   H2AZub|adult|counts       6      6            0.105  0.0485 0.205        110          472        10         408
+       H2AZ|P12|counts       4      5            0.133  0.0596  0.27         54          294        10         409
+     H2AZ|adult|counts       4      5            0.182  0.0454  0.54         28          168         4         132
+    H3K27ac|P12|counts       4      4            0.144  0.0502 0.339         58          430         6         309
+  H3K27ac|adult|counts       5      5            0.289   0.141 0.567         35          238        14         329
+ H3K27me1|adult|counts       4      4            0.219   0.164  0.29        273          752        73         918
+   H3K27me3|P12|counts       4      4            0.166  0.0421 0.476         40          202         4         122
+ H3K27me3|adult|counts       4      4            0.164 0.00336  1.63          5           27         1          33
+ H3K36me2|adult|bigwig       7      5            0.549   0.192  1.39         19          346         7         232
+ H3K36me3|adult|bigwig       6      6            0.195   0.147 0.257        343          724        74         802
+  H3K4me3|adult|bigwig       4      1                0       0  4.09         20           69         0           5
+  H3K4me3|adult|counts       4      3            0.137  0.0243 0.535         14           46         3          72
+   JARID2|adult|bigwig       3      3              0.2 0.00414  1.91          5           47         1          47
+   RING1B|adult|bigwig       2      2            0.304  0.0292  1.79          7           33         2          31
+   RING1B|adult|counts       4      4            0.472   0.181  1.15         22           90         9          78
+    SUZ12|adult|bigwig       3      3            0.243  0.0248  1.26         10           45         2          37
+flag counts: {'': 120, 'too_sparse': 104, 'partly_resolved': 18, 'no_same_mark_control': 2, 'control_not_intact': 1}
+exit 0

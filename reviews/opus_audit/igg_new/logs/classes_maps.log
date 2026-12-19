@@ -1,0 +1,200 @@
+CMD: OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python -I code/classes_maps.py
+UTC 2026-12-19T19:42:42.608722+00:00
+excluded bins (Cre artifact + lab blacklist): 288899
+IgGnegCtrl1 autosomal sum 1344296750 readable sum 1321934100
+IgGnegCtrl2 autosomal sum 895783150 readable sum 880556850
+H2AK119ubCtrl1 autosomal sum 2423895973 readable sum 2386573407
+H2AK119ubCtrl2 autosomal sum 2365240187 readable sum 2328143310
+H2AK119ubCtrl3 autosomal sum 2196771693 readable sum 2163980370
+H2AK119ubCtrl4 autosomal sum 1944406436 readable sum 1915339814
+H2AK119ubCtrl5 autosomal sum 2130765572 readable sum 2098095183
+H2AK119ubCtrl6 autosomal sum 2018009651 readable sum 1987487619
+H2AK119ubMut1 autosomal sum 1971602896 readable sum 1940270382
+H2AK119ubMut2 autosomal sum 1749984298 readable sum 1722384104
+H2AK119ubMut3 autosomal sum 1839095141 readable sum 1812097765
+H2AK119ubMut4 autosomal sum 1835332097 readable sum 1808265056
+H2AK119ubMut5 autosomal sum 1849148878 readable sum 1821133009
+H2AK119ubMut6 autosomal sum 1761925303 readable sum 1735004467
+caps (99.99th pct of nonzero readable bins): {'IgGnegCtrl1': np.float64(900.0), 'IgGnegCtrl2': np.float64(750.0), 'H2AK119ubCtrl1': np.float64(1588.5), 'H2AK119ubCtrl2': np.float64(1324.5), 'H2AK119ubCtrl3': np.float64(1273.5), 'H2AK119ubCtrl4': np.float64(1492.5), 'H2AK119ubCtrl5': np.float64(1324.5), 'H2AK119ubCtrl6': np.float64(1371.5), 'H2AK119ubMut1': np.float64(1116.5), 'H2AK119ubMut2': np.float64(1175.5), 'H2AK119ubMut3': np.float64(1193.5), 'H2AK119ubMut4': np.float64(1210.0), 'H2AK119ubMut5': np.float64(1132.0), 'H2AK119ubMut6': np.float64(1069.5)}
+
+O5 reproduction (shares over readable autosomal signal):
+              O5_IgG_ctrl  new_IgGnegCtrl1  O5_IgG_mut  new_IgGnegCtrl2  absdiff1  absdiff2
+active           0.05670          0.05670     0.05353          0.05353       0.0       0.0
+bivalent         0.00195          0.00195     0.00178          0.00178       0.0       0.0
+flank            0.17805          0.17805     0.17772          0.17772       0.0       0.0
+me3_only         0.03382          0.03382     0.03323          0.03323       0.0       0.0
+quiet            0.68811          0.68811     0.69323          0.69323       0.0       0.0
+quiet_genic      0.28622          0.28622     0.28749          0.28749       0.0       0.0
+quiet_inter      0.40189          0.40189     0.40574          0.40574       0.0       0.0
+ub_other         0.04136          0.04136     0.04052          0.04052       0.0       0.0
+
+class comparison (all_readable):
+      variant         cls  territory   IgG1   IgG2  IgG1_enrich  IgG2_enrich  IgG2_vs_IgG1_log2  frag_ctrl_mean  frag_mut_mean  cov_ctrl_mean  cov_mut_mean  ub_frag_ctrl_enrich  ub_cov_ctrl_enrich
+all_readable quiet_inter     0.3948 0.4019 0.4057       1.0181       1.0278             0.0137          0.2659         0.2442         0.2809        0.2580               0.6735              0.7116
+all_readable quiet_genic     0.3038 0.2862 0.2875       0.9421       0.9463             0.0064          0.2226         0.1924         0.2183        0.1897               0.7326              0.7184
+all_readable       flank     0.1874 0.1781 0.1777       0.9503       0.9485            -0.0027          0.2149         0.2388         0.2162        0.2405               1.1471              1.1538
+all_readable    ub_other     0.0367 0.0414 0.0405       1.1274       1.1046            -0.0295          0.0957         0.1084         0.0923        0.1043               2.6078              2.5159
+all_readable      active     0.0452 0.0567 0.0535       1.2536       1.1837            -0.0828          0.1019         0.1276         0.0968        0.1218               2.2523              2.1403
+all_readable    bivalent     0.0014 0.0020 0.0018       1.3709       1.2464            -0.1374          0.0082         0.0074         0.0081        0.0073               5.7370              5.6564
+all_readable    me3_only     0.0307 0.0338 0.0332       1.1006       1.0812            -0.0257          0.0909         0.0811         0.0875        0.0784               2.9595              2.8478
+
+class comparison (no_blacklist_cre_capped):
+                 variant         cls  territory   IgG1   IgG2  IgG1_enrich  IgG2_enrich  IgG2_vs_IgG1_log2  frag_ctrl_mean  frag_mut_mean  cov_ctrl_mean  cov_mut_mean  ub_frag_ctrl_enrich  ub_cov_ctrl_enrich
+no_blacklist_cre_capped quiet_inter     0.3936 0.3707 0.3747       0.9418       0.9520             0.0155          0.2659         0.2442         0.2629        0.2412               0.6755              0.6679
+no_blacklist_cre_capped quiet_genic     0.3032 0.2984 0.2999       0.9842       0.9890             0.0071          0.2226         0.1924         0.2201        0.1903               0.7340              0.7258
+no_blacklist_cre_capped       flank     0.1885 0.1857 0.1853       0.9854       0.9831            -0.0034          0.2149         0.2388         0.2214        0.2461               1.1404              1.1749
+no_blacklist_cre_capped    ub_other     0.0369 0.0450 0.0441       1.2205       1.1963            -0.0290          0.0957         0.1084         0.0959        0.1079               2.5922              2.5993
+no_blacklist_cre_capped      active     0.0455 0.0612 0.0579       1.3445       1.2718            -0.0802          0.1019         0.1276         0.1005        0.1259               2.2388              2.2078
+no_blacklist_cre_capped    bivalent     0.0014 0.0021 0.0019       1.4808       1.3454            -0.1383          0.0082         0.0074         0.0083        0.0075               5.7026              5.8201
+no_blacklist_cre_capped    me3_only     0.0309 0.0369 0.0362       1.1921       1.1711            -0.0256          0.0909         0.0811         0.0909        0.0811               2.9417              2.9414
+
+b bounds (means):
+                 variant       shape         source  b_bound      argmin  second
+           all_readable IgGnegCtrl1 frag_ctrl_mean   0.6616 quiet_inter  0.7776
+           all_readable IgGnegCtrl1  frag_mut_mean   0.6077 quiet_inter  0.6722
+           all_readable IgGnegCtrl1  cov_ctrl_mean   0.6989 quiet_inter  0.7625
+           all_readable IgGnegCtrl1   cov_mut_mean   0.6419 quiet_inter  0.6629
+           all_readable IgGnegCtrl2 frag_ctrl_mean   0.6553 quiet_inter  0.7742
+           all_readable IgGnegCtrl2  frag_mut_mean   0.6019 quiet_inter  0.6692
+           all_readable IgGnegCtrl2  cov_ctrl_mean   0.6923 quiet_inter  0.7592
+           all_readable IgGnegCtrl2   cov_mut_mean   0.6358 quiet_inter  0.6600
+           all_readable   territory frag_ctrl_mean   0.6735 quiet_inter  0.7326
+           all_readable   territory  frag_mut_mean   0.6186 quiet_inter  0.6333
+           all_readable   territory  cov_ctrl_mean   0.7116 quiet_inter  0.7184
+           all_readable   territory   cov_mut_mean   0.6245 quiet_genic  0.6535
+       no_blacklist_cre IgGnegCtrl1 frag_ctrl_mean   0.7176 quiet_inter  0.7465
+       no_blacklist_cre IgGnegCtrl1  frag_mut_mean   0.6453 quiet_genic  0.6591
+       no_blacklist_cre IgGnegCtrl1  cov_ctrl_mean   0.7093 quiet_inter  0.7379
+       no_blacklist_cre IgGnegCtrl1   cov_mut_mean   0.6381 quiet_genic  0.6508
+       no_blacklist_cre IgGnegCtrl2 frag_ctrl_mean   0.7099 quiet_inter  0.7426
+       no_blacklist_cre IgGnegCtrl2  frag_mut_mean   0.6420 quiet_genic  0.6520
+       no_blacklist_cre IgGnegCtrl2  cov_ctrl_mean   0.7017 quiet_inter  0.7341
+       no_blacklist_cre IgGnegCtrl2   cov_mut_mean   0.6348 quiet_genic  0.6438
+       no_blacklist_cre   territory frag_ctrl_mean   0.6755 quiet_inter  0.7340
+       no_blacklist_cre   territory  frag_mut_mean   0.6205 quiet_inter  0.6345
+       no_blacklist_cre   territory  cov_ctrl_mean   0.6677 quiet_inter  0.7256
+       no_blacklist_cre   territory   cov_mut_mean   0.6127 quiet_inter  0.6274
+no_blacklist_cre_capped IgGnegCtrl1 frag_ctrl_mean   0.7172 quiet_inter  0.7458
+no_blacklist_cre_capped IgGnegCtrl1  frag_mut_mean   0.6447 quiet_genic  0.6588
+no_blacklist_cre_capped IgGnegCtrl1  cov_ctrl_mean   0.7091 quiet_inter  0.7374
+no_blacklist_cre_capped IgGnegCtrl1   cov_mut_mean   0.6377 quiet_genic  0.6506
+no_blacklist_cre_capped IgGnegCtrl2 frag_ctrl_mean   0.7096 quiet_inter  0.7422
+no_blacklist_cre_capped IgGnegCtrl2  frag_mut_mean   0.6415 quiet_genic  0.6518
+no_blacklist_cre_capped IgGnegCtrl2  cov_ctrl_mean   0.7016 quiet_inter  0.7338
+no_blacklist_cre_capped IgGnegCtrl2   cov_mut_mean   0.6345 quiet_genic  0.6437
+no_blacklist_cre_capped   territory frag_ctrl_mean   0.6755 quiet_inter  0.7340
+no_blacklist_cre_capped   territory  frag_mut_mean   0.6205 quiet_inter  0.6345
+no_blacklist_cre_capped   territory  cov_ctrl_mean   0.6679 quiet_inter  0.7258
+no_blacklist_cre_capped   territory   cov_mut_mean   0.6128 quiet_inter  0.6276
+
+b bounds over individual control libraries (min, max of the per-library bound):
+                                             min  median     max
+variant                 shape       kind                        
+all_readable            IgGnegCtrl1 cov   0.6494  0.6865  0.7655
+                                    frag  0.6148  0.6520  0.7191
+                        IgGnegCtrl2 cov   0.6433  0.6800  0.7583
+                                    frag  0.6090  0.6458  0.7123
+                        territory   cov   0.6612  0.6989  0.7494
+                                    frag  0.6259  0.6638  0.7321
+no_blacklist_cre        IgGnegCtrl1 cov   0.6621  0.6953  0.7575
+                                    frag  0.6669  0.7072  0.7676
+                        IgGnegCtrl2 cov   0.6549  0.6878  0.7498
+                                    frag  0.6597  0.6996  0.7594
+                        territory   cov   0.6233  0.6545  0.7338
+                                    frag  0.6278  0.6658  0.7343
+no_blacklist_cre_capped IgGnegCtrl1 cov   0.6620  0.6951  0.7574
+                                    frag  0.6666  0.7069  0.7673
+                        IgGnegCtrl2 cov   0.6549  0.6877  0.7494
+                                    frag  0.6594  0.6993  0.7591
+                        territory   cov   0.6235  0.6547  0.7339
+                                    frag  0.6278  0.6658  0.7343
+
+pure-background reference:
+                 variant       shape source  b_ctrl_pure  b_mut_pure  dom_per_bg_ctrl  dom_per_bg_mut  log2_mut_over_ctrl  first_term_at_b0
+           all_readable IgGnegCtrl1   frag       0.7098      0.6345           0.0943          0.0941             -0.0036           -0.1645
+           all_readable IgGnegCtrl1    cov       0.7254      0.6506           0.0868          0.0866             -0.0037           -0.1596
+           all_readable IgGnegCtrl2   frag       0.7046      0.6298           0.0959          0.0956             -0.0036           -0.1645
+           all_readable IgGnegCtrl2    cov       0.7200      0.6458           0.0883          0.0881             -0.0037           -0.1596
+           all_readable   territory   frag       0.6992      0.6250           0.0993          0.0991             -0.0035           -0.1645
+           all_readable   territory    cov       0.7145      0.6409           0.0918          0.0915             -0.0035           -0.1596
+       no_blacklist_cre IgGnegCtrl1   frag       0.7305      0.6529           0.0877          0.0875             -0.0038           -0.1645
+       no_blacklist_cre IgGnegCtrl1    cov       0.7220      0.6451           0.0891          0.0889             -0.0048           -0.1659
+       no_blacklist_cre IgGnegCtrl2   frag       0.7244      0.6475           0.0894          0.0891             -0.0038           -0.1645
+       no_blacklist_cre IgGnegCtrl2    cov       0.7161      0.6398           0.0908          0.0905             -0.0047           -0.1659
+       no_blacklist_cre   territory   frag       0.7010      0.6266           0.0988          0.0986             -0.0035           -0.1645
+       no_blacklist_cre   territory    cov       0.6929      0.6191           0.1004          0.1000             -0.0044           -0.1659
+no_blacklist_cre_capped IgGnegCtrl1   frag       0.7300      0.6525           0.0877          0.0875             -0.0038           -0.1645
+no_blacklist_cre_capped IgGnegCtrl1    cov       0.7218      0.6448           0.0891          0.0889             -0.0041           -0.1655
+no_blacklist_cre_capped IgGnegCtrl2   frag       0.7241      0.6472           0.0894          0.0892             -0.0038           -0.1645
+no_blacklist_cre_capped IgGnegCtrl2    cov       0.7159      0.6396           0.0908          0.0906             -0.0041           -0.1655
+no_blacklist_cre_capped   territory   frag       0.7010      0.6266           0.0988          0.0986             -0.0035           -0.1645
+no_blacklist_cre_capped   territory    cov       0.6931      0.6192           0.1003          0.1000             -0.0038           -0.1655
+
+change in domain signal per background read (IgGnegCtrl1 shape, frag means), rows b_ctrl, cols b_mut:
+ b_mut     0.1    0.2    0.3    0.4    0.5    0.6
+b_ctrl                                          
+0.1    -0.171 -1.235 -1.888 -2.373 -2.769 -3.110
+0.2     0.886 -0.179 -0.831 -1.316 -1.712 -2.053
+0.3     1.530  0.466 -0.187 -0.672 -1.068 -1.409
+0.4     2.006  0.942  0.290 -0.195 -0.591 -0.932
+0.5     2.393  1.329  0.677  0.191 -0.205 -0.546
+0.6     2.723  1.659  1.007  0.522  0.126 -0.215
+max |exact - (first term + log2(bc/bm))| over grid: 0.3993
+
+genome-wide correlations (per readable bp):
+ scale              a              b      n  spearman  pearson_log1p_capped
+ 10kb    IgGnegCtrl1    IgGnegCtrl2 159287     0.115                 0.165
+ 10kb    IgGnegCtrl1 H2AK119ubCtrl1 159287     0.202                 0.212
+ 10kb    IgGnegCtrl1 H2AK119ubCtrl2 159287     0.163                 0.172
+ 10kb    IgGnegCtrl1 H2AK119ubCtrl3 159287     0.209                 0.217
+ 10kb    IgGnegCtrl1 H2AK119ubCtrl4 159287     0.199                 0.205
+ 10kb    IgGnegCtrl1 H2AK119ubCtrl5 159287     0.215                 0.225
+ 10kb    IgGnegCtrl1 H2AK119ubCtrl6 159287     0.210                 0.217
+ 10kb    IgGnegCtrl1  H2AK119ubMut1 159287     0.145                 0.147
+ 10kb    IgGnegCtrl1  H2AK119ubMut2 159287     0.143                 0.142
+ 10kb    IgGnegCtrl1  H2AK119ubMut3 159287     0.182                 0.186
+ 10kb    IgGnegCtrl1  H2AK119ubMut4 159287     0.174                 0.178
+ 10kb    IgGnegCtrl1  H2AK119ubMut5 159287     0.182                 0.186
+ 10kb    IgGnegCtrl1  H2AK119ubMut6 159287     0.178                 0.181
+ 10kb    IgGnegCtrl2 H2AK119ubCtrl1 159287     0.144                 0.155
+ 10kb    IgGnegCtrl2 H2AK119ubCtrl2 159287     0.119                 0.128
+ 10kb    IgGnegCtrl2 H2AK119ubCtrl3 159287     0.149                 0.158
+ 10kb    IgGnegCtrl2 H2AK119ubCtrl4 159287     0.141                 0.148
+ 10kb    IgGnegCtrl2 H2AK119ubCtrl5 159287     0.154                 0.165
+ 10kb    IgGnegCtrl2 H2AK119ubCtrl6 159287     0.150                 0.159
+ 10kb    IgGnegCtrl2  H2AK119ubMut1 159287     0.102                 0.106
+ 10kb    IgGnegCtrl2  H2AK119ubMut2 159287     0.100                 0.103
+ 10kb    IgGnegCtrl2  H2AK119ubMut3 159287     0.127                 0.133
+ 10kb    IgGnegCtrl2  H2AK119ubMut4 159287     0.121                 0.126
+ 10kb    IgGnegCtrl2  H2AK119ubMut5 159287     0.127                 0.133
+ 10kb    IgGnegCtrl2  H2AK119ubMut6 159287     0.125                 0.131
+ 10kb H2AK119ubCtrl1 H2AK119ubCtrl2 159287     0.910                 0.929
+ 10kb H2AK119ubCtrl1  H2AK119ubMut1 159287     0.886                 0.877
+  1Mb    IgGnegCtrl1    IgGnegCtrl2   2367     0.759                 0.987
+  1Mb    IgGnegCtrl1 H2AK119ubCtrl1   2367     0.567                 0.469
+  1Mb    IgGnegCtrl1 H2AK119ubCtrl2   2367     0.450                 0.419
+  1Mb    IgGnegCtrl1 H2AK119ubCtrl3   2367     0.602                 0.400
+  1Mb    IgGnegCtrl1 H2AK119ubCtrl4   2367     0.573                 0.344
+  1Mb    IgGnegCtrl1 H2AK119ubCtrl5   2367     0.620                 0.406
+  1Mb    IgGnegCtrl1 H2AK119ubCtrl6   2367     0.603                 0.374
+  1Mb    IgGnegCtrl1  H2AK119ubMut1   2367     0.358                 0.319
+  1Mb    IgGnegCtrl1  H2AK119ubMut2   2367     0.338                 0.302
+  1Mb    IgGnegCtrl1  H2AK119ubMut3   2367     0.501                 0.303
+  1Mb    IgGnegCtrl1  H2AK119ubMut4   2367     0.479                 0.298
+  1Mb    IgGnegCtrl1  H2AK119ubMut5   2367     0.497                 0.313
+  1Mb    IgGnegCtrl1  H2AK119ubMut6   2367     0.489                 0.316
+  1Mb    IgGnegCtrl2 H2AK119ubCtrl1   2367     0.526                 0.447
+  1Mb    IgGnegCtrl2 H2AK119ubCtrl2   2367     0.439                 0.405
+  1Mb    IgGnegCtrl2 H2AK119ubCtrl3   2367     0.542                 0.372
+  1Mb    IgGnegCtrl2 H2AK119ubCtrl4   2367     0.515                 0.317
+  1Mb    IgGnegCtrl2 H2AK119ubCtrl5   2367     0.553                 0.377
+  1Mb    IgGnegCtrl2 H2AK119ubCtrl6   2367     0.538                 0.344
+  1Mb    IgGnegCtrl2  H2AK119ubMut1   2367     0.350                 0.307
+  1Mb    IgGnegCtrl2  H2AK119ubMut2   2367     0.336                 0.292
+  1Mb    IgGnegCtrl2  H2AK119ubMut3   2367     0.458                 0.279
+  1Mb    IgGnegCtrl2  H2AK119ubMut4   2367     0.439                 0.275
+  1Mb    IgGnegCtrl2  H2AK119ubMut5   2367     0.458                 0.289
+  1Mb    IgGnegCtrl2  H2AK119ubMut6   2367     0.452                 0.294
+  1Mb H2AK119ubCtrl1 H2AK119ubCtrl2   2367     0.935                 0.951
+  1Mb H2AK119ubCtrl1  H2AK119ubMut1   2367     0.874                 0.888
+UTC done 2026-12-19T19:53:00.599700+00:00

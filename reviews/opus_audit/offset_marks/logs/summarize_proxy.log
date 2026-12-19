@@ -1,0 +1,39 @@
+2026-12-19T19:55:06Z /data2/codex/work/environments/astra/bin/python code/summarize.py results/sets_proxy results/sets_proxy.tsv results/p99_proxy.tsv results/offsets_proxy.tsv
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/offset_marks/code/summarize.py", line 41, in <module>
+    P = R.merge(RT[["track", "ratio_median", "ratio_p001", "ratio_p999", "n_bins_base_ge1"]], on="track", how="left")
+                ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4119, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['ratio_median', 'ratio_p001', 'ratio_p999', 'n_bins_base_ge1'] not in index"
+exit 1
+2026-12-19T19:55:16Z /data2/codex/work/environments/astra/bin/python code/summarize.py results/sets_proxy results/sets_proxy.tsv results/p99_proxy.tsv results/offsets_proxy.tsv (rerun after empty-ratio fix)
+      set_id scheme batch  n_ctrl  n_mut  log2_offset  percentile_term
+    proxy_ac pooled   all       1      1       -0.087              NaN
+  proxy_atac pooled   all       1      1        0.036              NaN
+proxy_k27me1 pooled   all       1      1        0.214              NaN
+proxy_k36me3 pooled   all       1      1       -0.192              NaN
+    proxy_k4 pooled   all       1      1       -0.014              NaN
+   proxy_me3 pooled   all       1      1       -0.009              NaN
+ proxy_mecp2 pooled   all       1      1       -0.211              NaN
+    proxy_ub pooled   all       1      1       -0.153              NaN
+     proxy_z pooled   all       1      1       -0.543              NaN
+               p99_min   p99_max  spread
+set_id                                  
+proxy_ac       50.5600   51.6300  0.0212
+proxy_atac     20.0500   20.5600  0.0254
+proxy_k27me1   18.5500   19.2300  0.0367
+proxy_k36me3    7.3117    7.8917  0.0793
+proxy_k4      163.9800  165.6600  0.0102
+proxy_me3      26.9500   27.1600  0.0078
+proxy_mecp2     6.7850    7.6150  0.1223
+proxy_ub        8.8200    9.0400  0.0249
+proxy_z        34.0100   34.5800  0.0168
+exit 0
+2026-12-19T19:56:23Z /data2/codex/work/environments/astra/bin/python code/summarize.py results/sets_proxy results/sets_proxy.tsv results/p99_proxy.tsv results/offsets_proxy.tsv (rerun: ratio merge keyed on set_id+track)
+exit 0

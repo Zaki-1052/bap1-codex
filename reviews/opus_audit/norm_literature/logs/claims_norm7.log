@@ -1,0 +1,33 @@
+### SpikChIP PMC8315120
+  > However, this is not possible using the standard ChIP-seq scheme, which lacks a reference for the control of biological and experimental variabilities.
+  > Here, we propose a computational method to accurately compare ChIP-seq experiments, with exogenous spike-in chromatin, across samples in a genome-wide manner by using a local regression strategy (spikChIP).
+  > In contrast to the previous methodologies, spikChIP reduces the influence of sequencing noise of spike-in material during ChIP-seq normalization, while minimizes the overcorrection of non-occupied genomic regions in the experimental ChIP-seq.
+  > In its traditional scheme, ChIP-seq is essentially a semi-quantitative method that enables the researcher to determine the relative occupancy of one factor in a given genomic region, with respect to the rest of the genome.
+  > However, the semi-quantitative nature of the ChIP-seq, as well as, multiple sources of biological and technical variability hamper the direct comparison of ChIP signal strength between different conditions (e.g. cell types, metabolic states or pathological situations) ( 10 ).
+  > For instance, an increase in genomic occupancy of a chromatin factor could simply be the result of variability in the efficiency of immunoprecipitation between experiments.
+### PerCell PMC12272247
+  > Here, we report a strategy combining the use of well-defined cellular spike-in ratios of orthologous species’ chromatin and a bioinformatic analysis pipeline to facilitate highly quantitative comparisons of 2D chromatin sequencing across experimental conditions.
+  > We find that the PerCell methodology results in efficient and consistent levels of spike-in vs. experimental genomic reads.
+  > We demonstrate use of the method and pipeline to enable quantitative, internally normalized chromatin sequencing on zebrafish embryos and human cancer cells.
+  > Graphical abstract Highlights • Presents a versatile, highly quantitative approach for analyzing protein-genome binding • Integrates cell-based chromatin spike-in with a flexible bioinformatic pipeline • Demonstrates quantitative epigenetic comparisons across cell states and models Motivation Chromatin immunoprecipitation sequencing (ChIP-seq) has become a foundational methodology for the field of epigenetics and studies of histone modifications and transcription factor localization across the genome.
+  > Tallan et al. report a versatile approach for highly quantitative protein-genome binding, demonstrating applications for human and zebrafish cells.
+  > This is especially important if the experimental question entails deleting epigenetic regulators or causing global alterations in genome structure.
+  > This has motivated our current project: to provide an outward-facing methodology encompassing both wet lab and dry lab in order to enhance universal data generation, analysis, and sharing across teams.
+  > The advantages of ChIP-seq include its reliance on largely non-enzymatic processes that avoid potential alterations of the regions of the epigenome that are sequenced.
+  > Paradoxically, if changes occur everywhere on chromatin, then the changes are challenging to measure through next-generation sequencing compared to more specific, local epigenetic changes.
+  > In attempts to address these fundamental limitations, methods have been introduced that include the addition of internal “spike-in” DNA content, measured by weight.
+  > However, some previous ChIP-seq protocols incorporating spike-in approaches were not designed for multicellular organisms. 10 Others used only highly divergent species’ DNA for spike-in, 11 fixed amounts of spike-in chromatin, 12 or both, 13 creating technical hurdles related to inconsistent representation of the spike-in sequencing reads within datasets.
+  > Our approach takes advantage of highly related “orthologous” genomes that can be resolved through next-generation sequencing even when indexed together within the same experimental sample.
+### NCIS PMC3475056
+  > BMC Bioinformatics BMC Bioinformatics 13 bmcbioi 100965194 BMC Bioinformatics 1471-2105 BMC PMC3475056 PMC3475056.1 3475056 3475056 22883957 10.1186/1471-2105-13-199 1471-2105-13-199 1 Research Article Normalization of ChIP-seq data with control Liang Kun 1 k22liang@uwaterloo.ca Keleş Sündüz 2 3 keles@stat.wisc.edu 1 Department of Statistics and Actuarial Science, University of Waterloo, Waterloo, Ontario N2L 3G1, Canada 2 Department of Statistics, University of Wisconsin-Madison, Madison, WI 53706, USA 3 Department of Biostatistics and Medical Informatics, University of Wisconsin-Madison, Mad
+  > Background ChIP-seq has become an important tool for identifying genome-wide protein-DNA interactions, including transcription factor binding and histone modifications.
+  > In ChIP-seq experiments, ChIP samples are usually coupled with their matching control samples.
+  > Proper normalization between the ChIP and control samples is an essential aspect of ChIP-seq data analysis.
+  > Results We have developed a novel method for estimating the normalization factor between the ChIP and the control samples.
+### SES Diaz PMC3342857
+  > These approaches contain numerous biases which may significantly influence the interpretation of the resulting data.
+  > Rigorous computational methods for detecting and removing such biases are still lacking.
+  > This theoretical paper systematically characterizes the biases and properties of ChIP-seq data by comparing 62 separate publicly available datasets, using rigorous statistical models and signal processing techniques.
+  > Statistical methods for separating ChIP-seq signal from background noise, as well as correcting enrichment test statistics for sequence-dependent and sonication biases, are presented.
+  > Our method effectively separates reads into signal and background components prior to normalization, improving the signal-to-noise ratio.
+  > The proposed method of determining a cell type-specific null model, which accounts for cell type-specific biases, is shown to be capable of achieving a lower false discovery rate at a given significance threshold than current methods.

@@ -1,0 +1,50 @@
+2026-12-19T19:33:23Z
+python -B code/v_fc3_panelD.py v_fc3_panelD.tsv v_fc3_panelD_by_date.tsv
+elements 19050
+ac dates ['2024-01-03', '2024-08-12', '2025-04-01'] ub dates ['2023-09-27', '2024-01-03', '2024-07-25', '2025-05-14'] shared ['2024-01-03']
+variant  disjoint_dates  excl_level_date  published
+decile                                             
+1                0.0463           0.0664     0.0762
+2                0.1259           0.1440     0.1533
+3                0.1726           0.1927     0.2027
+4                0.2129           0.2345     0.2445
+5                0.2529           0.2750     0.2869
+6                0.2468           0.2732     0.2848
+7                0.2775           0.3021     0.3153
+8                0.3000           0.3233     0.3344
+9                0.3571           0.3802     0.3918
+10               0.4188           0.4427     0.4560
+max |published replica - figure_panelD.tsv| ub: 8.326672684688674e-17 ac: 8.326672684688674e-17
+Per-ub-date curve endpoints under each level split:
+level_date    ub_date    dec1  dec10  slope_10_minus_1
+2024-01-03 2023-09-27 -0.3471 0.3892            0.7363
+2024-01-03 2024-01-03  0.0516 0.6732            0.6217
+2024-01-03 2024-07-25  0.1218 0.6238            0.5020
+2024-01-03 2025-05-14  0.0274 0.5271            0.4997
+2024-08-12 2023-09-27 -0.1212 0.2314            0.3525
+2024-08-12 2024-01-03  0.1613 0.5265            0.3652
+2024-08-12 2024-07-25  0.1730 0.5171            0.3441
+2024-08-12 2025-05-14  0.0918 0.4027            0.3109
+2025-04-01 2023-09-27 -0.0671 0.2130            0.2801
+2025-04-01 2024-01-03  0.2843 0.5036            0.2193
+2025-04-01 2024-07-25  0.3002 0.4916            0.1914
+2025-04-01 2025-05-14  0.2383 0.3733            0.1350
+Mean over level splits, by ub date:
+              dec1   dec10  slope_10_minus_1
+ub_date                                     
+2023-09-27 -0.1784  0.2778            0.4563
+2024-01-03  0.1657  0.5678            0.4021
+2024-07-25  0.1983  0.5442            0.3458
+2025-05-14  0.1191  0.4344            0.3152
+exit 0
+2026-12-19T19:33:24Z
+2026-12-19T19:44:10Z
+python -B code/v_fc3_panelD.py v_fc3_panelD.tsv v_fc3_panelD_by_date.tsv (rerun: added slope and excess-slope lines)
+published: decile10 - decile1 = 0.3799
+excl_level_date: decile10 - decile1 = 0.3763
+disjoint_dates: decile10 - decile1 = 0.3725
+level split 2024-01-03: 2024-01-03 ub slope minus mean of other ub dates = +0.0423
+level split 2024-08-12: 2024-01-03 ub slope minus mean of other ub dates = +0.0293
+level split 2025-04-01: 2024-01-03 ub slope minus mean of other ub dates = +0.0172
+exit 0
+2026-12-19T19:44:12Z

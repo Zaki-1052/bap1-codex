@@ -1,0 +1,27 @@
+start 2026-12-19T20:14:39Z cmd: python code/v_genebody.py (share only; bigwig incomplete — rerun later)
+bigwig gene vectors: 3
+                scale            pool  median  frac_neg  n_genes
+0  share_reads_bedcov          250724 -0.0939    0.6455    19979
+1  share_reads_bedcov          250917 -0.1006    0.7775    20051
+2  share_reads_bedcov          260404 -0.2083    0.7265    19993
+3  share_reads_bedcov   8v8_all_adult -0.1167    0.8232    20064
+4  share_reads_bedcov  7v7_diffbind14 -0.1005    0.7851    20058
+                               count     min  median     max  <lambda_0>
+batch  kind                                                             
+250724 genotype_1v1                4 -0.2789 -0.0855  0.1015      0.2789
+       same_genotype_ctrl_1v1      1 -0.2514 -0.2514 -0.2514      0.2514
+       same_genotype_mut_1v1       1  0.1100  0.1100  0.1100      0.1100
+250917 genotype_1v1               25 -0.4208 -0.0624  0.1063      0.4208
+       genotype_2v2              100 -0.2712 -0.0848  0.0629      0.2712
+       same_genotype_ctrl_1v1     10 -0.0182  0.0745  0.1488      0.1488
+       same_genotype_ctrl_2v2     15  0.0001  0.0369  0.1178      0.1178
+       same_genotype_mut_1v1      10 -0.0703  0.0694  0.3632      0.3632
+       same_genotype_mut_2v2      15 -0.0660  0.1290  0.2075      0.2075
+    batch                    kind                        A                        B  median  frac_neg
+0  250724  same_genotype_ctrl_1v1  adult_gst_ctrl_250724_1  adult_gst_ctrl_250724_2 -0.2514    0.7497
+1  250724   same_genotype_mut_1v1   adult_gst_mut_250724_1   adult_gst_mut_250724_2  0.1100    0.3695
+2  250724            genotype_1v1  adult_gst_ctrl_250724_1   adult_gst_mut_250724_1 -0.2789    0.7613
+3  250724            genotype_1v1  adult_gst_ctrl_250724_1   adult_gst_mut_250724_2 -0.1600    0.6882
+4  250724            genotype_1v1  adult_gst_ctrl_250724_2   adult_gst_mut_250724_1 -0.0110    0.5098
+5  250724            genotype_1v1  adult_gst_ctrl_250724_2   adult_gst_mut_250724_2  0.1015    0.3807
+exit 0 end 2026-12-19T20:14:45Z

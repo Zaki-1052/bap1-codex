@@ -1,0 +1,25 @@
+start 2026-12-19T16:18:12Z cmd: python code/count_libs.py manifests/libraries_me3_adult.tsv /data2/codex/work/scratch/opus_audit/me3_matching/counts 4
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/me3_matching/code/count_libs.py", line 80, in <module>
+    main()
+  File "/data2/codex/research/reviews/opus_audit/me3_matching/code/count_libs.py", line 73, in main
+    with ProcessPoolExecutor(max_workers=int(sys.argv[3]), initializer=_init) as ex:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 747, in __init__
+    self._call_queue = _SafeQueue(
+                       ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 177, in __init__
+    super().__init__(max_size, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 43, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+exit 1 2026-12-19T16:18:12Z

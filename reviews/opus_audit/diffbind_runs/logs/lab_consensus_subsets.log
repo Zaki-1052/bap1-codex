@@ -1,0 +1,22 @@
+command: /data2/codex/work/environments/astra/bin/python -I code/lab_consensus_subsets.py results/lab_consensus_subsets.tsv
+[2026-12-19 19:55:39 UTC] {'condition': 'mut', 'lab_file': 'K119ub_mut.bed', 'lab_rows': 28355, 'subset': 'P68mut+P51mut1+P51mut2+P60mut1+P60mut2', 'n': 5, 'rebuilt_rows': 28531, 'matched': 28355, 'jaccard': 0.9938}
+[2026-12-19 19:57:01 UTC] top per condition:
+   condition         lab_file  lab_rows                                  subset  n  rebuilt_rows  matched  jaccard
+48       mut   K119ub_mut.bed     28355  P68mut+P51mut1+P51mut2+P60mut1+P60mut2  5         28531    28355   0.9938
+59       mut   K119ub_mut.bed     28355          P68mut+P51mut1+P51mut2+P60mut1  4         26914    17828   0.4762
+60       mut   K119ub_mut.bed     28355          P68mut+P51mut1+P51mut2+P60mut2  4         26401    16228   0.4212
+32      ctrl  K119ub_ctrl.bed     33265               P68ctrl+P51ctrl1+P51ctrl2  3         24636     3820   0.0706
+18      ctrl  K119ub_ctrl.bed     33265      P68ctrl+P51ctrl1+P51ctrl2+P60ctrl2  4         27471     3760   0.0660
+7       ctrl  K119ub_ctrl.bed     33265       P56ctrl+P68ctrl+P51ctrl1+P51ctrl2  4         30968     3979   0.0660
+exit=0
+[2026-12-19 19:55:39 UTC] {'condition': 'mut', 'lab_file': 'K119ub_mut.bed', 'lab_rows': 28355, 'subset': 'P68mut+P51mut1+P51mut2+P60mut1+P60mut2', 'n': 5, 'rebuilt_rows': 28531, 'matched': 28355, 'jaccard': 0.9938}
+[2026-12-19 19:57:01 UTC] top per condition:
+   condition         lab_file  lab_rows                                  subset  n  rebuilt_rows  matched  jaccard
+48       mut   K119ub_mut.bed     28355  P68mut+P51mut1+P51mut2+P60mut1+P60mut2  5         28531    28355   0.9938
+59       mut   K119ub_mut.bed     28355          P68mut+P51mut1+P51mut2+P60mut1  4         26914    17828   0.4762
+60       mut   K119ub_mut.bed     28355          P68mut+P51mut1+P51mut2+P60mut2  4         26401    16228   0.4212
+32      ctrl  K119ub_ctrl.bed     33265               P68ctrl+P51ctrl1+P51ctrl2  3         24636     3820   0.0706
+18      ctrl  K119ub_ctrl.bed     33265      P68ctrl+P51ctrl1+P51ctrl2+P60ctrl2  4         27471     3760   0.0660
+7       ctrl  K119ub_ctrl.bed     33265       P56ctrl+P68ctrl+P51ctrl1+P51ctrl2  4         30968     3979   0.0660
+
+[exited with code 0]

@@ -1,0 +1,75 @@
+cmd: python code/snr_background_shape.py
+Sat Dec 19 16:20:11 UTC 2026
+2026-12-19T16:20:20.506615+00:00 IgG enrichment over territory: {'quiet': np.float64(0.985), 'me3_only': np.float64(1.101), 'active': np.float64(1.254), 'bivalent': np.float64(1.371), 'ov_up': np.float64(1.099), 'ov_down': np.float64(1.123), 'hox': np.float64(0.983), 'me3_only__down': np.float64(1.123), 'me3_only__up': np.float64(1.11), 'bivalent__down': np.float64(1.31)}
+
+=== RING1B_adult: mean adj over pairs with control enrichment >= 1.5
+shape          igg_ctrl                         territory                        
+anchor            quiet quiet_genic quiet_inter     quiet quiet_genic quiet_inter
+cell                                                                             
+active           -0.037       0.095      -0.093    -0.007       0.026      -0.026
+bivalent         -0.147      -0.014      -0.202    -0.148      -0.116      -0.168
+bivalent__down   -0.567      -0.434      -0.622    -0.570      -0.538      -0.590
+hox              -0.324      -0.191      -0.379    -0.343      -0.311      -0.363
+me3_only         -0.043       0.090      -0.098    -0.051      -0.019      -0.071
+me3_only__down   -0.161      -0.029      -0.217    -0.175      -0.143      -0.195
+me3_only__up      0.859       0.991       0.803     0.814       0.846       0.794
+ov_down          -0.193      -0.061      -0.249    -0.203      -0.170      -0.222
+ov_up             0.413       0.545       0.358     0.397       0.430       0.378
+
+=== H3K27me3_adult: mean adj over pairs with control enrichment >= 1.5
+shape          igg_ctrl                         territory                        
+anchor            quiet quiet_genic quiet_inter     quiet quiet_genic quiet_inter
+cell                                                                             
+bivalent         -0.271      -0.297      -0.245    -0.258      -0.286      -0.227
+bivalent__down   -0.330      -0.356      -0.304    -0.318      -0.346      -0.286
+hox              -0.014      -0.040       0.012    -0.016      -0.044       0.016
+me3_only         -0.206      -0.232      -0.180    -0.205      -0.233      -0.173
+me3_only__down   -0.143      -0.170      -0.118    -0.143      -0.171      -0.111
+me3_only__none   -0.295      -0.321      -0.269    -0.294      -0.322      -0.262
+me3_only__up     -0.114      -0.140      -0.088    -0.114      -0.142      -0.082
+ov_down          -0.169      -0.195      -0.143    -0.166      -0.194      -0.134
+ov_up             1.178       1.146       1.211     1.148       1.111       1.190
+
+=== H2AK119ub_adult_reference: mean adj over pairs with control enrichment >= 1.5
+shape          igg_ctrl                         territory                        
+anchor            quiet quiet_genic quiet_inter     quiet quiet_genic quiet_inter
+cell                                                                             
+active            0.252       0.011       0.377     0.234       0.098       0.326
+bivalent         -0.540      -0.769      -0.421    -0.508      -0.644      -0.416
+bivalent__down   -1.023      -1.251      -0.904    -0.951      -1.088      -0.859
+hox              -1.175      -1.403      -1.056    -1.164      -1.301      -1.072
+me3_only         -0.603      -0.831      -0.484    -0.573      -0.709      -0.481
+me3_only__down   -1.077      -1.305      -0.957    -1.024      -1.160      -0.932
+me3_only__none   -1.389      -1.574      -1.287    -1.163      -1.279      -1.083
+me3_only__up      0.359       0.130       0.478     0.344       0.208       0.436
+ov_down          -1.186      -1.414      -1.066    -1.110      -1.247      -1.018
+ov_up             0.718       0.490       0.838     0.686       0.549       0.778
+
+=== H2AK119ub_P12: mean adj over pairs with control enrichment >= 1.5
+shape          igg_ctrl                         territory                        
+anchor            quiet quiet_genic quiet_inter     quiet quiet_genic quiet_inter
+cell                                                                             
+active            0.107      -0.295       0.288     0.054      -0.210       0.227
+bivalent         -0.064      -0.362       0.069    -0.071      -0.245       0.039
+bivalent__down   -0.291      -0.589      -0.158    -0.271      -0.446      -0.162
+hox              -0.890      -1.187      -0.757    -0.881      -1.056      -0.772
+me3_only         -0.362      -0.659      -0.229    -0.340      -0.515      -0.231
+me3_only__down   -0.499      -0.796      -0.366    -0.469      -0.644      -0.360
+me3_only__none   -0.398      -0.695      -0.265    -0.375      -0.550      -0.266
+me3_only__up     -0.066      -0.363       0.067    -0.063      -0.238       0.047
+ov_down          -0.461      -0.758      -0.328    -0.429      -0.604      -0.320
+ov_up             0.499       0.201       0.631     0.445       0.270       0.554
+
+=== H3K27me3_P12: mean adj over pairs with control enrichment >= 1.5
+shape          igg_ctrl                         territory                        
+anchor            quiet quiet_genic quiet_inter     quiet quiet_genic quiet_inter
+cell                                                                             
+bivalent          0.030      -0.036       0.078     0.028      -0.044       0.090
+bivalent__down   -0.115      -0.181      -0.067    -0.115      -0.187      -0.054
+hox              -0.266      -0.332      -0.218    -0.271      -0.343      -0.210
+me3_only         -0.207      -0.274      -0.159    -0.208      -0.280      -0.146
+me3_only__down   -0.243      -0.309      -0.195    -0.245      -0.317      -0.183
+me3_only__none   -0.212      -0.279      -0.164    -0.213      -0.285      -0.152
+me3_only__up     -0.083      -0.150      -0.036    -0.082      -0.154      -0.020
+ov_down          -0.229      -0.295      -0.181    -0.229      -0.300      -0.167
+ov_up               NaN         NaN         NaN     0.954       0.910       0.991

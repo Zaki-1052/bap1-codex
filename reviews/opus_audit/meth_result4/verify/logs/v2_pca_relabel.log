@@ -1,0 +1,73 @@
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:10: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("start", datetime.datetime.utcnow().isoformat(), "UTC", " ".join(sys.argv))
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:48: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(np.where(np.isnan(mat), np.nan, mat), axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:79: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:84: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(mat2, axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:87: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  vv = np.nanvar(mat2, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:48: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(np.where(np.isnan(mat), np.nan, mat), axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:48: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(np.where(np.isnan(mat), np.nan, mat), axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:48: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(np.where(np.isnan(mat), np.nan, mat), axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:79: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:84: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(mat2, axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:87: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  vv = np.nanvar(mat2, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:48: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(np.where(np.isnan(mat), np.nan, mat), axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:48: RuntimeWarning: Mean of empty slice
+  rm = np.nanmean(np.where(np.isnan(mat), np.nan, mat), axis=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  v = np.nanvar(mat, axis=1, ddof=1)
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v2_pca_relabel.py:151: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("end", datetime.datetime.utcnow().isoformat(), "UTC")
+start 2026-12-19T20:30:46.956674 UTC code/v2_pca_relabel.py
+  mark     subset  n_features    PC1    PC2    PC3  PC1_r_geno  PC1_r_sex  PC1_r_batch  PC2_r_geno  PC2_r_sex  PC2_r_batch  PC3_r_geno  PC3_r_sex  PC3_r_batch  chrX_share_PC2_sqload  chrX_feature_share
+0   mc        all       20969  42.64  11.82  11.20        0.99      -0.02         0.10       -0.04      -0.92         0.34        0.12      -0.15        -0.68                   18.6                 4.1
+1   mc  autosomes       20087  44.06  11.38  10.45        0.99      -0.01         0.09        0.13       0.01        -0.76       -0.00      -0.63         0.44                    NaN                 NaN
+2   mc       chrX         869  61.83  11.64   7.26        0.10      -0.99         0.05       -0.83      -0.07        -0.09        0.36       0.06         0.13                    NaN                 NaN
+3  hmc        all       20930  48.80  11.10   9.02        0.99      -0.00         0.06       -0.00      -0.95         0.12       -0.11      -0.04         0.74                   23.6                 4.1
+4  hmc  autosomes       20068  50.57   9.35   9.18        0.99       0.00         0.06        0.06      -0.51        -0.21       -0.09      -0.37         0.76                    NaN                 NaN
+5  hmc       chrX         853  70.82   8.26   6.38        0.13      -0.99         0.01       -0.82      -0.12        -0.06        0.11      -0.02        -0.49                    NaN                 NaN
+                    min  max
+region    factor            
+autosomes batch      18   34
+          genotype    1    1
+          sex        18   34
+chrX      batch      18   35
+          genotype    2   31
+          sex         1    1
+region         autosomes                 chrX              
+factor             batch genotype   sex batch genotype  sex
+context   mark                                             
+genes     hmc       24.0      1.0  30.0  33.0     18.0  1.0
+          mc        18.0      1.0  22.0  25.0     18.0  1.0
+islands   hmc       34.0      1.0  24.0  33.0     10.0  1.0
+          mc        23.0      1.0  18.0  28.0     18.0  1.0
+promoters hmc       30.0      1.0  33.0  34.0     21.0  1.0
+          mc        18.0      1.0  31.0  35.0     18.0  1.0
+shelves   hmc       18.0      1.0  34.0  33.0     18.0  1.0
+          mc        18.0      1.0  21.0  31.0     18.0  1.0
+shores    hmc       26.0      1.0  28.0  30.0     18.0  1.0
+          mc        18.0      1.0  20.0  25.0     18.0  1.0
+tss       hmc       20.0      1.0  22.0  33.0     31.0  1.0
+          mc        33.0      1.0  25.0  26.0     20.0  1.0
+genes mc rms contrast (pp): {'autosomes:genotype': np.float64(3.0), 'autosomes:sex': np.float64(1.26), 'autosomes:batch': np.float64(1.3), 'chrX:genotype': np.float64(2.49), 'chrX:sex': np.float64(9.91), 'chrX:batch': np.float64(2.15)} median null rms {'autosomes': np.float64(1.52), 'chrX': np.float64(3.9)}
+end 2026-12-19T20:30:51.076613 UTC

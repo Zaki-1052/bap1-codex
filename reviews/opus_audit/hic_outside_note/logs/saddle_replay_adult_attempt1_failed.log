@@ -1,0 +1,33 @@
+[      3s] labels built:   mark cond  n_top  n_bot  n_nan  edge_lo  edge_bot4  edge_top37  edge_hi
+K119ub ctrl   9341  11800  10703      0.0    0.13696    1.520558 2.816008
+K119ub  mut   9341  11800  10703      0.0    0.09924    1.470618 2.858932
+K27me3 ctrl   9341  11800  10703      0.0    0.06362    2.200004 7.317232
+K27me3  mut   9341  11681  10703      0.0    0.05148    2.331753 6.733740
+ K27ac ctrl   9341  11790  10703      0.0    0.07166    2.208466 8.458736
+ K27ac  mut   9341  11216  10703      0.0    0.03384    2.212880 8.196624
+[     18s] ctrl: pixels 20000000/391958019
+[     31s] ctrl: pixels 40000000/391958019
+[     44s] ctrl: pixels 60000000/391958019
+[     59s] ctrl: pixels 80000000/391958019
+[     64s] ctrl: pixels 100000000/391958019
+[     81s] ctrl: pixels 120000000/391958019
+[     96s] ctrl: pixels 140000000/391958019
+[    110s] ctrl: pixels 160000000/391958019
+[    128s] ctrl: pixels 180000000/391958019
+[    145s] ctrl: pixels 200000000/391958019
+[    161s] ctrl: pixels 220000000/391958019
+[    177s] ctrl: pixels 240000000/391958019
+[    195s] ctrl: pixels 260000000/391958019
+[    211s] ctrl: pixels 280000000/391958019
+[    231s] ctrl: pixels 300000000/391958019
+[    244s] ctrl: pixels 320000000/391958019
+[    256s] ctrl: pixels 340000000/391958019
+[    270s] ctrl: pixels 360000000/391958019
+[    285s] ctrl: pixels 380000000/391958019
+[    292s] ctrl: pixels 391958019/391958019
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/hic_outside_note/code/saddle_replay.py", line 201, in <module>
+    assert usable[MIN_LONGCIS:].mean() > 0.99, "expected missing at long range"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: expected missing at long range
+exit 1

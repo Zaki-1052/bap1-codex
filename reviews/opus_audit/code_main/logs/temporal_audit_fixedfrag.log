@@ -1,0 +1,30 @@
+# 2026-12-19T19:23:18Z cmd: /data2/codex/work/environments/astra/bin/python -B code/temporal_audit.py results/temporal_fixedfrag results/temporal_audit_fixedfrag
+2026-12-19T19:23:30.297264+00:00
+group                        acDown_ubFlat  canonical_ubUp_acDown   neither  ubUp_acFlat  ubUp_acUp
+n                                  603.972               3647.167  1045.806      959.028    194.857
+adult_ub_heldout                     0.109                  1.001     0.029        0.627      0.476
+adult_ac_heldout                    -0.825                 -1.298     0.033       -0.016      0.238
+p12_ub                               0.145                  0.450     0.077        0.330      0.249
+p12_ac                              -0.213                 -0.434     0.010       -0.080      0.083
+ctrl_dev_ub                          0.280                  0.449     0.161        0.144      0.040
+ctrl_dev_ac                          0.990                  1.449     0.839        0.782      0.492
+ctrl_dev_ub_heldout_ctrls            0.230                  0.450     0.125        0.171      0.084
+ctrl_dev_ac_heldout_ctrls            0.953                  1.454     0.816        0.777      0.532
+ctrl_dev_ub_selection_ctrls          0.273                  0.430     0.154        0.100     -0.020
+ctrl_dev_ac_selection_ctrls          0.999                  1.472     0.838        0.786      0.401
+p12_ub_pc0.1                         0.141                  0.453     0.072        0.330      0.247
+p12_ac_pc0.1                        -0.221                 -0.446     0.006       -0.085      0.079
+p12_ub_pc2                           0.154                  0.440     0.092        0.331      0.255
+p12_ac_pc2                          -0.186                 -0.396     0.024       -0.066      0.095
+adult_ub_heldout_ros                 0.100                  1.024     0.030        0.655      0.508
+adult_ac_heldout_ros                -0.772                 -1.157     0.026       -0.036      0.252
+p12_ub_ros                           0.140                  0.460     0.100        0.371      0.301
+p12_ac_ros                          -0.202                 -0.427     0.011       -0.096      0.071
+
+by shared-date side (canonical):
+                         n       adult_ub_heldout       adult_ac_heldout       p12_ub       p12_ac      
+                      mean count             mean count             mean count   mean count   mean count
+shared_date_side                                                                                        
+opposite          3674.722    18            0.998    18           -1.291    18  0.450    18 -0.434    18
+same              3619.611    18            1.003    18           -1.304    18  0.451    18 -0.435    18
+# exit 0 2026-12-19T19:23:30Z

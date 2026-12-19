@@ -1,0 +1,58 @@
+2026-12-19T20:50:03Z /data2/codex/work/environments/astra/bin/python -I code/impact.py results
+       group chrom  start_mb  end_mb  n_windows
+0     fwer05  chr8        32      44         12
+1     fwer05  chr8        49      52          3
+2     fwer05  chr8        54      72         18
+0       core  chr8        49      51          2
+1       core  chr8        54      55          1
+2       core  chr8        56      62          6
+3       core  chr8        64      65          1
+4       core  chr8        68      69          1
+0  core_span  chr8        49      69         20
+full protein-coding-annotation genes: 214
+core protein-coding-annotation genes: 56
+      dataset  tested_inside  sig_inside  tested_outside  sig_outside  frac_sig_inside  frac_sig_outside  odds_ratio  p_fisher  sig_inside_down  sig_inside_up
+0  adult_full            234          19           17845         1524         0.081197          0.085402    0.946405  0.906504               11              8
+1  adult_core             84          11           17995         1532         0.130952          0.085135    1.619273  0.165256                8              3
+2    p12_full            161          19           14336         1499         0.118012          0.104562    1.145848  0.603566               11              8
+3    p12_core             43           6           14454         1512         0.139535          0.104608    1.388031  0.449974                5              1
+       peaks interval  n_inside  per_mb_inside  n_outside  per_mb_outside
+0         up     full       226       6.848485      16334        6.688780
+1         up     core       102       5.100000      16458        6.703870
+2       down     full        20       0.606061       4988        2.042588
+3       down     core         3       0.150000       5005        2.038697
+4  invariant     full       145       4.393939      19139        7.837428
+5  invariant     core        29       1.450000      19255        7.843177
+                  group chrom  start_mb  end_mb  n_windows
+3        ATAC|ctrl_more  chr7        93      97          4
+4        ATAC|ctrl_more  chr7       102     106          4
+6        ATAC|ctrl_more  chr7       125     129          4
+9         ATAC|mut_more  chr8        22      27          5
+10        ATAC|mut_more  chr8        32      44         12
+11        ATAC|mut_more  chr8        49      52          3
+12        ATAC|mut_more  chr8        53      72         19
+13        ATAC|mut_more  chr9        78      81          3
+17        ATAC|mut_more  chr9        94      97          3
+20  H2AK119ub|ctrl_more  chr6        73      76          3
+24   H2AK119ub|mut_more  chr8        32      44         12
+27   H2AK119ub|mut_more  chr8        56      62          6
+28   H2AK119ub|mut_more  chr8        64      67          3
+29   H2AK119ub|mut_more  chr8        68      72          4
+35   H3K27me1|ctrl_more  chr7        83      86          3
+37   H3K27me1|ctrl_more  chr7        89     105         16
+39   H3K27me1|ctrl_more  chr7       112     115          3
+41   H3K27me1|ctrl_more  chr8        22      27          5
+42   H3K27me1|ctrl_more  chr8        29      32          3
+48    H3K27me1|mut_more  chr8        32      44         12
+51    H3K27me1|mut_more  chr8        56      67         11
+53     RING1B|ctrl_more  chr5       106     113          7
+54     RING1B|ctrl_more  chr5       116     131         15
+56     RING1B|ctrl_more  chr5       137     142          5
+57     RING1B|ctrl_more  chr6        73      77          4
+58     RING1B|ctrl_more  chr7        83      90          7
+60      RING1B|mut_more  chr7        97     102          5
+61      RING1B|mut_more  chr8        31      44         13
+64      RING1B|mut_more  chr8        69      72          3
+71         RNA|mut_more  chr8        54      59          5
+72         RNA|mut_more  chr8        60      72         12
+2026-12-19T20:50:05Z exit 0

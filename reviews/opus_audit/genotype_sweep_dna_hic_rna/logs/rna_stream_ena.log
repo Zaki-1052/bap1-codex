@@ -1,0 +1,25 @@
+2026-12-19T19:21:41Z start RNAseqEarlyMut2 (ena)
+curl: (56) OpenSSL SSL_read: OpenSSL/3.5.4: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+curl: (56) OpenSSL SSL_read: OpenSSL/3.5.4: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+
+gzip: stdin: unexpected end of file
+
+gzip: stdin: unexpected end of file
+2026-12-19T19:23:07Z done RNAseqEarlyMut2 exit 1 1
+RNAseqEarlyMut2	1	ena	curl_exit=0	bytes=5191745	expected=3560953590	zcat_grep 1 0	start=2026-12-19T19:21:41Z	end=2026-12-19T19:23:07Z
+FAIL download RNAseqEarlyMut2 1
+RNAseqEarlyMut2	2	ena	curl_exit=0	bytes=0	expected=3575966943	zcat_grep 1 1	start=2026-12-19T19:21:41Z	end=2026-12-19T19:23:07Z
+FAIL download RNAseqEarlyMut2 2
+2026-12-19T19:23:07Z start RNAseqEarlyMut4 (ena)
+curl: (56) OpenSSL SSL_read: OpenSSL/3.5.4: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+
+gzip: stdin: unexpected end of file
+curl: (56) OpenSSL SSL_read: OpenSSL/3.5.4: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+
+gzip: stdin: unexpected end of file
+2026-12-19T19:23:22Z done RNAseqEarlyMut4 exit 1 1
+RNAseqEarlyMut4	1	ena	curl_exit=0	bytes=10679745	expected=1187250583	zcat_grep 1 0	start=2026-12-19T19:23:07Z	end=2026-12-19T19:23:22Z
+FAIL download RNAseqEarlyMut4 1
+RNAseqEarlyMut4	2	ena	curl_exit=0	bytes=10743745	expected=1196015987	zcat_grep 1 0	start=2026-12-19T19:23:07Z	end=2026-12-19T19:23:22Z
+FAIL download RNAseqEarlyMut4 2
+2026-12-19T19:23:22Z all done

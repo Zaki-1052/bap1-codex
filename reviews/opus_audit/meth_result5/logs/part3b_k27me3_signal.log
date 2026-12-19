@@ -1,0 +1,29 @@
+# 2026-12-19T19:57:11Z python -u part3b_k27me3_signal.py
+k27me3_ctrl missing 0
+k119ub_ctrl missing 0
+  wrote results/p3b_gst_down_by_ctrl_k27me3_decile.tsv (10 rows)
+  ctrl_H3K27me3_decile      n k27me3_range  n_down  n_up  pct_down    pct_up  pct_overlapping_H3K27me3_peak  mean_log2_fold  median_Conc  share_of_down_pct
+0                   D1  20265          0-0      38  1251  0.187515  6.173205                       0.000000        0.105475     2.578749           3.166667
+1                   D2  20265      0-0.184      29   708  0.143104  3.493708                       0.004935        0.061577     2.146393           2.416667
+2                   D3  20265  0.184-0.355      35  1167  0.172712  5.758697                       0.009869        0.097808     2.488732           2.916667
+3                   D4  20265  0.355-0.636      52  1256  0.256600  6.197878                       0.049346        0.104617     2.497530           4.333333
+4                   D5  20265   0.636-1.05      48   993  0.236862  4.900074                       0.128300        0.076496     2.472429           4.000000
+5                   D6  20265    1.05-1.66      88   814  0.434246  4.016778                       0.414508        0.052012     2.458925           7.333333
+6                   D7  20265    1.66-2.68     108   528  0.532939  2.605477                       1.041204        0.021659     2.453314           9.000000
+7                   D8  20265    2.68-4.63     169   398  0.833950  1.963977                       3.656551        0.005152     2.477976          14.083333
+8                   D9  20265    4.63-9.51     250   297  1.233654  1.465581                      16.970146       -0.013481     2.549822          20.833333
+9                  D10  20265    9.51-69.8     383   274  1.889958  1.352085                      65.161609       -0.033729     2.708432          31.916667
+  wrote results/p3b_top_decile_odds.tsv (1 rows)
+                                                                                           0
+comparison                         Down vs below threshold; top ctrl H3K27me3 decile vs rest
+down_top                                                                                 383
+down_rest                                                                                817
+below_top                                                                              19608
+below_rest                                                                            174156
+pct_down_in_top_decile                                                             31.916667
+pct_below_in_top_decile                                                            10.119527
+OR_fisher                                                                           4.163723
+p                                                                                        0.0
+OR_MH_conc_deciles                                                                  2.254839
+spearman_k27me3_vs_fold_all_peaks                                                  -0.057574
+exit 0

@@ -1,0 +1,21 @@
+cmd: python code/vestimate.py (2026-12-19T20:11:50Z)
+2026-12-19T20:11:53Z start
+2026-12-19T20:11:54Z identity
+  panel  sites  missing_in_auditor  equal_values  total_values
+  frank  10510                   0        189180        189180
+history  18781                   0        338058        338058
+2026-12-19T20:11:54Z library totals equal to auditor: True
+2026-12-19T20:11:54Z library totals equal to Astra unique column: True
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vestimate.py", line 292, in <module>
+    main()
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vestimate.py", line 132, in main
+    rows += effects(pd.Series(y), libs, k)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vestimate.py", line 60, in effects
+    p, a = age_effect(y, libs, 'P12', adj), age_effect(y, libs, 'adult', adj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vestimate.py", line 37, in age_effect
+    d = d.assign(mut=(d.gt == 'mut').astype(float))
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'astype'

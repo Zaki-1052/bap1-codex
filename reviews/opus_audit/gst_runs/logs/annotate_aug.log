@@ -1,0 +1,247 @@
+cmd: R_LIBS= R_LIBS_USER=/data2/codex/work/environments/mariner_env/astra-R R_LIBS_SITE=/data2/codex/work/environments/mariner_env/lib/R/library /data2/codex/work/environments/mariner_env/bin/Rscript code/annotate_aug.R ; start 2026-12-19 19:59:09 UTC
+2026-12-19 19:59:41 UTC start
+          field     n   agree
+1        SYMBOL 20000 0.99790
+2        geneId 20000 0.99835
+3 distanceToTSS 20000 1.00000
+4    annotation 20000 0.78845
+5  transcriptId 20000 0.98910
+6     geneStart 20000 0.98910
+7       geneEnd 20000 0.98910
+      seqnames     start       end        SYMBOL distanceToTSS
+27758     chr7  30563273  30563673       U2af1l4             0
+29378     chr3 115887842 115888242          Dph5             0
+29545    chr19   3282738   3283138        Mrpl21             0
+30986     chr8  87381378  87381778        Gm2694        -78691
+45075     chr8  87337910  87338310        Gm2694       -122159
+54358     chr7 128238057 128238457 9130023H24Rik           -26
+56550     chr9  48495217  48495617          Rbm7             0
+56617     chr4   3574708   3575108        Tmem68             0
+57915    chr17   8310992   8311392 4930506C21Rik             0
+59002     chr8  87529575  87529975        Gm2694         26663
+59499     chr3  40846620  40847020         Mfsd8             0
+63173    chr10  94035727  94036127          Vezt             0
+63590     chr9 102626200 102626600       Anapc13             0
+67710    chr15  10485796  10486196         Brix1             0
+71311    chr13 108158460 108158860       Ndufaf2             0
+71731     chr8  85299371  85299771         Vps35             0
+72579     chr9  98563504  98563904 4930579K19Rik             0
+73326    chr19  55315974  55316374        Zdhhc6             0
+88064     chr3  89418245  89418645         Cks1b             0
+92863     chr7  55962162  55962562         Nipa2             0
+                                                             annotation
+27758                                                          Promoter
+29378                                                          Promoter
+29545                                                          Promoter
+30986 Intron (ENSMUST00000184323.1/ENSMUST00000184323.1, intron 1 of 1)
+45075                                                 Distal Intergenic
+54358                                                          Promoter
+56550                                                          Promoter
+56617                                                          Promoter
+57915                                                          Promoter
+59002                                                 Distal Intergenic
+59499                                                          Promoter
+63173                                                          Promoter
+63590                                                          Promoter
+67710                                                          Promoter
+71311                                                          Promoter
+71731                                                          Promoter
+72579                                                          Promoter
+73326                                                          Promoter
+88064                                                          Promoter
+92863                                                          Promoter
+         new.SYMBOL new.distanceToTSS
+27758        Igflr1                 0
+29378 A930005H10Rik                 0
+29545       Ighmbp2                 0
+30986       Cbln1os            -78691
+45075       Cbln1os           -122159
+54358        Zfp696               -26
+56550        Gm5617                 0
+56617          Tgs1                 0
+57915        Sft2d1                 0
+59002       Cbln1os             26663
+59499        Gm2011                 0
+63173          Fgd6                 0
+63590         Cep63                 0
+67710          Rad1                 0
+71311         Ercc8                 0
+71731          Orc6                 0
+72579         Copb2                 0
+73326         Vti1a                 0
+88064          Shc1                 0
+92863 A230056P14Rik                 0
+                                                         new.annotation
+27758                                                  Promoter (<=1kb)
+29378                                                  Promoter (<=1kb)
+29545                                                  Promoter (<=1kb)
+30986 Intron (ENSMUST00000184323.1/ENSMUST00000184323.1, intron 1 of 1)
+45075                                                 Distal Intergenic
+54358                                                  Promoter (<=1kb)
+56550                                                  Promoter (<=1kb)
+56617                                                  Promoter (<=1kb)
+57915                                                  Promoter (<=1kb)
+59002                                                 Distal Intergenic
+59499                                                  Promoter (<=1kb)
+63173                                                  Promoter (<=1kb)
+63590                                                  Promoter (<=1kb)
+67710                                                  Promoter (<=1kb)
+71311                                                  Promoter (<=1kb)
+71731                                                  Promoter (<=1kb)
+72579                                                  Promoter (<=1kb)
+73326                                                  Promoter (<=1kb)
+88064                                                  Promoter (<=1kb)
+92863                                                  Promoter (<=1kb)
+Aug annotated rows 36804 with SYMBOL 36791 
+2026-12-19 20:01:20 UTC done
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] org.Mm.eg.db_3.20.0                      
+ [2] TxDb.Mmusculus.UCSC.mm10.knownGene_3.10.0
+ [3] GenomicFeatures_1.58.0                   
+ [4] AnnotationDbi_1.68.0                     
+ [5] Biobase_2.66.0                           
+ [6] GenomicRanges_1.58.0                     
+ [7] GenomeInfoDb_1.42.0                      
+ [8] IRanges_2.40.0                           
+ [9] S4Vectors_0.44.0                         
+[10] BiocGenerics_0.52.0                      
+[11] ChIPseeker_1.42.1                        
+
+loaded via a namespace (and not attached):
+  [1] DBI_1.2.3                              
+  [2] bitops_1.0-9                           
+  [3] rlang_1.1.6                            
+  [4] magrittr_2.0.4                         
+  [5] DOSE_4.0.1                             
+  [6] matrixStats_1.5.0                      
+  [7] compiler_4.4.2                         
+  [8] RSQLite_2.4.4                          
+  [9] systemfonts_1.3.1                      
+ [10] png_0.1-8                              
+ [11] vctrs_0.6.5                            
+ [12] reshape2_1.4.4                         
+ [13] stringr_1.6.0                          
+ [14] pkgconfig_2.0.3                        
+ [15] crayon_1.5.3                           
+ [16] fastmap_1.2.0                          
+ [17] XVector_0.46.0                         
+ [18] caTools_1.18.3                         
+ [19] Rsamtools_2.22.0                       
+ [20] enrichplot_1.26.6                      
+ [21] UCSC.utils_1.2.0                       
+ [22] purrr_1.2.0                            
+ [23] bit_4.6.0                              
+ [24] zlibbioc_1.52.0                        
+ [25] cachem_1.1.0                           
+ [26] aplot_0.2.9                            
+ [27] jsonlite_2.0.0                         
+ [28] blob_1.2.4                             
+ [29] DelayedArray_0.32.0                    
+ [30] BiocParallel_1.40.0                    
+ [31] parallel_4.4.2                         
+ [32] R6_2.6.1                               
+ [33] stringi_1.8.7                          
+ [34] RColorBrewer_1.1-3                     
+ [35] rtracklayer_1.66.0                     
+ [36] boot_1.3-32                            
+ [37] GOSemSim_2.32.0                        
+ [38] Rcpp_1.1.2                             
+ [39] SummarizedExperiment_1.36.0            
+ [40] ggtangle_0.0.8                         
+ [41] R.utils_2.13.0                         
+ [42] Matrix_1.7-4                           
+ [43] splines_4.4.2                          
+ [44] igraph_2.2.1                           
+ [45] tidyselect_1.2.1                       
+ [46] qvalue_2.38.0                          
+ [47] dichromat_2.0-1                        
+ [48] abind_1.4-8                            
+ [49] yaml_2.3.10                            
+ [50] gplots_3.2.0                           
+ [51] codetools_0.2-20                       
+ [52] curl_7.0.0                             
+ [53] lattice_0.22-7                         
+ [54] tibble_3.3.0                           
+ [55] plyr_1.8.9                             
+ [56] treeio_1.30.0                          
+ [57] KEGGREST_1.46.0                        
+ [58] S7_0.2.0                               
+ [59] gridGraphics_0.5-1                     
+ [60] Biostrings_2.74.0                      
+ [61] pillar_1.11.1                          
+ [62] ggtree_4.1.1                           
+ [63] MatrixGenerics_1.18.0                  
+ [64] KernSmooth_2.23-26                     
+ [65] TxDb.Hsapiens.UCSC.hg19.knownGene_3.2.2
+ [66] ggfun_0.2.0                            
+ [67] generics_0.1.4                         
+ [68] RCurl_1.98-1.17                        
+ [69] ggplot2_4.0.0                          
+ [70] scales_1.4.0                           
+ [71] tidytree_0.4.6                         
+ [72] gtools_3.9.5                           
+ [73] glue_1.8.0                             
+ [74] gdtools_0.4.4                          
+ [75] lazyeval_0.2.2                         
+ [76] tools_4.4.2                            
+ [77] BiocIO_1.16.0                          
+ [78] data.table_1.17.8                      
+ [79] fgsea_1.32.4                           
+ [80] GenomicAlignments_1.42.0               
+ [81] ggiraph_0.9.2                          
+ [82] fs_1.6.6                               
+ [83] XML_3.99-0.17                          
+ [84] fastmatch_1.1-6                        
+ [85] cowplot_1.2.0                          
+ [86] grid_4.4.2                             
+ [87] plotrix_3.8-4                          
+ [88] tidyr_1.3.1                            
+ [89] ape_5.8-1                              
+ [90] nlme_3.1-168                           
+ [91] GenomeInfoDbData_1.2.13                
+ [92] patchwork_1.3.2                        
+ [93] restfulr_0.0.16                        
+ [94] cli_3.6.5                              
+ [95] rappdirs_0.3.3                         
+ [96] fontBitstreamVera_0.1.1                
+ [97] S4Arrays_1.6.0                         
+ [98] dplyr_1.1.4                            
+ [99] gtable_0.3.6                           
+[100] R.methodsS3_1.8.2                      
+[101] yulab.utils_0.2.1                      
+[102] fontquiver_0.2.1                       
+[103] digest_0.6.37                          
+[104] SparseArray_1.6.0                      
+[105] ggrepel_0.9.6                          
+[106] ggplotify_0.1.3                        
+[107] htmlwidgets_1.6.4                      
+[108] rjson_0.2.23                           
+[109] farver_2.1.2                           
+[110] htmltools_0.5.8.1                      
+[111] memoise_2.0.1                          
+[112] R.oo_1.27.1                            
+[113] lifecycle_1.0.4                        
+[114] httr_1.4.7                             
+[115] GO.db_3.20.0                           
+[116] fontLiberation_0.1.0                   
+[117] bit64_4.6.0-1                          

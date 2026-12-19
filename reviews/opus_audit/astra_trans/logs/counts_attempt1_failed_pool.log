@@ -1,0 +1,66 @@
+start 2026-12-19T19:39:25Z
+cmd: /data2/codex/work/environments/astra/bin/python -I code/counts.py results/windows.tsv /data2/codex/work/scratch/opus_audit/astra_trans/counts 3
+P13_ctrl_M1 autosomal finite 23300 within 5x and full 23299 median w 0.005405760874845463
+P13_ctrl_M2 autosomal finite 23579 within 5x and full 23578 median w 0.005434153977360862
+P13_ctrl_M3 autosomal finite 23608 within 5x and full 23607 median w 0.0051628366453987115
+P13_mut_M1 autosomal finite 23551 within 5x and full 23550 median w 0.005215126236201547
+P13_mut_M2 autosomal finite 23442 within 5x and full 23441 median w 0.005389796754117358
+P13_mut_M3 autosomal finite 23540 within 5x and full 23539 median w 0.0050921189410599605
+adult_ctrl_M1 autosomal finite 23490 within 5x and full 23489 median w 0.0069657951657942155
+adult_ctrl_M2 autosomal finite 23525 within 5x and full 23524 median w 0.005612084452911408
+adult_ctrl_M3 autosomal finite 23512 within 5x and full 23511 median w 0.005854065045863978
+adult_mut_M1 autosomal finite 23359 within 5x and full 23358 median w 0.006229388467653106
+adult_mut_M2 autosomal finite 23504 within 5x and full 23503 median w 0.0061725940554086456
+adult_mut_M3 autosomal finite 23497 within 5x and full 23496 median w 0.006604142080916555
+common across libraries (full, finite, 5x): 23261
+mask merged 19606
+mask encode 19716
+mask cre_only 23135
+adult_ctrl_M2_ds_to_M1 primary-mask bins lacking own valid weight 0
+adult_ctrl_M3_ds_to_M1 primary-mask bins lacking own valid weight 0
+panel enh mask merged bins touched 388 usable 350 bp retained 18355000 bp total 20475000
+panel enh mask encode bins touched 388 usable 350 bp retained 18355000 bp total 20475000
+panel enh mask cre_only bins touched 388 usable 388 bp retained 20475000 bp total 20475000
+panel enh_clean mask merged bins touched 352 usable 336 bp retained 17935000 bp total 18585000
+panel enh_clean mask encode bins touched 352 usable 336 bp retained 17935000 bp total 18585000
+panel enh_clean mask cre_only bins touched 352 usable 352 bp retained 18585000 bp total 18585000
+panel gene mask merged bins touched 261 usable 238 bp retained 23800000 bp total 26100000
+panel gene mask encode bins touched 261 usable 239 bp retained 23900000 bp total 26100000
+panel gene mask cre_only bins touched 261 usable 261 bp retained 26100000 bp total 26100000
+panel gene_clean mask merged bins touched 238 usable 238 bp retained 23800000 bp total 23800000
+panel gene_clean mask encode bins touched 238 usable 238 bp retained 23800000 bp total 23800000
+panel gene_clean mask cre_only bins touched 238 usable 238 bp retained 23800000 bp total 23800000
+panel lab mask merged bins touched 413 usable 384 bp retained 22624425 bp total 24288407
+panel lab mask encode bins touched 413 usable 384 bp retained 22624425 bp total 24288407
+panel lab mask cre_only bins touched 413 usable 413 bp retained 24288407 bp total 24288407
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/astra_trans/code/counts.py", line 236, in <module>
+    main()
+  File "/data2/codex/research/reviews/opus_audit/astra_trans/code/counts.py", line 230, in main
+    with Pool(nproc) as pool:
+         ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 119, in Pool
+    return Pool(processes, initializer, initargs, maxtasksperchild,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/pool.py", line 191, in __init__
+    self._setup_queues()
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/pool.py", line 346, in _setup_queues
+    self._inqueue = self._ctx.SimpleQueue()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 113, in SimpleQueue
+    return SimpleQueue(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 363, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+exit 1
+end 2026-12-19T19:39:27Z

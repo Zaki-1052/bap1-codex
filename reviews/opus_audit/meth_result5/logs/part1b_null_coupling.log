@@ -1,0 +1,16 @@
+# 2026-12-19T20:01:19Z python -u part1b_null_coupling.py
+  wrote results/p1b_within_genotype_coupling.tsv (12 rows)
+                          contrast      kind  n_genes  spearman_dmC_dhmC  pct_Q4_mC_up_hmC_down  pct_Q2_mC_down_hmC_up  mean_dmC  mean_dhmC    sd_dmC   sd_dhmC
+0           within ctrl F: B2 - B1      null    18589          -0.376673              39.302813              25.396740  0.150750  -0.195556  2.526534  1.491300
+1           within ctrl M: B2 - B1      null    18589          -0.352864              37.011136              24.917962 -0.090527  -0.299975  2.491675  1.494332
+2      within ctrl batch-B1: M - F      null    18589          -0.345821              36.704503              27.274194  0.133771  -0.086896  2.639707  1.523920
+3      within ctrl batch-B2: M - F      null    18589          -0.340640              35.736188              27.161224 -0.107506  -0.191315  2.318450  1.366453
+4            within mut F: B2 - B1      null    18589          -0.356142              28.576040              35.768465 -0.186610   0.045722  2.333853  1.343991
+5            within mut M: B2 - B1      null    18589          -0.321218              27.720695              35.601700 -0.253161   0.033995  2.315986  1.277162
+6       within mut batch-B1: M - F      null    18589          -0.349777              27.785249              35.542525  0.048514   0.115016  2.369260  1.242133
+7       within mut batch-B2: M - F      null    18589          -0.346108              27.505514              35.859917 -0.018037   0.103290  2.341007  1.340240
+8      genotype pair F: mut - ctrl  genotype    18589          -0.617167              52.401958              18.796062  1.056854  -1.251453  3.743434  2.184377
+9      genotype pair M: mut - ctrl  genotype    18589          -0.573830              52.563344              19.619130  0.971597  -1.049540  3.530891  2.154591
+10  genotype pair F-B2: mut - ctrl  genotype    18589          -0.594945              48.889128              22.093711  0.719495  -1.010175  3.616873  2.092955
+11  genotype pair M-B2: mut - ctrl  genotype    18589          -0.578806              48.851471              23.411695  0.808964  -0.715570  3.314267  1.968843
+exit 0

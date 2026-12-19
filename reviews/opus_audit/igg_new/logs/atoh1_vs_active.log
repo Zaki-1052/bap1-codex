@@ -1,0 +1,20 @@
+CMD: /data2/codex/work/environments/astra/bin/python -I code/atoh1_vs_active.py
+UTC 2026-12-19T20:10:10.939310+00:00
+      track  n_peaks  median  q99  q999  maximum  atoh1_window  n_peaks_ge_atoh1
+IgGnegCtrl1    28771    1.86 5.64  8.19    67.78         36.16                 3
+IgGnegCtrl2    28771    1.74 5.64  8.22    74.37         40.52                 2
+
+top P12 H3K27ac windows by IgGnegCtrl1 enrichment:
+ chrom     start       end          cls       mid  IgGnegCtrl1  IgGnegCtrl2
+chr10  93933000  93933436    invariant  93933218        67.78        74.37
+ chr1 102776157 102776674    invariant 102776415        38.61        41.79
+ chr2  86663510  86664085    invariant  86663797        37.18        30.24
+ chr6  64733500  64735000 Atoh1_3prime  64734250        36.16        40.52
+ chr9   7763243   7765170    invariant   7764206        12.34         5.88
+ chr3   5574932   5577394    invariant   5576163        11.22         2.70
+ chr2   3283094   3286231    invariant   3284662        10.54         4.93
+ chr1   3369288   3370514           up   3369901        10.49         1.18
+ chr8   3219908   3221925    invariant   3220916        10.32         7.21
+ chr1 111863425 111865462    invariant 111864443         9.51         3.59
+chr18  90510074  90511696    invariant  90510885         9.30         5.48
+chr19  43523501  43525546    invariant  43524523         9.22         2.90

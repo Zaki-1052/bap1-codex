@@ -1,0 +1,133 @@
+command: /data2/codex/work/environments/astra/bin/python -I scope_checks.py
+/data2/codex/research/reviews/opus_audit/coverage_matrix/scope_checks.py:27: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(f"[{dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S')} UTC] {msg}", flush=True)
+[2026-12-19 16:25:32 UTC] start
+[2026-12-19 16:25:32 UTC] DiffBind exports: rows, mean width, FDR<0.05 calls, up (Fold>0), down
+/data2/codex/research/reviews/opus_audit/coverage_matrix/scope_checks.py:27: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(f"[{dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S')} UTC] {msg}", flush=True)
+DIFFBIND	H2AK119ub_adult_original	/data2/rs_256/workdir/DPA/original/H2AK119ub_adult_BAP1/H2AK119ub_adult_BAP1_diffbind_results.txt	sha16=1cd0f410fdcc4b84	rows=37228	mean_width=401.0	sig=7203	up=6726	down=477	down_over_sig=0.0662	down_over_rows=0.0128
+DIFFBIND	H2AK119ub_adult_v2	/data2/rs_256/workdir/DPA/fin_forfigures/H2AK119ub_adult_BAP1_v2/H2AK119ub_adult_BAP1_v2_diffbind_results.txt	sha16=a58963f354bed924	rows=40659	mean_width=401.0	sig=11700	up=10068	down=1632	down_over_sig=0.1395	down_over_rows=0.0401
+DIFFBIND	H2AK119ub_adult_v3	/data2/rs_256/workdir/DPA/fin_forfigures/H2AK119ub_adult_BAP1_v3/H2AK119ub_adult_BAP1_v3_diffbind_results.txt	sha16=72ea9a44b1e2206c	rows=33093	mean_width=401.0	sig=7414	up=6164	down=1250	down_over_sig=0.1686	down_over_rows=0.0378
+DIFFBIND	H3K27ac_adult	/data2/rs_256/workdir/DPA/fin_forfigures/H3K27ac_adult_BAP1/H3K27ac_adult_BAP1_diffbind_results.txt	sha16=b885b73bcc6c2b03	rows=25257	mean_width=401.0	sig=8736	up=3328	down=5408	down_over_sig=0.619	down_over_rows=0.2141
+DIFFBIND	H3K27me3_adult	/data2/rs_256/workdir/DPA/fin_forfigures/H3K27me3_adult_BAP1/H3K27me3_adult_BAP1_diffbind_results.txt	sha16=ffbf244dcc77b0fd	rows=17609	mean_width=401.0	sig=2936	up=1373	down=1563	down_over_sig=0.5324	down_over_rows=0.0888
+DIFFBIND	H3K4me3_adult_250bp	/data2/rs_256/workdir/DPA/fin_forfigures/H3K4me3_adult_BAP1_250bp/H3K4me3_adult_BAP1_250bp_diffbind_results.txt	sha16=9690c88dc79160f0	rows=12223	mean_width=251.0	sig=582	up=509	down=73	down_over_sig=0.1254	down_over_rows=0.006
+DIFFBIND	RING1B_adult_4pair	/data2/rs_256/workdir/DPA/fin_forfigures/260929_adult_Ring1B/Ring1B_adult_diffbind_results.txt	sha16=d545f6f7eb59f8bb	rows=17528	mean_width=2106.9	sig=154	up=112	down=42	down_over_sig=0.2727	down_over_rows=0.0024
+DIFFBIND	RING1B_adult_3pair	/data2/rs_256/workdir/DPA/fin_forfigures/260929_adult_Ring1B_3rep/260929_adult_Ring1B_3rep_diffbind_results.txt	sha16=97f5a1d35aa3c455	rows=17175	mean_width=2119.4	sig=1850	up=789	down=1061	down_over_sig=0.5735	down_over_rows=0.0618
+DIFFBIND	RING1B_adult_3pair_ap	/data2/rs_256/workdir/DPA/fin_forfigures/260929_adult_Ring1B_3rep/260929_adult_Ring1B_3rep_diffbind_results_ap.txt	sha16=f31c7a732cab73ef	rows=17175	mean_width=2119.4	sig=1850	up=789	down=1061	down_over_sig=0.5735	down_over_rows=0.0618
+DIFFBIND	MeCP2GST_adult_filtered_final_Aug	/data2/rs_256/workdir/DPA/MeCP2/260806_MeCP2_adult_filtered_final/260806_MeCP2_adult_filtered_final_diffbind_results.txt	sha16=b0700004bfdd1b05	rows=36804	mean_width=1637.7	sig=8248	up=6483	down=1765	down_over_sig=0.214	down_over_rows=0.048
+DIFFBIND	MeCP2GST_P12_2v2	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/MeCP2_P12_260528_diffbind_results.txt	sha16=4b25092eccd04d43	rows=164974	mean_width=401.1	sig=0	up=0	down=0	down_over_sig=0.0	down_over_rows=0.0
+DIFFBIND	MeCP2GST_P13_5v5	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/MeCP2_P13_diffbind_diffbind_results.txt	sha16=4096f633858bc399	rows=93156	mean_width=402.7	sig=0	up=0	down=0	down_over_sig=0.0	down_over_rows=0.0
+DIFFBIND	MeCP2GST_ctrl_adult_vs_young	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_ctrl_adultvsyoung/MeCP2_ctrl_adultvsyoung_diffbind_results.txt	sha16=c89fa12e924c2bb9	rows=397170	mean_width=401.4	sig=13752	up=2822	down=10930	down_over_sig=0.7948	down_over_rows=0.0275
+DIFFBIND	MeCP2GST_mut_adult_vs_young	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_mut_adultvsyoung/MeCP2_mut_adultvsyoung_diffbind_results.txt	sha16=a324a33801d322d5	rows=395715	mean_width=401.5	sig=33763	up=10646	down=23117	down_over_sig=0.6847	down_over_rows=0.0584
+DIFFBIND	MeCP2GST_adult_annotated_Feb_used_by_biomodal	/data2/codex/repos/mariner_hi-c/peaks/mecp2/MeCP2_annotated.txt	sha16=8a3b206e013da6e1	rows=202650	mean_width=401.5	sig=8886	up=7686	down=1200	down_over_sig=0.135	down_over_rows=0.0059
+[2026-12-19 16:25:40 UTC] full-peak call BEDs (line counts)
+FULLPEAK	K119ub_fullpeak_down.bed	5086
+FULLPEAK	K119ub_fullpeak_invariant.bed	19558
+FULLPEAK	K119ub_fullpeak_up.bed	16710
+FULLPEAK	K27ac_fullpeak_down.bed	6706
+FULLPEAK	K27ac_fullpeak_invariant.bed	13865
+FULLPEAK	K27ac_fullpeak_up.bed	5076
+FULLPEAK	K27me3_fullpeak_down.bed	4810
+FULLPEAK	K27me3_fullpeak_invariant.bed	11217
+FULLPEAK	K27me3_fullpeak_up.bed	2293
+FULLPEAK	P12_H3K27ac_fullpeak_down.bed	5013
+FULLPEAK	P12_H3K27ac_fullpeak_invariant.bed	22566
+FULLPEAK	P12_H3K27ac_fullpeak_up.bed	1703
+FULLPEAK	P12_H3K27me3_fullpeak_down.bed	7144
+FULLPEAK	P12_H3K27me3_fullpeak_invariant.bed	15537
+FULLPEAK	P12_H3K27me3_fullpeak_up.bed	3192
+CHECK	adult H2AK119ub full-peak down/all = 5086/41354 = 0.1230; down/significant = 5086/21796 = 0.2333
+CHECK	adult H3K27me3 full-peak down vs up = 4810 vs 2293
+CHECK	P12 H3K27me3 full-peak down vs up = 7144 vs 3192
+[2026-12-19 16:25:40 UTC] DiffBind sample sheets (csv module, BOM stripped)
+SHEET	260221_H3K36me2.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	260221_H3K36me3.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	ATAC_instance.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=11
+SHEET	ATAC_instance_peakonly.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	H2AK119ub_ctrl_dev.csv	rows=8	conditions={'early': 4, 'late': 4}	bam_on_EC2=8	peaks_on_EC2=0
+SHEET	H2AZ_ctrl_developmental.csv	rows=9	conditions={'early': 4, 'late': 5}	bam_on_EC2=9	peaks_on_EC2=0
+SHEET	H2AZac_ctrl_developmental.csv	rows=9	conditions={'early': 3, 'late': 6}	bam_on_EC2=9	peaks_on_EC2=0
+SHEET	H2AZacsamples_instance.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=12
+SHEET	H2AZub_ctrl_developmental.csv	rows=10	conditions={'early': 4, 'late': 6}	bam_on_EC2=10	peaks_on_EC2=0
+SHEET	H2AZubsamples_instance.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=12
+SHEET	H2AZubsamples_instance_v2.csv	rows=11	conditions={'ctrl': 5, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=11
+SHEET	H2AzAc_mut_developmental.csv	rows=10	conditions={'early': 4, 'late': 6}	bam_on_EC2=10	peaks_on_EC2=0
+SHEET	H2AzUb_mut_developmental.csv	rows=11	conditions={'early': 5, 'late': 6}	bam_on_EC2=11	peaks_on_EC2=0
+SHEET	H2Az_mut_developmental_fixed.csv	rows=10	conditions={'early': 5, 'late': 5}	bam_on_EC2=10	peaks_on_EC2=0
+SHEET	H2Azsamples_instance.csv	rows=10	conditions={'ctrl': 5, 'mut': 5}	bam_on_EC2=0	peaks_on_EC2=10
+SHEET	H2Azsamples_instance_peaksonly.csv	rows=10	conditions={'ctrl': 5, 'mut': 5}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	H3K4me3samples_instance.csv	rows=10	conditions={'ctrl': 5, 'mut': 5}	bam_on_EC2=0	peaks_on_EC2=10
+SHEET	H3K4me3samples_instance_v2.csv	rows=7	conditions={'ctrl': 4, 'mut': 3}	bam_on_EC2=0	peaks_on_EC2=7
+SHEET	Juan_K27acsamples_instance.csv	rows=6	conditions={'ctrl': 3, 'mut': 3}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K119ubsamples_P12_08052025.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K119ubsamples_instance.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=12
+SHEET	K119ubsamples_instance_peaksonly.csv	rows=12	conditions={'ctrl': 6, 'mut': 6}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K119ubsamples_instance_peaksonly_v3.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K119ubsamples_instance_v3.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=8
+SHEET	K119ubsamples_peakonly_instance.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K27acsamples_P12_08052025.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=8
+SHEET	K27acsamples_instance.csv	rows=10	conditions={'ctrl': 5, 'mut': 5}	bam_on_EC2=0	peaks_on_EC2=10
+SHEET	K27acsamples_instance_peaksonly.csv	rows=10	conditions={'ctrl': 5, 'mut': 5}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K27me1_instance_peakonly.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K27me3samples_P12_08052025.csv	rows=21	conditions={'ctrl': 4, 'mut': 4, '': 13}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K27me3samples_P12_peaksonly.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	K27me3samples_instance.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=8
+SHEET	K27me3samples_instance_peaksonly.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=0
+SHEET	MeCP2_DiffBind_P12and13_260608.csv	rows=14	conditions={'ctrl': 7, 'mut': 7}	bam_on_EC2=14	peaks_on_EC2=14
+SHEET	MeCP2_P12_DiffBind_260528.csv	rows=4	conditions={'ctrl': 2, 'mut': 2}	bam_on_EC2=4	peaks_on_EC2=4
+SHEET	MeCP2_adult_Fall2025.csv	rows=14	conditions={'ctrl': 7, 'mut': 7}	bam_on_EC2=14	peaks_on_EC2=14
+SHEET	P12_K119ubsamples_instance.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=8	peaks_on_EC2=8
+SHEET	P12_K27acsamples_instance.csv	rows=6	conditions={'ctrl': 3, 'mut': 3}	bam_on_EC2=0	peaks_on_EC2=6
+SHEET	P12_K27acsamples_peaksonly.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=8	peaks_on_EC2=0
+SHEET	P12_K27me3samples_instance.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=0	peaks_on_EC2=8
+SHEET	P12_K27me3samples_peaksonly.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=8	peaks_on_EC2=0
+SHEET	Ring1B_instance.csv	rows=8	conditions={'ctrl': 4, 'mut': 4}	bam_on_EC2=8	peaks_on_EC2=8
+SHEET	Ring1B_instance_3rep.csv	rows=6	conditions={'ctrl': 3, 'mut': 3}	bam_on_EC2=6	peaks_on_EC2=6
+SHEET	earlylate_K119ub_samples_instance.csv	rows=8	conditions={'early': 4, 'late': 4}	bam_on_EC2=0	peaks_on_EC2=8
+[2026-12-19 16:25:40 UTC] H2AK119ub percentile-track copies
+[bwOpen] bwg->idx is NULL bwg->hdr->dataOffset 0x8b4!
+[pyBwOpen] bw is NULL!
+TRACK	Ctrl1	size=151517659	ab_size=151517659	byte_identical=True	ab_readable=True
+TRACK	Mut1	size=123910336	ab_size=123910336	byte_identical=True	ab_readable=True
+TRACK	Ctrl2	size=136513397	ab_size=136513397	byte_identical=True	ab_readable=True
+TRACK	Mut2	size=113459492	ab_size=113459492	byte_identical=True	ab_readable=True
+TRACK	Ctrl3	size=135064707	ab_size=135064707	byte_identical=True	ab_readable=True
+TRACK	Mut3	size=139446539	ab_size=139446539	byte_identical=True	ab_readable=True
+TRACK	Ctrl4	size=126989741	ab_size=126989741	byte_identical=True	ab_readable=True
+TRACK	Mut4	size=130212980	ab_size=130212980	byte_identical=True	ab_readable=True
+TRACK	Ctrl5	size=113900237	ab_size=61964288	byte_identical=False	ab_readable=False
+TRACK	Mut5	size=101058833	ab_size=101058833	byte_identical=True	ab_readable=True
+TRACK	Ctrl6	size=109664341	ab_size=109664341	byte_identical=True	ab_readable=True
+TRACK	Mut6	size=90696307	ab_size=90696307	byte_identical=True	ab_readable=True
+TRACK	Ctrl5 vs Ctrl5ab (no hyphen) byte_identical=True
+[2026-12-19 16:25:49 UTC] lab pipeline settings
+FILE	length	/data2/rs_256/workdir/length	sha16=084c799cd551dd1d
+  length:1: 42
+FILE	integrated.sh	/data2/rs_256/workdir/integrated.sh	sha16=0432e8432e93d97a
+  integrated.sh:62: $bowtie2bin/bowtie2 -p 16 --dovetail --phred33 -x $bt2idx/mm10 -1 $trimdir2/"$base"_1.paired.fastq.gz -2 $trimdir2/"$base"_2.paired.fastq.gz > $aligndir/"$base"_aligned_reads.sam 2> $logdir/"$base".bowtie2
+FILE	step2	/data2/rs_256/workdir/aligned.aug10/integrated.step2.sh	sha16=5114012f0c687330
+  step2:58: $samtoolsbin/samtools view -bh -f 3 -F 4 -F 8 $dirname/"$base".bam > sorted/"$base".step1.bam
+  step2:95: bam_file=dup.marked.120bp/"$base".bam
+  step2:129: $extratoolsbin/SEACR_1.1.sh $outdirseac/"$base_file"_treat_integer.bdg 0.01 non stringent $outdirseac/"$base_file"_treat $Rscriptbin
+  step2:130: $extratoolsbin/SEACR_1.1.sh $outdirseac2/"$base_file"_treat_integer.bdg 0.01 non stringent $outdirseac2/"$base_file"_treat $Rscriptbin
+  step2:166: bam_file=dup.marked/"$base".bam
+  step2:200: $extratoolsbin/SEACR_1.1.sh $outdirseac/"$base_file"_treat_integer.bdg 0.01 non stringent $outdirseac/"$base_file"_treat $Rscriptbin
+  step2:201: $extratoolsbin/SEACR_1.1.sh $outdirseac2/"$base_file"_treat_integer.bdg 0.01 non stringent $outdirseac2/"$base_file"_treat $Rscriptbin
+FILE	step2_seacronly_ap	/data2/rs_256/workdir/aligned.aug10/ap_integrated.step2.seacronly.sh	sha16=63cff7ae188bff42
+  step2_seacronly_ap:53: bam_file=$relinfile
+  step2_seacronly_ap:89: $extratoolsbin/SEACR_1.1.sh $outdirseac/"$base_file"_treat_integer.bdg 0.01 non stringent $outdirseac/"$base_file"_treat $Rscriptbin
+FILE	filter_below.awk	/home/ubuntu/cutruntools/filter_below.awk	sha16=db84f948977a2827
+  filter_below.awk:2: BEGIN { FS="\t"; SIZE=120; S2=SIZE*SIZE }
+FILE	diffbind.R	/data2/rs_256/workdir/DPA/diffbind.R	sha16=b448b51fcb7d747d
+  diffbind.R:33: dbObj <- dba.count(dbObj, summits=TRUE)
+  diffbind.R:36: dbObj <- dba.contrast(dbObj, categories = DBA_CONDITION, minMembers = 2)
+FILE	diffbind_summits_false.R	/data2/rs_256/workdir/DPA/diffbind_summits_false.R	sha16=2a949afead845a05
+  diffbind_summits_false.R:34: dbObj <- dba.count(dbObj, summits=FALSE)
+  diffbind_summits_false.R:37: dbObj <- dba.contrast(dbObj, categories = DBA_CONDITION, minMembers = 3)
+FILE	diffbind_peaklist_summits_false.R	/data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R	sha16=bfc62ebf5fc832c0
+  diffbind_peaklist_summits_false.R:34: dbObj <- dba.count(dbObj, peaks=peakset, summits=FALSE, filter=0)
+  diffbind_peaklist_summits_false.R:37: dbObj <- dba.contrast(dbObj, categories = DBA_CONDITION, minMembers = 2)
+FILE	blacklist_subtract	/data/rs_256/workdir/blklist_subtract/subtract_blacklist.sh	sha16=141daa71455d37cc
+  blacklist_subtract:16: bedtools subtract -a "$file" -b "$Blacklist_BED" > "subtracted_bedfiles/$(basename "$file" .bed)_subtracted.bed" || echo "Error with $file"
+[2026-12-19 16:25:49 UTC] done
+exit=0

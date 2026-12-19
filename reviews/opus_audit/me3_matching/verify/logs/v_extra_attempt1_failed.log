@@ -1,0 +1,16 @@
+2026-12-19T19:39:21Z
+cmd: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python v_extra.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/me3_matching/verify/code/v_extra.py", line 101, in <module>
+    main()
+  File "/data2/codex/research/reviews/opus_audit/me3_matching/verify/code/v_extra.py", line 92, in main
+    R = pd.DataFrame(elements() + acpeak() + reliability())
+                     ^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/me3_matching/verify/code/v_extra.py", line 40, in elements
+    e_no = np.log2((g[~g.any].M.sum() / V.TOT[ml]) / (g[~g.any].C.sum() / V.TOT[cl]))
+                      ^^^^^^
+TypeError: bad operand type for unary ~: 'method'
+exit 1
+2026-12-19T19:39:25Z

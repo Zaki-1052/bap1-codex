@@ -1,0 +1,24 @@
+# Commands run for this unit, in order. Times are UTC: start stamps from the logs where written, otherwise the log file's modification time (end).
+# Working directory: /data2/codex/research/reviews/opus_audit/chipseeker. PY=/data2/codex/work/environments/astra/bin/python
+extract	log=logs/extract.log	mtime_utc=2026-12-19T19:42:20Z
+summit_qc_attempt1_failed	log=logs/summit_qc_attempt1_failed.log	mtime_utc=2026-12-19T19:43:09Z
+summit_qc	log=logs/summit_qc.log	mtime_utc=2026-12-19T19:43:19Z
+make_regions_attempt1_failed	log=logs/make_regions_attempt1_failed.log	mtime_utc=2026-12-19T19:46:12Z
+make_regions	log=logs/make_regions.log	mtime_utc=2026-12-19T19:47:10Z
+annotate	log=logs/annotate.log	mtime_utc=2026-12-19T19:59:42Z
+stats	log=logs/stats.log	mtime_utc=2026-12-19T20:06:03Z
+claims	log=logs/claims.log	mtime_utc=2026-12-19T20:06:51Z
+gencode_check_attempt1_failed	log=logs/gencode_check_attempt1_failed.log	mtime_utc=2026-12-19T20:09:37Z
+gencode_check	log=logs/gencode_check.log	mtime_utc=2026-12-19T20:11:39Z
+tv	log=logs/tv.log	mtime_utc=2026-12-19T20:12:38Z
+robustness	log=logs/robustness.log	mtime_utc=2026-12-19T20:13:24Z
+
+extract:    OMP_NUM_THREADS=1 $PY -I code/extract.py | tee logs/extract.log
+summit_qc:  $PY -I code/summit_qc.py | tee logs/summit_qc.log   (attempt 1 failed: duplicate "width" column; renamed to win_width)
+regions:    $PY -I code/make_regions.py | tee logs/make_regions.log   (attempt 1 failed assertion: one degenerate chrM peak gives start<1; clipped to 1)
+annotate:   conda run --prefix /data2/codex/work/environments/mariner_env env R_LIBS_USER=/data2/codex/work/environments/mariner_env/astra-R R_LIBS_SITE=/data2/codex/work/environments/mariner_env/lib/R/library R_LIBS= OMP_NUM_THREADS=1 Rscript --vanilla code/annotate.R /data2/codex/work/scratch/opus_audit/chipseeker/regions.tsv.gz /data2/codex/work/scratch/opus_audit/chipseeker/annotated.tsv.gz
+stats:      OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 $PY -I code/stats.py >> logs/stats.log
+claims:     $PY -I code/claims.py | tee logs/claims.log
+gencode:    MPLCONFIGDIR=<scratch>/mpl $PY -I code/gencode_check.py > logs/gencode_check.log   (attempt 1 failed: bioframe index dtype; cast to int)
+tv:         $PY -I code/tv.py > logs/tv.log
+robustness: $PY -I code/robustness.py > logs/robustness.log

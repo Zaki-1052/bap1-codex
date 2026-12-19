@@ -1,0 +1,73 @@
+2026-12-19T19:34:15Z
+python -B code/v_fc4_rounding.py v_fc4_rounding.tsv v_fc2_panelB_effects.tsv
+scales: ['share_frag_q30u', 'share_frag_all', 'share_rnorm', 'lab_rnorm']
+share_frag_q30u ub_up 0.7064 ub_down -0.5071 n 5
+share_frag_all ub_up 0.719 ub_down -0.503 n 5
+share_rnorm ub_up 0.721 ub_down -0.5073 n 5
+lab_rnorm ub_up 0.4452 ub_down -0.7831 n 5
+               me3_only   ov_up  active   quiet
+2024-01-03_p1   -0.2528  0.5395  0.5348  0.0400
+2024-07-25_p2   -0.2943  0.5205  1.0010  0.1624
+2025-04-01_p3   -0.0864  0.6249  0.5217 -0.0774
+2025-04-01_p4   -0.3160  0.5341  0.5066  0.0937
+ESC H3K27me3 me3_only rows:
+ Empty DataFrame
+Columns: [mark, pair, log2_share, log2_rx, log2_fly]
+Index: []
+                                                                    value stated  source_value round2  stated_is_correct_rounding                                                             source
+                              lab-scale DiffBind lost peaks (report l.19)  −0.79      -0.64517  -0.65                       False                      lab_trace/results/date_effects.tsv rnorm rows
+                                adult H3K27me3 ub-up share (report l.116)  +0.56       0.55476  +0.55                       False                               own, counts_H3K27me3_adult_pairs.tsv
+                                adult H3K27me3 quiet share (report l.116)  +0.06       0.05468  +0.05                       False                               own, counts_H3K27me3_adult_pairs.tsv
+                              adult H3K27me3 domains share (report l.116)  −0.24      -0.23736  -0.24                        True                               own, counts_H3K27me3_adult_pairs.tsv
+                               adult H3K27me3 active share (report l.116)  +0.64       0.64101  +0.64                        True                               own, counts_H3K27me3_adult_pairs.tsv
+adult H3K27me3 domains after signal-fraction scaling (report l.40, l.116)  −0.21      -0.20470  -0.20                       False other_assays/results/key_numbers.tsv adj_me3_only (not recomputed)
+                                    P12 H2AK119ub Hox share (report l.62)  −0.45      -0.44479  -0.44                       False                          results/hox_snr_check.tsv mean of 4 pairs
+                                  adult H2AK119ub Hox share (report l.62)  −0.63      -0.63197  -0.63                        True                          results/hox_snr_check.tsv mean of 6 pairs
+                            quiet intergenic >500 kb (report l.65, l.113)  −0.29      -0.28478  -0.28                       False                                      own, v_fc2_panelB_effects.tsv
+                                  quiet intergenic 5-10 kb (report l.113)  +0.36       0.36396  +0.36                        True                                      own, v_fc2_panelB_effects.tsv
+exit 0
+2026-12-19T19:34:16Z
+2026-12-19T19:34:32Z
+python -B code/v_fc4_rounding.py v_fc4_rounding.tsv v_fc2_panelB_effects.tsv (rerun: first run mixed share_rnorm with lab_rnorm and missed ESC mark label 'tri')
+scales: ['share_frag_q30u', 'share_frag_all', 'share_rnorm', 'lab_rnorm']
+share_frag_q30u ub_up 0.7064 ub_down -0.5071 n 5
+share_frag_all ub_up 0.719 ub_down -0.503 n 5
+share_rnorm ub_up 0.721 ub_down -0.5073 n 5
+lab_rnorm ub_up 0.4452 ub_down -0.7831 n 5
+               me3_only   ov_up  active   quiet
+2024-01-03_p1   -0.2528  0.5395  0.5348  0.0400
+2024-07-25_p2   -0.2943  0.5205  1.0010  0.1624
+2025-04-01_p3   -0.0864  0.6249  0.5217 -0.0774
+2025-04-01_p4   -0.3160  0.5341  0.5066  0.0937
+ESC H3K27me3 me3_only rows:
+ mark pair  log2_share  log2_rx  log2_fly
+ tri rep1     -0.5815  -0.1231   -0.4308
+ tri rep2     -0.3548   0.2265   -0.0812
+                                                                    value stated  source_value round2  stated_is_correct_rounding                                                             source
+                              lab-scale DiffBind lost peaks (report l.19)  −0.79      -0.78306  -0.78                       False      lab_trace/results/date_effects.tsv lab_rnorm, mean of 4 dates
+                            lab-scale DiffBind gained peaks (report l.19)  +0.44       0.44521  +0.45                       False      lab_trace/results/date_effects.tsv lab_rnorm, mean of 4 dates
+                                adult H3K27me3 ub-up share (report l.116)  +0.56       0.55476  +0.55                       False                               own, counts_H3K27me3_adult_pairs.tsv
+                                adult H3K27me3 quiet share (report l.116)  +0.06       0.05468  +0.05                       False                               own, counts_H3K27me3_adult_pairs.tsv
+                              adult H3K27me3 domains share (report l.116)  −0.24      -0.23736  -0.24                        True                               own, counts_H3K27me3_adult_pairs.tsv
+                               adult H3K27me3 active share (report l.116)  +0.64       0.64101  +0.64                        True                               own, counts_H3K27me3_adult_pairs.tsv
+adult H3K27me3 domains after signal-fraction scaling (report l.40, l.116)  −0.21      -0.20470  -0.20                       False other_assays/results/key_numbers.tsv adj_me3_only (not recomputed)
+                                    P12 H2AK119ub Hox share (report l.62)  −0.45      -0.44479  -0.44                       False                          results/hox_snr_check.tsv mean of 4 pairs
+                                  adult H2AK119ub Hox share (report l.62)  −0.63      -0.63197  -0.63                        True                          results/hox_snr_check.tsv mean of 6 pairs
+                            quiet intergenic >500 kb (report l.65, l.113)  −0.29      -0.28478  -0.28                       False                                      own, v_fc2_panelB_effects.tsv
+                                  quiet intergenic 5-10 kb (report l.113)  +0.36       0.36396  +0.36                        True                                      own, v_fc2_panelB_effects.tsv
+                                           ESC H3K27me3 domain share rep1  −0.58      -0.58154  -0.58                        True                               esc_control/results/pair_effects.tsv
+                                   ESC H3K27me3 domain rx-calibrated rep1  −0.12      -0.12311  -0.12                        True                               esc_control/results/pair_effects.tsv
+                      ESC H3K27me3 domain fly-only rep1 (FC8 alternative)    n/a      -0.43082  -0.43                       False                               esc_control/results/pair_effects.tsv
+                                           ESC H3K27me3 domain share rep2  −0.36      -0.35484  -0.35                       False                               esc_control/results/pair_effects.tsv
+                                   ESC H3K27me3 domain rx-calibrated rep2  +0.23       0.22650  +0.23                        True                               esc_control/results/pair_effects.tsv
+                      ESC H3K27me3 domain fly-only rep2 (FC8 alternative)    n/a      -0.08121  -0.08                       False                               esc_control/results/pair_effects.tsv
+exit 0
+2026-12-19T19:34:33Z
+2026-12-19T19:43:58Z
+python -B code/v_fc4_rounding.py v_fc4_rounding.tsv v_fc2_panelB_effects.tsv (rerun: added depth+offset route for the DiffBind lab-scale values)
+depth ov_up mean 0.7111 ov_down mean -0.5118 | mean offset -0.2765
+depth + offset: ov_up 0.4346 ov_down -0.7883
+lab_trace lab_rnorm (track-based): ov_up 0.4452 ov_down -0.7831
+lab_trace README l.119 prints +0.445 / -0.783; freshread replacement text proposed +0.45 / -0.78
+exit 0
+2026-12-19T19:44:00Z

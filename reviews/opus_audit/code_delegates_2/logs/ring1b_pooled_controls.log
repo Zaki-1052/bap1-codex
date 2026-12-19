@@ -1,0 +1,42 @@
+cmd: python code/ring1b_pooled_controls.py
+Sat Dec 19 19:33:05 UTC 2026
+Each 260810 mutant scored against ctrl1, ctrl2, ctrl3 (mean, min, max over the three):
+A                         Ring1Bmut1  Ring1Bmut2  Ring1Bmut3
+adj::ov_up|mean                0.406       0.431       0.415
+adj::ov_up|min                 0.311       0.336       0.320
+adj::ov_up|max                 0.502       0.527       0.511
+adj::me3_only__up|mean         0.921       0.913       0.669
+adj::me3_only__up|min          0.836       0.828       0.584
+adj::me3_only__up|max          1.023       1.014       0.771
+adj::hox|mean                 -0.274      -0.351      -0.652
+adj::hox|min                  -0.491      -0.567      -0.868
+adj::hox|max                  -0.121      -0.197      -0.498
+adj::ov_down|mean             -0.137      -0.194      -0.393
+adj::ov_down|min              -0.232      -0.289      -0.488
+adj::ov_down|max              -0.043      -0.100      -0.299
+adj::bivalent__down|mean      -0.451      -0.532      -0.634
+adj::bivalent__down|min       -0.508      -0.590      -0.691
+adj::bivalent__down|max       -0.388      -0.470      -0.571
+adj::me3_only|mean             0.030      -0.032      -0.251
+adj::me3_only|min             -0.068      -0.130      -0.348
+adj::me3_only|max              0.105       0.043      -0.176
+R_quiet|mean                   0.991       1.048       0.546
+R_quiet|min                    0.858       0.908       0.472
+R_quiet|max                    1.078       1.140       0.594
+raw::me3_only|mean             0.007       0.023      -0.929
+raw::me3_only|min             -0.255      -0.238      -1.191
+raw::me3_only|max              0.138       0.155      -0.798
+raw::quiet|mean                0.042      -0.054       0.623
+raw::quiet|min                -0.111      -0.206       0.470
+raw::quiet|max                 0.291       0.196       0.873
+
+Raw enrichment over territory (no scaling model):
+     sample   date  e_ub_up  e_ub_down  e_hox  e_quiet  e_ub_up_over_ub_down
+Ring1Bctrl1 260810    3.254     12.589 39.276    0.494                 0.258
+Ring1Bctrl2 260810    3.387     16.977 60.809    0.388                 0.200
+Ring1Bctrl3 260810    3.034     12.898 40.209    0.513                 0.235
+Ring1Bctrl4 260430    1.961      7.482 21.953    0.755                 0.262
+ Ring1Bmut1 260810    3.900     12.666 37.513    0.475                 0.308
+ Ring1Bmut2 260810    4.122     12.866 37.632    0.445                 0.320
+ Ring1Bmut3 260810    2.607      6.380 16.475    0.711                 0.409
+ Ring1Bmut4 260430    1.850      5.272 14.728    0.829                 0.351

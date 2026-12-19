@@ -1,0 +1,33 @@
+START 2026-12-19T20:45:38Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/diffbind_source_check.R
+===== pv.DESeq2 
+[1] "    }"                                                                         
+[2] "    res$facs <- DESeq2::sizeFactors(res$DEdata)"                               
+[3] "    res$DEdata <- DESeq2::estimateDispersions(res$DEdata, fitType = \"local\")"
+[4] "    res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)"                          
+[5] "    res$de <- DESeq2::results(res$DEdata)"                                     
+[6] "    res$de$pvalue[is.na(res$de$pvalue)] = 1"                                   
+[7] "    res$de$padj[is.na(res$de$padj)] = 1"                                       
+===== pv.DESeq2ContrastResults 
+ [1] "    if (contrast$contrastType != \"byname\") {"                                    
+ [2] "        res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, "
+ [3] "            lfcThreshold = lfc)"                                                   
+ [4] "    }"                                                                             
+ [5] "    else {"                                                                        
+ [6] "        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, "    
+ [7] "            lfcThreshold = lfc)"                                                   
+ [8] "    }"                                                                             
+ [9] "        if (contrast$contrastType == \"byname\") {"                                
+[10] "            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, "       
+[11] "                coef = contrast$contrast, lfcThreshold = lfc, "                    
+[12] "                res = res$de, type = \"apeglm\"))"                                 
+[13] "        else if (contrast$contrastType == \"results1\") {"                         
+[14] "            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, "       
+[15] "                coef = contrast$contrast[[1]], lfcThreshold = lfc, "               
+[16] "                res = res$de, type = \"apeglm\"))"                                 
+[17] "        else {"                                                                    
+[18] "            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, "       
+[19] "                contrast = contrast$contrast, lfcThreshold = lfc, "                
+[20] "                res = res$de, type = \"ashr\"))"                                   
+===== pv.allDESeq2 
+character(0)
+EXIT 0 2026-12-19T20:45:52Z

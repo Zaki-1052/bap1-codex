@@ -1,0 +1,105 @@
+# 2026-12-19T21:15:35Z start (fix_rerun, full-pair fragments)
+# CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/compare_outputs.py /data2/codex/research/reviews/opus_audit/fix_rerun /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts
+GUARD OK   adult readable totals and paths identical 
+P12 readable total ratio old/new 0.5005 0.512
+GUARD OK   adult peak counts identical 
+P12 summed peak-count ratio old/new 0.5009 0.5148
+GUARD OK   element_effects adult columns identical 
+     column  pearson_r_old_new_base_ok  mean_old  mean_new
+     p12_ub                     0.8364    0.1871    0.1846
+     p12_ac                     0.9302   -0.0873   -0.0903
+ctrl_dev_ub                     0.9496    0.1942    0.2211
+ctrl_dev_ac                     0.9961    0.9731    0.9856
+GUARD OK   heldout_groups same rows 
+GUARD OK   heldout_groups n and adult held-out effects identical 
+GUARD OK   temporal_audit ctrl_dev_ub_heldout_ctrls == fixed temporal.py (canonical_ubUp_acDown) 0.450233 vs 0.450233
+GUARD OK   temporal_audit reproduces p12_ub (canonical_ubUp_acDown) 
+GUARD OK   temporal_audit ctrl_dev_ac_heldout_ctrls == fixed temporal.py (canonical_ubUp_acDown) 1.454344 vs 1.454344
+GUARD OK   temporal_audit reproduces p12_ac (canonical_ubUp_acDown) 
+GUARD OK   temporal_audit ctrl_dev_ub_heldout_ctrls == fixed temporal.py (neither) 0.124787 vs 0.124787
+GUARD OK   temporal_audit reproduces p12_ub (neither) 
+GUARD OK   temporal_audit ctrl_dev_ac_heldout_ctrls == fixed temporal.py (neither) 0.815501 vs 0.815501
+GUARD OK   temporal_audit reproduces p12_ac (neither) 
+GUARD OK   temporal_audit ctrl_dev_ub_heldout_ctrls == fixed temporal.py (ubUp_acFlat) 0.170912 vs 0.170912
+GUARD OK   temporal_audit reproduces p12_ub (ubUp_acFlat) 
+GUARD OK   temporal_audit ctrl_dev_ac_heldout_ctrls == fixed temporal.py (ubUp_acFlat) 0.777145 vs 0.777145
+GUARD OK   temporal_audit reproduces p12_ac (ubUp_acFlat) 
+GUARD OK   temporal_audit ctrl_dev_ub_heldout_ctrls == fixed temporal.py (acDown_ubFlat) 0.229756 vs 0.229756
+GUARD OK   temporal_audit reproduces p12_ub (acDown_ubFlat) 
+GUARD OK   temporal_audit ctrl_dev_ac_heldout_ctrls == fixed temporal.py (acDown_ubFlat) 0.953093 vs 0.953093
+GUARD OK   temporal_audit reproduces p12_ac (acDown_ubFlat) 
+GUARD OK   temporal_audit ctrl_dev_ub_heldout_ctrls == fixed temporal.py (ubUp_acUp) 0.083765 vs 0.083765
+GUARD OK   temporal_audit reproduces p12_ub (ubUp_acUp) 
+GUARD OK   temporal_audit ctrl_dev_ac_heldout_ctrls == fixed temporal.py (ubUp_acUp) 0.532139 vs 0.532139
+GUARD OK   temporal_audit reproduces p12_ac (ubUp_acUp) 
+GUARD OK   effects_by_date adult rows identical 
+P12 per-date effects: max |change| 0.0284 sign changes 1
+GUARD OK   panel D identical 
+GUARD OK   level_strata held-out H3K27ac stratifier reproduces panel D (ub and ac) 
+GUARD OK   summit_zone_effects identical 
+GUARD OK   compartment counts_ub adult rows identical 
+GUARD OK   compartment counts_ac adult rows identical 
+GUARD OK   territory_bins identical 
+GUARD OK   compartment summary same cells 
+GUARD OK   compartment summary adult public-library cells identical 
+compartment summary P12/RING1B cells: 144 max |change| 0.0292 n_neg changes 5
+GUARD OK   matched contrasts same cells 
+GUARD OK   matched contrasts adult public-library cells identical 
+matched P12/RING1B cells: 64 max |change| 0.0149 n_neg changes 0
+GUARD OK   hox_snr_check.tsv identical 
+GUARD OK   figure_polycomb_data.tsv identical 
+                                                                          quantity                               old                                             new  changed
+                       P12 H2AK119ub gain at canonical elements, mean of 36 splits                            +0.457                                          +0.450      yes
+                       P12 H2AK119ub gain at canonical elements, range over splits                  +0.423 to +0.481                                +0.419 to +0.471      yes
+                         P12 H3K27ac loss at canonical elements, mean of 36 splits                            -0.426                                          -0.434      yes
+                         P12 H3K27ac loss at canonical elements, range over splits                  -0.451 to -0.384                                -0.458 to -0.392      yes
+                 Held-out adult H2AK119ub gain at canonical elements (mean; range)          +1.001; +0.830 to +1.133                        +1.001; +0.830 to +1.133       no
+                   Held-out adult H3K27ac loss at canonical elements (mean; range)          -1.298; -1.585 to -1.021                        -1.298; -1.585 to -1.021       no
+                         P12 fraction of held-out adult H2AK119ub gain (canonical)                             45.7%                                           45.0%      yes
+                           P12 fraction of held-out adult H3K27ac loss (canonical)                             32.9%                                           33.5%      yes
+                                          Canonical elements, n (mean over splits)                              3647                                            3647       no
+                                         ub-up/ac-flat elements at P12: ub; ac (n)              +0.328; -0.085 (959)                            +0.330; -0.080 (959)      yes
+                                       ac-down/ub-flat elements at P12: ub; ac (n)              +0.139; -0.213 (604)                            +0.145; -0.213 (604)      yes
+                                  Control developmental change, H3K27ac, canonical                            +1.438                                          +1.454      yes
+                                Control developmental change, H2AK119ub, canonical                            +0.421                                          +0.450      yes
+               Control developmental change, H3K27ac, neither (unchanged elements)                            +0.825                                          +0.816      yes
+             Control developmental change, H2AK119ub, neither (unchanged elements)                            +0.132                                          +0.125      yes
+                        P12 per-date canonical H2AK119ub (2023-08-15 / 2024-12-06)                   +0.433 / +0.488                                 +0.437 / +0.470      yes
+                          P12 per-date canonical H3K27ac (2023-08-15 / 2024-12-06)                   -0.476 / -0.387                                 -0.484 / -0.395      yes
+             H3K27ac loss by control H3K27ac decile, level_strata (decile 1 -> 10)     -0.062 -> -0.371 (min -0.415)                   -0.120 -> -0.382 (min -0.416)      yes
+           H2AK119ub gain by control H3K27ac decile, level_strata (decile 1 -> 10)                  +0.064 -> +0.436                                +0.076 -> +0.456      yes
+H2AK119ub gain by control H2AK119ub decile (disjoint dates), range of decile means                  +0.231 to +0.309                                +0.231 to +0.309       no
+                                            Panel D H2AK119ub gain, decile 1 -> 10                  +0.076 -> +0.456                                +0.076 -> +0.456       no
+                            Panel D H3K27ac change, decile 1 -> 10 (most negative)     -0.120 -> -0.382 (min -0.416)                   -0.120 -> -0.382 (min -0.416)       no
+                    Summit profiles: ub mononucleosomal center / flank / mid / far +0.249 / +0.417 / +0.479 / +0.379               +0.249 / +0.417 / +0.479 / +0.379       no
+                                          RING1B domains minus quiet, matched, all                      -0.424 [3/4]                                    -0.415 [3/4]      yes
+                                            RING1B domains minus quiet, matched, A                      -0.595 [3/4]                                    -0.580 [3/4]      yes
+                                            RING1B domains minus quiet, matched, B                      -0.176 [3/4]                                    -0.173 [3/4]      yes
+                                                RING1B active minus quiet, matched                      -0.501 [4/4]                                    -0.498 [4/4]      yes
+                                    P12 H3K27me3 domains minus quiet, matched, all                      -0.537 [2/2]                                    -0.531 [2/2]      yes
+                                      P12 H3K27me3 domains minus quiet, matched, A                      -0.556 [2/2]                                    -0.551 [2/2]      yes
+                                      P12 H3K27me3 domains minus quiet, matched, B                      -0.497 [2/2]                                    -0.493 [2/2]      yes
+                                   P12 H2AK119ub domains minus quiet, matched, all                      -0.018 [1/2]                                    -0.019 [1/2]      yes
+                                     P12 H2AK119ub domains minus quiet, matched, A                      -0.028 [1/2]                                    -0.029 [1/2]      yes
+                                     P12 H2AK119ub domains minus quiet, matched, B                      +0.052 [1/2]                                    +0.054 [1/2]      yes
+                                   Adult H2AK119ub domains minus quiet, matched, A                      -0.148 [4/4]                                    -0.148 [4/4]       no
+                                   Adult H2AK119ub domains minus quiet, matched, B                      +0.212 [0/4]                                    +0.212 [0/4]       no
+                                 All P12 and RING1B compartment-matched cells (64)                                 -            max |change| 0.0149; n_neg changes 0 see note
+                      All P12 and RING1B unmatched compartment cells (summary.tsv)                                 - 144 cells; max |change| 0.0292; n_neg changes 5 see note
+                      Hox after signal-fraction scaling, H2AK119ub_adult_reference                            -1.164                                          -1.164       no
+                                  Hox after signal-fraction scaling, H2AK119ub_P12                            -0.881                                          -0.881       no
+                                   Hox after signal-fraction scaling, RING1B_adult                            -0.343                                          -0.343       no
+                                   Hox after signal-fraction scaling, H3K27me3_P12                            -0.271                                          -0.271       no
+                                 Hox after signal-fraction scaling, H3K27me3_adult                            -0.016                                          -0.016       no
+                                                Hox raw share change, RING1B_adult                      -0.655 [4/4]                                    -0.655 [4/4]       no
+                                RING1B after signal-fraction scaling: adj_me3_only                            -0.051                                          -0.051       no
+                                     RING1B after signal-fraction scaling: adj_hox                            -0.343                                          -0.343       no
+                                 RING1B after signal-fraction scaling: adj_ov_down                            -0.203                                          -0.203       no
+                                   RING1B after signal-fraction scaling: adj_ov_up                            +0.397                                          +0.397       no
+             P12 class share effect (other_assays, raw share), H2AK119ub_P12 ov_up                      +0.340 [0/4]                                    +0.340 [0/4]       no
+           P12 class share effect (other_assays, raw share), H2AK119ub_P12 ov_down                      -0.136 [4/4]                                    -0.136 [4/4]       no
+               P12 class share effect (other_assays, raw share), H2AK119ub_P12 hox                      -0.445 [4/4]                                    -0.445 [4/4]       no
+              P12 class share effect (other_assays, raw share), H3K27me3_P12 quiet                      +0.197 [1/4]                                    +0.197 [1/4]       no
+                                         Polycomb figure data (panel x class rows)                           30 rows                                         30 rows       no
+guard failures: []
+# 2026-12-19T21:15:36Z exit 0

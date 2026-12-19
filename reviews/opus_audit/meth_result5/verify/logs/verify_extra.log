@@ -1,0 +1,19 @@
+# 2026-12-19T20:11:09Z python -u verify_extra.py /data2/codex/research/reviews/opus_audit/meth_result5/verify/results /data2/codex/work/scratch/opus_audit/meth_result5/handoff/mecp2_gene_level_all_assigned.tsv
+y ~ pc: OR 3.126 [2.732, 3.576] (peaks as units)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/discrete/discrete_model.py:268: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+y ~ pc + bs(Conc_ctrl, df=6): OR 1.389 [1.206, 1.600] (peaks as units)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/discrete/discrete_model.py:268: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+y ~ pc + bs(Conc, df=6): OR 1.786 [1.555, 2.052] (peaks as units)
+median Conc_ctrl Down / NS / pc NS / Unmarked NS: 4.253073859987815 2.5230728347744646 2.76611915846498 2.44868348133982
+Down peaks in Polycomb-like states: 281; with an H3K27me3 hit: 280; distinct 10kb-merged K27me3 clusters: 202 of 7074 clusters carrying any tested peak
+largest clusters by Down count: {6044: 8, 5421: 6, 832: 5, 1518: 4, 1209: 4, 773: 4, 3320: 3, 4241: 3} ; share in top 10 clusters: 0.154
+cluster-resolved 2x2: Down pc 280, NS pc 17258, Down other 919, NS other 176499; OR 3.116
+cluster bootstrap 95% (Polycomb side only): [2.61  3.631]
+gene universe (state and assigned GST peak): 16941
+gene-level nearest loss vs nearest below threshold: 28/59 vs 3178/16786 OR 3.868 p 6.7e-07
+   adjusted for log n assigned peaks (spline): OR 2.764
+gene-level any loss (loss_only|both) vs below threshold: 230/554 vs 2714/14965 OR 3.204 p 9e-36
+   adjusted for log n assigned peaks (spline): OR 1.341
+# exit 0 2026-12-19T20:11:41Z

@@ -1,0 +1,53 @@
+command: OMP_NUM_THREADS=1 conda run --prefix /home/ubuntu/miniconda3/envs/diffbind Rscript code/mate_counting_test.R out/dbF_counted_summitsTRUE.rds (Sat Dec 19 20:43:53 UTC 2026)
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+DiffBind calls: 2838 
+library sizes: 26726054 43666216 29432874 24707792 17898684 18632916 29734022 13064488 
+norm factors: 1.0488 1.7136 1.155 0.9696 0.7024 0.7312 1.1668 0.5127 
+converting counts to integer mode
+mate counts as in run (independentFiltering=TRUE): FDR<0.05 = 1 (up 1, down 0)
+mate counts as in run (independentFiltering=FALSE): FDR<0.05 = 1 (up 1, down 0)
+converting counts to integer mode
+counts halved (fragment-like) (independentFiltering=TRUE): FDR<0.05 = 1 (up 1, down 0)
+counts halved (fragment-like) (independentFiltering=FALSE): FDR<0.05 = 1 (up 1, down 0)
+exit=0
+second attempt (Sat Dec 19 20:45:12 UTC 2026): first attempt gave 1 call against DiffBind's 2838, so the reconstruction did not match DiffBind; now printing columns and taking conditions from the DBA object
+DiffBind calls: 2838 
+count columns: ctrl1 mut1 ctrl2 mut2 ctrl3 mut3 ctrl4 mut4 
+      ctrl1      mut1     ctrl2      mut2    ctrl3      mut3    ctrl4      mut4
+1  96.30194  86.95393 120.34572  97.98017 79.72884  65.64610 63.42005  62.41746
+2 116.32512 101.54352 105.62718 107.26250 51.25425  94.36627 77.13249 105.32947
+3  81.99968  81.70168  64.06894  68.07043 71.18646 112.14542 56.56383 101.42838
+          ctrl1   mut1   ctrl2   mut2   ctrl3   mut3   ctrl4   mut4  
+ID        "ctrl1" "mut1" "ctrl2" "mut2" "ctrl3" "mut3" "ctrl4" "mut4"
+Condition "ctrl"  "mut"  "ctrl"  "mut"  "ctrl"  "mut"  "ctrl"  "mut" 
+cond
+ctrl  mut 
+   4    4 
+library sizes: 26726054 43666216 29432874 24707792 17898684 18632916 29734022 13064488 
+norm factors: 1.0488 1.7136 1.155 0.9696 0.7024 0.7312 1.1668 0.5127 
+mate counts as in run (independentFiltering=TRUE): FDR<0.05 = 1 (up 1, down 0)
+mate counts as in run (independentFiltering=FALSE): FDR<0.05 = 1 (up 1, down 0)
+counts halved (fragment-like) (independentFiltering=TRUE): FDR<0.05 = 1 (up 1, down 0)
+counts halved (fragment-like) (independentFiltering=FALSE): FDR<0.05 = 1 (up 1, down 0)
+third attempt (Sat Dec 19 20:46:28 UTC 2026): second attempt showed dba.peakset(score=DBA_SCORE_READS) returned normalized, non-integer values; now using the raw Reads column of each sample's peak table
+DiffBind calls: 2838 
+count columns: ctrl1 mut1 ctrl2 mut2 ctrl3 mut3 ctrl4 mut4 
+     ctrl1 mut1 ctrl2 mut2 ctrl3 mut3 ctrl4 mut4
+[1,]   101  149   139   95    56   48    74   32
+[2,]   122  174   122  104    36   69    90   54
+[3,]    86  140    74   66    50   82    66   52
+          ctrl1   mut1   ctrl2   mut2   ctrl3   mut3   ctrl4   mut4  
+ID        "ctrl1" "mut1" "ctrl2" "mut2" "ctrl3" "mut3" "ctrl4" "mut4"
+Condition "ctrl"  "mut"  "ctrl"  "mut"  "ctrl"  "mut"  "ctrl"  "mut" 
+cond
+ctrl  mut 
+   4    4 
+library sizes: 26726054 43666216 29432874 24707792 17898684 18632916 29734022 13064488 
+norm factors: 1.0488 1.7136 1.155 0.9696 0.7024 0.7312 1.1668 0.5127 
+mate counts as in run (independentFiltering=TRUE): FDR<0.05 = 1619 (up 1515, down 104)
+mate counts as in run (independentFiltering=FALSE): FDR<0.05 = 1619 (up 1515, down 104)
+counts halved (fragment-like) (independentFiltering=TRUE): FDR<0.05 = 1045 (up 984, down 61)
+counts halved (fragment-like) (independentFiltering=FALSE): FDR<0.05 = 1046 (up 986, down 60)
+exit=0

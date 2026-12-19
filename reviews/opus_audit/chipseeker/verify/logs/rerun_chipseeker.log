@@ -1,0 +1,42 @@
+UTC start 2026-12-19 20:27:47 
+adult_H2AK119ub tss=1000 n=3000 exact=3000 top=3000 distance_equal=3000 new_promoter=602 lab_promoter=602
+adult_H2AK119ub tss=3000 n=3000 exact=2152 top=2754 distance_equal=3000 new_promoter=848 lab_promoter=602
+adult_ATAC tss=1000 n=3000 exact=3000 top=3000 distance_equal=3000 new_promoter=809 lab_promoter=809
+adult_ATAC tss=3000 n=3000 exact=1978 top=2787 distance_equal=3000 new_promoter=1022 lab_promoter=809
+genA v2 rows 40659  corr(Fold, Conc_g1-Conc_g2) 0.9933132 
+         cls     n  prom
+      <char> <int> <int>
+1:        up 10068  1127
+2:      down  1627   440
+3: unchanged 28947  6496
+genA v2 P(down|promoter)=440/8063  P(down|other)=1187/32579  logOR=0.423
+UTC end 2026-12-19 20:28:47 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] data.table_1.17.8                        
+ [2] TxDb.Mmusculus.UCSC.mm10.knownGene_3.10.0
+ [3] GenomicFeatures_1.58.0                   
+ [4] AnnotationDbi_1.68.0                     
+ [5] Biobase_2.66.0                           
+ [6] GenomicRanges_1.58.0                     
+ [7] GenomeInfoDb_1.42.0                      
+ [8] IRanges_2.40.0                           

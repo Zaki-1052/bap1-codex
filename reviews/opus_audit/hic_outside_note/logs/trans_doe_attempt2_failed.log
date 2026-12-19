@@ -1,0 +1,11 @@
+[     0s] loading coolers; anchor bins needed 565
+[   121s] coolers loaded
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/hic_outside_note/code/trans_doe_replay.py", line 183, in <module>
+    r, dd = evaluate("lab_dev_ctrl_union", dev_lab, "dev"); rows.append(r); detail["lab_dev"] = dd
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/hic_outside_note/code/trans_doe_replay.py", line 160, in evaluate
+    a = np.array([T["adult_ctrl"].oe3(*p) for p in pairs]); b = np.array([T["P13_ctrl"].oe3(*p) for p in pairs])
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Trans.oe3() missing 2 required positional arguments: 'c2' and 'b2'
+exit 1

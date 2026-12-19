@@ -1,0 +1,50 @@
+# cmd: python v4_distance_gradient.py results/v4_distance_gradient.tsv
+2026-12-19T19:36:21Z
+2026-12-19T19:36:21Z start
+chr1
+chr2
+chr3
+chr4
+chr5
+chr6
+chr7
+chr8
+chr9
+chr10
+chr11
+chr12
+chr13
+chr14
+chr15
+chr16
+chr17
+chr18
+chr19
+/data2/codex/research/reviews/opus_audit/code_delegates_1/verify/code/v4_distance_gradient.py:84: RuntimeWarning: divide by zero encountered in log2
+  per.append(np.log2(sh[mu]).mean() - np.log2(sh[ct]).mean())
+/data2/codex/research/reviews/opus_audit/code_delegates_1/verify/code/v4_distance_gradient.py:84: RuntimeWarning: invalid value encountered in scalar subtract
+  per.append(np.log2(sh[mu]).mean() - np.log2(sh[ct]).mean())
+/data2/codex/research/reviews/opus_audit/code_delegates_1/verify/code/v4_distance_gradient.py:84: RuntimeWarning: divide by zero encountered in log2
+  per.append(np.log2(sh[mu]).mean() - np.log2(sh[ct]).mean())
+/data2/codex/research/reviews/opus_audit/code_delegates_1/verify/code/v4_distance_gradient.py:84: RuntimeWarning: invalid value encountered in scalar subtract
+  per.append(np.log2(sh[mu]).mean() - np.log2(sh[ct]).mean())
+restriction  distance  territory_Mb  mean_over_dates                    per_date  n_dates_negative
+        all     <=5kb        0.0000              NaN         +nan;+nan;+nan;+nan                 0
+        all    5-10kb       12.3684           0.4037 +0.422;+0.455;+0.379;+0.359                 0
+        all   10-20kb       22.2076           0.2147 +0.245;+0.230;+0.194;+0.189                 0
+        all   20-50kb       50.1278           0.0544 +0.085;+0.049;+0.035;+0.049                 0
+        all  50-100kb       57.9534          -0.0770 -0.045;-0.108;-0.094;-0.061                 4
+        all 100-200kb       76.6480          -0.1912 -0.156;-0.249;-0.204;-0.155                 4
+        all 200-500kb      134.0641          -0.2547 -0.222;-0.333;-0.262;-0.201                 4
+        all    >500kb      178.0851          -0.2605 -0.226;-0.359;-0.266;-0.191                 4
+ noDiffBind     <=5kb        0.0000              NaN         +nan;+nan;+nan;+nan                 0
+ noDiffBind    5-10kb       12.0218           0.3640 +0.379;+0.410;+0.343;+0.323                 0
+ noDiffBind   10-20kb       21.8003           0.1876 +0.216;+0.198;+0.170;+0.167                 0
+ noDiffBind   20-50kb       49.5153           0.0353 +0.065;+0.026;+0.018;+0.032                 0
+ noDiffBind  50-100kb       57.4515          -0.0973 -0.065;-0.132;-0.113;-0.079                 4
+ noDiffBind 100-200kb       76.2672          -0.2064 -0.171;-0.268;-0.218;-0.169                 4
+ noDiffBind 200-500kb      133.6197          -0.2717 -0.239;-0.353;-0.277;-0.217                 4
+ noDiffBind    >500kb      177.5064          -0.2848 -0.248;-0.388;-0.290;-0.214                 4
+2026-12-19T19:36:48Z done
+exit 0
+2026-12-19T19:36:49Z

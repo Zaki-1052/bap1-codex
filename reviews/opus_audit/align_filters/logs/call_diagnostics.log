@@ -1,0 +1,13 @@
+[2026-12-19 21:20:00 UTC] call_diagnostics: rebuild S48 exact-lab matrix, rerun DESeq2 emulation, compare by site
+[1] S48mut1 column replaced by DiffBind's count at 15903 of 36804 sites; library size 7146834
+Q15LAB: 36804 sites, 8248 FDR<0.05 (6483 up, 1765 down)
+DESeq2 1.46.0 
+[1] exact-lab emulation vs lab table, by site: lab calls 8248, emulated 8248, identical call (incl. sign) at 36804/36804 sites; max |log10 padj diff| 6.94e-02; Spearman(lab Fold, emulated log2FC) 0.9987
+[2] mecp2_adult: sites in chr8:30-43Mb 133/36804; lab calls there 44 (up 43) of 8248; Q0 44 (up 43); Q15 44 (up 43); Q30 43 (up 42); Q15D 45 (up 44)
+[2] ring1b_3rep: sites in chr8:30-43Mb 86/17176; lab calls there 6 (up 2) of 1850; Q0 6 (up 2); Q15 6 (up 2); Q30 8 (up 2); Q15D 4 (up 2)
+[2] p12ub_250823: sites in chr8:30-43Mb 186/39338; lab calls there 15 (up 15) of 2838; Q0 13 (up 13); Q15 10 (up 10); Q30 7 (up 7); Q15D 9 (up 9)
+[3] P12 gained at Q0: n=278, up 277; median frac MAPQ<10 ctrl 0.000 mut 0.000; in chr8:30-43Mb 3; top chromosomes {'chr4': 26, 'chr3': 24, 'chr1': 23, 'chr6': 21, 'chr2': 20}
+[3] P12 lost at Q0: n=23, up 3; median frac MAPQ<10 ctrl 0.000 mut 0.000; in chr8:30-43Mb 0; top chromosomes {'chr8': 3, 'chr4': 3, 'chr2': 2, 'chr5': 2, 'chr1': 2}
+[3] P12 all Q15 calls: n=2042, up 1883; median frac MAPQ<10 ctrl 0.000 mut 0.000; in chr8:30-43Mb 10; top chromosomes {'chr1': 175, 'chr2': 169, 'chr13': 167, 'chr10': 160, 'chr3': 158}
+[4] opus/fragments/H2AK119ubEarlyCtrl1.parquet rows 13686703 vs proper pairs 14222856 in the same BAM: 0.962
+[2026-12-19 21:20:28 UTC] end

@@ -1,0 +1,49 @@
+start 2026-12-19T20:06:09Z
+      analysis         subset  n_sites  pc  var_explained  genotype_perfectly_separated  abs_r_genotype  r2_collection_date
+K27me3_inK27ac     all_tested    17817   1          0.308                          True           0.893               0.018
+K27me3_inK27ac     all_tested    17817   2          0.148                         False           0.336               0.643
+K27me3_inK27ac lab_FDR05_only     1669   1          0.786                          True           0.995               0.002
+K27me3_inK27ac lab_FDR05_only     1669   2          0.060                         False           0.030               0.520
+K27ac_inK27me3     all_tested    15125   1          0.497                         False           0.241               0.792
+K27ac_inK27me3     all_tested    15125   2          0.113                          True           0.807               0.208
+K27ac_inK27me3 lab_FDR05_only      803   1          0.734                          True           0.968               0.034
+K27ac_inK27me3 lab_FDR05_only      803   2          0.087                         False           0.009               0.748
+  ATAC_inK27ac     all_tested    17956   1          0.307                         False           0.538               0.053
+  ATAC_inK27ac     all_tested    17956   2          0.242                          True           0.806               0.081
+  ATAC_inK27ac lab_FDR05_only     1977   1          0.702                          True           0.973               0.002
+  ATAC_inK27ac lab_FDR05_only     1977   2          0.112                         False           0.149               0.070
+ ATAC_inK27me3     all_tested    15125   1          0.337                         False           0.283               0.005
+ ATAC_inK27me3     all_tested    15125   2          0.123                          True           0.877               0.050
+ ATAC_inK27me3 lab_FDR05_only     1073   1          0.753                          True           0.980               0.001
+ ATAC_inK27me3 lab_FDR05_only     1073   2          0.062                         False           0.006               0.189
+
+K27me3_inK27ac filter check (autosomal, not blacklisted):
+in_lab                      False         True 
+max_me3        count   145.000000  17817.000000
+               mean      0.979310     18.714655
+               std       0.275605     49.719770
+               min       0.000000      1.000000
+               5%        1.000000      3.000000
+               50%       1.000000      9.000000
+               95%       1.000000     53.000000
+               max       2.000000   1306.000000
+max_me3_per_kb count   145.000000  17817.000000
+               mean      0.860799      6.410995
+               std       0.398528     12.764908
+               min       0.000000      0.315010
+               5%        0.324583      1.344990
+               50%       0.821693      3.717472
+               95%       1.503327     17.418800
+               max       2.478315    311.945001
+w              count   145.000000  17817.000000
+               mean   1361.103448   2857.050289
+               std     596.708049   1858.742455
+               min     573.000000    489.000000
+               5%      708.800000   1122.800000
+               50%    1224.000000   2393.000000
+               95%    2344.800000   6207.000000
+               max    4007.000000  45214.000000
+dropped n=145; their max-count rank quantile: median 0.004, 95th 0.004
+largest max H3K27me3 count among dropped: 2; kept peaks with max <= that: 612
+exit 0
+end 2026-12-19T20:06:15Z

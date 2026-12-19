@@ -1,0 +1,66 @@
+# 2026-12-19T19:47:21Z /data2/codex/work/environments/astra/bin/python code/provenance.py
+/data2/codex/research/reviews/opus_audit/atac_counts/code/provenance.py:32: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(datetime.datetime.utcnow().strftime('%H:%M:%S'), *a, flush=True)
+19:48:47 runs
+    rows    sig    up  down  pct_up  pct_down  pct_sig  up_share_of_sig  median_fold_all  width_min  width_lt150
+0  75867  13422  9263  4159   12.21      5.48    17.69            0.690           0.0862          2      17675.0
+1  75658  13421  9262  4159   12.24      5.50    17.74            0.690           0.0866          2          NaN
+2  80061  11364  7620  3744    9.52      4.68    14.19            0.671           0.0637        401          NaN
+3  75634   3286  2423   863    3.20      1.14     4.34            0.737           0.0913        401          NaN
+4  39555   1360   982   378    2.48      0.96     3.44            0.722           0.0944        401          NaN
+19:48:47 tables:
+fullpeak_txt (ap_ml_diffbind.R, summits=TRUE): /data2/rs_256/hic/cool/mariner_hi-c/peaks/diffbind/ATAC_allATAC_diffbind_results_summit_appended_ap.txt
+fullpeak_xlsx Output sheet: /data2/rs_256/hic/cool/paper/reference/diffbind/fullpeak_diffbind/adult_ATAC_annotated.xlsx
+summit_xlsx (401 bp windows): /data2/rs_256/hic/cool/cooltools/mark_saddle/diffbind_rep/summit_diffbind/ATAC_all_annotated.xlsx
+older run: /data2/rs_256/workdir/DPA/original/ATAC_adult_2_BAP1/ATAC_adult_2_BAP1_diffbind_results.txt
+older run: /data2/rs_256/workdir/DPA/original/ATAC_summits_adult_BAP1/ATAC_adult_BAP1_diffbind_results.txt
+/data2/codex/research/reviews/opus_audit/atac_counts/code/provenance.py:32: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(datetime.datetime.utcnow().strftime('%H:%M:%S'), *a, flush=True)
+19:49:10 artifacts
+                                                                                                                          artifact  rows  unique  in_summit_run_up  in_summit_run_down  in_fullpeak_run_summit_up  in_fullpeak_run_summit_down  in_fullpeak_run_peak
+0                                                                                        /data/rs_256/genomewide_plots/ATAC_up.bed  7620    7620                 0                   0                          0                            0                   0.0
+1                                                                                      /data/rs_256/genomewide_plots/ATAC_down.bed  3744    3744                 0                   0                          0                            0                   0.0
+2                     /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/default_summits/ATAC_up.bed  7585    7585                 0                   0                          0                            0                   0.0
+3                   /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/default_summits/ATAC_down.bed  3724    3724                 0                   0                          0                            0                   0.0
+4       /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/fullpeak_summits/adult_ATAC_summit_up.bed  9262    9142                 0                   0                          0                            0                   0.0
+5     /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/fullpeak_summits/adult_ATAC_summit_down.bed  4159    4119                 0                   1                          0                            0                   0.0
+6     /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/fullpeak_summits/adult_ATAC_fullpeak_up.bed  9262    9262                 0                   0                          0                            0                   0.0
+7   /data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/adult_DPA/fullpeak_summits/adult_ATAC_fullpeak_down.bed  4159    4159                 0                   0                          0                            0                   0.0
+8                                     /data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blues_h2ak119ub_atac_up.gz  7620    7620                 0                   0                          0                            0                   NaN
+9                                           /data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_h2ak119ub_atac_up.gz  7620    7620                 0                   0                          0                            0                   NaN
+10                                   /data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blue_h2ak119ub_atac_down.gz  3744    3744                 0                   0                          0                            0                   NaN
+11                                  /data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blues_h2ak119ub_atac_down.gz  3744    3744                 0                   0                          0                            0                   NaN
+/data2/codex/research/reviews/opus_audit/atac_counts/code/provenance.py:32: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(datetime.datetime.utcnow().strftime('%H:%M:%S'), *a, flush=True)
+19:49:30 peak files
+   SampleID                                                                                          peaks_file  subtracted_present  xls_present  xls_total_fragments  xls_d                                                                                                            xls_cmd_input  xls_peaks  xls_after_blacklist_subtract  subtracted_rows  rows_identical_coords_and_name
+0     ctrl1    250310_ATAC_N702_N501_BAP1_MATH1_Ctr1_P100_S1_L006_aligned_reads_peaks.narrowPeak_subtracted.bed                True         True           29984590.0   88.0  /data/rs_256/atac_workdir/aligned.aug10/dup.marked/250310_ATAC_N702_N501_BAP1_MATH1_Ctr1_P100_S1_L006_aligned_reads.bam    69749.0                       69228.0          69228.0                         69228.0
+1      mut1    250310_ATAC_N702_N502_BAP1_MATH1_mut1_P100_S2_L006_aligned_reads_peaks.narrowPeak_subtracted.bed                True         True           40321731.0  107.0  /data/rs_256/atac_workdir/aligned.aug10/dup.marked/250310_ATAC_N702_N502_BAP1_MATH1_mut1_P100_S2_L006_aligned_reads.bam    78825.0                       78432.0          78432.0                         78432.0
+2     ctrl2    250310_ATAC_N702_N503_BAP1_MATH1_Ctr2_P100_S3_L006_aligned_reads_peaks.narrowPeak_subtracted.bed               False         True           34101887.0   90.0  /data/rs_256/atac_workdir/aligned.aug10/dup.marked/250310_ATAC_N702_N503_BAP1_MATH1_Ctr2_P100_S3_L006_aligned_reads.bam    88152.0                       87621.0              NaN                             NaN
+3      mut2    250310_ATAC_N702_N504_BAP1_MATH1_Mut2_P100_S4_L006_aligned_reads_peaks.narrowPeak_subtracted.bed                True         True           20584996.0   90.0  /data/rs_256/atac_workdir/aligned.aug10/dup.marked/250310_ATAC_N702_N504_BAP1_MATH1_Mut2_P100_S4_L006_aligned_reads.bam    71282.0                       70757.0          70757.0                         70757.0
+4     ctrl3    250310_ATAC_N703_N501_BAP1_MATH1_Ctr3_P100_S5_L006_aligned_reads_peaks.narrowPeak_subtracted.bed                True         True           14737984.0   95.0  /data/rs_256/atac_workdir/aligned.aug10/dup.marked/250310_ATAC_N703_N501_BAP1_MATH1_Ctr3_P100_S5_L006_aligned_reads.bam    53687.0                       53198.0          53198.0                         53198.0
+5      mut3    250310_ATAC_N703_N502_BAP1_MATH1_Mut3_P100_S6_L006_aligned_reads_peaks.narrowPeak_subtracted.bed                True         True           13940235.0   91.0  /data/rs_256/atac_workdir/aligned.aug10/dup.marked/250310_ATAC_N703_N502_BAP1_MATH1_Mut3_P100_S6_L006_aligned_reads.bam    65530.0                       64993.0          64993.0                         64993.0
+6     ctrl4  250731_ATAC__N701_N501_BAP1_MATH1_Ctr1_3037_S41_L007_aligned_reads_peaks.narrowPeak_subtracted.bed                True        False                  NaN    NaN                                                                                                                      NaN        NaN                           NaN          53764.0                             NaN
+7      mut4  250731_ATAC__N701_N502_BAP1_MATH1_mut1_3036_S42_L007_aligned_reads_peaks.narrowPeak_subtracted.bed                True        False                  NaN    NaN                                                                                                                      NaN        NaN                           NaN          56583.0                             NaN
+8     ctrl5  250731_ATAC__N701_N503_BAP1_MATH1_Ctr2_3093_S43_L007_aligned_reads_peaks.narrowPeak_subtracted.bed                True        False                  NaN    NaN                                                                                                                      NaN        NaN                           NaN          50177.0                             NaN
+9      mut5  250731_ATAC__N701_N504_BAP1_MATH1_Mut2_3092_S44_L007_aligned_reads_peaks.narrowPeak_subtracted.bed                True        False                  NaN    NaN                                                                                                                      NaN        NaN                           NaN          57956.0                             NaN
+10    ctrl6  250731_ATAC__N702_N501_BAP1_MATH1_Ctr3_3374_S45_L007_aligned_reads_peaks.narrowPeak_subtracted.bed                True        False                  NaN    NaN                                                                                                                      NaN        NaN                           NaN          57183.0                             NaN
+11     mut6  250731_ATAC__N702_N502_BAP1_MATH1_Mut3_3372_S46_L007_aligned_reads_peaks.narrowPeak_subtracted.bed                True        False                  NaN    NaN                                                                                                                      NaN        NaN                           NaN          61393.0                             NaN
+/data2/codex/research/reviews/opus_audit/atac_counts/code/provenance.py:32: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(datetime.datetime.utcnow().strftime('%H:%M:%S'), *a, flush=True)
+19:50:24 consensus
+                                                                                         rule       n  n_autosome  n_lt150  n_rebuilt    n_lab
+0                                               DiffBind-like merge of 12 files, minOverlap=1  150746    147034.0  29532.0        NaN      NaN
+1                                               DiffBind-like merge of 12 files, minOverlap=2   84534     82327.0   5902.0        NaN      NaN
+2                                               DiffBind-like merge of 12 files, minOverlap=3   72592     70837.0   2700.0        NaN      NaN
+3   table peaks identical to a DiffBind-like minOverlap=2 interval (BED start = Peak_Start-1)     111         NaN      NaN        NaN      NaN
+4                                Methods-like ctrl: multiinter>=2 of 6 files, merge, >=150 bp   53945         NaN      NaN        NaN      NaN
+5                                Methods-like ctrl: multiinter>=2 of 5 files, merge, >=150 bp   46100         NaN      NaN        NaN      NaN
+6                                 Methods-like mut: multiinter>=2 of 6 files, merge, >=150 bp   56582         NaN      NaN        NaN      NaN
+7                                                                  lab file Epi/ATAC_ctrl.bed   37179         NaN      0.0        NaN      NaN
+8                                                                   lab file Epi/ATAC_mut.bed   46077         NaN      0.0        NaN      NaN
+9                                                             lab file Epi/ATAC_consensus.bed   48048         NaN      0.0        NaN      NaN
+10                   identical intervals: rebuilt Methods ctrl (all) vs lab Epi/ATAC_ctrl.bed    5635         NaN      NaN    53945.0  37179.0
+11              identical intervals: rebuilt Methods ctrl (no_ctrl2) vs lab Epi/ATAC_ctrl.bed   37179         NaN      NaN    46100.0  37179.0
+12                     identical intervals: rebuilt Methods mut (all) vs lab Epi/ATAC_mut.bed   46077         NaN      NaN    56582.0  46077.0
+# exit 0 2026-12-19T19:50:24Z

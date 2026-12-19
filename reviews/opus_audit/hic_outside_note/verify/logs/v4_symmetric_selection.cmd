@@ -1,0 +1,1 @@
+Sat Dec 19 20:57:48 UTC 2026 OMP_NUM_THREADS=3 /data2/codex/work/environments/astra/bin/python code/v4_symmetric_selection.py results (h5py rewrite; first attempt with cooler import failed: read-only /dev/shm, see logs/v4_attempt1_failed.log)

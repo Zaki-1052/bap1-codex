@@ -1,0 +1,118 @@
+Sat Dec 19 20:41:44 UTC 2026
+CMD: Rscript code/parmar_limma_scales.R results/pcgenes_parmar_sums.tsv.gz /data2/codex/research/investigations/ub_composition/lab_trace/results/factors.tsv pcgenes results /data2/codex/research/investigations/ub_composition/lab_trace/results/region_sums_pcgenes_frag_q30u.tsv.gz
+per-date log2 offset of total rnorm signal (mut - ctrl): -0.299 -0.435 -0.17 -0.2 mean -0.276 
+unpaired 6 v 6 shift (mean log2 T_mut - mean log2 T_ctrl): -0.2455 
+pcgenes : regions after skipZeros: 20993 ; unique coordinates: 20990 
+Warning messages:
+1: Partial NA coefficients for 4 probe(s) 
+2: Partial NA coefficients for 4 probe(s) 
+Warning messages:
+1: Partial NA coefficients for 4 probe(s) 
+2: Partial NA coefficients for 4 probe(s) 
+Warning message:
+Partial NA coefficients for 39 probe(s) 
+  regions                                scale n_tested n_rows_with_zero
+1 pcgenes              percentile (lab tracks)    20989              571
+2 pcgenes            depth (equal track total)    20989              571
+3 pcgenes            percentile, unique coords    20986              571
+4 pcgenes                 depth, unique coords    20986              571
+5 pcgenes                  percentile, chr1-19    19994              452
+6 pcgenes                       depth, chr1-19    19994              452
+7 pcgenes depth (fragment q30u, 50bp bin sums)    19793              760
+  down_adjP05 up_adjP05 down_adjP05_FC1.5 up_adjP05_FC1.5
+1       11421       707              7604             268
+2        5758      1921              2873             731
+3       11420       707              7603             268
+4        5759      1921              2874             731
+5       11131       706              7310             260
+6        5742      1922              2788             708
+7        5705      1849              2703             680
+  median_FC_ratio_of_means frac_FC_negative median_limma_logFC
+1                  -0.4908           0.8717            -0.4920
+2                  -0.2452           0.7173            -0.2467
+3                  -0.4908           0.8717            -0.4921
+4                  -0.2452           0.7173            -0.2468
+5                  -0.4833           0.8698            -0.4867
+6                  -0.2379           0.7129            -0.2412
+7                  -0.2429           0.7135            -0.2407
+  aggregate_log2_ratio_of_sums prior_df s2_prior
+1                     -0.36131    2.723  0.06569
+2                     -0.11764    2.000  0.04631
+3                     -0.36131    2.723  0.06569
+4                     -0.11765    2.000  0.04630
+5                     -0.35860    2.873  0.06351
+6                     -0.11517    2.034  0.04407
+7                     -0.04465    2.046  0.04490
+limma logFC (depth - percentile): mean 0.2455 sd 0.00381 ; expected -unpaired_shift = 0.2455 
+ratio-of-means FC (depth - percentile): median 0.2475 range 0.0799 0.3845 
+There were 21 warnings (use warnings() to see them)
+   c_log2_mut_total_vs_depth down_adjP05 up_adjP05 down_adjP05_FC1.5
+1                      -0.40       14990       498             10843
+2                      -0.35       14063       584              9792
+3                      -0.30       13031       693              8744
+4                      -0.25       11955       838              7667
+5                      -0.20       10775       994              6609
+6                      -0.15        9610      1199              5567
+7                      -0.10        8314      1389              4609
+8                      -0.05        7066      1641              3670
+9                       0.00        5758      1921              2873
+10                      0.05        4698      2260              2205
+11                      0.10        3698      2636              1622
+12                      0.15        2851      3081              1162
+13                      0.20        2164      3533               834
+14                      0.25        1650      4088               585
+15                      0.30        1207      4697               435
+16                      0.35         879      5422               307
+17                      0.40         605      6117               223
+18                      0.45         419      6833               170
+19                      0.50         286      7624               123
+20                      0.55         182      8446                92
+21                      0.60         129      9330                70
+   up_adjP05_FC1.5 median_FC_ratio_of_means frac_FC_negative
+1              129                 -0.64516            0.927
+2              163                 -0.59516            0.913
+3              212                 -0.54516            0.894
+4              271                 -0.49516            0.873
+5              334                 -0.44516            0.849
+6              405                 -0.39516            0.822
+7              488                 -0.34516            0.789
+8              596                 -0.29516            0.754
+9              731                 -0.24516            0.717
+10             855                 -0.19516            0.676
+11            1013                 -0.14516            0.635
+12            1249                 -0.09516            0.589
+13            1491                 -0.04516            0.544
+14            1774                  0.00484            0.495
+15            2134                  0.05484            0.450
+16            2555                  0.10484            0.403
+17            3062                  0.15484            0.353
+18            3628                  0.20484            0.309
+19            4276                  0.25484            0.266
+20            4988                  0.30484            0.224
+21            5777                  0.35484            0.189
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2 statmod_1.5.0 
+exit 0
+Sat Dec 19 20:42:30 UTC 2026

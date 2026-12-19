@@ -1,0 +1,43 @@
+# 2026-12-19T20:19:19Z /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/go_full.R
+Warning message:
+In bitr(unique(g$name), fromType = "SYMBOL", toType = "ENTREZID",  :
+  10.15% of input gene IDs are fail to map...
+default significant 2749 neuro-pattern significant 184 
+                                                    Description GeneRatio
+GO:0099003                vesicle-mediated transport in synapse  184/6898
+GO:0099504                               synaptic vesicle cycle  153/6898
+GO:0016358                                 dendrite development  164/6898
+GO:0036465                           synaptic vesicle recycling   70/6898
+GO:0010976 positive regulation of neuron projection development  127/6898
+GO:0140238                              presynaptic endocytosis   65/6898
+GO:0048488                         synaptic vesicle endocytosis   61/6898
+GO:0007269                           neurotransmitter secretion  100/6898
+             BgRatio     p.adjust
+GO:0099003 317/28928 2.259743e-36
+GO:0099504 261/28928 5.701324e-31
+GO:0016358 331/28928 1.856951e-22
+GO:0036465 100/28928 1.458398e-20
+GO:0010976 241/28928 2.182486e-20
+GO:0140238  92/28928 1.823022e-19
+GO:0048488  86/28928 1.904192e-18
+GO:0007269 182/28928 8.161404e-18
+tested significant 732 neuro-pattern significant 51 
+                                                    Description GeneRatio
+GO:0099003                vesicle-mediated transport in synapse  184/6898
+GO:0099504                               synaptic vesicle cycle  153/6898
+GO:0036465                           synaptic vesicle recycling   70/6898
+GO:0140238                              presynaptic endocytosis   65/6898
+GO:0048488                         synaptic vesicle endocytosis   61/6898
+GO:1903421             regulation of synaptic vesicle recycling   33/6898
+GO:0097479                        synaptic vesicle localization   46/6898
+GO:0010976 positive regulation of neuron projection development  127/6898
+             BgRatio     p.adjust
+GO:0099003 295/17213 1.790908e-12
+GO:0099504 241/17213 3.533920e-11
+GO:0036465  93/17213 7.687230e-10
+GO:0140238  88/17213 1.244801e-08
+GO:0048488  82/17213 2.665050e-08
+GO:1903421  40/17213 2.546123e-06
+GO:0097479  63/17213 5.585254e-06
+GO:0010976 222/17213 7.353195e-06
+# exit 0 2026-12-19T20:22:19Z

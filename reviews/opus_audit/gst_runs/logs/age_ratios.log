@@ -1,0 +1,26 @@
+cmd: python -I code/age_ratios.py 2026-12-19 20:20:19 UTC
+genotype                                         ratio  n_a  n_b  n_regions    sd  median  frac_abs_gt1  r_with_lab_age  agree_lab_adult_higher  agree_lab_young_higher  median_at_lab_adult_higher  median_at_lab_young_higher
+    ctrl             age_all (lab: adult 8 vs young 7)    8    7      34009 1.055   0.093         0.264           0.980                   1.000                   1.000                       1.716                      -1.274
+    ctrl     W_260404 (260404 adult 1 vs 260404 P12 2)    1    2      34009 1.175  -0.092         0.375           0.836                   0.986                   0.959                       1.532                      -1.015
+    ctrl      run_young (260226 P13 5 vs 260404 P12 2)    5    2      34009 0.458   0.052         0.029          -0.082                   0.492                   0.147                      -0.012                       0.438
+    ctrl    run_adult (250917 adult 5 vs 250724 P90 2)    5    2      34009 0.838  -0.270         0.279          -0.638                   0.016                   0.339                      -1.152                       0.279
+    ctrl run_adult2 (250917 adult 5 vs 260404 adult 1)    5    1      34009 0.665   0.235         0.151          -0.249                   0.428                   0.416                      -0.106                       0.126
+    ctrl    age_x_run (250917 adult 5 vs 260226 P13 5)    5    5      34009 0.908   0.149         0.216           0.941                   1.000                   1.000                       1.357                      -1.322
+     mut             age_all (lab: adult 8 vs young 7)    8    7      32735 1.269   0.811         0.464           0.994                   1.000                   1.000                       1.718                      -1.215
+     mut     W_260404 (260404 adult 1 vs 260404 P12 2)    1    2      32735 1.410   1.322         0.613           0.905                   0.999                   0.982                       2.157                      -1.153
+     mut      run_young (260226 P13 5 vs 260404 P12 2)    5    2      32735 0.461   0.149         0.037          -0.256                   0.505                   0.219                       0.006                       0.330
+     mut    run_adult (250917 adult 5 vs 250724 P90 2)    5    2      32735 0.672  -0.286         0.146          -0.540                   0.111                   0.318                      -0.586                       0.344
+     mut run_adult2 (250917 adult 5 vs 260404 adult 1)    5    1      32735 0.663  -0.403         0.173          -0.327                   0.098                   0.335                      -0.580                       0.269
+     mut    age_x_run (250917 adult 5 vs 260226 P13 5)    5    5      32735 1.202   0.609         0.409           0.980                   1.000                   1.000                       1.482                      -1.214
+Last row per genotype: median_D column holds the slope, median_W the Pearson r.
+genotype                                       selection     n  frac_W_same_sign  median_D  median_W
+    ctrl        age_x_run adult-higher, |log2 ratio| > 1  6488             0.959     1.647     1.688
+    ctrl        age_x_run young-higher, |log2 ratio| > 1   849             0.855    -1.166    -0.708
+    ctrl        age_x_run adult-higher, |log2 ratio| > 2  2120             0.998     2.495     2.407
+    ctrl        age_x_run young-higher, |log2 ratio| > 2    13             1.000    -2.303    -0.980
+    ctrl all regions mean >= 10: slope of W on age_x_run 34009             0.688     0.918     0.709
+     mut        age_x_run adult-higher, |log2 ratio| > 1 13033             0.999     1.929     2.559
+     mut        age_x_run young-higher, |log2 ratio| > 1   342             0.667    -1.167    -0.334
+     mut        age_x_run adult-higher, |log2 ratio| > 2  6150             1.000     2.673     3.176
+     mut        age_x_run young-higher, |log2 ratio| > 2     3             1.000    -2.585    -1.737
+     mut all regions mean >= 10: slope of W on age_x_run 32735             0.797     0.992     0.846

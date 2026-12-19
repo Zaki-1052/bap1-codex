@@ -1,0 +1,81 @@
+# 2026-12-19T20:51:57Z conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/de_dates.R (v2: adds held-out cross-date test; v1 log kept as de_dates_v1.log)
+      library   date genotype frags_in_peaks_q15 autosomal_frags_q15
+       <char> <char>   <char>              <num>               <int>
+ 1: ATACctrl1 250310     ctrl           10631541            26768693
+ 2: ATACctrl2 250310     ctrl           20127956            32070561
+ 3: ATACctrl3 250310     ctrl            5280592            13504075
+ 4: ATACctrl4 250731     ctrl            6788173            11544903
+ 5: ATACctrl5 250731     ctrl            5923280            10314425
+ 6: ATACctrl6 250731     ctrl            7603093            12381502
+ 7:  ATACmut1 250310      mut           17016898            36838609
+ 8:  ATACmut2 250310      mut           11750067            19077439
+ 9:  ATACmut3 250310      mut            7817855            12851139
+10:  ATACmut4 250731      mut            6719138            11321022
+11:  ATACmut5 250731      mut            6012255            10841072
+12:  ATACmut6 250731      mut            6496115            11607341
+    bam_pairs_q15 chrM_share_q15 FRiP_autosomal FRiP_vs_bam
+            <num>          <num>          <num>       <num>
+ 1:      28359654         0.0124         0.3972      0.3749
+ 2:      33660132         0.0103         0.6276      0.5980
+ 3:      14253723         0.0067         0.3910      0.3705
+ 4:      13807334         0.1025         0.5880      0.4916
+ 5:      12929210         0.1466         0.5743      0.4581
+ 6:      13969790         0.0607         0.6141      0.5443
+ 7:      40861452         0.0260         0.4619      0.4165
+ 8:      20227397         0.0195         0.6159      0.5809
+ 9:      13645586         0.0211         0.6083      0.5729
+10:      13542324         0.1099         0.5935      0.4962
+11:      12854502         0.0772         0.5546      0.4677
+12:      13767452         0.0945         0.5597      0.4718
+     date genotype mean_FRiP_autosomal mean_FRiP_vs_bam  mean_chrM
+   <char>   <char>               <num>            <num>      <num>
+1: 250310     ctrl           0.4719333        0.4478000 0.00980000
+2: 250731     ctrl           0.5921333        0.4980000 0.10326667
+3: 250310      mut           0.5620333        0.5234333 0.02220000
+4: 250731      mut           0.5692667        0.4785667 0.09386667
+20:52:30 250310 diffbind_full_library done
+20:52:53 250310 RLE_peaks done
+20:53:13 250731 diffbind_full_library done
+20:53:35 250731 RLE_peaks done
+     date          size_factors     N   sig    up  down median_lfc up_share
+   <char>                <char> <int> <int> <int> <int>      <num>    <num>
+1: 250310 diffbind_full_library 74435  2988  2183   805     0.2428    0.731
+2: 250310             RLE_peaks 74435  9526  3808  5718     0.0095    0.400
+3: 250731 diffbind_full_library 74435  7585  3752  3833     0.0585    0.495
+4: 250731             RLE_peaks 74435  9161  3696  5465     0.0150    0.403
+diffbind_full_library : Spearman r of date-specific lfc (all peaks) 0.587 ; sign agreement among ~date+genotype calls (selection-dependent, not a replication test) 12475 / 12477 
+RLE_peaks : Spearman r of date-specific lfc (all peaks) 0.589 ; sign agreement among ~date+genotype calls (selection-dependent, not a replication test) 19554 / 19601 
+                   scale called_in scored_in direction n_called
+                  <char>    <char>    <char>    <char>    <int>
+1: diffbind_full_library    250310    250731        up     2183
+2: diffbind_full_library    250310    250731      down      805
+3: diffbind_full_library    250731    250310        up     3752
+4: diffbind_full_library    250731    250310      down     3833
+5:             RLE_peaks    250310    250731        up     3808
+6:             RLE_peaks    250310    250731      down     5718
+7:             RLE_peaks    250731    250310        up     3696
+8:             RLE_peaks    250731    250310      down     5465
+   same_sign_in_other_date also_sig_same_sign_in_other_date
+                     <int>                            <int>
+1:                    2171                             1493
+2:                     799                              574
+3:                    3735                             1493
+4:                    3264                              574
+5:                    3727                             2195
+6:                    5567                             3201
+7:                    3627                             2195
+8:                    5139                             3201
+   median_lfc_other_date pct_same_sign
+                   <num>         <num>
+1:                1.3133          99.5
+2:               -1.3916          99.3
+3:                0.9617          99.5
+4:               -0.4447          85.2
+5:                0.9235          97.9
+6:               -0.7219          97.4
+7:                0.7182          98.1
+8:               -0.5234          94.0
+diffbind_full_library : among peaks with 250310 padj>=0.5, fraction with positive lfc at 250731: 0.513 n 56661 
+RLE_peaks : among peaks with 250310 padj>=0.5, fraction with positive lfc at 250731: 0.535 n 45302 
+
+# exit 0 2026-12-19T20:53:35Z

@@ -1,0 +1,28 @@
+2026-12-19T16:24:56Z CMD: python code/pc1_audit.py
+bins 95394 chroms ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19']
+P13 max|ctrl-mean(reps)| 0.0 max|mut-mean(reps)| 0.0 max|change-(mut-ctrl)| 0.0
+P13 rows matched to HOMER 95394 of 95394 max|change - HOMER Difference| 3.3333394378054493e-10
+adult max|ctrl-mean(reps)| 0.0 max|mut-mean(reps)| 0.0 max|change-(mut-ctrl)| 0.0
+adult rows matched to HOMER 95394 of 95394 max|change - HOMER Difference| 3.3333394378054493e-10
+
+library-chromosome cases with rho_ntss <= 0: 4 of 304
+cases with rho_adult_ac_bp <= 0: 0 of 304
+cases with rho_adult_me3_bp >= 0: 263 of 304
+           rho_ntss        rho_adult_ac_bp  ... rho_adult_me3_bp rho_adult_ub_bp       
+                min median             min  ...           median             min median
+age   lib                                   ...                                        
+P13   ctrl    0.037  0.218           0.296  ...            0.134           0.295  0.389
+      mut    -0.011  0.198           0.254  ...            0.155           0.302  0.384
+adult ctrl    0.157  0.231           0.400  ...            0.026           0.264  0.352
+      mut     0.161  0.226           0.385  ...            0.058           0.295  0.374
+
+[4 rows x 8 columns]
+
+min inter-library rho by age: {'P13': 0.956, 'P13_vs_adult_ctrl': 0.824, 'adult': 0.964}
+chrom               age  min_interlibrary_rho  median_interlibrary_rho
+ chr9 P13_vs_adult_ctrl                 0.824                      NaN
+chr13 P13_vs_adult_ctrl                 0.847                      NaN
+chr17 P13_vs_adult_ctrl                 0.856                      NaN
+ chr3 P13_vs_adult_ctrl                 0.861                      NaN
+ chr7 P13_vs_adult_ctrl                 0.865                      NaN
+2026-12-19T16:25:01Z exit 0

@@ -1,0 +1,11 @@
+start 2026-12-19T20:09:42Z
+cmd: python -I code/accumulate.py /data2/codex/work/scratch/opus_audit/astra_trans_verify/acc (mask only)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/lib/_format_impl.py:393: UserWarning: metadata on a dtype is not saved to an npy/npz. Use another format (such as pickle) to store it.
+  d['descr'] = dtype_to_descr(array.dtype)
+2026-12-19T20:09:44Z per-library pass counts {'P13/ctrl_M1': 23299, 'P13/ctrl_M2': 23578, 'P13/ctrl_M3': 23607, 'P13/mut_M1': 23550, 'P13/mut_M2': 23441, 'P13/mut_M3': 23539, 'adult/ctrl_M1': 23489, 'adult/ctrl_M2': 23524, 'adult/ctrl_M3': 23511, 'adult/mut_M1': 23358, 'adult/mut_M2': 23503, 'adult/mut_M3': 23496}
+2026-12-19T20:09:44Z intersection 23261 ; minus blacklist 19606
+2026-12-19T20:09:44Z enh: touched bins 388 usable 350 usable Mb 18.3550 total Mb 20.4750
+2026-12-19T20:09:44Z gene: touched bins 261 usable 238 usable Mb 23.8000 total Mb 26.1000
+2026-12-19T20:09:44Z enh/gene usable bins shared: 0
+exit 0
+end 2026-12-19T20:09:44Z

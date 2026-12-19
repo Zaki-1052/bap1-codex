@@ -1,0 +1,87 @@
+# SNAP-CUTANA Spike-in User Guide V1.2 (revised 02.13.2024), pdftotext excerpts, extracted 2026-12-19T19:49:53Z
+                                                   Title: SNAP-CUTANA™ Spike-in User Guide V1.2
+                                                                           Revised: 02.13.2024
+
+2.4. CUT&RUN spike-in protocol
+All SNAP-CUTANA™ Spike-in Panels are compatible with CUT&RUN assays.
+SNAP-CUTANA Spike-ins are added to bead-immobilized cells just before addition of primary
+antibody. Note that the concentration of SNAP-CUTANA Spike-ins is based on the number of
+cells per reaction and should be adjusted appropriately (Table 1).
+Steps are outlined below and can also be found in the CUTANA CUT&RUN Kit Manual,
+Experimental Protocol Section IV: Antibody Binding (epicypher.com/14-1048).
+1. Quick spin the SNAP-CUTANA Spike-in Panel to collect liquid in bottom of tube.
+2. Gently pipette to resuspend nucleosome/bead mixture - do NOT vortex.
+3. Add 2 µL SNAP-CUTANA Spike-in Panel to designated reactions as outlined in Table 1. If
+   using fewer than 500,000 cells/reaction, prepare a dilution of the SNAP-CUTANA Panel.
+4. Proceed with addition of primary antibody and overnight incubation. No other modifications
+   to the protocol are required.
+
+
+              # Cells               Panel Dilution       Volume per reaction
+              500,000               Stock                2 µL
+              250,000               1:2                  2 µL
+              100,000               1:5                  2 µL
+              50,000 or fewer*      1:10                 2 µL
+
+
+Table 1: Scale the amount of SNAP-CUTANA Spike-in Panel to the number of cells. For fewer
+4. K-MetStat Panel
+4.1. Recommendations
+   • The K-MetStat Panel (epicypher.com/19-1002) can be added to CUT&RUN or
+       CUT&Tag reactions mapping a histone PTM represented in the panel (Figure 3).
+   •   In every experiment, include positive control reactions with H3K4me3
+       (epicypher.com/13-0041) and H3K27me3 (epicypher.com/13-0055) antibodies, spiked
+       with the SNAP-CUTANA K-MetStat Panel (epicypher.com/19-1002).
+   •   Include a negative control reaction in every experiment; use EpiCypher IgG Negative
+       Control antibody (epicypher.com/13-0042).
+   •   Use to screen antibodies to histone methyl-lysine PTMs and to optimize, validate, or
+       troubleshoot workflows. See Section 6.
+
+                                                                   Figure 3: The SNAP-CUTANA™
+                                                                   K-MetStat Panel. The K-MetStat Panel
+                                                                   contains 16 different nucleosomes,
+                                                                   representing 15 lysine methylation
+                                                                   states and an unmodified control. The
+                                                                   Panel is coupled to magnetic beads for
+                                                                   streamlined integration into CUT&RUN
+                                                                   and CUT&Tag workflows and can be
+                                                                   added to any reaction mapping a
+                                                                   histone PTM in the panel. DNA
+                                                                   barcodes correspond to each
+6.5. How can SNAP-CUTANA™ Spike-in Controls be used for normalization?
+Several methods have been reported for experimental normalization using exogenous spike-
+ins3-5. These approaches can be adopted by calculating a single scalar normalization ratio
+using total read counts from SNAP-CUTANA Spike-ins.
+To demonstrate the application of SNAP-CUTANA Spike-ins for sequencing normalization, we
+show a direct comparison of CUT&Tag data normalization using the SNAP-CUTANA K-
+MetStat Panel (epicypher.com/19-1002) vs. standard RPKM methods (Figure 10). Briefly,
+CAL27 squamous cell carcinoma cells were treated with either vehicle (0hr) or 3 µM EZH2
+methyltransferase inhibitor Tazemetostat (24, 48hr). CUT&Tag was performed with an
+antibody to H3K27me3 (CST #9733) using the EpiCypher CUTANA Direct-to-PCR CUT&Tag
+Protocol (epicypher.com/protocols). The K-MetStat Panel was added to each sample prior to
+antibody addition. Sequencing data were RPKM normalized (top panel) or normalized to the K-
+MetStat Panel (similar to 5; bottom panel).
+For spike-in normalization, a scale factor was calculated for each sample by dividing the
+percent of total reads aligned to human genome by the percent of total reads aligned to the
+spike-in barcodes (Scale Factor = % Human Reads / % Spike-in Reads) and applying this
+factor to adjust the total sequencing reads of each respective sample.
+A very modest difference in H3K27me3 enrichment after EZH2 inhibition is observed in RPKM
+normalized samples. In contrast, spike-in normalization reveals a pronounced and time-
+dependent reduction in H3K27me3 enrichment following Tazemetostat treatment (Figure 10),
+consistent with immunoblot analysis of total H3K27me3 levels (not shown). Thus,
+normalization using SNAP-CUTANA Spike-ins can illuminate drug-induced differences in
+histone PTM enrichment that are not discernable by other approaches.
+
+
+
+
+ Figure 10: CUT&Tag data normalization using SNAP-CUTANA™ K-MetStat Spike-in Controls illuminates drug-
+ induced differences in histone PTM enrichment. Cancer cells treated with the EZH2 inhibitor tazemetostat for the
+ indicated times show a modest difference in H3K27me3 enrichment compared to vehicle (0hr) when using RPKM
+ normalization. However, spike-in normalization reveals a pronounced and time-dependent reduction in H3K27me3
+ enrichment following treatment. Special thanks to Drs. Yinglu Li, Xiao Chen and Chao Lu (Columbia University) for
+ performing the experiment and sharing the data.
+
+
+# grep for ubiquitin/H2AK119 in the guide:
+0

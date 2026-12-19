@@ -1,0 +1,46 @@
+cmd: python -B extras.py
+2026-12-19T19:27:47Z part 1
+     pairing       unit     up    none  up_minus_none
+    numbered Ctrl1/Mut1 1.0815  0.3122         0.7693
+    numbered Ctrl2/Mut2 1.3317  0.9439         0.3878
+    numbered Ctrl3/Mut3 1.1375  0.2532         0.8843
+    numbered Ctrl4/Mut4 0.9912  0.3968         0.5944
+swapped_2025 Ctrl1/Mut1 1.0815  0.3122         0.7693
+swapped_2025 Ctrl2/Mut2 1.3317  0.9439         0.3878
+swapped_2025 Ctrl3/Mut4 1.1869  0.7321         0.4548
+swapped_2025 Ctrl4/Mut3 0.9419 -0.0821         1.0240
+        date 2024-01-03 1.0815  0.3122         0.7693
+        date 2024-07-25 1.3317  0.9439         0.3878
+        date 2025-04-01 1.0644  0.3250         0.7394
+              lib  pair  readable_total   n_up  n_none  share_up  share_none
+H3K27me3LateCtrl1     1         5312078  26566   28832  0.005001    0.005428
+H3K27me3LateCtrl2     2         8265495  39575   44978  0.004788    0.005442
+H3K27me3LateCtrl3     3        14579113  62847   81692  0.004311    0.005603
+H3K27me3LateCtrl4     4         7935447  39176   56099  0.004937    0.007069
+ H3K27me3LateMut1     1         5564149  58888   37497  0.010583    0.006739
+ H3K27me3LateMut2     2         5951015  71718   62296  0.012051    0.010468
+ H3K27me3LateMut3     3        12365969 117277   82584  0.009484    0.006678
+ H3K27me3LateMut4     4         7973434  78250   74212  0.009814    0.009307
+2026-12-19T19:27:47Z part 2
+                             mean  n_neg  n
+kind  stratum                              
+ds_ab ('100-500kb', 'A')   -0.182      4  4
+      ('100-500kb', 'B')   -0.341      4  4
+      ('100-500kb', 'mid') -0.134      4  4
+      ('20-100kb', 'A')    -0.120      4  4
+      ('20-100kb', 'B')    -0.240      4  4
+      ('20-100kb', 'mid')  -0.099      4  4
+      ('5-20kb', 'A')       0.023      1  4
+      ('5-20kb', 'B')       0.286      0  4
+      ('5-20kb', 'mid')     0.196      0  4
+      ('>500kb', 'A')       0.189      0  4
+      ('>500kb', 'B')      -0.297      4  4
+      ('>500kb', 'mid')    -0.031      2  4
+q     0.0                  -0.388      4  4
+      1.0                  -0.254      4  4
+      2.0                  -0.093      4  4
+      3.0                  -0.043      4  4
+      4.0                  -0.134      4  4
+2026-12-19T19:27:49Z part 3
+2026-12-19T19:27:50Z bins readable in blind labels but unreadable in Opus npz: 183; of these touching mm10_gaps.bed: 183
+exit 0

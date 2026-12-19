@@ -1,0 +1,52 @@
+rows 96
+mark    age  
+ac      P12      16
+        adult    16
+me3     P12      16
+ring1b  adult    16
+ub      P12      16
+        adult    16
+dtype: int64
+P12+RING1B cells 64 max|d| 0.0148902024717616 n_neg changes 0
+max |change| per column over all groups/splits:
+  p12_ub 0.0804
+  p12_ac 0.0657
+  ctrl_dev_ub 0.1046
+  ctrl_dev_ac 0.0499
+  ctrl_dev_ub_heldout_ctrls 0.1046
+  ctrl_dev_ac_heldout_ctrls 0.0499
+  ctrl_dev_ub_selection_ctrls 0.1046
+  ctrl_dev_ac_selection_ctrls 0.0499
+  p12_ub_pc0.1 0.0778
+  p12_ac_pc0.1 0.0716
+  p12_ub_pc2 0.0773
+  p12_ac_pc2 0.0474
+  p12_ub_ros 0.0831
+  p12_ac_ros 0.0481
+mark       date         group  effect_o  effect_f      d
+  ub 2023-08-15     canonical     0.433     0.437  0.004
+  ub 2023-08-15   ubUp_acFlat     0.390     0.417  0.026
+  ub 2023-08-15 acDown_ubFlat     0.248     0.241 -0.008
+  ub 2023-08-15       neither     0.171     0.174  0.003
+  ub 2024-12-06     canonical     0.488     0.470 -0.018
+  ub 2024-12-06   ubUp_acFlat     0.322     0.313 -0.009
+  ub 2024-12-06 acDown_ubFlat    -0.009     0.020  0.028
+  ub 2024-12-06       neither    -0.029    -0.014  0.015
+  ac 2023-08-15     canonical    -0.476    -0.484 -0.008
+  ac 2023-08-15   ubUp_acFlat    -0.057    -0.059 -0.002
+  ac 2023-08-15 acDown_ubFlat    -0.196    -0.199 -0.004
+  ac 2023-08-15       neither     0.026     0.025 -0.001
+  ac 2024-12-06     canonical    -0.387    -0.395 -0.008
+  ac 2024-12-06   ubUp_acFlat    -0.149    -0.136  0.012
+  ac 2024-12-06 acDown_ubFlat    -0.212    -0.222 -0.010
+  ac 2024-12-06       neither    -0.022    -0.027 -0.006
+sign changes 1
+group means (over splits): corrected minus original
+                       p12_ub  p12_ac  ctrl_dev_ub  ctrl_dev_ac  ctrl_dev_ub_heldout_ctrls  ctrl_dev_ac_heldout_ctrls  p12_ub_ros  p12_ac_ros
+group                                                                                                                                        
+acDown_ubFlat           0.006   0.000        0.030        0.013                      0.030                      0.013       0.006       0.003
+canonical_ubUp_acDown  -0.007  -0.008        0.028        0.010                      0.028                      0.010      -0.006       0.002
+neither                 0.004   0.000        0.028        0.014                      0.028                      0.014       0.009       0.004
+ubUp_acFlat             0.003   0.004        0.032        0.017                      0.032                      0.017       0.001       0.007
+ubUp_acUp              -0.007   0.020        0.037        0.028                      0.037                      0.028      -0.011       0.019
+max |change| of group means: 0.0372

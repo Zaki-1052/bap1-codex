@@ -1,0 +1,84 @@
+cmd: python -B count_fragments.py
+2026-12-19T16:22:07Z metadata identities verified for SRR-named and P12 libraries
+2026-12-19T16:22:10Z cells loaded
+2026-12-19T16:22:11Z territory written
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/rederive_me3_compartment/count_fragments.py", line 117, in <module>
+    main()
+  File "/data2/codex/research/reviews/opus_audit/rederive_me3_compartment/count_fragments.py", line 110, in main
+    with get_context("fork").Pool(4) as pool:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 119, in Pool
+    return Pool(processes, initializer, initargs, maxtasksperchild,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/pool.py", line 191, in __init__
+    self._setup_queues()
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/pool.py", line 346, in _setup_queues
+    self._inqueue = self._ctx.SimpleQueue()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 113, in SimpleQueue
+    return SimpleQueue(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 363, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+exit 1
+--- rerun 2026-12-19T16:22:19Z sequential (first run failed: multiprocessing Pool needs writable /dev/shm) ---
+2026-12-19T16:22:19Z metadata identities verified for SRR-named and P12 libraries
+2026-12-19T16:22:22Z cells loaded
+2026-12-19T16:22:23Z territory written
+2026-12-19T16:22:56Z H2AK119ubLateCtrl1 fragments 33116886 mapq30 31200634 unique 27336093
+2026-12-19T16:23:18Z H2AK119ubLateCtrl2 fragments 21352632 mapq30 20189865 unique 17131517
+2026-12-19T16:23:41Z H2AK119ubLateCtrl3 fragments 22849390 mapq30 21694456 unique 17368201
+2026-12-19T16:24:04Z H2AK119ubLateCtrl4 fragments 21999180 mapq30 21023692 unique 16932039
+2026-12-19T16:24:21Z H2AK119ubLateCtrl5 fragments 17229399 mapq30 16316954 unique 14533092
+2026-12-19T16:24:35Z H2AK119ubLateCtrl6 fragments 15672806 mapq30 14906929 unique 12908821
+2026-12-19T16:24:59Z H2AK119ubLateMut1 fragments 21375443 mapq30 20259011 unique 17703158
+2026-12-19T16:25:16Z H2AK119ubLateMut2 fragments 17199874 mapq30 16395882 unique 14937770
+2026-12-19T16:25:47Z H2AK119ubLateMut3 fragments 31623225 mapq30 30330057 unique 23896058
+2026-12-19T16:26:16Z H2AK119ubLateMut4 fragments 26169346 mapq30 25119656 unique 20146909
+2026-12-19T16:26:32Z H2AK119ubLateMut5 fragments 15805112 mapq30 15116537 unique 13603840
+2026-12-19T16:26:46Z H2AK119ubLateMut6 fragments 13184932 mapq30 12608061 unique 11095099
+2026-12-19T16:26:57Z H3K27me1LateCtrl1 fragments 12876683 mapq30 11386708 unique 8569637
+2026-12-19T16:27:13Z H3K27me1LateCtrl2 fragments 17297005 mapq30 15343366 unique 11823986
+2026-12-19T16:27:24Z H3K27me1LateCtrl3 fragments 11732384 mapq30 10758985 unique 8846142
+2026-12-19T16:27:36Z H3K27me1LateCtrl4 fragments 11535760 mapq30 10519399 unique 8594526
+2026-12-19T16:27:48Z H3K27me1LateMut1 fragments 13242718 mapq30 11728303 unique 9369037
+2026-12-19T16:28:04Z H3K27me1LateMut2 fragments 16614142 mapq30 14796173 unique 12199631
+2026-12-19T16:28:18Z H3K27me1LateMut3 fragments 13293040 mapq30 12204423 unique 9926721
+2026-12-19T16:28:30Z H3K27me1LateMut4 fragments 12213635 mapq30 11164704 unique 9233376
+2026-12-19T16:28:36Z H3K27me3LateCtrl1 fragments 6300295 mapq30 6063331 unique 5346771
+2026-12-19T16:28:47Z H3K27me3LateCtrl2 fragments 11423256 mapq30 11074757 unique 8322767
+2026-12-19T16:29:08Z H3K27me3LateCtrl3 fragments 16317407 mapq30 15733555 unique 14601227
+2026-12-19T16:29:19Z H3K27me3LateCtrl4 fragments 8828355 mapq30 8480388 unique 7944323
+2026-12-19T16:29:26Z H3K27me3LateMut1 fragments 6578026 mapq30 6357786 unique 5597843
+2026-12-19T16:29:33Z H3K27me3LateMut2 fragments 10573389 mapq30 10261584 unique 6027048
+2026-12-19T16:29:49Z H3K27me3LateMut3 fragments 13867885 mapq30 13482675 unique 12388221
+2026-12-19T16:30:00Z H3K27me3LateMut4 fragments 8798860 mapq30 8477748 unique 7984189
+2026-12-19T16:30:08Z RING1B_260810_1_ctrl fragments 10309844 mapq30 9769964 unique 6672533
+2026-12-19T16:30:12Z RING1B_260810_2_mut fragments 11359995 mapq30 10816933 unique 3559529
+2026-12-19T16:30:16Z RING1B_260810_3_ctrl fragments 9939499 mapq30 9513330 unique 4419802
+2026-12-19T16:30:19Z RING1B_260810_4_mut fragments 7526337 mapq30 7172055 unique 2784716
+2026-12-19T16:30:22Z RING1B_260810_5_ctrl fragments 12315968 mapq30 11601031 unique 3147182
+2026-12-19T16:30:25Z RING1B_260810_6_mut fragments 5667898 mapq30 5215445 unique 2815140
+2026-12-19T16:30:27Z RING1B_260430_9_ctrl fragments 3294493 mapq30 3023625 unique 1790924
+2026-12-19T16:30:30Z RING1B_260430_10_mut fragments 3684777 mapq30 3357787 unique 1754997
+2026-12-19T16:30:36Z H3K27me3EarlyCtrl1 fragments 6692388 mapq30 6248262 unique 5913205
+2026-12-19T16:30:43Z H3K27me3EarlyCtrl2 fragments 7977051 mapq30 7527561 unique 7084638
+2026-12-19T16:30:48Z H3K27me3EarlyCtrl3 fragments 6343525 mapq30 6116198 unique 4722682
+2026-12-19T16:30:52Z H3K27me3EarlyCtrl4 fragments 5196192 mapq30 5016517 unique 3600740
+2026-12-19T16:30:58Z H3K27me3EarlyMut1 fragments 6472821 mapq30 6069200 unique 5686765
+2026-12-19T16:31:01Z H3K27me3EarlyMut2 fragments 3622492 mapq30 3440481 unique 3137234
+2026-12-19T16:31:05Z H3K27me3EarlyMut3 fragments 5249393 mapq30 5041365 unique 3884853
+2026-12-19T16:31:08Z H3K27me3EarlyMut4 fragments 3686613 mapq30 3546723 unique 2640095
+2026-12-19T16:31:08Z done
+exit 0

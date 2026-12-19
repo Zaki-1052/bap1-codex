@@ -1,0 +1,214 @@
+2026-12-19T19:36:37Z
+cmd: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python code/v_analysis.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+2026-12-19T19:36:41Z active units up/none/invariant 10961 39095 9346 Mb 14.92455 32.2756 11.8691
+2026-12-19T19:36:41Z raw {"pair": "1", "date": "2024-01-03", "ctrl": "H3K27me3LateCtrl1", "mut": "H3K27me3LateMut1", "N_ctrl": 5312075.0, "N_mut": 5564148.0, "E_up": 1.0815, "E_none": 0.3122, "E_inv": 0.0999, "excess_none": 0.7693, "excess_inv": 0.9816}
+2026-12-19T19:36:41Z strat 1 none ac_chg5 0.465 kept 1.0 ess 13029.5 ub_chg comp 0.338 treated 0.731
+2026-12-19T19:36:41Z strat 1 none ac_chg5_aclvl3 0.491 kept 1.0 ess 12684.2 ub_chg comp 0.353 treated 0.731
+2026-12-19T19:36:41Z strat 1 none ac_chg5_aclvl3_ublvl3 0.562 kept 1.0 ess 9350.9 ub_chg comp 0.266 treated 0.731
+2026-12-19T19:36:41Z strat 1 none full5x3x3x3x3 0.369 kept 0.739 ess 1208.3 ub_chg comp 0.271 treated 0.756
+2026-12-19T19:36:41Z strat 1 none nonac_ublvl3_width3_me3p12_3_me3adult3 0.488 kept 0.947 ess 340.9 ub_chg comp 0.139 treated 0.738
+2026-12-19T19:36:41Z strat 1 invariant ac_chg5 0.686 kept 1.0 ess 1946.7 ub_chg comp 0.038 treated 0.731
+2026-12-19T19:36:41Z strat 1 invariant ac_chg5_aclvl3 0.744 kept 1.0 ess 1510.6 ub_chg comp 0.047 treated 0.731
+2026-12-19T19:36:41Z strat 1 invariant ac_chg5_aclvl3_ublvl3 0.749 kept 1.0 ess 978.4 ub_chg comp 0.06 treated 0.731
+2026-12-19T19:36:41Z strat 1 invariant full5x3x3x3x3 0.679 kept 0.912 ess 1294.3 ub_chg comp 0.054 treated 0.683
+2026-12-19T19:36:41Z strat 1 invariant nonac_ublvl3_width3_me3p12_3_me3adult3 0.915 kept 0.997 ess 2897.8 ub_chg comp 0.008 treated 0.73
+2026-12-19T19:36:41Z glm 1 indicators_only {'ov_up': np.float64(0.769), 'ov_down': np.float64(-0.436), 'ov_inv': np.float64(-0.212)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:42Z glm 1 indicators+splines(ac_lvl,ac_chg,ub_lvl,width,me3) {'ov_up': np.float64(0.406), 'ov_down': np.float64(-0.058), 'ov_inv': np.float64(-0.022)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:42Z glm 1 indicators+splines(no ac) {'ov_up': np.float64(0.772), 'ov_down': np.float64(-0.129), 'ov_inv': np.float64(0.07)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:43Z glm 1 ub_chg+ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.497), 'ac_chg': np.float64(-0.623)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:43Z glm 1 ub_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.916)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:43Z glm 1 ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ac_chg': np.float64(-0.804)}
+2026-12-19T19:36:43Z converse 1 all_active ub_chg5 raw 1.011 adj 0.741 kept 1.0 ub t/c 0.616 0.562 ac t/c -1.108 -0.018
+2026-12-19T19:36:43Z converse 1 all_active ub_chg5_ublvl3_aclvl3_width3 raw 1.011 adj 0.743 kept 0.967 ub t/c 0.593 0.532 ac t/c -1.096 -0.029
+2026-12-19T19:36:43Z converse 1 all_active ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 1.011 adj 0.712 kept 0.928 ub t/c 0.569 0.507 ac t/c -1.084 -0.028
+2026-12-19T19:36:43Z converse 1 invariant ub_chg5 raw 0.39 adj 0.342 kept 1.0 ub t/c 0.078 0.067 ac t/c -0.876 -0.013
+2026-12-19T19:36:43Z converse 1 invariant ub_chg5_ublvl3_aclvl3_width3 raw 0.39 adj 0.353 kept 0.995 ub t/c 0.076 0.064 ac t/c -0.875 -0.014
+2026-12-19T19:36:43Z converse 1 invariant ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.39 adj 0.306 kept 0.958 ub t/c 0.069 0.058 ac t/c -0.876 -0.013
+2026-12-19T19:36:43Z converse 1 none ub_chg5 raw 0.566 adj 0.47 kept 1.0 ub t/c 0.49 0.442 ac t/c -1.062 -0.008
+2026-12-19T19:36:43Z converse 1 none ub_chg5_ublvl3_aclvl3_width3 raw 0.566 adj 0.514 kept 0.99 ub t/c 0.483 0.429 ac t/c -1.059 -0.02
+2026-12-19T19:36:43Z converse 1 none ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.566 adj 0.49 kept 0.967 ub t/c 0.47 0.419 ac t/c -1.054 -0.018
+2026-12-19T19:36:43Z converse 1 up ub_chg5 raw 1.061 adj 0.744 kept 1.0 ub t/c 0.89 0.853 ac t/c -1.218 -0.033
+2026-12-19T19:36:43Z converse 1 up ub_chg5_ublvl3_aclvl3_width3 raw 1.061 adj 0.81 kept 0.88 ub t/c 0.832 0.787 ac t/c -1.185 -0.041
+2026-12-19T19:36:43Z converse 1 up ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 1.061 adj 0.77 kept 0.757 ub t/c 0.777 0.741 ac t/c -1.146 -0.039
+2026-12-19T19:36:43Z raw {"pair": "2", "date": "2024-07-25", "ctrl": "H3K27me3LateCtrl2", "mut": "H3K27me3LateMut2", "N_ctrl": 8265489.0, "N_mut": 5951011.0, "E_up": 1.3317, "E_none": 0.9439, "E_inv": 0.7425, "excess_none": 0.3878, "excess_inv": 0.5892}
+2026-12-19T19:36:44Z strat 2 none ac_chg5 0.303 kept 1.0 ess 13062.7 ub_chg comp 0.309 treated 0.749
+2026-12-19T19:36:44Z strat 2 none ac_chg5_aclvl3 0.302 kept 1.0 ess 12563.5 ub_chg comp 0.331 treated 0.749
+2026-12-19T19:36:44Z strat 2 none ac_chg5_aclvl3_ublvl3 0.382 kept 1.0 ess 8583.9 ub_chg comp 0.243 treated 0.749
+2026-12-19T19:36:44Z strat 2 none full5x3x3x3x3 0.309 kept 0.73 ess 1114.4 ub_chg comp 0.272 treated 0.778
+2026-12-19T19:36:44Z strat 2 none nonac_ublvl3_width3_me3p12_3_me3adult3 0.355 kept 0.933 ess 385.9 ub_chg comp 0.12 treated 0.757
+2026-12-19T19:36:44Z strat 2 invariant ac_chg5 0.36 kept 1.0 ess 1741.0 ub_chg comp -0.018 treated 0.749
+2026-12-19T19:36:44Z strat 2 invariant ac_chg5_aclvl3 0.403 kept 1.0 ess 1284.1 ub_chg comp -0.008 treated 0.749
+2026-12-19T19:36:44Z strat 2 invariant ac_chg5_aclvl3_ublvl3 0.412 kept 1.0 ess 920.5 ub_chg comp -0.001 treated 0.749
+2026-12-19T19:36:44Z strat 2 invariant full5x3x3x3x3 0.361 kept 0.893 ess 1463.9 ub_chg comp -0.008 treated 0.69
+2026-12-19T19:36:44Z strat 2 invariant nonac_ublvl3_width3_me3p12_3_me3adult3 0.492 kept 0.997 ess 3160.4 ub_chg comp -0.056 treated 0.749
+2026-12-19T19:36:44Z glm 2 indicators_only {'ov_up': np.float64(0.388), 'ov_down': np.float64(-0.544), 'ov_inv': np.float64(-0.201)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:44Z glm 2 indicators+splines(ac_lvl,ac_chg,ub_lvl,width,me3) {'ov_up': np.float64(0.301), 'ov_down': np.float64(-0.154), 'ov_inv': np.float64(0.03)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:44Z glm 2 indicators+splines(no ac) {'ov_up': np.float64(0.41), 'ov_down': np.float64(-0.238), 'ov_inv': np.float64(0.055)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:45Z glm 2 ub_chg+ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.212), 'ac_chg': np.float64(-0.276)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:45Z glm 2 ub_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.385)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:46Z glm 2 ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ac_chg': np.float64(-0.358)}
+2026-12-19T19:36:46Z converse 2 all_active ub_chg5 raw 0.367 adj 0.17 kept 1.0 ub t/c 0.644 0.582 ac t/c -1.135 -0.003
+2026-12-19T19:36:46Z converse 2 all_active ub_chg5_ublvl3_aclvl3_width3 raw 0.367 adj 0.218 kept 0.951 ub t/c 0.605 0.539 ac t/c -1.117 -0.015
+2026-12-19T19:36:46Z converse 2 all_active ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.367 adj 0.238 kept 0.896 ub t/c 0.563 0.503 ac t/c -1.096 -0.013
+2026-12-19T19:36:46Z converse 2 invariant ub_chg5 raw 0.228 adj 0.199 kept 1.0 ub t/c 0.031 0.017 ac t/c -0.875 0.011
+2026-12-19T19:36:46Z converse 2 invariant ub_chg5_ublvl3_aclvl3_width3 raw 0.228 adj 0.221 kept 1.0 ub t/c 0.031 0.018 ac t/c -0.875 0.009
+2026-12-19T19:36:46Z converse 2 invariant ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.228 adj 0.174 kept 0.952 ub t/c 0.024 0.009 ac t/c -0.877 0.008
+2026-12-19T19:36:46Z converse 2 none ub_chg5 raw 0.054 adj -0.049 kept 1.0 ub t/c 0.498 0.443 ac t/c -1.084 0.01
+2026-12-19T19:36:46Z converse 2 none ub_chg5_ublvl3_aclvl3_width3 raw 0.054 adj 0.008 kept 0.992 ub t/c 0.493 0.433 ac t/c -1.084 -0.002
+2026-12-19T19:36:46Z converse 2 none ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.054 adj 0.02 kept 0.972 ub t/c 0.478 0.421 ac t/c -1.077 -0.001
+2026-12-19T19:36:46Z converse 2 up ub_chg5 raw 0.307 adj 0.134 kept 1.0 ub t/c 0.935 0.89 ac t/c -1.246 -0.028
+2026-12-19T19:36:46Z converse 2 up ub_chg5_ublvl3_aclvl3_width3 raw 0.307 adj 0.306 kept 0.892 ub t/c 0.879 0.823 ac t/c -1.221 -0.035
+2026-12-19T19:36:46Z converse 2 up ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.307 adj 0.21 kept 0.734 ub t/c 0.799 0.753 ac t/c -1.169 -0.031
+2026-12-19T19:36:46Z raw {"pair": "3", "date": "2025-04-01", "ctrl": "H3K27me3LateCtrl3", "mut": "H3K27me3LateMut3", "N_ctrl": 14579110.0, "N_mut": 12365965.0, "E_up": 1.1375, "E_none": 0.2532, "E_inv": 0.2188, "excess_none": 0.8843, "excess_inv": 0.9187}
+2026-12-19T19:36:46Z strat 3 none ac_chg5 0.631 kept 1.0 ess 13075.9 ub_chg comp 0.355 treated 0.758
+2026-12-19T19:36:46Z strat 3 none ac_chg5_aclvl3 0.662 kept 1.0 ess 12439.2 ub_chg comp 0.382 treated 0.758
+2026-12-19T19:36:46Z strat 3 none ac_chg5_aclvl3_ublvl3 0.647 kept 1.0 ess 8841.5 ub_chg comp 0.3 treated 0.758
+2026-12-19T19:36:46Z strat 3 none full5x3x3x3x3 0.526 kept 0.731 ess 1129.0 ub_chg comp 0.314 treated 0.783
+2026-12-19T19:36:46Z strat 3 none nonac_ublvl3_width3_me3p12_3_me3adult3 0.568 kept 0.953 ess 265.7 ub_chg comp 0.166 treated 0.764
+2026-12-19T19:36:46Z strat 3 invariant ac_chg5 0.544 kept 1.0 ess 1728.7 ub_chg comp 0.051 treated 0.758
+2026-12-19T19:36:46Z strat 3 invariant ac_chg5_aclvl3 0.637 kept 1.0 ess 1061.2 ub_chg comp 0.064 treated 0.758
+2026-12-19T19:36:46Z strat 3 invariant ac_chg5_aclvl3_ublvl3 0.671 kept 1.0 ess 443.1 ub_chg comp 0.069 treated 0.758
+2026-12-19T19:36:46Z strat 3 invariant full5x3x3x3x3 0.641 kept 0.895 ess 1283.1 ub_chg comp 0.058 treated 0.7
+2026-12-19T19:36:46Z strat 3 invariant nonac_ublvl3_width3_me3p12_3_me3adult3 0.894 kept 0.994 ess 3026.2 ub_chg comp 0.009 treated 0.757
+2026-12-19T19:36:46Z glm 3 indicators_only {'ov_up': np.float64(0.884), 'ov_down': np.float64(-0.428), 'ov_inv': np.float64(-0.034)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:47Z glm 3 indicators+splines(ac_lvl,ac_chg,ub_lvl,width,me3) {'ov_up': np.float64(0.512), 'ov_down': np.float64(-0.212), 'ov_inv': np.float64(-0.02)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:47Z glm 3 indicators+splines(no ac) {'ov_up': np.float64(0.79), 'ov_down': np.float64(-0.301), 'ov_inv': np.float64(0.041)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:48Z glm 3 ub_chg+ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.616), 'ac_chg': np.float64(-0.54)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:48Z glm 3 ub_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.974)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:48Z glm 3 ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ac_chg': np.float64(-0.712)}
+2026-12-19T19:36:48Z converse 3 all_active ub_chg5 raw 0.845 adj 0.555 kept 1.0 ub t/c 0.651 0.597 ac t/c -1.186 -0.004
+2026-12-19T19:36:48Z converse 3 all_active ub_chg5_ublvl3_aclvl3_width3 raw 0.845 adj 0.614 kept 0.945 ub t/c 0.609 0.554 ac t/c -1.162 -0.017
+2026-12-19T19:36:48Z converse 3 all_active ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.845 adj 0.562 kept 0.891 ub t/c 0.571 0.52 ac t/c -1.14 -0.012
+2026-12-19T19:36:48Z converse 3 invariant ub_chg5 raw 0.467 adj 0.426 kept 1.0 ub t/c 0.087 0.077 ac t/c -0.905 0.014
+2026-12-19T19:36:48Z converse 3 invariant ub_chg5_ublvl3_aclvl3_width3 raw 0.467 adj 0.454 kept 0.991 ub t/c 0.085 0.074 ac t/c -0.905 0.012
+2026-12-19T19:36:48Z converse 3 invariant ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.467 adj 0.417 kept 0.955 ub t/c 0.079 0.069 ac t/c -0.902 0.014
+2026-12-19T19:36:48Z converse 3 none ub_chg5 raw 0.46 adj 0.313 kept 1.0 ub t/c 0.509 0.463 ac t/c -1.123 0.008
+2026-12-19T19:36:48Z converse 3 none ub_chg5_ublvl3_aclvl3_width3 raw 0.46 adj 0.389 kept 0.997 ub t/c 0.506 0.462 ac t/c -1.122 -0.002
+2026-12-19T19:36:48Z converse 3 none ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.46 adj 0.369 kept 0.958 ub t/c 0.477 0.433 ac t/c -1.105 -0.001
+2026-12-19T19:36:48Z converse 3 up ub_chg5 raw 0.73 adj 0.491 kept 1.0 ub t/c 0.925 0.884 ac t/c -1.315 -0.027
+2026-12-19T19:36:48Z converse 3 up ub_chg5_ublvl3_aclvl3_width3 raw 0.73 adj 0.516 kept 0.903 ub t/c 0.886 0.834 ac t/c -1.296 -0.035
+2026-12-19T19:36:48Z converse 3 up ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.73 adj 0.533 kept 0.75 ub t/c 0.8 0.761 ac t/c -1.232 -0.031
+2026-12-19T19:36:49Z raw {"pair": "4", "date": "2025-04-01", "ctrl": "H3K27me3LateCtrl4", "mut": "H3K27me3LateMut4", "N_ctrl": 7935442.0, "N_mut": 7973432.0, "E_up": 0.9912, "E_none": 0.3968, "E_inv": 0.2212, "excess_none": 0.5944, "excess_inv": 0.77}
+2026-12-19T19:36:49Z strat 4 none ac_chg5 0.362 kept 1.0 ess 13075.9 ub_chg comp 0.355 treated 0.758
+2026-12-19T19:36:49Z strat 4 none ac_chg5_aclvl3 0.375 kept 1.0 ess 12439.2 ub_chg comp 0.382 treated 0.758
+2026-12-19T19:36:49Z strat 4 none ac_chg5_aclvl3_ublvl3 0.464 kept 1.0 ess 8841.5 ub_chg comp 0.3 treated 0.758
+2026-12-19T19:36:49Z strat 4 none full5x3x3x3x3 0.319 kept 0.731 ess 1129.0 ub_chg comp 0.314 treated 0.783
+2026-12-19T19:36:49Z strat 4 none nonac_ublvl3_width3_me3p12_3_me3adult3 0.387 kept 0.953 ess 265.7 ub_chg comp 0.166 treated 0.764
+2026-12-19T19:36:49Z strat 4 invariant ac_chg5 0.434 kept 1.0 ess 1728.7 ub_chg comp 0.051 treated 0.758
+2026-12-19T19:36:49Z strat 4 invariant ac_chg5_aclvl3 0.48 kept 1.0 ess 1061.2 ub_chg comp 0.064 treated 0.758
+2026-12-19T19:36:49Z strat 4 invariant ac_chg5_aclvl3_ublvl3 0.489 kept 1.0 ess 443.1 ub_chg comp 0.069 treated 0.758
+2026-12-19T19:36:49Z strat 4 invariant full5x3x3x3x3 0.475 kept 0.895 ess 1283.1 ub_chg comp 0.058 treated 0.7
+2026-12-19T19:36:49Z strat 4 invariant nonac_ublvl3_width3_me3p12_3_me3adult3 0.714 kept 0.994 ess 3026.2 ub_chg comp 0.009 treated 0.757
+2026-12-19T19:36:49Z glm 4 indicators_only {'ov_up': np.float64(0.594), 'ov_down': np.float64(-0.564), 'ov_inv': np.float64(-0.176)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:49Z glm 4 indicators+splines(ac_lvl,ac_chg,ub_lvl,width,me3) {'ov_up': np.float64(0.36), 'ov_down': np.float64(-0.249), 'ov_inv': np.float64(-0.021)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:50Z glm 4 indicators+splines(no ac) {'ov_up': np.float64(0.584), 'ov_down': np.float64(-0.35), 'ov_inv': np.float64(0.009)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:50Z glm 4 ub_chg+ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.45), 'ac_chg': np.float64(-0.431)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:51Z glm 4 ub_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ub_chg': np.float64(0.731)}
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+2026-12-19T19:36:51Z glm 4 ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) {'ac_chg': np.float64(-0.562)}
+2026-12-19T19:36:51Z converse 4 all_active ub_chg5 raw 0.691 adj 0.462 kept 1.0 ub t/c 0.651 0.597 ac t/c -1.186 -0.004
+2026-12-19T19:36:51Z converse 4 all_active ub_chg5_ublvl3_aclvl3_width3 raw 0.691 adj 0.473 kept 0.945 ub t/c 0.609 0.554 ac t/c -1.162 -0.017
+2026-12-19T19:36:51Z converse 4 all_active ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.691 adj 0.421 kept 0.891 ub t/c 0.571 0.52 ac t/c -1.14 -0.012
+2026-12-19T19:36:51Z converse 4 invariant ub_chg5 raw 0.428 adj 0.378 kept 1.0 ub t/c 0.087 0.077 ac t/c -0.905 0.014
+2026-12-19T19:36:51Z converse 4 invariant ub_chg5_ublvl3_aclvl3_width3 raw 0.428 adj 0.382 kept 0.991 ub t/c 0.085 0.074 ac t/c -0.905 0.012
+2026-12-19T19:36:51Z converse 4 invariant ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.428 adj 0.368 kept 0.955 ub t/c 0.079 0.069 ac t/c -0.902 0.014
+2026-12-19T19:36:51Z converse 4 none ub_chg5 raw 0.433 adj 0.322 kept 1.0 ub t/c 0.509 0.463 ac t/c -1.123 0.008
+2026-12-19T19:36:51Z converse 4 none ub_chg5_ublvl3_aclvl3_width3 raw 0.433 adj 0.373 kept 0.997 ub t/c 0.506 0.462 ac t/c -1.122 -0.002
+2026-12-19T19:36:51Z converse 4 none ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.433 adj 0.376 kept 0.958 ub t/c 0.477 0.433 ac t/c -1.105 -0.001
+2026-12-19T19:36:51Z converse 4 up ub_chg5 raw 0.62 adj 0.437 kept 1.0 ub t/c 0.925 0.884 ac t/c -1.315 -0.027
+2026-12-19T19:36:51Z converse 4 up ub_chg5_ublvl3_aclvl3_width3 raw 0.62 adj 0.471 kept 0.903 ub t/c 0.886 0.834 ac t/c -1.296 -0.035
+2026-12-19T19:36:51Z converse 4 up ub_chg5_ublvl3_aclvl3_width3_me3p12_3 raw 0.62 adj 0.46 kept 0.75 ub t/c 0.8 0.761 ac t/c -1.232 -0.031
+2026-12-19T19:36:51Z RAW
+  pair        date               ctrl               mut      N_ctrl       N_mut    E_up  E_none   E_inv  excess_none  excess_inv  excess_none_noCre  excess_inv_noCre
+0    1  2024-01-03  H3K27me3LateCtrl1  H3K27me3LateMut1   5312075.0   5564148.0  1.0815  0.3122  0.0999       0.7693      0.9816             0.7693            0.9816
+1    2  2024-07-25  H3K27me3LateCtrl2  H3K27me3LateMut2   8265489.0   5951011.0  1.3317  0.9439  0.7425       0.3878      0.5892             0.3878            0.5892
+2    3  2025-04-01  H3K27me3LateCtrl3  H3K27me3LateMut3  14579110.0  12365965.0  1.1375  0.2532  0.2188       0.8843      0.9187             0.8843            0.9187
+3    4  2025-04-01  H3K27me3LateCtrl4  H3K27me3LateMut4   7935442.0   7973432.0  0.9912  0.3968  0.2212       0.5944      0.7700             0.5944            0.7700
+2026-12-19T19:36:51Z STRAT
+pair                                                   1      2      3      4   mean
+comparator spec                                                                     
+invariant  ac_chg5                                 0.686  0.360  0.544  0.434  0.506
+           ac_chg5_aclvl3                          0.744  0.403  0.637  0.480  0.566
+           ac_chg5_aclvl3_ublvl3                   0.749  0.412  0.671  0.489  0.580
+           full5x3x3x3x3                           0.679  0.361  0.641  0.475  0.539
+           nonac_ublvl3_width3_me3p12_3_me3adult3  0.915  0.492  0.894  0.714  0.754
+none       ac_chg5                                 0.465  0.303  0.631  0.362  0.440
+           ac_chg5_aclvl3                          0.491  0.302  0.662  0.375  0.458
+           ac_chg5_aclvl3_ublvl3                   0.562  0.382  0.647  0.464  0.514
+           full5x3x3x3x3                           0.369  0.309  0.526  0.319  0.381
+           nonac_ublvl3_width3_me3p12_3_me3adult3  0.488  0.355  0.568  0.387  0.449
+2026-12-19T19:36:51Z GLM
+pair                                                               1      2      3      4   mean
+model                                                 term                                      
+ac_chg linear+splines(ac_lvl,ub_lvl,width,me3)        ac_chg  -0.804 -0.358 -0.712 -0.562 -0.609
+indicators+splines(ac_lvl,ac_chg,ub_lvl,width,me3)    ov_down -0.058 -0.154 -0.212 -0.249 -0.168
+                                                      ov_inv  -0.022  0.030 -0.020 -0.021 -0.008
+                                                      ov_up    0.406  0.301  0.512  0.360  0.395
+indicators+splines(no ac)                             ov_down -0.129 -0.238 -0.301 -0.350 -0.254
+                                                      ov_inv   0.070  0.055  0.041  0.009  0.044
+                                                      ov_up    0.772  0.410  0.790  0.584  0.639
+indicators_only                                       ov_down -0.436 -0.544 -0.428 -0.564 -0.493
+                                                      ov_inv  -0.212 -0.201 -0.034 -0.176 -0.156
+                                                      ov_up    0.769  0.388  0.884  0.594  0.659
+ub_chg linear+splines(ac_lvl,ub_lvl,width,me3)        ub_chg   0.916  0.385  0.974  0.731  0.751
+ub_chg+ac_chg linear+splines(ac_lvl,ub_lvl,width,me3) ac_chg  -0.623 -0.276 -0.540 -0.431 -0.467
+                                                      ub_chg   0.497  0.212  0.616  0.450  0.444
+2026-12-19T19:36:51Z CONVERSE
+                                                 excess                      excess_raw                     
+pair                                                  1      2      3      4          1      2      3      4
+group      spec                                                                                             
+all_active ub_chg5                                0.741  0.170  0.555  0.462      1.011  0.367  0.845  0.691
+           ub_chg5_ublvl3_aclvl3_width3           0.743  0.218  0.614  0.473      1.011  0.367  0.845  0.691
+           ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.712  0.238  0.562  0.421      1.011  0.367  0.845  0.691
+invariant  ub_chg5                                0.342  0.199  0.426  0.378      0.390  0.228  0.467  0.428
+           ub_chg5_ublvl3_aclvl3_width3           0.353  0.221  0.454  0.382      0.390  0.228  0.467  0.428
+           ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.306  0.174  0.417  0.368      0.390  0.228  0.467  0.428
+none       ub_chg5                                0.470 -0.049  0.313  0.322      0.566  0.054  0.460  0.433
+           ub_chg5_ublvl3_aclvl3_width3           0.514  0.008  0.389  0.373      0.566  0.054  0.460  0.433
+           ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.490  0.020  0.369  0.376      0.566  0.054  0.460  0.433
+up         ub_chg5                                0.744  0.134  0.491  0.437      1.061  0.307  0.730  0.620
+           ub_chg5_ublvl3_aclvl3_width3           0.810  0.306  0.516  0.471      1.061  0.307  0.730  0.620
+           ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.770  0.210  0.533  0.460      1.061  0.307  0.730  0.620
+exit 0
+2026-12-19T19:36:52Z

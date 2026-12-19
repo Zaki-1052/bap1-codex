@@ -1,0 +1,45 @@
+# /data2/codex/work/environments/astra/bin/python -I code/count_shares.py --bins /data2/codex/work/scratch/opus_audit/rederive_offsets_background/bins_ubctrl.npz --out results/shards/counts_3.tsv --chr19 /data2/codex/work/scratch/opus_audit/rederive_offsets_background/frag_chr19_1kb_3.npz --shard 3/4
+2026-12-19T16:27:49Z args {'bins': '/data2/codex/work/scratch/opus_audit/rederive_offsets_background/bins_ubctrl.npz', 'out': 'results/shards/counts_3.tsv', 'chr19': '/data2/codex/work/scratch/opus_audit/rederive_offsets_background/frag_chr19_1kb_3.npz', 'shard': '3/4'}
+2026-12-19T16:27:49Z 77 libraries
+2026-12-19T16:27:49Z start H3K4me3Ctrl4
+2026-12-19T16:28:16Z start H3K27me1LateMut4
+2026-12-19T16:28:29Z start H3K27me1LateCtrl4
+2026-12-19T16:28:41Z start H3K27acLateMut5
+2026-12-19T16:28:58Z start H3K27acLateMut1
+2026-12-19T16:29:09Z start H3K27acLateCtrl2
+2026-12-19T16:29:21Z start H2AK119ubLateMut4
+2026-12-19T16:29:53Z start H2AK119ubLateCtrl6
+2026-12-19T16:30:09Z start H2AK119ubLateCtrl2
+2026-12-19T16:30:34Z start H3K27me3LateMut2
+2026-12-19T16:30:40Z start H3K27me3LateCtrl2
+2026-12-19T16:30:50Z start H2AK119ubEarlyCtrl3
+2026-12-19T16:30:53Z start H2AK119ubEarlyMut3
+2026-12-19T16:30:57Z start H3K27acEarlyCtrl3
+2026-12-19T16:31:03Z start H3K27acEarlyMut3
+2026-12-19T16:31:06Z start H3K27me3EarlyCtrl3
+2026-12-19T16:31:12Z start H3K27me3EarlyMut3
+2026-12-19T16:31:17Z start RING1B_260810_1_ctrl
+2026-12-19T16:31:24Z start RING1B_260810_5_ctrl
+2026-12-19T16:31:29Z 
+                    name     n_raw  n_mapq30  n_unique  unreadable  me3_only  bivalent    active  ub_other    flank  quiet_genic  quiet_inter  hoxspan_a  hoxgene_a  hoxspan_b  hoxgene_b  hoxspan_c  hoxgene_c  hoxspan_d  hoxgene_d  hoxspan  hoxgene  readable_total              source    accession        date     sex
+0           H3K4me3Ctrl4  19820451  19355417  15570853        8009    358998    437066  11927151    351492  1325347       633344       529446        359        359        201        176        342        342        299        299     1201     1176        15562844        astra_public  SRR37101530  2025-05-14  female
+1       H3K27me1LateMut4  12213635  11164704   9233376       31145     75311      9191   1212806    243800  1942103      4604335      1114685        150        150        175        154        182        182        145        145      652      631         9202231        astra_public  SRR37101534  2024-10-25    male
+2      H3K27me1LateCtrl4  11535760  10519399   8594526       44776     67201      7666   1124382    266701  1956369      4124656      1002775        144        144        151        128        127        127        120        120      542      519         8549750        astra_public  SRR37101539  2024-10-25    male
+3        H3K27acLateMut5  15243655  14797955  13466634       17220    241400     64345   5781767    599443  2475766      3114789      1171904        310        310        297        263        432        432        277        277     1316     1282        13449414        astra_public  SRR37101552  2025-04-01    male
+4        H3K27acLateMut1   9164407   8958105   8086422       23501    183032     36445   4181277    305378  1363088      1536241       457460        472        472        454        404        548        548        457        457     1931     1881         8062921        astra_public  SRR37101556  2024-01-03    male
+5       H3K27acLateCtrl2  11584530  11088304   7936570       60175    129563     19784   3743739    278291  1324716      1429843       950459        304        304        345        283        319        319        259        259     1227     1165         7876395        astra_public  SRR37101561  2024-08-12    male
+6      H2AK119ubLateMut4  26169346  25119656  20146909       77404   1693528    160734   2815618   2220944  4809412      3693520      4675749       7946       7946       4089       3849       7858       7858       6690       6690    26583    26343        20069505        astra_public  SRR37101565  2024-07-25    male
+7     H2AK119ubLateCtrl6  15672806  14906929  12908821       14788   1208669    111191   1356848   1307652  2850588      2826952      3232133       8373       8373       5304       4971       7212       7212       6645       6645    27534    27201        12894033        astra_public  SRR37101569  2025-05-14  female
+8     H2AK119ubLateCtrl2  21352632  20189865  17131517       76961   1663032    128351   1381958   1584297  3507639      3860371      4928908       9823       9823       5264       4827       8506       8506       8827       8827    32420    31983        17054556        astra_public  SRR37101574  2024-01-03    male
+9       H3K27me3LateMut2  10573389  10261584   6027048       76037   1932128     87953    187869    457001  1241602       710858      1333600      10985      10985       9595       8659      11217      11217       9701       9701    41498    40562         5951011  opus_me3_realigned  SRR37101545  2024-07-25    male
+10     H3K27me3LateCtrl2  11423256  11074757   8322767       57278   3290772    123286    130377    464456  1719249       879214      1658135      17303      17303      15695      14072      18748      18748      15490      15490    67236    65613         8265489  opus_me3_realigned  SRR37101550  2024-07-25    male
+11   H2AK119ubEarlyCtrl3   4693746   4372806   3369307       24085    268978     17852    305298    240993   708824       842691       960586       1176       1176       1178       1065       1081       1081        952        952     4387     4274         3345222        opus_lab_bam  SRR37101523  2024-12-06    male
+12    H2AK119ubEarlyMut3   4807668   4560282   3517691       26763    292414     22463    342401    286560   746059       781857      1019174        972        972        774        710        972        972        837        837     3555     3491         3490928        opus_lab_bam  SRR37101519  2024-12-06    male
+13     H3K27acEarlyCtrl3   6035819   5763134   4289344       33643    147650     26659   1267132    302033   784458       932683       795086        207        207        235        206        211        211        174        174      827      798         4255701        opus_lab_bam  SRR37101514  2024-12-06    male
+14      H3K27acEarlyMut3   5141395   4926287   3699167       31181    128684     22285   1020432    251454   675464       869863       699804        164        164        186        170        174        174        134        134      658      642         3667986        opus_lab_bam  SRR37101510  2024-12-06    male
+15    H3K27me3EarlyCtrl3   6343525   6116198   4722682       26525   1785738    113337    280573    298192   900874       568208       749235      14487      14487      15408      14010      15149      15149      12409      12409    57453    56055         4696157        opus_lab_bam  SRR37101506  2024-12-06    male
+16     H3K27me3EarlyMut3   5249393   5041365   3884853       29343    944272     64959    275605    284143   827855       587594       871082       6591       6591       7167       6513       7029       7029       5714       5714    26501    25847         3855510        opus_lab_bam  SRR37101604  2024-12-06    male
+17  RING1B_260810_1_ctrl  10309844   9769964   6672533       15937   1515854    211829   1447144    347554   872887      1050765      1210563      37763      37763      19104      18657      20031      20031      24152      24152   101050   100603         6656596        opus_lab_bam                   260810        
+18  RING1B_260810_5_ctrl  12315968  11601031   3147182        7279    708253     97473    665696    148368   394927       516473       608713      17912      17912       9242       9026       9979       9979      11497      11497    48630    48414         3139903        opus_lab_bam                   260810        
+2026-12-19T16:31:29Z done
+exit 0

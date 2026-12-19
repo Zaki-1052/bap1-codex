@@ -1,0 +1,21 @@
+start 2026-12-19T20:47:16Z cmd: python code/v_heldout.py (run 2: sets C and D added)
+windows 199515
+set A (250917): UP 1976 DOWN 105 NS 86891
+set C (250917, BH<0.05): UP 1066 DOWN 32 ; set D top-6,755 UP 6755
+set B (lab): UP 7571 DOWN 1195 NS 190749
+overlap A-UP with lab UP: 1855
+matched NS sizes A 1976 B 7571
+control level, UP vs matched NS (A, 250917 ctrl mean count): 10.1 vs 10.1
+control level, UP vs matched NS (B, Conc_ctrl): 2.33 vs 2.33
+            grp  n_ctrl  n_mut  E_C_up  E_C_down  E_C_matchedNS  E_D_up  E_D_matchedNS  E_A_up  E_A_down  E_A_matchedNS  E_B_up  E_B_down  E_B_matchedNS  frip_all_windows  NS_aggregate_share
+0    P12_260404       2      2   0.312    -0.140         -0.066   0.227         -0.054   0.299    -0.038         -0.081   0.260    -0.120         -0.004            -0.142              -0.149
+1    P13_260226       5      5   0.101    -0.002         -0.061   0.052         -0.058   0.090    -0.086         -0.062   0.064    -0.144         -0.009            -0.016              -0.017
+2  adult_250724       2      2   2.290    -2.094         -0.333   1.465         -0.337   2.040    -1.698         -0.295   1.894    -1.831         -0.178            -0.012              -0.183
+3  adult_250917       5      5   2.515    -1.760         -0.111   1.743         -0.102   2.287    -1.544         -0.108   1.838    -1.137         -0.047             0.127               0.004
+4  adult_260404       1      1   2.313    -1.154         -0.166   1.625         -0.151   2.115    -0.947         -0.179   1.743    -0.745         -0.106             0.531               0.359
+            grp  E_C_up_disjoint  E_C_down_disjoint  E_C_matchedNS_disjoint  E_D_up_disjoint  E_D_matchedNS_disjoint  E_A_up_disjoint  E_A_down_disjoint  E_A_matchedNS_disjoint  E_B_up_disjoint  E_B_down_disjoint  E_B_matchedNS_disjoint  frip_all_windows_disjoint  NS_aggregate_share_disjoint
+0    P12_260404             True               True                    True             True                    True             True              False                    True             True               True                   False                       True                         True
+1    P13_260226            False              False                   False            False                   False            False              False                   False            False              False                   False                      False                        False
+2  adult_250724             True               True                    True             True                    True             True               True                    True             True               True                    True                      False                         True
+3  adult_250917             True               True                   False             True                   False             True               True                   False             True               True                    True                      False                        False
+4  adult_260404             True               True                    True             True                    True             True               True                    True             True               True                    True                       True                         True

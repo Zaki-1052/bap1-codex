@@ -1,0 +1,70 @@
+             label   rows promoter_labels  n_prom  prom_absdist_max  nonprom_absdist_le1000  nonprom_absdist_1000_3000  other_cat_rows  chroms_outside  win_not_401  centre_outside_peak
+0  adult_H2AK119ub  41371        Promoter    8132              1000                       0                       3255               0              18            2                    7
+1    adult_H3K27ac  25664        Promoter    9078              1000                       0                       1796               0              17            0                    2
+2   adult_H3K27me3  18321        Promoter    2875              1000                       0                       1360               0               1            0                    4
+3       adult_ATAC  75658        Promoter   20640              1000                       0                       5530               0              23         4330                 2432
+4    P12_H2AK119ub  39315        Promoter    8057              1000                       0                       2812               0              23            0                    1
+5      P12_H3K27ac  29280        Promoter   10395              1000                       0                       1937               0              17            0                    2
+6     P12_H3K27me3  25872        Promoter    4642              1000                       0                       2066               0              15            0                    3
+1D promoter: down 1177 / 8131  other down 3909 / 33222  promoter up 2760  classes {'unchanged': 19557, 'up': 16710, 'down': 5086}
+adult_H2AK119ub  logOR down at promoter (vs all other)            0.238 [0.147, 0.330]
+adult_H2AK119ub  promoter down-unchanged (pts)                    1.697 [0.183, 3.211]
+adult_H2AK119ub  promoter up-unchanged (pts)                     -4.928 [-6.737, -3.119]
+adult_H2AK119ub  promoter down-up (pts)                           6.625 [4.393, 8.857]
+adult_H2AK119ub  distal up-unchanged (pts)                       10.642 [8.177, 13.107]
+adult_H2AK119ub  exonUTR down-unchanged (pts)                     4.419 [2.794, 6.044]
+adult_H2AK119ub  mean Fold at promoter                            0.134 [0.075, 0.193]
+adult_ATAC       promoter up-unchanged (pts)                     -4.819 [-6.511, -3.128]
+adult_ATAC       promoter up-down (pts)                          14.120 [12.391, 15.849]
+adult_ATAC       logOR up at promoter (vs all other)             -0.189 [-0.278, -0.101]
+adult_ATAC       distal up-unchanged (pts)                        5.945 [4.543, 7.347]
+adult_ATAC       mean Fold at Promoter                            0.140 [0.130, 0.151]
+adult_ATAC       mean Fold at ExonUTR                             0.100 [0.087, 0.113]
+adult_ATAC       mean Fold at Intron                              0.092 [0.077, 0.106]
+adult_ATAC       mean Fold at Distal                              0.129 [0.114, 0.144]
+ATAC fraction Fold<0 at promoter 19.99 of 20638
+adult_H3K27ac    distal down-unchanged (pts)                     18.862 [17.178, 20.545]
+P12_H3K27ac      distal down-unchanged (pts)                     24.589 [21.893, 27.285]
+P12_H3K27ac      promoter up-down (pts)                           1.682 [-1.215, 4.579]
+adult_H3K27me3   TV down vs unchanged (4 cats)                    0.092 [0.053, 0.131]
+adult_H3K27me3   TV up vs unchanged (4 cats)                      0.048 [0.025, 0.071]
+adult_H3K27me3   intron down-unchanged (pts)                      9.197 [5.313, 13.082]
+adult_H3K27me3   promoter down-unchanged (pts)                   -5.695 [-7.602, -3.787]
+adult_H3K27me3   promoter up-unchanged (pts)                     -3.845 [-5.681, -2.009]
+P12_H3K27me3     TV down vs unchanged (4 cats)                    0.206 [0.185, 0.228]
+P12_H3K27me3     TV up vs unchanged (4 cats)                      0.098 [0.073, 0.124]
+P12_H3K27me3     intron down-unchanged (pts)                     14.816 [10.243, 19.388]
+P12_H3K27me3     promoter down-unchanged (pts)                  -17.114 [-18.409, -15.820]
+P12_H3K27me3     promoter up-unchanged (pts)                      9.829 [7.298, 12.361]
+cross-age up Promoter: adult 13.82 P12 31.30 diff -17.47 [-20.80, -14.15]
+cross-age up Distal: adult 42.56 P12 31.48 diff 11.08 [5.73, 16.42]
+cross-age up Intron: adult 35.85 P12 27.01 diff 8.84 [5.37, 12.32]
+cross-age down Promoter: adult 11.98 P12 4.35 diff 7.62 [6.15, 9.09]
+cross-age down Distal: adult 38.65 P12 42.93 diff -4.28 [-11.16, 2.59]
+cross-age down Intron: adult 41.87 P12 45.70 diff -3.83 [-10.50, 2.84]
+cross-age unchanged Promoter: adult 17.67 P12 21.47 diff -3.80 [-5.94, -1.66]
+cross-age unchanged Distal: adult 40.96 P12 37.10 diff 3.87 [-0.15, 7.88]
+cross-age unchanged Intron: adult 32.67 P12 30.89 diff 1.79 [-0.98, 4.55]
+                                n                              pct                        
+cls                           all    down unchanged      up    all   down unchanged     up
+label           cat                                                                       
+P12_H3K27me3    Distal     9830.0  3067.0    5758.0  1005.0  38.02  42.93     37.10  31.48
+                ExonUTR    2464.0   501.0    1637.0   326.0   9.53   7.01     10.55  10.21
+                Intron     8921.0  3265.0    4794.0   862.0  34.50  45.70     30.89  27.01
+                Promoter   4642.0   311.0    3332.0   999.0  17.95   4.35     21.47  31.30
+adult_ATAC      Distal    18142.0  1367.0   14122.0  2653.0  23.99  32.87     22.70  28.64
+                ExonUTR    7331.0   476.0    5939.0   916.0   9.69  11.45      9.55   9.89
+                Intron    29524.0  1901.0   24162.0  3461.0  39.03  45.71     38.84  37.37
+                Promoter  20638.0   415.0   17991.0  2232.0  27.29   9.98     28.92  24.10
+adult_H2AK119ub Distal    12722.0  1106.0    5305.0  6311.0  30.76  21.75     27.13  37.77
+                ExonUTR    3858.0   761.0    2062.0  1035.0   9.33  14.96     10.54   6.19
+                Intron    16642.0  2042.0    7996.0  6604.0  40.24  40.15     40.89  39.52
+                Promoter   8131.0  1177.0    4194.0  2760.0  19.66  23.14     21.45  16.52
+adult_H3K27ac   Distal     2530.0  1616.0     726.0   188.0   9.86  24.10      5.24   3.70
+                ExonUTR    2321.0   603.0    1068.0   650.0   9.05   8.99      7.70  12.81
+                Intron    11720.0  3392.0    5222.0  3106.0  45.70  50.58     37.66  61.19
+                Promoter   9076.0  1095.0    6849.0  1132.0  35.39  16.33     49.40  22.30
+adult_H3K27me3  Distal     7430.0  1859.0    4595.0   976.0  40.56  38.65     40.96  42.56
+                ExonUTR    1514.0   361.0     975.0   178.0   8.26   7.51      8.69   7.76
+                Intron     6501.0  2014.0    3665.0   822.0  35.49  41.87     32.67  35.85
+                Promoter   2875.0   576.0    1982.0   317.0  15.69  11.98     17.67  13.82

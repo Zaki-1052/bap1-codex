@@ -1,0 +1,15 @@
+JOB fall2025 diffbind_full cond START 2026-12-19T19:30:26Z
+       set         scale design n_windows   up down median_log2FC
+1 fall2025 diffbind_full   cond    199515 7375 1318   -0.09767603
+
+JOB fall2025 diffbind_full cond EXIT 0 2026-12-19T19:32:36Z
+JOB fall2025 percentile cond START 2026-12-19T19:32:36Z
+       set      scale design n_windows   up down median_log2FC
+1 fall2025 percentile   cond    199515 6725 2032    -0.2040313
+
+JOB fall2025 percentile cond EXIT 0 2026-12-19T19:35:04Z
+JOB b250917 diffbind_full cond START 2026-12-19T19:35:04Z
+      set         scale design n_windows   up down median_log2FC
+1 b250917 diffbind_full   cond    199515 6755  460   -0.06351255
+
+JOB b250917 diffbind_full cond EXIT 0 2026-12-19T19:37:10Z

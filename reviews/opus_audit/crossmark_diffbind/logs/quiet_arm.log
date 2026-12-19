@@ -1,0 +1,33 @@
+start 2026-12-19T20:28:14Z
+cmd: conda run --no-capture-output --prefix R_env Rscript code/quiet_arm.R
+           analysis        arm n_tested    up  down median_logFC frac_logFC_pos
+             <char>     <char>    <int> <int> <int>        <num>          <num>
+ 1:  K27me3_inK27ac  E_quiet_g    17817  1219    68        0.402          0.706
+ 2:  K27me3_inK27ac E_quiet_dg    17817  1636   112        0.390          0.702
+ 3:  K27ac_inK27me3  E_quiet_g    15125    27    14        0.037          0.542
+ 4:  K27ac_inK27me3 E_quiet_dg    15125   385    78        0.060          0.568
+ 5:    ATAC_inK27ac  E_quiet_g    17956   113   399        0.061          0.600
+ 6:    ATAC_inK27ac E_quiet_dg    17956   103   349        0.078          0.617
+ 7:   ATAC_inK27me3  E_quiet_g    15125   626    22       -0.008          0.490
+ 8:   ATAC_inK27me3 E_quiet_dg    15125   621    30       -0.010          0.487
+ 9:   K27ac_inK27ac  E_quiet_g    17956   136  4958       -0.310          0.225
+10:   K27ac_inK27ac E_quiet_dg    17956   581  8082       -0.360          0.186
+11: K27me3_inK27me3  E_quiet_g    15126   107  4573       -0.475          0.099
+12: K27me3_inK27me3 E_quiet_dg    15126   240  7433       -0.461          0.101
+    norm_offset_vs_full
+                  <num>
+ 1:               0.199
+ 2:               0.199
+ 3:               0.235
+ 4:               0.235
+ 5:              -0.032
+ 6:              -0.032
+ 7:              -0.032
+ 8:              -0.032
+ 9:               0.235
+10:               0.235
+11:               0.199
+12:               0.199
+edgeR 4.4.0 
+exit 0
+end 2026-12-19T20:30:00Z

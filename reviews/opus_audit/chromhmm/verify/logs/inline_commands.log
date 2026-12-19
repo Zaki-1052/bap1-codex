@@ -1,0 +1,11 @@
+# Inline read-only commands run 2026-12-19 (UTC) by the chromhmm verifier
+# 20:12Z filename search (exit 0):
+timeout 600 find /data/rs_256 /data2/rs_256 /media/rs_256 /home/ubuntu -xdev \( -iname '*220405*index*12*' -o -iname '*220405_index_12*' -o -iname '*emissions_15*' -o -iname '*model_15*' -o -iname '*cerebellum*late*15*' -o -iname '*Gaulton*' -o -iname '*early-and-late*' -o -iname '*early_and_late*' \)
+#   hits: Hi-C project 15-state model files only, and 220405 SUZ12 bowtie2 logs (false positives on 'SUZ12').
+# 20:13Z H3K9ac realignment logs:
+ls -la /data/rs_256/workdir/logs/ | grep -i h3k9ac   # 13ctrlH3K9ac_S77 (2023-05-22), 13Cdh1H3K9ac_S78 (2023-06-09), 220405_index_9_P10_ctrl_H3K9ac (2022-06-15)
+# 20:14:51Z Hi-C model overlap (results/hic_model_spotcheck.txt): bedtools intersect -wo of 251230 S3/S2/S14 with Hi-C 15-state segments
+# 20:15:34Z-20:21:36Z content search (exit 123 = some grep batches had no match, expected):
+find /data/rs_256 /data2/rs_256 /media/rs_256 /home/ubuntu /data2/codex/repos -xdev -type f \( -name '*.bed' -o -name '*.txt' -o -name '*.tsv' \) -size -300M > textfiles.lst   # 48,752 files
+xargs -d '\n' -P 2 -n 200 env LC_ALL=C grep -l -F "$(printf 'chr10\t3527400\t3528000')" < textfiles.lst > content_hits.lst   # 5 hits, all md5 694f1b4c... copies of the state-3 BED
+# 20:22Z state sizes: awk on the four BEDs restricted to chr1-19,X (results/state_sizes.txt)

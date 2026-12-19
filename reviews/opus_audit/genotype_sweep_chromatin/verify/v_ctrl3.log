@@ -1,0 +1,59 @@
+Sat Dec 19 20:36:06 UTC 2026
+conda run --prefix mariner_env Rscript v_ctrl3.R
+dispersion among other 5 controls (ns, flank B): 0.939 
+Ctrl3 vs others, quasibinomial over 6 controls: log OR -0.666 SE 0.323 t p 0.108 OR 0.514 approx 95% CI 0.273 - 0.968 
+per-control core/flankB (ns): H2AK119ubLateCtrl1 0.184 H2AK119ubLateCtrl2 0.226 H2AK119ubLateCtrl3 0.083 H2AK119ubLateCtrl4 0.159 H2AK119ubLateCtrl5 0.126 H2AK119ubLateCtrl6 0.127 
+uniform-background core/flankB expectation (readable bp): 0.2307 
+i18 core/flankB: 0.2536 ratio to uniform: 1.099  exact 95% CI of i18 core fraction scaled: 0.797-1.492 
+adult H3K27ac controls core/flankB ratio to uniform: 0.637 ; adult mutants: 0.184 
+H2AK119ub_i13_ctrl core/flankB to uniform: 0.797 
+H3K27ac_i18_mut core/flankB to uniform: 1.099 
+H3K27me3_i21_ctrl core/flankB to uniform: 0.444 
+                                                            test   key flank
+                                       Ctrl3 vs other 5 controls   raw     A
+                                        Ctrl3 vs same-date Ctrl4   raw     A
+                                              Ctrl3 vs 6 mutants   raw     A
+                        6 mutants vs 5 controls (Ctrl3 excluded)   raw     A
+                        6 mutants vs 6 controls (Ctrl3 included)   raw     A
+                                       Ctrl3 vs other 5 controls   raw     B
+                                        Ctrl3 vs same-date Ctrl4   raw     B
+                                              Ctrl3 vs 6 mutants   raw     B
+                        6 mutants vs 5 controls (Ctrl3 excluded)   raw     B
+                        6 mutants vs 6 controls (Ctrl3 included)   raw     B
+                                       Ctrl3 vs other 5 controls    ns     A
+                                        Ctrl3 vs same-date Ctrl4    ns     A
+                                              Ctrl3 vs 6 mutants    ns     A
+                        6 mutants vs 5 controls (Ctrl3 excluded)    ns     A
+                        6 mutants vs 6 controls (Ctrl3 included)    ns     A
+                                       Ctrl3 vs other 5 controls    ns     B
+                                        Ctrl3 vs same-date Ctrl4    ns     B
+                                              Ctrl3 vs 6 mutants    ns     B
+                        6 mutants vs 5 controls (Ctrl3 excluded)    ns     B
+                        6 mutants vs 6 controls (Ctrl3 included)    ns     B
+ 260812 i18 vs adult H3K27ac ctrl (verifier BAM recount, st key) st/ns     B
+                                 260812 i18 vs adult H3K27ac mut st/ns     B
+ x_core x_flank ref_core ref_flank sample_or     lo     hi        p
+     15     239      104       840     0.507 0.2689  0.896 1.75e-02
+     15     239       15       132     0.552 0.2435  1.256 1.20e-01
+     15     239       17       857     3.164 1.4461  6.839 2.00e-03
+     17     857      104       840     0.160 0.0892  0.272 4.36e-16
+     17     857      119      1079     0.180 0.1007  0.303 1.28e-14
+     15     175      104       668     0.551 0.2902  0.981 3.66e-02
+     15     175       15       104     0.594 0.2593  1.366 2.36e-01
+     15     175       17       586     2.955 1.3418  6.423 4.71e-03
+     17     586      104       668     0.186 0.1034  0.318 4.76e-13
+     17     586      119       843     0.206 0.1147  0.348 4.69e-12
+     11     180       91       718     0.482 0.2278  0.929 2.36e-02
+     11     180       13       106     0.498 0.1950  1.257 1.26e-01
+     11     180       15       720     2.933 1.1949  6.959 1.13e-02
+     15     720       91       718     0.164 0.0876  0.289 9.44e-14
+     15     720      102       898     0.183 0.0982  0.321 1.25e-12
+     11     132       91       561     0.514 0.2409  1.000 5.22e-02
+     11     132       13        82     0.526 0.2032  1.343 1.86e-01
+     11     132       15       492     2.733 1.1053  6.529 1.57e-02
+     15     492       91       561     0.188 0.0998  0.332 1.30e-11
+     15     492      102       693     0.207 0.1106  0.364 1.32e-10
+     53     209       35       238     1.724 1.0569  2.835 2.63e-02
+     53     209       14       329     5.959 3.1538 11.901 3.67e-10
+2026-12-19 20:36:10 UTC 
+

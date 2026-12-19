@@ -1,0 +1,72 @@
+# 2026-12-19T20:15:16Z python -u verify.py /data2/codex/work/scratch/opus_audit/meth_result5_verify /data2/codex/research/reviews/opus_audit/meth_result5/verify/results (rerun 2: also save promoter states)
+5mC genes tested (dedup): 20969  
+5mC n significant: 10775  
+5mC sig increased: 7513/10775 = 69.73%  
+5mC all >0: 12218/20969 = 58.27%  
+5mC mean pp sig / all: +1.717 / +0.840  
+5mC median pp sig / all: +2.031 / +0.430  
+5mC mean pp non-sig: -0.088 (pct>0 46.2%)  
+5hmC genes tested (dedup): 20969  
+5hmC n significant: 11484  
+5hmC sig increased: 1963/11484 = 17.09%  
+5hmC all >0: 5763/20969 = 27.48%  
+5hmC mean pp sig / all: -1.660 / -0.978  
+5hmC median pp sig / all: -1.831 / -0.690  
+5hmC mean pp non-sig: -0.153 (pct>0 40.1%)  
+section05 co-significant (symbol join): 6589/8371 = 78.71% Q4  
+quadrant Q4 co-significant intervals: 6597/8383 = 78.69%  expected if independent 66.9%, rho -0.752
+quadrant Q4 all tested intervals: 10895/20991 = 51.90%  expected if independent 42.1%, rho -0.685
+pool-pair rho, genotype, matched sex x batch: n_contrasts=4 range [-0.617, -0.574] median -0.587  
+pool-pair rho, genotype, unmatched: n_contrasts=12 range [-0.621, -0.553] median -0.592  
+pool-pair rho, within genotype: n_contrasts=12 range [-0.384, -0.321] median -0.351  
+gene bodies with TSS distance 0: 20181/20969  <=2kb: 20274
+col_0               Hyper  Hypo
+state                          
+Active_Enhancer        32     3
+Active_Promoter      4562   344
+Bivalent_Promoter      54    59
+Poised_Enhancer        23    13
+Polycomb                1    14
+Repressed_Promoter     97  1621
+Unmarked             2744  1208
+lab chromatin_state_summary.tsv:
+       chromatin_state  count_Hypermethylated  count_Hypomethylated  mean_mc_change_Hypermethylated  mean_mc_change_Hypomethylated  median_mc_change_Hypermethylated  median_mc_change_Hypomethylated
+0     Active_Promoter                   4562                   344                        3.593496                      -2.176850                          3.005799                        -1.753575
+1  Repressed_Promoter                     97                  1621                        2.192594                      -2.222835                          1.651893                        -1.627190
+2   Bivalent_Promoter                     54                    59                        3.303172                      -3.000020                          2.340707                        -1.925211
+3            Polycomb                      1                    14                        0.736006                      -1.840290                          0.736006                        -1.300992
+4     Active_Enhancer                     32                     3                        3.549223                      -1.909371                          3.470474                        -1.973555
+5     Poised_Enhancer                     23                    13                        4.205756                      -3.990717                          3.860971                        -2.541974
+6            Unmarked                   2744                  1208                        3.260493                      -2.339925                          2.745347                        -1.788954
+promoter records unique intervals: 20404  <=2kb from tx TSS: 20397
+           unit               state  n_tested  sig_up  sig_down  pct_up_of_tested  pct_down_of_tested  pct_up_among_sig   mean_pp  median_pp
+0     gene body     Active_Promoter      6388    4562       344         71.415153            5.385097         92.988178  2.540964   2.221022
+1     gene body  Repressed_Promoter      3244      97      1621          2.990136           49.969174          5.646100 -1.240042  -0.927111
+2     gene body            Unmarked     10987    2744      1208         24.974970           10.994812         69.433198  0.479111   0.153560
+3  promoter 1kb     Active_Promoter      5471     474        84          8.663864            1.535368         84.946237  1.217496   0.446429
+4  promoter 1kb  Repressed_Promoter      2661      10       364          0.375799           13.679068          2.673797 -2.480513  -1.787690
+5  promoter 1kb            Unmarked     12186     481       262          3.947152            2.150008         64.737550  0.170298   0.116077
+GST peaks tested: 202650  {'NS': 193764, 'Up': 7686, 'Down': 1200}
+GST Down vs NS, pc_broad: 281/1200 (23.4%) vs 17265/193764 (8.9%) OR 3.126  Down share among flagged 1.60%
+GST Down vs Up, pc_broad: 281/1200 vs 151/7686 OR 15.26  Down share among significant flagged 65.0%
+GST Down vs NS, k27me3: 280/1200 (23.3%) vs 17288/193764 (8.9%) OR 3.107  Down share among flagged 1.59%
+GST Down vs Up, k27me3: 280/1200 vs 151/7686 OR 15.19  Down share among significant flagged 65.0%
+GST Down peaks outside Polycomb-like states: 919/1200  
+GST Down per state: {'Unmarked': 735, 'Polycomb': 205, 'Poised_Enhancer': 158, 'Repressed_Promoter': 70, 'Active_Enhancer': 18, 'Active_Promoter': 8, 'Bivalent_Promoter': 6}  
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/discrete/discrete_model.py:268: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+logit OR Down vs NS, pc_broad, unadjusted / Conc spline df6: 3.126 / 1.787  95% CI adj [1.555, 2.052] (peaks as units)
+median Conc pc_broad / Unmarked: 2.713 / 2.426  
+GST Down vs NS pc_broad, start+1 convention: 281/1200 vs 17265/193764 OR 3.126  
+agreement with auditor's GST peak states (row order): 100.000%  
+       mark  n_dots  rho_pooled  rho_mc_in_selection  rho_hmc_in_selection  rho_mc_dots_only  rho_hmc_dots_only  rho_mc_all  rho_hmc_all
+0    Active    9464    0.044238             0.172702             -0.062747          0.169700          -0.072369    0.160367    -0.060295
+1  Bivalent     676    0.190671             0.319555              0.016057          0.355548           0.016879    0.304615     0.032488
+2    FacHet    3114    0.138693             0.188568              0.080043          0.180801           0.073704    0.143623     0.056811
+3   Neither    6991    0.041260            -0.017369              0.092185         -0.013017           0.093090   -0.009114     0.081545
+  panel              mark_category  n_genes  n_dots  spearman_rho    spearman_p  n_both  n_mc_only  n_hmc_only  n_neither
+0   70a        K27ac only (Active)     5354    9464      0.044238  1.669025e-05    4110        527         717        575
+1   70b  K27me3 + K27ac (Bivalent)      415     676      0.190671  5.908975e-07     261         63          91         62
+2   70c     K27me3 only (Fac. Het)     2133    3114      0.138693  7.604646e-15     981        682         470        940
+3   70d                    Neither     4579    6991      0.041260  5.591266e-04    2412        788        1379       2851
+# exit 0 2026-12-19T20:15:40Z

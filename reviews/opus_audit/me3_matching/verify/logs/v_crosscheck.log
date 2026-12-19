@@ -1,0 +1,68 @@
+2026-12-19T19:38:35Z
+cmd: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python v_crosscheck.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+2026-12-19T19:38:40Z part a pair 1 done
+2026-12-19T19:38:41Z part a pair 2 done
+2026-12-19T19:38:41Z part a pair 3 done
+2026-12-19T19:38:42Z part a pair 4 done
+2026-12-19T19:38:42Z part b pair 1 done
+2026-12-19T19:38:43Z part b pair 2 done
+2026-12-19T19:38:44Z part b pair 3 done
+2026-12-19T19:38:44Z part b pair 4 done
+2026-12-19T19:38:44Z 
+pair                                                                                             1      2      3      4      1      2      3      4   mean
+part                              contrast            spec                                                                                                
+a_auditor_segments_verifier_strat converse:all_active ub_chg10_ublvl3_aclvl3                 0.756  0.285  0.621  0.461    NaN    NaN    NaN    NaN  0.531
+                                                      ub_chg5                                0.743  0.166  0.546  0.444    NaN    NaN    NaN    NaN  0.475
+                                                      ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.697  0.228  0.537  0.416    NaN    NaN    NaN    NaN  0.470
+                                  converse:invariant  ub_chg10_ublvl3_aclvl3                 0.350  0.198  0.452  0.391    NaN    NaN    NaN    NaN  0.348
+                                                      ub_chg5                                0.328  0.182  0.418  0.370    NaN    NaN    NaN    NaN  0.325
+                                                      ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.322  0.185  0.417  0.365    NaN    NaN    NaN    NaN  0.322
+                                  up-vs-invariant     ac_chg5                                0.690  0.366  0.537  0.433    NaN    NaN    NaN    NaN  0.507
+                                                      full5x3x3x3x3                          0.673  0.342  0.628  0.480    NaN    NaN    NaN    NaN  0.530
+                                  up-vs-none          ac_chg5                                0.471  0.306  0.637  0.367    NaN    NaN    NaN    NaN  0.445
+                                                      full5x3x3x3x3                          0.368  0.319  0.529  0.348    NaN    NaN    NaN    NaN  0.391
+b_verifier_units_verifier_ebal    converse:all_active ebal_m1m2                                NaN    NaN    NaN    NaN  0.823  0.227  0.664  0.533  0.562
+                                  converse:invariant  ebal_m1m2                                NaN    NaN    NaN    NaN  0.321  0.153  0.463  0.385  0.331
+                                  up-vs-invariant     ebal_m1m2                                NaN    NaN    NaN    NaN  0.424  0.243  0.461  0.361  0.372
+                                  up-vs-none          ebal_m1m2                                NaN    NaN    NaN    NaN  0.110  0.190  0.240  0.120  0.165
+2026-12-19T19:38:44Z 
+raw
+pair                                                                                             1      2      3      4      1      2      3      4
+part                              contrast            spec                                                                                         
+a_auditor_segments_verifier_strat converse:all_active ub_chg10_ublvl3_aclvl3                 1.002  0.361  0.832  0.678    NaN    NaN    NaN    NaN
+                                                      ub_chg5                                1.002  0.361  0.832  0.678    NaN    NaN    NaN    NaN
+                                                      ub_chg5_ublvl3_aclvl3_width3_me3p12_3  1.002  0.361  0.832  0.678    NaN    NaN    NaN    NaN
+                                  converse:invariant  ub_chg10_ublvl3_aclvl3                 0.380  0.208  0.460  0.418    NaN    NaN    NaN    NaN
+                                                      ub_chg5                                0.380  0.208  0.460  0.418    NaN    NaN    NaN    NaN
+                                                      ub_chg5_ublvl3_aclvl3_width3_me3p12_3  0.380  0.208  0.460  0.418    NaN    NaN    NaN    NaN
+                                  up-vs-invariant     ac_chg5                                0.982  0.589  0.919  0.770    NaN    NaN    NaN    NaN
+                                                      full5x3x3x3x3                          0.982  0.589  0.919  0.770    NaN    NaN    NaN    NaN
+                                  up-vs-none          ac_chg5                                0.769  0.388  0.884  0.594    NaN    NaN    NaN    NaN
+                                                      full5x3x3x3x3                          0.769  0.388  0.884  0.594    NaN    NaN    NaN    NaN
+b_verifier_units_verifier_ebal    converse:all_active ebal_m1m2                                NaN    NaN    NaN    NaN  1.011  0.367  0.845  0.691
+                                  converse:invariant  ebal_m1m2                                NaN    NaN    NaN    NaN  0.390  0.228  0.467  0.428
+                                  up-vs-invariant     ebal_m1m2                                NaN    NaN    NaN    NaN  0.982  0.589  0.919  0.770
+                                  up-vs-none          ebal_m1m2                                NaN    NaN    NaN    NaN  0.769  0.388  0.884  0.594
+2026-12-19T19:38:44Z 
+ebal diagnostics
+   pair             contrast     gap        ess  ub_chg_comp
+40    1           up-vs-none  0.0003   212.4399       0.2608
+41    1      up-vs-invariant  0.0001   558.9203       0.0730
+42    1  converse:all_active  0.0001   613.1361          NaN
+43    1   converse:invariant  0.0000  1197.9429          NaN
+44    2           up-vs-none  0.0001   207.2374       0.2677
+45    2      up-vs-invariant  0.0002   548.2963       0.0208
+46    2  converse:all_active  0.0003   686.1869          NaN
+47    2   converse:invariant  0.0000  1224.6911          NaN
+48    3           up-vs-none  0.0001   201.2754       0.3185
+49    3      up-vs-invariant  0.0001   506.8552       0.0855
+50    3  converse:all_active  0.0001   542.3230          NaN
+51    3   converse:invariant  0.0000  1212.7585          NaN
+52    4           up-vs-none  0.0001   201.2754       0.3185
+53    4      up-vs-invariant  0.0001   506.8552       0.0855
+54    4  converse:all_active  0.0001   542.3230          NaN
+55    4   converse:invariant  0.0000  1212.7585          NaN
+exit 0
+2026-12-19T19:38:45Z

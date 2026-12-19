@@ -1,0 +1,38 @@
+# cmd: python v5_offset_prediction.py results/v5_offset_prediction.tsv results/v5_z99_by_library.tsv
+2026-12-19T19:37:38Z
+2026-12-19T19:37:39Z start
+19:37:51 SRR37101563
+19:38:02 SRR37101564
+19:38:18 SRR37101565
+19:38:35 SRR37101566
+19:38:48 SRR37101567
+19:39:01 SRR37101568
+19:39:09 SRR37101569
+19:39:21 SRR37101570
+19:39:41 SRR37101572
+19:39:59 SRR37101573
+19:40:15 SRR37101574
+19:40:42 SRR37101575
+       public_name collection_date  z99  readable_cov_total  n_unique
+ H2AK119ubLateMut6      2025-05-14 12.0          47642064.0  11095099
+ H2AK119ubLateMut5      2025-05-14 14.0          55044020.0  13603840
+ H2AK119ubLateMut4      2024-07-25 21.0          81380905.0  20146909
+ H2AK119ubLateMut3      2024-07-25 25.0          96068478.0  23896058
+ H2AK119ubLateMut2      2024-01-03 16.0          58688266.0  14937770
+ H2AK119ubLateMut1      2023-09-27 15.0          64622444.0  17703158
+H2AK119ubLateCtrl6      2025-05-14 13.0          56016904.0  12908821
+H2AK119ubLateCtrl5      2025-05-14 13.0          57832491.0  14533092
+H2AK119ubLateCtrl4      2024-07-25 16.0          65917983.0  16932039
+H2AK119ubLateCtrl3      2024-07-25 15.0          69514590.0  17368201
+H2AK119ubLateCtrl2      2024-01-03 15.0          72542387.0  17131517
+H2AK119ubLateCtrl1      2023-09-27 17.0          87232634.0  27336093
+      date  observed  pred_share  pred_per_fragment  resid_share  resid_per_fragment
+2023-09-27   -0.2987     -0.2523            -0.4462      -0.0464              0.1475
+2024-01-03   -0.4348     -0.3989            -0.2908      -0.0359             -0.1440
+2024-07-25   -0.1695     -0.1793            -0.2091       0.0097              0.0396
+2025-05-14   -0.2001     -0.1482            -0.1526      -0.0519             -0.0475
+      mean   -0.2758     -0.2446            -0.2747      -0.0311             -0.0011
+RMS residual over dates: {'resid_share': 0.0395, 'resid_per_fragment': 0.1076}
+2026-12-19T19:41:06Z done
+exit 0
+2026-12-19T19:41:07Z

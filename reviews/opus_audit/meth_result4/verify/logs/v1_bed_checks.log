@@ -1,0 +1,124 @@
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v1_bed_checks.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("start", datetime.datetime.utcnow().isoformat(), "UTC", " ".join(sys.argv))
+start 2026-12-19T20:29:18.431896 UTC code/v1_bed_checks.py
+      context mark  rows_all  rows_auto  rows_X  rows_Y  sig_all_q  sig_auto_reBH  frac_auto  sig_X  sig_Y  annotated_auto  annotated_auto_unique  untested_auto  dup_coord_rows_annotation  dup_coord_rows_dmr  sig_auto_in_dup_extra  sum_num_contexts_auto  genes_dedup_rows  genes_dedup_sig
+0       genes   mc     20991      20109     869      13      10789          10568      52.55    252      0           20593                  20593            484                          0                   0                      0                8267872           20969.0          10775.0
+1       genes  hmc     20991      20109     869      13      11499          11166      55.53    339      0           20593                  20593            484                          0                   0                      0                8267872           20969.0          11484.0
+2      shores   mc     32581      31668     904       9       9842           9753      30.80    124      0           32960                  31693           1292                       1307                 993                    144                 698722               NaN              NaN
+3      shores  hmc     32581      31668     904       9       4298           4275      13.50     59      0           32960                  31693           1292                       1307                 993                     77                 698722               NaN              NaN
+4     shelves   mc     29094      28246     843       5       6924           6875      24.34     84      2           29014                  28484            768                        537                 464                     74                 499589               NaN              NaN
+5     shelves  hmc     29094      28246     843       5       5040           4993      17.68     76      0           29014                  28484            768                        537                 464                     41                 499589               NaN              NaN
+6   promoters   mc     20417      19614     801       2       1692           1681       8.57     21      0           20593                  20582            979                         15                  13                      0                 222465               NaN              NaN
+7   promoters  hmc     20417      19614     801       2        430            437       2.23      3      0           20593                  20582            979                         15                  13                      0                 222465               NaN              NaN
+8     islands   mc      8910       8724     183       3        442            423       4.85     18      1           15539                  15539           6815                          0                   0                      0                  98834               NaN              NaN
+9     islands  hmc      8910       8724     183       3        172            168       1.93      2      2           15539                  15539           6815                          0                   0                      0                  98834               NaN              NaN
+10        tss   mc     14165      13591     574       0        192            187       1.38      6      0           20593                  20581           7002                         16                  12                      0                  74201               NaN              NaN
+11        tss  hmc     14165      13591     574       0         31             31       0.23      0      0           20593                  20581           7002                         16                  12                      0                  74201               NaN              NaN
+three-context share mc: all-chrom archived q 27555/29881 = 92.2%; autosomal reBH 27196/29487 = 92.2%
+three-context share hmc: all-chrom archived q 20837/21470 = 97.1%; autosomal reBH 20434/21070 = 97.0%
+  mark  context  tested  called  tested_overlap_gene_pct  called_overlap_gene_pct  called_contained_gene_pct  called_in_samedir_called_gene_pct  callrate_in_called_gene  n_in_called_gene  callrate_in_uncalled_gene_only  n_in_uncalled_gene_only  callrate_outside_genes  n_outside_genes
+0   mc   shores   31668    9753                     70.1                     77.0                       65.7                               62.7                     40.9             15736                            16.6                     6469                    23.7             9463
+1   mc  shelves   28246    6875                     62.3                     80.3                       75.3                               71.1                     39.3             12744                            10.7                     4856                    12.7            10646
+2  hmc   shores   31668    4275                     70.1                     80.3                       68.4                               61.9                     19.1             15979                             6.2                     6226                     8.9             9463
+3  hmc  shelves   28246    4993                     62.3                     82.8                       76.5                               72.5                     29.0             13274                             6.6                     4326                     8.1            10646
+            size                  mean               
+context    genes shelves  shores genes shelves shores
+dec                                                  
+1          199.0   572.0   662.0   2.0     4.5    3.5
+2          240.0  1143.0  1053.0   6.7    10.1   12.4
+3          293.0  2597.0  1719.0  11.9    16.6   19.8
+4          279.0  4005.0  2762.0  15.8    22.2   24.6
+5          297.0  4702.0  3670.0  19.2    23.7   26.9
+6          345.0  4847.0  4723.0  21.4    25.3   30.0
+7          444.0  4492.0  5707.0  18.9    27.7   32.1
+8          728.0  3912.0  6697.0  21.7    30.4   36.6
+9         5112.0  1974.0  4667.0  38.6    32.3   40.5
+10       12172.0     2.0     8.0  66.8    50.0   50.0
+decile 10 composition: {'genes': 12172, 'islands': 11, 'shores': 8, 'shelves': 2, 'promoters': 2, 'tss': 1}  genes total 20109
+             obs           exp  ratio
+context                              
+genes      10568  10706.424314   0.99
+islands      423    411.110064   1.03
+promoters   1681   3076.856498   0.55
+shelves     6875   5058.786590   1.36
+shores      9753   9795.226838   1.00
+tss          187    438.595695   0.43
+info-only expectation:
+              obs           exp  ratio
+context                              
+genes      10568  10904.966103   0.97
+islands      423    836.939439   0.51
+promoters   1681   2799.629994   0.60
+shelves     6875   6334.919289   1.09
+shores      9753   7926.487399   1.23
+tss          187    684.057776   0.27
+      context mark     start       end     name             q        cov    n  in_PAR
+0       genes   mc    897787    956785    Kdm5d  8.147242e-01  11.625000    2   False
+1       genes   mc   1010542   1028846  Eif2s3y  9.495134e-01  10.375000    1   False
+2       genes   mc   3771672   3783266   Gm3376  1.579937e-01  12.180556    9   False
+3       genes   mc  78212992  78239188  Gm29564  9.081651e-01  10.250000    1   False
+4       genes   mc  79319564  79345706  Gm20916  6.593928e-01  10.250000    1   False
+5       genes   mc    725127    797408     Zfy1  4.214986e-01  10.500000    2   False
+6       genes   mc   1096860   1245758      Uty  3.956059e-01  14.833333    6   False
+7       genes   mc   1260770   1286628    Ddx3y  8.088436e-01  11.687500    2   False
+8       genes   mc   1298960   1459781    Usp9y  9.725211e-01  10.472222    9   False
+9       genes   mc   2106014   2170408     Zfy2  1.060294e-01  10.187500    4   False
+10      genes   mc   3326749   3345328  Gm21693  3.272626e-01  11.388889    9   False
+11      genes   mc   3367146   3410166  Gm21704  9.066793e-01  13.166667    3   False
+12      genes   mc  70271305  70303342  Gm29644  2.265959e-01  13.000000    1   False
+13      genes  hmc    897787    956785    Kdm5d  7.770207e-01  11.625000    2   False
+14      genes  hmc   1010542   1028846  Eif2s3y  8.241581e-01  10.375000    1   False
+15      genes  hmc   3771672   3783266   Gm3376  9.932090e-01  12.180556    9   False
+16      genes  hmc  78212992  78239188  Gm29564  9.185106e-01  10.250000    1   False
+17      genes  hmc  79319564  79345706  Gm20916  8.255814e-01  10.250000    1   False
+18      genes  hmc    725127    797408     Zfy1  9.364715e-01  10.500000    2   False
+19      genes  hmc   1096860   1245758      Uty  2.724181e-01  14.833333    6   False
+20      genes  hmc   1260770   1286628    Ddx3y  5.171879e-01  11.687500    2   False
+21      genes  hmc   1298960   1459781    Usp9y  4.458700e-01  10.472222    9   False
+22      genes  hmc   2106014   2170408     Zfy2  7.085093e-01  10.187500    4   False
+23      genes  hmc   3326749   3345328  Gm21693  3.837451e-01  11.388889    9   False
+24      genes  hmc   3367146   3410166  Gm21704  8.638563e-01  13.166667    3   False
+25      genes  hmc  70271305  70303342  Gm29644  9.631125e-01  13.000000    1   False
+26     shores   mc  90739077  90741077           6.920459e-01  84.247685   54   False
+27     shores   mc  90744975  90746975           6.657571e-01  24.579545   11   False
+28     shores   mc  90759349  90761349           9.590059e-01  25.791667   24    True
+29     shores   mc  90762300  90763086           1.983703e-01  13.750000    1    True
+30     shores   mc  90761086  90761349           2.764455e-01  16.916667    3    True
+31     shores   mc  90762300  90763086           1.983703e-01  13.750000    1    True
+32     shores   mc  90786243  90787083           2.274274e-01  17.833333    6    True
+33     shores   mc  90786243  90788243           1.823954e-01  17.653846   13    True
+34     shores   mc  90818565  90820565           4.390948e-01  18.000000    1    True
+35     shores  hmc  90739077  90741077           1.655957e-01  84.247685   54   False
+36     shores  hmc  90744975  90746975           9.887221e-01  24.579545   11   False
+37     shores  hmc  90759349  90761349           1.055403e-01  25.791667   24    True
+38     shores  hmc  90762300  90763086           5.335332e-01  13.750000    1    True
+39     shores  hmc  90761086  90761349           4.292720e-01  16.916667    3    True
+40     shores  hmc  90762300  90763086           5.335332e-01  13.750000    1    True
+41     shores  hmc  90786243  90787083           4.617745e-01  17.833333    6    True
+42     shores  hmc  90786243  90788243           2.686624e-01  17.653846   13    True
+43     shores  hmc  90818565  90820565           9.575446e-01  18.000000    1    True
+44    shelves   mc  90737077  90739077           2.208421e-01  66.276786   14   False
+45    shelves   mc  90746975  90748975           1.506157e-01  22.895833    6    True
+46    shelves   mc  90788243  90789083           1.998693e-02  28.750000    5    True
+47    shelves   mc  90788243  90790243           1.998693e-02  28.750000    5    True
+48    shelves   mc  90795819  90797819           8.781618e-01  51.089286    7    True
+49    shelves  hmc  90737077  90739077           8.608128e-01  66.276786   14   False
+50    shelves  hmc  90746975  90748975           7.591762e-01  22.895833    6    True
+51    shelves  hmc  90788243  90789083           4.105576e-01  28.750000    5    True
+52    shelves  hmc  90788243  90790243           4.105576e-01  28.750000    5    True
+53    shelves  hmc  90795819  90797819           8.642949e-01  51.089286    7    True
+54  promoters   mc   2170408   2171408     Zfy2  9.587093e-01  10.875000    1   False
+55  promoters   mc  70273641  70274641  Gm21118  4.586145e-01  13.000000    1   False
+56  promoters  hmc   2170408   2171408     Zfy2  9.988049e-01  10.875000    1   False
+57  promoters  hmc  70273641  70274641  Gm21118  9.946847e-01  13.000000    1   False
+58    islands   mc  90741077  90744975           2.611290e-02  21.119743  214   False
+59    islands   mc  90761349  90762300           9.999995e-01  20.778571   35    True
+60    islands   mc  90825140  90829322           9.999995e-01  20.140086   58    True
+61    islands  hmc  90741077  90744975           3.659557e-03  21.119743  214   False
+62    islands  hmc  90761349  90762300           2.072995e-09  20.778571   35    True
+63    islands  hmc  90825140  90829322           9.999305e-01  20.140086   58    True/data2/codex/research/reviews/opus_audit/meth_result4/verify/code/v1_bed_checks.py:190: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("end", datetime.datetime.utcnow().isoformat(), "UTC")
+
+end 2026-12-19T20:29:41.155381 UTC

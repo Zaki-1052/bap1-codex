@@ -1,0 +1,3 @@
+command: OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=3 /data2/codex/work/environments/astra/bin/python -I seacr_adult_class.py (started 2026-12-19 19:39:24 UTC)
+attempt 2: OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=3 /data2/codex/work/environments/astra/bin/python -I seacr_adult_class.py (started 2026-12-19 19:40:47 UTC); attempt 1 stopped on SEACR column-6 regions with no end (logs/seacr_adult_class_attempt1_failed.log)
+attempt 3 (started 2026-12-19 19:46:16 UTC): attempt 2 computed identity.tsv but the summary filtered on the DataFrame.where method instead of the 'where' column and came out empty (logs/seacr_adult_class_attempt2_empty_summary.log)

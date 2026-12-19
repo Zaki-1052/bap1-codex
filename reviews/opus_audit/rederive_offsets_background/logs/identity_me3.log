@@ -1,0 +1,51 @@
+# /data2/codex/work/environments/astra/bin/python -I code/identity_me3.py /data2/codex/work/scratch/opus_audit/rederive_offsets_background
+2026-12-19T19:21:51Z
+
+me3: raw correlation (rows plotted tracks, columns public libraries), 45605 chr19 kb bins
+           H3K27me3LateCtrl1  H3K27me3LateCtrl2  H3K27me3LateCtrl3  H3K27me3LateCtrl4  H3K27me3LateMut1  H3K27me3LateMut2  H3K27me3LateMut3  H3K27me3LateMut4
+me3_ctrl1              0.883              0.976              0.924              0.885             0.848             0.868             0.880             0.838
+me3_ctrl2              0.975              0.896              0.912              0.875             0.839             0.851             0.866             0.835
+me3_ctrl3              0.898              0.923              0.990              0.918             0.852             0.875             0.899             0.869
+me3_ctrl4              0.868              0.890              0.923              0.986             0.820             0.851             0.873             0.852
+me3_mut1               0.849              0.878              0.884              0.852             0.878             0.951             0.915             0.876
+me3_mut2               0.839              0.860              0.866              0.827             0.976             0.872             0.902             0.860
+me3_mut3               0.856              0.881              0.901              0.871             0.890             0.902             0.990             0.902
+me3_mut4               0.835              0.848              0.879              0.858             0.857             0.874             0.910             0.984
+me3: genotype-centred residual correlation
+           H3K27me3LateCtrl1  H3K27me3LateCtrl2  H3K27me3LateCtrl3  H3K27me3LateCtrl4  H3K27me3LateMut1  H3K27me3LateMut2  H3K27me3LateMut3  H3K27me3LateMut4
+me3_ctrl1             -0.265              0.829             -0.180             -0.364             0.078             0.082            -0.007            -0.159
+me3_ctrl2              0.868             -0.275             -0.320             -0.434             0.094            -0.008            -0.051            -0.052
+me3_ctrl3             -0.320             -0.193              0.882             -0.144            -0.057            -0.041             0.052             0.060
+me3_ctrl4             -0.410             -0.367             -0.153              0.910            -0.130            -0.039             0.021             0.162
+me3_mut1               0.004              0.097             -0.043             -0.063            -0.231             0.693            -0.164            -0.306
+me3_mut2               0.080              0.079             -0.043             -0.129             0.863            -0.264            -0.300            -0.424
+me3_mut3              -0.056             -0.012              0.047              0.037            -0.319            -0.147             0.866            -0.211
+me3_mut4              -0.041             -0.164              0.048              0.164            -0.420            -0.266            -0.224             0.896
+residual best match: {'me3_ctrl1': 'H3K27me3LateCtrl2', 'me3_ctrl2': 'H3K27me3LateCtrl1', 'me3_ctrl3': 'H3K27me3LateCtrl3', 'me3_ctrl4': 'H3K27me3LateCtrl4', 'me3_mut1': 'H3K27me3LateMut2', 'me3_mut2': 'H3K27me3LateMut1', 'me3_mut3': 'H3K27me3LateMut3', 'me3_mut4': 'H3K27me3LateMut4'}
+
+ac: raw correlation (rows plotted tracks, columns public libraries), 48483 chr19 kb bins
+          H3K27acLateCtrl1  H3K27acLateCtrl2  H3K27acLateCtrl3  H3K27acLateCtrl4  H3K27acLateCtrl5  H3K27acLateMut1  H3K27acLateMut2  H3K27acLateMut3  H3K27acLateMut4  H3K27acLateMut5
+ac_ctrl1             0.983             0.863             0.865             0.895             0.897            0.866            0.820            0.793            0.855            0.856
+ac_ctrl2             0.866             0.960             0.870             0.886             0.886            0.847            0.824            0.802            0.848            0.849
+ac_ctrl3             0.869             0.871             0.978             0.895             0.890            0.858            0.851            0.830            0.860            0.863
+ac_ctrl4             0.888             0.877             0.886             0.991             0.940            0.888            0.849            0.821            0.910            0.906
+ac_ctrl5             0.891             0.875             0.879             0.939             0.991            0.886            0.840            0.810            0.906            0.901
+ac_mut1              0.865             0.843             0.853             0.892             0.891            0.988            0.870            0.841            0.913            0.911
+ac_mut2              0.824             0.829             0.854             0.859             0.851            0.877            0.972            0.854            0.882            0.885
+ac_mut3              0.802             0.811             0.839             0.837             0.826            0.853            0.860            0.964            0.860            0.865
+ac_mut4              0.850             0.841             0.852             0.911             0.908            0.911            0.873            0.845            0.990            0.932
+ac_mut5              0.852             0.843             0.857             0.907             0.903            0.909            0.876            0.851            0.932            0.990
+ac: genotype-centred residual correlation
+          H3K27acLateCtrl1  H3K27acLateCtrl2  H3K27acLateCtrl3  H3K27acLateCtrl4  H3K27acLateCtrl5  H3K27acLateMut1  H3K27acLateMut2  H3K27acLateMut3  H3K27acLateMut4  H3K27acLateMut5
+ac_ctrl1             0.890            -0.206            -0.240            -0.285            -0.248            0.132           -0.010           -0.018           -0.069           -0.044
+ac_ctrl2            -0.209             0.786            -0.057            -0.305            -0.310           -0.071            0.117            0.156           -0.146           -0.105
+ac_ctrl3            -0.238            -0.043             0.883            -0.296            -0.368           -0.156            0.217            0.264           -0.243           -0.161
+ac_ctrl4            -0.288            -0.311            -0.289             0.912             0.136            0.019           -0.164           -0.198            0.249            0.165
+ac_ctrl5            -0.236            -0.322            -0.368             0.135             0.918            0.087           -0.208           -0.263            0.278            0.192
+ac_mut1              0.141            -0.068            -0.169             0.018             0.085            0.913           -0.313           -0.376           -0.062           -0.131
+ac_mut2             -0.016             0.125             0.216            -0.167            -0.204           -0.309            0.862            0.058           -0.370           -0.326
+ac_mut3             -0.027             0.153             0.273            -0.194            -0.261           -0.370            0.056            0.875           -0.422           -0.342
+ac_mut4             -0.062            -0.152            -0.245             0.246             0.281           -0.060           -0.372           -0.427            0.921            0.077
+ac_mut5             -0.042            -0.107            -0.159             0.169             0.186           -0.134           -0.323           -0.341            0.074            0.910
+residual best match: {'ac_ctrl1': 'H3K27acLateCtrl1', 'ac_ctrl2': 'H3K27acLateCtrl2', 'ac_ctrl3': 'H3K27acLateCtrl3', 'ac_ctrl4': 'H3K27acLateCtrl4', 'ac_ctrl5': 'H3K27acLateCtrl5', 'ac_mut1': 'H3K27acLateMut1', 'ac_mut2': 'H3K27acLateMut2', 'ac_mut3': 'H3K27acLateMut3', 'ac_mut4': 'H3K27acLateMut4', 'ac_mut5': 'H3K27acLateMut5'}
+exit 0

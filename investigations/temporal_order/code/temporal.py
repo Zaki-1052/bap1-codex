@@ -7,6 +7,9 @@ midpoint counting. Share = count / readable-total (label classes 0-6, same as ub
 Effect for a set of libraries = mean over dates of [log2 mean_mut CPM - log2 mean_ctrl CPM]
 (CPM with a 0.5-count offset per library). Adult selection and adult measurement use disjoint
 collection dates (two splits, both directions). P12 animals are independent of all adult ones.
+Rerun December 19, 2026 (Opus closing audit): the P12 parquets in OWN were regenerated with the fixed
+research/code/opus/bam_fragments.py (all proper pairs; the first version kept half), and the group
+ctrl_dev_* columns use held-out-date adult controls (see the CM-F3 comment in main()).
 """
 import itertools
 import json
@@ -112,12 +115,20 @@ def main():
     ac_splits = [s for s in itertools.combinations(ac_dates, 1)] + [s for s in itertools.combinations(ac_dates, 2)]
     p12_ub, _ = effect(cpm, meta, names("ub", "P12"))
     p12_ac, _ = effect(cpm, meta, names("ac", "P12"))
+
     # control developmental change (adult ctrl vs P12 ctrl), log2 of mean CPM
-    dev = {}
-    for mark in ["ub", "ac"]:
-        a = cpm[[n for n in names(mark, "adult") if "Ctrl" in n]].mean(axis=1)
+    def dev_change(mark, adult_dates=None):
+        a = cpm[[n for n in names(mark, "adult", adult_dates) if "Ctrl" in n]].mean(axis=1)
         p = cpm[[n for n in names(mark, "P12") if "Ctrl" in n]].mean(axis=1)
-        dev[mark] = np.log2(a) - np.log2(p)
+        return np.log2(a) - np.log2(p)
+    # FIX, December 19, 2026 (Opus closing audit, code_main finding CM-F3): the group averages of the
+    # developmental change in heldout_groups.tsv now use only the adult controls of the HELD-OUT dates
+    # (hu for H2AK119ub, ha for H3K27ac; computed inside the split loop below). The first version used all
+    # adult controls, including the controls of the selection dates on which the groups were defined
+    # (sel_ub >= 0.5, sel_ac <= -0.5), which lets regression to the mean enter ctrl_dev.
+    # `dev` (all adult controls) is kept only for the per-element full-data table element_effects.tsv.gz,
+    # where no element is selected.
+    dev = {mark: dev_change(mark) for mark in ["ub", "ac"]}
     base_ok = (C[names("ub", "adult")].sum(axis=1) >= 60) & (C[names("ac", "adult")].sum(axis=1) >= 60)
     rows = []
     for su in ub_splits:
@@ -128,6 +139,7 @@ def main():
             sel_ac, _ = effect(cpm, meta, names("ac", "adult", sa))
             hold_ub, _ = effect(cpm, meta, names("ub", "adult", hu))
             hold_ac, _ = effect(cpm, meta, names("ac", "adult", ha))
+            dev_h = {"ub": dev_change("ub", hu), "ac": dev_change("ac", ha)}  # held-out adult controls (CM-F3 fix)
             groups = {
                 "canonical_ubUp_acDown": (sel_ub >= 0.5) & (sel_ac <= -0.5),
                 "ubUp_acFlat": (sel_ub >= 0.5) & (sel_ac.abs() < 0.15),
@@ -145,7 +157,7 @@ def main():
                     "ub_sel": "|".join(su), "ac_sel": "|".join(sa), "group": gname, "n": n,
                     "adult_ub_heldout": hold_ub[mask].mean(), "adult_ac_heldout": hold_ac[mask].mean(),
                     "p12_ub": p12_ub[mask].mean(), "p12_ac": p12_ac[mask].mean(),
-                    "ctrl_dev_ub": dev["ub"][mask].mean(), "ctrl_dev_ac": dev["ac"][mask].mean(),
+                    "ctrl_dev_ub": dev_h["ub"][mask].mean(), "ctrl_dev_ac": dev_h["ac"][mask].mean(),
                 })
     R = pd.DataFrame(rows)
     R.to_csv(OUT / "heldout_groups.tsv", sep="\t", index=False)

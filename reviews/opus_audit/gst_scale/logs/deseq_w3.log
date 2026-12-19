@@ -1,0 +1,15 @@
+JOB fall2025 background cond START 2026-12-19T19:30:26Z
+       set      scale design n_windows   up down median_log2FC
+1 fall2025 background   cond    199515 7458 1010    -0.0543338
+
+JOB fall2025 background cond EXIT 0 2026-12-19T19:32:35Z
+JOB fall2025 share_q30u batch_cond START 2026-12-19T19:32:35Z
+       set      scale     design n_windows   up down median_log2FC
+1 fall2025 share_q30u batch_cond    199515 8966 1402   -0.05688711
+
+JOB fall2025 share_q30u batch_cond EXIT 0 2026-12-19T19:35:22Z
+JOB fall2025 percentile batch_cond START 2026-12-19T19:35:22Z
+       set      scale     design n_windows   up down median_log2FC
+1 fall2025 percentile batch_cond    199515 7401 2596    -0.2074248
+
+JOB fall2025 percentile batch_cond EXIT 0 2026-12-19T19:37:58Z

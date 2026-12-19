@@ -1,0 +1,20 @@
+2026-12-19T19:59:57Z /data2/codex/work/environments/astra/bin/python code/numbering_check.py results/me3_numbering_chr19_withingenotype.tsv chr19 genotype
+               H3K27me3LateCtrl1  H3K27me3LateCtrl2  H3K27me3LateCtrl3  H3K27me3LateCtrl4  H3K27me3LateMut1  H3K27me3LateMut2  H3K27me3LateMut3  H3K27me3LateMut4
+H3K27me3ctrl1              0.029              0.454             -0.299             -0.189            -9.000            -9.000            -9.000            -9.000
+H3K27me3ctrl2              0.493             -0.109             -0.147             -0.259            -9.000            -9.000            -9.000            -9.000
+H3K27me3ctrl3             -0.240             -0.139              0.467             -0.079            -9.000            -9.000            -9.000            -9.000
+H3K27me3ctrl4             -0.334             -0.258              0.130              0.483            -9.000            -9.000            -9.000            -9.000
+H3K27me3mut1              -9.000             -9.000             -9.000             -9.000            -0.036             0.430            -0.166            -0.230
+H3K27me3mut2              -9.000             -9.000             -9.000             -9.000             0.533            -0.066            -0.226            -0.253
+H3K27me3mut3              -9.000             -9.000             -9.000             -9.000            -0.113            -0.050             0.296            -0.138
+H3K27me3mut4              -9.000             -9.000             -9.000             -9.000            -0.358            -0.248             0.129             0.491
+        track       best_public   r_best  r_second   expected_public  matches
+H3K27me3ctrl1 H3K27me3LateCtrl2 0.453846  0.028601 H3K27me3LateCtrl1    False
+H3K27me3ctrl2 H3K27me3LateCtrl1 0.492803 -0.109080 H3K27me3LateCtrl2    False
+H3K27me3ctrl3 H3K27me3LateCtrl3 0.467020 -0.079370 H3K27me3LateCtrl3     True
+H3K27me3ctrl4 H3K27me3LateCtrl4 0.483154  0.130086 H3K27me3LateCtrl4     True
+ H3K27me3mut1  H3K27me3LateMut2 0.429738 -0.035866  H3K27me3LateMut1    False
+ H3K27me3mut2  H3K27me3LateMut1 0.533386 -0.066019  H3K27me3LateMut2    False
+ H3K27me3mut3  H3K27me3LateMut3 0.296301 -0.049662  H3K27me3LateMut3     True
+ H3K27me3mut4  H3K27me3LateMut4 0.491070  0.128645  H3K27me3LateMut4     True
+exit 0

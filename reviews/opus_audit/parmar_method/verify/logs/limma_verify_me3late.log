@@ -1,0 +1,33 @@
+CMD: Rscript code/limma_verify.R results/me3late_region_means.tsv.gz results/track_totals.tsv me3late results
+2026-12-19 20:52:10 UTC 
+rows in BED: 15809 ; rows with track data: 15809 
+rows kept (non-zero in >=1 library): 15809 
+unpaired log2 offset (mean log2 T_mut - mean log2 T_ctrl): readable -0.2455, all chr1-19 -0.2454
+     set                       scale n_tested down   up down_1.5x up_1.5x
+ me3late                  percentile    15809 9914  456      6096      96
+ me3late        percentile_autosomes    15378 9700  456      5936      96
+ me3late              depth_readable    15809 4889 1237      2590     420
+ me3late    depth_readable_autosomes    15378 4869 1224      2531     419
+ me3late           depth_all_chr1_19    15809 4882 1237      2589     420
+ me3late depth_all_chr1_19_autosomes    15378 4867 1222      2530     419
+ me3late       depth_readable_c-0.25    15809 9895  472      6201      96
+ me3late       depth_readable_c+0.05    15809 3946 1446      2022     524
+ me3late       depth_readable_c+0.10    15809 3102 1742      1558     675
+ me3late       depth_readable_c+0.15    15809 2360 2079      1221     853
+ me3late       depth_readable_c+0.20    15809 1781 2448       920    1070
+ me3late       depth_readable_c+0.25    15809 1418 2937       690    1314
+   median_FC frac_FC_neg median_limma_logFC log2_ratio_summed
+ -0.47351381   0.8830413        -0.47663220       -0.37769853
+ -0.47161327   0.8820393        -0.47539269       -0.37340102
+ -0.22932195   0.7181352        -0.23117768       -0.13269577
+ -0.22683917   0.7169983        -0.22993817       -0.12887568
+ -0.22924443   0.7181352        -0.23120356       -0.13269682
+ -0.22682268   0.7169983        -0.22996406       -0.12887584
+ -0.47932195   0.8835473        -0.48117768       -0.38269577
+ -0.17932195   0.6747422        -0.18117768       -0.08269577
+ -0.12932195   0.6276172        -0.13117768       -0.03269577
+ -0.07932195   0.5774559        -0.08117768        0.01730423
+ -0.02932195   0.5281169        -0.03117768        0.06730423
+  0.02067805   0.4790309         0.01882232        0.11730423
+limma 3.62.1 R version 4.4.2 (2024-10-31) 
+exit 0

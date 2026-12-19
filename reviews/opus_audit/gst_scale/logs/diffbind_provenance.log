@@ -1,0 +1,21 @@
+START 2026-12-19T19:22:13Z cmd: python code/diffbind_provenance.py
+         candidate  n_libs                           column  n_windows   pearson  median_diff      mad_diff  frac_abs_diff_lt_0p1
+0      fall2025_14      14                        Conc_ctrl     199515  0.972089     0.010638  6.408030e-11              0.991660
+1      fall2025_14      14                         Conc_mut     199515  0.992126    -0.012355  1.204056e-02              0.992432
+2      fall2025_14      14                             Conc     199515  0.999229    -0.000146  6.222453e-03              0.993344
+3      fall2025_14      14  Fold_vs_unshrunk_mut_minus_ctrl     199515  0.811127    -0.092436           NaN                   NaN
+4   batch250917_10      10                        Conc_ctrl     199513  0.870297     0.137217  1.765523e-01              0.218823
+5   batch250917_10      10                         Conc_mut     199513  0.937520     0.131117  1.728151e-01              0.244445
+6   batch250917_10      10                             Conc     199513  0.952469     0.128577  1.409430e-01              0.263682
+7   batch250917_10      10  Fold_vs_unshrunk_mut_minus_ctrl     199513  0.725149    -0.050363           NaN                   NaN
+8     adult_all_16      16                        Conc_ctrl     199515  0.984419     0.145396  4.867729e-02              0.244974
+9     adult_all_16      16                         Conc_mut     199515  0.987350     0.135068  5.814609e-02              0.333008
+10    adult_all_16      16                             Conc     199515  0.995932     0.142022  3.996653e-02              0.220099
+11    adult_all_16      16  Fold_vs_unshrunk_mut_minus_ctrl     199515  0.831975    -0.080019           NaN                   NaN
+12   batch250724_4       4                        Conc_ctrl     199440  0.452190    -0.339396  4.763863e-01              0.110454
+13   batch250724_4       4                         Conc_mut     199440  0.446382    -0.413363  4.436027e-01              0.125552
+14   batch250724_4       4                             Conc     199440  0.859508    -0.359859  3.672151e-01              0.128339
+15   batch250724_4       4  Fold_vs_unshrunk_mut_minus_ctrl     199440  0.207513    -0.155504           NaN                   NaN
+file Fold>0 & FDR<0.05: 7571  Fold<0 & FDR<0.05: 1195 (autosomal windows)
+file Conc_mut - Conc_ctrl vs Fold: pearson 0.8453010150829323 median (Conc_mut-Conc_ctrl) - Fold -0.06830180786462735
+EXIT 0 2026-12-19T19:22:15Z

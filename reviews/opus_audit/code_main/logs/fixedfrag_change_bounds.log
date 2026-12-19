@@ -1,0 +1,39 @@
+# 2026-12-19T19:57:15Z cmd: /data2/codex/work/environments/astra/bin/python -B code/fixedfrag_change_bounds.py
+matched cells compared: 96 | P12 or RING1B cells: 64 | max |delta| 0.0149 | n_neg changes: 0
+per split x group, max |change|: {'p12_ub': 0.0804, 'p12_ac': 0.0657, 'ctrl_dev_ub': 0.1046, 'ctrl_dev_ac': 0.0499, 'ctrl_dev_ub_heldout_ctrls': 0.1046, 'ctrl_dev_ac_heldout_ctrls': 0.0499, 'p12_ub_ros': 0.0831, 'p12_ac_ros': 0.0481}
+group means over 36 splits, original:
+                        p12_ub  p12_ac  ctrl_dev_ub  ctrl_dev_ac  ctrl_dev_ub_heldout_ctrls  ctrl_dev_ac_heldout_ctrls  p12_ub_ros  p12_ac_ros
+group                                                                                                                                        
+acDown_ubFlat           0.139  -0.213        0.251        0.977                      0.200                      0.940       0.134      -0.205
+canonical_ubUp_acDown   0.457  -0.426        0.421        1.438                      0.422                      1.444       0.466      -0.430
+neither                 0.074   0.010        0.132        0.825                      0.096                      0.801       0.091       0.007
+ubUp_acFlat             0.328  -0.085        0.112        0.765                      0.138                      0.760       0.370      -0.104
+ubUp_acUp               0.256   0.062        0.003        0.464                      0.047                      0.504       0.312       0.052
+corrected minus original:
+                        p12_ub  p12_ac  ctrl_dev_ub  ctrl_dev_ac  ctrl_dev_ub_heldout_ctrls  ctrl_dev_ac_heldout_ctrls  p12_ub_ros  p12_ac_ros
+group                                                                                                                                        
+acDown_ubFlat           0.006   0.000        0.030        0.013                      0.030                      0.013       0.006       0.003
+canonical_ubUp_acDown  -0.007  -0.008        0.028        0.010                      0.028                      0.010      -0.006       0.002
+neither                 0.004   0.000        0.028        0.014                      0.028                      0.014       0.009       0.004
+ubUp_acFlat             0.003   0.004        0.032        0.017                      0.032                      0.017       0.001       0.007
+ubUp_acUp              -0.007   0.020        0.037        0.028                      0.037                      0.028      -0.011       0.019
+max |change| of group means: 0.0372
+mark       date         group  effect_o  effect_f      d
+  ub 2023-08-15     canonical     0.433     0.437  0.004
+  ub 2023-08-15   ubUp_acFlat     0.390     0.417  0.026
+  ub 2023-08-15 acDown_ubFlat     0.248     0.241 -0.008
+  ub 2023-08-15       neither     0.171     0.174  0.003
+  ub 2024-12-06     canonical     0.488     0.470 -0.018
+  ub 2024-12-06   ubUp_acFlat     0.322     0.313 -0.009
+  ub 2024-12-06 acDown_ubFlat    -0.009     0.020  0.028
+  ub 2024-12-06       neither    -0.029    -0.014  0.015
+  ac 2023-08-15     canonical    -0.476    -0.484 -0.008
+  ac 2023-08-15   ubUp_acFlat    -0.057    -0.059 -0.002
+  ac 2023-08-15 acDown_ubFlat    -0.196    -0.199 -0.004
+  ac 2023-08-15       neither     0.026     0.025 -0.001
+  ac 2024-12-06     canonical    -0.387    -0.395 -0.008
+  ac 2024-12-06   ubUp_acFlat    -0.149    -0.136  0.012
+  ac 2024-12-06 acDown_ubFlat    -0.212    -0.222 -0.010
+  ac 2024-12-06       neither    -0.022    -0.027 -0.006
+P12 per-date sign changes: 1 of 16
+# exit 0 2026-12-19T19:57:16Z

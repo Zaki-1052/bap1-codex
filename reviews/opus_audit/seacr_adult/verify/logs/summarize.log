@@ -1,0 +1,27 @@
+[2026-12-19 20:27:27 UTC] start
+A. chr11+chr19, every peak, per variant (ranges over 30 files)
+  all_dedup: n 608-2539; c5 exact 0-304 (0.000-0.228); within10 0.000-0.646; c5 median 1.077-2.098; c5 sd 0.099-0.262; c4 single-block median 1.060-1.906; edge+contiguous 0.743-0.855
+  all_dup: n 608-2539; c5 exact 545-2134 (0.569-0.910); within10 0.988-0.999; c5 median 1.000-1.000; c5 sd 0.021-0.044; c4 single-block median 0.992-1.000; edge+contiguous 0.743-0.855
+  lt120_dedup: n 608-2539; c5 exact 0-0 (0.000-0.000); within10 0.000-0.000; c5 median 3.600-44.000; c5 sd 0.561-1.217; c4 single-block median 4.555-3100.566; edge+contiguous 0.000-0.002
+  lt120_dup: n 608-2539; c5 exact 0-8 (0.000-0.004); within10 0.000-0.021; c5 median 2.714-37.000; c5 sd 0.717-1.281; c4 single-block median 3.767-3100.566; edge+contiguous 0.000-0.002
+  q30: n 608-2539; c5 exact 529-2037 (0.562-0.890); within10 0.972-0.992; c5 median 1.000-1.000; c5 sd 0.095-0.324; c4 single-block median 0.993-1.005; edge+contiguous 0.734-0.839
+  all_dup c4 single-block median, 2025-04-01 files: [0.9917, 0.992, 0.9918, 0.9918, 0.9921, 0.9923, 0.9931, 0.9948]
+B. all autosomes, every peak: all_dup vs MAPQ>=30
+  peaks per file 10289-35086 (total 600984); exact all 0.566-0.907; exact q30 0.556-0.880; q30 fewer exact in 30/30 files
+  2025-04-01: share>=0.2 n 1899, closer to all 1898, closer to q30 0; median c5/all 1.000-1.000; median c5/q30 3.75-6.81; mean (all-c5)/c5 +0.0077 to +0.0088
+  other runs: share>=0.2 n 7238, closer to all 7226, closer to q30 7; median c5/all 1.000-1.032; median c5/q30 3.15-9.83; mean (all-c5)/c5 -0.0024 to +0.0029
+C. identity
+  read counts (same date and genotype, lab input/spots in (0.95,1]): unique 30/30, agree with auditor 30/30; lab_input/spots 0.9781-0.9949
+  240725 H2AK119ub controls:                                      lab_library                                          candidates     count_assigned
+240725-index-1-BAP1-P51-ctrl-1-H2AK119ub_S1_L007 H2AK119ubLateCtrl4:1.0704;H2AK119ubLateCtrl3:0.9892 H2AK119ubLateCtrl3
+240725-index-3-BAP1-P51-ctrl-2-H2AK119ub_S3_L007 H2AK119ubLateCtrl4:0.9822;H2AK119ubLateCtrl3:0.9077 H2AK119ubLateCtrl4
+  pileup chr11+chr19 best library agrees with read-count map 30/30; SD 0.0211-0.0443; runner-up gap 0.358-0.760
+  2023-09-27: realigned proper / lab concordant 0.9980-0.9983
+  2024-01-03: realigned proper / lab concordant 0.9980-0.9985
+  2024-07-25: realigned proper / lab concordant 0.9974-0.9984
+  2024-08-12: realigned proper / lab concordant 0.9979-0.9982
+  2025-04-01: realigned proper / lab concordant 1.0077-1.0084
+  2025-05-14: realigned proper / lab concordant 1.0029-1.0035
+D. exact replication of the auditor's sampled peaks
+  20 file-variant pairs; identical per-peak values 10000/10000
+[2026-12-19 20:27:27 UTC] done

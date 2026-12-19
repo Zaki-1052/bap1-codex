@@ -1,0 +1,11 @@
+[     0s] loading coolers; anchor bins needed 565
+[   136s] coolers loaded
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/hic_outside_note/code/trans_doe_replay.py", line 149, in <module>
+    PC = {f"{tp}_{g}": pc1_100(PCF[tp], g) for tp in ("P13", "adult") for g in ("ctrl", "mut")}
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/hic_outside_note/code/trans_doe_replay.py", line 119, in pc1_100
+    assert len(cc) == 3, cc
+           ^^^^^^^^^^^^
+AssertionError: ['PeakID (cmd=annotatePeaks.pl /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M1/tagdirs/tagdirs.25x50kb.PC1.txt mm10 -noblanks -bedGraph /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M1/tagdirs/tagdirs.25x50kb.PC1.bedGraph /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M2/tagdirs/tagdirs.25x50kb.PC1.bedGraph /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M3/tagdirs/tagdirs.25x50kb.PC1.bedGraph /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/mut_M1/tagdirs/tagdirs.25x50kb.PC1.bedGraph /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/mut_M2/tagdirs/tagdirs.25x50kb.PC1.bedGraph /expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/mut_M3/tagdirs/tagdirs.25x50kb.PC1.bedGraph) (cmd=getDiffExpression.pl all_PC1.txt ctrl ctrl ctrl mut mut mut -pc1 -export regions)', '/expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M1/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp', '/expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M2/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp', '/expanse/lustre/projects/csd940/ctea/homer/250831_bams/split_bams/tags/ctrl_M3/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp']
+exit 1

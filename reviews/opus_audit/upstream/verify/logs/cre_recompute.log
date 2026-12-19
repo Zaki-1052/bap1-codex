@@ -1,0 +1,44 @@
+START 2026-12-19T19:57:27Z
+CMD: /data2/codex/work/environments/astra/bin/python -B code/cre_recompute.py results/cre_
+Anchor: withcre me3_only_minus_quiet must reproduce archived date_effects.tsv mean (-0.0006) to 1e-6; tolerance for claimed values +/-0.0005
+H2AK119ubLateMut6 11095099
+H2AK119ubLateMut5 13603840
+H2AK119ubLateMut4 20146909
+H2AK119ubLateMut3 23896058
+H2AK119ubLateMut2 14937770
+H2AK119ubLateMut1 17703158
+H2AK119ubLateCtrl6 12908821
+H2AK119ubLateCtrl5 14533092
+H2AK119ubLateCtrl4 16932039
+H2AK119ubLateCtrl3 17368201
+H2AK119ubLateCtrl2 17131517
+H2AK119ubLateCtrl1 27336093
+                  region chrom   bins  quiet_inter  quiet_genic  flank  ub_other  active  bivalent  me3_only  unreadable  quiet_bp
+             Atoh1_locus  chr6    200         6300         2150      0         0       0         0         0        1550      8450
+ Math1cre_insertion_site  chr8   3500       125200            0      0         0       0         0         0       49800    125200
+Math1cre_haplotype_block  chr8 260000      4213200      3106200      0         0       0         0         0     5680600   7319400
+quiet bp in all Cre regions: 7453050  quiet bp in block: 7319400
+quiet >500kb territory bp: 233588200  of which Cre: 7444600
+   mode       date  quiet_inter  quiet_genic  flank  ub_other  active  bivalent  me3_only   quiet  quiet_far  me3_only_minus_quiet
+  nocre 2023-09-27      -0.1009      -0.1902 0.1677    0.2513  0.1541   -0.2318   -0.1014 -0.1404    -0.2285                0.0390
+  nocre 2024-01-03      -0.1865      -0.2315 0.2082    0.2420  0.5146   -0.1010   -0.2453 -0.2061    -0.3591               -0.0392
+  nocre 2024-07-25      -0.1399      -0.2229 0.1415    0.1525  0.3687   -0.1016   -0.1605 -0.1772    -0.2743                0.0167
+  nocre 2025-05-14      -0.0920      -0.2009 0.1304    0.1508  0.2829   -0.1812   -0.1491 -0.1419    -0.1956               -0.0072
+withcre 2023-09-27      -0.0977      -0.1891 0.1670    0.2506  0.1534   -0.2325   -0.1021 -0.1381    -0.2089                0.0360
+withcre 2024-01-03      -0.1829      -0.2306 0.2081    0.2419  0.5146   -0.1011   -0.2453 -0.2036    -0.3376               -0.0417
+withcre 2024-07-25      -0.1362      -0.2213 0.1409    0.1519  0.3681   -0.1022   -0.1611 -0.1744    -0.2500                0.0133
+withcre 2025-05-14      -0.0891      -0.1995 0.1298    0.1502  0.2823   -0.1818   -0.1497 -0.1396    -0.1762               -0.0101
+mode                   nocre  withcre  shift_nocre_minus_withcre
+quiet_inter          -0.1298  -0.1265                    -0.0033
+quiet_genic          -0.2114  -0.2101                    -0.0012
+flank                 0.1619   0.1614                     0.0005
+ub_other              0.1991   0.1987                     0.0005
+active                0.3301   0.3296                     0.0005
+bivalent             -0.1539  -0.1544                     0.0005
+me3_only             -0.1641  -0.1646                     0.0005
+quiet                -0.1664  -0.1639                    -0.0025
+quiet_far            -0.2644  -0.2432                    -0.0212
+me3_only_minus_quiet  0.0023  -0.0006                     0.0029
+share of readable fragments in all three Cre regions, ctrl vs mut:
+{'ctrl': 0.00504, 'mut': 0.0054}
+EXIT 0 2026-12-19T20:01:34Z

@@ -1,0 +1,15 @@
+### Ambani 2026 v2 (bioRxiv v2.full, fetched 2026-12-19T20:00:11Z)
+  > Watt 1 Peter MacCallum Cancer Centre , Melbourne, VIC, 3000, Australia 2 Sir Peter MacCallum Department of Oncology, University of Melbourne , Melbourne, 3000, VIC, Australia Find this author on Google Scholar Find this author on PubMed Search for this author on this site Catherine Blyth 1 Peter MacCallum Cancer Centre , Melbourne, VIC, 3000, Australia Find this author on Google Scholar Find this author on PubMed Search for this author on this site Brendan Russ 1 Peter MacCallum Cancer Centre , Melbourne, VIC, 3000, Australia 2 Sir Peter MacCallum Department of Oncology, University of Melbourn
+  > Here, we examine five normalisation approaches (spike-in, library size, background, reads-in-peak and greenlist) and highlight that different methods can result in widely discrepant interpretations of the data.
+  > We determined normalisation by data driven methods to be the most robust.
+  > Importantly, we find spike-in normalisation to have variable performance across experiments likely due to additional stochastic variations in wet-lab procedures and suggest that their use should be justified with orthogonal assays.
+  > Cleavage Under Targets, Release Using Nuclease (CUT&RUN) is a recently developed method of whole-genome profiling of interactions of proteins (e.g. transcription factors, transcriptional cofactors, and histone tails bearing post-translational modifications) with DNA( 3 ).
+  > In this study, we evaluated the performance of five normalisation methods: library size, reads-in-peak, background, greenlist( 10 ) and spike-in( 9 ) (further detail of each method in the ‘Materials and Methods’ section) in both simulation studies and in-house generated datasets.
+  > We found that data-driven normalisation approaches as implemented in DiffBind are the most robust methods, while spike-in normalisation are only appropriate in some settings.
+  > Drosophila S2 cells were cultured in S2 medium (Gibco) supplemented with 10% heat inactivated FBS and cultured at room temperature.
+  > For spike-in with Drosophila S2 cells, 20,000 cells were added to each reaction prior to the first wash step.
+  > Ponceau S was used to stain the membrane for total protein and histones for loading control.
+  > Overview of normalisation methods tested Library size normalisation Library size normalisation, the default method in DiffBind, calculates scale factors as: where s i is the scale factor for sample i, R i is the total read count in the corresponding BAM file, and R is the mean total read count across all samples.
+  > After peak inflation, scaling factors were recalculated for the library size, background, reads-in-peak and spike-in normalisation methods.
+  > For library size normalisation, the scaling factors incorporated the additional imputed counts from the entire sample.
+  > For spike-in normalisation, the spike-in BAM counts were scaled in proportion to the increased library size after inflation and spike-in scale factor was recalculated based on this.

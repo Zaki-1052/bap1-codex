@@ -1,0 +1,55 @@
+### Robinson TMM PMC2864565
+  > These approaches can differ in the distributional assumptions made for inferring differences, but the consensus is to use the total number of reads in the model.
+  > However, assume that sample A also contains a set of genes equal in number and expression that are not expressed in B.
+  > The trimmed mean of M-values normalization method The total RNA production, S k , cannot be estimated directly, since we do not know the expression levels and true lengths of every gene.
+  > We propose an empirical strategy that equates the overall expression levels of genes between samples under the assumption that the majority of them are not DE.
+  > One simple yet robust way to estimate the ratio of RNA production uses a weighted trimmed mean of the log expression ratios (trimmed mean of M values (TMM)).
+### csaw PMC4797262
+  > Balanced removal of reads ensures that composition bias is not introduced, avoiding the need for any normalization.
+  > Non-specific background enrichment was also added to the simulation.
+  > Note that, for any given bin k , the same sampled values of μ k and ϕ k were used in all libraries to avoid introducing any DB in the background regions.
+  > Equal numbers of DB events were added in both groups to avoid any composition bias.
+  > Reads for background regions were also added across the genome, as described for the histone mark simulation.
+  > For filtering, reads were also counted into 2 kbp bins, and the median average abundance of all bins was used as a global estimate of the background abundance.
+  > Windows were filtered to retain only those with a two-fold or greater increase in the average abundance above the scaled background estimate.
+  > This corresponds to genomic regions where there is substantial enrichment over the non-specific background.
+  > Background-based filtering of windows was performed as described above.
+  > To remove composition biases, fragments were counted into 10 kbp bins.
+### Lovén PMC3505597
+  > We discuss these assumptions and describe solutions that should minimize erroneous interpretation of gene expression data from multiple analysis platforms. pmc-status-qastatus 0 pmc-status-live yes pmc-status-embargo no pmc-status-released yes pmc-prop-open-access no pmc-prop-olf no pmc-prop-manuscript yes pmc-prop-open-manuscript yes pmc-prop-legally-suppressed no pmc-prop-has-pdf yes pmc-prop-has-supplement yes pmc-prop-pdf-only no pmc-prop-suppress-copyright no pmc-prop-is-real-version no pmc-prop-is-scanned-article no pmc-prop-preprint no pmc-prop-in-epmc yes Global Gene Expression Analysi
+  > As described below, it is likely that this assumption and practice has led to erroneous interpretations.
+  > Furthermore, the most commonly used analysis methods are primarily intended to account for technical variations in signal to noise and assume that the signals for different samples from different experiments should be scaled to have the same median or average value, or that the distributions of signal intensities for each experiment within a set should all be the same ( Bolstad et al., 2003 ; Huber et al., 2002 ; Irizarry et al., 2003 ; Kalocsai and Shams, 2001 ; Li and Wong, 2001 ; Reimers, 2010 ; Wu et al., 2004 ).
+  > Normalization of signal from cells that experience transcriptional amplification can thus have the net result of equalizing values that are actually different and producing the erroneous perception that some genes have elevated expression while a similar number of genes have reduced expression.
+  > Experimental Approach To produce a reliable gene expression analysis protocol that addresses this experimental and data normalization issue, we investigated the use of spiked-in standards ( Benes and Muckenthaler, 2003 ; Hartemink et al., 2001 ; Hill et al., 2001 ; Jiang et al., 2011 ; Mortazavi et al., 2008 ).
+  > We implemented an approach that uses spiked-in RNA standards to allow normalization to cell number and permit correction for differences in yields during experimental manipulation ( Figure 2A ).
+### Reske PMC7178746
+  > Background Chromatin dysregulation is associated with developmental disorders and cancer.
+  > However, approaches for calculating differential accessibility can yield conflicting results, and little emphasis is placed on choice of normalization method during differential ATAC-seq analysis, especially when global chromatin alterations might be expected.
+  > We show that qualitative techniques like MA plots (as applied in microarray analysis) can be used to identify and address global accessibility patterns which may or may not be technical in nature.
+  > We assess the DA outputs from 8 different analytical approaches and observe vastly different numbers of significant genome-wide DA regions, promoter DA regions, and global accessibility trends depending on the approach used.
+  > Briefly, MACS2 constructs an ATAC fragment pileup from aligned paired-end data, then builds a local bias track through a series of parameters to estimate background noise, and finally compares ATAC signal to the local background at each genomic bp using a Poisson test.
+  > DiffBind then calculates linear scaling factors from either the total number of reads in each library, which assumes that true global differences may be expected and technical bias is small, or the total number of reads in queried peak regions, which should eliminate global differences in favor of reducing any technical biases.
+  > This method trims the top and bottom quantiles of bins based on fold-change and signal abundance in order to minimize the changes between samples at the majority of bins.
+  > IV and VI implement a non-linear loess-based (loess: locally estimated scatterplot smoothing) normalization method.
+### Egan PMC5119738
+  > PLoS One PLoS ONE 440 plosone 101285081 plos PLoS ONE 1932-6203 PLOS PMC5119738 PMC5119738.1 5119738 5119738 27875550 10.1371/journal.pone.0166438 PONE-D-16-06669 1 Research Article Research and Analysis Methods Model Organisms Animal Models Drosophila Melanogaster Biology and Life Sciences Organisms Animals Invertebrates Arthropoda Insects Drosophila Drosophila Melanogaster Biology and Life Sciences Cell Biology Chromosome Biology Chromatin Biology and Life Sciences Genetics Epigenetics Chromatin Biology and Life Sciences Genetics Gene Expression Chromatin Biology and Life Sciences Genetics G
+  > Active Motif sells the H2Av antibody and D. melanogaster chromatin to support ChIP-Seq spike-in experiments.
+  > However, analysis of ChIP-seq data is challenging when the manipulation of a chromatin-modifying enzyme significantly affects global levels of histone post-translational modifications.
+  > For example, small molecule inhibition of the methyltransferase EZH2 reduces global levels of histone H3 lysine 27 trimethylation (H3K27me3).
+  > We overcome this challenge by employing an alternative normalization approach that is based on the addition of Drosophila melanogaster chromatin and a D . melanogaster- specific antibody into standard ChIP reactions.
+  > Identifying differences between data sets becomes more challenging when differences are not just occurring at specific sites across the genome, but involves global modification changes.
+  > In these instances, currently available bioinformatic-based normalization methods are not applicable since they assume invariance in the signal to noise ratio, the background signal level, or the height of shared peaks.
+  > Recurrent, somatic mutations in EZH2, which alter its substrate specificity and increase global H3K27me3 levels, have been found in diffuse large B-cell lymphoma, follicular lymphoma and melanoma [ 11 – 17 ].
+  > However, detection of EZH2 inhibitor-induced global differences in H3K27me3 levels by standard ChIP-seq protocols and data analysis methods has proven difficult.
+  > Therefore, we developed an approach that allows for the detection of global and locus-specific changes in H3K27me3 levels in human cell models through the use of a second antibody added to each ChIP reaction.
+### Bonhoure PMC4079971
+  > Genome Res Genome Res 102 genores 9518021 GENOME Genome Research 1088-9051 1549-5469 Cold Spring Harbor Laboratory Press PMC4079971 PMC4079971.1 4079971 4079971 24709819 10.1101/gr.168260.113 1 Method Quantifying ChIP-seq data: a spiking method providing an internal reference for sample-to-sample normalization Bonhoure et al.
+  > Widely used normalization methods that include a quantile normalization step perform well when factor occupancy varies at a subset of sites, but may miss uniform genome-wide increases or decreases in site occupancy.
+  > We describe a spike adjustment procedure (SAP) that, unlike commonly used normalization methods intervening at the analysis stage, entails an experimental step prior to immunoprecipitation.
+  > This “spike” chromatin then serves as an internal control to which the experimental signals can be adjusted.
+  > We show that the method improves similarity between replicates and reveals biological differences including global and largely uniform changes. pmc-status-qastatus 0 pmc-status-live yes pmc-status-embargo no pmc-status-released yes pmc-prop-open-access yes pmc-prop-olf no pmc-prop-manuscript no pmc-prop-legally-suppressed no pmc-prop-has-pdf yes pmc-prop-has-supplement no pmc-prop-pdf-only no pmc-prop-suppress-copyright no pmc-prop-is-real-version no pmc-prop-is-scanned-article no pmc-prop-preprint no pmc-prop-in-epmc yes pmc-license-ref CC BY-NC In chromatin immunoprecipitation (ChIP) followe
+  > There are a number of different methods to normalize ChIP-seq samples including scaling to total amounts of tags (i.e., normalizing for sequencing depth), quantile normalization, and other methods.
+  > Quantile normalization is also broadly applied because it can reveal differences at specific loci even in samples displaying relatively uniform global differences at all enriched loci (for examples, see Rahl et al. 2010 ; Le Martelot et al. 2012 ).
+  > Scaling to total tag amounts and quantile normalization can have very different effects, particularly in cases of global differences; for example, if all regions enriched in one sample are uniformly enriched to a higher or lower degree in another sample.
+  > With quantile normalization, on the other hand, the distributions of the various samples are made identical so that they can be easily compared, thus masking any uniform changes, whether genuine or not, from one sample to another.
+  > Here we describe a spike adjustment procedure (SAP) designed to allow comparison of occupancy levels for a set of loci of interest.

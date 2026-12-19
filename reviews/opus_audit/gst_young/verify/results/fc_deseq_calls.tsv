@@ -1,0 +1,13 @@
+test	n_tested	calls	pos	neg	min_padj	shared_with_lab	lab_calls
+P13 5v5 ~cond	36413	0	0	0	0.240469655280238	0	8175
+adult 250917 5v5 ~cond	36413	8396	7551	845	1.08631630260867e-43	6800	8175
+adult 7v7 ~cond (lab design)	36413	8013	6458	1555	1.28540424852874e-36	7945	8175
+adult 7v7 ~run + cond	36413	10112	7885	2227	5.39021877634829e-60	8166	8175
+P12 2v2 ~cond	36413	45	0	45	0.0191945469603649	4	8175
+interaction P13 minus adult250917 (DESeq2 Wald; pos/neg are P13 minus adult)	36413	4702	246	4456	1.07063031475161e-22	4131	8175
+interaction P13 minus adult250917 (20-lib edgeR QL, lib; pos/neg are P13 minus adult)	36401	4395	175	4220	4.12359337375451e-12	3924	8169
+interaction P13 minus adult250917 (20-lib edgeR QL, TMM; pos/neg are P13 minus adult)	36401	4025	402	3623	3.05651354037108e-12	3576	8169
+30-lib edgeR QL a250917_minus_P13 (lib), adult minus young	36413	4599	4400	199	2.6872311148785e-12	4089	8175
+30-lib edgeR QL a260404_minus_P12 (lib), adult minus young	36413	2101	2101	0	2.94951118004917e-05	1824	8175
+30-lib edgeR QL a250917_minus_P13 (TMM), adult minus young	36413	4338	3847	491	1.41442868224982e-12	3788	8175
+30-lib edgeR QL a260404_minus_P12 (TMM), adult minus young	36413	240	233	7	0.000612336444849425	237	8175

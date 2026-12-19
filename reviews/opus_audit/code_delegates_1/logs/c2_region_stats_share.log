@@ -1,0 +1,45 @@
+Sat Dec 19 16:23:21 UTC 2026
+     type   lib       date  readable_cov   n_frag  cov_per_fragment
+ frag_all Ctrl1 2023-09-27   103395266.0 33116886            3.1221
+ frag_all Ctrl2 2024-01-03    90906348.0 21352632            4.2574
+ frag_all Ctrl3 2024-07-25    95522351.0 22849390            4.1805
+ frag_all Ctrl4 2024-07-25    89265553.0 21999180            4.0577
+ frag_all Ctrl5 2025-05-14    68849400.0 17229399            3.9960
+ frag_all Ctrl6 2025-05-14    68742258.0 15672806            4.3861
+ frag_all  Mut1 2023-09-27    76642522.0 21375443            3.5855
+ frag_all  Mut2 2024-01-03    68269984.0 17199874            3.9692
+ frag_all  Mut3 2024-07-25   132732836.0 31623225            4.1973
+ frag_all  Mut4 2024-07-25   110546598.0 26169346            4.2243
+ frag_all  Mut5 2025-05-14    64403714.0 15805112            4.0749
+ frag_all  Mut6 2025-05-14    57133364.0 13184932            4.3332
+frag_q30u Ctrl1 2023-09-27    87232634.0 27336093            3.1911
+frag_q30u Ctrl2 2024-01-03    72542387.0 17131517            4.2344
+frag_q30u Ctrl3 2024-07-25    69514590.0 17368201            4.0024
+frag_q30u Ctrl4 2024-07-25    65917983.0 16932039            3.8931
+frag_q30u Ctrl5 2025-05-14    57832491.0 14533092            3.9794
+frag_q30u Ctrl6 2025-05-14    56016904.0 12908821            4.3394
+frag_q30u  Mut1 2023-09-27    64622444.0 17703158            3.6503
+frag_q30u  Mut2 2024-01-03    58688266.0 14937770            3.9289
+frag_q30u  Mut3 2024-07-25    96068478.0 23896058            4.0203
+frag_q30u  Mut4 2024-07-25    81380905.0 20146909            4.0394
+frag_q30u  Mut5 2025-05-14    55044020.0 13603840            4.0462
+frag_q30u  Mut6 2025-05-14    47642064.0 11095099            4.2940
+frag_all per-date log2 mut/ctrl coverage-per-fragment: [ 0.2   -0.101  0.032  0.005] mean 0.034
+frag_q30u per-date log2 mut/ctrl coverage-per-fragment: [ 0.194 -0.108  0.03   0.004] mean 0.03
+     set frag                         scale  n_tested  median_lfc  frac_negative  ratio_of_sums_6v6  ratio_of_sums_mean_over_dates                    per_date
+ me3late  all     depth_fragcount(original)     15368      -0.206          0.698             -0.148                         -0.133 +0.058;-0.304;-0.126;-0.162
+ me3late  all readable_cov_share(corrected)     15368      -0.227          0.715             -0.167                         -0.167 -0.142;-0.203;-0.158;-0.167
+ me3ctrl  all     depth_fragcount(original)     15091      -0.201          0.686             -0.142                         -0.124 +0.087;-0.302;-0.127;-0.153
+ me3ctrl  all readable_cov_share(corrected)     15091      -0.220          0.700             -0.160                         -0.158 -0.113;-0.201;-0.159;-0.158
+ pcgenes  all     depth_fragcount(original)     19991      -0.199          0.681             -0.014                         -0.002 +0.152;-0.113;-0.000;-0.044
+ pcgenes  all readable_cov_share(corrected)     19991      -0.230          0.704             -0.037                         -0.036 -0.048;-0.012;-0.032;-0.050
+quietwin  all     depth_fragcount(original)     15000      -0.363          0.765             -0.157                         -0.147 +0.056;-0.334;-0.153;-0.158
+quietwin  all readable_cov_share(corrected)     15000      -0.389          0.780             -0.179                         -0.181 -0.144;-0.233;-0.185;-0.163
+ me3late q30u     depth_fragcount(original)     15337      -0.221          0.711             -0.159                         -0.146 +0.043;-0.318;-0.140;-0.170
+ me3late q30u readable_cov_share(corrected)     15337      -0.240          0.725             -0.176                         -0.176 -0.151;-0.210;-0.170;-0.175
+ me3ctrl q30u     depth_fragcount(original)     15062      -0.216          0.699             -0.153                         -0.137 +0.070;-0.315;-0.141;-0.161
+ me3ctrl q30u readable_cov_share(corrected)     15062      -0.232          0.712             -0.169                         -0.167 -0.124;-0.207;-0.170;-0.165
+ pcgenes q30u     depth_fragcount(original)     19790      -0.216          0.690             -0.023                         -0.013 +0.137;-0.127;-0.009;-0.052
+ pcgenes q30u readable_cov_share(corrected)     19790      -0.242          0.713             -0.045                         -0.043 -0.057;-0.019;-0.039;-0.056
+quietwin q30u     depth_fragcount(original)     14889      -0.383          0.780             -0.159                         -0.151 +0.054;-0.342;-0.164;-0.153
+quietwin q30u readable_cov_share(corrected)     14889      -0.406          0.792             -0.180                         -0.181 -0.140;-0.234;-0.194;-0.158

@@ -1,0 +1,23 @@
+start 2026-12-19T19:57:02Z
+cmd: conda run --prefix /home/ubuntu/miniconda3/envs/cooler python -I code/verify_cooler.py /data2/codex/work/scratch/opus_audit/astra_trans/counts
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/astra_trans/code/verify_cooler.py", line 12, in <module>
+    import numpy as np, cooler
+  File "/home/ubuntu/miniconda3/envs/cooler/lib/python3.12/site-packages/cooler/__init__.py", line 11, in <module>
+    from . import fileops, parallel
+  File "/home/ubuntu/miniconda3/envs/cooler/lib/python3.12/site-packages/cooler/parallel.py", line 48, in <module>
+    lock = Lock()
+           ^^^^^^
+  File "/home/ubuntu/miniconda3/envs/cooler/lib/python3.12/site-packages/multiprocess/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/cooler/lib/python3.12/site-packages/multiprocess/synchronize.py", line 175, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/home/ubuntu/miniconda3/envs/cooler/lib/python3.12/site-packages/multiprocess/synchronize.py", line 63, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+
+ERROR conda.cli.main_run:execute(47): `conda run python -I code/verify_cooler.py /data2/codex/work/scratch/opus_audit/astra_trans/counts` failed. (See above for error)
+exit 1
+end 2026-12-19T19:57:07Z

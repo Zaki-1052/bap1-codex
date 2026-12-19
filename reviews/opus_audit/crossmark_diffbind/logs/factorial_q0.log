@@ -1,0 +1,287 @@
+start 2026-12-19T20:16:26Z
+cmd: OMP_NUM_THREADS=1 conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/factorial.R /data2/codex/research/reviews/opus_audit/crossmark_diffbind q0
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+K27me3_inK27ac done
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+K27ac_inK27me3 done
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+ATAC_inK27ac done
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+ATAC_inK27me3 done
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+K27ac_inK27ac done
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+K27me3_inK27me3 done
+           analysis         arm n_tested    up  down up_over_down median_logFC
+             <char>      <char>    <int> <int> <int>        <num>        <num>
+ 1:  K27me3_inK27ac    D_full_g    17817  1659    69        24.04        0.621
+ 2:  K27me3_inK27ac   D_full_dg    17817  1691    77        21.96        0.602
+ 3:  K27me3_inK27ac    E_full_g    17817  1800    62        29.03        0.596
+ 4:  K27me3_inK27ac   E_full_dg    17817  2103    78        26.96        0.591
+ 5:  K27me3_inK27ac     E_tmm_g    17817   814   148         5.50        0.023
+ 6:  K27me3_inK27ac    E_tmm_dg    17817   951   185         5.14        0.024
+ 7:  K27me3_inK27ac     E_bg_dg    17817  2080    79        26.33        0.520
+ 8:  K27me3_inK27ac E_anchor_dg    17817  2603    56        46.48        0.811
+ 9:  K27ac_inK27me3    D_full_g    15125   713    40        17.82        0.271
+10:  K27ac_inK27me3   D_full_dg    15125  1088    48        22.67        0.309
+11:  K27ac_inK27me3    E_full_g    15125   295    20        14.75        0.276
+12:  K27ac_inK27me3   E_full_dg    15125  1176    51        23.06        0.296
+13:  K27ac_inK27me3     E_tmm_g    15125    30    15         2.00       -0.004
+14:  K27ac_inK27me3    E_tmm_dg    15125   285    93         3.06        0.009
+15:  K27ac_inK27me3     E_bg_dg    15125   380    64         5.94        0.071
+16:  K27ac_inK27me3 E_anchor_dg    15125  3095    29       106.72        0.567
+17:    ATAC_inK27ac    D_full_g    17956   667  1323         0.50        0.057
+18:    ATAC_inK27ac   D_full_dg    17956   788  1398         0.56        0.065
+19:    ATAC_inK27ac    E_full_g    17956   634  1213         0.52        0.058
+20:    ATAC_inK27ac   E_full_dg    17956   718  1313         0.55        0.065
+21:    ATAC_inK27ac     E_tmm_g    17956  1527  2347         0.65        0.015
+22:    ATAC_inK27ac    E_tmm_dg    17956  2555  3106         0.82        0.018
+23:    ATAC_inK27ac     E_bg_dg    17956    69   267         0.26        0.083
+24:   ATAC_inK27me3    D_full_g    15125  1134    38        29.84       -0.050
+25:   ATAC_inK27me3   D_full_dg    15125  1157    36        32.14       -0.044
+26:   ATAC_inK27me3    E_full_g    15125   781    17        45.94       -0.026
+27:   ATAC_inK27me3   E_full_dg    15125   806    17        47.41       -0.024
+28:   ATAC_inK27me3     E_tmm_g    15125   576    57        10.11       -0.043
+29:   ATAC_inK27me3    E_tmm_dg    15125   590    67         8.81       -0.043
+30:   ATAC_inK27me3     E_bg_dg    15125   643    33        19.48        0.017
+31:   K27ac_inK27ac    D_full_g    17956  1599  5983         0.27       -0.126
+32:   K27ac_inK27ac   D_full_dg    17956  2469  7168         0.34       -0.137
+33:   K27ac_inK27ac    E_full_g    17956  1333  5728         0.23       -0.126
+34:   K27ac_inK27ac   E_full_dg    17956  2337  6990         0.33       -0.136
+35:   K27ac_inK27ac     E_tmm_g    17956  4284  5489         0.78        0.028
+36:   K27ac_inK27ac    E_tmm_dg    17956  5836  6160         0.95        0.030
+37:   K27ac_inK27ac     E_bg_dg    17956   409  6875         0.06       -0.339
+38:   K27ac_inK27ac E_anchor_dg    17956  7223  5551         1.30        0.112
+39: K27me3_inK27me3    D_full_g    15126   414  3957         0.10       -0.268
+40: K27me3_inK27me3   D_full_dg    15126   715  5815         0.12       -0.262
+41: K27me3_inK27me3    E_full_g    15126   300  3069         0.10       -0.268
+42: K27me3_inK27me3   E_full_dg    15126   757  5830         0.13       -0.262
+43: K27me3_inK27me3     E_tmm_g    15126   804  1073         0.75       -0.005
+44: K27me3_inK27me3    E_tmm_dg    15126  2796  3063         0.91       -0.005
+45: K27me3_inK27me3     E_bg_dg    15126   237  3697         0.06       -0.317
+46: K27me3_inK27me3 E_anchor_dg    15126  2481  3368         0.74       -0.035
+           analysis         arm n_tested    up  down up_over_down median_logFC
+    frac_logFC_pos norm_offset_vs_full lab_up lab_down lab_up_recovered
+             <num>               <num>  <int>    <int>            <int>
+ 1:          0.793               0.000   1599       70             1585
+ 2:          0.782               0.000   1599       70             1561
+ 3:          0.794               0.000   1599       70             1535
+ 4:          0.793               0.000   1599       70             1599
+ 5:          0.513               0.557   1599       70              788
+ 6:          0.513               0.557   1599       70              923
+ 7:          0.770               0.068   1599       70             1583
+ 8:          0.861              -0.239   1599       70             1599
+ 9:          0.778               0.000    763       40              701
+10:          0.808               0.000    763       40              761
+11:          0.786               0.000    763       40              287
+12:          0.804               0.000    763       40              756
+13:          0.496               0.310    763       40               30
+14:          0.511               0.310    763       40              267
+15:          0.582               0.211    763       40              342
+16:          0.935              -0.251    763       40              763
+17:          0.592               0.000    619     1358              608
+18:          0.602               0.000    619     1358              614
+19:          0.594               0.000    619     1358              546
+20:          0.602               0.000    619     1358              578
+21:          0.527               0.062    619     1358              614
+22:          0.532               0.062    619     1358              619
+23:          0.625              -0.047    619     1358               69
+24:          0.446               0.000   1036       37             1028
+25:          0.453               0.000   1036       37             1028
+26:          0.470               0.000   1036       37              772
+27:          0.472               0.000   1036       37              797
+28:          0.448               0.026   1036       37              555
+29:          0.449               0.026   1036       37              567
+30:          0.519              -0.047   1036       37              614
+31:          0.396               0.000   1709     6086             1597
+32:          0.386               0.000   1709     6086             1705
+33:          0.396               0.000   1709     6086             1316
+34:          0.386               0.000   1709     6086             1708
+35:          0.521              -0.166   1709     6086             1709
+36:          0.523              -0.166   1709     6086             1709
+37:          0.203               0.211   1709     6086              407
+38:          0.575              -0.251   1709     6086             1709
+39:          0.220               0.000    414     4110              406
+40:          0.227               0.000    414     4110              412
+41:          0.219               0.000    414     4110              298
+42:          0.227               0.000    414     4110              413
+43:          0.495              -0.272    414     4110              414
+44:          0.496              -0.272    414     4110              414
+45:          0.182               0.068    414     4110              230
+46:          0.465              -0.239    414     4110              414
+    frac_logFC_pos norm_offset_vs_full lab_up lab_down lab_up_recovered
+    lab_down_recovered lab_sig_sign_flipped spearman_vs_lab_dConc
+                 <int>                <int>                 <num>
+ 1:                 69                    0                 0.958
+ 2:                 70                    0                 0.942
+ 3:                 58                    0                 0.949
+ 4:                 68                    0                 0.946
+ 5:                 70                    0                 0.944
+ 6:                 67                    0                 0.940
+ 7:                 62                    0                 0.944
+ 8:                 54                    0                 0.948
+ 9:                 40                    0                 0.991
+10:                 40                    0                 0.959
+11:                 20                    0                 0.985
+12:                 40                    0                 0.977
+13:                 15                    0                 0.978
+14:                 40                    0                 0.963
+15:                 40                    0                 0.970
+16:                 29                    0                 0.976
+17:               1310                    0                 0.997
+18:               1327                    0                 0.996
+19:               1167                    0                 0.997
+20:               1228                    0                 0.995
+21:               1350                    0                 0.992
+22:               1357                    0                 0.986
+23:                266                    0                 0.995
+24:                 34                    0                 0.994
+25:                 32                    0                 0.992
+26:                 15                    0                 0.974
+27:                 16                    0                 0.974
+28:                 22                    0                 0.982
+29:                 22                    0                 0.980
+30:                 14                    0                 0.985
+31:               5973                    0                 1.000
+32:               6084                    0                 0.999
+33:               5688                    0                 1.000
+34:               6085                    0                 0.999
+35:               5466                    0                 0.999
+36:               5906                    0                 0.999
+37:               6065                    0                 0.999
+38:               5494                    0                 0.999
+39:               3932                    0                 0.999
+40:               4102                    0                 0.998
+41:               3053                    0                 0.999
+42:               4110                    0                 0.998
+43:               1072                    0                 0.998
+44:               3004                    0                 0.997
+45:               3376                    0                 0.997
+46:               3234                    0                 0.997
+    lab_down_recovered lab_sig_sign_flipped spearman_vs_lab_dConc
+    variant        analysis            libsize n_peaks_ge20
+     <char>          <char>             <char>        <int>
+ 1:      q0  K27me3_inK27ac frag_autosomal_q15        13103
+ 2:      q0  K27me3_inK27ac frag_autosomal_all        13103
+ 3:      q0  K27me3_inK27ac             proper        13103
+ 4:      q0  K27me3_inK27ac          all_pairs        13103
+ 5:      q0  K27ac_inK27me3 frag_autosomal_q15        15105
+ 6:      q0  K27ac_inK27me3 frag_autosomal_all        15105
+ 7:      q0  K27ac_inK27me3             proper        15105
+ 8:      q0  K27ac_inK27me3          all_pairs        15105
+ 9:      q0    ATAC_inK27ac frag_autosomal_q15        17956
+10:      q0    ATAC_inK27ac frag_autosomal_all        17956
+11:      q0    ATAC_inK27ac             proper        17956
+12:      q0    ATAC_inK27ac          all_pairs        17956
+13:      q0   ATAC_inK27me3 frag_autosomal_q15        15125
+14:      q0   ATAC_inK27me3 frag_autosomal_all        15125
+15:      q0   ATAC_inK27me3             proper        15125
+16:      q0   ATAC_inK27me3          all_pairs        15125
+17:      q0   K27ac_inK27ac frag_autosomal_q15        17956
+18:      q0   K27ac_inK27ac frag_autosomal_all        17956
+19:      q0   K27ac_inK27ac             proper        17956
+20:      q0   K27ac_inK27ac          all_pairs        17956
+21:      q0 K27me3_inK27me3 frag_autosomal_q15        15126
+22:      q0 K27me3_inK27me3 frag_autosomal_all        15126
+23:      q0 K27me3_inK27me3             proper        15126
+24:      q0 K27me3_inK27me3          all_pairs        15126
+    variant        analysis            libsize n_peaks_ge20
+    median_my_minus_lab_dConc pearson_dConc pearson_Conc_ctrl
+                        <num>         <num>             <num>
+ 1:                   -0.0809        0.9893            0.9931
+ 2:                   -0.0763        0.9893            0.9931
+ 3:                   -0.0782        0.9893            0.9931
+ 4:                   -0.1640        0.9863            0.9930
+ 5:                   -0.0144        0.9897            0.9938
+ 6:                   -0.0204        0.9895            0.9938
+ 7:                   -0.0230        0.9895            0.9938
+ 8:                   -0.0164        0.9853            0.9935
+ 9:                    0.0027        0.9988            0.9979
+10:                    0.0074        0.9989            0.9979
+11:                    0.0088        0.9988            0.9979
+12:                    0.0252        0.9985            0.9979
+13:                    0.0139        0.9956            0.9945
+14:                    0.0181        0.9957            0.9945
+15:                    0.0055        0.9954            0.9945
+16:                    0.0402        0.9948            0.9945
+17:                    0.0021        0.9999            0.9963
+18:                   -0.0012        0.9999            0.9963
+19:                   -0.0030        0.9999            0.9963
+20:                    0.0193        0.9997            0.9962
+21:                    0.0039        0.9988            0.9919
+22:                    0.0093        0.9988            0.9919
+23:                    0.0078        0.9988            0.9919
+24:                   -0.0540        0.9982            0.9918
+    median_my_minus_lab_dConc pearson_dConc pearson_Conc_ctrl
+    median_ConcCtrl_offset lab_median_dConc my_median_dConc
+                     <num>            <num>           <num>
+ 1:                  0.314           0.6417          0.5459
+ 2:                  0.312           0.6417          0.5500
+ 3:                  0.311           0.6417          0.5478
+ 4:                  0.346           0.6417          0.4603
+ 5:                  0.129           0.2696          0.2494
+ 6:                  0.131           0.2696          0.2430
+ 7:                  0.131           0.2696          0.2400
+ 8:                  0.126           0.2696          0.2453
+ 9:                  0.016           0.0553          0.0574
+10:                  0.012           0.0553          0.0622
+11:                 -0.006           0.0553          0.0632
+12:                  0.023           0.0553          0.0805
+13:                  0.054          -0.0727         -0.0581
+14:                  0.049          -0.0727         -0.0541
+15:                  0.042          -0.0727         -0.0687
+16:                  0.033          -0.0727         -0.0330
+17:                  0.011          -0.1195         -0.1195
+18:                  0.016          -0.1195         -0.1229
+19:                  0.018          -0.1195         -0.1243
+20:                  0.039          -0.1195         -0.1026
+21:                  0.016          -0.2789         -0.2756
+22:                  0.013          -0.2789         -0.2700
+23:                  0.013          -0.2789         -0.2715
+24:                  0.050          -0.2789         -0.3325
+    median_ConcCtrl_offset lab_median_dConc my_median_dConc
+versions: DESeq2 1.46.0 edgeR 4.4.0 R R version 4.4.2 (2024-10-31) 
+exit 0
+end 2026-12-19T20:25:54Z

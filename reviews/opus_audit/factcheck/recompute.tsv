@@ -1,0 +1,68 @@
+id	where	stated	recomputed	status	source	note
+p99_H2AK119ub	R l.11	+8.49	+8.4900	MATCH	results/p99_other_marks.tsv	1 distinct values over 12 tracks
+p99_H3K27ac	R l.11	+33.71	+33.7100	MATCH	results/p99_other_marks.tsv	1 distinct values over 10 tracks
+p99_H3K27me3	R l.11	+25.08	+25.0800	MATCH	results/p99_other_marks.tsv	1 distinct values over 8 tracks
+offset_H3K27ac	R l.14-15	+0.16;-0.04;+0.35	+0.1553;-0.0416;+0.3455	MATCH	results/p99_other_marks_offsets.tsv	
+offset_H3K27me3	R l.14-15	+0.24;+0.16;+0.37	+0.2363;+0.1641;+0.3741	MATCH	results/p99_other_marks_offsets.tsv	
+offset_table_other	R l.110	+0.155;+0.236;+0.010	+0.1553;+0.2363;+0.0102	MATCH	results/p99_other_marks_offsets.tsv	
+ub_offset_mean	R l.13/109	-0.276	-0.2765	MATCH	results/lab_scale_effects.tsv	
+ub_offset_dates_table	R l.109	-0.299;-0.435;-0.170;-0.200	-0.2987;-0.4348;-0.1722;-0.2002	MISMATCH	results/lab_scale_effects.tsv (log2 of mean totals per date)	report row matches reviews/opus_redteam/results/claim1_gate_offsets.tsv (mean of per-library log2) for 2024-07-25 (-0.1695); the two differ only in the within-date averaging rule
+ub_offset_dates_gate	R l.109	-0.299;-0.435;-0.170;-0.200	-0.2987;-0.4348;-0.1695;-0.2001	MATCH	reviews/opus_redteam/results/claim1_gate_offsets.tsv	
+offset_fraction_control_classes	R l.13	+36;+58	+35.5789;+57.8001	MATCH	claim1_gate_offsets.tsv	
+depth_me3_only	R l.18/24/166; U l.60-65	-0.165	-0.1646	MATCH	results/date_effects.tsv	
+depth_quiet	R l.18/24/166; U l.60-65	-0.164	-0.1639	MATCH	results/date_effects.tsv	
+depth_active	R l.18/24/166; U l.60-65	+0.33	+0.3296	MATCH	results/date_effects.tsv	
+depth_flank	R l.18/24/166; U l.60-65	+0.161	+0.1614	MATCH	results/date_effects.tsv	
+depth_ub_other	R l.18/24/166; U l.60-65	+0.199	+0.1987	MATCH	results/date_effects.tsv	
+depth_quiet_inter	R l.18/24/166; U l.60-65	-0.126	-0.1265	MATCH	results/date_effects.tsv	
+depth_quiet_genic	R l.18/24/166; U l.60-65	-0.21	-0.2101	MATCH	results/date_effects.tsv	
+lab_vs_depth_ratio	R l.18	two to three times	me3_only:2.65;quiet:2.66;quiet_inter:3.20;quiet_genic:2.28	MATCH	lab_scale_effects + date_effects	range 2.3-3.2
+active_4of4	R l.24	+4	+4.0000	MATCH	results/date_effects.tsv	
+diffbind_depth	R l.19	+0.71;-0.51	+0.7111;-0.5118	MATCH	results/date_effects.tsv	
+diffbind_lab	R l.19	+0.44;-0.79	+0.4452;-0.7831	MISMATCH	lab_trace/results/date_effects.tsv (lab_rnorm)	
+panelD_ub	R l.25/112	+0.08;+0.46	+0.0762;+0.4560	MATCH	results/figure_panelD.tsv	
+panelD_ac	R l.25	-0.12;-0.42	-0.1203;-0.3822	MISMATCH	results/figure_panelD.tsv	most negative -0.416 at decile 9
+p12_canonical_ranges	R l.28	+0.42;+0.48;-0.38;-0.45	+0.4228;+0.4806;-0.3845;-0.4506	MATCH	temporal_order/results/heldout_summary.tsv	
+adult_canonical_ranges	R l.28	+0.83;+1.13;-1.02;-1.59	+0.8297;+1.1327;-1.0208;-1.5852	MATCH	heldout_summary.tsv	
+p12_fractions	R l.28/122	+46;+33	+45.6747;+32.8597	MATCH	heldout_summary.tsv	
+n_canonical	R l.28	+3650	+3647.1667	MATCH	heldout_summary.tsv	
+summit_profile	R l.26	extends 1-2 kb beyond summits	center:+0.249; flank:+0.417; mid:+0.479; far:+0.379	PARTLY	temporal_order/results/summit_zone_effects.tsv (center<150, flank 150-1000, mid 1000-2000, far 2000-3000 bp)	peaks at 1-2 kb, still +0.38 at 2-3 kb (window edge)
+me3_active_up_pairs	R l.34-37	+1.08;+1.33;+1.14;+0.99	+1.0815;+1.3317;+1.1375;+0.9912	MATCH	other_assays/results/class_overlay_pair_effects.tsv	
+me3_active_none_pairs	R l.34-37	+0.31;+0.94;+0.25;+0.40	+0.3122;+0.9439;+0.2532;+0.3968	MATCH	class_overlay_pair_effects.tsv	
+me3_active_means	R l.117	+1.14;+0.48	+1.1355;+0.4765	MATCH	class_overlay_pair_effects.tsv	
+me3_domain_pairs	R l.40	-0.25;-0.29;-0.09;-0.32	-0.2528;-0.2943;-0.0864;-0.3160	MATCH	other_assays/results/unit_effects.tsv	
+me3_classes	R l.116	-0.24;+0.56;+0.64;+0.06	-0.2374;+0.5548;+0.6410;+0.0547	MISMATCH	unit_effects.tsv	ov_up 0.5548 and quiet 0.0547 were double-rounded via other_assays README (+0.555, +0.055)
+me3_vs_quiet_scaled	R l.40/116	-0.29;-0.21	-0.2920;-0.2047	MISMATCH	other_assays/results/key_numbers.tsv	
+me3_share_pct	R l.40	+34;+29	+33.9300;+28.8100	MATCH	other_assays/results/share_change_pp.tsv	
+me3_region_sets	R l.40	-0.32;-0.34;-0.17	-0.3193;-0.3351;-0.1722	MATCH	results/me3_selection_check.tsv	like-for-like baseline (adult control peaks, same check) -0.320
+esc_me3_share	R l.41	-0.58;-0.36	-0.5815;-0.3548	MISMATCH	esc_control/results/pair_effects.tsv	
+esc_me3_rx	R l.41	-0.12;+0.23	-0.1231;+0.2265	MATCH	esc_control/results/pair_effects.tsv (log2_rx: fly spike with input term)	fly-only variant log2_fly [-0.431, -0.081]
+other_marks_table	R l.136-138	+0.84;+0.62;-0.04;-0.25;-0.04;-0.23	+0.8360;+0.6220;-0.0390;-0.2530;-0.0390;-0.2280	MATCH	results/lab_scale_other_marks.tsv	
+comparator_all_unmarked	R l.49	-0.001	-0.0006	MATCH	results/date_effects.tsv	
+comparators_inter_genic	R l.50-51	-0.04;+0.05	-0.0381;+0.0456	MATCH	results/date_effects.tsv	
+comparator_matched	R l.52-53	-0.15;+0.21	-0.1479;+0.2122	MATCH	compartment/matched_contrasts.tsv	
+comparator_density	R l.54	-0.33;-0.38	-0.3331;-0.3751	MATCH	lab_trace/results/heldout_density_summary.tsv	panel C bar spans split range -0.426 to -0.236
+unmarked_share_territory	R l.57	+49;+70	+48.8434;+69.8570	MATCH	results/igg_class_shares.tsv	
+igg_quiet_share	R l.58	+69	+68.8114	MATCH	results/igg_class_shares.tsv	
+igg_enrich_range	R l.58	+0.95;+1.37	+0.9503;+1.3709	MATCH	results/igg_class_shares.tsv	with quiet split, quiet_genic 0.942
+pure_background	R l.59	-0.004	-0.0035	MATCH	results/background_reference.tsv	
+signal_pool_range	R l.60	-0.57;+0.44	-0.5727;+0.4368	MATCH	key_numbers.tsv; results/igg_background_sweep.tsv	sweep continues to +0.71 at b=0.55 and +1.46 at b=0.60 (IgG-shape bound 0.66; mutant quiet_inter bound 0.60)
+esc_ub_contrast	R l.61	-0.44	-0.4391	MATCH	esc_control/results/contrasts.tsv	pairs [-0.427, -0.452]
+hox_ub	R l.62/119	-0.63;-0.45	-0.6320;-0.4448	MISMATCH	key_numbers.tsv	
+hox_ring1b	R l.62/119	-0.66;-0.34	-0.6554;-0.3429	MATCH	key_numbers.tsv	
+hox_me3	R l.62/119	-0.07	-0.0705	MATCH	key_numbers.tsv	
+ring1b_scaled	R l.120	-0.05;-0.34;-0.20;+0.40	-0.0510;-0.3429;-0.2028;+0.3973	MATCH	key_numbers.tsv	see reviews/opus_audit/settle_ctrl3: 2 of 4 RING1B 'mutants' show no Bap1 deletion
+hox_p12_me3_scaled	R l.101	-0.27;-0.10;-0.48	-0.2714;-0.0982;-0.4799	MATCH	results/hox_snr_check.tsv	
+hox_adult_me3_scaled	R l.101	-0.02	-0.0160	MATCH	results/hox_snr_check.tsv	
+p12_me3_weak_ip	R l.101	quiet +0.20 while every bound class falls	quiet:+0.196; me3_only:-0.339; bivalent:-0.135; ov_down:-0.360; active:+0.230; ub_other:+0.181; flank:+0.085; ov_up:+0.312; quiet by pair [0.031, -0.01, 0.423, 0.342]	MISMATCH	other_assays/results/unit_effects.tsv	active, ub_other, flank and ub-up rise; quiet +0.20 is carried by the 2024-12-06 pairs (2023-08-15 pairs ~0)
+quiet_distance	R l.65/113	+0.36;-0.29	+0.3640;-0.2848	MISMATCH	sensitivity/results/distance_summary.tsv (quiet_only_no_diffbind, intergenic)	
+panelB_vs_text	R l.90 / panel B	Beyond 5 kb the bins are unmarked chromatin	panel B intergenic 5-10kb +0.317, >500kb -0.235; quiet-only +0.364, -0.285	MISMATCH	sensitivity/results/distance_summary.tsv; factcheck/panelB_composition.tsv	see panelB_composition.tsv
+map_r	R l.66/114	+0.91;+0.96	+0.9096;+0.9639	MATCH	specific/results/regional_maps_correlations.tsv	
+map_variance_k4	R l.68	+38;+50	+37.7647;+49.6174	MATCH	reviews/opus_redteam/results/claim3_background_model.tsv	density only 28-31%; +all marks 49-59% (register '49-59%'); Opus spline 25-37% (logs/map_density_residual.log, U l.27)
+map_rna_own	R l.69/115	-0.05 (SE 0.05)	  map                    genes    n    coef     se | inter                all genes 4946 -0.1456 0.0365 | inter no own ub-up within 5 kb 3316 -0.0479 0.0519 | genic                all genes 9653 -0.3204 0.0427 | genic no own ub-up within 5 kb 7303 -0.3415 0.0556	MATCH	results/map_intergenic_rna_own.tsv	
+ecoli_ub	R l.71/121	+0.23;-0.08;+0.53	+0.2252;-0.0766;+0.5269	MATCH	spike/results/expansion/mark_summary.tsv	
+ecoli_me1	R l.72/121	-0.29;-0.30	-0.2921;-0.2984	MATCH	spike/results/expansion/date_differences.tsv	
+fig1J	R l.127	-0.45;-0.15;-0.46;-0.15	-0.4454;-0.1463;-0.4562;-0.1513	MATCH	lab_trace/results/region_stats.tsv	
+fig1M_median	R l.128	-0.48;-0.20	-0.4828;-0.1990	MATCH	lab_trace/results/region_stats.tsv	q30u median -0.216
+fig1M_pct_negative	R l.128	+87;+68	+87.1042;+68.0956	MATCH	lab_trace/results/region_stats.tsv	q30u 69%
+fig1M_aggregate	R l.128	-0.31;-0.01	-0.3122;-0.0129	MATCH	region_stats.tsv	depth_all gives -0.0015

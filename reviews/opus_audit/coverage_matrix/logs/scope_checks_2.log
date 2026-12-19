@@ -1,0 +1,102 @@
+command: /data2/codex/work/environments/astra/bin/python -I scope_checks_2.py
+[2026-12-19 19:25:58 UTC] start
+[2026-12-19 19:25:58 UTC] 1. MeCP2-GST DiffBind runs: sample columns
+MECP2_COUNTS	/data2/rs_256/workdir/DPA/MeCP2/260806_MeCP2_adult_filtered_final/260806_MeCP2_adult_filtered_final_normalized_counts.csv	n=14	S47ctrl1,S48mut1,S49ctrl2,S50mut2,S1ctrl1,S2mut1,S3ctrl2,S4mut2,S5ctrl3,S6mut3,S7ctrl4,S8mut4,S9ctrl5,S10mut5
+MECP2_COUNTS	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_ctrl_adultvsyoung/MeCP2_ctrl_adultvsyoung_normalized_counts.csv	n=15	P90ctrl1,P90ctrl2,adult_ctrl1,adult_ctrl2,adult_ctrl3,adult_ctrl4,adult_ctrl5,adult_ctrl6,P13_ctrl1,P13_ctrl2,P13_ctrl3,P13_ctrl4,P13_ctrl5,P12_ctrl1,P12_ctrl2
+MECP2_COUNTS	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_mut_adultvsyoung/MeCP2_mut_adultvsyoung_normalized_counts.csv	n=15	P90_mut1,P90_mut2,adult_mut1,adult_mut2,adult_mut3,adult_mut4,adult_mut5,adult_mut6,P13_mut1,P13_mut2,P13_mut3,P13_mut4,P13_mut5,P12_mut1,P12_mut2
+MECP2_SUMMARY	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/diffbind_samples_summary.txt	4 Samples, 173036 sites in matrix (464581 total): | ID Factor Condition Replicate Intervals | 1 P12ctrl1  MeCP2      ctrl         1    197727 | 2  P12mut1  MeCP2       mut         1    167813 | 3 P12ctrl2  MeCP2      ctrl         2    185668 | 4  P12mut2  MeCP2       mut         2    206591
+MECP2_SHEET	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/MeCP2_DiffBind_260323.csv	n=10	P13ctrl1,P13mut1,P13ctrl2,P13mut2,P13ctrl3,P13mut3,P13ctrl4,P13mut4,P13ctrl5,P13mut5
+MECP2_SHEET	/data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/MeCP2_DiffBind_260323_FILTERED_USED.csv	n=10	P13ctrl1,P13mut1,P13ctrl2,P13mut2,P13ctrl3,P13mut3,P13ctrl4,P13mut4,P13ctrl5,P13mut5
+[2026-12-19 19:25:58 UTC] 2. deepTools matrices: H2AK119ub sample labels
+MATRIX_SCAN	roots=['/data/rs_256/genomewide_plots', '/data2/rs_256/genomewide_plots']	matrices=127	with_H2AK119ub_labels=17	with_-ab_or_badagreement_labels=7
+MATRIX_FLAG	/data/rs_256/genomewide_plots/abullard_h2ak119ub_down/matrix_abullard_h2ak119ub_down.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+MATRIX_FLAG	/data/rs_256/genomewide_plots/abullard_h2ak119ub_invariant/matrix_abullard_h2ak119ub_invariant.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+MATRIX_FLAG	/data/rs_256/genomewide_plots/abullard_h2ak119ub_up/matrix_abullard_h2ak119ub_up.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+MATRIX_FLAG	/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blue_h2ak119ub_atac_down.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+MATRIX_FLAG	/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blues_h2ak119ub_atac_down.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+MATRIX_FLAG	/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_blues_h2ak119ub_atac_up.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+MATRIX_FLAG	/data/rs_256/genomewide_plots/heatmap_outputs/matrix_bullardaddis_h2ak119ub_atac_up.gz	H2AK119ubCtrl1-ab,H2AK119ubMut1-ab,H2AK119ubCtrl2-ab,H2AK119ubMut2-ab,H2AK119ubCtrl3-ab,H2AK119ubMut3-ab,H2AK119ubCtrl4-ab,H2AK119ubMut4-ab,H2AK119ubCtrl5ab,H2AK119ubMut5-ab,H2AK119ubCtrl6-ab,H2AK119ubMut6-ab
+[2026-12-19 19:25:59 UTC] 3. SEACR outputs by fragment class
+SEACR_DIR	/data/rs_256/workdir/seacr.aug12	entries=11	stringent_sort_beds=0
+SEACR_DIR	/data/rs_256/workdir/seacr.aug12.all.frag	entries=96	stringent_sort_beds=21
+SEACR_DIR	/data/rs_256/workdir/seacr.aug12.dedup	entries=11	stringent_sort_beds=0
+SEACR_DIR	/data/rs_256/workdir/seacr.aug12.all.frag.dedup	entries=11	stringent_sort_beds=0
+SEACR_DIR	/data2/rs_256/workdir/seacr.aug12	entries=11	stringent_sort_beds=0
+SEACR_DIR	/data2/rs_256/workdir/seacr.aug12.all.frag	entries=75	stringent_sort_beds=16
+SEACR_DIR	/data2/rs_256/workdir/seacr.aug12.dedup	entries=11	stringent_sort_beds=0
+SEACR_DIR	/data2/rs_256/workdir/seacr.aug12.all.frag.dedup	entries=11	stringent_sort_beds=0
+SEACR_MATCH	sorted_H2AK119ub_ctrl_1_early	all_frag_minus_blacklist=21692	lab_subtracted=21692	identical_first3cols=True
+SEACR_MATCH	sorted_H2AK119ub_ctrl_1_late	all_frag_minus_blacklist=23152	lab_subtracted=23152	identical_first3cols=True
+SEACR_MATCH	sorted_H2AK119ub_ctrl_4_late	all_frag_minus_blacklist=26680	lab_subtracted=26680	identical_first3cols=True
+PEAKFILES	Ring1B_instance.csv	rows=8	peak_names_with_sorted_prefix=8	peak_file_column_counts=[3, 6]
+PEAKFILES	K119ubsamples_instance.csv	rows=12	peak_names_with_sorted_prefix=0	peak_file_column_counts=[6]
+PEAKFILES	K27acsamples_instance.csv	rows=10	peak_names_with_sorted_prefix=0	peak_file_column_counts=[6]
+PEAKFILES	K27me3samples_instance.csv	rows=8	peak_names_with_sorted_prefix=0	peak_file_column_counts=[6]
+PEAKFILES	P12_K119ubsamples_instance.csv	rows=8	peak_names_with_sorted_prefix=0	peak_file_column_counts=[6]
+[2026-12-19 19:25:59 UTC] 4. P12 H2AK119ub sheet: BAM vs peak-file run identifiers
+P12SHEET	ctrl1	bam=index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam	peaks=230815index7P12ctrl1H2AK119ub_S11_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S39_L001	peak_run=S11_L004
+P12SHEET	mut1	bam=index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam	peaks=230815index8P12mut1H2AK119ub_S12_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S43_L001	peak_run=S12_L004
+P12SHEET	ctrl2	bam=index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam	peaks=230815index9P12ctrl2H2AK119ub_S13_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S40_L001	peak_run=S13_L004
+P12SHEET	mut2	bam=index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam	peaks=230815index10P12mut2H2AK119ub_S14_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S44_L001	peak_run=S14_L004
+P12SHEET	ctrl3	bam=index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam	peaks=_241206_index_25_Bap1_P12_ctrl_1_H2AK119ub_S25_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S41_L001	peak_run=S25_L004
+P12SHEET	mut3	bam=index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam	peaks=_241206_index_26_Bap1_P12_mut1_H2AK119ub_S26_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S45_L001	peak_run=S26_L004
+P12SHEET	ctrl4	bam=index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam	peaks=_241206_index_27_Bap1_P12_ctrl_2_H2AK119ub_S27_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S42_L001	peak_run=S27_L004
+P12SHEET	mut4	bam=index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam	peaks=_241206_index_28_Bap1_P12_mut_2_H2AK119ub_S28_L004_aligned_reads_treat.stringent.sort_subtracted.bed	bam_run=S46_L001	peak_run=S28_L004
+[2026-12-19 19:25:59 UTC] 5. kseq_test trimming rule
+KSEQ	17	int rd_len = atoi(argv[2]);
+KSEQ	28	int default_cut_index = 6;
+KSEQ	29	if(rd_len>=149 && rd_len<=151){
+KSEQ	30	default_cut_index = 100;
+KSEQ	31	}else if(rd_len>=74 && rd_len<=76){
+KSEQ	32	default_cut_index = 35;
+KSEQ	34	default_cut_index = 6;
+KSEQ	44	if(strlen(seq->seq.s)==rd_len){
+[2026-12-19 19:25:59 UTC] 6. investigations referenced by reviews (excluding opus_audit) and by FINDINGS.md
+INVMAP	acquisition	FINDINGS_links=7	reviews=acquisition,audit_methylation,audit_primary,em_alternatives,final,match_audit,mixture_critique,strand_audit
+INVMAP	architecture	FINDINGS_links=4	reviews=architecture,mixture_critique,strand_biology
+INVMAP	assay_model	FINDINGS_links=2	reviews=audit_methylation,final,stage
+INVMAP	assay_qc	FINDINGS_links=3	reviews=design,em_alternatives,final
+INVMAP	asymmetry	FINDINGS_links=1	reviews=none
+INVMAP	cell_identity	FINDINGS_links=2	reviews=cell_identity
+INVMAP	cerebellar_dnmt	FINDINGS_links=1	reviews=none
+INVMAP	cohorts	FINDINGS_links=7	reviews=acquisition,age_transfer,audit_primary,em_alternatives,final,match_audit,mixture_critique,strand_audit
+INVMAP	composition	FINDINGS_links=2	reviews=acquisition,alternatives,design,dyads,mixture_critique
+INVMAP	contacts	FINDINGS_links=7	reviews=alternatives,audit_contacts,audit_methylation,final
+INVMAP	counts	FINDINGS_links=3	reviews=audit_methylation,dyads,em_alternatives,em_strands,final
+INVMAP	development	FINDINGS_links=2	reviews=design
+INVMAP	direction	FINDINGS_links=2	reviews=age_transfer,audit_primary,direction,em_alternatives,em_strands,integrated,match_audit,mixture_critique,strand_audit,strand_biology
+INVMAP	dyads	FINDINGS_links=4	reviews=audit_methylation,dyads
+INVMAP	em_strands	FINDINGS_links=2	reviews=age_transfer,audit_primary,em_alternatives,em_strands,final,match_audit,strand_biology
+INVMAP	evoc_strands	FINDINGS_links=6	reviews=age_transfer,audit_primary,em_alternatives,em_strands,evoc_chemistry,final,integrated,strand_biology
+INVMAP	evoc_support	FINDINGS_links=3	reviews=final
+INVMAP	four_dna	FINDINGS_links=1	reviews=none
+INVMAP	fragments	FINDINGS_links=1	reviews=final,histone_overlap,opus_redteam
+INVMAP	granule_dna	FINDINGS_links=3	reviews=age_transfer,final
+INVMAP	inside_genes	FINDINGS_links=1	reviews=none
+INVMAP	kinetics	FINDINGS_links=1	reviews=acquisition
+INVMAP	lineage	FINDINGS_links=1	reviews=opus_redteam
+INVMAP	local_rna	FINDINGS_links=1	reviews=none
+INVMAP	long_genes	FINDINGS_links=7	reviews=final,integrated,long_genes
+INVMAP	masking	FINDINGS_links=6	reviews=acquisition,final,histone_overlap,ring_dna,strand_biology
+INVMAP	nanopore	FINDINGS_links=1	reviews=mixture_critique,strand_biology
+INVMAP	noncg	FINDINGS_links=3	reviews=audit_contacts,audit_methylation,final,gst
+INVMAP	nsd_check	FINDINGS_links=1	reviews=none
+INVMAP	nuclear	FINDINGS_links=4	reviews=audit_contacts,final
+INVMAP	perturbation_rna	FINDINGS_links=5	reviews=none
+INVMAP	polycomb	FINDINGS_links=10	reviews=final,merged_genes,opus_factcheck
+INVMAP	progression	FINDINGS_links=4	reviews=em_alternatives,stage
+INVMAP	regulatory_dna	FINDINGS_links=6	reviews=audit_primary,em_strands,final,integrated,match_audit,opus_factcheck
+INVMAP	ring_dna	FINDINGS_links=4	reviews=acquisition,final,gu_critique,ring_dna
+INVMAP	rna	FINDINGS_links=7	reviews=audit_contacts,final,opus_factcheck,rna
+INVMAP	sequence	FINDINGS_links=4	reviews=age_transfer,audit_primary,em_alternatives,gu_critique,match_audit,sequence,strand_audit,strand_biology
+INVMAP	spatial	FINDINGS_links=7	reviews=alternatives,audit_methylation,dyads,final
+INVMAP	specificity	FINDINGS_links=1	reviews=alternatives
+INVMAP	state_mixture	FINDINGS_links=2	reviews=mixture_critique
+INVMAP	temporal_order	FINDINGS_links=0	reviews=opus_freshread,opus_redteam
+INVMAP	tet_reference	FINDINGS_links=1	reviews=age_transfer,strand_biology,tet_legacy
+INVMAP	trajectory	FINDINGS_links=0	reviews=none
+INVMAP	ub_composition	FINDINGS_links=0	reviews=opus_fable,opus_factcheck,opus_freshread,opus_redteam
+INVMAP	valleys	FINDINGS_links=4	reviews=gu_critique
+INVMAP	variant	FINDINGS_links=1	reviews=final
+[2026-12-19 19:26:00 UTC] done
+exit=0

@@ -1,0 +1,119 @@
+DiffBind 3.16.0 
+$minOverlap
+[1] 2
+
+$score
+DBA_SCORE_NORMALIZED
+
+$bLog
+[1] FALSE
+
+$fragmentSize
+DBA$config$fragmentSize
+
+$summits
+[1] 200
+
+$filter
+[1] 1
+
+$bRemoveDuplicates
+[1] FALSE
+
+$bScaleControl
+[1] TRUE
+
+$bSubControl
+is.null(DBA$greylist)
+
+$mapQCth
+DBA$config$mapQCth
+
+$minCount
+[1] 0
+
+$bUseSummarizeOverlaps
+[1] TRUE
+
+$readFormat
+DBA_READS_DEFAULT
+
+$bParallel
+DBA$config$RunParallel
+
+$DBA
+
+
+$method
+DBA$config$AnalysisMethod
+
+$normalize
+DBA_NORM_DEFAULT
+
+$library
+DBA_LIBSIZE_DEFAULT
+
+$background
+[1] FALSE
+
+$spikein
+[1] FALSE
+
+$offsets
+[1] FALSE
+
+$libFun
+mean
+
+$bRetrieve
+[1] FALSE
+
+$...
+
+
+$DBA
+
+
+$method
+DBA$config$AnalysisMethod
+
+$design
+
+
+$bBlacklist
+DBA$config$doBlacklist
+
+$bGreylist
+DBA$config$doGreylist
+
+$bRetrieveAnalysis
+[1] FALSE
+
+$bReduceObjects
+[1] TRUE
+
+$bParallel
+DBA$config$RunParallel
+
+$minMembers
+[1] 3
+
+$categories
+c(DBA_TISSUE, DBA_FACTOR, DBA_CONDITION, DBA_TREATMENT)
+
+$minOverlap
+[1] 2
+
+$config
+data.frame(AnalysisMethod = DBA_DESEQ2, th = 0.05, DataType = DBA_DATA_GRANGES, 
+    RunParallel = TRUE, minQCth = 15, fragmentSize = 125, bCorPlot = FALSE, 
+    reportInit = "DBA", bUsePval = FALSE, design = TRUE, doBlacklist = TRUE, 
+    doGreylist = TRUE)
+
+$bRemoveM
+[1] TRUE
+
+$bRemoveRandom
+[1] TRUE
+
+

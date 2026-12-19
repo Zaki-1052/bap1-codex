@@ -1,0 +1,8 @@
+cmd: /data2/codex/work/environments/astra/bin/python code/track_totals.py
+start 2026-12-19T16:19:31.457654+00:00
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/offset_consumers/code/track_totals.py", line 48, in <module>
+    assert abs(v.astype("f8").mean() - qc[i19, 3]) < 1e-4 * max(1, qc[i19, 3]), (r.track, v.mean(), qc[i19, 3])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('P12_ac_ctrl_230815_1', np.float32(1.1365812), np.float64(0.5989124489676323))
+exit 1

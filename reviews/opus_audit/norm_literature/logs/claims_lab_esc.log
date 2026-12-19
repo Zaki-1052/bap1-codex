@@ -1,0 +1,44 @@
+### Parmar 2025 PMC12500107 normalization
+  > (D) Normalized counts for the Nav1 mRNA in RNAseq analysis of nuclei isolated from the early and late mouse cerebellum.
+  > Normalization and adjusted p-value computed by DESeq2 [ 25 ] (n = 2).
+  > (F) DESeq2 normalized counts and adjusted p-value for the Insm1 mRNA as detected by RNAseq analysis of nuclei isolated from the early and late mouse cerebellum (n = 2).
+  > (G) Genome-wide aggregate heatmaps generated using deepTools [ 26 ] depicting normalized H2AK119ub CUT&RUN from the early and late mouse cerebellum.
+  > We verified that antibodies to several of these modifications detected the appropriate modified nucleosomes from a panel spiked into experiments using cerebellar nuclei as input ( S1A Fig ).
+  > To account for slight differences in sequencing depth, we developed a percentile-based normalization method which was conceptually similar to previous approaches for RNAseq [ 60 ] and ChIPseq [ 61 ].
+  > After excluding a blacklist of 272 putative alignment artifacts, the algorithm identified local maxima in.bigwig files and recorded their heights.
+  > Data from one sample were then scaled by multiplying the height of every 50 bp bin by the ratio of the 99 th percentile local maxima between the samples ( S1C Fig ).
+  > Tracks depicting normalized H2Aub CUT&RUN data in four biological replicates of mouse cerebellum at the early and late timepoints (together constituting the eight data sets we went on to analyze genome-wide) demonstrated excellent agreement, across replicates and time points ( S2A - S2C Fig ).
+  > Using deepTools [ 26 ], we generated genome-wide aggregate heatmaps depicting normalized H2Aub data centered around loci harboring both marks at P12 ( Fig 1G ) or at 3 months ( Fig 1H ).
+  > Heatmaps depicting normalized H2Aub data centered on these three classes of loci—unchanged, significantly up or significantly down—accorded with predictions from the DiffBind output and established the foundation for subsequent analyses of other histone modifications within regions exhibiting distinct patterns of developmental H2Aub deposition ( Fig 2D ). 10.1371/journal.pgen.1011843.g002 Fig 2 H2AK119ub is bidirectionally dynamic within cis-regulatory elements during neurodevelopment.
+  > (B) Volcano plot depicting H2AK119ub abundance, as detected in normalized CUT&RUN data from early and late cerebellum, within SEACR-defined consensus peak regions.
+  > (D) Heatmaps depicting normalized H2AK119ub CUT&RUN data in the early and late cerebellum centered around loci with unchanged, increased or decreased H2AK119ub, as defined by DiffBind.
+  > To visualize this effect, we used the MACS2 narrow algorithm to identify peak summits in H3K27me3 CUT&RUN data before generating heatmaps depicting normalized H2Aub data centered around these peaks.
+### Fursova 2021 PMC8091973 calibration
+  > Furthermore, failure to constrain pervasive H2AK119ub1 compromises Polycomb complex occupancy at a subset of Polycomb target genes, which leads to their derepression, providing a potential molecular rationale for why the BAP1 ortholog in Drosophila has been characterized as a Polycomb group gene.
+  > In line with previous observations in BAP1 knockout mouse ESCs and human cancer cell lines ( Wang et al. 2018 ; Campagne et al. 2019 ; He et al. 2019 ; Kolovos et al. 2020 ), Western blot analysis showed that H2AK119ub1 levels were markedly increased following BAP1 removal, whereas H2BK120ub1 was unaffected ( Fig. 1 B).
+  > ( A ) Western blot analysis for BAP1 and other subunits of the PR-DUB complex (ASXL1 and FOXK1) in untreated (UNT) and OHT-treated (OHT) Bap1 fl/fl ESCs.
+  > ( B ) Western blot analysis ( left panel) and quantification ( right panel) of H2AK119ub1 and H2BK120ub1 levels relative to histone H3 in untreated and OHT-treated Bap1 fl/fl ESCs.
+  > ( D ) Box plots comparing log 2 fold changes in H2AK119ub1 cChIP-seq signal at gene regulatory elements (enhancers and promoters), gene bodies, and intergenic regions in Bap1 fl/fl ESCs following OHT treatment.
+  > ( E ) Box plots comparing log 2 fold changes in H2AK119ub1 cChIP-seq signal following OHT treatment in Bap1 fl/fl ESCs across different chromatin states derived from unsupervised genome segmentation using ChromHMM.
+  > To achieve this, we carried out calibrated ChIP-seq (cChIP-seq) for H2AK119ub1 before and after removal of BAP1.
+  > S2C ), with higher initial levels of H2AK119ub1 likely accounting for the smaller apparent fold changes following BAP1 removal ( Fig. 1 E).
+  > Therefore, we carried out calibrated nuclear RNA sequencing (cnRNA-seq) in our conditional BAP1 knockout cells.
+  > Of these, 2828 genes (∼20% of all expressed genes) were significantly reduced by at least 1.5-fold, indicating that BAP1 plays a broad role in promoting gene expression.
+  > ( A ) MA plots showing log 2 fold changes in gene expression (cnRNA-seq) in Bap1 fl/fl , PRC1 CPM ;Bap1 fl/fl , and PRC1 CPM ESCs following OHT treatment.
+  > Significant gene expression changes ( P -adj < 0.05 and >1.5-fold) for a custom nonredundant set of refGene genes ( n = 20,633) are shown in red.
+### Parmar S1 figure legend (spike panel)
+  > We verified that antibodies to several of these modifications detected the appropriate modified nucleosomes from a panel spiked into experiments using cerebellar nuclei as input ( S1A Fig ).
+  > Evaluation of antibody specificity The specificity of several antibodies used in this study could be directly evaluated using the CUTANA K-MetStat panel, which includes modified nucleosomes bound to magnetic beads, each harboring a specific barcode sequence.
+  > This collection of modified nucleosomes was then added to CUT&RUN experiments.
+  > (XLSX) S1 Fig Percentile-based normalization of specific CUT&RUN data.
+### Fursova cChIP methods
+  > Human HEK293T cells used for spike-in calibration of cChIP-seq were grown at 37°C and 5% CO 2 in Dulbecco's modified Eagle medium (DMEM) supplemented with 10% fetal bovine serum (Labtech), 2 mM L-glutamine (Life Technologies), 1× penicillin/streptomycin (Life Technologies), and 0.5 mM β-mercaptoethanol (Life Technologies).
+  > Drosophila S2 (SG4) cells used for spike-in calibration of native cChIP-seq, cnRNA-seq, and cATAC-seq were grown adhesively at 25°C in Schneider's Drosophila medium (Life Technologies), supplemented with 1× penicillin/streptomycin (Life Technologies) and 10% heat-inactivated fetal bovine serum (Labtech).
+  > Cross-linked ESCs were mixed with 2 × 10 6 human HEK293T cells, which have been similarly double-cross-linked, and incubated in lysis buffer (50 mM HEPES at pH 7.9, 140 mM NaCl, 1 mM EDTA, 10% glycerol, 0.5% NP40, 0.25% Triton X-100, 1× PIC [Roche]) for 10 min at 4°C.
+  > Cross-linked ESCs were mixed with 2 × 10 6 human HEK293T cells, which have been similarly single-cross-linked, and then incubated in FA-lysis buffer (50 mM HEPES at pH 7.9, 150 mM NaCl, 2 mM EDTA, 0.5 mM EGTA, 0.5% NP40, 0.1% sodium deoxycholate, 0.1% SDS, 10 mM NaF, 1 mM AEBSF, 1× PIC) for 10 min at 4°C.
+  > Matched input samples (10% of original ChIP reaction) were treated identically.
+  > The following day, ChIP samples and inputs were incubated with Proteinase K (Sigma) for at least 1.5 h at 56 o C and purified using a ChIP DNA Clean and Concentrator kit (Zymo Research). cChIP-seq libraries for both ChIP and Input samples were prepared using a NEBNext Ultra II DNA library preparation kit for Illumina, following the manufacturer's guidelines.
+  > Briefly, 5 × 10 7 mouse ESCs (untreated and OHT-treated) were mixed with 2 × 10 7 Drosophila SG4 cells in 1× PBS.
+  > Calibrated nuclear RNA sequencing (cnRNA-seq) For cnRNA-seq, 1 × 10 7 ESCs (untreated and OHT-treated) were mixed with 4 × 10 6 Drosophila SG4 cells in 1× PBS.
+  > To quantitate the consistency of spike-in cell mixing for each individual sample, a small aliquot of nuclei was saved to isolate genomic DNA using phenol-chloroform extraction.
+  > First, 1 × 10 7 ESCs (untreated and OHT-treated) were mixed with 4 × 10 6 Drosophila SG4 cells in 1× PBS and then lysed in 1 mL of HS lysis buffer (50 mM KCl, 10 mM MgSO 4 .7H 2 0, 5 mM HEPES, 0.05% NP40 [IGEPAL CA630], 1 mM PMSF, 3 mM DTT, 1× PIC [Roche]) for 1 min at room temperature.

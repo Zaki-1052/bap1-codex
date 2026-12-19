@@ -1,0 +1,126 @@
+START 2026-12-19T19:34:22Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/inspect_rds.R
+DiffBind 3.16.0 
+===== P12 /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/diffbind_object.rds 
+4 Samples, 164974 sites in matrix:
+        ID Factor Condition Replicate    Reads FRiP
+1 P12ctrl1  MeCP2      ctrl         1 21229555 0.14
+2  P12mut1  MeCP2       mut         1 16116506 0.12
+3 P12ctrl2  MeCP2      ctrl         2 17956644 0.13
+4  P12mut2  MeCP2       mut         2 17362403 0.12
+
+Design: [~Condition] | 1 Contrast:
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       2   ctrl        2         0
+summits: 200  minOverlap: 2 
+config fields:
+List of 15
+ $ AnalysisMethod: chr "DESeq2"
+ $ bUsePval      : logi FALSE
+ $ th            : num 0.05
+ $ design        : logi TRUE
+ $ DataType      : num 2
+ $ minQCth       : num 15
+ $ mapQCth       : num 15
+ $ NA            : NULL
+ $ doBlacklist   : logi TRUE
+ $ doGreylist    : logi TRUE
+ $ NA            : NULL
+ $ NA            : NULL
+ $ fragmentSize  : num 125
+ $ NA            : NULL
+ $ bCorPlot      : logi FALSE
+norm:
+List of 1
+ $ DESeq2:List of 11
+  ..$ bSubControl: logi TRUE
+  ..$ filter.val : num 1
+  ..$ filter.fun :function (..., na.rm = FALSE)  
+  ..$ lib.method : chr "full"
+  ..$ background : logi FALSE
+  ..$ lib.calc   : chr "Full library"
+  ..$ lib.sizes  : num [1:4] 21229555 16116506 17956644 17362403
+  ..$ norm.method: chr "lib"
+  ..$ norm.calc  : chr "Library size"
+  ..$ lib.fun    :function (x, ...)  
+  ..$ norm.facs  : num [1:4] 1.169 0.887 0.988 0.956
+design: ~Condition 
+contrast 1 : mut vs ctrl 
+n sites 164974  FDR<0.05: 0  FDR<0.1: 0  min FDR: 0.9999337 
+libsizes:
+        ID Condition
+1 P12ctrl1      ctrl
+2  P12mut1       mut
+3 P12ctrl2      ctrl
+4  P12mut2       mut
+  P12ctrl1    P12mut1   P12ctrl2    P12mut2 
+"21229555" "16116506" "17956644" "17362403" 
+===== P13 /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/diffbind_meCP2_object.rds 
+10 Samples, 93156 sites in matrix:
+         ID    Factor Condition Replicate    Reads FRiP
+1  P13ctrl1 MeCP2_5mC      ctrl         1 10473219 0.06
+2   P13mut1 MeCP2_5mC       mut         1  9453617 0.06
+3  P13ctrl2 MeCP2_5mC      ctrl         2  9389360 0.06
+4   P13mut2 MeCP2_5mC       mut         2 10410137 0.05
+5  P13ctrl3 MeCP2_5mC      ctrl         3  9644411 0.06
+6   P13mut3 MeCP2_5mC       mut         3  9782231 0.06
+7  P13ctrl4 MeCP2_5mC      ctrl         4  8424259 0.06
+8   P13mut4 MeCP2_5mC       mut         4  8390686 0.06
+9  P13ctrl5 MeCP2_5mC      ctrl         5 10055448 0.07
+10  P13mut5 MeCP2_5mC       mut         5 11506050 0.05
+
+Design: [~Condition] | 1 Contrast:
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       5   ctrl        5         0
+summits: 200  minOverlap: 2 
+config fields:
+List of 15
+ $ AnalysisMethod: chr "DESeq2"
+ $ bUsePval      : logi FALSE
+ $ th            : num 0.05
+ $ design        : logi TRUE
+ $ DataType      : num 2
+ $ minQCth       : num 15
+ $ mapQCth       : num 15
+ $ NA            : NULL
+ $ doBlacklist   : logi TRUE
+ $ doGreylist    : logi TRUE
+ $ NA            : NULL
+ $ NA            : NULL
+ $ fragmentSize  : num 125
+ $ NA            : NULL
+ $ bCorPlot      : logi FALSE
+norm:
+List of 1
+ $ DESeq2:List of 11
+  ..$ bSubControl: logi TRUE
+  ..$ filter.val : num 1
+  ..$ filter.fun :function (..., na.rm = FALSE)  
+  ..$ lib.method : chr "full"
+  ..$ background : logi FALSE
+  ..$ lib.calc   : chr "Full library"
+  ..$ lib.sizes  : num [1:10] 10473219 9453617 9389360 10410137 9644411 ...
+  ..$ norm.method: chr "lib"
+  ..$ norm.calc  : chr "Library size"
+  ..$ lib.fun    :function (x, ...)  
+  ..$ norm.facs  : num [1:10] 1.074 0.969 0.963 1.067 0.989 ...
+design: ~Condition 
+contrast 1 : mut vs ctrl 
+n sites 93156  FDR<0.05: 0  FDR<0.1: 0  min FDR: 0.3828666 
+libsizes:
+         ID Condition
+1  P13ctrl1      ctrl
+2   P13mut1       mut
+3  P13ctrl2      ctrl
+4   P13mut2       mut
+5  P13ctrl3      ctrl
+6   P13mut3       mut
+7  P13ctrl4      ctrl
+8   P13mut4       mut
+9  P13ctrl5      ctrl
+10  P13mut5       mut
+  P13ctrl1    P13mut1   P13ctrl2    P13mut2   P13ctrl3    P13mut3   P13ctrl4 
+"10473219"  "9453617"  "9389360" "10410137"  "9644411"  "9782231"  "8424259" 
+   P13mut4   P13ctrl5    P13mut5 
+ "8390686" "10055448" "11506050" 
+
+EXIT 0 2026-12-19T19:35:07Z

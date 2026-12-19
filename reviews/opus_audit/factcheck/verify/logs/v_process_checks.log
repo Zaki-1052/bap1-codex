@@ -1,0 +1,65 @@
+2026-12-19T19:39:58Z
+python -B code/v_process_checks.py
+## md5 of audited documents now
+OPUS_REPORT.md 48178eeff3ed25d83afef2f2b2142834
+investigations/ub_composition/README.md 5f1544c4cb215dd11d08fa3fa49d95aa
+investigations/ub_composition/REPRODUCE.md 6277412402bf65b5ec83d5686cdd5871
+OPUS_HANDOFF.md 7560b16ea4a1daf6ffb75a9510668d7e
+memory/hypotheses.md 9a86a49cdda7977524e5efc3df6fd271
+
+## FC5 Fable count
+advice-log table rows: 8 | numbers: ['1', '2', '3', '4', '5', '6', '7', '8']
+row 8: | 8 | about 14:28 | O5 IgG background results | Keep only the background-shape sentence. Keep the IgG megabase and genotype inference out of the report, because the tracks may come from a November 2022 CDH1 experiment. The −0.57 row measures the domains' share
+report l.198: - **Fable 5.2** was consulted seven times: at takeover, after the first numbers, after O3, after the red team, twice during consolidation, and on whether to run another test. [Advice log](reviews/opus
+handoff: ['Session log: 736 assistant turns on `claude-opus-5-5`; 16 turns between 14:52 and 15:23 UTC ran on `claude-opus-4-8` (waits, one Slack read, a link check, a figure view; no analysis or edits). Advisor']
+register: - *Correction to the H3K27me3 reading (13:51 UTC; Fable).* Withdrawn: "H3K27me3 clearly falls/relocates from Polycomb domains" and "the lab scale hides the H3K27me3 domain loss". In Conway's ESC libraries the H3K27me3 domain share fell −0.58 and −0.36 while fly-calibrated domain levels changed −0.12 and +0.23 ([esc_control pair 
+register: - *Revision of O5 and of the signal-versus-background crux (14:31 UTC; Fable consultation 8).* [Check](../investigations/ub_composition/logs/background_reference.log).
+['- **Superseded wording.** "Whether unmarked reads are signal or background decides it" and "an IgG control would settle it". An IgG control gives the background\'s shape; its amount needs a yield refer']
+
+## FC6 process statements
+[F]-tagged entries in novelty note (raw tag count): 17 | distinct first-author tokens: ['Campagne', 'Conway', 'Egan', 'Fursova', 'Kang', 'Kolovos', 'Lovén', 'Oocytes', 'Parmar', 'Reske', 'The', 'Wang']
+full-text XML copies in literature scratch: 10 ['PMC13153255.xml', 'PMC3505597.xml', 'PMC5119738.xml', 'PMC6055231.xml', 'PMC6341105.xml', 'PMC7178746.xml', 'PMC7462075.xml', 'PMC8091973.xml', 'PMC8428331.xml', 'parmar.xml']
+report l.149: The closest prior work is the lab's own manuscript. Beyond it, a delegated scan consulted 42 sources and opened 40, 15 of them in full ([literature/opus_novelty.md](literature/opus_novelty.md), with queries and the access level of
+ README.md                   |   2 +
+ literature/README.md        |   2 +
+ memory/hypotheses.md        | 120 ++++++++++++++++++++++++++++++++++++++++++++
+ memory/opus_instructions.md |  17 +++++++
+ 4 files changed, 141 insertions(+)
+
+delegated folders in ub_composition: ['esc_control', 'lab_trace', 'other_assays', 'sensitivity', 'specific', 'spike', 'verify'] | reviews: ['opus_factcheck', 'opus_freshread', 'opus_redteam'] | total 10
+compartment/ has README: False
+polycomb: ['The original adult H3K27me3 reads corroborate the distinction between change and eventual signal. The date-adjusted model supports increases at 1,897/4,752 sites. At 1,685 of those 1,897, the endpoint is still lower than']
+
+## FC7 IgG sweep bound
+control bound 0.6616 quiet_inter | mutant bound 0.6077 quiet_inter
+b=0.5: domains-minus-quiet +0.437
+b=0.55: domains-minus-quiet +0.710
+b=0.6: domains-minus-quiet +1.456
+b=0.605: domains-minus-quiet +1.614
+b=0.607: domains-minus-quiet +1.687
+report l.60:      - Expressed instead as the domains' share of the signal pool, background models give anything from −0.57 to +0.44, depending on the fractions assumed ([O5](memory/hypotheses.md)).
+
+## FC9 README / REPRODUCE / manifests
+README l.4: Opus 5.5 investigation, December 19, 2026. Rerun guide: [REPRODUCE.md](REPRODUCE.md). Questions O1–O3 in the [hypothesis register](../../memory/hypotheses.md#opus-55-overnight-continuation-session-4632e8ff-from-1000-utc-dec-19). Predictions for O1 were recorde
+README l.80: | Other marks as specificity controls | megabase pattern absent from H3K27ac (r −0.15), H3K27me1 (−0.50) and H3K4me3 (not reproducible) | [specific/](specific/README.md) |
+README l.86: * The pooled domain-minus-quiet null (−0.001) averages opposite contrasts in A and B. I sent this pooled statement to Zara at 10:53 before the stratified results; the final handoff message will correct it.
+README l.100: 3. An IgG or no-antibody CUT&RUN from the same preparations, to measure the background component that shares cannot separate.
+README l.111: | [reviews/opus_redteam/](../../reviews/opus_redteam/README.md) | The E. coli carry-over "points the other way" from the lab scale (+0.50 per date) | Superseded. The H3K27me3 control mark gave −0.29/−0.30, so equal input between genotypes fails and the carry-o
+REPRODUCE l.2: # Rerunning the H2AK119ub composition study (Opus O1–O3)
+manifests mentioning the 2023 IgG tracks: []
+fable row 5 response mentions: True
+exit 0
+2026-12-19T19:39:59Z
+2026-12-19T19:40:31Z
+python -B code/v_process_checks.py (rerun: sweep evaluated up to the mutant bound)
+## FC7 IgG sweep bound
+control bound 0.6616 quiet_inter | mutant bound 0.6077 quiet_inter
+b=0.50000: domains-minus-quiet +0.437 (mut quiet_inter signal 0.08653, mut quiet_genic 0.0986)
+b=0.55000: domains-minus-quiet +0.710 (mut quiet_inter signal 0.05149, mut quiet_genic 0.0777)
+b=0.60000: domains-minus-quiet +1.456 (mut quiet_inter signal 0.00769, mut quiet_genic 0.0516)
+b=0.60500: domains-minus-quiet +1.614 (mut quiet_inter signal 0.00270, mut quiet_genic 0.0487)
+b=0.60700: domains-minus-quiet +1.687 (mut quiet_inter signal 0.00067, mut quiet_genic 0.0475)
+b=0.60765: domains-minus-quiet +1.712 (mut quiet_inter signal 0.00000, mut quiet_genic 0.0471)
+report l.60:      - Expressed instead as the domains' share of the signal pool, background models give anything from −0.57 to +0.44, depending on the fractions assumed ([O5](memory/hypotheses.md)).
+exit 0
+2026-12-19T19:40:32Z

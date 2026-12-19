@@ -1,0 +1,38 @@
+start 2026-12-19T19:38:36Z
+/home/ubuntu/miniconda3/envs/deeptools_env/bin/computeMatrix --version: computeMatrix 3.5.6
++ /home/ubuntu/miniconda3/envs/deeptools_env/bin/computeMatrix scale-regions -p 4 -R /data2/rs_256/hic/cool/mariner_hi-c/peaks/old/other/220310index29H3K27me3LatePeakRegions.bed -S /data/rs_256/genomewide_plots/H2AK119ubCtrl1.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl2.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl3.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl4.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl5.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl6.bw /data/rs_256/genomewide_plots/H2AK119ubMut1.bw /data/rs_256/genomewide_plots/H2AK119ubMut2.bw /data/rs_256/genomewide_plots/H2AK119ubMut3.bw /data/rs_256/genomewide_plots/H2AK119ubMut4.bw /data/rs_256/genomewide_plots/H2AK119ubMut5.bw /data/rs_256/genomewide_plots/H2AK119ubMut6.bw --upstream 0 --downstream 0 --regionBodyLength 20000 -o /data2/codex/work/scratch/opus_audit/parmar_method/cm/matrix_me3late.gz --outFileSortedRegions /data2/codex/work/scratch/opus_audit/parmar_method/cm/me3late_sorted_regions.bed --missingDataAsZero --skipZeros
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/bin/computeMatrix", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/site-packages/deeptools/computeMatrix.py", line 406, in main
+    hm.computeMatrix(scores_file_list, args.regionsFileName, parameters, blackListFileName=args.blackListFileName, verbose=args.verbose, allArgs=args)
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/site-packages/deeptools/heatmapper.py", line 252, in computeMatrix
+    res, labels = mapReduce.mapReduce([score_file_list, parameters],
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/site-packages/deeptools/mapReduce.py", line 141, in mapReduce
+    pool = multiprocessing.Pool(numberOfProcessors)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/context.py", line 119, in Pool
+    return Pool(processes, initializer, initargs, maxtasksperchild,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/pool.py", line 191, in __init__
+    self._setup_queues()
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/pool.py", line 346, in _setup_queues
+    self._inqueue = self._ctx.SimpleQueue()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/context.py", line 113, in SimpleQueue
+    return SimpleQueue(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/queues.py", line 363, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/home/ubuntu/miniconda3/envs/deeptools_env/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system

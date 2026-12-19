@@ -1,0 +1,20 @@
+# Command lines executed for this audit (UTC start times from each log header; all from
+# /data2/codex/research/reviews/opus_audit/astra_unreviewed with PY=/data2/codex/work/environments/astra/bin/python)
+19:37:13Z  OMP_NUM_THREADS=3 $PY code/four_dna_recompute.py            > logs/four_dna_L1.log       exit 0
+19:37:38Z  OMP_NUM_THREADS=3 $PY code/four_dna_L2.py                   > logs/four_dna_L2.log       exit 0
+19:38:36Z  OMP_NUM_THREADS=3 $PY code/four_rna_recompute.py            > logs/four_rna_L1.log       exit 0
+19:39:43Z  OMP_NUM_THREADS=3 $PY code/inside_genes_recompute.py        > logs/inside_genes_L1.log   exit 0
+19:41:2xZ  (appended weighted gene counts) $PY code/inside_genes_recompute.py > logs/inside_genes_L1b.log exit 0
+19:41:37Z  OMP_NUM_THREADS=3 $PY code/inside_genes_L2.py               > logs/inside_genes_L2.log   exit 0
+19:43:15Z  OMP_NUM_THREADS=3 $PY code/local_rna_recompute.py           > logs/local_rna_L1.log      exit 0
+19:43:53Z  OMP_NUM_THREADS=3 timeout 1800 $PY code/local_rna_L2.py     > logs/local_rna_L2.log      exit 0
+19:48:08Z  OMP_NUM_THREADS=1 $PY -u code/cerebellar_dnmt_recompute.py  > logs/cerebellar_dnmt.log   exit 1 (grid assertion)
+19:48:31Z  OMP_NUM_THREADS=1 $PY code/nsd_recompute.py                 > logs/nsd_L1.log            exit 0
+19:49:23Z  $PY -u code/cerebellar_dnmt_recompute.py                    >> logs/cerebellar_dnmt.log  exit 1 (grid assertion)
+19:49:58Z  OMP_NUM_THREADS=1 timeout 1500 $PY -u code/asymmetry_recompute.py > logs/asymmetry_L1.log exit 0
+19:50:36Z  $PY -u code/cerebellar_dnmt_recompute.py                    >> logs/cerebellar_dnmt.log  exit 0 (slope in wrong units, see README F8)
+19:51:14Z  OMP_NUM_THREADS=1 $PY code/perturbation_recompute.py        > logs/perturbation_L1.log   exit 0
+19:52:00Z  OMP_NUM_THREADS=1 $PY code/perturbation_brd4_population.py  > logs/perturbation_brd4_population.log exit 0
+19:56:34Z  OMP_NUM_THREADS=1 $PY code/perturbation_variant.py          > logs/perturbation_variant.log exit 0
+19:59:56Z  OMP_NUM_THREADS=1 $PY -u code/cerebellar_dnmt_recompute.py  > logs/cerebellar_dnmt_rerun.log exit 0 (corrected score usage; -5.51 [-9.61,-1.40])
+2026-12-19T20:04:36Z comment-only timestamp corrections in definitions.md and five code files (no logic change); see logs/file_times.log for original mtimes

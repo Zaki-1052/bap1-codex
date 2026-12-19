@@ -1,0 +1,85 @@
+Sat Dec 19 20:32:00 UTC 2026
+cmd: TMPDIR=/data2/codex/work/scratch/opus_audit/ring1b_propagation_verify/tmp OMP_NUM_THREADS=2 conda run --prefix /home/ubuntu/miniconda3/envs/diffbind Rscript code/refit_check.R /data2/codex/work/scratch/opus_audit/ring1b_propagation_verify results/refit_check.tsv
+   counts        design norm peaks  up down
+ frag_all 3rep_labelled  lib 17175 699  849
+                                                         size_factors
+ ctrl1=1.112,mut1=1.225,ctrl2=1.075,mut2=0.815,ctrl3=1.340,mut3=0.626
+   counts        design norm peaks   up down
+ frag_all 3rep_labelled  rle 17175 1926 1112
+                                                         size_factors
+ ctrl1=1.229,mut1=1.304,ctrl2=1.262,mut2=0.904,ctrl3=1.358,mut3=0.434
+   counts                  design norm peaks  up down
+ frag_all 3rep_labelled_autosomes  lib 16884 702  847
+                                                         size_factors
+ ctrl1=1.112,mut1=1.225,ctrl2=1.075,mut2=0.815,ctrl3=1.340,mut3=0.626
+   counts                  design norm peaks   up down
+ frag_all 3rep_labelled_autosomes  rle 16884 1911 1113
+                                                         size_factors
+ ctrl1=1.230,mut1=1.307,ctrl2=1.261,mut2=0.904,ctrl3=1.355,mut3=0.434
+   counts              design norm peaks up down
+ frag_all all8_mut34_vs_mut12  lib 17175 20 5412
+                                                                                size_factors
+ ctrl1=1.414,mut1=1.557,ctrl2=1.367,mut2=1.036,ctrl3=1.704,mut3=0.796,ctrl4=0.460,mut4=0.515
+   counts              design norm peaks up down
+ frag_all all8_mut34_vs_mut12  rle 17175 66  128
+                                                                                size_factors
+ ctrl1=1.932,mut1=2.057,ctrl2=1.987,mut2=1.429,ctrl3=2.139,mut3=0.682,ctrl4=0.289,mut4=0.241
+   counts               design norm peaks up down
+ frag_all 260810_mut3_vs_mut12  lib 17175 25 6260
+                                                         size_factors
+ ctrl1=1.112,mut1=1.225,ctrl2=1.075,mut2=0.815,ctrl3=1.340,mut3=0.626
+   counts               design norm peaks  up down
+ frag_all 260810_mut3_vs_mut12  rle 17175 192  739
+                                                         size_factors
+ ctrl1=1.229,mut1=1.304,ctrl2=1.262,mut2=0.904,ctrl3=1.358,mut3=0.434
+     counts        design norm peaks up down
+ frag_dedup 3rep_labelled  lib 17175 11   25
+                                                         size_factors
+ ctrl1=1.112,mut1=1.225,ctrl2=1.075,mut2=0.815,ctrl3=1.340,mut3=0.626
+     counts        design norm peaks   up down
+ frag_dedup 3rep_labelled  rle 17175 1426  659
+                                                         size_factors
+ ctrl1=2.219,mut1=0.925,ctrl2=1.389,mut2=0.829,ctrl3=0.801,mut3=0.555
+     counts                  design norm peaks up down
+ frag_dedup 3rep_labelled_autosomes  lib 16884 11   30
+                                                         size_factors
+ ctrl1=1.112,mut1=1.225,ctrl2=1.075,mut2=0.815,ctrl3=1.340,mut3=0.626
+     counts                  design norm peaks   up down
+ frag_dedup 3rep_labelled_autosomes  rle 16884 1424  661
+                                                         size_factors
+ ctrl1=2.220,mut1=0.927,ctrl2=1.388,mut2=0.829,ctrl3=0.799,mut3=0.555
+     counts              design norm peaks up down
+ frag_dedup all8_mut34_vs_mut12  lib 17175  0    0
+                                                                                size_factors
+ ctrl1=1.414,mut1=1.557,ctrl2=1.367,mut2=1.036,ctrl3=1.704,mut3=0.796,ctrl4=0.460,mut4=0.515
+     counts              design norm peaks up down
+ frag_dedup all8_mut34_vs_mut12  rle 17175  0    2
+                                                                                size_factors
+ ctrl1=3.233,mut1=1.351,ctrl2=2.025,mut2=1.209,ctrl3=1.166,mut3=0.810,ctrl4=0.396,mut4=0.277
+     counts               design norm peaks up down
+ frag_dedup 260810_mut3_vs_mut12  lib 17175  0    0
+                                                         size_factors
+ ctrl1=1.112,mut1=1.225,ctrl2=1.075,mut2=0.815,ctrl3=1.340,mut3=0.626
+     counts               design norm peaks up down
+ frag_dedup 260810_mut3_vs_mut12  rle 17175  4  421
+                                                         size_factors
+ ctrl1=2.219,mut1=0.925,ctrl2=1.389,mut2=0.829,ctrl3=0.801,mut3=0.555
+     counts                  design norm peaks   up down
+   frag_all           3rep_labelled  lib 17175  699  849
+   frag_all           3rep_labelled  rle 17175 1926 1112
+   frag_all 3rep_labelled_autosomes  lib 16884  702  847
+   frag_all 3rep_labelled_autosomes  rle 16884 1911 1113
+   frag_all     all8_mut34_vs_mut12  lib 17175   20 5412
+   frag_all     all8_mut34_vs_mut12  rle 17175   66  128
+   frag_all    260810_mut3_vs_mut12  lib 17175   25 6260
+   frag_all    260810_mut3_vs_mut12  rle 17175  192  739
+ frag_dedup           3rep_labelled  lib 17175   11   25
+ frag_dedup           3rep_labelled  rle 17175 1426  659
+ frag_dedup 3rep_labelled_autosomes  lib 16884   11   30
+ frag_dedup 3rep_labelled_autosomes  rle 16884 1424  661
+ frag_dedup     all8_mut34_vs_mut12  lib 17175    0    0
+ frag_dedup     all8_mut34_vs_mut12  rle 17175    0    2
+ frag_dedup    260810_mut3_vs_mut12  lib 17175    0    0
+ frag_dedup    260810_mut3_vs_mut12  rle 17175    4  421
+exit 0
+Sat Dec 19 20:34:24 UTC 2026

@@ -1,0 +1,17 @@
+START 2026-12-19T20:21:30Z
+CMD: bash code/ub_union_check.sh (run 2, script now includes the follow-up intersect)
+union rows: 33432   K119ub_ctrl rows: 33265
+chromosomes in K119ub_ctrl: chr1 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chrM chrX chrY 
+K119ub_ctrl intervals with a union interval within +/-1 bp at both ends: 33265 of 33265
+exact matches: 33265 of 33265
+intersection	union	jaccard	n_intersections
+101424863	101890203	0.995433	33265
+union of all control H2AK119ub calls in folder (6 files): rows 46888
+intersection	union	jaccard	n_intersections
+101424863	139328486	0.727955	33265
+--- DiffBind overlays (rows, autosomal rows)
+K119ub_fullpeak_up.bed rows=16710 chr1-19=16560 min_start_mod50_zero=346
+K119ub_fullpeak_down.bed rows=5086 chr1-19=5008 min_start_mod50_zero=110
+K119ub_fullpeak_invariant.bed rows=19558 chr1-19=19284 min_start_mod50_zero=366
+union intervals absent from K119ub_ctrl: 167 of which in Cre regions: 136
+EXIT 0 2026-12-19T20:21:33Z

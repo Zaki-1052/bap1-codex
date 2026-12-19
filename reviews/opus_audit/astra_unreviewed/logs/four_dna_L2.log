@@ -1,0 +1,33 @@
+# 2026-12-19T19:37:38Z four_dna_L2.py
+/data2/codex/research/reviews/opus_audit/astra_unreviewed/code/four_dna_L2.py:46: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  print(res.groupby("shift").apply(lambda g: pd.Series(dict(landmarks=len(g), n_equal=(g.n_mine == g.n_ref).mean(), within_1e6=((g[["maxdiffT","maxdiffM","maxdiffH"]].max(axis=1)) < 1e-6).mean()))))
+shift           pos_as_is  pos_minus1
+maxdiffT count      388.0  388.000000
+         mean         0.0    0.008878
+         std          0.0    0.094749
+         min          0.0    0.000000
+         25%          0.0    0.000000
+         50%          0.0    0.000000
+         75%          0.0    0.000000
+         max          0.0    1.233861
+maxdiffM count      388.0  388.000000
+         mean         0.0    0.010880
+         std          0.0    0.141665
+         min          0.0    0.000000
+         25%          0.0    0.000000
+         50%          0.0    0.000000
+         75%          0.0    0.000000
+         max          0.0    2.527087
+maxdiffH count      388.0  388.000000
+         mean         0.0    0.008531
+         std          0.0    0.100891
+         min          0.0    0.000000
+         25%          0.0    0.000000
+         50%          0.0    0.000000
+         75%          0.0    0.000000
+         max          0.0    1.611961
+            landmarks   n_equal  within_1e6
+shift                                      
+pos_as_is       388.0  1.000000    1.000000
+pos_minus1      388.0  0.987113    0.987113
+exit 0

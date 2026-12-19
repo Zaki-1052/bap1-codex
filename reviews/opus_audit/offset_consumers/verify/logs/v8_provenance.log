@@ -1,0 +1,124 @@
+cmd: bash code/v8_provenance.sh (2026-12-19T20:05:33Z)
+== start 2026-12-19T20:05:33Z
+== Q2: every file in the Hi-C paper tree that reads TAD mark signal or the f1 correlation/TAD tables
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/results/f1_tad_pc1.csv
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/scripts/fig1_compartment_tad.py
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/README.md
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/Figure1_plot.ipynb
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/Figure1_compute.ipynb
+/data2/rs_256/hic/cool/paper/cleanup_inventory.tsv
+/data2/rs_256/hic/cool/paper/reference/tads/tad_signal.py
+/data2/rs_256/hic/cool/paper/reference/tads/TAD_signal_modifications.tsv
+/data2/rs_256/hic/cool/paper/reference/tads/TAD_signal_modifications_spannorm.tsv
+/data2/rs_256/hic/cool/paper/reference/MANIFEST.tsv
+-- lines naming *_delta / f1_correlations outside fig1_compartment_tad.py and tad_signal.py:
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/results/f1_tad_pc1.csv:1:TAD_name,seqnames,start,end,IR,Length,dIR,p_raw,p_adj,category,ctrl_PC1,mut_PC1,delta_PC1,compartment_ctrl,compartment_mut,compartment_switch,IR_ctrl_1,IR_ctrl_2,IR_ctrl_3,IR_mut_1,IR_mut_2,IR_mut_3,K119ub_span_ctrl,K119
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/Figure1_compute.ipynb:75:    "(`f1_pc1_bins`, `f1_correlations`, `f1_loci`). They aren't used and can be deleted after a run."
+/data2/rs_256/hic/cool/paper/reference/tads/TAD_signal_modifications.tsv:1:TAD_name	seqnames	start	end	K119ub_span_ctrl	K119ub_span_mut	K119ub_span_delta	K119ub_anchor_ctrl	K119ub_anchor_mut	K119ub_anchor_delta	K27ac_span_ctrl	K27ac_span_mut	K27ac_span_delta	K27ac_anchor_ctrl	K27ac_anchor_mut	K27ac_
+/data2/rs_256/hic/cool/paper/reference/tads/TAD_signal_modifications_spannorm.tsv:1:TAD_name	seqnames	start	end	K119ub_span_ctrl	K119ub_span_mut	K119ub_span_delta	K119ub_anchor_ctrl	K119ub_anchor_mut	K119ub_anchor_delta	K27ac_span_ctrl	K27ac_span_mut	K27ac_span_delta	K27ac_anchor_ctrl	K27ac_anchor_m
+== Q4: statements about H2AK119ub / H3K36me3 / MeCP2 at escapers in walkthroughs and docs
+-- /data2/codex/repos/early-modality/html/escaper_go_walkthrough.html
+   ... apers Method Section 96. Adult histone/chromatin bigwigs extracted at 113 escaper peaks via the same import.bw → viewMeans pattern. 8 marks: H3K27ac, H3K27me3, H2AK119ub, ATAC, H3K4me3, H3K36me3, H3K27me1, MeCP2. Delta = mut − ctrl per mark. Spearman correlation of each mark's delta with RNA_log2FC_KOvWT (n = 77–79). M
+   ... dult histone/chromatin bigwigs extracted at 113 escaper peaks via the same import.bw → viewMeans pattern. 8 marks: H3K27ac, H3K27me3, H2AK119ub, ATAC, H3K4me3, H3K36me3, H3K27me1, MeCP2. Delta = mut − ctrl per mark. Spearman correlation of each mark's delta with RNA_log2FC_KOvWT (n = 77–79). Mark rho p Sig 5hmC (gene b
+   ... in bigwigs extracted at 113 escaper peaks via the same import.bw → viewMeans pattern. 8 marks: H3K27ac, H3K27me3, H2AK119ub, ATAC, H3K4me3, H3K36me3, H3K27me1, MeCP2. Delta = mut − ctrl per mark. Spearman correlation of each mark's delta with RNA_log2FC_KOvWT (n = 77–79). Mark rho p Sig 5hmC (gene body) +0.535 5.4e−7 Y
+   ...  body) +0.535 5.4e−7 Yes 5mC (gene body) −0.407 2.4e−4 Yes H3K27me3 −0.384 4.7e−4 Yes ATAC +0.337 2.4e−3 Yes H3K27ac +0.304 6.4e−3 Yes H3K27me1 +0.206 0.068 No H2AK119ub −0.111 0.33 No H3K4me3 +0.110 0.33 No H3K36me3 +0.039 0.73 No MeCP2 −0.036 0.75 No DNA methylation marks (5hmC, 5mC) are the strongest correlates of e
+   ... 2.4e−4 Yes H3K27me3 −0.384 4.7e−4 Yes ATAC +0.337 2.4e−3 Yes H3K27ac +0.304 6.4e−3 Yes H3K27me1 +0.206 0.068 No H2AK119ub −0.111 0.33 No H3K4me3 +0.110 0.33 No H3K36me3 +0.039 0.73 No MeCP2 −0.036 0.75 No DNA methylation marks (5hmC, 5mC) are the strongest correlates of expression change at escaper loci, stronger than 
+   ... 84 4.7e−4 Yes ATAC +0.337 2.4e−3 Yes H3K27ac +0.304 6.4e−3 Yes H3K27me1 +0.206 0.068 No H2AK119ub −0.111 0.33 No H3K4me3 +0.110 0.33 No H3K36me3 +0.039 0.73 No MeCP2 −0.036 0.75 No DNA methylation marks (5hmC, 5mC) are the strongest correlates of expression change at escaper loci, stronger than any histone mark. H3K27m
+-- /data2/codex/repos/early-modality/escaper_go_walkthrough.html
+   ... apers Method Section 96. Adult histone/chromatin bigwigs extracted at 113 escaper peaks via the same import.bw → viewMeans pattern. 8 marks: H3K27ac, H3K27me3, H2AK119ub, ATAC, H3K4me3, H3K36me3, H3K27me1, MeCP2. Delta = mut − ctrl per mark. Spearman correlation of each mark's delta with RNA_log2FC_KOvWT (n = 77–79). M
+   ... dult histone/chromatin bigwigs extracted at 113 escaper peaks via the same import.bw → viewMeans pattern. 8 marks: H3K27ac, H3K27me3, H2AK119ub, ATAC, H3K4me3, H3K36me3, H3K27me1, MeCP2. Delta = mut − ctrl per mark. Spearman correlation of each mark's delta with RNA_log2FC_KOvWT (n = 77–79). Mark rho p Sig 5hmC (gene b
+   ... in bigwigs extracted at 113 escaper peaks via the same import.bw → viewMeans pattern. 8 marks: H3K27ac, H3K27me3, H2AK119ub, ATAC, H3K4me3, H3K36me3, H3K27me1, MeCP2. Delta = mut − ctrl per mark. Spearman correlation of each mark's delta with RNA_log2FC_KOvWT (n = 77–79). Mark rho p Sig 5hmC (gene body) +0.535 5.4e−7 Y
+   ...  body) +0.535 5.4e−7 Yes 5mC (gene body) −0.407 2.4e−4 Yes H3K27me3 −0.384 4.7e−4 Yes ATAC +0.337 2.4e−3 Yes H3K27ac +0.304 6.4e−3 Yes H3K27me1 +0.206 0.068 No H2AK119ub −0.111 0.33 No H3K4me3 +0.110 0.33 No H3K36me3 +0.039 0.73 No MeCP2 −0.036 0.75 No DNA methylation marks (5hmC, 5mC) are the strongest correlates of e
+   ... 2.4e−4 Yes H3K27me3 −0.384 4.7e−4 Yes ATAC +0.337 2.4e−3 Yes H3K27ac +0.304 6.4e−3 Yes H3K27me1 +0.206 0.068 No H2AK119ub −0.111 0.33 No H3K4me3 +0.110 0.33 No H3K36me3 +0.039 0.73 No MeCP2 −0.036 0.75 No DNA methylation marks (5hmC, 5mC) are the strongest correlates of expression change at escaper loci, stronger than 
+   ... 84 4.7e−4 Yes ATAC +0.337 2.4e−3 Yes H3K27ac +0.304 6.4e−3 Yes H3K27me1 +0.206 0.068 No H2AK119ub −0.111 0.33 No H3K4me3 +0.110 0.33 No H3K36me3 +0.039 0.73 No MeCP2 −0.036 0.75 No DNA methylation marks (5hmC, 5mC) are the strongest correlates of expression change at escaper loci, stronger than any histone mark. H3K27m
+-- /data2/codex/repos/early-modality/docs/histones-cpgs.md
+   ... ies, since promoter/island methylation is more functionally relevant for gene expression. PCA at CpG islands first to check for batch effects (known issue with K119ub at islands). Two new sections that reuse the escaper loci and follow the same plot format as section 95g (delta vs RNA_log2FC scatter with Spearman corre
+   ... ect paths directly. Available marks (ctrl + mut merged bigwigs): - H3K27ac: `H3K27acCtrl.bw`, `H3K27acMut.bw` - H3K27me3: `H3K27me3Ctrl.bw`, `H3K27me3Mut.bw` - H2AK119ub: `H2AK119ubCtrl.bw`, `H2AK119ubMut.bw` - ATAC: `ATACctrl.bw`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`,
+   ... rectly. Available marks (ctrl + mut merged bigwigs): - H3K27ac: `H3K27acCtrl.bw`, `H3K27acMut.bw` - H3K27me3: `H3K27me3Ctrl.bw`, `H3K27me3Mut.bw` - H2AK119ub: `H2AK119ubCtrl.bw`, `H2AK119ubMut.bw` - ATAC: `ATACctrl.bw`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mu
+   ... rks (ctrl + mut merged bigwigs): - H3K27ac: `H3K27acCtrl.bw`, `H3K27acMut.bw` - H3K27me3: `H3K27me3Ctrl.bw`, `H3K27me3Mut.bw` - H2AK119ub: `H2AK119ubCtrl.bw`, `H2AK119ubMut.bw` - ATAC: `ATACctrl.bw`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H
+   ... trl.bw`, `H3K27me3Mut.bw` - H2AK119ub: `H2AK119ubCtrl.bw`, `H2AK119ubMut.bw` - ATAC: `ATACctrl.bw`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H3K27me1Ctrl.bw`, `H3K27me1Mut.bw` - MeCP2: `MeCP2Ctrl.bw`, `MeCP2Mut.bw` No P12 histone bigwigs exis
+   ... 3K27me3Mut.bw` - H2AK119ub: `H2AK119ubCtrl.bw`, `H2AK119ubMut.bw` - ATAC: `ATACctrl.bw`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H3K27me1Ctrl.bw`, `H3K27me1Mut.bw` - MeCP2: `MeCP2Ctrl.bw`, `MeCP2Mut.bw` No P12 histone bigwigs exist locally. 
+   ... AK119ub: `H2AK119ubCtrl.bw`, `H2AK119ubMut.bw` - ATAC: `ATACctrl.bw`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H3K27me1Ctrl.bw`, `H3K27me1Mut.bw` - MeCP2: `MeCP2Ctrl.bw`, `MeCP2Mut.bw` No P12 histone bigwigs exist locally. ### DiffBind result
+   ... w`, `ATACmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H3K27me1Ctrl.bw`, `H3K27me1Mut.bw` - MeCP2: `MeCP2Ctrl.bw`, `MeCP2Mut.bw` No P12 histone bigwigs exist locally. ### DiffBind results (adult, formal fold changes at peaks) At `/Users/zakiralibhai/Do
+   ... Cmut.bw` - H3K4me3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H3K27me1Ctrl.bw`, `H3K27me1Mut.bw` - MeCP2: `MeCP2Ctrl.bw`, `MeCP2Mut.bw` No P12 histone bigwigs exist locally. ### DiffBind results (adult, formal fold changes at peaks) At `/Users/zakiralibhai/Documents/
+   ... e3: `H3K4me3Ctrl.bw`, `H3K4me3Mut.bw` - H3K36me3: `H3K36me3Ctrl.bw`, `H3K36me3Mut.bw` - H3K27me1: `H3K27me1Ctrl.bw`, `H3K27me1Mut.bw` - MeCP2: `MeCP2Ctrl.bw`, `MeCP2Mut.bw` No P12 histone bigwigs exist locally. ### DiffBind results (adult, formal fold changes at peaks) At `/Users/zakiralibhai/Documents/GitHub/mariner_h
+   ...  `ATAC_allATAC_diffbind_results_summit_appended_ap.txt` - `K27ac_diffbind_results_summit_appended_ap.txt` - `K27me3_diffbind_results_summit_appended_ap.txt` - `K119ub_diffbind_results_summit_appended_ap.txt` Format: Summit_Chr, Summit_Start, Summit_End, ..., Fold (log2FC), FDR ### CpG island DMRs Adult: `/Users/zakiral
+   ... t_bw_signal()` pattern from section 95 - Compute delta (mut − ctrl) per peak per mark - Checkpoint the extraction to TSV cache Marks to extract: K27ac, K27me3, K119ub, ATAC, K4me3, K36me3, K27me1, MeCP2 ### Step 2: Merge with RNA and methylation data - Join bigwig-derived histone deltas with the escaper metadata (RNA_l
+   ... 5 - Compute delta (mut − ctrl) per peak per mark - Checkpoint the extraction to TSV cache Marks to extract: K27ac, K27me3, K119ub, ATAC, K4me3, K36me3, K27me1, MeCP2 ### Step 2: Merge with RNA and methylation data - Join bigwig-derived histone deltas with the escaper metadata (RNA_log2FC, gene_symbol, gene_length_kb) -
+   ... f informative ### Step 4: Visualizations **Panel 96a — Multi-panel scatter: histone deltas vs RNA (the main deliverable)** - One panel per mark (K27ac, K27me3, K119ub, ATAC, K4me3, K36me3 — skip K27me1 and MeCP2 unless interesting) - Same format as 95g: x = mark delta, y = RNA_log2FC, Spearman rho annotated, gene label
+   ... el 96a — Multi-panel scatter: histone deltas vs RNA (the main deliverable)** - One panel per mark (K27ac, K27me3, K119ub, ATAC, K4me3, K36me3 — skip K27me1 and MeCP2 unless interesting) - Same format as 95g: x = mark delta, y = RNA_log2FC, Spearman rho annotated, gene labels on outliers - 2×3 or 2×4 grid with facet_wra
+-- section 96 marks_to_plot:
+227:marks_to_plot <- c("H3K27ac", "H3K27me3", "H2AK119ub", "ATAC",
+228-                   "H3K4me3", "H3K36me3")
+229-
+== Q5: where 0.406 and the 822/2,020 counts are stated
+/data2/codex/research/FINDINGS.md:326:| Hi-C 1C and 2E | Affected backgrounds omit query peaks or allow random placements outside the stated space. Correcting both the tested population and mask changes the H2AK119ub-gai
+/data2/codex/research/investigations/regulatory_dna/geography.md:4:**The H2AK119ub increase is a poor guide to the sign of the DNA change at these two kinds of regions.** In one comparison, both groups have a mean adult 
+/data2/codex/research/investigations/regulatory_dna/geography.md:17:| Adult H2AK119ub change | +0.406 | +0.406 | <0.001 |
+29:**How common?** In assignment 11 with the female pools evaluated, 822 KR and 2,020 Ac sites met the local criterion. After common support, 682 and 1,181 reta
+== Inventory: consumers.tsv class counts
+73
+classification
+sensitive         30
+invariant         24
+near-invariant     8
+not-a-consumer     5
+by-design          5
+producer           1
+== Inventory spot checks (cited lines)
+-- C09
+
+# Use gene body signals for normalization (more stable than promoters)
+ctrl_nonzero <- gb_ctrl_raw[gb_ctrl_raw > 0]
+mut_nonzero  <- gb_mut_raw[gb_mut_raw > 0]
+
+median_ctrl <- median(ctrl_nonzero)
+median_mut  <- median(mut_nonzero)
+-- C24
+ctrl_nonzero <- ctrl_raw[ctrl_raw > 0]
+mut_nonzero  <- mut_raw[mut_raw > 0]
+
+median_ctrl <- median(ctrl_nonzero)
+median_mut  <- median(mut_nonzero)
+scale_factor <- median_ctrl / median_mut
+
+-- C23
+# =============================================================================
+
+cat("\n--- Median-ratio normalization across 8 samples ---\n")
+
+# Compute per-sample median of non-zero signals
+sample_medians <- apply(signal_mat, 2, function(x) median(x[x > 0]))
+cat("  Per-sample medians (non-zero):\n")
+for (nm in names(sample_medians)) {
+  cat(sprintf("    %-8s: %.6f\n", nm, sample_medians[nm]))
+}
+
+# Reference: geometric mean of medians
+ref_median <- exp(mean(log(sample_medians)))
+-- C21
+gb_matrix <- window_matrix(signal, "gb", samples$sample_id)
+size_factors <- median_ratio_factors(gb_matrix)
+-- C30
+    # genome-wide offset from random 20kb autosomal bins
+    chl = {c: bc.chroms()[c] for c in AUTOS if c in bc.chroms()}
+    rc = rng.choice(list(chl), 20000); rs = np.array([rng.integers(0, chl[c] - 20000) for c in rc])
+    gc = bwmean(bc, rc, rs, rs + 20000); gm = bwmean(bm, rc, rs, rs + 20000)
+    offset = np.nanmedian(np.log2((gm + p) / (gc + p)))
+-- C49
+            m0=x[i].mean(0);m1=x[j].mean(0)
+            assert np.all(m0>0)&np.all(m1>0)
+            ratio=np.log2(m1/m0)
+-- C51
+    def contrast(self,weight):
+        i=weight!=0
+        assert self.valid[i].all()
+        return weight[i]@self.matrix[i]
+-- C58
+    rank=q.loc[keep,m.track].rank(method='average',pct=True,axis=0)*100
+    for (mark,age),v in m.groupby(['mark','stage']):
+        r.loc[keep,age+'_'+mark]=rank[v[v.condition.eq('mut')].track].mean(axis=1)-rank[v[v.condition.eq('ctrl')].track].mean(axis=1)
+-- anchor_span_signal readers under research/ (excluding this audit):
+/data2/codex/research/setup/CONTEXT.source.md
+== end 2026-12-19T20:05:56Z
+exit 0

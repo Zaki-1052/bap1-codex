@@ -1,0 +1,1 @@
+START 2026-12-19T21:17Z cmd: for each of 30 GST BAMs: samtools view -H | grep '^@PG' | grep -c -- '-f 3' > results/pg_proper_pair_filter.tsv; result: 29 of 30 have the proper-pair filter; only 250724_index_42 (S48mut1) lacks it. EXIT 0 2026-12-19T21:17:28Z

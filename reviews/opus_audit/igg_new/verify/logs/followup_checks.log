@@ -1,0 +1,33 @@
+start 2026-12-19T20:39:49Z
+cmd: /data2/codex/work/environments/astra/bin/python -I code/followup_checks.py
+IgG1 core intervals: [(31254000, 31254150, 1.0), (31254450, 31254600, 1.0), (31254600, 31254700, 2.0), (31255000, 31255050, 1.0), (31255050, 31255150, 2.0), (31255150, 31255200, 1.0), (31255250, 31255400, 1.0), (31255700, 31255800, 4.0), (31255800, 31255850, 5.0), (31255850, 31255950, 1.0), (31256000, 31256050, 1.0), (31256050, 31256200, 3.0), (31256200, 31256250, 1.0), (31256250, 31256300, 2.0), (31256300, 31256400, 1.0), (31256450, 31256600, 2.0)]
+IgG2 core intervals: [(31254100, 31254150, 2.0), (31254150, 31254200, 5.0), (31254200, 31254250, 9.0), (31254250, 31254300, 7.0), (31254300, 31254350, 6.0), (31254350, 31254550, 1.0), (31254600, 31254650, 2.0), (31254650, 31254750, 3.0), (31254750, 31254800, 2.0), (31254800, 31254900, 3.0), (31254900, 31254950, 2.0), (31254950, 31255100, 1.0), (31255500, 31255600, 1.0), (31255600, 31255650, 3.0), (31255650, 31255700, 2.0), (31255700, 31255850, 1.0), (31255950, 31256050, 1.0), (31256050, 31256100, 2.0), (31256100, 31256200, 1.0), (31256400, 31256550, 1.0), (31256550, 31256600, 3.0), (31256600, 31256700, 5.0), (31256700, 31256750, 3.0), (31256750, 31256850, 2.0)]
+N bp in stack span: 0
+IgG2 core value*bp 4532.0 stack 1650.0
+ kc  kf  ratio     lo     hi  P_R0.35  P_R0.5                       def_
+ 10  34 2.0138 0.8874 4.1688   0.0000  0.0006   value/300, stack removed
+  4  24 1.1412 0.2878 3.3216   0.0451  0.1195    runs, stack run removed
+ 13  56 1.5895 0.7974 2.9429   0.0000  0.0007 sum_max, stack run removed
+IgG1/IgG2 ratio-of-ratios (value/300): 0.60 [0.23, 1.46] (approximate: flank counts treated as fixed exposure)
+IgG1/IgG2 ratio-of-ratios (sum_max): 0.80 [0.39, 1.59] (approximate: flank counts treated as fixed exposure)
+IgG1/IgG2 ratio-of-ratios (runs): 1.60 [0.44, 6.39] (approximate: flank counts treated as fixed exposure)
+P12_H2AK119ub: pooled ctrl 25/222 ratio 0.643; pooled mut 5/192 ratio 0.149; mut/ctrl 0.231
+   mut/ctrl ratio-of-ratios 0.231 [0.069, 0.615] (approximate)
+P12_H3K27ac: pooled ctrl 28/469 ratio 0.341; pooled mut 4/301 ratio 0.076; mut/ctrl 0.223
+   mut/ctrl ratio-of-ratios 0.223 [0.057, 0.636] (approximate)
+P12_H3K27me3: pooled ctrl 23/148 ratio 0.887; pooled mut 2/76 ratio 0.150; mut/ctrl 0.169
+   mut/ctrl ratio-of-ratios 0.169 [0.019, 0.685] (approximate)
+adult_ATAC: median ctrl 0.426, median mut 0.063, mut/ctrl 0.148
+adult_H2AK119ub: median ctrl 0.649, median mut 0.090, mut/ctrl 0.139
+igg1: share of readable autosomal signal in lab blacklist 0.0765 (of which quiet_inter 0.0587)
+igg2: share of readable autosomal signal in lab blacklist 0.0768 (of which quiet_inter 0.0590)
+exit 0 end 2026-12-19T20:39:52Z
+IgG2 value/300 stack removed R0 0.35 P=3.99e-05
+IgG2 value/300 stack removed R0 0.5 P=6.17e-04
+IgG2 value/300 stack removed R0 1.0 P=4.70e-02
+IgG2 sum_max stack removed R0 0.35 P=2.52e-05
+IgG2 sum_max stack removed R0 0.5 P=7.00e-04
+IgG2 sum_max stack removed R0 1.0 P=9.48e-02
+IgG2 runs stack removed R0 0.35 P=4.51e-02
+IgG2 runs stack removed R0 0.5 P=1.19e-01
+IgG2 runs stack removed R0 1.0 P=4.86e-01

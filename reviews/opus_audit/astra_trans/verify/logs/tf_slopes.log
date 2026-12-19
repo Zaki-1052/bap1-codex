@@ -1,0 +1,20 @@
+start 2026-12-19T20:18:18Z (written and run after the freeze, after reading the auditor's dilution.py)
+cmd: /data2/codex/work/environments/astra/bin/python -I code/tf_slopes.py results
+                  tf   age         panel  slope_observed  slope_full_dilution  ratio  geno_coef_pct
+tf_masked_over_total   P13  bal_enh_pref          -1.789               -2.996  0.597         -6.994
+tf_masked_over_total   P13 bal_gene_pref          -3.001               -5.737  0.523          6.736
+tf_masked_over_total adult  bal_enh_pref          -3.070               -7.408  0.414         -6.549
+tf_masked_over_total adult bal_gene_pref          -2.884               -8.178  0.353          3.072
+    tf_all_autosomal   P13  bal_enh_pref          -1.386               -2.086  0.665         -7.336
+    tf_all_autosomal   P13 bal_gene_pref          -2.350               -3.994  0.589          6.060
+    tf_all_autosomal adult  bal_enh_pref          -2.302               -5.202  0.442         -6.651
+    tf_all_autosomal adult bal_gene_pref          -2.193               -5.743  0.382          2.965
+    library  raw_enh_pref  bal_enh_pref
+P13/ctrl_M1      1.567155      1.622341
+P13/ctrl_M2      1.460481      1.558824
+P13/ctrl_M3      1.430418      1.529803
+ P13/mut_M1      1.362134      1.436808
+ P13/mut_M2      1.399921      1.476625
+ P13/mut_M3      1.416141      1.494326
+exit 0
+end 2026-12-19T20:18:20Z

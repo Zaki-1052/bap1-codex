@@ -1,0 +1,30 @@
+start 2026-12-19T16:31:55Z cmd: python sensitivity.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+1 heldout done
+1 all_libraries done
+1 heldout_plus_own_me3 done
+2 heldout done
+2 all_libraries done
+2 heldout_plus_own_me3 done
+3 heldout done
+3 all_libraries done
+3 heldout_plus_own_me3 done
+4 heldout done
+4 all_libraries done
+4 heldout_plus_own_me3 done
+pair                                                            1      2      3      4   mean
+method          comparator     term   variant                                                
+ebal_squares    invariant             all_libraries         0.402  0.211  0.393  0.313  0.330
+                                      heldout               0.419  0.223  0.448  0.338  0.357
+                                      heldout_plus_own_me3  0.621  0.402  0.439  0.312  0.444
+                none                  all_libraries         0.091  0.118  0.194  0.109  0.128
+                                      heldout               0.121  0.117  0.187  0.100  0.131
+                                      heldout_plus_own_me3  0.277  0.171  0.122  0.043  0.153
+glm_overlay+cov none(baseline) ov_inv all_libraries        -0.020  0.044 -0.017 -0.019 -0.003
+                                      heldout              -0.018  0.034 -0.015 -0.017 -0.004
+                                      heldout_plus_own_me3 -0.077 -0.027 -0.059 -0.046 -0.052
+                               ov_up  all_libraries         0.410  0.289  0.524  0.351  0.393
+                                      heldout               0.437  0.284  0.557  0.377  0.414
+                                      heldout_plus_own_me3  0.614  0.349  0.470  0.282  0.429
+exit 0 2026-12-19T16:32:30Z

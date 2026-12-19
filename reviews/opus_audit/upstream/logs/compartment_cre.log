@@ -1,0 +1,63 @@
+2026-12-19T19:23:11Z CMD: python code/compartment_cre.py ub,ring1b
+H2AK119ubLateMut6
+H2AK119ubLateMut5
+H2AK119ubLateMut4
+H2AK119ubLateMut3
+H2AK119ubLateMut2
+H2AK119ubLateMut1
+H2AK119ubLateCtrl6
+H2AK119ubLateCtrl5
+H2AK119ubLateCtrl4
+H2AK119ubLateCtrl3
+H2AK119ubLateCtrl2
+H2AK119ubLateCtrl1
+RING1B_260430_10_mut
+RING1B_260430_9_ctrl
+RING1B_260810_1_ctrl
+RING1B_260810_2_mut
+RING1B_260810_3_ctrl
+RING1B_260810_4_mut
+RING1B_260810_5_ctrl
+RING1B_260810_6_mut
+with_cre Cre-block quiet territory Mb: 7.453
+no_cre Cre-block quiet territory Mb: 7.453
+
+== quiet_by_PC1q
+pcq                 0.0     1.0     2.0     3.0     4.0
+mark   version                                         
+ring1b no_cre    0.2512  0.2186  0.1746  0.1537  0.1476
+       with_cre  0.2501  0.2178  0.1761  0.1511  0.1448
+ub     no_cre   -0.3881 -0.2568 -0.0933 -0.0453 -0.1408
+       with_cre -0.3884 -0.2543 -0.0925 -0.0426 -0.1339
+
+== quiet_by_dist
+dist             100-500kb  20-100kb  5-20kb  >500kb
+mark   version                                      
+ring1b no_cre       0.2002    0.1613  0.1521  0.2413
+       with_cre     0.2018    0.1607  0.1515  0.2325
+ub     no_cre      -0.2387   -0.1238  0.0442 -0.2644
+       with_cre    -0.2387   -0.1243  0.0437 -0.2432
+
+== matched contrasts (mean over units)
+pc                        A(q3-4)  B(q0-1)     all
+focal    mark   version                           
+active   ring1b no_cre    -0.5189  -0.2833 -0.5016
+                with_cre  -0.5181  -0.2830 -0.5012
+         ub     no_cre     0.1661   0.5650  0.2128
+                with_cre   0.1644   0.5631  0.2112
+flank    ring1b no_cre    -0.0643  -0.0308 -0.0604
+                with_cre  -0.0635  -0.0304 -0.0604
+         ub     no_cre     0.1584   0.3362  0.1989
+                with_cre   0.1570   0.3345  0.1976
+me3_only ring1b no_cre    -0.5971  -0.1759 -0.4248
+                with_cre  -0.5946  -0.1755 -0.4241
+         ub     no_cre    -0.1439   0.2142  0.0117
+                with_cre  -0.1479   0.2122  0.0092
+ub_other ring1b no_cre    -0.0886   0.0141 -0.0695
+                with_cre  -0.0877   0.0144 -0.0694
+         ub     no_cre     0.2022   0.6734  0.2869
+                with_cre   0.2007   0.6717  0.2856
+
+quiet territory >500kb from control H3K27ac, Mb, by Cre flag: {0: 226.144, 1: 7.445}
+quiet territory in PC1 quintiles 0-1 (B), Mb, by Cre flag: {0: 425.57, 1: 4.083}
+2026-12-19T19:25:54Z exit 0

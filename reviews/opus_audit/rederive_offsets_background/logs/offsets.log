@@ -1,0 +1,100 @@
+# /data2/codex/work/environments/astra/bin/python -I code/offsets.py --scratch /data2/codex/work/scratch/opus_audit/rederive_offsets_background --outdir results
+2026-12-19T16:32:10Z identity:
+   mark      track        best_library    r_best  r_second  genotype_agrees
+0    ub   ub_ctrl1  H2AK119ubLateCtrl1  0.983208  0.900817             True
+1    ub   ub_ctrl2  H2AK119ubLateCtrl2  0.973884  0.885862             True
+2    ub   ub_ctrl3  H2AK119ubLateCtrl3  0.970913  0.898130             True
+3    ub   ub_ctrl4  H2AK119ubLateCtrl4  0.973156  0.895502             True
+4    ub   ub_ctrl5  H2AK119ubLateCtrl5  0.978027  0.890764             True
+5    ub   ub_ctrl6  H2AK119ubLateCtrl6  0.977314  0.885186             True
+6    ub    ub_mut1   H2AK119ubLateMut1  0.980989  0.904788             True
+7    ub    ub_mut2   H2AK119ubLateMut2  0.979379  0.897574             True
+8    ub    ub_mut3   H2AK119ubLateMut3  0.980530  0.928225             True
+9    ub    ub_mut4   H2AK119ubLateMut4  0.979047  0.928127             True
+10   ub    ub_mut5   H2AK119ubLateMut5  0.982381  0.914238             True
+11   ub    ub_mut6   H2AK119ubLateMut6  0.979121  0.904526             True
+12   ac   ac_ctrl1    H3K27acLateCtrl1  0.983757  0.904209             True
+13   ac   ac_ctrl2    H3K27acLateCtrl2  0.963038  0.894842             True
+14   ac   ac_ctrl3    H3K27acLateCtrl3  0.979072  0.901699             True
+15   ac   ac_ctrl4    H3K27acLateCtrl4  0.991250  0.943749             True
+16   ac   ac_ctrl5    H3K27acLateCtrl5  0.991426  0.943142             True
+17   ac    ac_mut1     H3K27acLateMut1  0.988299  0.919747             True
+18   ac    ac_mut2     H3K27acLateMut2  0.975082  0.895970             True
+19   ac    ac_mut3     H3K27acLateMut3  0.969454  0.882347             True
+20   ac    ac_mut4     H3K27acLateMut4  0.990444  0.937641             True
+21   ac    ac_mut5     H3K27acLateMut5  0.990512  0.937304             True
+22  me3  me3_ctrl1   H3K27me3LateCtrl2  0.977064  0.931077             True
+23  me3  me3_ctrl2   H3K27me3LateCtrl1  0.976652  0.922393             True
+24  me3  me3_ctrl3   H3K27me3LateCtrl3  0.990381  0.929212             True
+25  me3  me3_ctrl4   H3K27me3LateCtrl4  0.986625  0.932836             True
+26  me3   me3_mut1    H3K27me3LateMut2  0.955707  0.924901             True
+27  me3   me3_mut2    H3K27me3LateMut1  0.977139  0.913528             True
+28  me3   me3_mut3    H3K27me3LateMut3  0.989870  0.914393             True
+29  me3   me3_mut4    H3K27me3LateMut4  0.985469  0.920362             True
+2026-12-19T16:32:10Z offsets:
+   mark           total           unit  n_ctrl  n_mut  offset_geometric  offset_arithmetic
+0    ub  total_readable     2023-09-27     1.0    1.0         -0.298683          -0.298683
+1    ub  total_readable     2024-01-03     1.0    1.0         -0.434773          -0.434773
+2    ub  total_readable     2024-07-25     2.0    2.0         -0.169510          -0.172194
+3    ub  total_readable     2025-05-14     2.0    2.0         -0.200125          -0.200231
+4    ub  total_readable  mean_of_dates     NaN    NaN         -0.275773          -0.276470
+5    ub  total_readable         pooled     6.0    6.0         -0.245455          -0.248838
+6    ub       total_all     2023-09-27     1.0    1.0         -0.297959          -0.297959
+7    ub       total_all     2024-01-03     1.0    1.0         -0.434645          -0.434645
+8    ub       total_all     2024-07-25     2.0    2.0         -0.169839          -0.172522
+9    ub       total_all     2025-05-14     2.0    2.0         -0.200145          -0.200257
+10   ub       total_all  mean_of_dates     NaN    NaN         -0.275647          -0.276346
+11   ub       total_all         pooled     6.0    6.0         -0.245429          -0.248829
+12   ac  total_readable     2024-01-03     1.0    1.0         -0.046485          -0.046485
+13   ac  total_readable     2024-08-12     2.0    2.0          0.334007           0.340552
+14   ac  total_readable     2025-04-01     2.0    2.0          0.160579           0.160705
+15   ac  total_readable  mean_of_dates     NaN    NaN          0.149367           0.151590
+16   ac  total_readable         pooled     5.0    5.0          0.188538           0.203902
+17   ac       total_all     2024-01-03     1.0    1.0         -0.048182          -0.048182
+18   ac       total_all     2024-08-12     2.0    2.0          0.334928           0.341530
+19   ac       total_all     2025-04-01     2.0    2.0          0.160848           0.160980
+20   ac       total_all  mean_of_dates     NaN    NaN          0.149198           0.151442
+21   ac       total_all         pooled     5.0    5.0          0.188674           0.204188
+22  me3  total_readable     2024-01-03     1.0    1.0          0.158795           0.158795
+23  me3  total_readable     2024-07-25     1.0    1.0          0.378764           0.378764
+24  me3  total_readable     2025-04-01     2.0    2.0          0.160199           0.171549
+25  me3  total_readable  mean_of_dates     NaN    NaN          0.232586           0.236369
+26  me3  total_readable         pooled     4.0    4.0          0.214489           0.215188
+27  me3       total_all     2024-01-03     1.0    1.0          0.160211           0.160211
+28  me3       total_all     2024-07-25     1.0    1.0          0.378487           0.378487
+29  me3       total_all     2025-04-01     2.0    2.0          0.160356           0.171759
+30  me3       total_all  mean_of_dates     NaN    NaN          0.233018           0.236819
+31  me3       total_all         pooled     4.0    4.0          0.214852           0.215581
+2026-12-19T16:32:10Z tracks:
+  mark  cond  rep  total_readable     total_all  total_unreadable  frac_unreadable  p99_nonzero_readable  intervals_checked  nonaligned_ends        key             library        date     sex  numbering_matches
+0   ub  ctrl    1    4.773147e+07  4.847792e+07      7.464513e+05         0.015398              9.310000            2673381                0   ub_ctrl1  H2AK119ubLateCtrl1  2023-09-27  female               True
+1   ub  ctrl    3    4.327961e+07  4.393543e+07      6.558265e+05         0.014927              9.660000            2361593                0   ub_ctrl3  H2AK119ubLateCtrl3  2024-07-25    male               True
+2   ub  ctrl    5    4.196190e+07  4.261531e+07      6.534078e+05         0.015333              9.850000            1979300                0   ub_ctrl5  H2AK119ubLateCtrl5  2025-05-14  female               True
+3   ac  ctrl    1    5.710631e+07  5.787357e+07      7.672589e+05         0.013258             62.169998             950586                0   ac_ctrl1    H3K27acLateCtrl1  2024-01-03    male               True
+4   ac  ctrl    3    6.281644e+07  6.362031e+07      8.038659e+05         0.012635             49.639999            1604705                0   ac_ctrl3    H3K27acLateCtrl3  2024-08-12  female               True
+5   ac  ctrl    5    5.591409e+07  5.661165e+07      6.975556e+05         0.012322             57.459999             996637                0   ac_ctrl5    H3K27acLateCtrl5  2025-04-01    male               True
+6  me3  ctrl    2    4.777552e+07  4.844257e+07      6.670503e+05         0.013770             35.980000             939604                0  me3_ctrl2   H3K27me3LateCtrl1  2024-01-03    male              False
+7  me3  ctrl    4    5.289522e+07  5.363732e+07      7.421022e+05         0.013836             33.759998            1091775                0  me3_ctrl4   H3K27me3LateCtrl4  2025-04-01    male               True
+0   ub   mut    1    3.880541e+07  3.943206e+07      6.266503e+05         0.015892              9.440000            2185101                0    ub_mut1   H2AK119ubLateMut1  2023-09-27  female               True
+1   ub   mut    3    3.624196e+07  3.678190e+07      5.399475e+05         0.014680              9.550000            2405420                0    ub_mut3   H2AK119ubLateMut3  2024-07-25    male               True
+2   ub   mut    5    3.642266e+07  3.698298e+07      5.603174e+05         0.015151             10.060000            1758778                0    ub_mut5   H2AK119ubLateMut5  2025-05-14  female               True
+3   ac   mut    1    5.529561e+07  5.597268e+07      6.770680e+05         0.012096             65.500000             895319                0    ac_mut1     H3K27acLateMut1  2024-01-03    male               True
+4   ac   mut    3    8.682624e+07  8.806627e+07      1.240031e+06         0.014081             46.230000            1741186                0    ac_mut3     H3K27acLateMut3  2024-08-12  female               True
+5   ac   mut    5    6.452682e+07  6.534831e+07      8.214940e+05         0.012571             51.299999            1319356                0    ac_mut5     H3K27acLateMut5  2025-04-01    male               True
+6  me3   mut    2    5.333442e+07  5.413216e+07      7.977376e+05         0.014737             34.630001             966347                0   me3_mut2    H3K27me3LateMut1  2024-01-03    male              False
+7  me3   mut    4    6.523617e+07  6.618148e+07      9.453093e+05         0.014284             33.439999            1174460                0   me3_mut4    H3K27me3LateMut4  2025-04-01    male               True
+0   ub  ctrl    2    4.656287e+07  4.730480e+07      7.419375e+05         0.015684              9.510000            2424360                0   ub_ctrl2  H2AK119ubLateCtrl2  2024-01-03    male               True
+1   ub  ctrl    4    3.830680e+07  3.888813e+07      5.813324e+05         0.014949              9.860000            2233611                0   ub_ctrl4  H2AK119ubLateCtrl4  2024-07-25    male               True
+2   ub  ctrl    6    3.974975e+07  4.036019e+07      6.104406e+05         0.015125             10.120000            1874336                0   ub_ctrl6  H2AK119ubLateCtrl6  2025-05-14  female               True
+3   ac  ctrl    2    6.241595e+07  6.326790e+07      8.519523e+05         0.013466             53.630001            1280869                0   ac_ctrl2    H3K27acLateCtrl2  2024-08-12    male               True
+4   ac  ctrl    4    5.741566e+07  5.812297e+07      7.073123e+05         0.012169             54.080002            1127268                0   ac_ctrl4    H3K27acLateCtrl4  2025-04-01    male               True
+5  me3  ctrl    1    4.072805e+07  4.131087e+07      5.828175e+05         0.014108             33.599998            1076220                0  me3_ctrl1   H3K27me3LateCtrl2  2024-07-25    male              False
+6  me3  ctrl    3    4.975058e+07  5.045640e+07      7.058230e+05         0.013989             31.469999            1420613                0  me3_ctrl3   H3K27me3LateCtrl3  2025-04-01    male               True
+0   ub   mut    2    3.444768e+07  3.499969e+07      5.520039e+05         0.015772              9.800000            2006810                0    ub_mut2   H2AK119ubLateMut2  2024-01-03    male               True
+1   ub   mut    4    3.616530e+07  3.670664e+07      5.413408e+05         0.014748              9.550000            2241803                0    ub_mut4   H2AK119ubLateMut4  2024-07-25    male               True
+2   ub   mut    6    3.470009e+07  3.523851e+07      5.384167e+05         0.015279              9.850000            1624973                0    ub_mut6   H2AK119ubLateMut6  2025-05-14  female               True
+3   ac   mut    2    7.174810e+07  7.271371e+07      9.656128e+05         0.013280             48.610001            1601747                0    ac_mut2     H3K27acLateMut2  2024-08-12    male               True
+4   ac   mut    4    6.215695e+07  6.293027e+07      7.733197e+05         0.012289             53.630001            1164607                0    ac_mut4     H3K27acLateMut4  2025-04-01    male               True
+5  me3   mut    1    5.295572e+07  5.370321e+07      7.474959e+05         0.013919             33.250000            1128792                0   me3_mut1    H3K27me3LateMut2  2024-07-25    male              False
+6  me3   mut    3    5.037041e+07  5.107291e+07      7.025006e+05         0.013755             33.830002            1236760                0   me3_mut3    H3K27me3LateMut3  2025-04-01    male               True
+exit 0

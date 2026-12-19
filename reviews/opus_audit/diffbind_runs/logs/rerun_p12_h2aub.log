@@ -1,0 +1,150 @@
+command: OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 conda run --prefix /home/ubuntu/miniconda3/envs/diffbind Rscript /data2/codex/research/reviews/opus_audit/diffbind_runs/code/rerun_p12_h2aub.R P12_K119ubsamples_instance.csv out (cwd /data2/codex/work/scratch/opus_audit/diffbind_runs/rerun_p12ub)
+Sat Dec 19 19:47:15 UTC 2026
+2026-12-19 19:48:09 UTC DiffBind 3.16.0 R R version 4.4.2 (2024-10-31) 
+  SampleID Condition Replicate
+1    ctrl1      ctrl         1
+2     mut1       mut         1
+3    ctrl2      ctrl         2
+4     mut2       mut         2
+5    ctrl3      ctrl         3
+6     mut3       mut         3
+7    ctrl4      ctrl         4
+8     mut4       mut         4
+ctrl1  H2AK119ub ctrl  1 bed
+mut1  H2AK119ub mut  1 bed
+ctrl2  H2AK119ub ctrl  2 bed
+mut2  H2AK119ub mut  2 bed
+ctrl3  H2AK119ub ctrl  3 bed
+mut3  H2AK119ub mut  3 bed
+ctrl4  H2AK119ub ctrl  4 bed
+mut4  H2AK119ub mut  4 bed
+8 Samples, 40237 sites in matrix (67563 total):
+     ID    Factor Condition Replicate Intervals
+1 ctrl1 H2AK119ub      ctrl         1     36516
+2  mut1 H2AK119ub       mut         1     29084
+3 ctrl2 H2AK119ub      ctrl         2     26355
+4  mut2 H2AK119ub       mut         2     29326
+5 ctrl3 H2AK119ub      ctrl         3     23595
+6  mut3 H2AK119ub       mut         3     21508
+7 ctrl4 H2AK119ub      ctrl         4     24253
+8  mut4 H2AK119ub       mut         4     19894
+2026-12-19 19:48:14 UTC count summits=TRUE 
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+Computing results names...
+2026-12-19 20:01:35 UTC analyze full 
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 452 of 39790 intervals.
+Removed 452 (of 39790) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+8 Samples, 39338 sites in matrix:
+     ID    Factor Condition Replicate    Reads FRiP
+1 ctrl1 H2AK119ub      ctrl         1 26726054 0.22
+2  mut1 H2AK119ub       mut         1 43666216 0.22
+3 ctrl2 H2AK119ub      ctrl         2 29432874 0.20
+4  mut2 H2AK119ub       mut         2 24707792 0.23
+5 ctrl3 H2AK119ub      ctrl         3 17898684 0.21
+6  mut3 H2AK119ub       mut         3 18632916 0.23
+7 ctrl4 H2AK119ub      ctrl         4 29734022 0.21
+8  mut4 H2AK119ub       mut         4 13064488 0.23
+
+Design: [~Condition] | 1 Contrast:
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       4   ctrl        4      2838
+$norm.method
+[1] "lib"
+
+$norm.factors
+[1] 1.0487846 1.7135510 1.1550058 0.9695839 0.7023807 0.7311935 1.1668234
+[8] 0.5126770
+
+$lib.method
+[1] "full"
+
+$lib.sizes
+[1] 26726054 43666216 29432874 24707792 17898684 18632916 29734022 13064488
+
+$control.subtract
+[1] TRUE
+
+$filter.value
+[1] 1
+
+2026-12-19 20:02:28 UTC full: rows=39337 FDR<0.05=2838 up=2568 down=270 
+null device 
+          1 
+null device 
+          1 
+2026-12-19 20:02:30 UTC PCA with contrast=1 uses 2838 sites (all consensus sites: 39338) 
+2026-12-19 20:02:30 UTC count summits=200 
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+Re-centering peaks...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Computing results names...
+2026-12-19 20:39:02 UTC analyze 401 
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 568 of 40024 intervals.
+Removed 568 (of 40024) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+8 Samples, 39456 sites in matrix:
+     ID    Factor Condition Replicate    Reads FRiP
+1 ctrl1 H2AK119ub      ctrl         1 13363027 0.05
+2  mut1 H2AK119ub       mut         1 21833108 0.05
+3 ctrl2 H2AK119ub      ctrl         2 14716437 0.05
+4  mut2 H2AK119ub       mut         2 12353896 0.06
+5 ctrl3 H2AK119ub      ctrl         3  8949342 0.05
+6  mut3 H2AK119ub       mut         3  9316458 0.06
+7 ctrl4 H2AK119ub      ctrl         4 14867011 0.06
+8  mut4 H2AK119ub       mut         4  6532244 0.06
+
+Design: [~Condition] | 1 Contrast:
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       4   ctrl        4         6
+2026-12-19 20:39:25 UTC 401: rows=39456 FDR<0.05=6 up=6 down=0 
+null device 
+          1 
+2026-12-19 20:39:25 UTC done 
+exit=0
+Sat Dec 19 20:39:26 UTC 2026

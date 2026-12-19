@@ -1,0 +1,102 @@
+# 2026-12-19T19:36:55Z bash code/run_r.sh code/classify_states.R /data2/codex /data2/codex/work/scratch/opus_audit/meth_result5/states
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+3: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+4: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chrX_GL456233_random, chrY, chr4_JH584292_random, chr4_JH584294_random, chr1_GL456221_random
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chrX_GL456233_random, chr4_JH584292_random, chr4_JH584294_random
+  - in 'y': chrM
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+3: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chr4_JH584292_random, chr1_GL456221_random
+  - in 'y': chr4_GL456350_random, chr4_JH584293_random, chrUn_GL456359, chrUn_GL456378
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+
+Start 2026-12-19 19:37:11 UTC 
+Peaks: ctcf=32487 h3k27ac=15105 h3k27me3=15809 h3k4me1=113781 h3k4me3=6581 bivalent=318 
+Gene bodies: mc 20969 dedup genes (10775 sig), hmc 20969 dedup genes (11484 sig)
+                   Hypermethylated Hypomethylated    chromatin_state
+Active_Promoter               4562            344    Active_Promoter
+Repressed_Promoter              97           1621 Repressed_Promoter
+Bivalent_Promoter               54             59  Bivalent_Promoter
+Polycomb                         1             14           Polycomb
+Active_Enhancer                 32              3    Active_Enhancer
+Poised_Enhancer                 23             13    Poised_Enhancer
+Unmarked                      2744           1208           Unmarked
+Gene bodies with distance_to_tss <= 2 kb: 20274 of 20969 (distance 0: 20181)
+prom mc: 20417 records, 1692 sig, distance<=2kb 20410
+prom hmc: 20417 records, 430 sig, distance<=2kb 20410
+tss mc: 14165 records, 192 sig, distance<=2kb 14157
+tss hmc: 14165 records, 31 sig, distance<=2kb 14157
+                    
+                     MeCP2 Down MeCP2 Up Not Significant
+  Active_Enhancer            18      893            6884
+  Active_Promoter             8       61            6574
+  Bivalent_Promoter           6        5             145
+  Poised_Enhancer           158     1400           23400
+  Polycomb                  205      117           11458
+  Repressed_Promoter         70       29            5662
+  Unmarked                  735     5181          139641
+End 2026-12-19 19:37:52 UTC 
+
+exit 0

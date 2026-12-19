@@ -1,0 +1,44 @@
+CMD: Rscript code/limma_verify.R results/pcgenes_region_means.tsv.gz results/track_totals.tsv pcgenes results
+2026-12-19 20:52:23 UTC 
+rows in BED: 22597 ; rows with track data: 20994 
+rows kept (non-zero in >=1 library): 20993 
+unpaired log2 offset (mean log2 T_mut - mean log2 T_ctrl): readable -0.2455, all chr1-19 -0.2454
+Warning messages:
+1: Partial NA coefficients for 4 probe(s) 
+2: Partial NA coefficients for 4 probe(s) 
+3: Partial NA coefficients for 4 probe(s) 
+Warning messages:
+1: Partial NA coefficients for 4 probe(s) 
+2: Partial NA coefficients for 4 probe(s) 
+3: Partial NA coefficients for 4 probe(s) 
+4: Partial NA coefficients for 4 probe(s) 
+5: Partial NA coefficients for 4 probe(s) 
+6: Partial NA coefficients for 4 probe(s) 
+     set                       scale n_tested  down   up down_1.5x up_1.5x
+ pcgenes                  percentile    20989 11421  708      7605     268
+ pcgenes        percentile_autosomes    19994 11133  707      7312     260
+ pcgenes              depth_readable    20989  5758 1923      2874     731
+ pcgenes    depth_readable_autosomes    19994  5743 1922      2789     708
+ pcgenes           depth_all_chr1_19    20989  5752 1921      2872     731
+ pcgenes depth_all_chr1_19_autosomes    19994  5741 1921      2789     708
+ pcgenes       depth_readable_c-0.25    20989 11961  838      7671     271
+ pcgenes       depth_readable_c+0.05    20989  4697 2260      2203     856
+ pcgenes       depth_readable_c+0.10    20989  3697 2636      1620    1013
+ pcgenes       depth_readable_c+0.15    20989  2852 3083      1163    1249
+ pcgenes       depth_readable_c+0.20    20989  2162 3533       833    1491
+ pcgenes       depth_readable_c+0.25    20989  1650 4088       584    1773
+    median_FC frac_FC_neg median_limma_logFC log2_ratio_summed
+ -0.490748147   0.8717191       -0.491968795       -0.36130457
+ -0.483290640   0.8698109       -0.486693657       -0.35859630
+ -0.245191082   0.7173343       -0.246629472       -0.11764356
+ -0.237847029   0.7129139       -0.241199893       -0.11517211
+ -0.245111179   0.7173343       -0.246655358       -0.11763334
+ -0.237808684   0.7129139       -0.241225779       -0.11516105
+ -0.495191082   0.8727671       -0.496629472       -0.36764356
+ -0.195191082   0.6760349       -0.196629472       -0.06764356
+ -0.145191082   0.6346401       -0.146629472       -0.01764356
+ -0.095191082   0.5891011       -0.096629472        0.03235644
+ -0.045191082   0.5441814       -0.046629472        0.08235644
+  0.004808918   0.4954509        0.003370528        0.13235644
+limma 3.62.1 R version 4.4.2 (2024-10-31) 
+exit 0

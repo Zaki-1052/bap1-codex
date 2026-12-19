@@ -1,0 +1,43 @@
+# cd verify; /data2/codex/work/environments/astra/bin/python -I code/v_f1_effects.py
+start 2026-12-19T19:42:25Z
+half Ctrl 1 6848296 6068368 19:42:29
+/bin/bash: line 99: 32410 Terminated              /data2/codex/work/environments/astra/bin/python -I code/v_f1_effects.py
+exit 143
+# killed at 2026-12-19T19:42:36Z by verifier to stay within 4 CPU threads; rerun later
+# cd verify; /data2/codex/work/environments/astra/bin/python -I code/v_f1_effects.py  (relaunch)
+start 2026-12-19T19:45:49Z
+half Ctrl 1 6848296 6068368 19:45:55
+half Ctrl 2 7572614 6610240 19:46:02
+half Ctrl 3 4693746 3369307 19:46:06
+half Ctrl 4 7674934 5358186 19:46:12
+half Mut 1 11203418 9941681 19:46:22
+half Mut 2 6339863 5590226 19:46:27
+half Mut 3 4807668 3517691 19:46:31
+half Mut 4 3361250 2419717 19:46:33
+full Ctrl 1 13686703 12024913 19:46:46
+full Ctrl 2 15140945 13157965 19:47:02
+full Ctrl 3 9395506 6731254 19:47:10
+full Ctrl 4 15369869 10693024 19:47:21
+full Mut 1 22386715 19645858 19:47:42
+full Mut 2 12680979 11078547 19:47:57
+full Mut 3 9611153 7018045 19:48:06
+full Mut 4 6722356 4831847 19:48:12
+                        n_raw              n_q30u          raw_half_over_full q30u_half_over_full
+source                   full      half      full     half                                       
+library                                                                                          
+H2AK119ubEarlyCtrl1  13686703   6848296  12024913  6068368           0.500361            0.504650
+H2AK119ubEarlyCtrl2  15140945   7572614  13157965  6610240           0.500141            0.502376
+H2AK119ubEarlyCtrl3   9395506   4693746   6731254  3369307           0.499574            0.500547
+H2AK119ubEarlyCtrl4  15369869   7674934  10693024  5358186           0.499349            0.501092
+H2AK119ubEarlyMut1   22386715  11203418  19645858  9941681           0.500449            0.506045
+H2AK119ubEarlyMut2   12680979   6339863  11078547  5590226           0.499951            0.504599
+H2AK119ubEarlyMut3    9611153   4807668   7018045  3517691           0.500218            0.501235
+H2AK119ubEarlyMut4    6722356   3361250   4831847  2419717           0.500011            0.500785
+mean pair effects (log2 mut/ctrl share):
+        quiet_inter  quiet_genic   flank  ub_other  active  bivalent  me3_only
+source                                                                        
+full        -0.0242      -0.1133  0.0638    0.1500  0.1918    0.1055   -0.0827
+half        -0.0250      -0.1137  0.0644    0.1523  0.1930    0.1035   -0.0834
+max |half-full| mean effect: 0.0023  max |half-full| per pair: 0.0171
+end 2026-12-19T19:48:12Z
+exit 0

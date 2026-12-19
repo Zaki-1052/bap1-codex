@@ -1,0 +1,76 @@
+# start 2026-12-19T20:54:26Z cmd: samtools view -H (PG lines) on GST BAMs; flagstat -@3 on index_42 and index_44
+250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeCP2_S47_L007_aligned_reads.bam proper_pair_filter_PG_lines=1
+250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam proper_pair_filter_PG_lines=0
+250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeCP2_S49_L007_aligned_reads.bam proper_pair_filter_PG_lines=1
+250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_10_Bap1_Math1_adult_mut5_GST-MeCP2_S10_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_3_Bap1_Math1_adult_ctrl2_GST-MeCP2_S3_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_4_Bap1_Math1_adult_mut2_GST-MeCP2_S4_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_5_Bap1_Math1_adult_ctrl3_GST-MeCP2_S5_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_6_Bap1_Math1_adult_mut3_GST-MeCP2_S6_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_7_Bap1_Math1_adult_ctrl4_GST-MeCP2_S7_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_8_Bap1_Math1_adult_mut4_GST-MeCP2_S8_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+250917_index_9_Bap1_Math1_adult_ctrl5_GST-MeCP2_S9_L005_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeCP2_S27_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP2_S28_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeCP2_S29_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP2_S30_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeCP2_S31_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP2_S32_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeCP2_S33_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP2_S34_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeCP2_S35_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP2_S36_L003_aligned_reads.bam proper_pair_filter_PG_lines=1
+260404_index_17_Bap1_Math1_P12_ctrl1_GST-MeCP2_S12_L002_aligned_reads.bam proper_pair_filter_PG_lines=1
+260404_index_18_Bap1_Math1_P12_mut1_GST-MeCP2_S13_L002_aligned_reads.bam proper_pair_filter_PG_lines=1
+260404_index_19_Bap1_Math1_P12_ctrl2_GST-MeCP2_S14_L002_aligned_reads.bam proper_pair_filter_PG_lines=1
+260404_index_20_Bap1_Math1_P12_mut2_GST-MeCP2_S15_L002_aligned_reads.bam proper_pair_filter_PG_lines=1
+260404_index_21_Bap1_Math1_adult_ctrl1_GST-MeCP2_S16_L002_aligned_reads.bam proper_pair_filter_PG_lines=1
+260404_index_22_Bap1_Math1_adult_mut1_GST-MeCP2_S17_L002_aligned_reads.bam proper_pair_filter_PG_lines=1
+--- index_42 @PG
+@PG	ID:bowtie2	PN:bowtie2	VN:2.4.2	CL:"/home/ubuntu/miniconda3/bin/bowtie2-align-s --wrapper basic-0 -p 16 --dovetail --phred33 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/rs_256/workdir/trimmed3/250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_1.paired.fastq.gz -2 /data2/rs_256/workdir/trimmed3/250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_2.paired.fastq.gz"
+@PG	ID:samtools	PN:samtools	PP:bowtie2	VN:1.14	CL:/home/ubuntu/miniconda3/bin/samtools view -bS -@ 16 /data2/rs_256/workdir/aligned.aug10/250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.sam
+@PG	ID:samtools.1	PN:samtools	PP:samtools	VN:1.14	CL:samtools sort -o 250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam 250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam
+@PG	ID:samtools.2	PN:samtools	PP:samtools.1	VN:1.22	CL:/data2/codex/work/environments/mariner_env/bin/samtools view -H /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam
+--- index_44 @PG
+@PG	ID:bowtie2	PN:bowtie2	VN:2.4.2	CL:"/home/ubuntu/miniconda3/bin/bowtie2-align-s --wrapper basic-0 -p 16 --dovetail --phred33 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 /data2/rs_256/workdir/trimmed3/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_1.paired.fastq.gz -2 /data2/rs_256/workdir/trimmed3/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_2.paired.fastq.gz"
+@PG	ID:samtools	PN:samtools	PP:bowtie2	VN:1.14	CL:/home/ubuntu/miniconda3/bin/samtools view -bS -@ 16 /data2/rs_256/workdir/aligned.aug10/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_aligned_reads.sam
+@PG	ID:samtools.1	PN:samtools	PP:samtools	VN:1.14	CL:/home/ubuntu/miniconda3/bin/samtools view -bh -f 3 -F 4 -F 8 /data2/rs_256/workdir/aligned.aug10/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_aligned_reads.bam
+@PG	ID:samtools.2	PN:samtools	PP:samtools.1	VN:1.22	CL:/data2/codex/work/environments/mariner_env/bin/samtools view -H /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_aligned_reads.bam
+--- flagstat index_42
+37005780 + 0 in total (QC-passed reads + QC-failed reads)
+37005780 + 0 primary
+0 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+15788575 + 0 mapped (42.67% : N/A)
+15788575 + 0 primary mapped (42.67% : N/A)
+37005780 + 0 paired in sequencing
+18502890 + 0 read1
+18502890 + 0 read2
+13876378 + 0 properly paired (37.50% : N/A)
+14382758 + 0 with itself and mate mapped
+1405817 + 0 singletons (3.80% : N/A)
+40860 + 0 with mate mapped to a different chr
+16078 + 0 with mate mapped to a different chr (mapQ>=5)
+--- flagstat index_44
+15678644 + 0 in total (QC-passed reads + QC-failed reads)
+15678644 + 0 primary
+0 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+15678644 + 0 mapped (100.00% : N/A)
+15678644 + 0 primary mapped (100.00% : N/A)
+15678644 + 0 paired in sequencing
+7839322 + 0 read1
+7839322 + 0 read2
+15678644 + 0 properly paired (100.00% : N/A)
+15678644 + 0 with itself and mate mapped
+0 + 0 singletons (0.00% : N/A)
+0 + 0 with mate mapped to a different chr
+0 + 0 with mate mapped to a different chr (mapQ>=5)
+# exit 0 end 2026-12-19T20:54:32Z

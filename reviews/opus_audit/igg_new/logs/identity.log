@@ -1,0 +1,22 @@
+CMD (run 19:34 UTC): md5sum and cmp of repos/new/igv/IgGnegCtrl{1,2}.bw against /media/rs_256/{pearson_corr,anjali_tests/pearson_corr}/IgG_*.bw; ls -la --time-style=full-iso of the same files
+2026-12-19T19:34:41Z
+a803d4e2b49b59c43e864af04b767dc0  /data2/codex/repos/new/igv/IgGnegCtrl1.bw
+84c59a53b55cc07c278adf44f003e015  /data2/codex/repos/new/igv/IgGnegCtrl2.bw
+a803d4e2b49b59c43e864af04b767dc0  /media/rs_256/pearson_corr/IgG_aligned_reads_ctrl.bw
+a803d4e2b49b59c43e864af04b767dc0  /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_ctrl.bw
+84c59a53b55cc07c278adf44f003e015  /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw
+0fa067c27e5d8abeae48ad0c5f9bde91  /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_ctrl.bw
+cmp: IgGnegCtrl1.bw == IgG_aligned_reads_ctrl.bw (byte-identical)
+cmp: IgGnegCtrl2.bw == IgG_aligned_reads_mut.bw (byte-identical)
+-rw-r--r-- 1 ubuntu ubuntu   425984 2023-02-03 08:25:23.983726879 +0000 /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_ctrl.bw
+-rw-r--r-- 1 ubuntu ubuntu 47625824 2023-02-02 21:41:08.560493762 +0000 /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_ctrl.bw
+-rw-r--r-- 1 ubuntu ubuntu 35781865 2023-02-02 21:41:11.320512513 +0000 /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw
+-rw-r--r-- 1 ubuntu ubuntu 47625824 2023-04-25 23:33:46.319133238 +0000 /media/rs_256/pearson_corr/IgG_aligned_reads_ctrl.bw
+
+/data2/codex/repos/new/igv/:
+total 81456
+drwxr-xr-x 2 ubuntu ubuntu       50 2026-12-19 19:22:21.965276057 +0000 .
+drwxrwxr-x 5 ubuntu ubuntu      102 2026-12-19 19:23:03.914550780 +0000 ..
+-rw-r--r-- 1 ubuntu ubuntu 47625824 2026-12-19 19:20:00.968339351 +0000 IgGnegCtrl1.bw
+-rw-r--r-- 1 ubuntu ubuntu 35781865 2026-12-19 19:20:00.380863880 +0000 IgGnegCtrl2.bw
+ls: cannot access '/media/rs_256/pearson_corr/IgG_aligned_reads_mut.bw': No such file or directory

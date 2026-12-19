@@ -1,0 +1,40 @@
+start 2026-12-19T21:04:50Z
+cmd: python -I code/v1_tables.py
+full-peak txt: rows=75867 sig=13422 up=9263 (12.210%) down=4159 (5.482%) sig_le=13422 upshare=0.6901
+full-peak width column equals end-start+1: True  min width: 2  width<150: 17675
+full-peak txt, autosomes: rows=74435 sig=13161 up=9075 (12.192%) down=4086 (5.489%) sig_le=13161 upshare=0.6895
+down/all rows = 4159/75867 = 5.482%
+down/autosomes = 4159/74435 = 5.587%
+full-peak annotated xlsx sheet0: rows=75658 sig=13421 up=9262 (12.242%) down=4159 (5.497%) sig_le=13421 upshare=0.6901
+summit xlsx sheet0: rows=80061 sig=11364 up=7620 (9.518%) down=3744 (4.676%) sig_le=11364 upshare=0.6705
+summit width unique: [401 750 711 791 731]
+summit sheet Signif rows 11364
+summit sheet Up rows 7620
+summit sheet Down rows 3744
+BED rows up/down: 7620 3744  BED widths: [400 710 794]
+BED up == summit-run up windows (start,end as written): True 7620
+BED down == summit-run down windows: True 3744
+shift +0: BED up identical to full-peak up summit windows 2151/7620; down 1388/3744
+shift -1: BED up identical to full-peak up summit windows 678/7620; down 344/3744
+shift +1: BED up identical to full-peak up summit windows 667/7620; down 367/3744
+BED up windows with a full-peak summit window start within 1 bp (any row): 3606 / 7620
+matrix_bullardaddis_h2ak119ub_atac_up.gz: rows=7620 group_boundaries=[0, 7620] identical_to_BED=True overlap=7620
+matrix_bullardaddis_blues_h2ak119ub_atac_up.gz: rows=7620 group_boundaries=[0, 7620] identical_to_BED=True overlap=7620
+matrix_bullardaddis_blue_h2ak119ub_atac_down.gz: rows=3744 group_boundaries=[0, 3744] identical_to_BED=True overlap=3744
+matrix_bullardaddis_blues_h2ak119ub_atac_down.gz: rows=3744 group_boundaries=[0, 3744] identical_to_BED=True overlap=3744
+col_0  Distal  Exon  Intron  Other  Promoter   UTR
+row_0                                             
+down     1361   318    1901      6       415   158
+ns      14058  3948   24165     82     17993  1991
+up       2640   645    3461     13      2232   271
+col_0  Distal  Exon  Intron  Other  Promoter   UTR
+row_0                                             
+down    32.72  7.65   45.71   0.14      9.98  3.80
+ns      22.59  6.34   38.83   0.13     28.91  3.20
+up      28.50  6.96   37.37   0.14     24.10  2.93
+up vs ns Promoter: 2232/9262=0.2410 vs 17993/62237=0.2891; OR=0.781 p=2.64e-22
+up vs down Promoter: 2232/9262=0.2410 vs 415/4159=0.0998; OR=2.864 p=1.81e-88
+down vs ns ['Intron', 'Distal']: 3262/4159=0.7843 vs 38223/62237=0.6142; OR=2.285 p=4.72e-115
+up vs ns ['Intron', 'Distal']: 6101/9262=0.6587 vs 38223/62237=0.6142; OR=1.213 p=1.16e-16
+exit 0
+end 2026-12-19T21:05:22Z

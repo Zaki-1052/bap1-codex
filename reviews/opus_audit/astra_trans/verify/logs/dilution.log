@@ -1,0 +1,26 @@
+start 2026-12-19T20:17:04Z
+cmd: /data2/codex/work/environments/astra/bin/python -I code/dilution.py results
+                  tf s_version         panel  ctrl_s_mean  ctrl_change_observed_pct  ctrl_change_scenario_pct  mut_s_mean  mut_change_observed_pct  mut_change_scenario_pct
+    tf_all_autosomal     share  bal_enh_pref        0.338                    54.470                    30.260       0.309                   54.135                   34.725
+    tf_all_autosomal     share bal_gene_pref        0.338                    -3.547                   -27.438       0.309                   -7.883                  -29.150
+    tf_all_autosomal      odds  bal_enh_pref        0.402                    54.470                    24.019       0.367                   54.135                   29.735
+    tf_all_autosomal      odds bal_gene_pref        0.402                    -3.547                   -32.777       0.367                   -7.883                  -33.799
+           tf_masked     share  bal_enh_pref        0.342                    54.470                    29.898       0.310                   54.135                   34.612
+           tf_masked     share bal_gene_pref        0.342                    -3.547                   -27.756       0.310                   -7.883                  -29.253
+           tf_masked      odds  bal_enh_pref        0.403                    54.470                    23.905       0.365                   54.135                   29.853
+           tf_masked      odds bal_gene_pref        0.403                    -3.547                   -32.871       0.365                   -7.883                  -33.684
+tf_masked_over_total     share  bal_enh_pref        0.329                    54.470                    31.082       0.305                   54.135                   34.958
+tf_masked_over_total     share bal_gene_pref        0.329                    -3.547                   -26.718       0.305                   -7.883                  -28.911
+tf_masked_over_total      odds  bal_enh_pref        0.370                    54.470                    27.180       0.344                   54.135                   31.740
+tf_masked_over_total      odds bal_gene_pref        0.370                    -3.547                   -30.113       0.344                   -7.883                  -31.948
+P13 within-genotype: tf_all_autosomal slope log2 pref per unit tf -1.386, r -0.740 (n=6, 4 residual df)
+P13 within-genotype: tf_masked slope log2 pref per unit tf -1.373, r -0.729 (n=6, 4 residual df)
+    library  tf_all_autosomal  bal_enh_pref  bal_gene_pref  chrY_per_million
+P13/ctrl_M1          0.222369      1.622341       2.867820         48.047696
+P13/ctrl_M2          0.242313      1.558824       2.767583         50.517212
+P13/ctrl_M3          0.259350      1.529803       2.714106         50.093389
+ P13/mut_M1          0.248083      1.436808       2.873971         26.647608
+ P13/mut_M2          0.207962      1.476625       3.107797         44.770060
+ P13/mut_M3          0.237292      1.494326       3.024913        847.967436
+exit 0
+end 2026-12-19T20:17:06Z

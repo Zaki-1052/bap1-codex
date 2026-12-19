@@ -1,0 +1,31 @@
+# start 2026-12-19T20:48:54Z cmd: python -I code/v_g2_overlap.py
+/home/ubuntu/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /data2/codex/work/scratch/matplotlib-v0ncj3h_ because there was an issue with the default path (/home/ubuntu/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+rows feb 202650 aug 36804
+feb all-chrom calls: up 7686 down 1200 total 8886 ratio 6.41
+feb autosomal calls: up 7571 down 1195 total 8766 ratio 6.34
+aug all-chrom calls: up 6483 down 1765 total 8248 ratio 3.67
+aug autosomal calls: up 6418 down 1757 total 8175 ratio 3.65
+
+pad 0: Feb autosomal calls with no overlapping Aug region: 3072 / 8766
+  Feb up: 7571, not tested in Aug: 2666 (35.2%)
+  Feb down: 1195, not tested in Aug: 406 (34.0%)
+  overlapping pairs both called: 5534; opposite sign: 0
+  Aug up: 6418; no Feb window 10; Feb same-sign call 4803; Feb opposite-sign call 0; tested not called-same 1605
+  Aug down: 1757; no Feb window 3; Feb same-sign call 726; Feb opposite-sign call 0; tested not called-same 1028
+  Feb calls inside Aug regions: up 4905 down 789 ratio 6.22
+  Feb calls outside Aug regions: up 2666 down 406 ratio 6.57
+  Aug up with same-sign Feb: 4803, without: 1615
+  Aug down with same-sign Feb: 726, without: 1031
+
+pad 1: Feb autosomal calls with no overlapping Aug region: 3071 / 8766
+  Feb up: 7571, not tested in Aug: 2665 (35.2%)
+  Feb down: 1195, not tested in Aug: 406 (34.0%)
+  overlapping pairs both called: 5535; opposite sign: 0
+  Aug up: 6418; no Feb window 10; Feb same-sign call 4803; Feb opposite-sign call 0; tested not called-same 1605
+  Aug down: 1757; no Feb window 3; Feb same-sign call 726; Feb opposite-sign call 0; tested not called-same 1028
+  Feb calls inside Aug regions: up 4906 down 789 ratio 6.22
+  Feb calls outside Aug regions: up 2665 down 406 ratio 6.56
+  Aug up with same-sign Feb: 4803, without: 1615
+  Aug down with same-sign Feb: 726, without: 1031
+# exit 0 end 2026-12-19T20:49:40Z

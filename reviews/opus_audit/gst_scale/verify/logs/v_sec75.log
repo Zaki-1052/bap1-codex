@@ -1,0 +1,12 @@
+start 2026-12-19T20:03:46Z cmd: python code/v_sec75.py
+/data2/codex/research/reviews/opus_audit/gst_scale/verify/code/v_sec75.py:36: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  g = w.groupby("SYMBOL").apply(lambda d: pd.Series({
+windows 202650 UP 7686 DOWN 1200
+autosomal UP 7571 DOWN 1195
+Fold vs unshrunk: pearson 0.8450; median Fold -0.0073, median unshrunk -0.0758
+quadrant genes with value 9822 merged 9820 max |wfold - mecp2_mean_fold| 5.55e-15
+      gene_class     n  median_lab_fold  median_recomputed_shrunk  median_unshrunk_concweighted  median_unshrunk_unweighted  frac_neg_shrunk  frac_neg_unshrunk
+0         Has UP  1204           0.2243                    0.2243                        0.3182                      0.2398           0.0515             0.1271
+1  Has DOWN only   307          -0.1284                   -0.1284                       -0.3210                     -0.3005           0.9967             0.9870
+2         No sig  8309          -0.0211                   -0.0211                       -0.1352                     -0.1345           0.7516             0.7625
+exit 0 end 2026-12-19T20:04:29Z

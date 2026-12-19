@@ -1,0 +1,120 @@
+# 2026-12-19T20:29:00Z fix_rerun unit start (delegate of primary Opus)
+# 2026-12-19T20:29:00Z CMD: samtools quickcheck on 32 BAMs in jobs.txt + jobs2.txt
+checked 32 bad 0
+job outputs == existing parquets
+jobs == code_main fixed_jobs.txt
+# 2026-12-19T20:29:38Z CMD: back up outputs to superseded/ with suffix .halfpair (cp -n -p)
+backup /data2/codex/research/investigations/temporal_order/results/effects_by_date.tsv -> /data2/codex/research/investigations/temporal_order/results/superseded/effects_by_date.tsv.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/element_effects.tsv.gz -> /data2/codex/research/investigations/temporal_order/results/superseded/element_effects.tsv.gz.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/heldout_groups.tsv -> /data2/codex/research/investigations/temporal_order/results/superseded/heldout_groups.tsv.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/heldout_summary.tsv -> /data2/codex/research/investigations/temporal_order/results/superseded/heldout_summary.tsv.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/level_strata.tsv -> /data2/codex/research/investigations/temporal_order/results/superseded/level_strata.tsv.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/libraries.tsv -> /data2/codex/research/investigations/temporal_order/results/superseded/libraries.tsv.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/peak_counts.tsv.gz -> /data2/codex/research/investigations/temporal_order/results/superseded/peak_counts.tsv.gz.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/summit_profiles.tsv.gz -> /data2/codex/research/investigations/temporal_order/results/superseded/summit_profiles.tsv.gz.halfpair
+backup /data2/codex/research/investigations/temporal_order/results/summit_zone_effects.tsv -> /data2/codex/research/investigations/temporal_order/results/superseded/summit_zone_effects.tsv.halfpair
+backup /data2/codex/research/investigations/temporal_order/logs/bam_fragments.log -> /data2/codex/research/investigations/temporal_order/logs/superseded/bam_fragments.log.halfpair
+backup /data2/codex/research/investigations/temporal_order/logs/level_strata.log -> /data2/codex/research/investigations/temporal_order/logs/superseded/level_strata.log.halfpair
+backup /data2/codex/research/investigations/temporal_order/logs/p12_by_date.log -> /data2/codex/research/investigations/temporal_order/logs/superseded/p12_by_date.log.halfpair
+backup /data2/codex/research/investigations/temporal_order/logs/summit_profiles.log -> /data2/codex/research/investigations/temporal_order/logs/superseded/summit_profiles.log.halfpair
+backup /data2/codex/research/investigations/temporal_order/logs/temporal_v1.log -> /data2/codex/research/investigations/temporal_order/logs/superseded/temporal_v1.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/counts_ub.tsv.gz -> /data2/codex/research/investigations/ub_composition/compartment/superseded/counts_ub.tsv.gz.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/counts_ac.tsv.gz -> /data2/codex/research/investigations/ub_composition/compartment/superseded/counts_ac.tsv.gz.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/counts_me3.tsv.gz -> /data2/codex/research/investigations/ub_composition/compartment/superseded/counts_me3.tsv.gz.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/counts_ring1b.tsv.gz -> /data2/codex/research/investigations/ub_composition/compartment/superseded/counts_ring1b.tsv.gz.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/territory_bins.tsv -> /data2/codex/research/investigations/ub_composition/compartment/superseded/territory_bins.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/summary.tsv -> /data2/codex/research/investigations/ub_composition/compartment/superseded/summary.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/unit_effects.tsv -> /data2/codex/research/investigations/ub_composition/compartment/superseded/unit_effects.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/compartment/matched_contrasts.tsv -> /data2/codex/research/investigations/ub_composition/compartment/superseded/matched_contrasts.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/results/figure_panelD.tsv -> /data2/codex/research/investigations/ub_composition/results/superseded/figure_panelD.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/results/figure_polycomb_data.tsv -> /data2/codex/research/investigations/ub_composition/results/superseded/figure_polycomb_data.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/results/hox_snr_check.tsv -> /data2/codex/research/investigations/ub_composition/results/superseded/hox_snr_check.tsv.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_ub.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_ub.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_ac.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_ac.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_me3.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_me3.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_ring1b.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_ring1b.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_summary.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_summary.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_matched.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_matched.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/compartment_status.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/compartment_status.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/figure_polycomb.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/figure_polycomb.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/logs/hox_snr_check.log -> /data2/codex/research/investigations/ub_composition/logs/superseded/hox_snr_check.log.halfpair
+backup /data2/codex/research/investigations/ub_composition/figures/polycomb_classes.pdf -> /data2/codex/research/investigations/ub_composition/figures/superseded/polycomb_classes.pdf.halfpair
+backup /data2/codex/research/investigations/ub_composition/figures/polycomb_classes.png -> /data2/codex/research/investigations/ub_composition/figures/superseded/polycomb_classes.png.halfpair
+backup /data2/codex/research/investigations/ub_composition/figures/ub_composition_main.pdf -> /data2/codex/research/investigations/ub_composition/figures/superseded/ub_composition_main.pdf.halfpair
+backup /data2/codex/research/investigations/ub_composition/figures/ub_composition_main.png -> /data2/codex/research/investigations/ub_composition/figures/superseded/ub_composition_main.png.halfpair
+# 2026-12-19T20:30:02Z CMD: bash /data2/codex/research/reviews/opus_audit/fix_rerun/code/run_bam_fragments.sh /data2/codex/research/reviews/opus_audit/fix_rerun/results/jobs_all.txt /data2/codex/work/scratch/opus_audit/fix_rerun/fragments_staging > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/bam_fragments_fixed.log 2>&1 (background)
+# 2026-12-19T20:33:42Z CMD: copied other_assays code, manifests and counts_*.tsv into /data2/codex/work/scratch/opus_audit/fix_rerun/other_assays_replay for a replay of stages 4-10 (verification that outputs do not depend on opus/fragments)
+# 2026-12-19T20:37:06Z CMD: nice bash /data2/codex/research/reviews/opus_audit/fix_rerun/code/replay_other_assays.sh /data2/codex/work/scratch/opus_audit/fix_rerun/other_assays_replay > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/replay_other_assays.log 2>&1 (background)
+# 2026-12-19T20:49:16Z CMD: /data2/codex/work/environments/astra/bin/python -B /data2/codex/research/reviews/opus_audit/fix_rerun/code/validate_fragments.py /data2/codex/research/reviews/opus_audit/fix_rerun/results/jobs_all.txt /data2/codex/work/retained/opus/fragments /data2/codex/work/scratch/opus_audit/fix_rerun/fragments_staging /data2/codex/work/scratch/opus_audit/code_main/fragments_fixed /data2/codex/research/reviews/opus_audit/fix_rerun/results/fragments_validation.tsv > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/validate_fragments.log
+# 2026-12-19T20:59:40Z exit 0 validate_fragments
+# 2026-12-19T21:00:25Z CMD: swap: mv /data2/codex/work/retained/opus/fragments/<lib>.parquet -> /data2/codex/work/retained/opus/fragments_halfpair_superseded/; mv /data2/codex/work/scratch/opus_audit/fix_rerun/fragments_staging/<lib>.parquet -> /data2/codex/work/retained/opus/fragments/ (32 libraries, back to back per library)
+# 2026-12-19T21:00:32Z swap done; md5 lists written
+# 2026-12-19T21:00:36Z CMD (cwd /data2/codex/research/investigations/temporal_order): /data2/codex/work/environments/astra/bin/python -B code/temporal.py > /data2/codex/research/investigations/temporal_order/logs/temporal_v1.log
+# 2026-12-19T21:04:36Z exit 0 /data2/codex/research/investigations/temporal_order/logs/temporal_v1.log
+# 2026-12-19T21:04:36Z CMD (cwd /data2/codex/research/investigations/temporal_order): /data2/codex/work/environments/astra/bin/python -B code/p12_by_date.py > /data2/codex/research/investigations/temporal_order/logs/p12_by_date.log
+# 2026-12-19T21:04:37Z exit 0 /data2/codex/research/investigations/temporal_order/logs/p12_by_date.log
+# 2026-12-19T21:04:37Z CMD (cwd /data2/codex/research/investigations/temporal_order): /data2/codex/work/environments/astra/bin/python -B code/level_strata.py > /data2/codex/research/investigations/temporal_order/logs/level_strata.log
+# 2026-12-19T21:04:38Z exit 0 /data2/codex/research/investigations/temporal_order/logs/level_strata.log
+# 2026-12-19T21:04:38Z CMD (cwd /data2/codex/research/investigations/temporal_order): /data2/codex/work/environments/astra/bin/python -B code/summit_profiles.py > /data2/codex/research/investigations/temporal_order/logs/summit_profiles.log
+# 2026-12-19T21:07:16Z exit 0 /data2/codex/research/investigations/temporal_order/logs/summit_profiles.log
+# 2026-12-19T21:07:16Z run_reruns.sh temporal done
+# 2026-12-19T21:07:20Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/compartment_axis.py me3 > /data2/codex/research/investigations/ub_composition/logs/compartment_me3.log
+# 2026-12-19T21:08:03Z exit 0 /data2/codex/research/investigations/ub_composition/logs/compartment_me3.log
+# 2026-12-19T21:08:03Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/compartment_axis.py ring1b > /data2/codex/research/investigations/ub_composition/logs/compartment_ring1b.log
+# 2026-12-19T21:08:34Z exit 0 /data2/codex/research/investigations/ub_composition/logs/compartment_ring1b.log
+# 2026-12-19T21:08:34Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/compartment_axis.py ub > /data2/codex/research/investigations/ub_composition/logs/compartment_ub.log
+# 2026-12-19T21:11:15Z exit 0 /data2/codex/research/investigations/ub_composition/logs/compartment_ub.log
+# 2026-12-19T21:11:15Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/compartment_axis.py ac > /data2/codex/research/investigations/ub_composition/logs/compartment_ac.log
+# 2026-12-19T21:12:55Z exit 0 /data2/codex/research/investigations/ub_composition/logs/compartment_ac.log
+# 2026-12-19T21:12:55Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/compartment_summary.py > /data2/codex/research/investigations/ub_composition/logs/compartment_summary.log
+# 2026-12-19T21:12:55Z exit 0 /data2/codex/research/investigations/ub_composition/logs/compartment_summary.log
+# 2026-12-19T21:12:55Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/compartment_matched.py > /data2/codex/research/investigations/ub_composition/logs/compartment_matched.log
+# 2026-12-19T21:12:56Z exit 0 /data2/codex/research/investigations/ub_composition/logs/compartment_matched.log
+# 2026-12-19T21:12:56Z run_reruns.sh compartment done
+# 2026-12-19T21:13:01Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/figure_main.py > /data2/codex/research/investigations/ub_composition/logs/figure_main.log
+# 2026-12-19T21:13:04Z exit 0 /data2/codex/research/investigations/ub_composition/logs/figure_main.log
+# 2026-12-19T21:13:04Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/hox_snr_check.py > /data2/codex/research/investigations/ub_composition/logs/hox_snr_check.log
+# 2026-12-19T21:13:04Z exit 0 /data2/codex/research/investigations/ub_composition/logs/hox_snr_check.log
+# 2026-12-19T21:13:04Z CMD (cwd /data2/codex/research/investigations/ub_composition): /data2/codex/work/environments/astra/bin/python -B code/figure_polycomb.py > /data2/codex/research/investigations/ub_composition/logs/figure_polycomb.log
+# 2026-12-19T21:13:06Z exit 0 /data2/codex/research/investigations/ub_composition/logs/figure_polycomb.log
+# 2026-12-19T21:13:06Z run_reruns.sh figures done
+# 2026-12-19T21:13:11Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B /data2/codex/research/reviews/opus_audit/code_main/code/temporal_audit.py /data2/codex/research/investigations/temporal_order/results /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts --check /data2/codex/research/investigations/temporal_order/results/heldout_groups.tsv > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:13:22Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:13:22Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/ring1b_260810.py /data2/codex/research/reviews/opus_audit/fix_rerun/results > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:13:22Z exit 1 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:13:37Z fixed ring1b_260810.py and compare_outputs.py: explicit compression='gzip' for .tsv.gz.halfpair (first run failed: UnicodeDecodeError, logs/ring1b_260810_attempt1_failed.log)
+# 2026-12-19T21:13:40Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B /data2/codex/research/reviews/opus_audit/code_main/code/temporal_audit.py /data2/codex/research/investigations/temporal_order/results /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts --check /data2/codex/research/investigations/temporal_order/results/heldout_groups.tsv > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:13:51Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:13:51Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/ring1b_260810.py /data2/codex/research/reviews/opus_audit/fix_rerun/results > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:13:53Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:13:53Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/compare_outputs.py /data2/codex/research/reviews/opus_audit/fix_rerun /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/compare_outputs.log
+# 2026-12-19T21:13:54Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/compare_outputs.log
+# 2026-12-19T21:13:54Z run_reruns.sh checks done
+# 2026-12-19T21:14:40Z edited compare_outputs.py: added RING1B 260810-only column and Hox raw row; Polycomb row wording
+# 2026-12-19T21:14:45Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B /data2/codex/research/reviews/opus_audit/code_main/code/temporal_audit.py /data2/codex/research/investigations/temporal_order/results /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts --check /data2/codex/research/investigations/temporal_order/results/heldout_groups.tsv > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:14:56Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:14:56Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/ring1b_260810.py /data2/codex/research/reviews/opus_audit/fix_rerun/results > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:14:58Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:14:58Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/compare_outputs.py /data2/codex/research/reviews/opus_audit/fix_rerun /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/compare_outputs.log
+# 2026-12-19T21:14:59Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/compare_outputs.log
+# 2026-12-19T21:14:59Z run_reruns.sh checks done
+# 2026-12-19T21:15:22Z edited compare_outputs.py: added unchanged P12 class-share rows from other_assays key_numbers
+# 2026-12-19T21:15:22Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B /data2/codex/research/reviews/opus_audit/code_main/code/temporal_audit.py /data2/codex/research/investigations/temporal_order/results /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts --check /data2/codex/research/investigations/temporal_order/results/heldout_groups.tsv > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:15:33Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/temporal_audit_newcounts.log
+# 2026-12-19T21:15:33Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/ring1b_260810.py /data2/codex/research/reviews/opus_audit/fix_rerun/results > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:15:35Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/ring1b_260810.log
+# 2026-12-19T21:15:35Z CMD (cwd /data2/codex/research/reviews/opus_audit/fix_rerun): /data2/codex/work/environments/astra/bin/python -B code/compare_outputs.py /data2/codex/research/reviews/opus_audit/fix_rerun /data2/codex/research/reviews/opus_audit/fix_rerun/results/temporal_audit_newcounts > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/compare_outputs.log
+# 2026-12-19T21:15:36Z exit 0 /data2/codex/research/reviews/opus_audit/fix_rerun/logs/compare_outputs.log
+# 2026-12-19T21:15:36Z run_reruns.sh checks done
+# 2026-12-19T21:15:51Z CMD: /data2/codex/work/environments/astra/bin/python -B /data2/codex/research/reviews/opus_audit/fix_rerun/code/level_strata_devac_leak.py /data2/codex/research/reviews/opus_audit/fix_rerun/results/level_strata_devac_leak.tsv > /data2/codex/research/reviews/opus_audit/fix_rerun/logs/level_strata_devac_leak.log
+# 2026-12-19T21:15:52Z wrote results/code_changes.patch (git diff against HEAD 7e47aaf of the four edited scripts)
+# 2026-12-19T21:16:05Z byte checks: summit_profiles content identical (gzip header only), summit_zone_effects/panelD/hox_snr_check/figure_polycomb_data/territory_bins byte-identical; main and Polycomb PNGs byte-identical, PDFs differ in metadata only
+# 2026-12-19T21:17:52Z README written and corrected (ctrl_dev contrast values, RING1B wording, me3_matching note)
+# 2026-12-19T21:20:22Z copied fix_rerun/logs/bam_fragments_fixed.log over temporal_order/logs/bam_fragments.log (half-pair build log kept as logs/superseded/bam_fragments.log.halfpair)
+# 2026-12-19T21:20:22Z retroactive note: read-only inspection commands run during this unit and not logged individually above:
+#   reading audit READMEs and code (code_main, upstream, rederive_offsets_background); git status/log/diff of research/;
+#   uptime/free/df/ps resource checks; grep for readers of work/retained/opus/fragments and temporal_order outputs;
+#   existence check of other_assays manifest paths (8 adult H3K27me3 scratch BAMs of the samtools route missing; not used by stages 4-10);
+#   /proc open-handle scan for work/retained/opus/fragments/ before the swap (no process had a file open);
+#   unrounded value printouts from results/*_compare.tsv; PDF comparison with /CreationDate removed.
+# 2026-12-19T21:20:33Z README: rounding of proposals corrected (+0.12, +0.14, −0.39), PDF statement verified, not-done list added

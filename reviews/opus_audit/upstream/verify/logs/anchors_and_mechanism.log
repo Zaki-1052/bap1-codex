@@ -1,0 +1,20 @@
+START 2026-12-19T20:21:49Z
+CMD: python -B code/anchors_and_mechanism.py
+/data2/codex/research/reviews/opus_audit/upstream/verify/code/anchors_and_mechanism.py:15: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  print("mtime", datetime.datetime.utcfromtimestamp(os.path.getmtime(p)).isoformat(), p)
+mtime 2026-12-19T12:59:10.404892 /data2/codex/research/investigations/ub_composition/results/date_effects.tsv
+mtime 2026-12-19T12:59:10.444893 /data2/codex/research/investigations/ub_composition/compartment/summary.tsv
+mtime 2026-12-19T12:59:11.320908 /data2/codex/research/investigations/ub_composition/compartment/matched_contrasts.tsv
+mtime 2026-12-19T13:02:03.587873 /data2/codex/research/investigations/temporal_order/results/heldout_summary.tsv
+O3 quiet>500kb archived -0.243177823265 mine -0.243177823265 diff 2.78e-17
+O3 RING1B matched me3_only archived -0.424140513008 mine(half) -0.424140513008 diff 0.00e+00
+O3 RING1B matched active archived -0.501154589164 mine(half) -0.501154589164 diff 0.00e+00
+                      half_0.5                                 half_0.25                                 full_0.5                                
+                        p12_ub  p12_ac ctrl_dev_ub ctrl_dev_ac    p12_ub  p12_ac ctrl_dev_ub ctrl_dev_ac   p12_ub  p12_ac ctrl_dev_ub ctrl_dev_ac
+group                                                                                                                                            
+acDown_ubFlat           0.1391 -0.2132      0.2508      0.9774    0.1341 -0.2232      0.2843      0.9892   0.1448 -0.2131      0.2805      0.9903
+canonical_ubUp_acDown   0.4571 -0.4264      0.4207      1.4382    0.4615 -0.4402      0.4618      1.4506   0.4504 -0.4343      0.4485      1.4487
+neither                 0.0736  0.0096      0.1322      0.8246    0.0668  0.0047      0.1645      0.8332   0.0772  0.0097      0.1606      0.8389
+ubUp_acFlat             0.3277 -0.0849      0.1119      0.7652    0.3267 -0.0901      0.1492      0.7732   0.3305 -0.0805      0.1444      0.7820
+ubUp_acUp               0.2563  0.0624      0.0029      0.4640    0.2545  0.0580      0.0448      0.4733   0.2494  0.0828      0.0401      0.4917
+EXIT 0 2026-12-19T20:22:01Z

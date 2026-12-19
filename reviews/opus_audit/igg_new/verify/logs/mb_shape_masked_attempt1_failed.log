@@ -1,0 +1,19 @@
+start 2026-12-19T20:34:20Z
+cmd: OMP_NUM_THREADS=4 /data2/codex/work/environments/astra/bin/python -I code/mb_shape_masked.py
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/igg_new/verify/code/mb_shape_masked.py", line 41, in <module>
+    "rho_igg1_igg2": spearmanr(D.l1, D.l2)[0], "r_mean_vs_map": pearsonr(D.lm, D.map)[0], "rho_mean_vs_map": spearmanr(D.lm, D.map)[0],
+                                                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/stats/_stats_py.py", line 4662, in pearsonr
+    x, y = xp_promote(x, y, force_floating=True, xp=xp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/_lib/_array_api.py", line 575, in xp_promote
+    dtype = xp_result_type(*args, force_floating=force_floating, xp=xp)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/_lib/_array_api.py", line 543, in xp_result_type
+    if xp.isdtype(dtype, ('real floating', 'complex floating')):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/numerictypes.py", line 429, in isdtype
+    raise TypeError(
+TypeError: dtype argument must be a NumPy dtype, but it is a <class 'method'>.
+exit 1 end 2026-12-19T20:34:26Z

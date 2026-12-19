@@ -1,0 +1,16 @@
+START 2026-12-19T20:22:35Z
+CMD: bash code/consumers.sh
+== direct readers in investigations/ and code/
+/data2/codex/research/investigations/ub_composition/code/compartment_axis.py:23:OWN = Path("/data2/codex/work/retained/opus/fragments")
+/data2/codex/research/investigations/temporal_order/code/temporal.py:24:OWN = Path("/data2/codex/work/retained/opus/fragments")
+== readers of temporal_order outputs
+/data2/codex/research/investigations/temporal_order/code/temporal.py
+/data2/codex/research/investigations/temporal_order/code/p12_by_date.py
+/data2/codex/research/investigations/temporal_order/code/level_strata.py
+/data2/codex/research/investigations/temporal_order/code/summit_profiles.py
+== summit_profiles library filter
+28:    L = L[L.age == "adult"]
+== readers of compartment/ outputs
+/data2/codex/research/investigations/ub_composition/code/figure_main.py:64:mc = pd.read_csv(R + "compartment/matched_contrasts.tsv", sep="\t")
+65:mc = mc[(mc.focal == "me3_only") & (mc.mark == "ub") & (mc.age == "adult")].set_index("pc")
+EXIT 0 2026-12-19T20:22:35Z

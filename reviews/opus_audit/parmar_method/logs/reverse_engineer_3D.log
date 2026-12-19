@@ -1,0 +1,65 @@
+Sat Dec 19 19:32:40 UTC 2026
+CMD: Rscript code/reverse_engineer_parmar_limma.R /data2/codex/work/scratch/opus_audit/parmar_method/parmar_3B_late_peak_regions.tsv /data2/codex/work/scratch/opus_audit/parmar_method/parmar_3D.tsv results/parmar_fig3D_reverse_engineering.tsv
+groups: early early early early late late late late 
+                                        candidate     n max_abs_adjP_diff
+log2(x), zeros NA               log2(x), zeros NA 15790         0.0004521
+log2(x), zeros NA, trend log2(x), zeros NA, trend 15790         0.2339884
+log2(x+1)                               log2(x+1) 15790         0.9044359
+log2(x+1), trend                 log2(x+1), trend 15790         0.9097334
+cpm log, libsize                 cpm log, libsize 15790         0.9012185
+cpm log, libsize, trend   cpm log, libsize, trend 15790         0.9096672
+cpm log, TMM                         cpm log, TMM 15790         0.9032542
+cpm log, TMM, trend           cpm log, TMM, trend 15790         0.9378782
+voom libsize                         voom libsize 15790         0.9122053
+voom TMM                                 voom TMM 15790         0.9402883
+                         cor_log10_adjP calls_agree_0.05 n_sig_candidate
+log2(x), zeros NA                1.0000           1.0000            9024
+log2(x), zeros NA, trend         0.9881           0.9672            9102
+log2(x+1)                        0.9998           0.9982            9013
+log2(x+1), trend                 0.9884           0.9677            9096
+cpm log, libsize                 0.8861           0.8056            9150
+cpm log, libsize, trend          0.8697           0.8044            9236
+cpm log, TMM                     0.8539           0.7782            9217
+cpm log, TMM, trend              0.8387           0.7759            9234
+voom libsize                     0.8661           0.8039            9288
+voom TMM                         0.8341           0.7747            9295
+                         n_sig_published max_abs_logFC_vs_pub
+log2(x), zeros NA                   9024                4.822
+log2(x), zeros NA, trend            9024                4.822
+log2(x+1)                           9024                2.545
+log2(x+1), trend                    9024                2.545
+cpm log, libsize                    9024                2.511
+cpm log, libsize, trend             9024                2.511
+cpm log, TMM                        9024                2.539
+cpm log, TMM, trend                 9024                2.539
+voom libsize                        9024                2.963
+voom TMM                            9024                2.997
+TMM norm factors: 1.0052 1.0137 1.0068 1.0192 0.9806 0.9972 0.9876 0.9903 
+column sums: 178132462 167818035 163379321 187724703 144538070 145723351 153789315 149438692 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  splines_4.4.2   grid_4.4.2      locfit_1.5-9.12
+[5] lattice_0.22-7  statmod_1.5.0  
+exit 0
+Sat Dec 19 19:32:48 UTC 2026

@@ -1,0 +1,50 @@
+cmd: /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla code/v6_go.R
+start 2026-12-19 20:34:58 UTC
+hyperA symbols 7513 mapped 7222 
+hyperB symbols 7405 mapped 7118 
+tested symbols 20087 mapped 18048 entrez 18048 
+A done 2742 1.387255 mins 
+B done 2749 
+C done 731 
+D done 0 
+D default done 3490 
+                           analysis genes_mapped sig_BP_terms
+1 A section08 all-chrom no universe         7222         2742
+2           B autosomal no universe         7118         2749
+3       C autosomal tested universe         7118          731
+4 D matched random, tested universe         6958            0
+5     D matched random, no universe         6958         3490
+                   ID                                        Description
+GO:0008380 GO:0008380                                       RNA splicing
+GO:0048193 GO:0048193                            Golgi vesicle transport
+GO:0022613 GO:0022613               ribonucleoprotein complex biogenesis
+GO:0051656 GO:0051656            establishment of organelle localization
+GO:0016050 GO:0016050                               vesicle organization
+GO:0016236 GO:0016236                                     macroautophagy
+GO:0016197 GO:0016197                                endosomal transport
+GO:0072594 GO:0072594 establishment of protein localization to organelle
+GO:0006913 GO:0006913                        nucleocytoplasmic transport
+GO:0051169 GO:0051169                                  nuclear transport
+GO:0051648 GO:0051648                               vesicle localization
+GO:0099003 GO:0099003              vesicle-mediated transport in synapse
+GO:1990778 GO:1990778             protein localization to cell periphery
+GO:0000209 GO:0000209                         protein polyubiquitination
+GO:0051650 GO:0051650              establishment of vesicle localization
+           GeneRatio   BgRatio     p.adjust in_C  in_D
+GO:0008380  270/6899 464/28928 2.244987e-53 TRUE FALSE
+GO:0048193  193/6899 293/28928 2.208841e-49 TRUE FALSE
+GO:0022613  258/6899 452/28928 4.007750e-49 TRUE FALSE
+GO:0051656  271/6899 500/28928 7.426615e-46 TRUE FALSE
+GO:0016050  224/6899 385/28928 1.801323e-44 TRUE FALSE
+GO:0016236  197/6899 323/28928 2.847863e-43 TRUE FALSE
+GO:0016197  179/6899 284/28928 4.242430e-42 TRUE FALSE
+GO:0072594  247/6899 459/28928 3.651938e-41 TRUE FALSE
+GO:0006913  209/6899 366/28928 6.494191e-40 TRUE FALSE
+GO:0051169  209/6899 366/28928 6.494191e-40 TRUE FALSE
+GO:0051648  146/6899 225/28928 2.174225e-36 TRUE FALSE
+GO:0099003  184/6899 317/28928 2.307772e-36 TRUE FALSE
+GO:1990778  218/6899 409/28928 1.761889e-35 TRUE FALSE
+GO:0000209  164/6899 271/28928 1.769629e-35 TRUE FALSE
+GO:0051650  134/6899 203/28928 1.270567e-34 TRUE FALSE
+C terms matching neuro pattern: 51 of 731 
+end 2026-12-19 20:38:31 UTC

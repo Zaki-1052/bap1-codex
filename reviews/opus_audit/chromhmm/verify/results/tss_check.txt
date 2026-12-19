@@ -1,0 +1,58 @@
+# 2026-12-19T20:09:54Z tss_check.sh
+tss_gene_pc n=21659
+tss_tx_pc n=93547
+tss_tx_all n=131133
+cgi n=15997
+state	unit	n	set	flank_bp	n_hit	frac
+S3	seg	11901	tss_gene_pc	1000	2318	0.1948
+S3	seg	11901	tss_gene_pc	2500	2783	0.2338
+S3	seg	11901	tss_tx_pc	1000	2992	0.2514
+S3	seg	11901	tss_tx_pc	2500	3553	0.2985
+S3	seg	11901	tss_tx_all	1000	3675	0.3088
+S3	seg	11901	tss_tx_all	2500	4521	0.3799
+S3	seg	11901	cpg_island_overlap	0	2230	0.1874
+S3	dom	10580	tss_gene_pc	1000	2156	0.2038
+S3	dom	10580	tss_gene_pc	2500	2453	0.2319
+S3	dom	10580	tss_tx_pc	1000	2739	0.2589
+S3	dom	10580	tss_tx_pc	2500	3112	0.2941
+S3	dom	10580	tss_tx_all	1000	3317	0.3135
+S3	dom	10580	tss_tx_all	2500	3948	0.3732
+S3	dom	10580	cpg_island_overlap	0	2125	0.2009
+S14	seg	21434	tss_gene_pc	1000	11106	0.5181
+S14	seg	21434	tss_gene_pc	2500	13399	0.6251
+S14	seg	21434	tss_tx_pc	1000	13641	0.6364
+S14	seg	21434	tss_tx_pc	2500	15959	0.7446
+S14	seg	21434	tss_tx_all	1000	14469	0.6750
+S14	seg	21434	tss_tx_all	2500	16880	0.7875
+S14	seg	21434	cpg_island_overlap	0	10630	0.4959
+S14	dom	14416	tss_gene_pc	1000	8970	0.6222
+S14	dom	14416	tss_gene_pc	2500	9333	0.6474
+S14	dom	14416	tss_tx_pc	1000	10483	0.7272
+S14	dom	14416	tss_tx_pc	2500	10883	0.7549
+S14	dom	14416	tss_tx_all	1000	11065	0.7675
+S14	dom	14416	tss_tx_all	2500	11564	0.8022
+S14	dom	14416	cpg_island_overlap	0	9288	0.6443
+S2	seg	141450	tss_gene_pc	1000	4943	0.0349
+S2	seg	141450	tss_gene_pc	2500	9618	0.0680
+S2	seg	141450	tss_tx_pc	1000	8040	0.0568
+S2	seg	141450	tss_tx_pc	2500	14373	0.1016
+S2	seg	141450	tss_tx_all	1000	13493	0.0954
+S2	seg	141450	tss_tx_all	2500	24379	0.1724
+S2	seg	141450	cpg_island_overlap	0	1617	0.0114
+S2	dom	71254	tss_gene_pc	1000	3619	0.0508
+S2	dom	71254	tss_gene_pc	2500	5738	0.0805
+S2	dom	71254	tss_tx_pc	1000	5518	0.0774
+S2	dom	71254	tss_tx_pc	2500	8202	0.1151
+S2	dom	71254	tss_tx_all	1000	9190	0.1290
+S2	dom	71254	tss_tx_all	2500	14020	0.1968
+S2	dom	71254	cpg_island_overlap	0	1468	0.0206
+## bp-weighted: share of state-3 bp within +-1 kb of a protein-coding transcript TSS
+S3 bp=10699400 within=3314897 frac=0.3098
+S14 bp=23565600 within=13958945 frac=0.5923
+## control H3K27me3 consensus peaks touching state 2
+all peaks=15198 touching_S2=13941 frac=0.9173
+chr1_19X peaks=15198 touching_S2=13941 frac=0.9173
+## control H3K4me3 consensus peaks: share of state-3 bp covered
+S3 bp_frac=0.1266 segments_touching=695/11901 (0.0584)
+S14 bp_frac=0.6972 segments_touching=11639/21434 (0.5430)
+# 2026-12-19T20:10:55Z exit 0

@@ -1,0 +1,41 @@
+cmd: python -B code/verify_matched_fullpairs.py results/matched_fullpairs
+20:17:26 start
+20:17:35 annotation done; me3_only Mb 41.3348
+20:17:43 RING1B_260430_10_mut.parquet -> Ring1Bmut4.parquet 1.0 next 0.030845530422160396
+20:17:43 RING1B_260430_9_ctrl.parquet -> Ring1Bctrl4.parquet 1.0 next 0.04372173578370057
+20:17:44 RING1B_260810_1_ctrl.parquet -> Ring1Bctrl1.parquet 1.0 next 0.052303928366251314
+20:17:45 RING1B_260810_2_mut.parquet -> Ring1Bmut1.parquet 1.0 next 0.06746849076925984
+20:17:46 RING1B_260810_3_ctrl.parquet -> Ring1Bctrl2.parquet 1.0 next 0.08473794400482594
+20:17:46 RING1B_260810_4_mut.parquet -> Ring1Bmut2.parquet 1.0 next 0.07879918223880061
+20:17:47 RING1B_260810_5_ctrl.parquet -> Ring1Bctrl3.parquet 1.0 next 0.07387281083095268
+20:17:48 RING1B_260810_6_mut.parquet -> Ring1Bmut3.parquet 1.0 next 0.04084081142955082
+20:18:43 half tallied
+20:20:29 full tallied
+                                   mean     min     max  n_units  n_neg
+mark    focal    pc      source                                        
+me3_P12 active   A(q3-4) full    0.0752 -0.0365  0.1869        2      1
+                         half    0.0788 -0.0353  0.1929        2      1
+                 B(q0-1) full   -0.0210 -0.0972  0.0553        2      1
+                         half   -0.0143 -0.0936  0.0650        2      1
+                 all     full    0.0494 -0.0599  0.1587        2      1
+                         half    0.0521 -0.0611  0.1653        2      1
+        me3_only A(q3-4) full   -0.5511 -0.9288 -0.1733        2      2
+                         half   -0.5565 -0.9380 -0.1750        2      2
+                 B(q0-1) full   -0.4934 -0.8713 -0.1155        2      2
+                         half   -0.4969 -0.8791 -0.1147        2      2
+                 all     full   -0.5306 -0.9038 -0.1574        2      2
+                         half   -0.5369 -0.9149 -0.1589        2      2
+ring1b  active   A(q3-4) full   -0.5140 -1.0443 -0.0737        4      4
+                         half   -0.5181 -1.0081 -0.1207        4      4
+                 B(q0-1) full   -0.2869 -0.7380  0.1133        4      3
+                         half   -0.2830 -0.7237  0.0765        4      3
+                 all     full   -0.4984 -1.0260 -0.0540        4      4
+                         half   -0.5012 -0.9888 -0.0985        4      4
+        me3_only A(q3-4) full   -0.5797 -1.3816  0.1232        4      3
+                         half   -0.5946 -1.3812  0.0863        4      3
+                 B(q0-1) full   -0.1725 -0.8169  0.4123        4      3
+                         half   -0.1755 -0.8177  0.4059        4      3
+                 all     full   -0.4152 -1.1586  0.2497        4      3
+                         half   -0.4241 -1.1595  0.2262        4      3
+20:20:29 end
+exit 0

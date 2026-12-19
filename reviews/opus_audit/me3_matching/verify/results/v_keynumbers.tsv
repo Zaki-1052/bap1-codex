@@ -1,0 +1,20 @@
+name	reported_by_auditor	recomputed_by_verifier	agrees	method_and_source
+Active ub-up / no-call H3K27me3 share change per pair (log2)	1.082/0.312, 1.332/0.944, 1.138/0.253, 0.991/0.397; means 1.135/0.477	1.0815/0.3122, 1.3317/0.9439, 1.1375/0.2532, 0.9912/0.3968; means 1.1355/0.4765	yes	own recount of the 8 parquets with pandas drop_duplicates on own units (v_units_counts.py); results/v_raw.tsv
+Raw excess up minus none (mean; per pair)	0.659; 0.769, 0.388, 0.884, 0.594	0.659; 0.7693, 0.3878, 0.8843, 0.5944	yes	results/v_raw.tsv
+Raw excess up minus invariant (mean)	0.815	0.815 (0.9816, 0.5892, 0.9187, 0.7700)	yes	results/v_raw.tsv
+Element-level excess	0.769/0.383/0.882/0.595 (10,958 vs 35,982 elements)	0.7693/0.3826/0.8824/0.5954 (10,958 vs 35,982 elements)	yes	results/v_extra.tsv
+Adjusted excess vs none, GLM	0.414 (0.437/0.284/0.557/0.377), linear + squares	0.395 (0.406/0.301/0.512/0.360), natural cubic splines df 4, chromosome-clustered	yes	results/v_glm.tsv
+Adjusted excess vs none, coarsened/stratified	CEM 0.358 (80% treated kept)	0.381 (0.369/0.309/0.526/0.319), 5x3x3x3x3 strata, 73% kept; 0.391 on the auditor's segments	yes	results/v_strat.tsv; results/v_crosscheck.tsv
+Adjusted excess vs none, entropy balancing	0.131 (ESS 235)	0.165 (0.110/0.190/0.240/0.120; ESS 201-212; comparator ub change 0.26-0.32), own implementation without H3K4me3/composition terms	yes (fragile)	results/v_crosscheck.tsv
+Adjusted excess vs invariant	ebal 0.357, CEM 0.631	ebal 0.372; stratified 0.506-0.580	yes	results/v_crosscheck.tsv; results/v_strat.tsv
+H3K27ac-peak bins only, up vs none, adjusted	ebal -0.001 (2/4 positive, ESS 161)	stratified 0.311 (0.349/0.211/0.467/0.218, 4/4 positive, 70% kept); ac-change strata alone 0.452	no (method-specific)	results/v_extra.tsv (auditor segments and counts, verifier code)
+Converse all active: ac loss vs stable ac balanced on ub change	0.692 (0.888/0.503/0.777/0.601), ebal	0.482-0.512 stratified (e.g. 0.712/0.238/0.562/0.421); 0.562 own ebal; 0.470-0.531 stratified on auditor segments; raw 0.729	partly (direction yes, size 20-30% lower)	results/v_converse.tsv; results/v_crosscheck.tsv
+Converse within tested-unchanged (invariant) ub peaks	0.402 (0.33/0.37/0.50/0.41)	0.316-0.353 stratified (0.306/0.174/0.417/0.368); 0.331 own ebal; 0.322-0.348 on auditor segments	approximately (4/4 positive)	results/v_converse.tsv; results/v_crosscheck.tsv
+Converse within no-call bins	0.357 (0.44/0.26/0.38/0.35)	0.264-0.321 (pair 2 -0.049 to +0.020)	partly (pair 2 near zero)	results/v_converse.tsv
+Converse within ub-up bins	0.99 (ESS 92)	0.452-0.526 stratified (4/4 positive)	no (about half)	results/v_converse.tsv
+GLM with both changes, per log2 unit: ub change	+0.51/+0.19/+0.61/+0.43	+0.497/+0.212/+0.616/+0.450	yes	results/v_glm.tsv
+GLM with both changes, per log2 unit: ac change	-0.69/-0.50/-0.64/-0.50	-0.623/-0.276/-0.540/-0.431	partly (smaller; pair 2 about half)	results/v_glm.tsv
+ub-change coefficient without / with ac change	0.95/0.49/1.03/0.75 -> about 45% cut	0.916/0.385/0.974/0.731 -> 0.497/0.212/0.616/0.450 (41% cut); ac coefficient alone -0.609 -> -0.467 with ub (23% cut)	yes	results/v_glm.tsv
+Ub-up minus none in quiet_inter, quiet_genic, ub_other (mean)	1.008, 0.951, 0.709	1.008 (1.021/0.971/1.143/0.897), 0.951 (0.990/0.922/1.061/0.832), 0.709 (0.697/0.699/0.766/0.675)	yes	results/v_classes.tsv
+Control H3K27ac enrichment, active ub-up vs low-acetylation ub-up classes	7-12 fold less	active 3.82 log2; quiet_inter 0.22, quiet_genic 0.94, ub_other 0.35 -> 12.2, 7.4, 11.1 fold less	yes	results/v_classes.tsv
+Split-half reliability of change (unweighted / territory)	ac 0.68/0.85; ub 0.62/0.77 (auditor segments)	ac 0.757/0.876; ub 0.671/0.793 (verifier units, larger)	yes (same ordering)	results/v_extra.tsv

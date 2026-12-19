@@ -1,0 +1,11 @@
+# 2026-12-19T19:36:07Z /data2/codex/work/environments/astra/bin/python code/count.py results/counts
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/code/count.py", line 143, in <module>
+    main(sys.argv[1])
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/code/count.py", line 120, in main
+    libs = libraries()
+           ^^^^^^^^^^^
+  File "/data2/codex/research/reviews/opus_audit/astra_timing/code/count.py", line 68, in libraries
+    assert (d.groupby(['stage', 'gt']).size().values == [5, 5, 4, 4]).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

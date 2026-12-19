@@ -1,0 +1,150 @@
+START 2026-12-19T21:01:18Z cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/fc_deseq.R
+            test n_tested calls   pos   neg  min_padj shared_with_lab lab_calls
+          <char>    <int> <int> <int> <int>     <num>           <int>     <int>
+1: P13 5v5 ~cond    36413     0     0     0 0.2404697               0      8175
+                     test n_tested calls   pos   neg     min_padj
+                   <char>    <int> <int> <int> <int>        <num>
+1: adult 250917 5v5 ~cond    36413  8396  7551   845 1.086316e-43
+   shared_with_lab lab_calls
+             <int>     <int>
+1:            6800      8175
+                           test n_tested calls   pos   neg     min_padj
+                         <char>    <int> <int> <int> <int>        <num>
+1: adult 7v7 ~cond (lab design)    36413  8013  6458  1555 1.285404e-36
+   shared_with_lab lab_calls
+             <int>     <int>
+1:            7945      8175
+                    test n_tested calls   pos   neg     min_padj
+                  <char>    <int> <int> <int> <int>        <num>
+1: adult 7v7 ~run + cond    36413 10112  7885  2227 5.390219e-60
+   shared_with_lab lab_calls
+             <int>     <int>
+1:            8166      8175
+            test n_tested calls   pos   neg   min_padj shared_with_lab
+          <char>    <int> <int> <int> <int>      <num>           <int>
+1: P12 2v2 ~cond    36413    45     0    45 0.01919455               4
+   lab_calls
+       <int>
+1:      8175
+                                                                           test
+                                                                         <char>
+1: interaction P13 minus adult250917 (DESeq2 Wald; pos/neg are P13 minus adult)
+   n_tested calls   pos   neg    min_padj shared_with_lab lab_calls
+      <int> <int> <int> <int>       <num>           <int>     <int>
+1:    36413  4702   246  4456 1.07063e-22            4131      8175
+                                                                                    test
+                                                                                  <char>
+1: interaction P13 minus adult250917 (20-lib edgeR QL, lib; pos/neg are P13 minus adult)
+   n_tested calls   pos   neg     min_padj shared_with_lab lab_calls
+      <int> <int> <int> <int>        <num>           <int>     <int>
+1:    36401  4395   175  4220 4.123593e-12            3924      8169
+                                                                                    test
+                                                                                  <char>
+1: interaction P13 minus adult250917 (20-lib edgeR QL, TMM; pos/neg are P13 minus adult)
+   n_tested calls   pos   neg     min_padj shared_with_lab lab_calls
+      <int> <int> <int> <int>        <num>           <int>     <int>
+1:    36401  4025   402  3623 3.056514e-12            3576      8169
+                                                         test n_tested calls
+                                                       <char>    <int> <int>
+1: 30-lib edgeR QL a250917_minus_P13 (lib), adult minus young    36413  4599
+     pos   neg     min_padj shared_with_lab lab_calls
+   <int> <int>        <num>           <int>     <int>
+1:  4400   199 2.687231e-12            4089      8175
+                                                         test n_tested calls
+                                                       <char>    <int> <int>
+1: 30-lib edgeR QL a260404_minus_P12 (lib), adult minus young    36413  2101
+     pos   neg     min_padj shared_with_lab lab_calls
+   <int> <int>        <num>           <int>     <int>
+1:  2101     0 2.949511e-05            1824      8175
+                                                         test n_tested calls
+                                                       <char>    <int> <int>
+1: 30-lib edgeR QL a250917_minus_P13 (TMM), adult minus young    36413  4338
+     pos   neg     min_padj shared_with_lab lab_calls
+   <int> <int>        <num>           <int>     <int>
+1:  3847   491 1.414429e-12            3788      8175
+                                                         test n_tested calls
+                                                       <char>    <int> <int>
+1: 30-lib edgeR QL a260404_minus_P12 (TMM), adult minus young    36413   240
+     pos   neg     min_padj shared_with_lab lab_calls
+   <int> <int>        <num>           <int>     <int>
+1:   233     7 0.0006123364             237      8175
+P13 all edgeR common dispersion 0.05856526 n_rows 32329 
+P13 lab_up edgeR common dispersion 0.06250253 n_rows 4669 
+a250917 all edgeR common dispersion 0.05830701 n_rows 36382 
+a250917 lab_up edgeR common dispersion 0.08077289 n_rows 6402 
+                                                                                     test
+                                                                                   <char>
+ 1:                                                                         P13 5v5 ~cond
+ 2:                                                                adult 250917 5v5 ~cond
+ 3:                                                          adult 7v7 ~cond (lab design)
+ 4:                                                                 adult 7v7 ~run + cond
+ 5:                                                                         P12 2v2 ~cond
+ 6:          interaction P13 minus adult250917 (DESeq2 Wald; pos/neg are P13 minus adult)
+ 7: interaction P13 minus adult250917 (20-lib edgeR QL, lib; pos/neg are P13 minus adult)
+ 8: interaction P13 minus adult250917 (20-lib edgeR QL, TMM; pos/neg are P13 minus adult)
+ 9:                            30-lib edgeR QL a250917_minus_P13 (lib), adult minus young
+10:                            30-lib edgeR QL a260404_minus_P12 (lib), adult minus young
+11:                            30-lib edgeR QL a250917_minus_P13 (TMM), adult minus young
+12:                            30-lib edgeR QL a260404_minus_P12 (TMM), adult minus young
+    n_tested calls   pos   neg     min_padj shared_with_lab lab_calls
+       <int> <int> <int> <int>        <num>           <int>     <int>
+ 1:    36413     0     0     0 2.404697e-01               0      8175
+ 2:    36413  8396  7551   845 1.086316e-43            6800      8175
+ 3:    36413  8013  6458  1555 1.285404e-36            7945      8175
+ 4:    36413 10112  7885  2227 5.390219e-60            8166      8175
+ 5:    36413    45     0    45 1.919455e-02               4      8175
+ 6:    36413  4702   246  4456 1.070630e-22            4131      8175
+ 7:    36401  4395   175  4220 4.123593e-12            3924      8169
+ 8:    36401  4025   402  3623 3.056514e-12            3576      8169
+ 9:    36413  4599  4400   199 2.687231e-12            4089      8175
+10:    36413  2101  2101     0 2.949511e-05            1824      8175
+11:    36413  4338  3847   491 1.414429e-12            3788      8175
+12:    36413   240   233     7 6.123364e-04             237      8175
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] data.table_1.17.0           edgeR_4.4.0                
+ [3] limma_3.62.1                DESeq2_1.46.0              
+ [5] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [7] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+ [9] GenomicRanges_1.58.0        GenomeInfoDb_1.42.0        
+[11] IRanges_2.40.0              S4Vectors_0.44.0           
+[13] BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] generics_0.1.4          SparseArray_1.6.0       lattice_0.22-6         
+ [4] magrittr_2.0.3          grid_4.4.2              RColorBrewer_1.1-3     
+ [7] R.oo_1.27.1             jsonlite_2.0.0          Matrix_1.7-3           
+[10] R.utils_2.13.0          httr_1.4.7              UCSC.utils_1.2.0       
+[13] scales_1.4.0            codetools_0.2-20        abind_1.4-8            
+[16] cli_3.6.5               rlang_1.1.6             crayon_1.5.3           
+[19] XVector_0.46.0          R.methodsS3_1.8.2       splines_4.4.2          
+[22] DelayedArray_0.32.0     S4Arrays_1.6.0          tools_4.4.2            
+[25] parallel_4.4.2          BiocParallel_1.40.0     dplyr_1.1.4            
+[28] colorspace_2.1-1        ggplot2_3.5.2           locfit_1.5-9.12        
+[31] GenomeInfoDbData_1.2.13 vctrs_0.6.5             R6_2.6.1               
+[34] lifecycle_1.0.4         zlibbioc_1.52.0         pkgconfig_2.0.3        
+[37] pillar_1.11.0           gtable_0.3.6            glue_1.8.0             
+[40] Rcpp_1.1.0              statmod_1.5.0           tibble_3.3.0           
+[43] tidyselect_1.2.1        dichromat_2.0-0.1       farver_2.1.2           
+[46] compiler_4.4.2         
+
+EXIT 0 2026-12-19T21:04:39Z

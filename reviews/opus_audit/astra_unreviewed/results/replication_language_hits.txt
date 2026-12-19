@@ -1,0 +1,105 @@
+=== four_dna
+four_dna/README.md:84:ations were 738 and 117 per arm, respectively. Neither sites nor repeated assignments are independent animals.
+four_dna/methods.md:22:ine-control role in 96 assignments, avoiding the disputed mutant sample for selection and validation.
+four_dna/methods.md:22:ry roles cross all 36 sex-balanced assignments of H3K36me2 roles. Selection, baseline and validation use disjoint libraries for each mark within a rotation. The S8 sensitivity confines H3
+four_dna/methods.md:24:e can thus contribute to several arms. A repeated rotation is never an additional animal, independent assignment or genomic observation.
+four_dna/methods.md:42:lts/four_dna.parquet) and [rotation inputs](../polycomb/results/rebalance/README.md). The independent integer-count audit additionally needs the autosomal files in work/retained/cg and work/r
+four_dna/methods.md:70:v) · [Weight summary](results/subset_support.tsv) · [Run log](logs/subset_effects.log) · [Independent check](results/subset_verified.tsv) · [Full output inventory](results/full_inventory.tsv)
+four_dna/plan.md:4:ow-up. I saw the weighted genotype effects before choosing this design. No new biological replicates.
+=== inside_genes
+inside_genes/README.md:11:cales. These results test one specific scale *inside* long expressed genes. They cannot invalidate a mechanism operating between genes.
+inside_genes/README.md:13:ses one male and one female pair. There are 36 overlapping assignments, not 36 biological replicates.
+inside_genes/README.md:33:ady has 1.06 points higher share in adult controls. A difference in composition can arise independently of total gain. [All assignments](results/all_assignments.tsv).
+inside_genes/README.md:34:horts/results/k36_to_pools.tsv) also contributed to adult DNA batch 2. Batch 1 supplies a separate sample check. Total effects in batches 1 and 2 are −0.057 and −0.027. For the share they are +0.
+inside_genes/README.md:38:ssociation is concentrated at less-modified regulatory positions within these blocks. Use independent control DNA for this selection. Check whether alternative normalization or more restricte
+inside_genes/README.md:52: on restricted CpG support**, not effects of the external alleles. No individual count of replicates has been inflated by treating assignments as samples.
+inside_genes/predictions.md:11:lab pools. Repeat the estimate with complete adjusted weights when available. Consider an independent assignment threshold, alternative or negative mark exposure, and signal locality. Confirm
+inside_genes/predictions.md:12:ment variability. They do not convert the 36 overlapping choices of block nominators into independent replicates. Preserve the source-specific interval exclusions, full assignment set and unc
+inside_genes/predictions.md:16:212845) and [GSE212843](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212843) for independent tests. The paper found modest changes in broad CG modification, much greater sensitivity 
+inside_genes/predictions.md:18:infeasible). Separate regions with preserved and changed activity using profiles measured independently where feasible, while showing the primary unadjusted results.
+inside_genes/predictions.md:20: and ac-loss observations](../acquisition/activation.md) name **distinct** subsets of the independently defined cortical postnatal CG program, enriched respectively for NSD1 or DNMT3A depende
+=== perturbation_rna
+perturbation_rna/CONFIRMED_FANS.md:10:16. Etv1 gene expression effects reproduce the provisional 6+6 analysis exactly under the confirmed control set. The six-control Top1/2b mixture has stronger agreement with the original r
+perturbation_rna/CONFIRMED_FANS.md:10:se alternatives much more clearly. [Published gene effect comparison](results/stages/fans_confirmed/full_body_publisher_agreement.tsv).
+perturbation_rna/CONFIRMED_FANS.md:18:Eomes responses are −.518 and +.413 respectively. [Candidate effects](results/stages/fans_confirmed/public_candidate_contrasts.tsv).
+perturbation_rna/CONFIRMED_FANS.md:1:<!-- research/investigations/perturbation_rna/CONFIRMED_FANS.md -->
+perturbation_rna/CONFIRMED_FANS.md:22:l-specificity model includes gene span, Bap1 baseline, both external starting RNA levels, independent Sepp granule-cell state transitions and specificity. Correlations and their direct differ
+perturbation_rna/CONFIRMED_FANS.md:36:/raw_body_robust_correlations.tsv), [exon robustness](results/stages/fans_confirmed/raw_exon_robust_correlations.tsv).
+perturbation_rna/CONFIRMED_FANS.md:36:onic sensitivities give a similar pattern. [Body primary comparisons](results/stages/fans_confirmed/full_body_partial_correlations.tsv), [exon](results/stages/fans_confirmed/full_exon_par
+perturbation_rna/CONFIRMED_FANS.md:36:tial_correlations.tsv), [intronic](results/stages/fans_confirmed/full_introns_partial_correlations.tsv), [body robustness](results/stages/fans_confirmed
+perturbation_rna/CONFIRMED_FANS.md:38:ditional on the weights and existing libraries. [Bap1 library scores](results/stages/fans_confirmed/full_body_bap1_library_signatures.tsv), [external direct score](results/stages/fans_con
+perturbation_rna/CONFIRMED_FANS.md:38:reverse comparison, weighting the original external FANS biological-library scores by the independent Bap1 residual effects, the direct Etv1-minus-Top1/2b difference under fixed common-librar
+perturbation_rna/CONFIRMED_FANS.md:4:r much of the direct response difference. The control grouping is strongly established by independent sample fingerprints and genome-wide pooled expression reconstruction.
+perturbation_rna/CONFIRMED_FANS.md:51:op1/2b difference of +.1013 [.0419,.1607] on 1,286 of these Bap1-measured genes. The data confirm the aggregate observation that Top1/2b KD has a negative within-contrast relative downstr
+perturbation_rna/CONFIRMED_FANS.md:59:aw_fans_library_gradients_noclip.tsv), [direct gradient comparison](results/stages/fans_confirmed/raw_fans_gradient_direct.tsv), [decomposition](results/stages/fans_confirmed/gradient_c
+perturbation_rna/CONFIRMED_FANS.md:59:ontrol subset, the parent primary long-gene estimate is −.083 [−.139,−.027], close to the confirmed −.084. Using all twelve controls gives −.032 [−.084,.019], and using last six numbered 
+perturbation_rna/CONFIRMED_FANS.md:59:ontrol_decomposition.tsv), [library scores](results/stages/fans_confirmed/gradient_control_library_scores.tsv), [QC associations](results/stages/fans_confirmed/g
+perturbation_rna/CONFIRMED_FANS.md:59:sing, termination or changing cellular state. [Full gradient effects](results/stages/fans_confirmed/raw_fans_library_gradients.tsv), [no-clipping analysis](results/stages/fans_confirmed/r
+perturbation_rna/CONFIRMED_FANS.md:63:e-feature context adjustment](PROVISIONAL_ETV1.md), whose Etv1 control set is now exactly confirmed, showed reduced total RNA association after independent normal-state adjustment and bot
+perturbation_rna/CONFIRMED_FANS.md:63:ncordant gene-level pattern in these data. [Common-gene correlations](results/stages/fans_confirmed/raw_fans_bap1_gradient_correlations.tsv).
+perturbation_rna/CONFIRMED_FANS.md:65:The core Brd4 sync-TRAP independent raw RNA comparison is still underway. This will test whether the stronger previously obse
+perturbation_rna/CONFIRMED_FANS.md:65:rved Brd4 aggregate RNA association survives independently counted exon RNA and equal-depth/replicate sensitivity. The FANS results are based on i
+perturbation_rna/CONFIRMED_FANS.md:6:d per accession. The staged analysis completed at 23:47 UTC. [Raw QC](results/stages/fans_confirmed/public_alignment_qc.tsv), [body and intronic QC](results/stages/fans_confirmed/body_cou
+perturbation_rna/CONFIRMED_FANS.md:6:nt_qc.tsv), [confirmed checkpoint](results/fans_confirmed_analysis_complete.json), [complete stage snapshot](results/stages/fans_confirmed/).
+perturbation_rna/CONTINUOUS_CHROMATIN.md:10:vailable biological libraries. Panel C shows the median and full range across 24 repeated independent-control baseline splits. Those ranges describe sensitivity to the split and are not confi
+perturbation_rna/CONTINUOUS_CHROMATIN.md:14:The primary population is inherited from the independent [long-gene investigation](../long_genes/), with GENCODE M10 protein-coding genes ≥100 kb,
+perturbation_rna/CONTINUOUS_CHROMATIN.md:14:ur exon comparisons (Etv1, Top1/2b, Brd4 and normal TRAP development). Requiring complete independent-context covariates and outcomes at both Bap1 ages leaves 1,491 long genes. There are 1,13
+=== local_rna
+local_rna/README.md:105:al splice junctions (17→82 and 13→72), and −9.98 pp adult DNA difference. Its host gene's independent transcriptome quantification increases +1.24 [1.08,1.40] log₂ units. A second intronic Cs
+local_rna/README.md:121:irectly capture all transient initiation events. Neither the relative RNA effects nor the independent chromatin assays establish co-occurrence in the same nuclei.
+local_rna/README.md:40: a donor at the annotated first-exon boundary. Most are at the Magi2 start, for which the independent gene-level adult RNA estimate decreases. The other cases have very few fragments. [First-
+local_rna/README.md:50:omes) | Outside bodies, near Eomes neighborhood | −23.2 | 17 → 5 | All minus-strand RNA. [Independent Eomes evidence](../cell_identity/README.md) shows Eomes sense coding RNA and its promoter
+local_rna/README.md:85:Compared with the much larger neither-mark group, after matching on genomic context, independent normal DNA screen, control chromatin and six other control RNA libraries, the dual-mark d
+local_rna/README.md:87:anges in host-oriented and local flanking transcription. It is not sufficient to identify independent RNA starts. [Direct direction contrasts](results/tile_direction_contrasts.tsv).
+local_rna/README.md:8:ntal acquisition investigation](../valleys/README.md). The histone gain result is in the [independent fragment analysis](../valleys/chromatin.md). The adult RNA libraries are the fourteen ori
+local_rna/README.md:97:is an exploratory effect-size screen. It does not provide formal per-site significance or independent cohort replication.
+local_rna/checkpoint.md:16: avoid overconfidence, local expression and shape comparisons use biological libraries as replicates and report distributions by gene or genomic neighborhood where relevant.
+local_rna/checkpoint.md:16:ls across four control splits, ≥5 common dyads and clean ±2kb. Primary gain11 and loss11, validate gain22/loss22, other splits sensitivity. Within each split four disjoint histone flags b
+local_rna/checkpoint.md:20:plicing cases are established; Csmd2 shows strong known-transcript junction increases and independent same-cohort RNA gene expression. H3K27ac-loss sites show much greater RNA decrease with a
+local_rna/checkpoint.md:9: RNA groups balanced on pre-existing genomic sequence/position and control RNA independently of each held-out evaluation pair. Positive known gene starts established from control R
+local_rna/checkpoint.md:9:3. Use sparse detection frequency, raw counts and replicate separation, then group-level library contrasts with normalization sensitivities. Compare
+local_rna/index_proposal.md:10:0–129574500, is unidirectional with 18→48 central fragments and −15.54 pp DNA difference. Independent start sites and RNA processing remain open. [Case source tables](results/tile_cases.tsv.g
+local_rna/index_proposal.md:10:onical annotated local junctions at its exonic site (17→82 and 13→72 fragments) alongside independently quantified gene RNA +1.24 log₂ [1.08,1.40] in the same RNA cohort. A second Csmd2 intro
+local_rna/index_proposal.md:40:[Methods](methods.md) lists 140 independent summit/site-library count tests and 385 independent tile/site-library checks. All agree with direct indexed alignments. The broad scanner rec
+local_rna/methods.md:44:The summit extractor's query-name counts agree exactly with an independently coded matched-reference-position check at 140 site/library observations involving 5,742
+local_rna/methods.md:44:ee [summit_direct_check.tsv](results/summit_direct_check.tsv). The C++ genome scan and an independently indexed pysam calculation agree exactly for core fragment count, junction-endpoint coun
+=== cerebellar_dnmt
+cerebellar_dnmt/README.md:46:alancing the four libraries and both groups on local flank GC count and ten-point bins of independent seven-week normal CpG modification gives a gain versus stable difference of −29.28 [−30.1
+cerebellar_dnmt/README.md:48:w the common-window estimates are −33.54 [−40.48, −26.60] and −35.51 [−39.28, −31.73]. In independent seven-week normal WGBS sampled at the precise strands recovered in each library, the appa
+cerebellar_dnmt/README.md:54:pGs across screens | Paired A [genomic interval] | More widely sampled A, centered on the independent normal reference and library shift |
+cerebellar_dnmt/README.md:65:it.** The more widely sampled column uses 22,759–28,864 dyads per library and screen with independent seven-week WGBS coverage on both strands in both mice. Signing a singleton relative to th
+cerebellar_dnmt/README.md:67: four libraries gives −4.45 [−5.40, −3.51], with −0.02 for the same measured sides in the independent reference. Matched mass is 13,250–14,166 strand observations per library and screen from 
+cerebellar_dnmt/README.md:69:6 [−15.00, −6.71] at opposed preferences. In the independent eight-week tissue the directly paired aligned gap is +7.17 in gain and −1.82 in loss, com
+cerebellar_dnmt/README.md:69:ads per library and screen. At opposing scores only 22–37 such dyads remain. The matched, independently centered strand observations give changes of −7.32 [−10.71, −3.93] at aligned and −10.8
+cerebellar_dnmt/README.md:8:ates](results/effects.tsv.gz) · [Matched comparisons](results/balanced_effects.tsv.gz) · [Independent checks](results/replication.tsv)
+cerebellar_dnmt/filter.md:57:etic test](logs/fixture.log) gives 121 correct CG calls on eight retained fragments. This validates the specified behavior in the test cases, without proving all real placements correct.
+cerebellar_dnmt/filter.md:64:apper](logs/raw_map_interrupted.log) exited unexpectedly with status 143 during reference validation after waiting on the downloads. Restarting the mapping as a separate command completed
+cerebellar_dnmt/methods.md:39:| He | All recovered strands with independent seven-week reference support |
+cerebellar_dnmt/methods.md:45:ent to A21 and centering to the aligned and opposed signed comparisons. `placed_T` is the independent value sampled at the sparse library's actual strands. In `same_strand` take y as the with
+cerebellar_dnmt/methods.md:53:s show assignment sensitivity. Neither the 19 chromosomes nor the four screens are animal replicates. Intervals are pointwise and the search includes related subgroup, score, reference and
+cerebellar_dnmt/methods.md:70:[Independent code](check.py) re-read the raw supplementary protein activity table and matched all 4,09
+cerebellar_dnmt/methods.md:70:both sets of sequence flanks in gain from FASTA. [Direct means and least squares](results/replication.tsv) agree in all 29 checks to within 10⁻⁷ after output rounding. A second implementat
+cerebellar_dnmt/methods.md:72:e_initial.log) · [Final measurement](logs/measure.log) · [Balancing](logs/balance.log) · [Independent checks](logs/check.log) · [Conditional](logs/conditional.log) · [Figure](logs/figure.log)
+cerebellar_dnmt/methods.md:72:nt adjustment to the displaced A control. All 9,541 original rows remained identical. The independent check preceded this addition. A read-only shared-memory warning disabled joblib multiproc
+cerebellar_dnmt/methods.md:8:ds with three consecutive modified CH sites. A template sentence describes a pool of four replicates even in these records. Each CG file's totals match the corresponding separate library i
+cerebellar_dnmt/plan.md:7:sured window, the same windows or strands shared between genotypes, the level measured in independent normal seven-week He WGBS on the same positions, and balancing on that external level. Co
+cerebellar_dnmt/plan.md:9:* Secondary estimate from singleton observations. Center each observed strand on the independent He dyad average, multiply by ±2 and average within dyad. Check the estimator on the indep
+cerebellar_dnmt/record.md:16:). The seven-week He measurements are reuses of the direction study's WGBS data. Data are independent of the laboratory Bap1 cohorts. They do not identify animal pairing or extra independent 
+=== nsd_check
+nsd_check/README.md:28:he two tracks. These scores cannot be interpreted as methylation percentages or tested as replicate-level data.
+nsd_check/README.md:38:Normal gain and loss refer to cerebellar maturation. We lack an independent cortical age comparison in these tracks. “Only” separates the two predictions by excludin
+nsd_check/README.md:48:s in the first assignment, giving −0.85 and −0.84. The repeated assignments do not supply independent cortical animals. Differences across adjustments can reflect changes in which sites remai
+nsd_check/README.md:58:ontrasts](results/contrasts.tsv) · [Effective sizes and group means](results/arms.tsv) · [Independent calculations](logs/verify.log). Direct queries of both original tracks agreed in 274 wind
+nsd_check/README.md:58:ows. Independent stratum means recovered the three uncalibrated contrasts above.
+nsd_check/methods.md:10:ies are [two series-level tracks](../inside_genes/results/nsd_cg_download.tsv) with three replicates merged per group. One sentence about human ChIP in the sample records conflicts with th
+nsd_check/methods.md:12: subtract lambda nonconversion per sample, floor at zero, and report averaging biological replicates. The public sample descriptions also describe a conversion-corrected BigWig. They do no
+nsd_check/methods.md:12:, maps to mm9, deduplicates and calls methylation with BS-Seeker2. Within each biological replicate, read counts from split sequencing runs are combined. The regional fraction uses the sum
+nsd_check/methods.md:25:6. [Verification](verify.py) repeats the primary estimates using independent group counts and stratum means. It queries both original tracks via per-dyad values on a 
+nsd_check/plan.md:7:allowing at least three shared dyads. Count failures and record strand, nonzero, apparent replicate support and value-scale sensitivity. No per-mouse inferences. Use chromosome omissions f
+nsd_check/plan.md:8:adult normal control means, then add GC and CpG density bins. This cannot condition on an independent cortical baseline. Compare normal-loss regions as a trajectory check. Direct contrast is 
+=== asymmetry
+asymmetry/README.md:12:Imagine an independently chosen regulatory element. Split the flanking genomic sequence into equal left and righ
+asymmetry/README.md:14:ch. We then measured the DNA response in the other batch. We alternated those assignments independently. The table gives averages over four versions of the comparison. The intervals in parent
+asymmetry/README.md:35:A separate [analysis using three distinct groups](../variant/confirm.py) reserves one group of chromatin libraries for assigning the arm, one for estimating t
+asymmetry/README.md:35:he starting chromatin and a third for validation. At 2–5 kb in [H2AK119ub](../variant/results/ub_held.tsv.gz), the validation set recov
+asymmetry/README.md:78:bash "$s/checked.sh" replication effects direction balance paired_grid scale

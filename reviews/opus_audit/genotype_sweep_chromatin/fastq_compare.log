@@ -1,0 +1,33 @@
+Sat Dec 19 20:07:15 UTC 2026
+command: python analyze.py (with 3 FASTQ libraries)
+analyze exit 0
+                       library  total_pairs  cre_pairs  cre_per_10M flowcell_lane  col_core  col_Ldist  col_prom  col_R  col_chrY  chrY_per_flank
+H2AK119ub_260812_i13_Bap1_ctrl     53022867        143           27   23YY2FLT4:4        38         29        64    179       696            2.56
+   H3K27ac_260812_i18_Bap1_mut     51998319         76         14.6   23YY2FLT4:4        51         21       130    175       839            2.57
+ H3K27me3_260812_i21_Bap1_ctrl     46221032        200         43.3   23YY2FLT4:4        16         21        25    134       590            3.28
+                       library  reference  n_ref flank  core  flank_n  ref_core  ref_flank  odds_ratio    lo    hi
+H2AK119ub_260812_i13_Bap1_ctrl adult_ctrl      5     A    38      272        91        718         1.1 0.715  1.67
+H2AK119ub_260812_i13_Bap1_ctrl adult_ctrl      5     B    38      208        91        561        1.13 0.725  1.72
+H2AK119ub_260812_i13_Bap1_ctrl  adult_mut      6     A    38      272        15        720        6.71  3.53  13.3
+H2AK119ub_260812_i13_Bap1_ctrl  adult_mut      6     B    38      208        15        492        5.99  3.13    12
+H2AK119ub_260812_i13_Bap1_ctrl   P12_ctrl      4     A    38      272        51        434        1.19 0.739   1.9
+H2AK119ub_260812_i13_Bap1_ctrl   P12_ctrl      4     B    38      208        51        346        1.24 0.764     2
+H2AK119ub_260812_i13_Bap1_ctrl    P12_mut      4     A    38      272         6        355        8.27  3.39  24.2
+H2AK119ub_260812_i13_Bap1_ctrl    P12_mut      4     B    38      208         6        264        8.04  3.28  23.6
+   H3K27ac_260812_i18_Bap1_mut adult_ctrl      5     A    51      326        35        728        3.25  2.03  5.26
+   H3K27ac_260812_i18_Bap1_mut adult_ctrl      5     B    51      196        35        238        1.77  1.08  2.92
+   H3K27ac_260812_i18_Bap1_mut  adult_mut      5     A    51      326        14        831        9.29  4.97  18.4
+   H3K27ac_260812_i18_Bap1_mut  adult_mut      5     B    51      196        14        329        6.11  3.22  12.3
+   H3K27ac_260812_i18_Bap1_mut   P12_ctrl      4     A    51      326        58        878        2.37  1.56  3.59
+   H3K27ac_260812_i18_Bap1_mut   P12_ctrl      4     B    51      196        58        430        1.93  1.25  2.97
+   H3K27ac_260812_i18_Bap1_mut    P12_mut      4     A    51      326         6        571        14.9  6.28  42.8
+   H3K27ac_260812_i18_Bap1_mut    P12_mut      4     B    51      196         6        309        13.4  5.58  38.8
+ H3K27me3_260812_i21_Bap1_ctrl adult_ctrl      4     A    16      180         5         37       0.658 0.213  2.45
+ H3K27me3_260812_i21_Bap1_ctrl adult_ctrl      4     B    16      155         5         27       0.557 0.176  2.12
+ H3K27me3_260812_i21_Bap1_ctrl  adult_mut      4     A    16      180         1         47        4.18 0.615   179
+ H3K27me3_260812_i21_Bap1_ctrl  adult_mut      4     B    16      155         1         33        3.41 0.492   147
+ H3K27me3_260812_i21_Bap1_ctrl   P12_ctrl      4     A    16      180        40        264       0.587 0.297  1.11
+ H3K27me3_260812_i21_Bap1_ctrl   P12_ctrl      4     B    16      155        40        202       0.521 0.263 0.995
+ H3K27me3_260812_i21_Bap1_ctrl    P12_mut      4     A    16      180         4        169        3.76  1.18  15.7
+ H3K27me3_260812_i21_Bap1_ctrl    P12_mut      4     B    16      155         4        122        3.15 0.978  13.2
+exit 0

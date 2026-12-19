@@ -1,0 +1,68 @@
+start 2026-12-19T20:52:11Z
+H2AK119ub: may rows 39455, aug rows 39455, identical window sets True, joined 39455, max|Conc_may-Conc_aug| 0.00e+00, r(Fold may,aug) 0.482
+  windows mapped to a full-peak region: 39317/39455
+  top splits vs MAY Fold:
+                groupA                groupB     r_may
+ctrl1+ctrl2+mut2+ctrl4  mut1+ctrl3+mut3+mut4 -0.694662
+ctrl1+mut1+ctrl2+ctrl4  mut2+ctrl3+mut3+mut4 -0.602352
+ ctrl1+ctrl3+mut3+mut4 mut1+ctrl2+mut2+ctrl4  0.497817
+ctrl1+ctrl2+mut2+ctrl3  mut1+mut3+ctrl4+mut4 -0.486346
+  top splits vs AUG Fold:
+                 groupA                 groupB     r_aug
+ctrl1+ctrl2+ctrl3+ctrl4    mut1+mut2+mut3+mut4 -0.777237
+   ctrl1+mut2+mut3+mut4 mut1+ctrl2+ctrl3+ctrl4  0.628839
+   ctrl1+mut1+mut3+mut4 ctrl2+mut2+ctrl3+ctrl4  0.610137
+H3K27me3: may rows 25494, aug rows 25494, identical window sets True, joined 25494, max|Conc_may-Conc_aug| 0.00e+00, r(Fold may,aug) 0.126
+  windows mapped to a full-peak region: 23209/25494
+  top splits vs MAY Fold:
+                groupA                groupB     r_may
+ctrl1+ctrl2+mut2+ctrl4  mut1+ctrl3+mut3+mut4 -0.341632
+ ctrl1+ctrl3+mut3+mut4 mut1+ctrl2+mut2+ctrl4  0.317430
+ctrl1+mut1+ctrl2+ctrl4  mut2+ctrl3+mut3+mut4 -0.316798
+ ctrl1+mut1+mut2+ctrl4 ctrl2+ctrl3+mut3+mut4 -0.307162
+  top splits vs AUG Fold:
+                 groupA                 groupB     r_aug
+ctrl1+ctrl2+ctrl3+ctrl4    mut1+mut2+mut3+mut4 -0.943117
+   ctrl1+mut2+mut3+mut4 mut1+ctrl2+ctrl3+ctrl4  0.893654
+ ctrl1+mut1+ctrl3+ctrl4   ctrl2+mut2+mut3+mut4 -0.888453
+exit 0
+start 2026-12-19T21:00:09Z (rerun with ConcA-ConcB target)
+H2AK119ub: may rows 39455, aug rows 39455, identical window sets True, joined 39455, max|Conc_may-Conc_aug| 0.00e+00, r(Fold may,aug) 0.482
+  windows mapped to a full-peak region: 39317/39455
+  top splits vs MAY Fold:
+                groupA                groupB     r_may
+ctrl1+ctrl2+mut2+ctrl4  mut1+ctrl3+mut3+mut4 -0.694662
+ctrl1+mut1+ctrl2+ctrl4  mut2+ctrl3+mut3+mut4 -0.602352
+ ctrl1+ctrl3+mut3+mut4 mut1+ctrl2+mut2+ctrl4  0.497817
+ctrl1+ctrl2+mut2+ctrl3  mut1+mut3+ctrl4+mut4 -0.486346
+  top splits vs MAY ConcA-ConcB (unshrunk group-mean difference):
+                groupA                groupB  r_may_concdiff
+ctrl1+ctrl2+mut2+ctrl4  mut1+ctrl3+mut3+mut4       -0.716585
+ctrl1+mut1+ctrl2+ctrl4  mut2+ctrl3+mut3+mut4       -0.641798
+ ctrl1+ctrl3+mut3+mut4 mut1+ctrl2+mut2+ctrl4        0.556910
+ ctrl1+mut1+ctrl2+mut2 ctrl3+mut3+ctrl4+mut4       -0.548877
+  top splits vs AUG Fold:
+                 groupA                 groupB     r_aug
+ctrl1+ctrl2+ctrl3+ctrl4    mut1+mut2+mut3+mut4 -0.777237
+   ctrl1+mut2+mut3+mut4 mut1+ctrl2+ctrl3+ctrl4  0.628839
+   ctrl1+mut1+mut3+mut4 ctrl2+mut2+ctrl3+ctrl4  0.610137
+H3K27me3: may rows 25494, aug rows 25494, identical window sets True, joined 25494, max|Conc_may-Conc_aug| 0.00e+00, r(Fold may,aug) 0.126
+  windows mapped to a full-peak region: 23209/25494
+  top splits vs MAY Fold:
+                groupA                groupB     r_may
+ctrl1+ctrl2+mut2+ctrl4  mut1+ctrl3+mut3+mut4 -0.341639
+ ctrl1+ctrl3+mut3+mut4 mut1+ctrl2+mut2+ctrl4  0.317430
+ctrl1+mut1+ctrl2+ctrl4  mut2+ctrl3+mut3+mut4 -0.316802
+ ctrl1+mut1+mut2+ctrl4 ctrl2+ctrl3+mut3+mut4 -0.307162
+  top splits vs MAY ConcA-ConcB (unshrunk group-mean difference):
+                groupA               groupB  r_may_concdiff
+ctrl1+ctrl2+mut2+ctrl4 mut1+ctrl3+mut3+mut4       -0.854999
+ctrl1+mut1+ctrl2+ctrl4 mut2+ctrl3+mut3+mut4       -0.799541
+ctrl1+ctrl2+ctrl4+mut4 mut1+mut2+ctrl3+mut3       -0.741069
+ctrl1+ctrl2+mut3+ctrl4 mut1+mut2+ctrl3+mut4       -0.706320
+  top splits vs AUG Fold:
+                 groupA                 groupB     r_aug
+ctrl1+ctrl2+ctrl3+ctrl4    mut1+mut2+mut3+mut4 -0.943122
+   ctrl1+mut2+mut3+mut4 mut1+ctrl2+ctrl3+ctrl4  0.893658
+ ctrl1+mut1+ctrl3+ctrl4   ctrl2+mut2+mut3+mut4 -0.888457
+exit 0

@@ -1,0 +1,52 @@
+start 2026-12-19T20:03:55Z
+cmd: /data2/codex/work/environments/astra/bin/python -I code/compare_astra.py (cwd /data2/codex/research/reviews/opus_audit/astra_trans)
+Astra sources/targets: ['NC', 'ac', 'brd4_tx_loss', 'enh', 'etv1_tx_gain', 'etv1_tx_loss', 'etv_gain', 'etv_loss', 'gene', 'hgd', 'lab', 'strong', 'weak'] ['NC', 'ac', 'brd4_tx_loss', 'enh', 'etv1_tx_gain', 'etv1_tx_loss', 'etv_gain', 'etv_loss', 'gene', 'hgd', 'lab', 'strong', 'weak'] scales ['raw' 'balanced']
+   scale     panel      quantity   n  max_rel_diff
+     raw   enhxenh    preference 240  3.571037e-10
+     raw   enhxenh       uniform 240  1.936016e-10
+     raw   enhxenh        supply 240  3.093057e-10
+     raw   enhxenh      obs vs O 240  1.110223e-15
+     raw   enhxenh unif_exp vs U 240  4.661549e-10
+     raw   enhxenh cond_exp vs M 240  2.917208e-10
+     raw genexgene    preference  12  1.577827e-10
+     raw genexgene       uniform  12  6.888445e-11
+     raw genexgene        supply  12  2.213216e-10
+     raw genexgene      obs vs O  12  0.000000e+00
+     raw genexgene unif_exp vs U  12  2.444760e-10
+     raw genexgene cond_exp vs M  12  7.873813e-11
+     raw   labxlab    preference  12  3.072516e-10
+     raw   labxlab       uniform  12  1.464787e-10
+     raw   labxlab        supply  12  1.845772e-10
+     raw   labxlab      obs vs O  12  3.331662e-10
+     raw   labxlab unif_exp vs U  12  3.537561e-10
+     raw   labxlab cond_exp vs M  12  1.150779e-10
+     raw  enhxgene    preference  12  4.375684e-10
+     raw  enhxgene       uniform  12  2.469495e-10
+     raw  enhxgene        supply  12  2.955705e-10
+     raw  enhxgene      obs vs O  12  1.332268e-15
+     raw  enhxgene unif_exp vs U  12  3.485932e-10
+     raw  enhxgene cond_exp vs M  12  2.051797e-10
+balanced   enhxenh    preference 240  3.418514e-10
+balanced   enhxenh       uniform 240  2.210436e-10
+balanced   enhxenh        supply 240  3.110405e-10
+balanced genexgene    preference  12  1.690856e-10
+balanced genexgene       uniform  12  9.766576e-11
+balanced genexgene        supply  12  2.589181e-10
+balanced   labxlab    preference  12  2.703853e-10
+balanced   labxlab       uniform  12  1.592869e-10
+balanced   labxlab        supply  12  2.831849e-10
+balanced  enhxgene    preference  12  4.481742e-10
+balanced  enhxgene       uniform  12  3.558481e-10
+balanced  enhxgene        supply  12  3.103059e-10
+['block_mean' 'preference' 'supply' 'uniform'] ['NC_to_NC' 'NC_to_enh' 'NC_to_gene' 'ac_to_ac' 'ac_to_enh' 'ac_to_gene'
+ 'brd4_tx_loss_to_brd4_tx_loss' 'brd4_tx_loss_to_enh'
+ 'brd4_tx_loss_to_gene' 'enh_gene_mixing' 'enh_to_enh' 'enh_to_gene'
+ 'enh_vs_gene_self' 'enh_vs_gene_to_enh' 'enh_vs_gene_to_enh_over_gene'
+ 'enh_vs_gene_to_gene' 'enh_vs_hgd_self' 'enh_vs_hgd_to_enh'
+ 'enh_vs_hgd_to_enh_over_gene' 'enh_vs_hgd_to_gene' 'enh_vs_lab_self'
+ 'enh_vs_lab_to_enh' 'enh_vs_lab_to_enh_over_gene' 'enh_vs_lab_to_gene'
+ 'etv1_tx_gain_to_enh' 'etv1_tx_gain_to_etv1_tx_gain'
+ 'etv1_tx_gain_to_gene' 'etv1_tx_loss_to_enh'
+ 'etv1_tx_loss_to_etv1_tx_loss' 'etv1_tx_loss_to_gene'] ['early' 'adult' 'control_dev' 'mutant_dev' 'interaction']
+exit 0
+end 2026-12-19T20:03:57Z

@@ -1,0 +1,53 @@
+Sat Dec 19 16:28:34 UTC 2026
+    library  core_all  flank_all  flankwide_all  core_dedup  flank_dedup  flankwide_dedup
+Ring1Bctrl1        10        270            947           7          155              551
+ Ring1Bmut1        11        229            843           4           51              189
+Ring1Bctrl2        15        222            827           7           79              303
+ Ring1Bmut2         6        105            641           2           35              171
+Ring1Bctrl3        20        256           1187           4           37              212
+ Ring1Bmut3         3        165            772           2           65              308
+Ring1Bctrl4         9         73            368           4           31              167
+ Ring1Bmut4         3         84            422           1           34              164
+fragments flank_def     library  core  flank  retention  lo_binom  hi_binom  lo_overdisp  hi_overdisp  phi_controls
+      all     flank Ring1Bctrl1    10    270      0.481     0.242     0.957        0.167        1.386         2.366
+      all     flank  Ring1Bmut1    11    229      0.755     0.393     1.451        0.277        2.061         2.366
+      all     flank Ring1Bctrl2    15    222      1.057     0.576     1.941        0.415        2.691         2.366
+      all     flank  Ring1Bmut2     6    105      0.929     0.402     2.147        0.256        3.371         2.366
+      all     flank Ring1Bctrl3    20    256      1.310     0.744     2.308        0.548        3.130         2.366
+      all     flank  Ring1Bmut3     3    165      0.319     0.107     0.952        0.059        1.714         2.366
+      all     flank Ring1Bctrl4     9     73      2.126     1.015     4.452        0.682        6.627         2.366
+      all     flank  Ring1Bmut4     3     84      0.624     0.207     1.883        0.114        3.410         2.366
+      all flankwide Ring1Bctrl1    10    947      0.593     0.302     1.167        0.284        1.241         1.189
+      all flankwide  Ring1Bmut1    11    843      0.833     0.439     1.580        0.414        1.674         1.189
+      all flankwide Ring1Bctrl2    15    827      1.187     0.656     2.147        0.622        2.264         1.189
+      all flankwide  Ring1Bmut2     6    641      0.619     0.273     1.402        0.254        1.510         1.189
+      all flankwide Ring1Bctrl3    20   1187      1.072     0.618     1.860        0.588        1.955         1.189
+      all flankwide  Ring1Bmut3     3    772      0.277     0.094     0.818        0.085        0.902         1.189
+      all flankwide Ring1Bctrl4     9    368      1.678     0.827     3.404        0.776        3.629         1.189
+      all flankwide  Ring1Bmut4     3    422      0.506     0.171     1.498        0.155        1.653         1.189
+    dedup     flank Ring1Bctrl1     7    155      0.459     0.187     1.129        0.172        1.225         1.189
+    dedup     flank  Ring1Bmut1     4     51      1.175     0.409     3.372        0.372        3.709         1.189
+    dedup     flank Ring1Bctrl2     7     79      1.360     0.548     3.375        0.505        3.664         1.189
+    dedup     flank  Ring1Bmut2     2     35      0.947     0.245     3.660        0.217        4.136         1.189
+    dedup     flank Ring1Bctrl3     4     37      1.722     0.582     5.099        0.527        5.625         1.189
+    dedup     flank  Ring1Bmut3     2     65      0.513     0.135     1.947        0.120        2.197         1.189
+    dedup     flank Ring1Bctrl4     4     31      2.097     0.702     6.262        0.636        6.914         1.189
+    dedup     flank  Ring1Bmut4     1     34      0.585     0.108     3.168        0.093        3.691         1.189
+    dedup flankwide Ring1Bctrl1     7    551      0.599     0.249     1.442        0.249        1.442         1.000
+    dedup flankwide  Ring1Bmut1     4    189      1.302     0.468     3.623        0.468        3.623         1.000
+    dedup flankwide Ring1Bctrl2     7    303      1.483     0.614     3.582        0.614        3.582         1.000
+    dedup flankwide  Ring1Bmut2     2    171      0.799     0.214     2.981        0.214        2.981         1.000
+    dedup flankwide Ring1Bctrl3     4    212      1.169     0.413     3.311        0.413        3.311         1.000
+    dedup flankwide  Ring1Bmut3     2    308      0.444     0.120     1.651        0.120        1.651         1.000
+    dedup flankwide Ring1Bctrl4     4    167      1.549     0.546     4.395        0.546        4.395         1.000
+    dedup flankwide  Ring1Bmut4     1    164      0.500     0.095     2.631        0.095        2.631         1.000
+all p1: mut 11/229 ctrl 10/270 OR 1.29 [0.55,3.04]
+all p2: mut 6/105 ctrl 15/222 OR 0.88 [0.34,2.27]
+all p3: mut 3/165 ctrl 20/256 OR 0.26 [0.08,0.84]
+all p4: mut 3/84 ctrl 9/73 OR 0.32 [0.09,1.14]
+dedup p1: mut 4/51 ctrl 7/155 OR 1.81 [0.54,6.08]
+dedup p2: mut 2/35 ctrl 7/79 OR 0.75 [0.17,3.30]
+dedup p3: mut 2/65 ctrl 4/37 OR 0.32 [0.06,1.57]
+dedup p4: mut 1/34 ctrl 4/31 OR 0.30 [0.05,2.06]
+exit 0
+Sat Dec 19 16:28:37 UTC 2026

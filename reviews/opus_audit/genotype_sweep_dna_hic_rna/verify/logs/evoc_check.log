@@ -1,0 +1,69 @@
+# 2026-12-19T20:43:23Z /data2/codex/work/environments/astra/bin/python code/evoc_check.py results/evoc_bap1_cpg_rows.tsv results/evoc_retention_verify.tsv
+stage                library   label  core  flank  ref_core  ref_flank  retention
+  P12 evoC-Bap1-P12-ctrl-F-1 control   448   4229      1898      17509     0.9772
+  P12 evoC-Bap1-P12-ctrl-F-2 control   606   4987      1740      16751     1.1698
+  P12 evoC-Bap1-P12-ctrl-M-1 control   821   8149      1525      13589     0.8978
+  P12 evoC-Bap1-P12-ctrl-M-2 control   471   4373      1875      17365     0.9975
+  P12  evoC-Bap1-P12-mut-F-1  mutant   125   5316      2346      21738     0.2179
+  P12  evoC-Bap1-P12-mut-F-2  mutant   177   5154      2346      21738     0.3182
+  P12  evoC-Bap1-P12-mut-M-1  mutant   156   5227      2346      21738     0.2765
+  P12  evoC-Bap1-P12-mut-M-2  mutant   144   4674      2346      21738     0.2855
+adult       evoC-Bap1-ctrl-F control   450   4457      1428      14490     1.0245
+adult    evoC-Bap1-ctrl-F-B2 control   444   5011      1434      13936     0.8611
+adult       evoC-Bap1-ctrl-M control   410   3959      1468      14988     1.0573
+adult    evoC-Bap1-ctrl-M-B2 control   574   5520      1304      13427     1.0707
+adult        evoC-Bap1-mut-F  mutant   103   5580      1878      18947     0.1862
+adult     evoC-Bap1-mut-F-B2  mutant   132   4552      1878      18947     0.2926
+adult        evoC-Bap1-mut-M  mutant    94   5119      1878      18947     0.1853
+adult     evoC-Bap1-mut-M-B2  mutant   118   5453      1878      18947     0.2183
+P12: pooled labelled-mutant retention 0.2738; control range 0.898-1.170; mutant range 0.218-0.318
+adult: pooled labelled-mutant retention 0.2178; control range 0.861-1.071; mutant range 0.185-0.293
+
+evoC-Bap1-mut-F-B2: core CpGs with control coverage 38, with library coverage 36
+core per-CpG library depth / control depth (sorted):
+pos
+31254846    0.000
+31254839    0.000
+31255693    0.079
+31256606    0.085
+31255532    0.092
+31256568    0.121
+31254402    0.141
+31254577    0.160
+31254229    0.163
+31256245    0.166
+31254945    0.170
+31254599    0.173
+31256135    0.198
+31256643    0.203
+31254488    0.208
+31255829    0.211
+31254127    0.256
+31256747    0.284
+31254700    0.297
+31254622    0.297
+31255372    0.324
+31254617    0.326
+31256713    0.329
+31254177    0.359
+31255105    0.385
+31256735    0.416
+31255180    0.422
+31254216    0.425
+31256414    0.427
+31256691    0.462
+31256765    0.473
+31256709    0.476
+31256759    0.484
+31256697    0.490
+31256677    0.505
+31255135    0.540
+31256699    0.578
+31256705    0.595
+median per-CpG relative depth (core) = 0.297; mean = 0.298
+leave-one-core-CpG-out retention range 0.2852-0.2991 (full 0.2926)
+  evoC-Bap1-mut-F: per-CpG median 0.189, pooled 0.186
+  evoC-Bap1-mut-F-B2: per-CpG median 0.297, pooled 0.293
+  evoC-Bap1-mut-M: per-CpG median 0.209, pooled 0.185
+  evoC-Bap1-mut-M-B2: per-CpG median 0.200, pooled 0.218
+exit 0 2026-12-19T20:43:24Z
