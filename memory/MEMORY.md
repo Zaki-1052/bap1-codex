@@ -1,7 +1,8 @@
 <!-- research/memory/MEMORY.md -->
 # BAP1 research memory
 
-**Latest state December 19 01:16 UTC.** Start with [the new handoff](handoffs/after_sequence.md), [earlier roadmap](handoffs/after_windows.md), [STATUS](../STATUS.md) and [CONTINUATION](../CONTINUATION.md). Historical job lists are obsolete. Active investigator thread `01a2892e-247f-7590-a929-97837dfa3737`. New restricted [Claude response](../reviews/sequence/response.md) awaits review.
+**Latest state December 19 02:40 UTC.** [Handoff](handoffs/after_orientation.md) · [priorities](handoffs/after_sequence.md) · [STATUS](../STATUS.md) · [CONTINUATION](../CONTINUATION.md). Investigator thread 01a2892e-247f-7590-a929-97837dfa3737. [Hypothesis register](hypotheses.md).
+* [New opposing-strand signal](../investigations/direction/README.md) · [Mixture inequality](../investigations/direction/mixture.md) · [5hmCG breakdown](../investigations/sequence/composition.md) · [Claude assessment](../reviews/direction/assessment.md) · [Independent pilot audit](../reviews/strand_audit/README.md) · [Nanopore](../investigations/nanopore/README.md) · [Latest request](communications.md).
 
 * [Sequence and DNA state](../investigations/sequence/README.md) · [Primary evidence and calibration](../investigations/sequence/methods.md) · [Published cortical controls under re-evaluation](../investigations/sequence/em_check.md) · [Literature](../literature/sequence.md) · [Independent mouse nanopore](../investigations/nanopore/holdout.md)
 * [FIX patch coverage problem](../investigations/evoc_support/README.md) · [Changes to previous estimates](../investigations/evoc_support/impact.md) · [Within one gene](../investigations/inside_genes/README.md) · [New predictions](../investigations/inside_genes/predictions.md) · [ATAC mixture challenge](../investigations/state_mixture/README.md) · [Local RNA](../investigations/local_rna/README.md)

@@ -108,3 +108,21 @@ g++ -O3 -std=c++17 -Wall -Wextra "$RESEARCH/investigations/tet_reference/code/fu
 ~~~
 
 [Whole cortex status](../../logs/seq_gu_whole_ranges_status.tsv) · [Sorted series status](../../logs/seq_gu_sorted_ranges_status.tsv) · [Mouse strand scan](../../logs/seq_strands_status.tsv) · [First pair](../../logs/seq_strand_first_pair.log).
+
+## Separating amount and composition
+
+Use the common grid, both external He data channels and the [window annotations](../acquisition/annotation.py) prepared on all qualifying regions. The calculations use two scripts, with the testing and reporting modes of the second separately callable.
+
+~~~bash
+source research/code/activate.sh
+d="$RESEARCH/investigations/sequence"
+"$PY" "$d/decompose_report.py" verify
+for exposure in lab He
+do
+    "$PY" -u "$d/decompose.py" "$exposure"
+    "$PY" -u "$d/decompose_report.py" "$exposure"
+done
+"$PY" "$d/plot_composition.py"
+~~~
+
+[Lab](../../logs/seq_decompose_lab_status.tsv) and [He](../../logs/seq_decompose_he_status.tsv) computation · [Verification](../../logs/sequence_dec_verified.log) · [Lab summary](../../logs/seq_dec_lab_results.log) · [He summary](../../logs/seq_dec_he_results.log) · [Inspected figure](../../logs/seq_dec_figure.log). The full compressed statistics and indexes for both systems, named `decomposition_*.npz` and `decomposition_*_index.tsv.gz`, are included in results. The two `ineligible` files are empty because every planned group that occurred met the support criterion. Age-specific bands with no possible observations are absent by construction. A 20 point loss cannot end above 80% total. The spatial controls and He measurements share the same mm10 CpG frame.

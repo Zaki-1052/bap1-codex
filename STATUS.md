@@ -1,25 +1,27 @@
 <!-- research/STATUS.md -->
 # Investigation status
 
-Updated 2026-12-19 01:16 UTC. Primary Codex thread `01a2892e-247f-7590-a929-97837dfa3737`. Monday night Pacific is a review point. [Start here](README.md) · [Scientific findings](FINDINGS.md) · [Continuation](CONTINUATION.md) · [Latest handoff](memory/handoffs/after_sequence.md) · [Hypotheses](memory/hypotheses.md)
+Updated 2026-12-19 02:39 UTC. Primary Codex thread `01a2892e-247f-7590-a929-97837dfa3737`. [Start here](README.md) · [New primary handoff](memory/handoffs/after_orientation.md) · [Scientific overview](FINDINGS.md) · [Continuation](CONTINUATION.md).
 
-**Science.** The [developmental DNA responses](investigations/acquisition/README.md) at similar adult control endpoints overlap with [other features of normal development](investigations/acquisition/broader_match.md). The [sequence comparison](investigations/sequence/README.md) detects small DNMT3A substrate-associated effects at sites losing acetylation after allowing for baseline chemistry. A [long-gene test](investigations/inside_genes/README.md) shows little separation in mean total DNA between H3K36me2-nominated blocks. New [NSD1 study](investigations/inside_genes/predictions.md) has the two merged CG tracks ready, no overlay run. Independent [Claude review of the sequence argument](reviews/sequence/response.md) just returned successfully at 01:15:28, both claude-opus-5-5 (326 output tokens) and claude-opus-4-8 (9,563) in usage, [log](logs/consult_sequence.log). Actual authorship cannot be determined from the mixed record. Primary must read and assess it next. No active Claude job.
+**New findings.** The [strand comparison](investigations/direction/README.md) reveals a strong relationship between normal developmental direction and differences between DNA strands, visible in nanopore, ordinary bisulfite and individual granule nuclei. The [four-mouse WGBS pilot](investigations/direction/figures/pilot.pdf) suggests weaker orientation along the DNMT3A score in mutants. The [independent audit](reviews/strand_audit/README.md) reports confirmation with important limits on enzyme attribution and sparse-sample sensitivity. In two [normally gaining chromatin groups](investigations/direction/mixture.md), the DNA effects separate by 17 points in the mutant, more than a change of weights on the measured mature profiles explains. Follow up with joint control and exposure matching. [Written consultation](reviews/direction/assessment.md) completed with output from Opus 4.8. No open Claude call. [Priorities](memory/handoffs/after_orientation.md).
 
-**Major qualifications.** [Coverage figure](investigations/evoc_support/figures/patches.pdf), [full audit](investigations/evoc_support/README.md), [consequences](investigations/evoc_support/impact.md) complete for evoC. Severe missingness in Auts2, Rims1 and Nrxn2 related to FIX patch placements. Separately, [technical issues in Gu's published sorted-neuron EM-seq](investigations/sequence/em_check.md) in first 2M per library, mouse genomic contrast in one pair. Larger checks continue.
+**Twelve active primary calculations.** Each has a bounded JS retry loop only for 143, which remains frequent. Check the most recent row and log before resuming. Gu control counts are 43/64 blocks, genomic strand reanalysis 10/16 samples. No open unmonitored shells.
 
-**Eight primary calculations.** These JS monitoring cells loop only on status 143 with bounded retries. Read the status TSV and recent logs as jobs restart. Use functions.wait on cell IDs. No open plain shell jobs at this update.
-
-| Job | Cell | Current shell | Last checked progress |
+| Job | Cell | Shell | Record |
 |---|---|---|---|
-| H2AK119ub lab, two original FASTQ libraries | g11:1473 | 3475 | [69/0004 then 63](logs/ub_originals_status.tsv). Seven prior done. Three archives still to schedule. |
-| P12/P94 normal H3K4me3, both references | g11:979 | 96598 | [2/4 finished](logs/acq_normal_reads_status.tsv), SRR30339689 lab/0001 |
-| H3K27ac unmasked, other eight | g11:695 | 44482 | [SRR37101554/0002](logs/mask_ac_others_status.tsv), four of ten done including [first pair](logs/mask_ac_first_status.tsv) |
-| H2AK119ub unmasked, first five | g11:964 | 29173 | [Second sample SRR37101574/0003](logs/mask_ub_first_status.tsv) |
-| H2AK119ub unmasked shared input | g11:1542 | 96940 | [SRR37101569/0001](logs/mask_ub_shared_69_status.tsv). Same immutable trim as lab. |
-| Gu control read scan, whole cortex | g11:1337 | 39983 | [All prefixes done, 10M quarter blocks](logs/seq_gu_whole_ranges_status.tsv) |
-| Same, sorted nuclei | g11:1339 | 16548 | [Quarter blocks](logs/seq_gu_sorted_ranges_status.tsv) |
-| Gu genomic reads by strand | g11:1381 | 18406 | [First three of 16 completed](logs/seq_strands_status.tsv), additional processing in progress. |
+| Lab H2AK119ub, 69 done and 63 mapping | g11:1473 | 45943 | [status](logs/ub_originals_status.tsv) |
+| Lab H2AK119ub 67 | g11:1613 | 18538 | [status](logs/ub_sra_67_status.tsv) |
+| Lab H2AK119ub 75 | g11:1832 | 34016 | [status](logs/ub_sra_75_status.tsv) |
+| Full index H3K27ac other eight | g11:695 | 14372 | [status](logs/mask_ac_others_status.tsv) |
+| Full H2AK119ub 74 only | g11:1773 | 19432 | [status](logs/mask_ub_stage_74_status.tsv) |
+| Full H2AK119ub 69 only | g11:1542 | 2636 | [status](logs/mask_ub_shared_69_status.tsv) |
+| Full H2AK119ub 67 only | g11:1781 | 47219 | [status](logs/mask_ub_stage_67_status.tsv) |
+| Normal P12/P94 H3K4me3 both indexes | g11:1776 | 83252 | [status](logs/acq_normal_small_status.tsv) |
+| Gu raw control series, cortex | g11:1337 | 53760 | [status](logs/seq_gu_whole_ranges_status.tsv) |
+| Gu raw controls, sorted | g11:1339 | 35315 | [status](logs/seq_gu_sorted_ranges_status.tsv) |
+| Gu 8M genomic pairs per accession | g11:1381 | 96494 | [status](logs/seq_strands_status.tsv) |
+| Li P39 genomic strands, fourth sample | g11:1728 | 28173 | [status](logs/ori_li39_status.tsv) |
 
-About 73 GiB free, keep 40–50 and stagger transient decompression. Avoid editing files with active hash checks. Repeated 143 interruptions recover from chunk checkpoints, previously notified. Guard of 72 GiB stopped an interrupted original run, corrected for bounded originals, see [recovery](CONTINUATION.md). No active integration problem. Last Slack update [coverage and development](https://ferguson-lab-hq.slack.com/archives/D09HUJEU48H/p1797641511395589), nine thread roots. No new reply as of prior check 00:49 UTC. No new user action needed. Optional question about 260812 open. No further non-CG transfers.
+Current free space ~63 GiB. Keep 40–50 GiB. No new outage. Lab 66 needs scheduling. Full 63, 64, 70, 73, 72, 65, 75, 66 still to launch. K4/ATAC additional full-reference work not yet started. See [scheduling](CONTINUATION.md).
 
-[Delegates](memory/delegates.md) /root/polycomb, /root/external_rna, /root/nanopore active. /root/local_rna, /root/tet_reference and /root/state_mixture complete and await further primary verification. Completed primary studies and inputs archived in local revision 2031d7f, with several newer files and active job logs still outside that revision.
+[Zara](memory/communications.md) optional CG script requested in authorized DM at 02:14:43. No CH transfer, no need to wait. Check all ten roots. [Delegates](memory/delegates.md) /root/polycomb and /root/external_rna running, all others complete. New source and analyses are on disk. The most recent revision may omit active jobs and reviews.

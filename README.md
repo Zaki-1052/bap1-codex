@@ -1,6 +1,8 @@
 <!-- research/README.md -->
 # BAP1 and neuronal maturation
 
+**New.** [A 17-point separation at sites that normally gain modified CG](investigations/direction/mixture.md) exceeds the range attainable by mixing the measured mature cell profiles. [Differences between strands](investigations/direction/README.md) track the normal developmental direction, even within granule nuclei. [Normal mice](investigations/direction/figures/orientation.pdf) · [Two ages](investigations/direction/figures/chemistry_age.pdf) · [Four-mouse Bap1 pilot](investigations/direction/figures/pilot.pdf). The pilot suggests weaker strand preference after Bap1 loss. Enzyme attribution remains uncertain. [Optional small CpG check](investigations/direction/external_check/README.md).
+
 **Regions that normally gain or lose DNA modification to reach the same adult level separate after Bap1 loss.** Adult controls have about 48.5% modified CG in both groups. Adult mutants have 50.0% and 56.3%. The difference recurs in both shallow WGBS comparisons in four mice who also contributed to the other assay. Much of it narrows when we also match normal DNA and acetylation from independent developmental studies.
 
 Start with the [figure and observed pools](investigations/acquisition/figures/age_response.pdf), [chromatin and absolute frequencies](investigations/acquisition/figures/marks.pdf) and [the study](investigations/acquisition/README.md). See [how the broader comparison changes the interpretation](investigations/acquisition/broader_match.md). The [two-step counterexample](investigations/kinetics/figures/paths.pdf) explains why unusually high 5hmCG alone cannot exclude an earlier developmental state.
