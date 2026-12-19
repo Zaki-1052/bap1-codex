@@ -587,3 +587,12 @@ Opus took over after Astra's closing audit (commit `d125803`). Entries below are
   - The domain loss is not concentrated in domains that lose H2AK119ub.
   - The agent describes this as a genome-wide share confirmation of Astra's site-level result (1,897/4,752 active H2AK119ub-gain summits with sub-peak H3K27me3 increases), not a new finding. I agree.
   - Its scratch copies of the H3K27me3 fragments "disappeared" at 12:57 because I moved them to `work/retained/opus/fragments_me3_adult/` (byte-identical to Astra's copies). Its broad `pkill` patterns at about 13:00 matched none of my processes; every replay step exited 0.
+- *Fresh-reader review (completed 13:21 UTC).* [Review](../reviews/opus_freshread/README.md). A cold read recovered the three intended conclusions. It flagged ten wordings, all applied at 13:23:
+  - the report could be read as favouring the depth scale over the lab scale, when neither is per nucleus;
+  - the 49% unmarked-chromatin denominator was missing;
+  - the DiffBind peak sets keep their direction on both scales (gained +0.71/+0.44, lost −0.51/−0.79);
+  - panel B was mislabelled "quiet chromatin" (it includes near-element bins);
+  - the H3K27me3 "−0.01" belonged to the domain-minus-quiet contrast;
+  - the P12 fractions were not compared statistically.
+
+  Its first proposed experiment, measuring H2AK119ub/H2A in the same nuclei by mass spectrometry or quantitative blots, avoids the lab's stated objection to spike-ins.
