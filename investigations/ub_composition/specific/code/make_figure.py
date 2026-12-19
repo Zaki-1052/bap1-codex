@@ -38,10 +38,12 @@ def tails_panel(ax, s, ref, title):
     ax.set_xlim(-0.5, 2.5)
 
 
-def density_panel(ax, d, ref, title):
-    x = d[(d.universe == "me3") & (d.subset == "me3_all") & (d.ref == ref)]
-    for name, col, lab, mk in (("peaks", DOM, "H3K27me3 domains", "o"), ("primary", QUIET, "quiet windows (count-scaled)", "s"),
-                               ("samewidth", SAME, "quiet windows (same width)", "^")):
+def density_panel(ax, ref, title):
+    # quiet windows touching any DiffBind consensus peak are removed (density_check.py)
+    x = pd.read_csv(RES / f"density_strata_ubpeak_check_{ref}_summary.tsv", sep="\t")
+    for name, col, lab, mk in (("peaks", DOM, "H3K27me3 domains", "o"),
+                               ("primary_no_ub_peak", QUIET, "quiet windows, count-scaled (no ub peak)", "s"),
+                               ("samewidth_no_ub_peak", SAME, "quiet windows, same width (no ub peak)", "^")):
         y = x[(x.set == name) & (x.n >= 20)].sort_values("decile")
         ax.errorbar(y.decile, y.held, yerr=[y.held - y.held_min, y.held_max - y.held], fmt=mk + "-", color=col, ms=4,
                     lw=1.5, capsize=0, label=lab)
@@ -103,9 +105,9 @@ def main():
     tails_panel(axs[0, 1], s, "local250", "B  Held-out tails vs local quiet (±250 kb)")
     axs[0, 0].legend(loc="center left", bbox_to_anchor=(0.02, 0.64), fontsize=7)
     hox_panel(axs[0, 2], h)
-    density_panel(axs[1, 0], d, "q01", "D  Excess by control density (global ref.)")
+    density_panel(axs[1, 0], "q01", "D  Excess by control density (global ref.)")
     axs[1, 0].legend(loc="lower right", fontsize=7)
-    density_panel(axs[1, 1], d, "local250", "E  Excess by control density (local ±250 kb)")
+    density_panel(axs[1, 1], "local250", "E  Excess by control density (local ±250 kb)")
     maps_panel(axs[1, 2], m, "F  Quiet chromatin, 1 Mb mut/ctrl map (log2)")
     fig.text(0.01, 0.005, "Adult H2AK119ub, 6 Bap1 mutant and 6 control libraries, 4 collection dates. Excess = log2 mutant/control "
              "share minus the reference shift of the same date.\nBars = range over the 6 two-vs-two date splits (splits share dates). "

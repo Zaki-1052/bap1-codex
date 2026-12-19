@@ -221,9 +221,40 @@ Among quiet windows on the depth scale, log2FC by control-density decile runs fr
 
 ## 6. Matched-density comparison: H3K27me3 regions vs quiet windows
 
-Sources: [density_match.tsv](results/density_match.tsv), [density_match_A.tsv](results/density_match_A.tsv), [density_match_A_dates.tsv](results/density_match_A_dates.tsv) and [density_readable.tsv](results/density_readable.tsv). Deciles of signal per 50 bp bin are pooled over both sets.
+This analysis is post hoc. The advisor flagged the gap between per-region medians and ratios of sums, and the analysis followed from that.
 
-Ratio of sums on the depth scale, A density (mean of control and mutant):
+### Primary estimate: held-out density
+
+Source: [code/heldout_density.py](code/heldout_density.py); [heldout_density.tsv](results/heldout_density.tsv) and [heldout_density_summary.tsv](results/heldout_density_summary.tsv).
+
+- Density for matching comes from the control libraries of two collection dates. The mutant/control change (depth scale, ratio of sums within date) is measured only in the other two dates, so the outcome libraries never enter the matching variable.
+- All 6 choices of selection dates were run. Deciles of density are pooled over both sets.
+- Strict quiet windows (13,813 of 15,000) have no bin within 5 kb of any control, mutant or consensus peak of H2AK119ub (both versions), H3K27me3, H3K27ac, H3K4me3, ATAC or RING1B. They also have none within 5 kb of any DiffBind-tested adult H2AK119ub full peak.
+
+The table shows the mean over splits, for deciles where both sets have ≥100 regions; the range across splits is in brackets.
+
+| comparison | decile | n me3 | me3 | n quiet | quiet | me3 − quiet [range] |
+|---|---:|---:|---:|---:|---:|---:|
+| all late H3K27me3 peaks vs all quiet windows | 4 | 150 | −0.562 | 2,874 | −0.178 | −0.384 [−0.459, −0.268] |
+| | 5 | 902 | −0.449 | 2,122 | −0.031 | −0.418 [−0.481, −0.363] |
+| | 6 | 2,281 | −0.342 | 743 | +0.101 | −0.442 [−0.493, −0.383] |
+| | 7 | 2,866 | −0.189 | 158 | +0.184 | −0.374 [−0.389, −0.355] |
+| all H3K27me3 vs strict quiet | 4 | 161 | −0.520 | 2,745 | −0.187 | −0.333 [−0.425, −0.236] |
+| | 5 | 1,082 | −0.444 | 1,823 | −0.069 | −0.375 [−0.426, −0.320] |
+| | 6 | 2,441 | −0.323 | 464 | +0.035 | −0.358 [−0.402, −0.300] |
+| H3K27me3 touching no tested ub peak (6,648) vs strict quiet | 6–9 | 214–1,895 | −0.53 to −0.29 | 1,819–131 | −0.16 to +0.07 | −0.33 to −0.40 |
+
+**What the strict filter changes.** In the matched range, strict quiet windows are roughly flat. The apparent quiet gains of +0.10 to +0.18 (and up to +0.56 under A matching) come largely from windows near mutant-called or tested peaks or their shoulders. **Treat "quiet chromatin with signal gains" as not established.** The domain-vs-quiet offset (−0.33 to −0.40) survives the strict filter.
+
+**Most quiet territory falls about as much as domains or more.** Strict quiet windows in held-out deciles 1–4 change by −0.53, −0.39, −0.30 and −0.19.
+
+### Sensitivity estimates (not primary)
+
+Sources: [density_match.tsv](results/density_match.tsv), [density_match_A.tsv](results/density_match_A.tsv), [density_match_A_dates.tsv](results/density_match_A_dates.tsv), [density_readable.tsv](results/density_readable.tsv) and [quiet_overlay_check.tsv](results/quiet_overlay_check.tsv).
+
+The A-density table below is an **upper bound**. A = mean of control and mutant, so it sorts on the outcome: at a fixed control level, a gain raises A. Quiet windows that gain are therefore pushed into the upper deciles.
+
+Ratio of sums on the depth scale, A density:
 
 | decile | n me3 | me3 | n quiet | quiet | me3 − quiet |
 |---:|---:|---:|---:|---:|---:|
@@ -244,35 +275,43 @@ Ratio of sums on the depth scale, A density (mean of control and mutant):
 
 The control H3K27me3 consensus regions give −0.46 to −0.75.
 
-**Robustness checks:**
+**Other sensitivity checks:**
 
-- *Control-mean matching.* Here regression to the mean works against the result: quiet windows with high control values should look artificially negative. The H3K27me3 regions still fall 0.27–0.36 more in deciles 4–8.
-- *Readable regions only.* Restricting to regions with ≥80% readable bins and using density per readable bin gives −0.24 to −0.60 in deciles 2–6.
-- *Excluding all DiffBind-tested peaks.* Dropping every H3K27me3 region or quiet window that touches any DiffBind-tested H2AK119ub peak leaves the pattern unchanged.
+- *Same-library control-mean matching.* Regression to the mean works against the result here: high-control quiet windows look artificially negative. H3K27me3 regions still fall more in deciles 4–8, by −0.27 to −0.36 as a difference of per-region medians and −0.29 to −0.39 as a difference of ratios of sums.
+- *Readable regions only.* Regions with ≥80% readable bins, using density per readable bin (A-based), give a difference of −0.24 to −0.60 in deciles 2–6.
+- *H3K27me3 regions without tested H2AK119ub peaks.* Under A matching, dropping H3K27me3 regions that touch any tested H2AK119ub peak leaves the overlap deciles similar. But the highest-density H3K27me3 regions without such a peak barely change: −0.05 in A decile 8 (n = 986) and +0.04 in decile 9 (n = 332). The loss among the strongest domains therefore sits mostly where DiffBind already called H2AK119ub peaks.
 
-**What it shows.** Within quiet chromatin, background-level windows fall and windows that carry some H2AK119ub rise in mutants. H3K27me3 regions fall at every level. Both sets show the same depth-scale shift at the class level (−0.16) only because most quiet territory is background-level.
+**What it shows.**
+
+- Both sets change less negatively, or turn positive, as density rises. A genotype difference in the CUT&RUN background fraction would produce that shared trend. The trend itself is not the finding.
+- The finding is the offset between the sets at the same density: −0.33 to −0.44 held out.
+- Under shares, this offset cannot say whether domains lose or the matched quiet windows lose less.
 
 **Alternatives not yet excluded:**
 
-- A density-dependent technical change in the CUT&RUN background, for example a higher fraction of reads in peaks in mutants. It would shrink background-level bins, but it cannot by itself explain opposite signs at matched density.
-- Differences in local GC, mappability or accessibility between the two sets.
-- The quiet windows that gain may be a distinct kind of region, such as diffuse sub-threshold H2AK119ub. The second explanation may be the biology: a pervasive, ESC-like gain at low-level chromatin.
+- Local GC, mappability, accessibility or nucleosome-density differences between the two sets. None of these was tested.
+- The matched quiet windows are the dense tail of quiet chromatin, not typical quiet bins.
 
-All 12 libraries enter every estimate, and dates are the pairing units.
+All 12 libraries enter every estimate. Collection dates are the pairing units, with 1–2 pairs per date.
 
 ## Interpretation for the primary question
 
-**Is the lab's "heterochromatic loss" relative to the non-gaining genome or only to library total?**
+**Is the lab's "heterochromatic loss" relative to the non-gaining genome or only to library total?** Three statements hold together.
 
-- At the class level, H3K27me3-only domains change exactly as much as the quiet class: −0.16 on the depth scale, −0.435 on the lab scale.
-- At matched H2AK119ub density, however, H3K27me3 regions fall about 0.45–0.7 log2 more than quiet windows, and the signal-bearing quiet windows gain.
-- So the loss **is** specific relative to quiet chromatin of similar H2AK119ub level. The class-level "non-gaining genome moves as a block" summary hides two opposite movements inside quiet chromatin.
-- The lab scale adds a uniform −0.276 to all of this. It does not create the domain-specific part.
+1. **Class level.** H3K27me3-only domains change as much as the quiet class: −0.16 on the depth scale, −0.435 on the lab scale. Most quiet territory (the low-density 80%) falls as much as domains or more.
+2. **Matched density.** Against quiet windows of similar H2AK119ub density, including strict windows with no peak of any mark within 5 kb, H3K27me3 regions fall 0.33–0.44 log2 more. This holds in held-out estimates on all six date splits.
+3. **Where the loss sits.** The strongest H3K27me3 regions that touch no DiffBind-tested H2AK119ub peak barely change.
+
+**How to read this.**
+
+- The domain result is a **divergence from quiet chromatin of matching H2AK119ub level**, not an established absolute loss.
+- The "non-gaining genome moves as a block" summary holds for class averages. It does not hold at matched density.
+- The primary's recorded "pervasive prediction failed" still stands. With strict windows, the matched quiet windows are about flat rather than gaining.
+- The lab scale adds a uniform −0.276 to everything. It neither creates nor removes the matched-density offset.
 
 **What remains uncertain**
 
-- The absolute direction is unresolved. On the depth scale H3K27me3 regions fall 0.15 overall. On the lab scale they fall 0.44, together with a 17% lower mutant total. A blot cannot resolve differences of that size, so the immunoblot neither confirms nor refutes either scale.
-- The pairing of a pervasive low-level gain with a domain loss resembles the ESC BAP1 phenotype (Fursova 2021; Conway 2021). That resemblance is a hypothesis this analysis does not test.
+- **Absolute direction.** On the depth scale, H3K27me3 regions fall 0.15 overall. On the lab scale they fall 0.44, together with an 11–26% lower mutant total per date. An immunoblot of total H2AK119ub is unlikely to resolve differences of that size, so it neither confirms nor refutes either scale.
 
 ## Caveats
 
@@ -291,7 +330,7 @@ All 12 libraries enter every estimate, and dates are the pairing units.
 - `quiet_overlay_check.py` first reloaded npz arrays inside the loop, which was too slow. I stopped it and cached the arrays.
 - `mcp__slack__slack_read_file` was denied.
 - A broad `grep -rln diffbind.R` over the lab workdirs was reading BAMs, so I stopped it.
-- An earlier version of this README stated that the Figure 1J pattern in quiet windows equals that in H3K27me3 regions. The density analysis supersedes that statement.
+- An earlier version of this README stated that the Figure 1J pattern in quiet windows equals that in H3K27me3 regions. A later version led with A-matched differences of 0.45–0.74 and a quiet gain. Both are superseded by the held-out, strict-window estimate (−0.33 to −0.44; quiet about flat).
 
 ## Reproduce
 
@@ -310,6 +349,7 @@ $PY -I code/density_match.py results
 $PY -I code/density_match_A.py results
 $PY -I code/density_readable.py results
 $PY -I code/quiet_overlay_check.py results
+$PY -I code/heldout_density.py results            # primary matched-density estimate
 $PY code/ratio.py
 ```
 
@@ -324,8 +364,9 @@ Software: pyBigWig 0.3.30, numpy 2.3.5, limma 3.62.1. Fragment coverage arrays (
 > **Findings.**
 > - The lab rule takes the 99th percentile of all non-zero bins with a 158-interval mask; it has no local-maxima step. It scales mutants down by log2 0.276 relative to depth, because H3K27me3-domain bins make up less of the mutant top percentile (0.18 vs 0.33).
 > - Class level: me3_only = quiet on both scales (−0.16 depth, −0.435 lab).
-> - Post hoc, at matched H2AK119ub density, H3K27me3 regions fall 0.45–0.7 log2 more than quiet windows. This holds on all four dates, survives control-mean matching (−0.27 to −0.36) and readable-only restriction, and quiet windows with signal gain.
+> - Post hoc, held-out density matching (density from the controls of two dates, outcome measured in the other two, all 6 splits): H3K27me3 regions fall 0.33–0.44 log2 more than quiet windows of similar density, including strict windows with no peak of any mark within 5 kb.
+> - At matched density, strict quiet windows are about flat, so no pervasive gain is shown. The low-density 80% of quiet windows fall as much as domains or more.
 >
-> **Revised conclusion.** The domain loss is specific relative to quiet chromatin of similar H2AK119ub level. The class-level null averages background-level quiet bins (falling) with signal-bearing quiet windows (rising). The absolute scale is unresolved. The 1J/1M notebooks (Slack F07VDT0K23T) were unreadable.
+> **Conclusion.** The class-level null holds for averages. A domain-vs-quiet divergence appears at matched H2AK119ub level. Shares cannot assign it to a domain loss versus a comparator effect. The absolute scale is unresolved. The 1J/1M notebooks (Slack F07VDT0K23T) were unreadable.
 >
 > [README](../investigations/ub_composition/lab_trace/README.md)

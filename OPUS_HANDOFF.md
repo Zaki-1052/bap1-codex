@@ -1,44 +1,45 @@
 # Opus 5.5 overnight handoff
 
-**Status: IN PROGRESS.** Last update 2026-12-19 09:58 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. Target handoff to Zara about 20:00 UTC (noon Pacific) Dec 19.
+**Status: IN PROGRESS.** Last update 2026-12-19 11:24 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. Target handoff to Zara about 20:00 UTC (noon Pacific) Dec 19.
 
 ## Takeover reconciliation (09:54 UTC)
 
-- Astra's last commit `d125803` at 08:45:26 UTC. STATUS/CONTINUATION/MEMORY mark the investigation and audit complete. Last Astra log write 08:45:26. No newer research files. Process list is namespaced, so jobs outside this sandbox are invisible; on-disk evidence shows no running Astra computation.
-- Disk: 212 GB free on /data2 (reserve 40–50 GB). 32 vCPU, 123 GB RAM.
-- Astra's three recovery files (STATUS.md, CONTINUATION.md, memory/MEMORY.md) are left untouched. New tests go in `memory/hypotheses.md` under an Opus section.
+- Astra's last commit `d125803` at 08:45:26 UTC. STATUS/CONTINUATION/MEMORY mark the investigation and audit complete. No Astra computation running (on-disk evidence; process list is namespaced).
+- Disk 212 GB free on /data2 at takeover. 32 vCPU, 123 GB RAM.
+- Astra's three recovery files are left untouched. Opus tests are in `memory/hypotheses.md` under "Opus 5.5 overnight continuation" (O1–O3).
 
-## Current question (chosen 10:00 UTC, Fable advised)
+## Current question
 
-**O1. Where does the H2AK119ub go?** Is the lab's "bidirectional redistribution at constant total" specific, or is heterochromatic loss indistinguishable from dilution by gains (or a pervasive ESC-like rise)? Predictions recorded in `memory/hypotheses.md` (O1) before outcomes. Leg 1: within-library composition of the 12 adult ub fragment files (`work/retained/fragments/SRR3710156[3-9]`, `…7[0,2-5]`) across control-defined classes (H3K27me3 domains, active H3K27ac, quiet bins), paired by collection date. Leg 2 (gated): non-mouse carry-over DNA as calibration; mask genotype-linked vector DNA first; use other antibodies from same preps as recovery controls; Conway ESC BAP1-KO as positive control if available. Fable plan: step-2 numbers and pilot gate by ~14:00 UTC, freeze analyses ~17:00, hand off 20:00. Call Fable with step-2 numbers before interpreting.
+**O1. Where does the H2AK119ub go after Bap1 loss?** Library composition across control-defined classes, paired by collection date. O2 (temporal order of ub gain vs ac loss) and O3 (compartment axis) are extensions. Fable (11:10): no new questions after O3; consolidate from ~13:00; freeze analyses ~17:00.
 
-Astra's proposed strand question (`memory/handoffs/next_session.md`) deferred.
+## What changed since Astra's audit (details in hypotheses.md O1–O3 and `investigations/ub_composition/README.md`)
 
-## Changes since Astra's audit
-
-- 10:08 UTC. O1 leg 1 first numbers (`investigations/ub_composition/`, `logs/summary_v1.log`, `results/date_effects.tsv`). Adult ub, 4 same-date pairs, log2 mut/ctrl share: control H3K27me3-only domains −0.165, quiet −0.164 (difference −0.001; dates +0.036, −0.042, +0.013, −0.010). Active +0.33, flanks ≤5 kb +0.16, other ub peaks +0.20. DiffBind up-peak share 8.4–9.4% → 13.5–15.7%. DiffBind down peaks −0.51 (selected on decrease). Not yet interpreted; Fable consulted next.
-
-- 10:16–11:06 UTC. Cross-tab: DiffBind-down peaks are 31% of domain ub fragments; rest of domains ≈ intergenic quiet. ESC positive control works (share method sees −0.44 domain depletion in Bap1-KO ESC; cerebellum pooled −0.001 [−0.053,+0.052]). Blind reimplementation matches ≤0.003. Sensitivity: robust to filters/full mm10; domain−quiet depends on distance to H3K27ac (−0.23 near, +0.24 far); quiet ub falls monotonically with distance from active elements; silent gene bodies lose most. O2: P12 already shows 46% of adult ub gain and 33% of ac loss at canonical elements, no precedence. Gain scales with control H3K27ac level and is nucleosomal (peaks 1–2 kb from ATAC summits), arguing against an accessibility artifact. O3: matched within PC1 quintile × distance, domain−quiet: ub A −0.15 (4/4), B +0.21 (0/4); RING1B A −0.60, B −0.18; P12 H3K27me3 −0.54; H3K27me1 −0.05. Spike pilot: E. coli abundant and uniform, but per-mark ratios vary 5-fold; expansion running.
+1. **Lab normalization (strongest, verified twice).** The percentile script lowers every mutant ub library by log2 −0.276 (dates −0.299, −0.435, −0.172, −0.200), because gained peaks dominate the mutant 99th percentile. On that scale H3K27me3-only domains −0.435 and quiet chromatin −0.436 (Fig 1J-style "loss" equally in quiet DNA); active +0.06. Script differs from Methods. `lab_trace/`, `logs/verify_lab_scale.log`.
+2. **Depth/share scale:** ub share rises at control active sites (+0.33) and their kilobase neighbourhoods; gain scales with control H3K27ac level (+0.06 → +0.44 by decile), is nucleosomal and peaks 1–2 kb from ATAC summits (accessibility artifact argued against). Reimplemented blind (≤0.003).
+3. **Domains vs other chromatin is comparator-dependent:** pooled quiet −0.001; matched PC1×distance A −0.15 (4/4), B +0.21; equal control density −0.33 to −0.38; local ±250 kb surround +0.08 to +0.16; specific held-out loss beyond quiet noise ~1% of domain fragments; Hox clusters lose on every date.
+4. **Quiet chromatin has a reproducible, ub-specific megabase pattern** (1 Mb maps r 0.91–0.96 between dates): losses at Olfr/Vmn/Mup/Skint clusters, gains in gene-poor long-neuronal-gene regions; falls with distance from active elements and toward B. GC/readability explain 13%.
+5. **ESC positive control:** share method detects Conway Bap1-KO domain depletion (−0.44) that the fly spike-in confirms; shares cannot test a pervasive rise (earlier "ESC prediction failed" withdrawn).
+6. **RING1B and P12 H3K27me3** lose share at targets relative to matched quiet (RING1B −0.42; me3 −0.54): ESC-like dilution or weaker mutant IP, unresolved.
+7. **O2:** at ~3,650 canonical elements P12 already shows 46% of adult ub gain and 33% of ac loss; no precedence.
 
 ## Unresolved objections
 
-None recorded yet.
+- Absolute scale unknown (E. coli expansion pending; expect replicate spread too large). Predictions recorded 11:08.
+- RING1B/H3K27me3 target loss vs genotype difference in IP enrichment; read `other_assays/` SNR table.
+- Megabase quiet pattern vs a ub-specific enrichment (signal-to-background) difference.
+- Fig 1J/1M/1N 6v6 notebooks not on EC2; lab-scale numbers are reimplementations. Ask Zara.
+- My Slack note (10:53) said domains and quiet fall equally; correct in the thread at handoff (comparator dependence).
 
-## Running jobs
+## Running jobs (subagents write only to their folder)
 
-Launched ~10:13 UTC as background Claude subagents (Workflow tool denied in this session; Agent used instead). Each writes only to its folder under `investigations/ub_composition/` and returns a report. Check folder README.md before relaunching.
-- `specific/` held-out sizing of specific domain losses vs count-matched quiet null; Hox; DiffBind-down held-out.
-- `lab_trace/` lab rnorm factors, location of 99th-pct peaks, DiffBind normalization, Fig 1J/1M/1N effect sizes.
-- `esc_control/` Conway ESC BAP1-KO uncalibrated vs fly-calibrated class shares (positive control).
-- `sensitivity/` dedup, MAPQ, fragment length, flank radius, full-mm10 remap, expression-split quiet, distance profile.
-- `other_assays/` RING1B (3+1 pairs), P12 ub (4v4), adult H3K27me3 class shares from BAMs.
-- `verify/` independent interval-based reimplementation, blind to my code.
-- `spike/` non-mouse carry-over pilot (2024-01-03 ub/ac/me3 pairs), refs in `work/scratch/opus/spike/`. Gate 14:00 UTC.
+- `spike/` expansion: 12 adult ub + 8 H3K27me1 libraries, E. coli counts (resumed ~10:55).
+- `other_assays/` RING1B, P12 ub/me3 and adult H3K27me3 shares (still aligning adult me3 at 11:05).
+- Done: `esc_control/`, `verify/`, `sensitivity/`, `lab_trace/`, `specific/`.
 
 ## Slack
 
-Destination verified 10:00 UTC (Astra test thread `1797595986.735489` reply from U09HUJEN1L1; Opus test thread `1797673741.719239` reply "It worked!"). Sent 10:53 UTC question `1797677606.794169` (E. coli spike-in, enzyme lot, nuclei counts, IgG, blot quantification). Awaiting reply; check thread and DM at breaks.
+Destination verified 10:00 UTC (Astra test thread `1797595986.735489`; Opus test thread `1797673741.719239`). Sent 10:53 UTC question `1797677606.794169` (E. coli spike-in, enzyme lot, nuclei counts, IgG, blot quantification). No reply at 11:24.
 
 ## Last completed step / next action
 
-Completed: takeover reconciliation. Next: read Astra's findings and the main datasets, choose a question, consult Fable.
+Completed: primary verification of the normalization trace (11:20). Next: read `other_assays` and `spike` reports when they arrive; update manifests (`retained_files.tsv`, `inputs.tsv`); build main figure; write the Opus report and an assessment of Astra's headline claims; final Fable review; Slack handoff with correction.

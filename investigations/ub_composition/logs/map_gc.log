@@ -1,0 +1,6 @@
+/data2/codex/research/investigations/ub_composition/code/map_gc.py:27: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  out = {k: spearmanr(D.ub_map, D[k], nan_policy="omit")[0] for k in ["gc", "lab_readable", "lower_frac", "me1_map"]}
+/data2/codex/research/investigations/ub_composition/code/map_gc.py:32: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  print(smf.ols("ub_map ~ gc + lab_readable + lower_frac", D2).fit().rsquared.round(3), "R2 of GC/readability/softmask on ub map")
+n bins 2343 {'gc': np.float64(-0.126), 'lab_readable': np.float64(0.127), 'lower_frac': np.float64(nan), 'me1_map': np.float64(-0.444)}
+0.128 R2 of GC/readability/softmask on ub map

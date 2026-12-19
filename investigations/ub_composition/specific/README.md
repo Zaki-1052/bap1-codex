@@ -8,36 +8,40 @@ Delegated analysis for primary Opus, December 19, 2026. Adult cerebellum, Bap1 M
 
 ## Answer in brief
 
-Whether H3K27me3 domains lose H2AK119ub "specifically" depends on the reference chosen. The quiet-chromatin reference has its own large, reproducible structure.
+The size of a "specific" loss depends on the reference chosen. The quiet-chromatin reference has its own large, reproducible structure.
 
 1. **Domain-level changes beyond the block shift replicate. They are not regression to the mean.**
-   - Selected on two dates and measured on the other two, the most negative 5%, 10% and 20% of domains have held-out excess of −0.66, −0.59 and −0.49 log2 beyond the global quiet shift.
-   - A binomial counting-noise null gives 0.00 in every tail.
-   - The most positive tails replicate just as strongly, at +0.80, +0.66 and +0.50.
-   - The aggregate over all domains stays at the block: +0.030, −0.025, +0.028 and −0.006 on the four dates.
-2. **Domain losses are no larger than the variation in ordinary quiet chromatin.**
-   - Count-matched quiet windows selected the same way give held-out loss tails of −0.61, −0.59 and −0.56.
-   - Under a count-stratified "quiet band", 1.0% of domains, holding 2.5% of control domain fragments, replicate a loss. The rate among quiet windows is 1.3% (2.2% of fragments).
-   - Net of quiet chromatin, the fragment fraction with a specific loss is +0.35 percentage points (range over splits 0.21–0.45).
+   - Among all 14,454 domains, the 5%, 10% and 20% most negative on two dates have held-out excess of −0.66, −0.59 and −0.49 log2 beyond the global quiet shift on the other two dates.
+   - A binomial counting-noise null gives 0.00. Gain tails replicate equally (+0.80, +0.66, +0.50).
+   - The all-domain aggregate stays at the block: +0.030, −0.024, +0.027 and −0.006 on the four dates.
+2. **Size of the specific loss beyond ordinary quiet chromatin of the same fragment count. It is small and only in the most extreme tail of control H3K27me3-only domains (`me3_no_active`, 12,767 domains).**
+   - The 5% loss tail measures −0.67, against −0.61 for count-matched quiet windows. The difference is −0.06 (split range −0.13 to −0.01; beyond quiet on 10 of 12 held-out date measurements).
+   - With intergenic quiet as the reference the difference is −0.10 (−0.16 to −0.06; 12 of 12).
+   - The 10% and 20% tails do not differ from quiet windows (−0.01 and +0.06).
+   - Domains that replicate a loss beyond the count-stratified quiet band hold 3.0% of control me3-only fragments, against 2.0% expected from quiet windows. The net is **+1.0 percentage point** (split range 0.70–1.25), or +1.3 with the intergenic reference.
+   - Across all domains the net is +0.35 points (0.21–0.45).
+   - Against the local ±250 kb surround the net is −1.6 points: no specific loss.
 3. **The quiet reference is not a homogeneous block.**
    - Mutant/control ratios in quiet chromatin vary reproducibly at megabase scale. 1 Mb maps correlate at r = 0.91–0.96 between single collection dates.
-   - The structure is specific to H2AK119ub. The same maps for H3K27ac correlate with it at r = −0.15, for H3K27me1 at r = −0.50, and H3K4me3 maps are not reproducible.
-   - The ratio also rises with local control H2AK119ub density.
-   - "The non-gaining genome falls as a block" is therefore true only of the mean.
-4. **Against the local surround, domains gain.**
-   - Domains sit +0.08 to +0.16 above quiet chromatin within ±250 kb on all four dates.
-   - Their neighbourhoods themselves sit −0.09 to −0.17 below the global block.
-5. **Against density-matched quiet chromatin, domains are depleted.**
-   - At equal control density, measured on selection dates only, quiet windows gain +0.31 to +0.39 beyond the block. Domains sit between −0.14 and +0.05.
-   - The comparison is possible only for the lower five deciles of domain density, about 25% of domain fragments. No quiet window reaches the upper deciles.
+   - The structure is specific to H2AK119ub: the same maps for H3K27ac correlate with it at r = −0.15 and for H3K27me1 at r = −0.50, and H3K4me3 maps are not reproducible.
+   - It tracks local control density measured on the other dates (r = 0.48–0.53).
+   - Losses concentrate in clustered chemosensory and secretory gene families (Vmn, Olfr, Skint, Mup, Esp, Scgb). Gains concentrate in gene-poor regions with long neuronal genes (Cadm2, Kcnip4, Cntnap5a, Pcdh9, Epha5).
+   - The brief's description of the non-gaining genome "falling as a block" is true of the mean only.
+4. **Against the local surround, domains gain.** Domains sit +0.08 to +0.16 above quiet chromatin within ±250 kb on all four dates. Their neighbourhoods sit −0.09 to −0.17 below the global block.
+5. **Against density-matched quiet chromatin, domains sit lower, but on thin support.**
+   - At equal control density (measured on selection dates), quiet windows not touching any DiffBind peak gain +0.22 to +0.26 beyond the block in density deciles 2–4. Mean n per split is 1,070, 194 and 40 windows.
+   - Domains sit at −0.14 to +0.01 in the same deciles. Against the local reference the gap shrinks to 0.02–0.06.
+   - Dense quiet windows increasingly touch DiffBind peaks (19–58% in deciles 2–5). No quiet window reaches the densities of the upper half of domains.
 6. **Hox clusters are a real but exceptional case.**
-   - All four lose against the global block on every date, by −0.24 to −1.02.
+   - All four lose on every date against the global block, by −0.24 to −1.02.
    - HoxB lies at the 0.5th percentile of domains and the 0.15th percentile of count-matched quiet windows.
    - Against the ±250 kb surround, HoxA stays negative on 4/4 dates and HoxB on 3/4, while HoxC and HoxD are near zero.
-7. **DiffBind "down" peaks have a real loss of about −0.35 beyond the block, but it is not exceptional.**
-   - A same-size bottom tail of the whole DiffBind consensus, selected on two dates, measures −0.35 on held-out dates (range −0.39 to −0.29). This matches the in-sample down-set value of −0.34.
-   - Count-matched quiet windows in the same-size tail reach −0.57. Gains at ub peaks (+0.87) far exceed quiet windows (+0.26); losses do not.
+7. **DiffBind "down" peaks lose about −0.35 beyond the block, and the loss survives held-out selection, but it is not exceptional.**
+   - A same-size bottom tail of the DiffBind consensus, selected on two dates, measures −0.35 (range −0.39 to −0.29) on held-out dates, matching the in-sample −0.34.
+   - The same-size tail of count-matched quiet windows reaches −0.57. Gains at ub peaks (+0.87) far exceed quiet windows (+0.26); losses do not.
    - Down peaks hold 63.5% of their control fragments in control H3K27me3-only bins.
+
+The claim most in need of independent review is the reading of the density gradient. If mutant libraries carry more H2AK119ub signal relative to uniform background, shares rise in dense regions and fall in sparse ones. That would produce items 3 and 5 without any locus-specific biology. Shares cannot separate this from redistribution toward ub-rich chromatin. A proposed test is in [Next test](#next-test).
 
 ## Methods
 
@@ -50,7 +54,7 @@ Whether H3K27me3 domains lose H2AK119ub "specifically" depends on the reference 
 **Regions.**
 - Control H3K27me3 consensus peaks (`K27me3_ctrl.bed`): 15,198 intervals, 15,091 autosomal. The 107 on chrX have no autosomal fragments and are dropped.
 - 1,707 overlap a control H3K27ac, H3K4me3 or ATAC peak (`me3_with_active`); 13,384 do not (`me3_no_active`).
-- With a minimum genotype-symmetric abundance of T ≥ 10 fragments per 10⁷ (mean of the 8 genotype-date pools), 14,454 domains pass. They hold 10,292,913 of 10,351,483 pooled control fragments.
+- With a minimum genotype-symmetric abundance of T ≥ 10 fragments per 10⁷ (mean of the 8 genotype-date pools), 14,454 domains pass (12,767 no-active). They hold 10,292,913 of 10,351,483 pooled control fragments.
 - [Filters for every subset and reference](results/filters.tsv).
 
 **Exclusions.**
@@ -74,9 +78,10 @@ Whether H3K27me3 domains lose H2AK119ub "specifically" depends on the reference 
 
 **Nulls.** See [specific.py](code/specific.py).
 - **Primary quiet windows.** For each domain, three draws each place one non-overlapping quiet window. A window holds L quiet bins, with L = domain readable bp × k / 50 and k = 4.31, the ratio of all-library fragment density in domains to quiet chromatin.
-  - Windows lie inside one run of quiet-or-unreadable bins and cross no peak, flank, Cre or blacklist bin. Quiet chromatin is broken into 1.9 million readable runs averaging about 490 bp by the hard-masked reference, so windows may span masked bins, as the domains do.
-  - Windows are then reweighted to the domains' T deciles ("T-matched"). This yields 45,273 windows, 43,060 with T ≥ 10.
-- **Same-width windows** use k = 1 and have about 4× fewer fragments.
+  - Windows lie inside one run of quiet-or-unreadable bins and cross no peak, flank, Cre or blacklist bin. The hard-masked reference breaks quiet chromatin into 1.9 million readable runs averaging about 490 bp, so windows may span masked bins, as domains do.
+  - Windows are reweighted to the domains' T deciles ("T-matched"). This yields 45,273 windows, 43,060 with T ≥ 10.
+  - The task asked for quiet windows of similar count and width. Because quiet chromatin is about 4.3× less dense, both cannot hold at once.
+- **Same-width windows** (k = 1) match width and have about 4× fewer fragments. The density strata compare at equal density.
 - **Binomial.** Each domain's own per-date totals are resampled at the zero-excess mutant fraction against its own reference (5 resamples). This is pure counting noise.
 - The ub-consensus universe (40,852 peaks) is too large for non-overlapping placement in one draw, so its peaks are randomly partitioned across the three draws (k = 4.84).
 
@@ -86,43 +91,63 @@ Whether H3K27me3 domains lose H2AK119ub "specifically" depends on the reference 
 
 ## Results
 
-### 1. Held-out tails: global and local references
+### 1. Held-out tails
 
-All 14,454 domains, raw rank, T ≥ 10; mean over 6 splits, with the range for the domains. Full table: [tails_summary.tsv](results/summary/tails_summary.tsv).
+Raw rank, T ≥ 10; mean over 6 splits, with the split range for domains. "Dates beyond" counts how many of the 12 held-out date measurements (6 splits × 2 dates) are more extreme than the quiet windows. Full table: [tails_summary.tsv](results/summary/tails_summary.tsv).
 
-| Reference | Tail | Domains held-out loss (range) | Quiet windows | Binomial | Domains held-out gain | Quiet windows |
-|---|---|---|---|---|---|---|
-| global q01 | 5% | −0.66 (−0.75, −0.58) | −0.61 | −0.00 | +0.80 | +0.93 |
-| global q01 | 10% | −0.59 (−0.66, −0.52) | −0.59 | −0.00 | +0.66 | +0.73 |
-| global q01 | 20% | −0.49 (−0.55, −0.43) | −0.56 | −0.00 | +0.50 | +0.50 |
-| local ±250 kb | 5% | −0.42 (−0.48, −0.37) | −0.56 | −0.00 | +0.77 | +0.61 |
-| local ±250 kb | 10% | −0.35 (−0.41, −0.31) | −0.48 | −0.00 | +0.65 | +0.47 |
-| local ±250 kb | 20% | −0.27 (−0.32, −0.24) | −0.40 | −0.00 | +0.51 | +0.33 |
+**Loss tails**
 
-- **Retention.** In-sample tails lose about a quarter of their size on held-out dates; for example the global 5% loss tail goes from −0.87 to −0.66.
-- **Count of held-out dates beyond quiet.** Across 12 held-out date measurements per tail, domain loss tails fall beyond quiet windows on 7, 6 and 0 dates against the global reference, and on 0, 0 and 0 against the local reference.
-- **Robustness.** The pattern holds for z ranking, T ≥ 25, `me3_no_active`, the intergenic reference and ±1 Mb.
-- **Domains with active overlap** have weaker loss tails and weaker gain tails than quiet windows against the global reference (10%: −0.46 and +0.60, against −0.58 and +0.92).
+| Subset | Reference | Tail | Domains (range) | Quiet, T-matched | Quiet, same width | Binomial | Domains − quiet (range) | Dates beyond |
+|---|---|---|---|---|---|---|---|---|
+| all (14,454) | global | 5% | −0.66 (−0.75, −0.58) | −0.61 | −0.53 | −0.00 | −0.05 (−0.12, −0.00) | 7 |
+| all | global | 10% | −0.59 (−0.66, −0.52) | −0.59 | −0.50 | −0.00 | +0.00 (−0.06, +0.05) | 6 |
+| all | global | 20% | −0.49 (−0.55, −0.43) | −0.56 | −0.46 | −0.00 | +0.07 (+0.03, +0.11) | 0 |
+| all | local ±250 kb | 5% | −0.42 (−0.48, −0.37) | −0.56 | −0.45 | −0.00 | +0.14 | 0 |
+| all | local ±250 kb | 10% | −0.35 (−0.41, −0.31) | −0.48 | −0.40 | −0.00 | +0.13 | 0 |
+| all | local ±250 kb | 20% | −0.27 (−0.32, −0.24) | −0.40 | −0.33 | −0.00 | +0.13 | 0 |
+| no-active (12,767) | global | 5% | −0.67 (−0.75, −0.59) | −0.61 | −0.54 | −0.00 | −0.06 (−0.13, −0.01) | 10 |
+| no-active | global | 10% | −0.60 (−0.68, −0.54) | −0.59 | −0.50 | −0.00 | −0.01 (−0.07, +0.03) | 6 |
+| no-active | global | 20% | −0.50 (−0.57, −0.45) | −0.56 | −0.46 | −0.00 | +0.06 (+0.01, +0.09) | 2 |
+| no-active | intergenic | 5% | −0.71 (−0.78, −0.64) | −0.62 | −0.52 | −0.00 | −0.10 (−0.16, −0.06) | 12 |
+| no-active | intergenic | 10% | −0.64 (−0.71, −0.58) | −0.61 | −0.51 | −0.00 | −0.03 (−0.09, +0.01) | 7 |
+| no-active | local ±250 kb | 5% | −0.41 (−0.47, −0.36) | −0.55 | −0.43 | −0.00 | +0.14 | 0 |
+| no-active | local ±250 kb | 10% | −0.35 (−0.41, −0.30) | −0.48 | −0.39 | −0.00 | +0.13 | 0 |
 
-**Fragment mass lost beyond the noise band** is the selected tail's share of held-out control domain fragments × (1 − 2^(held − binomial)). Against the global block it is 1.2%, 2.4% and 4.6% for the 5, 10 and 20% loss tails; gain tails add 2.7%, 4.6% and 7.3%. Against the quiet windows, the loss-tail mass is between −2.5% and +0.1% of domain fragments across tails and references. A negative value means domains lose less than the matched quiet windows.
+**Gain tails**
+
+| Subset | Reference | 5% (quiet T-matched) | 10% | 20% |
+|---|---|---|---|---|
+| all | global | +0.80 (+0.93) | +0.66 (+0.73) | +0.50 (+0.50) |
+| all | local ±250 kb | +0.77 (+0.61) | +0.65 (+0.47) | +0.51 (+0.33) |
+| no-active | global | +0.81 (+0.90) | +0.67 (+0.69) | +0.51 (+0.46) |
+
+- **Retention.** In-sample tails lose about a quarter of their size on held-out dates; for example the all-domain global 5% loss tail goes from −0.87 to −0.66.
+- **Robustness.** Under z ranking or T ≥ 25, domain-minus-quiet loss differences range −0.03 to +0.12 for all domains and −0.05 to +0.11 for no-active domains (intergenic reference: down to −0.08). They are always positive against local references (+0.11 to +0.24). The pattern holds: at most a small specific loss in the extreme tail, and none against local references.
+- **Domains with active overlap** (1,687) have weaker loss and gain tails than quiet windows against the global reference (10%: −0.46 and +0.60, against −0.58 and +0.92).
+
+**Fragment mass lost beyond the noise band** is the selected tail's share of held-out control domain fragments × (1 − 2^(held − binomial)). Against the global block it is 1.2%, 2.4% and 4.6% of all-domain fragments for the 5, 10 and 20% loss tails; gain tails add 2.7%, 4.6% and 7.3%. Against the quiet windows, the loss-tail mass for all and no-active domains is between −4.1% and +0.3% of domain fragments, across tails, ranks, T thresholds and references. A negative value means domains lose less than matched quiet windows.
 
 ### 2. Band calls (task item 5)
 
 Mean over 6 splits; [band_summary.tsv](results/summary/band_summary.tsv). "Fragments" means the share of pooled control domain fragments.
 
-| Band | Reference | Direction | Domains called | Null rate | Fragments called | Null fragments | Held-out excess of called |
-|---|---|---|---|---|---|---|---|
-| noise (binomial) | global | loss | 21.0% | 0.28% | 30.0% | 0.27% | −0.41 |
-| noise (binomial) | global | gain | 19.2% | 0.26% | 21.8% | 0.22% | +0.48 |
-| noise (binomial) | local ±250 kb | loss | 7.2% | 0.29% | 11.9% | 0.27% | −0.36 |
-| noise (binomial) | local ±250 kb | gain | 22.1% | 0.26% | 28.2% | 0.20% | +0.46 |
-| quiet windows | global | loss | 1.04% | 1.26% | 2.52% | 2.17% | −0.76 |
-| quiet windows | global | gain | 7.5% | 3.2% | 2.9% | 2.4% | +0.72 |
-| quiet windows | local ±250 kb | loss | 0.67% | 1.99% | 1.20% | 2.75% | −0.62 |
-| quiet windows | local ±250 kb | gain | 9.9% | 2.6% | 6.3% | 2.4% | +0.73 |
+| Subset | Band | Reference | Direction | Domains called | Null rate | Fragments called | Null fragments | Net fragments (range) | Held-out excess of called |
+|---|---|---|---|---|---|---|---|---|---|
+| all | noise | global | loss | 21.0% | 0.28% | 30.0% | 0.27% | +29.7 | −0.41 |
+| all | noise | global | gain | 19.2% | 0.26% | 21.8% | 0.22% | +21.6 | +0.48 |
+| all | noise | local ±250 kb | loss | 7.2% | 0.29% | 11.9% | 0.27% | +11.6 | −0.36 |
+| all | noise | local ±250 kb | gain | 22.1% | 0.26% | 28.2% | 0.20% | +28.0 | +0.46 |
+| all | quiet | global | loss | 1.04% | 1.26% | 2.52% | 2.17% | +0.35 (0.21, 0.45) | −0.76 |
+| all | quiet | global | gain | 7.5% | 3.2% | 2.9% | 2.4% | +0.53 | +0.72 |
+| all | quiet | local ±250 kb | loss | 0.67% | 1.99% | 1.20% | 2.75% | −1.56 | −0.62 |
+| all | quiet | local ±250 kb | gain | 9.9% | 2.6% | 6.3% | 2.4% | +3.8 | +0.73 |
+| no-active | noise | global | loss | 21.0% | 0.28% | 30.8% | 0.27% | +30.5 | −0.44 |
+| no-active | quiet | global | loss | 1.17% | 1.18% | 3.02% | 1.98% | +1.04 (0.70, 1.25) | −0.77 |
+| no-active | quiet | intergenic | loss | 1.29% | 1.07% | 3.22% | 1.96% | +1.26 (1.06, 1.49) | −0.80 |
+| no-active | quiet | local ±250 kb | loss | 0.60% | 1.91% | 1.02% | 2.58% | −1.56 | −0.66 |
 
-- **The noise band answers whether the departure from the reference replicates.** For about 30% of domain fragments, the domain's loss beyond the global block replicates. An almost equal share replicates a gain.
-- **The quiet band answers whether domains lose more than quiet chromatin of the same abundance.** Net of the null they do not: +0.35 points of fragments against the global reference and −1.6 against the local reference.
+- **The noise band answers whether the departure from the reference replicates.** About 30% of domain fragments sit in domains whose loss beyond the global block replicates, and a similar share replicates a gain.
+- **The quiet band answers whether domains lose more than quiet chromatin of the same abundance.** Only the H3K27me3-only domains show a small net excess, +1.0 to +1.3 points of their fragments, and only against global or intergenic references.
 
 ### 3. Reproducible heterogeneity, cross-date covariance
 
@@ -145,18 +170,33 @@ Sources: [regional_maps.py](code/regional_maps.py), [correlations](results/regio
 
 Copy-number, digestion or genetic-background effects would recur positively across antibodies. That makes them unlikely as the main source, but an H2AK119ub-antibody-specific difference in signal-to-background between genotypes is not excluded.
 
-At the window level (about 10 kb), [probe_null_windows.py](code/probe_null_windows.py) gives a cross-half correlation of 0.855 for the final null windows ([log](logs/probe_null_windows.log)). Excluding the 2.2% of windows touching a DiffBind peak leaves the held-out 5% tails nearly unchanged (−0.54 and +0.76). Window-level excess correlates with T (Spearman 0.42) but not with genic fraction (−0.01). The 1 Mb bins with the largest losses include chr4:113, chr5:145, chr7:4–26, chr12:113 (Igh) and chr17:20–39 Mb, which contain olfactory-receptor, Vmn or Igh clusters. The largest gains include chr1:113–114, chr2:82, chr4:20, chr5:84, chr6:19–20 and chr8:52 Mb, which look gene-poor. These labels are from coordinates only and were not annotated systematically. In the run-3 window set, only 4 of the 40 most extreme bins touched the lab blacklist.
+**The map tracks density.** The ub map on one date pair correlates with log2 control quiet density on the other pair at r = 0.48–0.53 (Spearman 0.51–0.66), over 4 pairings ([map_vs_density_1mb.tsv](results/map_vs_density_1mb.tsv)). Density accounts for about a quarter of the megabase variance. The landscape and the density gradient of item 5 overlap but are not identical.
+
+**Window-level structure.** For the final null windows (about 10 kb), [probe_null_windows.py](code/probe_null_windows.py) gives a cross-half correlation of 0.855 ([log](logs/probe_null_windows.log)). Excluding the 2.2% of windows touching a DiffBind peak leaves the held-out 5% tails nearly unchanged (−0.54 and +0.76). Window excess correlates with T (Spearman 0.42) but not with genic fraction (−0.01).
+
+**Gene content** of the 20 most negative and 20 most positive 1 Mb bins, from GENCODE vM25 gene names ([extreme_1mb_bins_genes.tsv](results/extreme_1mb_bins_genes.tsv)):
+- **Loss bins** contain clustered chemosensory and secretory gene families: Vmn1r/Vmn2r (chr7:8–26, chr17:18–19), Olfr (chr2:88–89, chr9:19), Skint (chr4:112–113), Mup (chr4:60), Esp (chr17:39) and Scgb (chr7:32).
+- **Gain bins** contain 0–3 genes against a genome-wide mean of 8.9. Those genes include long neuronal genes: Cadm2, Kcnip4, Cntnap5a, Pcdh9, Epha5, Sema3a, Zfp804a and Ptprk.
+- chr12:114 Mb (the Igh region in mm10) has no gene records in this annotation, so it is not labelled.
+- In the run-3 window set, 5 of the 40 most extreme bins touched the lab blacklist.
 
 ### 5. Density dependence
 
-Source: [density_summary.tsv](results/summary/density_summary.tsv), figure panels D–E. Strata are deciles of domain control density, measured on the selection dates only.
+Sources: [density_summary.tsv](results/summary/density_summary.tsv) and, with windows touching DiffBind peaks removed, [density_strata_ubpeak_check_q01_summary.tsv](results/density_strata_ubpeak_check_q01_summary.tsv), [local250 version](results/density_strata_ubpeak_check_local250_summary.tsv) and [touching fractions](results/density_null_ubpeak_touch.tsv). Strata are deciles of domain control density, measured on the selection dates only. Values are held-out excess; n is the mean number of quiet windows per split.
 
-- **Quiet windows:** held-out excess beyond the block is −0.09 in the lowest decile and +0.31, +0.39, +0.39 and +0.34 in deciles 2–5.
-- **Domains:** −0.23, −0.14, −0.07, +0.01 and +0.05 in deciles 1–5, peaking at +0.09 in deciles 6–7 and falling to −0.04 in the top decile. The top decile holds 30% of domain fragments.
-- **Comparable range:** quiet windows exist only up to decile 5, about 25% of domain fragments.
-- **Local reference:** the same separation appears, with domains +0.01 to +0.10 and quiet windows +0.14 to +0.20 in deciles 2–4.
+| Domain density decile | Domains, global | Quiet windows (all), global | Quiet windows not touching a ub peak, global (n) | Fraction of quiet windows touching a ub peak | Domains, local | Quiet not touching, local |
+|---|---|---|---|---|---|---|
+| 1 | −0.23 | −0.09 | −0.13 (38,936) | 2% | −0.02 | −0.09 |
+| 2 | −0.14 | +0.31 | +0.22 (1,070) | 19% | +0.01 | +0.08 |
+| 3 | −0.07 | +0.39 | +0.26 (194) | 32% | +0.06 | +0.11 |
+| 4 | +0.01 | +0.39 | +0.24 (40) | 44% | +0.10 | +0.13 |
+| 5 | +0.05 | +0.34 (20) | — | 58% | +0.14 | — |
+| 6–10 | +0.09 to −0.04 | no windows | no windows | — | +0.19 to +0.05 | — |
 
-Interpretation needs care. If mutant libraries carry relatively more signal and less uniform background, high-density regions gain share and low-density regions lose it. Shares alone cannot separate that from biological redistribution toward ub-rich chromatin. Under either reading, H3K27me3 domains fall below the trend that quiet chromatin of similar density follows.
+- Deciles 1–5 hold about 25% of domain fragments; the top decile holds 30%.
+- Same-width quiet windows not touching ub peaks give +0.19, +0.27, +0.29, +0.33 and +0.38 in deciles 2–6.
+
+Two readings fit. If mutant libraries carry relatively more signal and less uniform background, dense regions gain share and sparse regions lose it. Alternatively, H2AK119ub redistributes toward ub-rich chromatin. Shares alone cannot separate them. Under either reading, H3K27me3 domains sit below the trend that quiet chromatin of similar density follows. The gap is 0.23–0.36 against the global reference and 0.02–0.06 against the local reference, in deciles 2–4 only.
 
 ### 6. Hox clusters
 
@@ -208,12 +248,19 @@ Selecting within the down set itself (literal version, [tails_summary.tsv](resul
 ## Caveats
 
 - **Shares only.** All quantities are shares within a library and cannot establish absolute, per-nucleus change. A loss of share at domains with constant total H2AK119ub is consistent with either redistribution or dilution by gains.
-- **Few units.** There are 4 collection dates, two of them 1v1. The 6 splits are 3 complementary pairs, so no p-values are given.
-- **Choice of reference decides the answer.** The global block, the local surround, count-matched quiet and density-matched quiet each give a different sign or size of "specific loss". None is privileged by these data.
-- **T-matching conflates length and density.** Count-matched quiet windows are about 4.3× longer than domains at about 4.3× lower density. The density strata address this only for the lower half of domain densities.
+- **Few units.** There are 4 collection dates, two of them 1v1. The 6 splits are 3 complementary pairs, so no p-values are given; ranges and counts of held-out dates are descriptive.
+- **Choice of reference decides the answer.** The global block, intergenic quiet, the local surround, count-matched quiet and density-matched quiet each give a different sign or size of "specific loss". None is privileged by these data.
+- **Count matching and width matching cannot both hold.** Count-matched windows are about 4.3× longer than domains. Equal-density comparison exists only for the sparser half of domains, and the densest quiet windows partly overlap DiffBind peaks.
 - **Local references may absorb domain-wide biology.** Quiet surrounds near Polycomb clusters may themselves carry sub-threshold Polycomb chromatin.
-- **The density gradient has two readings.** It may reflect a genotype difference in signal-to-background, technical or biological, rather than locus-specific biology.
-- **Non-gaining is not homogeneous.** The structure in quiet chromatin is reproducible across collection dates and specific to H2AK119ub. The lab's statement that the non-gaining genome falls as a block holds only for the mean.
+- **The density gradient has two readings**, technical signal-to-background or biological; see item 5.
+
+## Next test
+
+Fit a two-component share model per date pair. Model the 1 Mb quiet log ratio as a function of 1/density, which a specific-signal-plus-uniform-background mixture predicts. Fit on two dates and predict the other two, then ask:
+- How much of the megabase landscape and of the domain excess the fitted background term explains.
+- Whether H3K27me3 domains fall below the extrapolated curve.
+
+Spike-in or total-ub scaling information, if the lab has it, would settle the absolute direction.
 
 ## Failed attempts and superseded runs
 
@@ -226,6 +273,7 @@ Selecting within the down set itself (literal version, [tails_summary.tsv](resul
 | [run 4](logs/specific_run4.log) | The build stage completed. Analysis stopped at a dict-union bug in `density_strata`. |
 | [run 5](logs/specific_run5_reuse.log) | Final run (`--reuse` of the run-4 tables). |
 | [down_peaks run 1](logs/down_peaks_run1.log) | Used run-3 outputs (archived). The final version is [down_peaks_v2.log](logs/down_peaks_v2.log). |
+| [density_check](logs/density_check.log) | Review follow-ups: ub-peak-free density strata, map versus density, gene content. |
 
 ## Reproduce
 
@@ -236,7 +284,9 @@ PY=/data2/codex/work/environments/astra/bin/python
 $PY code/cache_bins.py           # ~1 min; writes /data2/codex/work/scratch/opus/specific/bins/*.npz (~2 GB)
 $PY code/specific.py             # ~15 min; peak tables, nulls (scratch), held-out tails, bands, covariances, density, Hox
 $PY code/down_peaks.py           # DiffBind in-sample and size-matched held-out analysis
-$PY code/regional_maps.py        # 1 Mb quiet maps for four marks
+$PY code/regional_maps.py        # 1 Mb quiet maps for four marks (writes scratch regional_counts_1mb.tsv.gz)
+$PY code/density_check.py        # review follow-ups (needs the outputs above)
+$PY code/probe_null_windows.py   # window-level probe of the quiet null (run from this directory)
 $PY code/summarize.py            # results/summary/*.tsv
 $PY code/make_figure.py          # figures/specific_losses.{pdf,png}
 ```
@@ -252,15 +302,15 @@ $PY code/make_figure.py          # figures/specific_losses.{pdf,png}
 
 *Prior.* Class-level shares gave −0.165 for domains against −0.164 for quiet chromatin. A shared block shift was hypothesised, with domains inside the band.
 
-*Test.* Per-domain excess against four references (global quiet, intergenic quiet, local ±250 kb and ±1 Mb). Tails were selected on two dates and measured on the other two (all 6 splits). Three nulls: count-matched quiet windows, same-width windows and a binomial resample. A matched-tail analogue was run for DiffBind down peaks.
+*Test.* Per-domain excess against global, intergenic, ±250 kb and ±1 Mb quiet references. Tails were selected on two dates and measured on the other two (6 splits). Three nulls: count-matched quiet windows, same-width windows and a binomial resample. A size-matched held-out tail was run for DiffBind down peaks.
 
 *Outcome.*
-- Domain-level heterogeneity replicates (held-out bottom 10% −0.59, binomial 0.00) but is symmetric (top 10% +0.66).
-- It is no larger than the heterogeneity of count-matched quiet chromatin (bottom 10% −0.59). Net fraction of domain fragments with a specific loss beyond the quiet band: +0.35 points.
-- Against the local surround, domains gain (+0.08 to +0.16).
-- Against density-matched quiet chromatin, domains are depleted by 0.3–0.45, but only for the lower 25% of domain fragments.
-- Quiet chromatin carries a reproducible, H2AK119ub-specific megabase landscape (r = 0.91–0.96 between dates) that also depends on density.
-- Hox clusters, especially HoxB, are outliers against the global block.
-- DiffBind down peaks: held-out −0.35, against −0.57 for the same-size quiet-window tail.
+- Domain heterogeneity replicates and is symmetric: bottom and top 10% at −0.59 and +0.66 against the global block, with the binomial null at 0.00.
+- Beyond count-matched quiet chromatin, H3K27me3-only domains show a small specific loss confined to the most extreme 5%: −0.06 to −0.10 log2, holding +1.0 to +1.3 points of their control fragments net of the quiet band.
+- Against the ±250 kb surround there is none, and domains sit +0.08 to +0.16 above it.
+- Against density-matched, ub-peak-free quiet windows, domains are lower by 0.23–0.36 (global) or 0.02–0.06 (local), measurable in domain density deciles 2–4 only.
+- Quiet chromatin carries an H2AK119ub-specific megabase landscape (r = 0.91–0.96 between dates) that correlates 0.5 with control density.
+- HoxB and HoxA are outliers.
+- DiffBind down: held-out −0.35, against −0.57 for the same-size quiet tail.
 
-*Conclusion.* Rejected: the claim of a domain-specific loss beyond the variation of comparable chromatin, under the global, local and count-matched references. Unresolved: whether domains are depleted relative to a density-dependent expectation; that depends on whether the density gradient is technical or biological. Revised: the "block" description of non-gaining chromatin.
+*Conclusion.* Supported: a small specific domain loss (≤0.1 log2, about 1% of domain fragments) beyond comparable quiet chromatin, under global references only. Unresolved: depletion relative to a density-dependent expectation, which depends on a technical or biological reading of the density gradient. Revised: the "block" description of non-gaining chromatin.
