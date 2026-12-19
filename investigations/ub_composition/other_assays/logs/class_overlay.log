@@ -11,27 +11,3 @@ H2AK119ubEarlyMut1 19596077
 H2AK119ubEarlyCtrl2 13081197
 H2AK119ubEarlyMut2 11050995
 H2AK119ubEarlyCtrl3 6683210
-H2AK119ubEarlyMut3 6964791
-H2AK119ubEarlyCtrl4 10604944
-H2AK119ubEarlyMut4 4792179
-Traceback (most recent call last):
-  File "/data2/codex/research/investigations/ub_composition/other_assays/code/class_overlay.py", line 97, in <module>
-    main()
-  File "/data2/codex/research/investigations/ub_composition/other_assays/code/class_overlay.py", line 47, in main
-    t = pq.read_table(L["path"], columns=["ch", "left", "span", "mapq"]).to_pandas()
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1774, in read_table
-    dataset = ParquetDataset(
-              ^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1361, in __init__
-    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
-                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/dataset.py", line 794, in dataset
-    return _filesystem_dataset(source, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/dataset.py", line 476, in _filesystem_dataset
-    fs, paths_or_selector = _ensure_single_source(source, filesystem)
-                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/dataset.py", line 441, in _ensure_single_source
-    raise FileNotFoundError(path)
-FileNotFoundError: /data2/codex/work/scratch/opus/other_assays/fragments/SRR37101551.parquet

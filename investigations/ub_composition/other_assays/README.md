@@ -62,7 +62,7 @@ H3K27me3 the two nulls agree.
 |---|---|---|---|---|
 | Adult RING1B, crosslinked CUT&RUN | 4 ctrl, 4 mut | pairs = lab index 1/2, 3/4, 5/6 (prep 260810) and 9/10 (prep 260430); 2 prep dates | lab BAMs in `/data2/rs_256/workdir/aligned.aug10/sorted/`; fragment parquets from the polycomb delegate (`work/retained/polycomb/bam_fragments/Ring1B*.parquet`) | Ring1Bctrl4 parquet is row-for-row identical to an independent collate + pairs conversion of its BAM ([record](results/bam_pairs_records/Ring1Bctrl4_recheck.json)). No public metadata; sex and exact age unknown. |
 | P12 H2AK119ub | 4 ctrl, 4 mut | numbered pairs; dates 2023-08-15 (pairs 1, 2, both female) and 2024-12-06 (pair 3 male, pair 4 female) | lab BAMs `sorted/P12/index_{7,8,9,10,25,26,27,28}_early_*_H2AK119ub_*.bam` converted with collate + `pairs` ([code](code/bam_pairs.py)) | Every read-1 MAPQ≥30 record in each BAM carries one SRR accession, matching the public name (index_7 ctrl_1 = SRR37101525 = H2AK119ubEarlyCtrl1, …, index_28 mut_4 = SRR37101518 = Mut4). Proper pairs per BAM (6.9–23.1 M) are below public spots (15.6–45.6 M). The BAM headers show FASTQ index numbers 27–34 renamed to BAM index numbers 7–10 and 25–28. [counts](results/counts_H2AK119ub_P12_samtools.tsv) (column `qname_prefixes`) · [conversion records](results/bam_pairs_records/) |
-| Adult H3K27me3 | 4 ctrl, 4 mut, all male | numbered pairs; dates 2024-01-03 (P68), 2024-07-25 (P50), 2025-04-01 (P61, 2 pairs) | lab BAMs absent from the instance (only macOS `._` stubs and Bowtie 2 logs remain). Realigned from the public FASTQs with Astra's `align.py` recipe ([code](code/align_me3.py)). Mut4 (SRR37101543) ran in a separate 2-thread process ([log](logs/align_me3_mut4.log)); the main run verified and skipped it. | Each realigned run matches one lab Bowtie 2 log: lab input pairs are 98.0–99.4% of public spots, the concordant-unique rate agrees within 0.8 points, and every library's best match is the expected lab library ([table](results/me3_identity.tsv)). The 3% window was chosen after seeing the counts; treat this as supporting, not proof. |
+| Adult H3K27me3 | 4 ctrl, 4 mut, all male | numbered pairs; dates 2024-01-03 (P68), 2024-07-25 (P50), 2025-04-01 (P61, 2 pairs) | lab BAMs absent from the instance (only macOS `._` stubs and Bowtie 2 logs remain). Realigned from the public FASTQs with Astra's `align.py` recipe ([code](code/align_me3.py)). Mut4 (SRR37101543) ran in a separate 2-thread process ([log](logs/align_me3_mut4.log)); the main run verified and skipped it. The polycomb delegate had already made the same eight files (`work/retained/polycomb/fragments/SRR*.parquet`, see `investigations/polycomb/results/SRR*_aligned.json`); I missed them because my search looked for assay names, not accessions. My independent run reproduced all eight byte for byte (sha256 match). The final counts read the retained polycomb copies. | Each realigned run matches one lab Bowtie 2 log: lab input pairs are 98.0–99.4% of public spots, the concordant-unique rate agrees within 0.8 points, and every library's best match is the expected lab library ([table](results/me3_identity.tsv)). The 3% window was chosen after seeing the counts; treat this as supporting, not proof. |
 | P12 H3K27me3 (extra, not requested) | 4 ctrl, 4 mut | numbered pairs, same dates and sexes as P12 H2AK119ub | polycomb delegate's parquets of the lab's SRR-named BAMs | file names carry the SRR accessions |
 
 The class labels and the ub-up/ub-down/invariant overlay are defined from **adult** control peaks and
@@ -288,7 +288,9 @@ the bottom row assumes the signal-to-noise null, which the dilution null explain
   picked an undeposited library for Ctrl3. The final criterion combines a 3% input-count window with the
   concordant-unique rate. It was chosen after seeing the data.
 * A first filesystem search used `-xdev` and a timeout and could have missed mounts; a second search without
-  them also found no adult H3K27me3 BAMs or fragment files.
+  them found no adult H3K27me3 BAMs. Both searched assay names and missed the polycomb delegate's
+  SRR-named adult H3K27me3 parquets, so about two hours of realignment duplicated existing files. The
+  duplicate does serve as an exact reproduction of that delegate's processing.
 * A first stability rule for the signal-to-noise diagnostic (|e − 1| < 0.2, then < 0.5) still allowed
   depleted classes, whose `adj` sign is inverted (for example adult H3K27me3 active). The final rule reads
   only classes with control enrichment ≥ 1.5.
@@ -313,10 +315,12 @@ the bottom row assumes the signal-to-noise null, which the dilution null explain
   Identity: [me3_identity.tsv](results/me3_identity.tsv), [align_records/](results/align_records/),
   [bam_pairs_records/](results/bam_pairs_records/).
 * Logs: [logs/](logs/).
-* Large files (scratch, regenerable by `code/run_all.sh all`): fragment parquets for P12 H2AK119ub and adult
-  H3K27me3 in `/data2/codex/work/scratch/opus/other_assays/fragments/` (sha256 in the JSON records). The
-  unsorted Bowtie 2 BAMs of the realigned H3K27me3 runs were deleted after fragment extraction;
-  `align_me3.py` regenerates them.
+* Large files: P12 H2AK119ub fragment parquets in `/data2/codex/work/scratch/opus/other_assays/fragments/`
+  (sha256 in [bam_pairs_records/](results/bam_pairs_records/); regenerable by `code/run_all.sh all`). Adult
+  H3K27me3 parquets: `/data2/codex/work/retained/polycomb/fragments/SRR3710154[3-8].parquet` and
+  `SRR3710155[01].parquet`, identical to this run's outputs (sha256 in [align_records/](results/align_records/)).
+  My scratch copies of those eight files were removed by another process at about 12:57 UTC, after all
+  counts had been written; I had already deleted the unsorted Bowtie 2 BAMs. `align_me3.py` regenerates both.
 
 ## Reproduce
 

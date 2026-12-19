@@ -1,0 +1,74 @@
+territory (Mb) by class x overlay:
+                 none     up  down  invariant
+quiet_inter   528.18   2.60  0.09       0.58
+quiet_genic   406.02   1.76  0.26       0.97
+flank         239.73   7.36  0.86       4.30
+ub_other       10.45  13.68  4.47      20.79
+active         32.28  14.92  1.82      11.87
+bivalent        0.11   0.27  0.38       1.16
+me3_only       16.39   3.36  8.94      12.68
+unreadable   1112.58   1.67  0.49       1.73
+
+ctrl: share of all readable fragments by class x overlay (%)
+ovl          down  invariant   none    up
+cls                                      
+active       0.39       2.93   3.62  3.24
+bivalent     0.17       0.52   0.02  0.10
+flank        0.13       0.74  19.45  1.09
+me3_only     2.75       3.48   1.95  0.78
+quiet_genic  0.04       0.16  21.91  0.24
+quiet_inter  0.01       0.10  26.36  0.36
+ub_other     0.83       4.40   1.32  2.90
+
+mut: share of all readable fragments by class x overlay (%)
+ovl          down  invariant   none    up
+cls                                      
+active       0.28       2.97   4.23  5.41
+bivalent     0.12       0.49   0.02  0.12
+flank        0.09       0.76  21.01  1.99
+me3_only     2.01       3.42   1.65  1.10
+quiet_genic  0.03       0.16  18.53  0.42
+quiet_inter  0.01       0.11  23.53  0.69
+ub_other     0.61       4.48   1.35  4.42
+
+where DiffBind-down fragments sit (% of that overlay, pooled):
+genotype     ctrl   mut
+cls                    
+active        9.0   8.8
+bivalent      3.9   4.0
+flank         3.0   2.9
+me3_only     63.5  63.8
+quiet_genic   0.9   0.9
+quiet_inter   0.3   0.3
+ub_other     19.2  19.3
+
+where DiffBind-up fragments sit (% of that overlay, pooled):
+genotype     ctrl   mut
+cls                    
+active       37.2  38.3
+bivalent      1.1   0.8
+flank        12.5  14.1
+me3_only      9.0   7.8
+quiet_genic   2.7   2.9
+quiet_inter   4.2   4.9
+ub_other     33.3  31.2
+
+log2 mut/ctrl share by date:
+ date                           2023-09-27  2024-01-03  ...  2025-05-14   mean
+set               cls                                  ...                   
+class_all         active            0.153       0.515  ...       0.282  0.330
+                  bivalent         -0.233      -0.101  ...      -0.182 -0.154
+                  flank             0.167       0.208  ...       0.130  0.161
+                  me3_only         -0.102      -0.245  ...      -0.150 -0.165
+                  quiet_genic      -0.189      -0.231  ...      -0.199 -0.210
+                  quiet_inter      -0.098      -0.183  ...      -0.089 -0.126
+                  ub_other          0.251       0.242  ...       0.150  0.199
+class_excl_updown active           -0.114       0.234  ...       0.084  0.101
+                  bivalent         -0.229      -0.097  ...      -0.170 -0.148
+                  flank             0.114       0.148  ...       0.088  0.112
+                  me3_only         -0.073      -0.242  ...      -0.092 -0.133
+                  quiet_genic      -0.205      -0.250  ...      -0.214 -0.226
+                  quiet_inter      -0.119      -0.209  ...      -0.109 -0.148
+                  ub_other          0.038       0.009  ...      -0.015  0.009
+
+[14 rows x 5 columns]
