@@ -1,15 +1,15 @@
 <!-- research/reviews/opus_audit/docfix/verify/README.md -->
 # Verification of the docfix pass
 
-Delegate of primary Opus, December 19, 2026, 21:50–22:10 UTC. Read only outside this folder. No figure script was run, because both write in place through absolute paths. Nothing was committed.
+Delegate of primary Opus, December 19, 2026, 21:50–22:05 UTC. Read only outside this folder. No figure script was run, because both write in place through absolute paths. Nothing was committed.
 
 **What was checked.** The edits recorded in [../README.md](../README.md), against:
-- `OPUS_REPORT.md` as committed in `0de7162` (21:47:45 UTC). Primary committed the docfix files in that commit and corrected the two report lines docfix had flagged. The comparison uses that version, not the earlier one docfix saw.
+- `OPUS_REPORT.md` as committed in `0de7162` (21:47:45 UTC). Primary committed the docfix files in that commit and corrected the two report lines docfix had flagged. The comparison uses that version, not the earlier one docfix saw. A later commit (`567546c`, 21:57:50 UTC) changed one Hi-C line of the report and none of the checked files; the concordance and factcheck scripts were rerun on that HEAD at about 22:01 UTC with the same results.
 - the audit sources each number cites.
 
 ## Verdict
 
-All five checks pass. Four small wording problems remain in the ub_composition README; they are listed under check 1. None changes a number.
+All five checks pass. Five small wording problems remain in the ub_composition README; they are listed under check 1. None changes a number.
 
 ## 1. README numbers against OPUS_REPORT.md
 
@@ -35,14 +35,15 @@ All five checks pass. Four small wording problems remain in the ub_composition R
 | IgG Bap1-intact, female, probably CDH1 colony | igg_new | match |
 
 **Two report lines docfix flagged as stale are now fixed by primary.** These are the "inside the control–control null (±0.37)" sentence and the "all four pairs" Polycomb figure note. Docfix's arithmetic objection was correct:
-- ±0.37 is the largest control-versus-control scaled-Hox value over all four pairs (`code_delegates_2/verify/results/v2_ring1b_pooled.tsv`, ctrl2 vs ctrl1, 0.3699).
+- ±0.37 is a control-versus-control scaled-Hox value: Ring1Bctrl1 against Ring1Bctrl2, 0.3699 (`ring1b_propagation/results/opus_pair_contrasts.tsv`, `null_ctrl_ctrl` row; the same value is in `code_delegates_2/verify/results/v2_ring1b_pooled.tsv`). I did not reconstruct how ring1b_propagation chose it as the null bound.
 - It fits the four-pair −0.34, not the 260810 −0.43.
 
 **Remaining wording issues in `investigations/ub_composition/README.md`:**
 1. **Line 51, "to −0.28 beyond 500 kb (panel B)".** −0.28 is the unmarked-only stratum (`sensitivity/results/distance_date_effects.tsv`, `quiet_only_no_diffbind`: +0.364 at 5–10 kb, −0.285 beyond 500 kb). Panel B plots `excl_ctrl_me3_and_diffbind_ub`, which reads +0.317 and −0.235 for intergenic bins. The report keeps these apart (panel B row). Suggested: "to −0.28 beyond 500 kb in unmarked chromatin (sensitivity tables; panel B plots a broader bin set, +0.32 to −0.24)".
 2. **Line 129, "Scored against pooled controls, mut1 and mut2 (−0.27, −0.35)".** In `v2_ring1b_pooled.tsv`, −0.27, −0.35 and −0.65 are means of the three per-control contrasts. Against pooled control shares they are −0.30, −0.37 and −0.68. The leave-one-out control values (−0.25, +0.33, −0.12) are against pooled shares of the other two controls. Suggested: "Averaged over the three controls". The same phrase appears in the docfix README (not-done list). The report does not say "pooled".
 3. **Line 4, pre-registration.** The README says only "Predictions for O1 were recorded before outcomes". The report also states this for O2, and for O4 and O5 (before computing). This is factcheck row 3, which is located in the report only.
-4. **Line 27.** It quotes the register sentence as "raw P12 H3K27me3 libraries show the weak-IP pattern; every bound class falls". The register reads "…weak-IP pattern: quiet +0.20, every bound class down". Line 152 has the exact text.
+4. **Line 58, "anywhere from −0.28 to +0.65".** The report (line 87) and the audit verifier split this range: −0.28 to +0.38 for methods that do not rely on background bounds, +0.65 only with those unsupported bounds. Suggested: "from −0.28 to +0.38, or +0.65 with background bounds that the audit found unsupported".
+5. **Line 27.** It quotes the register sentence as "raw P12 H3K27me3 libraries show the weak-IP pattern; every bound class falls". The register reads "…weak-IP pattern: quiet +0.20, every bound class down". Line 152 has the exact text.
 
 ## 2. Factcheck replacements
 
@@ -61,7 +62,7 @@ All five checks pass. Four small wording problems remain in the ub_composition R
 | 44 | −0.44 | P12 Hox −0.44, inside a reworded sentence | — |
 | 118 | new `inputs.tsv` row for the IgG tracks | row added with provenance updated per igg_new (Bap1-intact, female) instead of "provenance unconfirmed" | igg_new |
 
-**Old values.** They survive only in "not X" correction phrases: 46%/33%, +0.155, −0.21, −0.33 to −0.38 and −0.29.
+**Old values.** They survive only where the README labels them as superseded: "not X" phrases in the correction list (46%/33%, +0.155, −0.21, −0.33 to −0.38, −0.29), the superseded-statements table, and the parenthesis "O5 reported 0.95–1.37× without masking".
 
 **Report-only rows.** Row 31 (ESC −0.35) is also reflected. Row 3 is not (see issue 3 above).
 
@@ -104,7 +105,9 @@ All five checks pass. Four small wording problems remain in the ub_composition R
 
 **Superseded copies.** `figures/superseded/*.preaudit` holds PNG and PDF for both figures. All four are non-empty and differ from the current files (md5). Their PDF text shows the old panel C title, "4 pairs".
 
-**Pre-existing, not edited.** In main-figure panel A, the legend entry "Lab percentile scale" touches one orange dot.
+**Panel A, not edited.** The legend entry "Lab percentile scale" sits next to one orange control-active dot in the pre-audit render too ([copy](results/superseded_copy_ub_composition_main.preaudit.png)). In the current render the layout shifted slightly and the dot now touches the end of the word "scale". This is cosmetic.
+
+**Pre-audit copies are the previous commit's files.** The md5 of each `figures/superseded/*.preaudit` file equals the md5 of the same figure at commit `f00e3b7`, for all four files.
 
 ## 5. Manifests
 
@@ -122,7 +125,7 @@ All five checks pass. Four small wording problems remain in the ub_composition R
 - 260522 RING1B index 41–44: present only as BigWigs in `/media/rs_256/normalization/`.
 - Swap time 21:00:32 UTC, as in `fix_rerun/logs/commands.log`.
 
-Software versions named in REPRODUCE all match: Python 3.12.16, numpy 2.3.5, pandas 2.3.3, pyarrow 20.0.0, scipy 1.18.1, statsmodels 0.15.0, matplotlib 3.11.2, bioframe 0.8.0, pyBigWig 0.3.30, samtools 1.22 and bowtie2 2.5.4.
+Software versions named in REPRODUCE all match: Python 3.12.16, numpy 2.3.5, pandas 2.3.3, pyarrow 20.0.0, scipy 1.18.1, statsmodels 0.15.0, matplotlib 3.11.2, bioframe 0.8.0, pyBigWig 0.3.30, samtools 1.22 and bowtie2 2.5.4. I ran that version check without `MPLCONFIGDIR`, so matplotlib created a temporary cache folder `/data2/codex/work/scratch/matplotlib-8ya4jvtw/`; it was already gone at 22:01 UTC.
 
 ## Rerun
 

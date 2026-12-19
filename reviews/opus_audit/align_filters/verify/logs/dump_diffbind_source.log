@@ -1,0 +1,32 @@
+[2026-12-19 22:02:55 UTC] start
+-- pv.check mapQCth default:
+91:    if (is.null(pv$config$mapQCth)) {
+92-        pv$config$mapQCth <- 15
+-- pv.counts summits handling:
+139-        if (bLowMem == TRUE) {
+140:            bLowMem <- bRecentered
+141-            if (bRecentered == TRUE) {
+142-                summits <- -1
+143-            }
+-- dba.count passes mapQCth and bUseSummarizeOverlaps:
+3:    bRemoveDuplicates = FALSE, bScaleControl = TRUE, bSubControl = is.null(DBA$greylist), 
+4:    mapQCth = DBA$config$mapQCth, filterFun = max, minCount = 0, 
+5:    bLog = FALSE, bUseSummarizeOverlaps = TRUE, readFormat = DBA_READS_DEFAULT, 
+85:                      bLowMem = bUseSummarizeOverlaps, readFormat = readFormat, 
+86:                      summits = 0, minMappingQuality = mapQCth, 
+121:            bLowMem = bUseSummarizeOverlaps, readFormat = readFormat, 
+122:            summits = summits, minMappingQuality = mapQCth, minCount = minCount, 
+-- lab DPA scripts: dba.count calls and any config/mapQCth/duplicate overrides:
+/data2/rs_256/workdir/DPA/ap_ml_diffbind.R:39:dbObj <- dba.count(dbObj, summits=TRUE)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind.R:60:dbSummits <- dba.count(dbObj, summits=200)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R:34:dbObj <- dba.count(dbObj, peaks=peakset, summits=TRUE)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R:49:dbSummits <- dba.count(dbObj, summits=200)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R:34:dbObj <- dba.count(dbRaw, peaks=peakset, summits=FALSE)
+/data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R:53:dbSummits <- dba.count(dbRaw, peaks=peakset, summits=200)
+/data2/rs_256/workdir/DPA/diffbind.R:33:dbObj <- dba.count(dbObj, summits=TRUE)
+/data2/rs_256/workdir/DPA/diffbind_html.R:44:dbObj <- dba.count(dbObj)
+/data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R:34:dbObj <- dba.count(dbObj, peaks=peakset, summits=FALSE, filter=0)
+/data2/rs_256/workdir/DPA/diffbind_plotunsig.R:119:dbObj <- dba.count(
+/data2/rs_256/workdir/DPA/diffbind_plotunsig.R:121:  bUseSummarizeOverlaps = TRUE
+/data2/rs_256/workdir/DPA/diffbind_summits_false.R:34:dbObj <- dba.count(dbObj, summits=FALSE)
+[2026-12-19 22:03:16 UTC] end

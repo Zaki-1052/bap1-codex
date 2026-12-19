@@ -193,7 +193,7 @@ Full list with verification status: [SUMMARY.md](reviews/opus_audit/SUMMARY.md).
 | BAP1 paper, Methods | The normalization text (local maxima, 271 regions, small corrections) does not describe the code (all non-zero bins, a 158-interval mask, a genotype-systematic factor). ChromHMM provenance is undocumented. |
 | Methylation paper | MeCP2-GST gene-body drop: about two-thirds is scale plus pooling. "No change in young" is a bound. The two adult tables are one experiment, and age is aliased with run. The PCA "sex difference" is chrX. Result 5 magnitudes are selection-conditional. MeCP2-GST Down peaks are enriched, not specific, at Polycomb. |
 | Hi-C paper | 100 kb FitHiC2 trans calls (Fig 7, S9D–F) ran without effective bias correction; they are raw-count binomial tests. The Fig 7H adult RING1B⁺ trans loss is real but smaller than published (pooled edge selection: median −0.34 to −0.40 vs −0.66). The Methods name the wrong aligner (Bowtie2 via nf-core/hic, not bwa-mem). P13 trans fraction is higher in every library. |
-| Samples | DNA methylation, Hi-C and RNA libraries all match their labels (68/68). Chromatin: 1/248 disagrees (ATAC_mut1). Early H2A.Zac mut3 and H2A.Zub mut2 are swapped. The 2024-07-25 Cre-positive control appears in three assays. Segregating non-B6 blocks are present in every animal; only chr8:49–69 Mb tracks genotype, and it lies outside the lab's Cre exclusion list. |
+| Samples | DNA methylation, Hi-C and RNA libraries all match their labels (68/68). Chromatin: 1/248 disagrees (ATAC_mut1). Early H2A.Zac mut3 and H2A.Zub mut2 are swapped. The 2024-07-25 Cre-positive control appears in three assays. Segregating non-B6 blocks are present in every animal; only chr8:~47.5–69 Mb (Math1-Cre-linked) tracks genotype, lies outside the lab's Cre exclusion list and explains none of the results tested. |
 | Astra | Headline numbers reproduce in every study checked. Interpretation notes: the timing interaction fits a uniform compression; the developmental Hi-C magnitude is confounded with sex, batch and trans fraction. |
 
 ## What is new relative to the literature
@@ -255,7 +255,7 @@ The open link is whether the submitted panels used these tracks; the 1J/1M noteb
    - H2AZ_adult_ctrl5 (zero floxed-core reads);
    - the 260812 "Bap1 mut" H3K27ac library;
    - the genotypes of 260810 RING1B index 2 and 4.
-5. **Extend the Cre exclusion list** to chr8:44–69 Mb.
+5. **Extend the Cre exclusion list** to chr8:~44–69 Mb (the genotype-linked core is about 47.5–69 Mb; 44–46 Mb is unreadable).
 6. **Recover the BAMs of the unused third adult RING1B experiment** (260522, index 41–44) as an independent replicate.
 
 ## Advice and process

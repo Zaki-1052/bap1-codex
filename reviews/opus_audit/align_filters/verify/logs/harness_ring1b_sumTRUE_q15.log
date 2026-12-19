@@ -1,0 +1,94 @@
+[2026-12-19 22:00:39 UTC] start sheet /data2/rs_256/workdir/DPA/samplesheets/Ring1B_instance_3rep.csv summits TRUE mapQCth 15 bamdir NA 
+[2026-12-19 22:00:39 UTC] bam /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam 
+[2026-12-19 22:00:39 UTC] bam /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam 
+[2026-12-19 22:00:39 UTC] bam /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam 
+[2026-12-19 22:00:39 UTC] bam /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam 
+[2026-12-19 22:00:39 UTC] bam /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam 
+[2026-12-19 22:00:39 UTC] bam /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam125 
+[2026-12-19 22:06:10 UTC] counted in 5.5 min; library sizes: ctrl1=39987092 mut1=44265360 ctrl2=39202826 mut2=29562672 ctrl3=48043756 mut3=21816622 
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 382 of 17558 intervals.
+Removed 382 (of 17558) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+[2026-12-19 22:06:22 UTC] RESULT ring1b_sumTRUE_q15: rows 17175, calls 1850 (up 789, down 1061) 
+[2026-12-19 22:06:22 UTC] contrast:      Factor Group Samples Group2 Samples2 DB.DESeq2 | 1 Condition   mut       3   ctrl        3      1850 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] BiocParallel_1.40.0         DiffBind_3.16.0            
+ [3] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [5] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+ [7] GenomicRanges_1.58.0        GenomeInfoDb_1.42.0        
+ [9] IRanges_2.40.0              S4Vectors_0.44.0           
+[11] BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] amap_0.8-20              tidyselect_1.2.1         dplyr_1.1.4             
+ [4] Biostrings_2.74.0        bitops_1.0-9             RCurl_1.98-1.16         
+ [7] fastmap_1.2.0            apeglm_1.28.0            GenomicAlignments_1.42.0
+[10] XML_3.99-0.17            digest_0.6.37            lifecycle_1.0.4         
+[13] pwalign_1.2.0            statmod_1.5.0            invgamma_1.1            
+[16] magrittr_2.0.3           compiler_4.4.2           rlang_1.1.5             
+[19] tools_4.4.2              yaml_2.3.10              rtracklayer_1.66.0      
+[22] S4Arrays_1.6.0           htmlwidgets_1.6.4        curl_6.2.2              
+[25] interp_1.1-6             DelayedArray_0.32.0      plyr_1.8.9              
+[28] RColorBrewer_1.1-3       ShortRead_1.64.0         abind_1.4-5             
+[31] KernSmooth_2.23-26       numDeriv_2016.8-1.1      hwriter_1.3.2.1         
+[34] grid_4.4.2               latticeExtra_0.6-30      caTools_1.18.3          
+[37] colorspace_2.1-1         ggplot2_3.5.1            scales_1.3.0            
+[40] gtools_3.9.5             MASS_7.3-64              bbmle_1.0.25.1          
+[43] cli_3.6.4                mvtnorm_1.3-3            crayon_1.5.3            
+[46] generics_0.1.3           rjson_0.2.23             httr_1.4.7              
+[49] bdsmatrix_1.3-7          stringr_1.5.1            zlibbioc_1.52.0         
+[52] parallel_4.4.2           restfulr_0.0.15          XVector_0.46.0          
+[55] vctrs_0.6.5              Matrix_1.7-3             jsonlite_2.0.0          
+[58] mixsqp_0.3-54            ggrepel_0.9.6            irlba_2.3.5.1           
+[61] systemPipeR_2.12.0       jpeg_0.1-11              locfit_1.5-9.12         
+[64] limma_3.62.1             glue_1.8.0               emdbook_1.3.13          
+[67] codetools_0.2-20         stringi_1.8.7            gtable_0.3.6            
+[70] deldir_2.0-4             BiocIO_1.16.0            UCSC.utils_1.2.0        
+[73] munsell_0.5.1            tibble_3.2.1             pillar_1.10.1           
+[76] htmltools_0.5.8.1        gplots_3.2.0             BSgenome_1.74.0         
+[79] GenomeInfoDbData_1.2.13  truncnorm_1.0-9          R6_2.6.1                
+[82] GreyListChIP_1.38.0      lattice_0.22-6           png_0.1-8               
+[85] Rsamtools_2.22.0         SQUAREM_2021.1           ashr_2.2-63             
+[88] Rcpp_1.0.14              coda_0.19-4.1            SparseArray_1.6.0       
+[91] DESeq2_1.46.0            pkgconfig_2.0.3         

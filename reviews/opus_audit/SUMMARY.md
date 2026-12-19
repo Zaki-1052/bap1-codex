@@ -44,6 +44,7 @@ Opus closing audit, December 19, 2026, 16:00–21:xx UTC. It covered the settle 
 - **Early H2A.Zac mut3 and H2A.Zub mut2 carry each other's antibody profile**, in BAMs and plotted bigwigs. This affects only Astra's exploratory covariate sets.
 - **The 2024-07-25 Cre-positive, Bap1-intact control animal** (Cole's note) appears in H2AK119ub (Ctrl3), H3K27me3 (Ctrl2) and adult RNA (Ctrl6, which expresses cre).
 - **Unexplained:** H2AZ_adult_ctrl5 has 0 floxed-core reads, and the 260812 "Bap1 mut" H3K27ac library shows no deletion (tissue and age unrecorded).
+- **Genetic background** ([snp_blocks](snp_blocks/README.md), verified): every animal carries segregating non-B6 segments (colony B6J;B6N mixed). Only a Math1-Cre-linked block at chr8:~47.5–69 Mb tracks genotype; it lies outside the lab's Cre exclusion list and explains none of the reported results tested (megabase map, Hox, chemosensory clusters, RNA). H3K27me1 libraries contain 1–4% BALB/c-like reads (balanced by genotype; possibly reagent-derived).
 - **Upstream peak calling:** all 30 adult SEACR peak files were called on all fragments with duplicates kept, as the Methods state ([seacr_adult](seacr_adult/README.md)).
 
 ## 3. BAP1 manuscript (cerebellum histone paper)

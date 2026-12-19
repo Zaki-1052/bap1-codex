@@ -1,0 +1,154 @@
+function (DBA, peaks, minOverlap = 2, score = DBA_SCORE_NORMALIZED, 
+    fragmentSize = DBA$config$fragmentSize, summits = 200, filter = 1, 
+    bRemoveDuplicates = FALSE, bScaleControl = TRUE, bSubControl = is.null(DBA$greylist), 
+    mapQCth = DBA$config$mapQCth, filterFun = max, minCount = 0, 
+    bLog = FALSE, bUseSummarizeOverlaps = TRUE, readFormat = DBA_READS_DEFAULT, 
+    bParallel = DBA$config$RunParallel) 
+{
+    DBA <- pv.check(DBA, missing(peaks))
+    if (!is.null(DBA$resultObject)) {
+        if (DBA$resultObject == TRUE) {
+            return(pv.ResetResultScores(DBA, score))
+        }
+    }
+    if (minOverlap > length(DBA$peaks) && missing(peaks)) {
+        minOverlap <- length(DBA$peaks)
+    }
+    if (is.null(DBA$config$mergeOverlap)) {
+        maxGap <- as.integer(-1)
+    }
+    else {
+        maxGap <- as.integer(-DBA$config$mergeOverlap)
+    }
+    bUseLast <- FALSE
+    res <- NULL
+    resetContrasts <- TRUE
+    if (is.logical(summits)) {
+        if (summits == FALSE) {
+            DBA$summits = NULL
+            summits <- -1
+        }
+        else {
+            summits <- 0
+        }
+    }
+    if (!missing(peaks)) {
+        if (is.null(peaks) && missing(summits)) {
+            summits <- -1
+        }
+        else if (is.null(peaks) && summits == 0) {
+            summits <- -1
+        }
+    }
+    if ((summits > -1) && missing(peaks) && !is.null(DBA$summits)) {
+        if (DBA$summits == 0) {
+            peaks = NULL
+        }
+        else {
+            if (summits != DBA$summits) {
+                stop("Can not change value of summits. Re-run from peaks.")
+            }
+            else {
+                warning("No action taken, returning passed object...")
+                res <- DBA
+            }
+        }
+    }
+    if (!missing(peaks)) {
+        if (is.null(peaks)) {
+            if (!is.null(DBA$minCount)) {
+                if (DBA$minCount != minCount) {
+                  warning("Unable to reset minCount without re-counting (peaks can not be NULL).", 
+                    call. = FALSE)
+                }
+            }
+            else {
+                DBA$minCount <- minCount
+            }
+        }
+    }
+    if (!missing(peaks) || length(filter) > 1) {
+        if (is.null(peaks) || length(filter) > 1) {
+            callers <- unique(DBA$class[DBA_CALLER, ])
+            if ((length(callers) == 1) & (callers[1] == "counts")) {
+                DBA <- pv.check(DBA)
+                if (summits != -1) {
+                  if (summits > 0) {
+                    res <- pv.Recenter(DBA, summits, 1:length(DBA$peaks), 
+                      DBA$called)
+                    res <- pv.counts(res, peaks = res$merged, 
+                      defaultScore = score, bLog = bLog, insertLength = fragmentSize, 
+                      bOnlyCounts = TRUE, bCalledMasks = TRUE, 
+                      minMaxval = filter, bParallel = bParallel, 
+                      bUseLast = bUseLast, bWithoutDupes = bRemoveDuplicates, 
+                      bScaleControl = bScaleControl, filterFun = filterFun, 
+                      bLowMem = bUseSummarizeOverlaps, readFormat = readFormat, 
+                      summits = 0, minMappingQuality = mapQCth, 
+                      bRecentered = TRUE, minCount = minCount, 
+                      bSubControl = bSubControl, maxGap = maxGap)
+                    res$summits <- summits
+                    res$norm <- DBA$norm
+                    res <- pv.reNormalize(res)
+                  }
+                }
+                else {
+                  if (length(filter) > 1) {
+                    DBA <- pv.setScore(DBA, score = score, bLog = bLog, 
+                      minMaxval = 0, filterFun = filterFun)
+                    res <- pv.filterRate(DBA, filter, filterFun = filterFun)
+                  }
+                  else {
+                    res <- pv.setScore(DBA, score = score, bLog = bLog, 
+                      minMaxval = filter, filterFun = filterFun)
+                  }
+                  resetContrasts = FALSE
+                }
+            }
+            else {
+                stop("DBA object must contain only counts")
+            }
+        }
+        else {
+            peaks <- pv.DataType2Peaks(peaks)
+        }
+    }
+    if (is.null(res)) {
+        res <- pv.counts(DBA, peaks = peaks, minOverlap = minOverlap, 
+            defaultScore = score, bLog = bLog, insertLength = fragmentSize, 
+            bOnlyCounts = TRUE, bCalledMasks = TRUE, minMaxval = filter, 
+            bParallel = bParallel, bUseLast = bUseLast, bWithoutDupes = bRemoveDuplicates, 
+            bScaleControl = bScaleControl, filterFun = filterFun, 
+            bLowMem = bUseSummarizeOverlaps, readFormat = readFormat, 
+            summits = summits, minMappingQuality = mapQCth, minCount = minCount, 
+            bSubControl = bSubControl, maxGap = maxGap)
+        if (summits != -1) {
+            res$summits <- summits
+        }
+        res$norm <- DBA$norm
+        res <- pv.reNormalize(res)
+    }
+    if (resetContrasts && length(res$contrasts) > 0) {
+        for (i in 1:length(res$contrasts)) {
+            res$contrasts[[i]]$edgeR <- NULL
+            res$contrasts[[i]]$DESeq <- NULL
+        }
+    }
+    if (!is(res, "integer")) {
+        if (DBA$config$bCorPlot) {
+            try(dba.plotHeatmap(res, correlations = TRUE), silent = TRUE)
+        }
+        if (is(res, "DBA")) {
+            res$SN <- pv.checkSN(res)
+        }
+        if (!is(res, "DBA")) {
+            class(res) <- "DBA"
+        }
+        if (!is.null(DBA$ChIPQCobj)) {
+            res <- checkQCobj(DBA$ChIPQCobj, res)
+        }
+    }
+    pv.gc(force = FALSE)
+    return(res)
+}
+<bytecode: 0x558a3824e038>
+<environment: namespace:DiffBind>
