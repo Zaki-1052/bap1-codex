@@ -73,7 +73,7 @@ f.yaxis.tick_right(); f.spines["right"].set_visible(False)
 f.invert_yaxis()
 f.set_xlim(-0.6, 0.1)
 f.set_xlabel("H3K27me3 domains minus quiet (log2)")
-f.set_title("F  Adult H3K27me3 loss by region set", loc="left", fontsize=9, color=INK)
+f.set_title("F  Adult H3K27me3 domain share by region set", loc="left", fontsize=9, color=INK)
 f.text(0.01, -0.2, "Dots: 3 collection dates", transform=f.transAxes, fontsize=6.5, color=INK2)
 fig.text(0.01, 0.005, "Classes defined from adult control peaks; DiffBind overlays from adult H2AK119ub calls. Shares are relative to each library's readable fragments; no absolute scale.",
          fontsize=6.5, color=INK2)
