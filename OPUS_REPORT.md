@@ -5,45 +5,60 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
 
 ## The short version
 
-1. **The lab's percentile normalization is not a neutral reference, and it shifts every mutant library.**
-   - For each mark, every plotted track has exactly the same 99th percentile of 50 bp bins: H2AK119ub 8.49, H3K27ac 33.71, H3K27me3 25.08. The percentile rule therefore produced these tracks.
-   - When Bap1 loss changes the strongest bins, each mutant library moves by one factor relative to sequencing depth (log2, mean of date-paired values):
-     - **H2AK119ub −0.28** (dates −0.30, −0.44, −0.17, −0.20), confirmed by three independent recomputations. Control-defined classes account for 36–58% of it. The remainder comes from mutant-gained peaks entering the top percentile.
-     - **H3K27ac +0.16** (dates −0.04, +0.35, +0.16).
-     - **H3K27me3 +0.24** (dates +0.37, +0.16, +0.17).
-     - ATAC tracks were not normalized this way (+0.01).
-   - Each shift runs opposite to the change at the mark's strongest peaks. On the H2AK119ub scale every class without gains appears to lose, including chromatin with no mark at all.
+All CUT&RUN numbers below are log2 mutant/control of a **share of each library's reads**, unless marked as the lab's percentile scale. Neither scale measures the amount per nucleus.
+
+1. **The lab's percentile scale and the read-depth scale disagree by a factor that depends on genotype.**
+   - For each mark, every plotted track has exactly the same 99th percentile of 50 bp bins: H2AK119ub 8.49, H3K27ac 33.71, H3K27me3 25.08. The percentile rule therefore produced them.
+   - Relative to depth, every mutant library is shifted by one factor (mean of date-paired values, with the per-date range):
+     - **H2AK119ub −0.28** (−0.17 to −0.44), confirmed by three independent recomputations. Control-defined classes account for 36–58% of it, and mutant-gained peaks entering the top percentile for the rest.
+     - **H3K27ac +0.16** (−0.04 to +0.35).
+     - **H3K27me3 +0.24** (+0.16 to +0.37).
+     - The ATAC tracks were not normalized this way.
+   - Each shift runs opposite to the change at the mark's strongest peaks.
+   - **For H2AK119ub,** chromatin without gains also loses share on the depth scale (about −0.16), because the gains elsewhere force it. The lab scale makes these losses two to three times larger. It also turns the flanks of active sites and the other H2AK119ub peaks from gains into losses.
+   - **The DiffBind-called peak sets keep their direction on both scales.** Gained peaks are +0.71 on the depth scale and +0.44 on the lab scale; lost peaks −0.51 and −0.79.
    - The script also differs from the Methods text.
 
    [Evidence](investigations/ub_composition/README.md) · [Trace](investigations/ub_composition/lab_trace/README.md) · [Red team](reviews/opus_redteam/README.md).
-2. **Relative to library depth, Bap1 loss moves H2AK119ub toward active regulatory elements and their surrounding kilobases, in proportion to element activity.**
-   - Control active sites gain +0.33 log2, positive on all four adult collection dates.
-   - The gain rises with the element's control H3K27ac level, from +0.08 to +0.46 across deciles (level and H3K27ac change from different collection dates). The H3K27ac loss deepens in parallel, from −0.12 to −0.42.
-   - The gain is nucleosomal, holds in every fragment-length class and extends 1–2 kb beyond accessible summits.
-   - About half of it is present at P12. At the two measured ages there is no evidence that it precedes the H3K27ac loss: at the same elements P12 already shows 46% of the adult H2AK119ub gain and 33% of the H3K27ac loss. Two ages from different animals cannot order events within cells.
-3. **H3K27me3 shows the clearest loss from Polycomb domains. For H2AK119ub the answer depends on the null model.**
-   - **H3K27me3.** In adult mutants it leaves its own domains in all four pairs, −0.24 log2 (5 points of library share). There are three collection dates, and one pair is −0.01.
-     - The loss holds under both null models: −0.29 against quiet chromatin and −0.21 after signal-fraction scaling.
-     - It holds with region sets not called from the compared libraries: −0.32 with the lab's 2022 peak regions and −0.34 with P12 control peaks. Even mutant-defined peaks, which would bias toward mutants, give −0.17.
-     - The gains are at sites gaining H2AK119ub (+0.56) and at active sites (+0.64). Active sites that also gain H2AK119ub gain more H3K27me3 (+1.14) than active sites without an H2AK119ub call (+0.48), as H2AK119ub-dependent PRC2 recruitment would predict. The domain loss is not concentrated in domains that lose H2AK119ub.
-     - The domain-minus-quiet contrast resembles the ESC Bap1-KO value (−0.52, −0.25). A flat quiet share cannot exclude a per-nucleus rise in quiet chromatin.
-     - On the lab's percentile scale the domain loss nearly disappears (−0.04).
-     - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view on the depth scale, the robustness checks, and the finding that the lab's scale hides the domain loss.
-   - **H2AK119ub.** Whether H3K27me3 domains lose H2AK119ub specifically is unresolved. The answer depends on whether quiet-chromatin reads count as H2AK119ub signal or as background:
-     - −0.001 under the dilution null;
-     - −0.33 to −0.38 against quiet chromatin of equal density;
-     - −0.57 under the signal-fraction null.
+2. **In mutants a larger share of H2AK119ub reads falls at active regulatory elements and their surrounding kilobases, rising with the element's acetylation.**
+   - Control active sites gain +0.33, positive on all four adult collection dates.
+   - The gain rises from +0.08 to +0.46 across deciles of control H3K27ac, with level and change taken from different collection dates. The H3K27ac loss deepens in parallel, from −0.12 to −0.42.
+   - The gain holds in every fragment-length class and extends 1–2 kb beyond accessible summits, which argues against non-specific cutting of open chromatin.
+   - Cell autonomy cannot be tested: almost every element draws its accessibility mainly from granule nuclei. H3K27me1, measured in other animals, also rises with acetylation inside element bodies, but not in the surrounding kilobases.
+   - At P12, at the about 3,650 elements selected for the adult pattern, the gain is 0.42–0.48 and the H3K27ac loss −0.38 to −0.45 across splits. Held-out adult values are 0.83–1.13 and −1.02 to −1.59. The two fractions (about 46% and 33%) were not compared statistically, and two ages from different animals cannot order events within cells.
+3. **H3K27me3 share clearly falls in Polycomb domains. For H2AK119ub the answer depends on the comparator.**
+   - **H3K27me3.** In adult mutants the share of H3K27me3 reads in its own domains falls from about 34% to 29%: log2 −0.24, per pair −0.25, −0.29, −0.09 and −0.32, over three collection dates.
+     - The fall holds against unmarked chromatin (−0.29), after signal-fraction scaling (−0.21), and with region sets not called from the compared libraries: −0.32 with the lab's 2022 peak regions and −0.34 with P12 control peaks. Mutant-defined peaks, which would bias toward mutants, give −0.17.
+     - The share rises at sites gaining H2AK119ub (+0.56) and at active sites (+0.64). It rises more at active sites that also gain H2AK119ub (+1.14) than at those without an H2AK119ub call (+0.48). This is consistent with, though not a test of, H2AK119ub-dependent PRC2 recruitment.
+     - The domain fall is not concentrated in domains that lose H2AK119ub. Its contrast with unmarked chromatin resembles the ESC Bap1-KO value (−0.52, −0.25).
+     - On the lab's percentile scale it nearly disappears (−0.04).
+     - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view on the depth scale, the robustness checks, and the finding that the lab's scale hides the domain fall.
+   - **H2AK119ub.** In controls 49% of H2AK119ub reads lie in unmarked chromatin. Whether those reads are signal or background decides whether H3K27me3 domains lose H2AK119ub specifically. Domains minus each comparator:
 
-     The same share method detects the published domain depletion in Conway et al.'s Bap1-KO ESCs (−0.44).
-   - **Hox clusters.** As shares of each library, H2AK119ub (−0.63) and RING1B (−0.66) fall on every adult date, and H2AK119ub already falls at P12. H3K27me3 stays (−0.07). Only two Hox genes are detected in nuclear RNA, at low and unchanged counts in both genotypes.
-   - **RING1B.** Its changes follow each class's enrichment in controls. A limiting PRC1 pool and a weaker mutant immunoprecipitation both predict that pattern. After scaling, gained H2AK119ub sites gain RING1B (+0.40, 4/4 pairs), consistent with the manuscript's Figure S2E.
-4. **Quiet chromatin has a reproducible, H2AK119ub-specific megabase pattern.**
-   - It rises within about 20 kb of active elements and falls with distance from them.
-   - 1 Mb maps agree between single collection dates at r 0.91–0.96. Using intergenic quiet DNA alone, they still agree at r 0.92–0.96.
-   - Losses are strongest in the B compartment and at chemosensory gene clusters, which map poorly.
-   - H3K27me1 from other animals moves the opposite way (r −0.60).
+     | Comparator | Domains minus comparator |
+     |---|---:|
+     | All unmarked chromatin | −0.001 |
+     | Intergenic unmarked chromatin | −0.04 |
+     | Unmarked gene bodies | +0.05 |
+     | Same compartment and distance, A | −0.15 |
+     | Same compartment and distance, B | +0.21 |
+     | Unmarked chromatin of equal control density | −0.33 to −0.38 |
+     | Local ±250 kb surround | +0.08 to +0.16 |
+     | Unmarked reads treated as background | −0.57 |
+
+     The ESC value of −0.44 (Conway et al.'s Bap1-KO) uses the same comparator on which the cerebellum gives −0.001.
+   - **Hox clusters.** H2AK119ub share falls on every adult date (−0.63) and already at P12 (−0.45). Against their own ±250 kb surroundings only HoxA and HoxB still fall. RING1B falls −0.66 raw, mostly a library-wide loss of RING1B enrichment; beyond that loss it is −0.34. H3K27me3 share at Hox is unchanged (−0.07). Only two Hox genes are detected in nuclear RNA, at low, unchanged counts.
+   - **RING1B.** Its share changes follow each class's enrichment in controls. A limiting PRC1 pool and a weaker mutant immunoprecipitation both predict that pattern. After scaling, gained H2AK119ub sites gain RING1B (+0.40, 4/4 pairs), consistent with the manuscript's Figure S2E.
+4. **Unmarked chromatin has a reproducible, H2AK119ub-specific megabase pattern.**
+   - The share rises within about 20 kb of active elements and falls with distance from them, to −0.29 beyond 500 kb.
+   - 1 Mb maps agree between single collection dates (r 0.91–0.96), also when built from intergenic unmarked DNA alone (0.92–0.96).
+   - Losses are strongest in the B compartment and at chemosensory gene clusters. The strongest losses lie in poorly mappable DNA, and one same-date H3K27ac pair shares them.
+   - Density plus a background proxy explains 38–50% of the map. H3K27me1 from other animals moves the opposite way (r −0.60).
    - The pattern does **not** predict RNA changes independently of each gene's own changes. For genes without their own gained peak, the intergenic-map slope is −0.05 (SE 0.05).
-5. **The absolute amount of H2AK119ub per nucleus is unknown.** E. coli carry-over reads gave mutant minus control +0.23 log2 for H2AK119ub (95% CI −0.08 to +0.53). They gave −0.29 and −0.30 for H3K27me1, measured on other dates. Either input per reaction differs between genotypes or H3K27me1 itself changed. Either way the carry-over cannot calibrate. The single unquantified immunoblot cannot decide either.
+5. **The amount of H2AK119ub per nucleus is unknown.** The E. coli carry-over reads cannot calibrate it:
+   - mutant minus control was +0.23 for H2AK119ub (95% CI −0.08 to +0.53);
+   - it was −0.29 and −0.30 for H3K27me1, measured on other dates, so either input per reaction differs between genotypes or H3K27me1 itself changed;
+   - the single unquantified immunoblot cannot decide either.
 
 ## Why this question
 
@@ -60,7 +75,7 @@ In ESCs, spike-in calibrated studies found a genome-wide rise in which Polycomb 
 | Panel | Shows |
 |---|---|
 | A | Class effects on the depth scale and on the lab's scale. Dots are the four collection dates. |
-| B | Quiet chromatin by distance to the nearest control H3K27ac peak. |
+| B | Share change by distance to the nearest control H3K27ac peak, for all bins outside control H3K27me3 peaks and DiffBind H2AK119ub peaks. This includes active, flank and other control ub-peak bins at short distances. Beyond 5 kb the bins are unmarked chromatin. |
 | C | Domains minus each comparator, read from the underlying tables. |
 | D | Activity scaling at control H3K27ac elements. The level comes from one H3K27ac collection date and the H3K27ac change from the others. |
 
@@ -96,9 +111,9 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 ## What this changes in the lab's interpretation
 
 * **Figure 1 (H2AK119ub).** The Methods state that percentile normalization was applied to the tracks, the aggregate and metagene heatmaps and the edgeR/limma region quantitation behind the volcanoes (`repos/astra-sources/research/bap1-paper.md`, line 499). The lab's deepTools matrices for the ChromHMM-state and DiffBind up/down heatmaps were computed from these percentile-normalized tracks; their sample labels are `H2AK119ub{Ctrl,Mut}1–6`. Only the track version used for the 6 v 6 volcanoes is unverified, because those notebooks were not on EC2.
-  - *Heterochromatin (1J/1K).* On H3K27me3 regions the lab scale gives −0.45 by ratio of sums and the depth scale −0.15. Quiet windows behave alike (−0.46 and −0.15).
-  - *Gene bodies (1M/1N).* The per-gene median is −0.48 on the lab scale (87% of genes negative) and −0.20 on the depth scale (68% negative). The aggregate over all gene territory is −0.31 versus −0.01. The percentile scale roughly doubles the typical decrease and makes it near-universal; it does not create it.
-  - *Active sites (1G/1H).* The gain is real on the depth scale. On the lab scale it nearly vanishes at class level (+0.06) but survives at the strongest sites.
+  - *Heterochromatin (1J/1K), my reimplementation.* On H3K27me3 regions the lab scale gives −0.45 by ratio of sums and the depth scale −0.15. Unmarked windows behave alike (−0.46 and −0.15). Against unmarked windows of equal control density, H3K27me3 regions fall 0.33–0.38 further.
+  - *Gene bodies (1M/1N), my reimplementation.* The per-gene median is −0.48 on the lab scale (87% of genes negative) and −0.20 on the depth scale (68% negative). The aggregate over all gene territory is −0.31 versus −0.01. The percentile scale roughly doubles the typical decrease and makes it near-universal; it does not create it.
+  - *Active sites (1G/1H).* The gain is present relative to depth. On the lab scale it nearly vanishes at class level (+0.06) but survives at the strongest sites.
   - *Specificity.* A specific per-nucleus loss at heterochromatin is not established.
 * **"Neurons redistribute rather than accumulate."** Not established either way. Neither the blot nor the E. coli carry-over can resolve a change of this size.
 * **H3K27me3 and H3K27ac (Figures 2–3).** These tracks carry offsets of about +0.16 and +0.24 in mutants, so changes away from the strongest peaks look more positive on the lab scale. The numbers below are pooled over libraries ([table](investigations/ub_composition/results/lab_scale_other_marks.tsv)).
@@ -148,7 +163,7 @@ The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five r
 
 ## Next tests
 
-1. Spike-in calibrated CUT&RUN on counted nuclei, with replicate tubes per animal and a control mark in the same tubes, or quantitative H2AK119ub/H2A mass spectrometry.
+1. **Measure H2AK119ub per H2A and H3K27me3 per H3 in the same adult nuclei preparations used for CUT&RUN.** Use targeted mass spectrometry or replicated quantitative immunoblots with a dilution series. A ratio measured within one extract does not depend on nuclei recovery, so the lab's stated objection to spike-ins does not apply. Telling 0% from +12% at a between-animal CV of about 10% needs roughly 11–12 animals per genotype. Spike-in calibrated CUT&RUN on counted nuclei, with replicate tubes and a control mark in the same tubes, is the genomic complement.
 2. An IgG or no-antibody CUT&RUN from the same preparations. It would settle the signal-versus-background question behind finding 3.
 3. Recompute the Figure 1–3 differential panels with library-size or TMM normalization, and show unmarked chromatin beside every heterochromatin panel.
 4. Confirm the genotype of H2AK119ubLateCtrl3, which carries Cre transgene reads at mutant levels but has control-like chromatin.
