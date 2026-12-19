@@ -131,6 +131,16 @@ Methods, tables, every check and the agents' reports are in [the investigation R
   - H3K27me3 leaves Polycomb domains and rises at sites gaining H2AK119ub.
   - The Hox clusters lose H2AK119ub and RING1B but keep H3K27me3.
 
+## What is new relative to the literature
+
+A delegated scan opened 40 sources; see [literature/opus_novelty.md](literature/opus_novelty.md) for queries, access levels and citations.
+
+| Finding | Status |
+|---|---|
+| **1. Normalization** | The principle is established. Any relative normalization treats its reference set as unchanged, so a change in that set reappears as matching gains and losses elsewhere (Lovén et al. 2012; Egan et al. 2016; Reske et al. 2020). New here is the demonstration on these Bap1 data and on the lab's 99th-percentile scaling. |
+| **2. Gain scaled to activity** | Gains of H2AK119ub at active enhancers and promoters after BAP1 loss are already reported, categorically, in cell lines and ESCs (Wang et al. 2018; Campagne et al. 2019; Kolovos et al. 2020) and for the Bap1 cerebellum in a UCSD dissertation abstract. No source reported a gain graded by H3K27ac level and extending over kilobases. Fursova et al. 2021 (calibrated, ESCs) found smaller increases in transcribed states. That conflict is one reason to state this finding as a change in relative share until it is calibrated. |
+| **3. H3K27me3 and Hox** | H3K27me3 moving from Polycomb-high loci toward low-level sites after BAP1 loss is shown in ESCs and depends on PRC2.2 (Conway et al. 2021). The neuronal, in vivo version extends it. No report was found of BAP1 loss removing H2AK119ub and RING1B at the Hox clusters while H3K27me3 and silencing persist. Conway's ESC HOXA data go the other way. The pattern resembles Polycomb repression maintained without H2Aub (Pengelly et al. 2015; Illingworth et al. 2015). |
+
 ## The manuscript's defence of its scale, answered with the measurements here
 
 The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five reasons why the scaling did not produce the bidirectional changes.

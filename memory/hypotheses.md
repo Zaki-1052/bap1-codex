@@ -596,3 +596,8 @@ Opus took over after Astra's closing audit (commit `d125803`). Entries below are
   - the P12 fractions were not compared statistically.
 
   Its first proposed experiment, measuring H2AK119ub/H2A in the same nuclei by mass spectrometry or quantitative blots, avoids the lab's stated objection to spike-ins.
+- *Literature novelty scan (delegated, completed 13:38 UTC).* [Note](../literature/opus_novelty.md). 42 sources consulted, 40 opened.
+  - F1 is an established principle (Lovén 2012, Egan 2016, Reske 2020), applied here to these data.
+  - F2's categorical form is published (Wang 2018, Campagne 2019, Kolovos 2020, a UCSD dissertation abstract for the Bap1 cerebellum). The graded, kilobase-scale, activity-proportional form was not found, and calibrated ESC data (Fursova 2021) conflict with it.
+  - F3's redistribution is shown in ESCs (Conway 2021, PRC2.2). The Hox uncoupling (H2AK119ub and RING1B lost, H3K27me3 and silencing kept) was not found; Conway's ESC HOXA data go the other way.
+  - Process note: two of the agent's web queries included the PI's surname and "UC San Diego" with general topic words. No lab data or unpublished text was sent.
