@@ -21,7 +21,7 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
    - The gain rises with the element's control H3K27ac level, from +0.08 to +0.46 across deciles (level and H3K27ac change from different collection dates). The H3K27ac loss deepens in parallel, from −0.12 to −0.42.
    - The gain is nucleosomal, holds in every fragment-length class and extends 1–2 kb beyond accessible summits.
    - About half of it is present at P12. At the two measured ages there is no evidence that it precedes the H3K27ac loss: at the same elements P12 already shows 46% of the adult H2AK119ub gain and 33% of the H3K27ac loss. Two ages from different animals cannot order events within cells.
-3. **H3K27me3, not H2AK119ub, shows the clearest loss from Polycomb domains.**
+3. **H3K27me3 shows the clearest loss from Polycomb domains. For H2AK119ub the answer depends on the null model.**
    - **H3K27me3.** In adult mutants it leaves its own domains in all four pairs, −0.24 log2 (5 points of library share). There are three collection dates, and one pair is −0.01.
      - The loss holds under both null models: −0.29 against quiet chromatin and −0.21 after signal-fraction scaling.
      - It holds with region sets not called from the compared libraries: −0.32 with the lab's 2022 peak regions and −0.34 with P12 control peaks. Even mutant-defined peaks, which would bias toward mutants, give −0.17.
