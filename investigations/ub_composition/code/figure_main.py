@@ -72,13 +72,12 @@ esc = esc[(esc["mark"] == "ub") & (esc["mode"] == "all") & (esc["mask"] == "esc"
 kn = pd.read_csv(R + "other_assays/results/key_numbers.tsv", sep="\t")
 adj = kn[(kn.assay == "H2AK119ub_adult_reference") & (kn.quantity == "adj_me3_only")].iloc[0]
 rows = [
-    ("All quiet chromatin (dilution null)", (de.me3_only - de.quiet).to_numpy(), BLUE),
+    ("All unmarked chromatin", (de.me3_only - de.quiet).to_numpy(), BLUE),
     ("Quiet intergenic", (de.me3_only - de.quiet_inter).to_numpy(), BLUE),
     ("Quiet gene bodies", (de.me3_only - de.quiet_genic).to_numpy(), BLUE),
     ("Matched PC1 x distance, A", np.array([mc.loc["A(q3-4)", "min"], mc.loc["A(q3-4)", "mean"], mc.loc["A(q3-4)", "max"]]), AQUA),
     ("Matched PC1 x distance, B", np.array([mc.loc["B(q0-1)", "min"], mc.loc["B(q0-1)", "mean"], mc.loc["B(q0-1)", "max"]]), AQUA),
     ("Equal control density (held out)", np.r_[hd.diff_min.min(), hd.diff_mean.mean(), hd.diff_max.max()], AQUA),
-    ("Signal-fraction null (quiet = background)", np.array([adj["min"], adj["mean"], adj["max"]], dtype=float), AQUA),
     ("ESC Bap1-KO, all quiet (reference)", esc, GRAY),
 ]
 c = ax[1, 0]

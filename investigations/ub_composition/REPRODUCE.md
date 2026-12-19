@@ -43,6 +43,9 @@ $P -B code/hox_snr_check.py
 # 9. Megabase map refit with the gene's own peak term; uniform-background bound (O4)
 $P -B code/map_intergenic_rna_own.py
 for t in 0.45 0.55 0.65; do $P -B code/background_bound.py $t; done
+# 10. IgG background shape (O5) and background-reference checks
+$P -B code/igg_background.py
+$P -B code/background_reference.py
 ```
 
 Each delegated folder (`verify/`, `sensitivity/`, `esc_control/`, `lab_trace/`, `specific/`, `other_assays/`, `spike/`) has its own README with rerun commands, failed attempts and checks. The red-team review is in [../../reviews/opus_redteam/](../../reviews/opus_redteam/README.md). Logs for every primary step are in [logs/](logs/).

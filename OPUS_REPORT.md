@@ -42,7 +42,7 @@ All CUT&RUN numbers below are log2 mutant/control of a **share of each library's
      - The depth scale (−0.25) and the lab's percentile scale (−0.04) disagree. The percentile scale is anchored on domain peaks, and may be the closer of the two for this mark.
      - The fall is not concentrated in domains that lose H2AK119ub.
      - The manuscript already shows H3K27me3 following H2AK119ub at individual loci (Figures 3, 4M), and Astra found 1,897 small sub-peak increases. New here: the class-level view, the cross-animal comparison in pairs 3 and 4, and the robustness checks.
-   - **H2AK119ub.** In controls 49% of H2AK119ub reads lie in unmarked chromatin. Whether those reads are signal or background decides whether H3K27me3 domains lose H2AK119ub specifically. Domains minus each comparator:
+   - **H2AK119ub.** Whether H3K27me3 domains lose H2AK119ub specifically depends on the comparator:
 
      | Comparator | Domains minus comparator |
      |---|---:|
@@ -53,9 +53,12 @@ All CUT&RUN numbers below are log2 mutant/control of a **share of each library's
      | Same compartment and distance, B | +0.21 |
      | Unmarked chromatin of equal control density | −0.33 to −0.38 |
      | Local ±250 kb surround | +0.08 to +0.16 |
-     | Unmarked reads treated as background | −0.57 |
 
-     The ESC value of −0.44 (Conway et al.'s Bap1-KO) uses the same comparator on which the cerebellum gives −0.001. An upper bound on uniform background from the least-enriched well-mapped megabases is 40–60% of control reads ([O4](memory/hypotheses.md)). That is too loose to exclude the background reading.
+     - In controls 49% of H2AK119ub reads lie in unmarked chromatin, which is 70% of readable territory.
+     - Two cerebellar IgG tracks from 2023 (provenance unconfirmed) put 69% of their reads there and are within 0.95–1.37× territory in every class. A territory-shaped background is therefore a reasonable model.
+     - Background models do not settle the question. If unmarked reads are treated as pure background, domain signal per background read is the same in both genotypes (−0.004 log2). Any other background model adds an unknown ratio of background fractions between genotypes, which is the per-nucleus scale in another form.
+     - Expressed instead as the domains' share of the signal pool, background models give anything from −0.57 to +0.44, depending on the fractions assumed ([O5](memory/hypotheses.md)).
+     - The ESC value of −0.44 (Conway et al.'s Bap1-KO) uses the comparator on which the cerebellum gives −0.001.
    - **Hox clusters.** H2AK119ub share falls on every adult date (−0.63) and already at P12 (−0.45). Against their own ±250 kb surroundings only HoxA and HoxB still fall. RING1B falls −0.66 raw, mostly a library-wide loss of RING1B enrichment; beyond that loss it is −0.34. H3K27me3 share at Hox is unchanged (−0.07). Only two Hox genes are detected in nuclear RNA, at low, unchanged counts.
    - **RING1B.** Its share changes follow each class's enrichment in controls. A limiting PRC1 pool and a weaker mutant immunoprecipitation both predict that pattern. After scaling, gained H2AK119ub sites gain RING1B (+0.40, 4/4 pairs), consistent with the manuscript's Figure S2E.
 4. **Unmarked chromatin has a reproducible, H2AK119ub-specific megabase pattern.**
@@ -112,7 +115,7 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 | Intergenic map vs RNA, genes without own gained peak | −0.05 (SE 0.05) | No independent regional association |
 | Adult H3K27me3 share: domains / ub-up sites / active / quiet | −0.24 / +0.56 / +0.64 / +0.06 (domains −0.29 vs quiet, −0.21 scaled; 4 pairs, 3 dates) | Share changes robust to nulls and region sets; per-nucleus change unknown (ESC shares fall at flat calibrated levels) |
 | Adult H3K27me3 share, active sites gaining H2AK119ub vs without a call | +1.14 vs +0.48 (4/4 pairs; 2025-04-01 pairs +1.14/+0.99 vs +0.25/+0.40) | Scale-free; cross-animal in 2 pairs |
-| H2AK119ub domains minus comparator | −0.57 to +0.21 by comparator and null | Unresolved |
+| H2AK119ub domains minus comparator | −0.38 to +0.21 by comparator | Unresolved; background models reduce to the per-nucleus scale |
 | Hox, H2AK119ub / RING1B / H3K27me3 (adult shares) | −0.63 / −0.66 (−0.34 scaled) / −0.07 | Supported as shares |
 | RING1B after signal-fraction scaling: domains / Hox / ub-down / ub-up | −0.05 / −0.34 / −0.20 / +0.40 | Hox, down and up 4/4 pairs; two of four mutant libraries carry most of the raw difference |
 | E. coli calibration, H2AK119ub / H3K27me1 | +0.23 (CI −0.08, +0.53) / −0.29, −0.30 | Fails as calibration |
@@ -184,7 +187,7 @@ The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five r
 ## Next tests
 
 1. **Measure H2AK119ub per H2A and H3K27me3 per H3 in the same adult nuclei preparations used for CUT&RUN.** Use targeted mass spectrometry or replicated quantitative immunoblots with a dilution series. A ratio measured within one extract does not depend on nuclei recovery, so the lab's stated objection to spike-ins does not apply. Telling 0% from +12% at a between-animal CV of about 10% needs roughly 11–12 animals per genotype. Spike-in calibrated CUT&RUN on counted nuclei, with replicate tubes and a control mark in the same tubes, is the genomic complement.
-2. An IgG or no-antibody CUT&RUN from the same preparations. It would settle the signal-versus-background question behind finding 3.
+2. An IgG or no-antibody CUT&RUN processed beside each genotype's H2AK119ub libraries. It measures the shape of the background. Its amount per nucleus still needs a yield reference, such as a spike-in or the per-nucleus ratio in test 1.
 3. Recompute the Figure 1–3 differential panels with library-size or TMM normalization, and show unmarked chromatin beside every heterochromatin panel.
 4. Confirm the genotype of H2AK119ubLateCtrl3, which carries Cre transgene reads at mutant levels but has control-like chromatin.
 5. Test whether the H3K27me3 gain follows the H2AK119ub gain site by site, with both marks measured in the same animals. For finding 4, examine H3K9me3 or lamina profiles at the chemosensory clusters.
