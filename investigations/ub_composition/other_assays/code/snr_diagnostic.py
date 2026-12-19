@@ -11,7 +11,10 @@ Classes with R_c below the others lose specific signal beyond a uniform signal-t
 classes above gain. We report R_c for each class and log2(R_c / R_quiet), i.e. the change relative to
 the scaling implied by the quiet (background-dominated, depleted) class. Uniform territory background
 is an approximation: real CUT&RUN background is biased toward accessible, GC-rich, mappable DNA.
-Classes whose control share is within 20% of territory (|e - 1| < 0.2) have unstable ratios and are flagged.
+The diagnostic is read only for classes enriched in controls (enrichment over territory e >= 1.5). Classes with
+e < 1.5 are flagged 'unstable': near e = 1 the excess share is small relative to plausible errors in the
+uniform-background assumption, and for depleted classes (e < 1) the sign of adj is inverted (a depleted class
+moving toward territory gives R < 1). Raw log2 share ratios are the quantity to read for those classes.
 
 The same diagnostic is applied, read-only, to the primary's adult H2AK119ub shares for comparison.
 Under the alternative 'dilution' null (gains elsewhere take share), all non-gaining classes fall by
@@ -40,7 +43,7 @@ def unit_ratios(s, t, assay, unit):
             sc, sm = c[f"s_{k}"].mean(), m[f"s_{k}"].mean()
             r[f"e_ctrl_{k}"] = sc / t[k]
             r[f"R_{k}"] = (sm - t[k]) / (sc - t[k])
-            r[f"unstable_{k}"] = abs(sc / t[k] - 1) < 0.2
+            r[f"unstable_{k}"] = sc / t[k] < 1.5
         for k in CLASSES:
             r[f"adj_{k}"] = np.log2(r[f"R_{k}"] / r["R_quiet"]) if r[f"R_{k}"] > 0 and r["R_quiet"] > 0 else np.nan
         rows.append(r)

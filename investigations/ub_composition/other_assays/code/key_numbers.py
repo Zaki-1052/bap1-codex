@@ -43,6 +43,10 @@ def main():
                 on=["assay", "route", "unit"], how="left")
     E = E.rename(columns={"log2_share_ratio": "hox"})
     E["hox_minus_quiet"] = E.hox - E.quiet
+    # Differences between bound classes. NOT background-free: a uniform loss of library enrichment lowers
+    # the share of more-enriched classes more, so these contrasts follow control enrichment order. Use adj_* for that.
+    for c in ["ub_other", "ov_up", "bivalent", "ov_down", "hox"]:
+        E[f"{c}_minus_active"] = E[c] - E.active
     D = pd.read_csv(HERE / "results/snr_diagnostic.tsv", sep="\t")
     D = D[D.unit_type == "pair"].copy()
     D[["assay", "route"]] = D.assay.str.split("|", expand=True)

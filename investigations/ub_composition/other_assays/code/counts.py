@@ -84,7 +84,11 @@ def from_bam_samtools(path, labels, ovl, threads=2):
                                 "tlen": np.int64}, chunksize=5_000_000, engine="c")
     for ch in reader:
         n_rec += len(ch)
-        pre = ch.qname.str.split(".", n=1).str[0].value_counts()
+        # Accession prefix for SRA-style names (SRRxxxx.n); otherwise the instrument field before the first ':'.
+        # (A first version used the text before '.', which for Illumina names kept whole read names.)
+        q = ch.qname
+        pre = q.where(~q.str.startswith("SRR"), q.str.split(".", n=1).str[0])
+        pre = pre.where(pre.str.startswith("SRR"), pre.str.split(":", n=1).str[0]).value_counts()
         for k, v in pre.items():
             prefixes[k] = prefixes.get(k, 0) + int(v)
         n_rnext += int((ch.rnext != "=").sum())
