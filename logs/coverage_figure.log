@@ -1,0 +1,13 @@
+2026-12-19T00:56:33Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_support/figure.py 
+2f128c5b7c69d929d68ad4e3a6ac5c3789ad3fc372524044cf676e8fcb85bd48  research/investigations/evoc_support/figure.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/evoc_support/figure.py", line 91, in <module>
+    if __name__=='__main__':draw(*source())
+                                  ^^^^^^^^
+  File "/data2/codex/research/investigations/evoc_support/figure.py", line 24, in source
+    assert n.min()>0
+           ^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T00:56:37Z

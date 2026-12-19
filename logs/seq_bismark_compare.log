@@ -1,0 +1,28 @@
+2026-12-19T00:45:55Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/em_bismark.py 
+660a3afa8e20858f9c20e7b9fc7dd29da60f7f6df152a361792e487a9bee3f19  research/investigations/sequence/em_bismark.py
+        run                                                              bam                                                              log  paired  at_edge  measured  cg_raw
+SRR13360092 a83edd590508bd4b4a9273a02c85517f3e74385789452d7c01f078bebd53febc c2bfbaffb0a9d9a1b0a1b11506a25ee9a5b0f356c4b63ea870ba048751bc66e9     172        0       172    3327
+SRR16892995 aac8b4bc1be0c896a6453fd0817d9c58bb82bca923cdbd61d8ba377ca78c249c 669e19113d73a8a054839d9cbab2404444c0d3a83d780a4f9cd4a6aa49cf840d     350        1       349    6851
+          name  cg  opportunities  kept  fragments  strand_positions  fraction         run method_name method
+  phage_lambda   1           2410     0        159              1985  0.000000 SRR13360092      custom   main
+plasmid_puc19c   1             41    41          2                39  1.000000 SRR13360092      custom   main
+  phage_lambda   1           2393     0        154              1967  0.000000 SRR13360092     Bismark   main
+plasmid_puc19c   1             20    20          1                20  1.000000 SRR13360092     Bismark   main
+  phage_lambda   1           4620    84        295              3146  0.018182 SRR16892995      custom   main
+plasmid_puc19c   1            388   274         21               214  0.706186 SRR16892995      custom   main
+  phage_lambda   1           4656    84        298              3162  0.018041 SRR16892995     Bismark   main
+plasmid_puc19c   1            354   245         19               202  0.692090 SRR16892995     Bismark   main
+        run           name     status  spots  raw_cg
+SRR13360092   phage_lambda  left_only      5      42
+SRR13360092   phage_lambda right_only      1       1
+SRR13360092   phage_lambda       both    171    3305
+SRR13360092 plasmid_puc19c  left_only      1      24
+SRR13360092 plasmid_puc19c       both      1      21
+SRR16892995   phage_lambda  left_only      3      67
+SRR16892995   phage_lambda right_only      7     117
+SRR16892995   phage_lambda       both    322    6287
+SRR16892995 plasmid_puc19c  left_only      2      39
+SRR16892995 plasmid_puc19c       both     20     447
+exit 0 at 2026-12-19T00:45:59Z

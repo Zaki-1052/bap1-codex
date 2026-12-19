@@ -168,4 +168,5 @@ int main(int argc,char** argv){
     for(int i=0;i<4;i++)
         std::cout<<argv[4]<<'\t'<<n<<'\t'<<db[i].contig<<'\t'<<db[i].reverse<<'\t'
                  <<a1[i]<<'\t'<<a2[i]<<'\t'<<both[i]<<'\n';
+    return 0;
 }

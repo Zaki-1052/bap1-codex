@@ -1,0 +1,17 @@
+2026-12-19T00:02:23Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/gu_tissue.py tables 
+6a6f5654f737baf96b3a21d2e0e78c780295e783cc6b7f6296bb05a5d427fcd7  research/investigations/sequence/gu_tissue.py
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/sequence/gu_tissue.py", line 106, in <module>
+    elif a.mode=='tables':tables()
+                          ^^^^^^^^
+  File "/data2/codex/research/investigations/sequence/gu_tissue.py", line 24, in tables
+    file=fetch.get(src)
+         ^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ring_dna/references.py", line 23, in get
+    r.raise_for_status()
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://pmc-oa-opendata.s3.amazonaws.com/PMC9295050.1/NIHMS1820687-supplement-1820687_Sup_tables_1-2.xlsx
+exit 1 at 2026-12-19T00:02:25Z

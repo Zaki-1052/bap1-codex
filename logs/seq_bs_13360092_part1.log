@@ -1,0 +1,178 @@
+2026-12-19T00:36:57Z
+cwd /data2/codex
+run nice -n 4 bash research/investigations/sequence/bismark.sh SRR13360092 
+e37e8c27670581913a1b43e8ccaf542cf7bd754ffeb77055a961502e78e2963c  research/investigations/sequence/bismark.sh
++ case $1 in
++ run=SRR13360092
++ /data2/codex/work/environments/astra/bin/python /data2/codex/research/investigations/sequence/prefix_pairs.py SRR13360092
+Writing /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092 2000000
+1 53b102c3966bc9a03d6832ef87c926ee412479c539a098dfa627aa2557eb144b 652888896
+2 d5af7daa2a36f38cd1ebb6178c162d09ba959d2469b35c02c03556aef5146ba3 652888896
++ cd /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092
++ dest=/data2/codex/work/retained/sequence/bismark/SRR13360092
++ mkdir -p /data2/codex/work/retained/sequence/bismark/SRR13360092
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/emseq_env bismark --genome_folder /data2/codex/work/retained/sequence/controls_linear -X 950 --bam --output_dir /data2/codex/work/retained/sequence/bismark/SRR13360092 --temp_dir /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092 -1 SRR13360092_1.fq -2 SRR13360092_2.fq
+Bowtie 2 seems to be working fine (tested command 'bowtie2 --version' [2.3.5])
+Output format is BAM (default)
+Alignments will be written out in BAM format. Samtools found here: '/home/ubuntu/miniconda3/envs/emseq_env/bin/samtools'
+Reference genome folder provided is /data2/codex/work/retained/sequence/controls_linear/	(absolute path is '/data2/codex/work/retained/sequence/controls_linear/)'
+FastQ format assumed (by default)
+
+Input files to be analysed (in current folder '/data2/codex/work/scratch/sequence/gu/alignment/SRR13360092'):
+SRR13360092_1.fq
+SRR13360092_2.fq
+Library is assumed to be strand-specific (directional), alignments to strands complementary to the original top or bottom strands will be ignored (i.e. not performed!)
+Output will be written into the directory: /data2/codex/work/retained/sequence/bismark/SRR13360092/
+
+Using temp directory: /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092
+Temporary files will be written into the directory: /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/
+Setting parallelization to single-threaded (default)
+
+Summary of all aligner options:	-q --score-min L,0,-0.2 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 950
+Current working directory is: /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092
+
+Now reading in and storing sequence information of the genome specified in: /data2/codex/work/retained/sequence/controls_linear/
+
+chr phage_lambda (48502 bp)
+chr plasmid_puc19c (2686 bp)
+
+Single-core mode: setting pid to 1
+
+Paired-end alignments will be performed
+=======================================
+
+The provided filenames for paired-end alignments are SRR13360092_1.fq and SRR13360092_2.fq
+Input files are in FastQ format
+Writing a C -> T converted version of the input file SRR13360092_1.fq to /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_1.fq_C_to_T.fastq
+
+Created C -> T converted version of the FastQ file SRR13360092_1.fq (2000000 sequences in total)
+
+Writing a G -> A converted version of the input file SRR13360092_2.fq to /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_2.fq_G_to_A.fastq
+
+Created G -> A converted version of the FastQ file SRR13360092_2.fq (2000000 sequences in total)
+
+Input files are SRR13360092_1.fq_C_to_T.fastq and SRR13360092_2.fq_G_to_A.fastq (FastQ)
+Now running 2 instances of Bowtie 2 against the bisulfite genome of /data2/codex/work/retained/sequence/controls_linear/ with the specified options: -q --score-min L,0,-0.2 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 950
+
+Now starting a Bowtie 2 paired-end alignment for CTread1GAread2CTgenome (reading in sequences from /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_1.fq_C_to_T.fastq and /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_2.fq_G_to_A.fastq, with the options: -q --score-min L,0,-0.2 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 950 --norc))
+Found first alignment:
+SRR13360092.1/1	77	*	0	0	*	*	0	0	ANGAGTTTTAGAGTAGTTTAAAATTATTTTGTTAATTTTTGATTTTTTTTTTTTATTAATTAGTTAAAATATTGGTTAATTTGTTAATATTTGTGAAGAATGTAGAGTAGAAAGTTTTGTTTGAATTATTTTTATTTGAATTGAATAATAT	F#FFFFF:FFFFFFFFFFFFFFFFFFF::FFFFFFFFF:FF::FFFFFFFFFFF:FFFFFFFFFFFFFF:FF::F:FFFFFFFF,:F,:,FFFFF:FF:F,:,F,FFFF:::FF,FFF,FFF,FFFF,FFFFFFF::,:F,F:FFFFFFFF	YT:Z:UP
+SRR13360092.1/2	141	*	0	0	*	*	0	0	ATTCTAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAAAAAATTTTTAAATTTTTTCAATAACTTCCAAATAAAAAAAAAAATAAAAAAAAAACATTTTTTTCACCAAAAAAAATATAAAAAAAAAAACA	FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,:FF::F:,FFFF,FFFF,,F,,,,F:,,,,,,,,,,,F:,F,,F:FFF,FFF,:,F:,,F,:F,:,:F:,,,,,F,::,,F,F,:F,,,,FF,F,:F,,,:,	YT:Z:UP
+Now starting a Bowtie 2 paired-end alignment for CTread1GAread2GAgenome (reading in sequences from /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_1.fq_C_to_T.fastq and /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_2.fq_G_to_A.fastq, with the options: -q --score-min L,0,-0.2 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 950 --nofw))
+Found first alignment:
+SRR13360092.1/1	77	*	0	0	*	*	0	0	ANGAGTTTTAGAGTAGTTTAAAATTATTTTGTTAATTTTTGATTTTTTTTTTTTATTAATTAGTTAAAATATTGGTTAATTTGTTAATATTTGTGAAGAATGTAGAGTAGAAAGTTTTGTTTGAATTATTTTTATTTGAATTGAATAATAT	F#FFFFF:FFFFFFFFFFFFFFFFFFF::FFFFFFFFF:FF::FFFFFFFFFFF:FFFFFFFFFFFFFF:FF::F:FFFFFFFF,:F,:,FFFFF:FF:F,:,F,FFFF:::FF,FFF,FFF,FFFF,FFFFFFF::,:F,F:FFFFFFFF	YT:Z:UP
+SRR13360092.1/2	141	*	0	0	*	*	0	0	ATTCTAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAAAAAATTTTTAAATTTTTTCAATAACTTCCAAATAAAAAAAAAAATAAAAAAAAAACATTTTTTTCACCAAAAAAAATATAAAAAAAAAAACA	FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,:FF::F:,FFFF,FFFF,,F,,,,F:,,,,,,,,,,,F:,F,,F:FFF,FFF,:,F:,,F,:F,:,:F:,,,,,F,::,,F,F,:F,,,,FF,F,:F,,,:,	YT:Z:UP
+
+>>> Writing bisulfite mapping results to SRR13360092_1_bismark_bt2_pe.bam <<<
+
+
+Reading in the sequence files SRR13360092_1.fq and SRR13360092_2.fq
+Processed 1000000 sequence pairs so far
+2000000 reads; of these:
+  2000000 (100.00%) were paired; of these:
+    1999916 (100.00%) aligned concordantly 0 times
+    84 (0.00%) aligned concordantly exactly 1 time
+    0 (0.00%) aligned concordantly >1 times
+0.00% overall alignment rate
+2000000 reads; of these:
+  2000000 (100.00%) were paired; of these:
+    1999912 (100.00%) aligned concordantly 0 times
+    88 (0.00%) aligned concordantly exactly 1 time
+    0 (0.00%) aligned concordantly >1 times
+0.00% overall alignment rate
+Processed 2000000 sequence pairs so far
+Processed 2000000 sequences in total
+
+
+Successfully deleted the temporary files /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_1.fq_C_to_T.fastq and /data2/codex/work/scratch/sequence/gu/alignment/SRR13360092/SRR13360092_2.fq_G_to_A.fastq
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	2000000
+Number of paired-end alignments with a unique best hit:	172
+Mapping efficiency:	0.0%
+
+Sequence pairs with no alignments under any condition:	1999828
+Sequence pairs did not map uniquely:	0
+Sequence pairs which were discarded because genomic sequence could not be extracted:	0
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	88	((converted) top strand)
+GA/CT/CT:	0	(complementary to (converted) top strand)
+GA/CT/GA:	0	(complementary to (converted) bottom strand)
+CT/GA/GA:	84	((converted) bottom strand)
+
+Number of alignments to (merely theoretical) complementary strands being rejected in total:	0
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	13176
+
+Total methylated C's in CpG context:	23
+Total methylated C's in CHG context:	1
+Total methylated C's in CHH context:	1
+Total methylated C's in Unknown context:	0
+
+Total unmethylated C's in CpG context:	3304
+Total unmethylated C's in CHG context:	3438
+Total unmethylated C's in CHH context:	6409
+Total unmethylated C's in Unknown context:	0
+
+C methylated in CpG context:	0.7%
+C methylated in CHG context:	0.0%
+C methylated in CHH context:	0.0%
+Can't determine percentage of methylated Cs in Unknown context (CN or CHN) if value was 0
+
+
+Bismark completed in 0d 0h 5m 39s
+
+====================
+Bismark run complete
+====================
+
++ /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/emseq_env samtools quickcheck /data2/codex/work/retained/sequence/bismark/SRR13360092/SRR13360092_1_bismark_bt2_pe.bam
++ cat /data2/codex/work/retained/sequence/bismark/SRR13360092/SRR13360092_1_bismark_bt2_PE_report.txt
+Bismark report for: SRR13360092_1.fq and SRR13360092_2.fq (version: v0.24.2)
+Bismark was run with Bowtie 2 against the bisulfite genome of /data2/codex/work/retained/sequence/controls_linear/ with the specified options: -q --score-min L,0,-0.2 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 950
+Option '--directional' specified (default mode): alignments to complementary strands (CTOT, CTOB) were ignored (i.e. not performed)
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	2000000
+Number of paired-end alignments with a unique best hit:	172
+Mapping efficiency:	0.0% 
+Sequence pairs with no alignments under any condition:	1999828
+Sequence pairs did not map uniquely:	0
+Sequence pairs which were discarded because genomic sequence could not be extracted:	0
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	88	((converted) top strand)
+GA/CT/CT:	0	(complementary to (converted) top strand)
+GA/CT/GA:	0	(complementary to (converted) bottom strand)
+CT/GA/GA:	84	((converted) bottom strand)
+
+Number of alignments to (merely theoretical) complementary strands being rejected in total:	0
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	13176
+
+Total methylated C's in CpG context:	23
+Total methylated C's in CHG context:	1
+Total methylated C's in CHH context:	1
+Total methylated C's in Unknown context:	0
+
+Total unmethylated C's in CpG context:	3304
+Total unmethylated C's in CHG context:	3438
+Total unmethylated C's in CHH context:	6409
+Total unmethylated C's in Unknown context:	0
+
+C methylated in CpG context:	0.7%
+C methylated in CHG context:	0.0%
+C methylated in CHH context:	0.0%
+Can't determine percentage of methylated Cs in Unknown context (CN or CHN) if value was 0
+
+
+Bismark completed in 0d 0h 5m 39s
++ rm -- SRR13360092_1.fq SRR13360092_2.fq
+exit 0 at 2026-12-19T00:45:08Z

@@ -77,3 +77,7 @@ The [variant study](../investigations/variant/README.md) relates to Cole's inter
 ## The developmental DNA comparison
 
 [Acquisition, H3K4me3, RING1B and alternative explanations](acquisition.md) adds direct biochemical tests, normal maturation, enhancer silencing, promoter maps and conflicting evidence on the order of these changes. [Illustrative kinetics](../investigations/kinetics/README.md) draws on [rate and sequence references](kinetics.tsv), [stability](stability.tsv) and [DNMT3 substrate preferences](dnmt_sequence.tsv). Source tables from the enzyme studies are available for the [proposed sequence comparisons](../investigations/sequence/predictions.md).
+
+## Sequence, enzyme and reference controls
+
+[Primary sources and assessment](sequence.md) cover DNMT and TET sequence preferences, independent measures of 5hmCG and strand asymmetry, EM-seq controls, the NSD1 perturbation and the manufacturer and genome browser sources for GRCm38 patch coverage.

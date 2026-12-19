@@ -1,0 +1,33 @@
+2026-12-19T00:27:50Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/stream.py --slots prefix quarter half last_quarter --material cortex 
+d011544d15b06b40cc8b048f8a37bc83893daf6aae6d8c7e6b9355f57de5b849  research/investigations/sequence/stream.py
+roster 8 blocks ['prefix', 'quarter', 'half', 'last_quarter']
+checked SRR13360092_prefix
+checked SRR13360094_prefix
+checked SRR13360098_prefix
+checked SRR13360096_prefix
+checked SRR13360093_prefix
+checked SRR13360095_prefix
+2026-12-19T00:27:50.994302+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360099/SRR13360099 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360099 1 2000000 /data2/codex/work/scratch/sequence/gu/SRR13360099_prefix/raw
+2026-12-19T00:29:49.913822+00:00 SRR13360099_prefix status 0 0 elapsed 118.9
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR13360099 2000000   phage_lambda        0   100    94      91
+SRR13360099 2000000   phage_lambda        1    87    88      82
+SRR13360099 2000000 plasmid_puc19c        0     2     2       2
+SRR13360099 2000000 plasmid_puc19c        1     2     2       2
+2026-12-19T00:29:50.145178+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360097/SRR13360097 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360097 1 2000000 /data2/codex/work/scratch/sequence/gu/SRR13360097_prefix/raw
+2026-12-19T00:31:55.241680+00:00 SRR13360097_prefix status 0 0 elapsed 125.1
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR13360097 2000000   phage_lambda        0   109   110     103
+SRR13360097 2000000   phage_lambda        1   136   129     120
+SRR13360097 2000000 plasmid_puc19c        0     5     5       5
+SRR13360097 2000000 plasmid_puc19c        1     4     4       4
+2026-12-19T00:31:55.387930+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360092/SRR13360092 -T SEQUENCE -f tab -I -R 21036143-31036142 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360092 21036143 31036142 /data2/codex/work/scratch/sequence/gu/SRR13360092_quarter/raw
+2026-12-19T00:41:06.111494+00:00 SRR13360092_quarter status 0 0 elapsed 550.7
+        run    pairs           name  reverse  hit1  hit2  paired
+SRR13360092 10000000   phage_lambda        0   559   550     504
+SRR13360092 10000000   phage_lambda        1   523   508     466
+SRR13360092 10000000 plasmid_puc19c        0    21    16      15
+SRR13360092 10000000 plasmid_puc19c        1    10    10       8
+2026-12-19T00:41:06.442808+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360094/SRR13360094 -T SEQUENCE -f tab -I -R 52930721-62930720 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360094 52930721 62930720 /data2/codex/work/scratch/sequence/gu/SRR13360094_quarter/raw

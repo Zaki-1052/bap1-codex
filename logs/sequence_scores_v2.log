@@ -1,0 +1,21 @@
+2026-12-18T23:41:15Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/preferences.py 
+995279ec3bbadf0f8e0f198cdda14c4c03e741525f46c163622cfe3a667d8d58  research/investigations/sequence/preferences.py
+Gao rank audit [{'context': 'ATTCGATG', 'cited_rank': 131, 'supplement_rank': np.float64(266.0), 'figure1e_rank': np.float64(131.0), 'ratio_rank_rc': np.float64(308.0), 'figure1e_rank_rc': np.float64(551.0)}, {'context': 'AGGCGCCC', 'cited_rank': 4092, 'supplement_rank': np.float64(3938.0), 'figure1e_rank': np.float64(3810.0), 'ratio_rank_rc': np.float64(3962.0), 'figure1e_rank_rc': np.float64(4002.0)}]
+Ratios agree at tolerance 1e-8 0
+ratio Pearson r 0.9669404369102763
+TET fold ranges {'TM1': 22.318840468937886, 'TH1': 8.47450157471592, 'TM2': 68.94349807334913, 'TH2': 25.257138506053455}
+DNMT1 shape {1: 14, 2: 16, 3: 35, 4: 60, 5: 131}
+              A      B     TM     TH     E1     E2     D1     gc  extra_cg
+A         1.000 -0.021 -0.141 -0.174 -0.014 -0.072  0.107  0.023    -0.150
+B        -0.021  1.000  0.493  0.480  0.225  0.373  0.336 -0.252    -0.321
+TM       -0.141  0.493  1.000  0.981  0.819  0.905  0.351 -0.393    -0.337
+TH       -0.174  0.480  0.981  1.000  0.778  0.874  0.333 -0.325    -0.316
+E1       -0.014  0.225  0.819  0.778  1.000  0.974  0.159 -0.460    -0.206
+E2       -0.072  0.373  0.905  0.874  0.974  1.000  0.229 -0.461    -0.256
+D1        0.107  0.336  0.351  0.333  0.159  0.229  1.000 -0.449    -0.391
+gc        0.023 -0.252 -0.393 -0.325 -0.460 -0.461 -0.449  1.000     0.436
+extra_cg -0.150 -0.321 -0.337 -0.316 -0.206 -0.256 -0.391  0.436     1.000
+Risk one or both strands 28
+exit 0 at 2026-12-18T23:41:20Z

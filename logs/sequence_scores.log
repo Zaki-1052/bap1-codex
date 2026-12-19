@@ -1,0 +1,22 @@
+2026-12-18T23:40:51Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/preferences.py 
+4cc9bf6a08cc4eace42fb006a276060f51fff27d885e009bc88612096eb0a8ce  research/investigations/sequence/preferences.py
+Gao rank audit [{'context': 'ATTCGATG', 'cited_rank': 131, 'supplement_rank': np.float64(266.0), 'figure1e_rank': np.float64(131.0), 'ratio_rank_rc': np.float64(308.0), 'figure1e_rank_rc': np.float64(551.0)}, {'context': 'AGGCGCCC', 'cited_rank': 4092, 'supplement_rank': np.float64(3938.0), 'figure1e_rank': np.float64(3810.0), 'ratio_rank_rc': np.float64(3962.0), 'figure1e_rank_rc': np.float64(4002.0)}]
+Ratios agree at tolerance 1e-8 0
+ratio Pearson r 0.9669404369102763
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/sequence/preferences.py", line 223, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/investigations/sequence/preferences.py", line 186, in main
+    d=combined()
+      ^^^^^^^^^^
+  File "/data2/codex/research/investigations/sequence/preferences.py", line 144, in combined
+    a=enzymology()
+      ^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/sequence/preferences.py", line 75, in enzymology
+    assert (a.groupby(a.index.str[5]).A.mean().sort_values().index[-2:].sort_values()==['C','T']).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-18T23:40:54Z

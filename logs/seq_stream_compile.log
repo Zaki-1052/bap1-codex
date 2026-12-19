@@ -1,0 +1,9 @@
+2026-12-19T00:11:38Z
+cwd /data2/codex
+run g++ -O3 -std=c++17 -Wall -Wextra -I/data2/codex/work/environments/mariner_env/include research/investigations/sequence/stream_controls.cpp -L/data2/codex/work/environments/mariner_env/lib -Wl\,-rpath\,/data2/codex/work/environments/mariner_env/lib -lz -o /data2/codex/work/retained/sequence/gu/stream_controls 
+4f48a8ce68c360dadd0a6f1786000d0cc2be5f8666af1400efe9d4ab80f4196f  research/investigations/sequence/stream_controls.cpp
+research/investigations/sequence/stream_controls.cpp:7:10: fatal error: charconv: No such file or directory
+ #include <charconv>
+          ^~~~~~~~~~
+compilation terminated.
+exit 1 at 2026-12-19T00:11:38Z

@@ -1,0 +1,36 @@
+2026-12-19T00:44:05Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/stream.py --slots prefix quarter half last_quarter --material cortex 
+d011544d15b06b40cc8b048f8a37bc83893daf6aae6d8c7e6b9355f57de5b849  research/investigations/sequence/stream.py
+roster 8 blocks ['prefix', 'quarter', 'half', 'last_quarter']
+checked SRR13360092_prefix
+checked SRR13360094_prefix
+checked SRR13360098_prefix
+checked SRR13360096_prefix
+checked SRR13360093_prefix
+checked SRR13360095_prefix
+checked SRR13360099_prefix
+checked SRR13360097_prefix
+checked SRR13360092_quarter
+2026-12-19T00:44:06.775487+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360094/SRR13360094 -T SEQUENCE -f tab -I -R 52930721-62930720 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360094 52930721 62930720 /data2/codex/work/scratch/sequence/gu/SRR13360094_quarter/raw
+2026-12-19T00:52:58.892393+00:00 SRR13360094_quarter status 0 0 elapsed 532.1
+        run    pairs           name  reverse  hit1  hit2  paired
+SRR13360094 10000000   phage_lambda        0   456   449     421
+SRR13360094 10000000   phage_lambda        1   476   473     422
+SRR13360094 10000000 plasmid_puc19c        0     9     9       9
+SRR13360094 10000000 plasmid_puc19c        1    21    21      19
+2026-12-19T00:52:59.144315+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360098/SRR13360098 -T SEQUENCE -f tab -I -R 66672001-76672000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360098 66672001 76672000 /data2/codex/work/scratch/sequence/gu/SRR13360098_quarter/raw
+2026-12-19T01:01:42.722724+00:00 SRR13360098_quarter status 0 0 elapsed 523.6
+        run    pairs           name  reverse  hit1  hit2  paired
+SRR13360098 10000000   phage_lambda        0   564   557     522
+SRR13360098 10000000   phage_lambda        1   510   509     473
+SRR13360098 10000000 plasmid_puc19c        0     9     9       8
+SRR13360098 10000000 plasmid_puc19c        1     5     6       5
+2026-12-19T01:01:42.975178+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360096/SRR13360096 -T SEQUENCE -f tab -I -R 63301847-73301846 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360096 63301847 73301846 /data2/codex/work/scratch/sequence/gu/SRR13360096_quarter/raw
+2026-12-19T01:10:49.469340+00:00 SRR13360096_quarter status 0 0 elapsed 546.5
+        run    pairs           name  reverse  hit1  hit2  paired
+SRR13360096 10000000   phage_lambda        0   653   651     610
+SRR13360096 10000000   phage_lambda        1   624   607     559
+SRR13360096 10000000 plasmid_puc19c        0    15    15      14
+SRR13360096 10000000 plasmid_puc19c        1    10    12       9
+2026-12-19T01:10:49.845921+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13360093/SRR13360093 -T SEQUENCE -f tab -I -R 41377745-51377744 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR13360093 41377745 51377744 /data2/codex/work/scratch/sequence/gu/SRR13360093_quarter/raw

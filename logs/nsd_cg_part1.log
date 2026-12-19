@@ -1,0 +1,11 @@
+2026-12-19T01:08:30Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/inside_genes/nsd_get.py CG 
+b19ee22a52c22c371596befd1fe00ab2b1152ead69c6c925fd7c5e8d344ef408  research/investigations/inside_genes/nsd_get.py
+['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '5', '--retry-connrefused', '--continue-at', '-', '--connect-timeout', '30', '--max-time', '3600', '--output', '/data2/codex/work/downloads/inside_genes/GSE212845_nsd1_ncko_3rep_CG_merge.partial', 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212845/suppl/GSE212845_nsd1_ncko_3rep_CG_merge.bw']
+['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '5', '--retry-connrefused', '--continue-at', '-', '--connect-timeout', '30', '--max-time', '3600', '--output', '/data2/codex/work/downloads/inside_genes/GSE212845_nsd1_ncwt_3rep_CG_merge.partial', 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212845/suppl/GSE212845_nsd1_ncwt_3rep_CG_merge.bw']
+GSE212845_nsd1_ncko_3rep_CG_merge.bw [('chr1', 197195432), ('chr10', 129993255), ('chr11', 121843856), ('chr12', 121257530)] {'version': 4, 'nLevels': 10, 'nBasesCovered': 41583921, 'minVal': 0, 'maxVal': 0, 'sumData': 23785637, 'sumSquared': 19507451}
+3436 examples ((3000573, 3000574, 0.9883922934532166), (3000574, 3000575, 0.6588671207427979), (3000725, 3000726, 0.988486111164093), (3000726, 3000727, 0.32940152287483215))
+GSE212845_nsd1_ncwt_3rep_CG_merge.bw [('chr1', 197195432), ('chr10', 129993255), ('chr11', 121843856), ('chr12', 121257530)] {'version': 4, 'nLevels': 10, 'nBasesCovered': 41680393, 'minVal': 0, 'maxVal': 0, 'sumData': 23873527, 'sumSquared': 19504219}
+3432 examples ((3000573, 3000574, 0.329491525888443), (3000574, 3000575, 0.9882996678352356), (3000725, 3000726, 0.3293699026107788), (3000726, 3000727, 0.3293699026107788))
+exit 0 at 2026-12-19T01:08:53Z

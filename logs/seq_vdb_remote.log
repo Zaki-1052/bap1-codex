@@ -1,0 +1,14 @@
+2026-12-19T00:10:21Z
+cwd /data2/codex
+run bash research/investigations/sequence/remote_probe.sh 
+d641e955bcb8e993bc9f4678414c6b08897e0365ad5dc73b493da304ac1d6f6b  research/investigations/sequence/remote_probe.sh
++ timeout 270s /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16892995/SRR16892995 -T SEQUENCE -f tab -I -R 1-250000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading
++ awk '-F\t' '{if (NF != 3 || $1 != NR || length($2)!=302 || length($3)!=302) bad++} END {print NR, bad+0; if (NR != 250000 || bad) exit 1}'
+250000 0
+
+real	0m37.834s
+user	0m13.800s
+sys	0m1.306s
++ du -sh /data2/codex/work/scratch/sequence/vdb_probe
+4.0K	/data2/codex/work/scratch/sequence/vdb_probe
+exit 0 at 2026-12-19T00:10:59Z

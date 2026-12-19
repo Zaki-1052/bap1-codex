@@ -1,0 +1,43 @@
+2026-12-18T23:43:54Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/lambda_control.py 
+376184b7caee4c2f454f0888fc7649edebea2df5f93112db6cce5c8312cb8876  research/investigations/sequence/lambda_control.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+explicit fixed-intercept WLS verified (225, 9) (225, 5) 7
+          sample_id  raw_calls  at4_and_7  mod_at4_and_7    raw_M    raw_H  raw_total  m_check  h_specificity  total_check  m_report  h_report  total_report
+   evoC-Bap1-ctrl-F     395977         90              0 0.985125 0.002732   0.988944 0.986421       0.997265     0.989169  0.986421  0.997265      0.989169
+evoC-Bap1-ctrl-F-B2     397978         96              0 0.981062 0.004729   0.986944 0.982432       0.995266     0.987182  0.982432  0.995266      0.987182
+   evoC-Bap1-ctrl-M     398490         61              0 0.985666 0.002665   0.989377 0.986850       0.997332     0.989529  0.986850  0.997332      0.989529
+evoC-Bap1-ctrl-M-B2     396224         72              0 0.981384 0.003808   0.986386 0.982736       0.996187     0.986566  0.982736  0.996187      0.986566
+    evoC-Bap1-mut-F     397552         75              0 0.985833 0.002727   0.989808 0.987251       0.997270     0.989994  0.987251  0.997270      0.989994
+ evoC-Bap1-mut-F-B2     398127         76              1 0.981413 0.004614   0.987167 0.982721       0.995381     0.987353  0.982721  0.995381      0.987353
+    evoC-Bap1-mut-M     398402         70              0 0.984960 0.002957   0.989046 0.986247       0.997040     0.989220  0.986247  0.997040      0.989220
+ evoC-Bap1-mut-M-B2     395912         80              0 0.981180 0.004602   0.986808 0.982386       0.995393     0.987007  0.982386  0.995393      0.987007
+strand  model feature response  control   mutant     all8   delta      lo     hi  min_pair  max_pair  n_dyad
+  dyad common       A        H  -0.0070  -0.0051  -0.0060  0.0019 -0.0276 0.0315   -0.0221    0.0199    3110
+  dyad common       A        M   0.0109   0.0123   0.0116  0.0014 -0.0526 0.0554   -0.0439    0.0303    3110
+  dyad common       A    depth  -0.4328  -0.4414  -0.4371 -0.0086 -0.3132 0.2961   -0.2160    0.2315    3110
+  dyad common       A    total  -0.0002  -0.0001  -0.0002  0.0000 -0.0597 0.0598   -0.0331    0.0451    3110
+  dyad common       A  untyped  -0.0041  -0.0074  -0.0057 -0.0033 -0.0097 0.0032   -0.0060    0.0027    3110
+  dyad common       B        H   0.0182   0.0303   0.0242  0.0121 -0.0315 0.0557   -0.0109    0.0514    3110
+  dyad common       B        M  -0.0448  -0.0379  -0.0413  0.0069 -0.0982 0.1121   -0.0816    0.0785    3110
+  dyad common       B    depth  -0.3426  -0.2865  -0.3146  0.0561 -1.0202 1.1325   -0.8549    0.7155    3110
+  dyad common       B    total  -0.0160   0.0076  -0.0042  0.0236 -0.0465 0.0936   -0.0177    0.0853    3110
+  dyad common       B  untyped   0.0106   0.0152   0.0129  0.0046 -0.0055 0.0147   -0.0020    0.0125    3110
+  dyad common      TM        H  -0.0355  -0.0452  -0.0404 -0.0097 -0.0373 0.0180   -0.0243    0.0116    3110
+  dyad common      TM        M   0.0570   0.0596   0.0583  0.0025 -0.0862 0.0912   -0.0582    0.0768    3110
+  dyad common      TM    depth  -1.0229  -1.0958  -1.0593 -0.0729 -0.7804 0.6346   -0.5919    0.4491    3110
+  dyad common      TM    total   0.0174   0.0016   0.0095 -0.0157 -0.0862 0.0547   -0.0557    0.0470    3110
+  dyad common      TM  untyped  -0.0041  -0.0127  -0.0084 -0.0086 -0.0182 0.0010   -0.0166   -0.0023    3110
+  dyad common      gc        H   0.0184   0.0211   0.0198  0.0026 -0.0187 0.0240   -0.0130    0.0191    3110
+  dyad common      gc        M  -0.0080  -0.0296  -0.0188 -0.0216 -0.0797 0.0365   -0.0572    0.0113    3110
+  dyad common      gc    depth  -0.4453  -0.2439  -0.3446  0.2014 -0.2298 0.6326    0.0402    0.6066    3110
+  dyad common      gc    total   0.0099  -0.0052   0.0024 -0.0151 -0.0657 0.0354   -0.0449    0.0169    3110
+  dyad common      gc  untyped  -0.0005   0.0034   0.0014  0.0038 -0.0133 0.0210   -0.0069    0.0186    3110
+  dyad  level    mean        H   0.3519   0.3752   0.3636  0.0232 -0.0323 0.0788   -0.0041    0.0715    3110
+  dyad  level    mean        M  98.2970  98.2979  98.2975  0.0010 -0.1057 0.1076   -0.0710    0.0892    3110
+  dyad  level    mean    depth 129.8780 129.8197 129.8489 -0.0583 -0.6310 0.5144   -0.5283    0.3271    3110
+  dyad  level    mean    total  98.7619  98.7873  98.7746  0.0254 -0.0656 0.1163   -0.0330    0.1020    3110
+  dyad  level    mean  untyped   0.1130   0.1142   0.1136  0.0012 -0.0239 0.0263   -0.0208    0.0135    3110
+exit 0 at 2026-12-18T23:44:00Z

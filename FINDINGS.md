@@ -19,6 +19,12 @@ The same two sets have different levels in a separate seven-week cerebellum stud
 
 **A limitation of a timing argument.** In the normal-loss group adult mutants have more 5hmCG than controls at either sampled age. A [two-step model](investigations/kinetics/README.md) permits an unobserved 5hmCG maximum between these ages. It predicts 21.56% in held-out adult mutants versus 22.33% observed, much closer than the straight-line value of 17.55%. It misses systematically by acetylation state. This is an illustration of what the two endpoints cannot identify. A [separate TET perturbation](investigations/tet_reference/README.md) produces a local similarity in Purkinje cells but transfers poorly to individual loci in the Bap1 system.
 
+## Which CpGs respond within a region?
+
+At sites with less H3K27ac in adult mutants, the [DNMT3A sequence-preference study](investigations/sequence/README.md) initially gave opposing relationships. Where modified CG normally falls, the genotype effect was 0.95 point greater per SD of substrate preference. Where it normally rises, the effect was 0.29 point smaller. Closer comparison of positions with similar levels in control DNA changed this. A model that uses one sex's DNA pools to help account for the other sex's measurement error and allows nonlinear dependence on control modification gives **+0.82 and +0.91**. A separate calculation tests a common proportional change in the odds of modification within a region. Here too, both directions show a relative excess at favored CpGs. These are small effects. Sequence terms add only about 0.6–1.4% of the initial within-window cross-pool covariance to prediction in these two groups. The [support and sensitivity checks](investigations/sequence/methods.md) matter for interpretation. This does not establish which enzyme changed its location or activity.
+
+In the [25 kb comparison inside 1,352 expressed genes](investigations/inside_genes/README.md), DNA changes on the two sides selected for relatively high and low H3K36me2 response are very similar. The difference of genotype effects is −0.04 point [−0.15,+0.07] for the total, +0.18 [0.09,0.27] for the 5hmCG share. Other balancing choices can reverse the sign of the total. These are highly modified gene bodies, which may conceal a more restricted regulatory effect.
+
 ## A subset that fails to acquire normal DNA modification
 
 Among 756 adult RING1B gain summits, 143–145 lie in a low-modification region at P12 that is no longer classified as low in adults. I defined the regions on separate control DNA and swapped the control halves. In the remaining samples, total modified CG rises from 13.32% to 40.38% in controls and from 13.92% to 26.71% in mutants. The direct difference in changes is **−14.27 points** [−16.72,−11.82] across chromosome omissions. Both 5mCG and 5hmCG are lower in the adult mutants. This group contributes about 58% of the mean net loss at all RING1B gains. The original hypothesis of an effect concentrated at the boundaries of large methylation valleys was a poor description. Most of the affected regions are smaller.
@@ -132,6 +138,14 @@ In the pooled adult EM-seq tracks, modified CAC rises at **7,395/7,518** GST gai
 Thirty-three mutant evoC reads carry shared junctions. The same junctions occur in ten mutant ATAC and H3K27ac libraries and none of ten controls. Excluding both strands of eight overlapping CpG pairs reduces a 13.28-point EM-seq control discrepancy to 0.82 points. The earlier argument that a control explains the evoC CH difference loses nearly all support. The genomic non-CG measurements still need caution. The DNA source remains unresolved.
 
 [Read-level analysis](investigations/assay_qc/README.md) · [Control figure](investigations/assay_qc/spike_in.pdf) · [Before and after regression](investigations/assay_qc/regression_check.pdf) · [Supporting non-CG and recombinant MeCP2-GST work](investigations/noncg/README.md)
+
+## Coverage failure at some of the lab's genes
+
+![Large losses of evoC coverage at FIX patches](investigations/evoc_support/figures/patches.png)
+
+Across 11,084 Auts2 CpGs there are just 21 usable calls across all eight adult evoC libraries. The Rims1 and Nrxn2 bodies also lack interpretable coverage. An [independent coverage audit](investigations/evoc_support/README.md) finds that 216 of 415 gene intervals with CpGs but no single position covered in all pools overlap FIX patches at a CpG. These three genes are in that group. Reference handling is strongly implicated. This limitation applies to CG inference in particular regions. [Removing all tested intervals touching FIX patches](investigations/evoc_support/impact.md) changes the adult peak odds ratio for gains in all modified CG from 3.776 to 3.774. The other intervals were already absent.
+
+There is also [a separate concern involving a published cortical comparison](investigations/sequence/em_check.md). I recovered far fewer of the expected methylated control calls in sorted neuronal nuclei than in whole-cortex EM-seq libraries in the Gu et al. study. Differences between the two series track flanking preferences in the mouse DNA too. I put less weight on precise methylation magnitudes and sequence effects from that sorted group. The independent Li et al. WGBS data and the whole-cortex Gu series continue to support a DNA response to Dnmt3a loss at cerebellar sites of interest. The full control investigation is still underway.
 
 ## 6. Corrections to review before using existing results
 

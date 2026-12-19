@@ -1,0 +1,19 @@
+2026-12-19T00:53:17Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/evoc_support/impact.py 
+0e957ce74c3cbba4afc15d51a642218983294630836c503073361ea21448787a  research/investigations/evoc_support/impact.py
+          denominator  all_missing  no3  few  direct
+affected                                            
+False           20464          199  184  519   20265
+True              250          216  214  228      34
+source peaks 40497 overlap 8
+      label mark direction  n_target  n_ref  n_call  n_call_ref  n_any  n_any_ref     OR     lo     hi   diff  diff_lo  diff_hi
+        all  hmc K119ub_Up     16471  19085    2374        1683   9346       9969 1.7413 1.4997 2.0217 0.5202   0.3476   0.6929
+exclude_FIX  hmc K119ub_Up     16470  19079    2374        1683   9346       9966 1.7408 1.4991 2.0214 0.5203   0.3476   0.6929
+        all   mc K119ub_Up     16471  19085    4968        2243  10781       8592 3.2429 2.9724 3.5381 2.6747   2.4285   2.9209
+exclude_FIX   mc K119ub_Up     16470  19079    4967        2243  10780       8590 3.2411 2.9706 3.5362 2.6735   2.4273   2.9198
+        all modc K119ub_Up     16471  19085    5467        2219  12134       9126 3.7762 3.3775 4.2219 3.2025   2.9911   3.4139
+exclude_FIX modc K119ub_Up     16470  19079    5466        2219  12133       9123 3.7742 3.3754 4.2200 3.2014   2.9897   3.4131
+source genes 20109 overlap 32
+matched all 17 original gene/peak totals, direct Tabix library checks 384 distinct regions 21
+exit 0 at 2026-12-19T00:53:29Z

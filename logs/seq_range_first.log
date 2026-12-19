@@ -1,0 +1,13 @@
+2026-12-19T00:12:51Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/stream.py --slots prefix --only SRR16892995 
+d011544d15b06b40cc8b048f8a37bc83893daf6aae6d8c7e6b9355f57de5b849  research/investigations/sequence/stream.py
+roster 1 blocks ['prefix']
+2026-12-19T00:12:52.621199+00:00 /home/ubuntu/miniconda3/bin/conda run --no-capture-output --prefix /home/ubuntu/miniconda3/envs/te_analysis vdb-dump https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16892995/SRR16892995 -T SEQUENCE -f tab -I -R 1-2000000 -C 'READ,(INSDC:quality:text:phred_33)QUALITY' --output-buffer-size 8388608 --disable-multithreading | /data2/codex/work/retained/sequence/gu/stream_controls /data2/codex/repos/mariner_hi-c/biomodal/emseq/EM-seq/assets/methylation_controls.fa SRR16892995 1 2000000 /data2/codex/work/scratch/sequence/gu/SRR16892995_prefix/raw
+2026-12-19T00:14:34.481812+00:00 SRR16892995_prefix status 0 0 elapsed 101.9
+        run   pairs           name  reverse  hit1  hit2  paired
+SRR16892995 2000000   phage_lambda        0   185   184     164
+SRR16892995 2000000   phage_lambda        1   179   176     161
+SRR16892995 2000000 plasmid_puc19c        0     5     5       5
+SRR16892995 2000000 plasmid_puc19c        1    19    18      17
+exit 0 at 2026-12-19T00:14:34Z

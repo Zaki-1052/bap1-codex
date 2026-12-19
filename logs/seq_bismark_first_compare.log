@@ -1,0 +1,18 @@
+2026-12-19T00:38:28Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/sequence/em_bismark.py --runs SRR16892995 
+660a3afa8e20858f9c20e7b9fc7dd29da60f7f6df152a361792e487a9bee3f19  research/investigations/sequence/em_bismark.py
+        run                                                              bam                                                              log  paired  at_edge  measured  cg_raw
+SRR16892995 aac8b4bc1be0c896a6453fd0817d9c58bb82bca923cdbd61d8ba377ca78c249c 669e19113d73a8a054839d9cbab2404444c0d3a83d780a4f9cd4a6aa49cf840d     350        1       349    6851
+          name  cg  opportunities  kept  fragments  strand_positions  fraction         run method_name method
+  phage_lambda   1           4620    84        295              3146  0.018182 SRR16892995      custom   main
+plasmid_puc19c   1            388   274         21               214  0.706186 SRR16892995      custom   main
+  phage_lambda   1           4656    84        298              3162  0.018041 SRR16892995     Bismark   main
+plasmid_puc19c   1            354   245         19               202  0.692090 SRR16892995     Bismark   main
+        run           name     status  spots  raw_cg
+SRR16892995   phage_lambda  left_only      3      67
+SRR16892995   phage_lambda right_only      7     117
+SRR16892995   phage_lambda       both    322    6287
+SRR16892995 plasmid_puc19c  left_only      2      39
+SRR16892995 plasmid_puc19c       both     20     447
+exit 0 at 2026-12-19T00:38:32Z

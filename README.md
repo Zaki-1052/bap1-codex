@@ -9,6 +9,10 @@ Start with the [figure and observed pools](investigations/acquisition/figures/ag
 
 At peaks where H2AK119ub and RING1B both increase, normal activity distinguishes opposite DNA responses. [The measured distributions](investigations/ring_dna/figures/dual_gains.pdf) and [the matched comparisons](investigations/ring_dna/README.md) qualify a simple coupling between ubiquitination and methylation. The [H3K4me3 increase at distant elements](investigations/acquisition/activation.md) extends beyond those peaks. [A reference masking issue](investigations/masking/README.md) prompted a new read analysis.
 
+**Which CpGs gain more modification?** The [neighboring CpG study](investigations/sequence/README.md) detects a small preference for DNMT3A-favored sequences where H3K27ac falls. Allowing for the underlying amount of modified DNA changes the apparent relationship. [Within one long gene](investigations/inside_genes/README.md), the segments with the largest and smallest H3K36me2 responses have nearly identical mean changes in total modified CG.
+
+**Check coverage before interpreting Auts2, Rims1 or Nrxn2.** The [coverage figure](investigations/evoc_support/figures/patches.pdf) and [count audit](investigations/evoc_support/README.md) show a near-total loss of evoC measurements in their gene bodies at reference patch alignments. The [other lab's sorted cortical EM-seq data](investigations/sequence/em_check.md) have a separate concern about recovery of the methylated control. Broader validation is underway.
+
 Start with the [scientific findings](FINDINGS.md). The strongest current observations and qualifications are here.
 
 1. **Which genes switch?** [Gene trajectories](investigations/progression/README.md) · [Figure](investigations/progression/figures/acetylation_outcomes.pdf) · [New counts](investigations/counts/README.md) · [Opposition to normal development](investigations/progression/age.md)

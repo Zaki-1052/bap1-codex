@@ -1,0 +1,10 @@
+2026-12-19T00:11:49Z
+cwd /data2/codex
+run g++ -O3 -std=c++17 -Wall -Wextra -I/data2/codex/work/environments/mariner_env/include research/investigations/sequence/stream_controls.cpp -L/data2/codex/work/environments/mariner_env/lib -Wl\,-rpath\,/data2/codex/work/environments/mariner_env/lib -lz -o /data2/codex/work/retained/sequence/gu/stream_controls 
+cf4fae8c425b3a3f018d8aee0155194b35f0c66b2afeec8f8696d800e3be9605  research/investigations/sequence/stream_controls.cpp
+In file included from research/investigations/sequence/stream_controls.cpp:5:0:
+research/investigations/sequence/check_em.cpp: In function ‘int partial_reader_main(int, char**)’:
+research/investigations/sequence/check_em.cpp:171:1: warning: no return statement in function returning non-void [-Wreturn-type]
+ }
+ ^
+exit 0 at 2026-12-19T00:11:53Z
