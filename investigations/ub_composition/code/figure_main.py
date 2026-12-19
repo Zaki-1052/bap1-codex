@@ -18,7 +18,7 @@ T = "/data2/codex/research/investigations/temporal_order/results/"
 BLUE, ORANGE, AQUA, GRAY, INK, INK2 = "#257de0", "#f47230", "#00b894", "#9a9a9a", "#191919", "#666666"
 plt.rcParams.update({"font.size": 8, "axes.edgecolor": "#bdbdbd", "axes.labelcolor": INK, "xtick.color": INK2,
                      "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False, "font.family": "DejaVu Sans"})
-fig, ax = plt.subplots(2, 2, figsize=(10, 7.6))
+fig, ax = plt.subplots(2, 2, figsize=(10.8, 7.8))
 
 # A
 L = pd.read_csv(R + "results/lab_scale_effects.tsv", sep="\t")
@@ -67,15 +67,19 @@ de = pd.read_csv(R + "results/date_effects.tsv", sep="\t")
 de = de[de.mark == "H2AK119ubLate"]
 hd = pd.read_csv(R + "lab_trace/results/heldout_density_summary.tsv", sep="\t")
 hd = hd[(hd.comparison == "me3_all vs quiet_strict5") & hd.decile.isin([4, 5, 6])]
+esc = pd.read_csv(R + "esc_control/results/contrasts.tsv", sep="\t")
+esc = esc[(esc["mark"] == "ub") & (esc["mode"] == "all") & (esc["mask"] == "esc") & (esc["contrast"] == "me3_only-quiet")].estimate.to_numpy()
+kn = pd.read_csv(R + "other_assays/results/key_numbers.tsv", sep="\t")
+adj = kn[(kn.assay == "H2AK119ub_adult_reference") & (kn.quantity == "adj_me3_only")].iloc[0]
 rows = [
-    ("All quiet chromatin", (de.me3_only - de.quiet).to_numpy(), BLUE),
+    ("All quiet chromatin (dilution null)", (de.me3_only - de.quiet).to_numpy(), BLUE),
     ("Quiet intergenic", (de.me3_only - de.quiet_inter).to_numpy(), BLUE),
     ("Quiet gene bodies", (de.me3_only - de.quiet_genic).to_numpy(), BLUE),
     ("Matched PC1 x distance, A", np.array([mc.loc["A(q3-4)", "min"], mc.loc["A(q3-4)", "mean"], mc.loc["A(q3-4)", "max"]]), AQUA),
     ("Matched PC1 x distance, B", np.array([mc.loc["B(q0-1)", "min"], mc.loc["B(q0-1)", "mean"], mc.loc["B(q0-1)", "max"]]), AQUA),
     ("Equal control density (held out)", np.r_[hd.diff_min.min(), hd.diff_mean.mean(), hd.diff_max.max()], AQUA),
-    ("Local surround +/-250 kb", np.array([0.08, 0.12, 0.16]), AQUA),
-    ("ESC Bap1-KO, all quiet (reference)", np.array([-0.427, -0.452]), GRAY),
+    ("Signal-fraction null (quiet = background)", np.array([adj["min"], adj["mean"], adj["max"]], dtype=float), AQUA),
+    ("ESC Bap1-KO, all quiet (reference)", esc, GRAY),
 ]
 c = ax[1, 0]
 for i, (lab, v, col) in enumerate(rows):
@@ -92,22 +96,41 @@ c.set_yticks(range(len(rows)), [r[0] for r in rows])
 c.invert_yaxis()
 c.set_xlabel("Domains minus comparator, log2 mutant/control share")
 c.set_title("C  Domain 'loss' depends on the comparator", loc="left", fontsize=9, color=INK)
-c.text(0.01, -0.17, "Blue dots: dates. Aqua: mean and range over dates or splits. Gray: two ESC pairs (positive control).",
+c.text(0.01, -0.17, "Blue dots: dates. Aqua: mean and range over dates, splits or pairs. Gray: two ESC pairs (positive control).",
        transform=c.transAxes, fontsize=6.5, color=INK2)
 
-# D
-S = pd.read_csv(T + "level_strata.tsv", sep="\t")
-S = S[S.stratifier == "ctrl_ac_level"].groupby("q")[["ub_eff_heldout", "ac_eff"]].mean()
+# D  stratify by control H3K27ac level from one ac collection date; measure ub (all ub dates) and ac (other ac dates)
+PC = pd.read_csv(T + "peak_counts.tsv.gz", sep="\t", index_col=0)
+LB = pd.read_csv(T + "libraries.tsv", sep="\t", dtype={"date": str})
+EE = pd.read_csv(T + "element_effects.tsv.gz", sep="\t", index_col=0)
+EE = EE[EE.base_ok]
+cpm = (PC.loc[EE.index] + 0.5) / LB.set_index("name").readable_total * 1e6
+def eff(names):
+    s_ = LB[LB.name.isin(names)]; v = []
+    for _, g_ in s_.groupby("date"):
+        if set(g_.genotype) != {"ctrl", "mut"}: continue
+        v.append(np.log2(cpm[g_[g_.genotype == "mut"].name].mean(axis=1)) - np.log2(cpm[g_[g_.genotype == "ctrl"].name].mean(axis=1)))
+    return pd.concat(v, axis=1).mean(axis=1)
+acL = LB[(LB.mark == "ac") & (LB.age == "adult")]; ubL = LB[(LB.mark == "ub") & (LB.age == "adult")]
+ub_all = eff(list(ubL.name))
+curves = []
+for dsel in sorted(acL.date.unique()):
+    lvl = np.log2(cpm[acL[(acL.date == dsel) & (acL.genotype == "ctrl")].name].mean(axis=1))
+    q = pd.qcut(lvl, 10, labels=False)
+    ac_h = eff(list(acL[acL.date != dsel].name))
+    curves.append(pd.DataFrame({"q": q, "ub": ub_all, "ac": ac_h}).groupby("q").mean())
+S = sum(curves) / len(curves)
+S.to_csv(R + "results/figure_panelD.tsv", sep="\t")
 d = ax[1, 1]
-d.plot(S.index + 1, S.ub_eff_heldout, color=BLUE, lw=2, marker="o", ms=4, label="H2AK119ub (held-out dates)")
-d.plot(S.index + 1, S.ac_eff, color=ORANGE, lw=2, marker="o", ms=4, label="H3K27ac (all dates)")
+d.plot(S.index + 1, S.ub, color=BLUE, lw=2, marker="o", ms=4, label="H2AK119ub")
+d.plot(S.index + 1, S.ac, color=ORANGE, lw=2, marker="o", ms=4, label="H3K27ac (held-out dates)")
 d.axhline(0, color=GRAY, lw=0.8)
 d.set_xticks(range(1, 11))
-d.set_xlabel("Decile of control H3K27ac at the element (1 = lowest)")
+d.set_xlabel("Control H3K27ac decile (1 = lowest)")
 d.set_ylabel("log2 mutant / control share")
 d.set_title("D  Gain scales with element activity", loc="left", fontsize=9, color=INK)
 d.legend(frameon=False, fontsize=7, loc="lower left")
-d.text(0.01, 0.95, "19,050 control H3K27ac elements", transform=d.transAxes, fontsize=6.5, color=INK2)
+d.text(0.01, 0.95, "19,050 elements; level from 1 ac date, 3 splits", transform=d.transAxes, fontsize=6.5, color=INK2)
 fig.tight_layout(h_pad=2.6, w_pad=2.2)
 for ext in ["pdf", "png"]:
     fig.savefig(R + f"figures/ub_composition_main.{ext}", dpi=200)

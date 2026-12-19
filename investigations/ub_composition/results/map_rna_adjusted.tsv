@@ -1,0 +1,6 @@
+model	n	ub_map_coef	se	own_any_coef
+ub_map + loglen + logbm	19457	-0.21816011722812706	0.024163328013922777	
+ub_map + loglen + logbm + np.log1p(n_ac) + np.log1p(n_ubup)	19457	-0.15065226327602438	0.04345370503930832	
+ub_map + loglen + logbm + np.log1p(n_ac) + np.log1p(n_ubup) + adult_ctrl + adult_change	19457	-0.27866441919291285	0.03668401765691539	
+ub_map + loglen + logbm + np.log1p(n_ac) + np.log1p(n_ubup) + adult_ctrl + adult_change + own_any	19457	-0.27493255125385735	0.038008653034711	-0.138164415258032
+ub_map + loglen + logbm + np.log1p(n_ac) + np.log1p(n_ubup) + adult_ctrl + adult_change + own_any + C(chrom)	19457	-0.26057758262230046	0.04103368372271334	-0.14217558911062803
