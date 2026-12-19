@@ -1,0 +1,9 @@
+ctrl readable signal 1321934100.0
+[urlOpen] Couldn't open /media/rs_256/pearson_corr/IgG_aligned_reads_mut.bw for reading
+[urlOpen] Couldn't open /media/rs_256/pearson_corr/IgG_aligned_reads_mut.bw for reading
+[pyBwOpen] bw is NULL!
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ub_composition/code/igg_background.py", line 23, in <module>
+    bw = pyBigWig.open(f"/media/rs_256/pearson_corr/IgG_aligned_reads_{g}.bw")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Received an error during file opening! Unknown error during file opening.
