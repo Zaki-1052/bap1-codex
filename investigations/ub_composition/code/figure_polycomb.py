@@ -41,9 +41,9 @@ def other(assay):
     out["hox"] = hox[hox.assay == assay].log2_share_ratio.to_numpy()
     return out
 
-panels = [("A  Adult H2AK119ub (6 pairs)", adult_ub(), BLUE), ("B  P12 H2AK119ub (4 pairs)", other("H2AK119ub_P12"), BLUE),
-          ("C  Adult RING1B (4 pairs, raw shares)", other("RING1B_adult"), AQUA), ("D  Adult H3K27me3 (4 pairs)", other("H3K27me3_adult"), ORANGE),
-          ("E  P12 H3K27me3 (4 pairs)", other("H3K27me3_P12"), ORANGE)]
+panels = [("A  Adult H2AK119ub (6 pairs, raw shares)", adult_ub(), BLUE), ("B  P12 H2AK119ub (4 pairs, raw shares)", other("H2AK119ub_P12"), BLUE),
+          ("C  Adult RING1B (4 pairs, raw shares)", other("RING1B_adult"), AQUA), ("D  Adult H3K27me3 (4 pairs, raw shares)", other("H3K27me3_adult"), ORANGE),
+          ("E  P12 H3K27me3 (4 pairs, raw shares)", other("H3K27me3_P12"), ORANGE)]
 fig, ax = plt.subplots(2, 3, figsize=(11.5, 6.8))
 rows = []
 for k, (title, data, col) in enumerate(panels):

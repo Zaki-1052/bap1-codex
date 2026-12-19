@@ -71,7 +71,7 @@ In ESCs, spike-in calibrated studies found a genome-wide rise in which Polycomb 
 [PDF](investigations/ub_composition/figures/polycomb_classes.pdf) · [Code](investigations/ub_composition/code/figure_polycomb.py) · [Data](investigations/ub_composition/results/figure_polycomb_data.tsv).
 - **A–E.** Class shares by assay; dots are same-date pairs. RING1B is shown as raw shares; [other_assays/](investigations/ub_composition/other_assays/README.md) gives its signal-fraction-scaled values.
 - **F.** Adult H3K27me3 domain loss with region sets not called from the compared libraries.
-- **P12 versus adult at Hox.** At P12, H3K27me3 also falls at Hox (−0.42) and in domains (−0.34). In adults it is retained at Hox (−0.07).
+- **P12 H3K27me3.** These libraries show a weak-IP pattern: quiet chromatin +0.20 while every bound class falls. After signal-fraction scaling, Hox H3K27me3 is still lower at P12 (−0.27, 4/4 pairs, −0.10 to −0.48), while adult Hox H3K27me3 is unchanged (−0.02). The cohorts differ, so recovery with age cannot be inferred ([check](investigations/ub_composition/results/hox_snr_check.tsv)).
 
 ## Findings in detail
 
@@ -95,7 +95,7 @@ Methods, tables, every check and the agents' reports are in [the investigation R
 
 ## What this changes in the lab's interpretation
 
-* **Figure 1 (H2AK119ub).** The lab's deepTools matrices for the ChromHMM-state and DiffBind up/down aggregate heatmaps, the Figure 1I/1L panel types, were computed from these percentile-normalized tracks. Their sample labels are `H2AK119ub{Ctrl,Mut}1–6`. The inputs to the limma volcanoes (1G/1J/1M) are unknown; the 6 v 6 notebooks were not on EC2.
+* **Figure 1 (H2AK119ub).** The Methods state that percentile normalization was applied to the tracks, the aggregate and metagene heatmaps and the edgeR/limma region quantitation behind the volcanoes (`repos/astra-sources/research/bap1-paper.md`, line 499). The lab's deepTools matrices for the ChromHMM-state and DiffBind up/down heatmaps were computed from these percentile-normalized tracks; their sample labels are `H2AK119ub{Ctrl,Mut}1–6`. Only the track version used for the 6 v 6 volcanoes is unverified, because those notebooks were not on EC2.
   - *Heterochromatin (1J/1K).* On H3K27me3 regions the lab scale gives −0.45 by ratio of sums and the depth scale −0.15. Quiet windows behave alike (−0.46 and −0.15).
   - *Gene bodies (1M/1N).* The per-gene median is −0.48 on the lab scale (87% of genes negative) and −0.20 on the depth scale (68% negative). The aggregate over all gene territory is −0.31 versus −0.01. The percentile scale roughly doubles the typical decrease and makes it near-universal; it does not create it.
   - *Active sites (1G/1H).* The gain is real on the depth scale. On the lab scale it nearly vanishes at class level (+0.06) but survives at the strongest sites.
@@ -115,6 +115,18 @@ Methods, tables, every check and the agents' reports are in [the investigation R
   - H2AK119ub moves toward active elements in proportion to their activity, and H3K27ac falls at the same elements; both changes are present by P12.
   - H3K27me3 leaves Polycomb domains and rises at sites gaining H2AK119ub.
   - The Hox clusters lose H2AK119ub and RING1B but keep H3K27me3.
+
+## The manuscript's defence of its scale, answered with the measurements here
+
+The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five reasons why the scaling did not produce the bidirectional changes.
+
+| Manuscript argument | What the data here show |
+|---|---|
+| Scaling factors were small, "generally requiring corrections of less than 10%". | The runs were chained, so the last run's factors hide earlier ones. Its only RPKM inputs were the 2025-05-14 libraries, whose mutants were divided by 1.16–1.20 more than their same-date controls. The cumulative mutant offset relative to depth is −0.276 log2 (17%) on average and −0.435 (26%) on 2024-01-03. ([trace](investigations/ub_composition/lab_trace/README.md)) |
+| Total H2Aub was unchanged on the immunoblot. | One unquantified blot cannot resolve a 17–26% difference. It also does not favour any particular normalization. ([red team](reviews/opus_redteam/README.md)) |
+| A single genome-wide factor cannot produce concordant, locus-specific changes. | True for contrasts between loci within one library. But a single factor moves the genotype difference of every class by the same amount. On the H2AK119ub scale every class without gains turns negative, including chromatin with no mark. The sign of a class-level change can depend on the scale: H3K27me3 at its own domains is −0.25 relative to depth and −0.04 on the lab scale. |
+| DiffBind on unnormalized BAMs recovered the same directions. | DiffBind's default library-size normalization is the depth scale used here. On it, H3K27me3-only domains (−0.165) and quiet chromatin (−0.164) fall alike. The down set is selected on decrease. Held out, a same-size bottom tail measures −0.35 beyond the block, versus −0.57 for the same-size tail of quiet windows. ([specific](investigations/ub_composition/specific/README.md)) |
+| Loci that lost H2Aub also lost Ring1B (S2C); H2Aub decreases coincided with H3K27me3 decreases and H3K27ac increases (4M). | Supported at the Hox clusters and DiffBind-down sites: RING1B −0.34 and −0.20 after signal-fraction scaling, 4/4 pairs. Not supported for H3K27me3-only domains as a class (−0.05). Adult H3K27me3 is lost from domains under both nulls, consistent with 4M. |
 
 ## Assessment of Astra's main claims (my judgment; not tested by new analysis)
 

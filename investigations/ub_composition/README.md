@@ -100,3 +100,16 @@ Sources: [date effects](results/date_effects.tsv) · [library shares](results/li
 2. Quantitative immunoblot or mass spectrometry of H2AK119ub/H2A with replicates able to detect a 10–15% change.
 3. An IgG or no-antibody CUT&RUN from the same preparations, to measure the background component that shares cannot separate.
 4. H3K9me3 profiles, or lamina association, at the chemosensory clusters that lose H2AK119ub share.
+
+## Superseded statements in delegated reports
+
+The agents' README files are kept as written. These statements in them were later revised. The [hypothesis register](../../memory/hypotheses.md) records each revision and its reason.
+
+| Folder | Statement | Current reading |
+|---|---|---|
+| [other_assays/](other_assays/README.md) | Adult H3K27me3: "the diffuse spread into quiet chromatin that a pervasive, ESC-like redistribution would predict is not seen" | Withdrawn. The domain-minus-quiet contrast resembles the ESC value (−0.52, −0.25), and a flat quiet share cannot exclude a per-nucleus rise. |
+| [lab_trace/](lab_trace/README.md), [esc_control/](esc_control/README.md) | The pervasive (ESC-like) prediction "failed" or the "pervasive prediction failed still stands" | Withdrawn. Shares cannot test a pervasive rise. |
+| [reviews/opus_redteam/](../../reviews/opus_redteam/README.md) | The E. coli carry-over "points the other way" from the lab scale (+0.50 per date) | Superseded. The H3K27me3 control mark gave −0.29/−0.30, so equal input between genotypes fails and the carry-over cannot calibrate either scale. |
+| [sensitivity/](sensitivity/README.md) | "Interpretation": H2AK119ub share is redistributed toward neighbourhoods of active elements and diluted far from them | Kept as an observation on the depth scale only; no absolute claim. |
+| early O1 notes in the register | "The non-gaining genome moves as a block" | Withdrawn; quiet chromatin follows distance, compartment and density. |
+| O3 follow-up in the register | Megabase map predicts RNA independently of genes' own peaks | Withdrawn after the own-peak refit (−0.05, SE 0.05). |

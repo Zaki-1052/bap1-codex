@@ -1,6 +1,6 @@
 # Opus 5.5 overnight handoff
 
-**Status: IN PROGRESS (consolidated; holding for replies until final handoff ~19:00–20:00 UTC).** Last update 2026-12-19 12:56 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
+**Status: IN PROGRESS (consolidated; holding for replies until final handoff ~19:00–20:00 UTC).** Last update 2026-12-19 13:02 UTC. Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`.
 
 ## Takeover reconciliation (09:54 UTC)
 
@@ -20,6 +20,10 @@ Entry points: `OPUS_REPORT.md`, `investigations/ub_composition/README.md`, `.../
 3. Adult H3K27me3 lost from Polycomb domains under both nulls and independent region sets (−0.32/−0.34; mutant-defined −0.17); gains at ub-up and active sites; lab scale hides it (−0.04). ub domain specificity unresolved (−0.001 to −0.57 by null). Hox: ub and RING1B down, H3K27me3 kept, no Hox RNA change.
 4. Reproducible ub-specific megabase pattern in quiet chromatin; no independent regional link to RNA (−0.05, SE 0.05, genes without own peak).
 5. Absolute scale unknown; E. coli carry-over fails (ub +0.23, me1 −0.29/−0.30).
+
+## Advice availability
+
+Fable 5.2 answered all six primary consultations (log: `reviews/opus_fable/README.md`). The ESC-control subagent reported its own advisor call rate-limited; other delegated agents' advisor use is in their READMEs.
 
 ## Unresolved objections
 

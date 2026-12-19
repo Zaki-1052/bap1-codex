@@ -35,6 +35,13 @@ $P -B code/map_rna.py; $P -B code/map_rna_adjusted.py; $P -B code/map_intergenic
 (cd ../temporal_order && $P -B code/temporal.py && $P -B code/p12_by_date.py && $P -B code/level_strata.py && $P -B code/summit_profiles.py)
 # 7. Main figure
 $P -B code/figure_main.py
+# 8. Adult H3K27me3: realignment from public FASTQs (other_assays/code/align_me3.py; outputs were moved to
+#    work/retained/opus/fragments_me3_adult/), peak-selection check, Hox scaling check and Polycomb figure
+$P -B code/me3_selection_check.py
+$P -B code/figure_polycomb.py
+$P -B code/hox_snr_check.py
+# 9. Megabase map refit with the gene's own peak term
+$P -B code/map_intergenic_rna_own.py
 ```
 
 Each delegated folder (`verify/`, `sensitivity/`, `esc_control/`, `lab_trace/`, `specific/`, `other_assays/`, `spike/`) has its own README with rerun commands, failed attempts and checks. The red-team review is in [../../reviews/opus_redteam/](../../reviews/opus_redteam/README.md). Logs for every primary step are in [logs/](logs/).

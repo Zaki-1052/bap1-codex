@@ -7,7 +7,7 @@ Region sets (each minus control active classes, i.e. bins labelled active or biv
   me3late2022 : 220310index29H3K27me3LatePeakRegions_subtracted.bed (2022 experiment)
 Quiet reference = label classes quiet_inter + quiet_genic (control-defined, >=5 kb from any control peak).
 Per collection date: log2 mutant/control share in region set minus same for quiet.
-Fragments: adult H3K27me3 realigned by the other_assays agent (work/scratch/opus/other_assays/fragments/SRR*.parquet).
+Fragments: adult H3K27me3 realigned by the other_assays agent (code/align_me3.py there), retained in work/retained/opus/fragments_me3_adult/.
 """
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 CH = [f"chr{i}" for i in range(1, 20)]; BIN = 50
@@ -36,7 +36,7 @@ META = pd.read_csv("/data2/codex/research/investigations/fragments/results/publi
 META = META[META.public_name.str.startswith("H3K27me3Late")]
 rows = []
 for _, r in META.iterrows():
-    t = pq.read_table(f"/data2/codex/work/scratch/opus/other_assays/fragments/{r.run_accession}.parquet").to_pandas()
+    t = pq.read_table(f"/data2/codex/work/retained/opus/fragments_me3_adult/{r.run_accession}.parquet").to_pandas()
     t = t[t.mapq >= 30].drop_duplicates(["ch", "left", "span"])
     cnt = {k: 0 for k in SETS}; quiet = 0; readable = 0
     for ch, s in t.groupby("ch"):
