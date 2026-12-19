@@ -2,6 +2,8 @@
 
 **Status: COMPLETE (23:05 UTC, December 19, 2026).** Primary Opus session `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. No jobs running. No further work scheduled.
 
+**Reopened 23:20 UTC for one bounded extension (A22, the unused 260522 PRC2/PRC1 panel; [hypotheses A22](memory/hypotheses.md)).** Stop rule: one pre-stated table (or stop at the IP-quality gate), the two documented loose ends, re-mark COMPLETE, one reply in the thread of `1797721460.017269`.
+
 ## Start here
 
 - **[OPUS_REPORT.md](OPUS_REPORT.md).** Findings sorted by how they survive (every scale / scale-dependent / withdrawn / unknown), plus what the closing audit found in the lab's and Astra's analyses.
