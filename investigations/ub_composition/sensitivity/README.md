@@ -1,6 +1,8 @@
 <!-- research/investigations/ub_composition/sensitivity/README.md -->
 # Sensitivity of the adult H2AK119ub whole-library composition result
 
+> **Read first (added by primary Opus, December 19, 2026, 23:25 UTC).** This delegated report is kept as written. Several of its statements were later revised or withdrawn; the replacements, with sources, are listed in [Superseded statements in delegated reports](../README.md#superseded-statements-in-delegated-reports) (2 rows for this folder). The current reading is in [../README.md](../README.md) and [OPUS_REPORT.md](../../../OPUS_REPORT.md).
+
 Delegated analysis for primary Opus, 2026-12-19 10:15–11:20 UTC. Builds on [../code/composition.py](../code/composition.py) and [../code/summarize.py](../code/summarize.py). Their outputs in [../results/](../results/) and `labels_50bp.npz` were not modified; sha256 was rechecked.
 
 ## Answer in brief
