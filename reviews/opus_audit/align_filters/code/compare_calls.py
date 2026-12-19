@@ -7,7 +7,9 @@
 2. Call validation: emulated FDR<0.05 calls at Q15 against the lab's FDR<0.05 calls (by coordinates).
 3. Filter effects: for each setting, calls, up/down, overlap with the Q15 emulation and with the lab
    calls, sign agreement of log2FC with Q15 among sites called in both, and Spearman of log2FC.
-Usage: python compare_calls.py PREFIX LIBTABLE LAB_RESULTS LAB_NORMCOUNTS|- OUT_PREFIX
+Usage: python compare_calls.py PREFIX LIBTABLE LAB_RESULTS LAB_NORMCOUNTS|- OUT_PREFIX [SETTINGS REF [DESEQ_PREFIX]]
+  SETTINGS comma list (default Q0,...,Q30D), REF the reference setting (default Q15),
+  DESEQ_PREFIX where the *_deseq_<setting>.tsv.gz files are (default PREFIX)
 """
 import sys
 
@@ -17,7 +19,9 @@ from scipy.stats import pearsonr, spearmanr
 
 prefix, libtable, lab_res, lab_norm, outp = sys.argv[1:6]
 libs = pd.read_csv(libtable, sep="\t")
-SET = ["Q0", "Q10", "Q15", "Q30", "Q0D", "Q15D", "Q30D"]
+SET = sys.argv[6].split(",") if len(sys.argv) > 6 else ["Q0", "Q10", "Q15", "Q30", "Q0D", "Q15D", "Q30D"]
+REF = sys.argv[7] if len(sys.argv) > 7 else "Q15"
+DPREF = sys.argv[8] if len(sys.argv) > 8 else prefix
 lines = []
 
 
@@ -71,9 +75,9 @@ say(f"lab calls on uncounted (unplaced-contig) sites: {int(((lab_call != 0) & ~s
 
 res = {}
 for s in SET:
-    d = pd.read_csv(f"{prefix}_deseq_{s}.tsv.gz", sep="\t").set_index("site").reindex(sites.site)
+    d = pd.read_csv(f"{DPREF}_deseq_{s}.tsv.gz", sep="\t").set_index("site").reindex(sites.site)
     res[s] = d
-ref = res["Q15"]
+ref = res[REF]
 ref_call = np.where(ref.padj < 0.05, np.sign(ref.log2FC), 0)
 rows = []
 for s in SET:
@@ -82,17 +86,17 @@ for s in SET:
     both_ref = (call != 0) & (ref_call != 0)
     both_lab = (call != 0) & (lab_call != 0)
     rows.append({"setting": s, "n_calls": int((call != 0).sum()), "n_up": int((call > 0).sum()), "n_down": int((call < 0).sum()),
-                 "calls_shared_with_Q15": int(both_ref.sum()),
-                 "jaccard_vs_Q15": both_ref.sum() / ((call != 0) | (ref_call != 0)).sum(),
-                 "sign_disagree_vs_Q15": int((both_ref & (call != ref_call)).sum()),
+                 "calls_shared_with_ref": int(both_ref.sum()),
+                 "jaccard_vs_ref": both_ref.sum() / ((call != 0) | (ref_call != 0)).sum(),
+                 "sign_disagree_vs_ref": int((both_ref & (call != ref_call)).sum()),
                  "calls_shared_with_lab": int(both_lab.sum()),
                  "jaccard_vs_lab": both_lab.sum() / ((call != 0) | (lab_call != 0)).sum(),
                  "sign_disagree_vs_lab": int((both_lab & (call != lab_call)).sum()),
-                 "lost_vs_Q15": int(((ref_call != 0) & (call == 0)).sum()),
-                 "gained_vs_Q15": int(((ref_call == 0) & (call != 0)).sum()),
-                 "spearman_lfc_vs_Q15": spearmanr(d.log2FC, ref.log2FC, nan_policy="omit")[0],
+                 "lost_vs_ref": int(((ref_call != 0) & (call == 0)).sum()),
+                 "gained_vs_ref": int(((ref_call == 0) & (call != 0)).sum()),
+                 "spearman_lfc_vs_ref": spearmanr(d.log2FC, ref.log2FC, nan_policy="omit")[0],
                  "spearman_lfc_vs_labFold": spearmanr(d.log2FC, lab.Fold, nan_policy="omit")[0],
-                 "median_abs_lfc_change_vs_Q15": float(np.nanmedian(np.abs(d.log2FC - ref.log2FC)))})
+                 "median_abs_lfc_change_vs_ref": float(np.nanmedian(np.abs(d.log2FC - ref.log2FC)))})
 t = pd.DataFrame(rows)
 t.round(4).to_csv(f"{outp}_calls_by_setting.tsv", sep="\t", index=False)
 say(t.round(3).to_string())

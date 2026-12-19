@@ -1,0 +1,18 @@
+sites counted: 17153 of 17176 (unplaced-contig sites dropped)
+  column  pearson_r  median_ratio  implied_size_factor  frac_within_0.5pct  frac_within_5pct  frac_sites_zero_mine  libsize_Q15  emulated_size_factor
+0  ctrl1        1.0        1.8579               0.5382              0.7391            0.9929                0.0001   19993546.0                1.0765
+1   mut1        1.0        1.6784               0.5958              0.8705            0.9892                0.0002   22132680.0                1.1916
+2  ctrl2        1.0        1.8951               0.5277              0.8855            0.9946                0.0001   19601413.0                1.0554
+3   mut2        1.0        2.5131               0.3979              0.8804            0.9902                0.0001   14781336.0                0.7958
+4  ctrl3        1.0        1.5464               0.6467              0.8878            0.9878                0.0001   24021878.0                1.2934
+5   mut3        1.0        3.4053               0.2937              0.8649            0.9844                0.0000   10908311.0                0.5873
+WARNING: 1 count-table sites absent from the lab results table: [{'chrom': 'chrUn_JH584304', 'start': 33862, 'end': 33874}]; treated as not called
+lab: 17176 sites, 1850 FDR<0.05 (789 up, 1061 down)
+lab calls on uncounted (unplaced-contig) sites: 1
+  setting  n_calls  n_up  n_down  calls_shared_with_ref  jaccard_vs_ref  sign_disagree_vs_ref  calls_shared_with_lab  jaccard_vs_lab  sign_disagree_vs_lab  lost_vs_ref  gained_vs_ref  spearman_lfc_vs_ref  spearman_lfc_vs_labFold  median_abs_lfc_change_vs_ref
+0    Q0x2     1612   703     909                   1608           0.872                     0                   1606           0.865                     0          232              4                0.999                    0.992                         0.009
+1   Q15x2     1840   784    1056                   1840           1.000                     0                   1824           0.977                     0            0              0                1.000                    0.992                         0.000
+2   Q30x2     1874   796    1078                   1836           0.978                     0                   1830           0.966                     0            4             38                0.999                    0.992                         0.001
+3   Q0Dx2     1121   557     564                   1013           0.520                     0                   1014           0.518                     0          827            108                0.947                    0.938                         0.087
+4  Q15Dx2     1280   631     649                   1138           0.574                     0                   1140           0.573                     0          702            142                0.947                    0.938                         0.084
+5  Q30Dx2     1297   634     663                   1146           0.576                     0                   1148           0.574                     0          694            151                0.947                    0.937                         0.084

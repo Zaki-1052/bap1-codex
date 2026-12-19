@@ -1,0 +1,123 @@
+21:31:32 H2AK119ubEarlyCtrl1 unique_q30 12024913 readable 12003456 in_peaks 751456
+21:31:43 H2AK119ubEarlyCtrl2 unique_q30 13157965 readable 13081197 in_peaks 674877
+21:31:48 H2AK119ubEarlyCtrl3 unique_q30 6731254 readable 6683210 in_peaks 470077
+21:31:58 H2AK119ubEarlyCtrl4 unique_q30 10693024 readable 10604944 in_peaks 740876
+21:32:16 H2AK119ubEarlyMut1 unique_q30 19645858 readable 19596077 in_peaks 1335607
+21:32:25 H2AK119ubEarlyMut2 unique_q30 11078547 readable 11050995 in_peaks 772003
+21:32:31 H2AK119ubEarlyMut3 unique_q30 7018045 readable 6964791 in_peaks 530627
+21:32:34 H2AK119ubEarlyMut4 unique_q30 4831847 readable 4792179 in_peaks 369419
+21:32:59 H2AK119ubLateCtrl1 unique_q30 27336093 readable 27275201 in_peaks 2094554
+21:33:16 H2AK119ubLateCtrl2 unique_q30 17131517 readable 17054556 in_peaks 1066954
+21:33:33 H2AK119ubLateCtrl3 unique_q30 17368201 readable 17295366 in_peaks 1342132
+21:33:50 H2AK119ubLateCtrl4 unique_q30 16932039 readable 16866492 in_peaks 1409133
+21:34:02 H2AK119ubLateCtrl5 unique_q30 14533092 readable 14516566 in_peaks 1149705
+21:34:13 H2AK119ubLateCtrl6 unique_q30 12908821 readable 12894033 in_peaks 1026451
+21:34:30 H2AK119ubLateMut1 unique_q30 17703158 readable 17646694 in_peaks 1589520
+21:34:43 H2AK119ubLateMut2 unique_q30 14937770 readable 14883991 in_peaks 1377593
+21:35:06 H2AK119ubLateMut3 unique_q30 23896058 readable 23812144 in_peaks 2558450
+21:35:24 H2AK119ubLateMut4 unique_q30 20146909 readable 20069505 in_peaks 2177620
+21:35:36 H2AK119ubLateMut5 unique_q30 13603840 readable 13591905 in_peaks 1366004
+21:35:46 H2AK119ubLateMut6 unique_q30 11095099 readable 11083674 in_peaks 1097979
+21:36:01 H3K27acEarlyCtrl1 unique_q30 15408558 readable 15356269 in_peaks 3663319
+21:36:19 H3K27acEarlyCtrl2 unique_q30 17211106 readable 17177248 in_peaks 4094115
+21:36:26 H3K27acEarlyCtrl3 unique_q30 8539441 readable 8472477 in_peaks 2146783
+21:36:34 H3K27acEarlyCtrl4 unique_q30 9500343 readable 9420292 in_peaks 2548159
+21:36:43 H3K27acEarlyMut1 unique_q30 11295565 readable 11260304 in_peaks 2757235
+21:36:50 H3K27acEarlyMut2 unique_q30 8014593 readable 7984574 in_peaks 1671025
+21:36:56 H3K27acEarlyMut3 unique_q30 7353850 readable 7292027 in_peaks 1718693
+21:36:59 H3K27acEarlyMut4 unique_q30 5284030 readable 5220815 in_peaks 1328244
+21:37:06 H3K27acLateCtrl1 unique_q30 7635419 readable 7598583 in_peaks 3642284
+21:37:13 H3K27acLateCtrl2 unique_q30 7936570 readable 7876395 in_peaks 3498592
+21:37:23 H3K27acLateCtrl3 unique_q30 12065967 readable 12012906 in_peaks 5279601
+21:37:33 H3K27acLateCtrl4 unique_q30 12138306 readable 12121657 in_peaks 5470445
+21:37:42 H3K27acLateCtrl5 unique_q30 10711076 readable 10695161 in_peaks 5037696
+21:37:50 H3K27acLateMut1 unique_q30 8086422 readable 8062921 in_peaks 3850516
+21:37:59 H3K27acLateMut2 unique_q30 10883384 readable 10837934 in_peaks 3907747
+21:38:07 H3K27acLateMut3 unique_q30 10693126 readable 10642571 in_peaks 3170669
+21:38:16 H3K27acLateMut4 unique_q30 11619372 readable 11600334 in_peaks 4715688
+21:38:27 H3K27acLateMut5 unique_q30 13466634 readable 13449414 in_peaks 5156275
+21:38:28 base_ok 19050
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1944, in _agg_py_fallback
+    res_values = self._grouper.agg_series(ser, alt, preserve_dtype=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/ops.py", line 873, in agg_series
+    result = self._aggregate_series_pure_python(obj, func)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/ops.py", line 894, in _aggregate_series_pure_python
+    res = func(group)
+          ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2461, in <lambda>
+    alt=lambda x: Series(x, copy=False).mean(numeric_only=numeric_only),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6570, in mean
+    return NDFrame.mean(self, axis, skipna, numeric_only, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 12485, in mean
+    return self._stat_function(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 12442, in _stat_function
+    return self._reduce(
+           ^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6478, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 404, in new_func
+    result = func(values, axis=axis, skipna=skipna, mask=mask, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 720, in nanmean
+    the_sum = _ensure_numeric(the_sum)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 1701, in _ensure_numeric
+    raise TypeError(f"Could not convert string '{x}' to numeric")
+TypeError: Could not convert string '2023-09-27|2024-01-032023-09-27|2024-01-032023-09-27|2024-01-032023-09-27|2024-01-032023-09-27|2024-01-032023-09-27|2024-01-032023-09-27|2024-07-252023-09-27|2024-07-252023-09-27|2024-07-252023-09-27|2024-07-252023-09-27|2024-07-252023-09-27|2024-07-252023-09-27|2025-05-142023-09-27|2025-05-142023-09-27|2025-05-142023-09-27|2025-05-142023-09-27|2025-05-142023-09-27|2025-05-142024-01-03|2024-07-252024-01-03|2024-07-252024-01-03|2024-07-252024-01-03|2024-07-252024-01-03|2024-07-252024-01-03|2024-07-252024-01-03|2025-05-142024-01-03|2025-05-142024-01-03|2025-05-142024-01-03|2025-05-142024-01-03|2025-05-142024-01-03|2025-05-142024-07-25|2025-05-142024-07-25|2025-05-142024-07-25|2025-05-142024-07-25|2025-05-142024-07-25|2025-05-142024-07-25|2025-05-14' to numeric
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/fix_rerun/verify/code/check3_temporal.py", line 140, in <module>
+    S = R.groupby("group").agg(["mean", "min", "max"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 1432, in aggregate
+    result = op.agg()
+             ^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/apply.py", line 193, in agg
+    return self.agg_list_like()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/apply.py", line 326, in agg_list_like
+    return self.agg_or_apply_list_like(op_name="agg")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/apply.py", line 1566, in agg_or_apply_list_like
+    keys, results = self.compute_list_like(op_name, selected_obj, kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/apply.py", line 385, in compute_list_like
+    new_res = getattr(colg, op_name)(func, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 257, in aggregate
+    ret = self._aggregate_multiple_funcs(func, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 362, in _aggregate_multiple_funcs
+    results[key] = self.aggregate(func, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 249, in aggregate
+    return getattr(self, func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2459, in mean
+    result = self._cython_agg_general(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2005, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/base.py", line 367, in grouped_reduce
+    res = func(arr)
+          ^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2002, in array_func
+    result = self._agg_py_fallback(how, values, ndim=data.ndim, alt=alt)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1948, in _agg_py_fallback
+    raise type(err)(msg) from err
+TypeError: agg function failed [how->mean,dtype->object]
+exit 1

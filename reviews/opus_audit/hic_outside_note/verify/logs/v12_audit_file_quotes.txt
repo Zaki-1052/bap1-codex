@@ -1,0 +1,7 @@
+# Lines of /data2/rs_256/hic/cool/paper/METHODS_AUDIT_2026-12-19.md as returned by grep -n in this verifier's session
+# (file present at 20:5x UTC: 31,303 bytes, mtime 2026-12-19 09:54:52 UTC; absent at 21:18 UTC; not found by find at 21:28 UTC,
+#  see v12_audit_file_search.log). The paper folder's READMEs were rewritten at 21:10 UTC.
+14:**Methods text that does not match the paper (rewrite):** loop normalization (TMM, not loess; ...); balancing (two cooler families: 10 kb = Juicer KR, 25–250 kb = ICE; trans is ICE not "KR"); ...
+111:| FitHiC2 trans [22](ii) | Not re-verified in this pass beyond README/`build_trans_anchors_v2.py` (100 kb, `-x All`, q<1e-3, ctrl∪cKO union, adult n = 568 / P13 n = 6,194). | TBD |
+126:- FitHiC2 trans parameters [22](ii) beyond the Fig 7 README.
+195:- Methods ¶3 software versions verified against the conda envs and corrected: ... FitHiC2 v2.0.8, scikit-learn 1.8.0 added. Last TO CONFIRM removed. NOT verified here: upstream processing tools (fastp, bwa-mem, pipeline version) and any locally run plotgardener version.

@@ -663,3 +663,13 @@ All units checked existing results after their outcomes were known. Numbers comp
 ### A21. Normalization stretch goal (adopted 19:30 UTC after the PI's notes)
 
 **Question.** Can a data-driven retrospective normalization recover the per-nucleus scale of these CUT&RUN data? **Prediction recorded before outcomes** ([norm_compare/README.md](../reviews/opus_audit/norm_compare/README.md)): methods that hold part of the library constant per nucleus will fail on a pervasive rise. **Benchmark:** fly-calibrated Conway ESC Bap1-KO H2AK119ub (+1.43/+1.72), with H3K36me2 as a null. **Outcome:** no method recovers it. The lab percentile rule recovers +0.06/+0.07 (about 4%). The best method (ChIPseqSpikeInFree) gives +0.66 to +1.06 but errs on H3K27me3 and on the null. In adults the H2AK119ub scale spans −0.28 to +0.65 across 22 variants; domains, quiet chromatin and gene bodies change sign within that range; active-site and DiffBind-up gains hold on every scale. **Literature** ([norm_literature](../reviews/opus_audit/norm_literature/README.md), verified): an end-added spike corrects library preparation, not lysis; the percentile rule removes lysis only by assuming top-peak height is invariant. **Conclusion:** negative. No retrospective scale is validated. Recommend within-library contrasts, sensitivity across stated scales with break-even values, and a per-reaction measurement (a DNA-quantified spike-in design is in [review.md §6](../reviews/opus_audit/norm_literature/review.md)). Verifier of norm_compare pending at 21:30.
+
+**Revisions after the rerun and documentation check (21:50 UTC).**
+- The A10 statement that scaled Hox RING1B "lies inside the control–control null" is corrected. On the 260810 pairs it is −0.43; per mutant −0.27, −0.35 (similar to the leave-one-out control scatter −0.25, +0.33, −0.12) and −0.65 (mut3). A three-pairing null cannot judge it: not established.
+- Values quoted in O2 and O3 above before the rerun change slightly on full-pair fragments ([fix_rerun/number_changes.tsv](../reviews/opus_audit/fix_rerun/number_changes.tsv)):
+  - P12 fractions 45% and 33.5% (were 46%/33%);
+  - control developmental change H3K27ac +1.45 vs +0.82, H2AK119ub +0.45 vs +0.12;
+  - RING1B matched domains minus quiet −0.415 (A −0.580, B −0.173);
+  - P12 H3K27me3 −0.531 (A −0.551, B −0.493).
+  No sign changes.
+- The 12:57 sentence that P12 H3K27me3 libraries "show the weak-IP pattern: quiet +0.20, every bound class down" is withdrawn. Active sites and other H2AK119ub peaks rise in all four pairs, and quiet chromatin rises on one date only.

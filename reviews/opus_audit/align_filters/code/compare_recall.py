@@ -32,7 +32,7 @@ def read(path):
 
 def peaks(lib, setting, tag="macs2"):
     s = R / f"{lib}_{setting}.seacr.stringent.bed"
-    m = R / f"{lib}_{setting}.{tag}_peaks.narrowPeak"
+    m = R / f"{lib}_{setting}.{tag}_peaks.{'broadPeak' if tag == 'macs2broad' else 'narrowPeak'}"
     if tag != "macs2":
         s = Path("/nonexistent")
     if s.exists():
@@ -58,7 +58,7 @@ def compare(a, b):
 def main(out):
     black = read(BLACK)
     rows = []
-    for lib, tag in [(l, "macs2") for l in LAB] + [(l, "macs2q0.1") for l in LAB if l.startswith("MeCP2")]:
+    for lib, tag in [(l, "macs2") for l in LAB] + [(l, "macs2q0.1") for l in LAB if l.startswith("MeCP2")] + [(l, "macs2broad") for l in LAB if l.startswith("MeCP2")]:
         f0 = peaks(lib, "F0", tag)
         if f0 is None:
             continue

@@ -1,6 +1,7 @@
 #!/bin/bash
 # research/reviews/opus_audit/align_filters/code/peak_recall.sh LIB CALLER SETTING [MACS2_Q]
-# (MACS2_Q default 0.01; 0.1 matches the lab MeCP2-GST files, whose minimum -log10 q is 1.01)
+# (MACS2_Q default 0.01; 'broad' runs --broad --broad-cutoff 0.1 as in the lab's macs2.broad branch:
+#  the lab MeCP2-GST peak files have 9 columns, i.e. broadPeak, with minimum -log10 q 1.01)
 # Re-call peaks for one lab library under one read-filter setting, the way the lab pipeline does:
 #   SEACR : integer fragment pileup (lab: MACS2 -f BAMPE -B --keep-dup all treat_pileup -> change.bdg.py;
 #           here bedtools genomecov -bg on the same fragments) -> SEACR_1.1.sh 0.01 non stringent
@@ -38,8 +39,14 @@ if [ "$CALLER" = "SEACR" ]; then
   echo "peaks $(wc -l < $P.seacr.stringent.bed)"
 elif [ "$CALLER" = "MACS2" ]; then
   awk -v OFS='\t' '{print $1,$2,$3}' $P.frag.bed > $P.bedpe
-  TAG=macs2; [ "$MQ" != "0.01" ] && TAG=macs2q$MQ
-  /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t $P.bedpe -f BEDPE -g mm -q $MQ --keep-dup all -n ${LIB}_${SET}.$TAG --outdir $OUT 2> $P.$TAG.log
-  echo "peaks $(wc -l < $OUT/${LIB}_${SET}.${TAG}_peaks.narrowPeak)"
+  if [ "$MQ" = "broad" ]; then
+    TAG=macs2broad
+    /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t $P.bedpe -f BEDPE -g mm --broad --broad-cutoff 0.1 --keep-dup all -n ${LIB}_${SET}.$TAG --outdir $OUT 2> $P.$TAG.log
+    echo "peaks $(wc -l < $OUT/${LIB}_${SET}.${TAG}_peaks.broadPeak)"
+  else
+    TAG=macs2; [ "$MQ" != "0.01" ] && TAG=macs2q$MQ
+    /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t $P.bedpe -f BEDPE -g mm -q $MQ --keep-dup all -n ${LIB}_${SET}.$TAG --outdir $OUT 2> $P.$TAG.log
+    echo "peaks $(wc -l < $OUT/${LIB}_${SET}.${TAG}_peaks.narrowPeak)"
+  fi
 fi
 echo "[$(date -u '+%F %T') UTC] end $LIB $CALLER $SET"

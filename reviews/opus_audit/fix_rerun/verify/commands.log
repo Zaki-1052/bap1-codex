@@ -7,3 +7,30 @@ NOTE: primary Opus committed the rerun as f3e434e (21:22:16Z), parent e776d0d; t
 2026-12-19T21:25:39Z find -newermt sweep (read-only) over investigations/, code/opus, work/retained/opus; grep earlier md5 records
 2026-12-19T21:26:01Z python -B code/check4_parquets.py results/check4_parquets.tsv > logs/check4_parquets.log
 2026-12-19T21:26:08Z done check4_parquets
+2026-12-19T21:26:57Z [bg] python -B code/check1_converter.py /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam /data2/codex/work/retained/opus/fragments/H2AK119ubEarlyMut4.parquet /data2/codex/work/retained/opus/fragments_halfpair_superseded/H2AK119ubEarlyMut4.parquet results/check1_H2AK119ubEarlyMut4.tsv > logs/check1_H2AK119ubEarlyMut4.log
+2026-12-19T21:26:57Z [bg] python -B code/check1_converter.py /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260430_index_9_Bap1Math1_adult_ctrl_RING1B_S39_L002_aligned_reads.bam /data2/codex/work/retained/opus/fragments/RING1B_260430_9_ctrl.parquet /data2/codex/work/retained/opus/fragments_halfpair_superseded/RING1B_260430_9_ctrl.parquet results/check1_RING1B_260430_9_ctrl.tsv > logs/check1_RING1B_260430_9_ctrl.log
+2026-12-19T21:29:07Z python -B code/check1b_polycomb_keys.py results/check1b_polycomb_keys.tsv > logs/check1b_polycomb_keys.log
+2026-12-19T21:30:16Z done check1b; check1 both BAMs exit 0
+2026-12-19T21:31:20Z [bg] OMP_NUM_THREADS=4 python -B code/check3_temporal.py /data2/codex/work/scratch/opus_audit/fix_rerun_verify/temporal > logs/check3_temporal.log
+2026-12-19T21:33:13Z [bg] OMP_NUM_THREADS=3 python -B code/check3_classes.py /data2/codex/work/scratch/opus_audit/fix_rerun_verify/classes > logs/check3_classes.log
+2026-12-19T21:34:49Z check5 read-only: grep hard-coded numbers in figure scripts; md5 of figures vs superseded; PDF diff without CreationDate
+2026-12-19T21:35:04Z viewed both PNGs (Read tool); panel values compared visually with figure_panelD.tsv, matched_contrasts.tsv and figure_polycomb_data.tsv
+2026-12-19T21:38:18Z check3_classes exit 0
+2026-12-19T21:40:19Z check3_temporal attempt1 FAILED after counting (pandas agg over string columns ub_sel/ac_sel); disjointness asserts all passed; log kept as logs/check3_temporal_attempt1_failed.log. Fix: drop string columns before agg; add 'reuse' mode loading the counts written by attempt 1
+2026-12-19T21:40:19Z python -B code/check3_temporal.py /data2/codex/work/scratch/opus_audit/fix_rerun_verify/temporal reuse > logs/check3_temporal.log
+2026-12-19T21:40:24Z exit 0
+2026-12-19T21:41:07Z python -B code/compare_reported.py /data2/codex/work/scratch/opus_audit/fix_rerun_verify results/compare_reported.tsv > logs/compare_reported.log
+2026-12-19T21:41:08Z exit 1
+2026-12-19T21:41:27Z NOTE: figure_polycomb_data.tsv changed after my first read (now panel C split 260810/260430); inspecting mtimes and git status (read-only)
+2026-12-19T21:41:53Z extract rerun-version tables from git f3e434e into /data2/codex/work/scratch/opus_audit/fix_rerun_verify/reported_f3e434e (live figure files were changed at 21:38-21:39 by another writer; rerun versions kept as .preaudit and in git)
+2026-12-19T21:41:53Z python -B code/compare_reported.py /data2/codex/work/scratch/opus_audit/fix_rerun_verify results/compare_reported.tsv > logs/compare_reported.log  (attempt 2; attempt 1 failed: live figure_polycomb_data.tsv had been restructured by another writer, duplicate class index)
+2026-12-19T21:41:53Z exit 0
+2026-12-19T21:42:13Z copy small recomputation tables from scratch to verify/results/recomputed/; compare my Hox regions and t_quiet
+2026-12-19T21:43:23Z wrote README.md; extracted-table path list for rerun: investigations/temporal_order/results/{heldout_summary.tsv,level_strata.tsv,superseded/level_strata.tsv.halfpair,peak_counts.tsv.gz,libraries.tsv} investigations/ub_composition/results/{figure_panelD.tsv,figure_polycomb_data.tsv,hox_snr_check.tsv} investigations/ub_composition/compartment/matched_contrasts.tsv reviews/opus_audit/fix_rerun/results/ring1b_matched_all4_vs_260810.tsv
+2026-12-19T21:27Z..21:50Z RETROACTIVE (read-only, not logged individually): pyarrow schema/row count of polycomb Ring1Bctrl4 vs opus RING1B_260430_9_ctrl; pc1_bins NaN/peak-overlap check (python -c); cat figure_main.py, figure_polycomb.py, figure_polycomb_data.tsv, figure_panelD.tsv, heldout_summary.tsv, matched_contrasts.tsv rows, hox_snr_check.tsv, ring1b_matched_all4_vs_260810.tsv; tail of logs; awk of panel labels; ls --time-style mtimes; git status/log/diff --stat; md5sum three-way loop (f3e434e/preaudit/live); top-diff inspection of compare_reported.tsv; diff of Hox regions.
+2026-12-19T21:45:37Z @PG check untruncated for both BAMs; git diff --name-only f3e434e (full); copy newer_files.txt; sweep classification
+2026-12-19T21:45:49Z python -B code/check5_figures.py results/check5_figures.tsv > logs/check5_figures.log
+2026-12-19T21:45:50Z exit 0
+2026-12-19T21:45:59Z cp newer_files.txt (find -newermt 20:24 run at ~21:25) to results/newer_files_sweep_2124.txt; classify against git diff f3e434e^ f3e434e
+2026-12-19T21:46:26Z edit README.md (who-wording, live-file list, MAPQ scope, @PG evidence, check5 durable record, sweep classification, Not checked section)
+2026-12-19T21:46:30Z README finalized; verification complete. No files outside verify/ and work/scratch/opus_audit/fix_rerun_verify/ were written; no processes killed.

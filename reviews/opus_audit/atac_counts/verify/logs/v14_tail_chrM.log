@@ -1,0 +1,22 @@
+start 2026-12-19T21:37:28Z
+cmd: python -I code/v14_tail_chrM.py
+(a) lab Fold (shrunk): median 0.0862
+  centre +0.000: |x|>0.5: 7647/3388 up share 0.693; |x|>1.0: 2088/853 up share 0.710; |x|>1.5: 655/151 up share 0.813; FDR<0.05 & |x|>1: 2088/853 (0.710)
+  centre +0.086: |x|>0.5: 5991/4251 up share 0.585; |x|>1.0: 1723/1105 up share 0.609; |x|>1.5: 548/220 up share 0.714; FDR<0.05 & |x|>1: 1723/1105 (0.609)
+  centre +0.120: |x|>0.5: 5501/4673 up share 0.541; |x|>1.0: 1577/1227 up share 0.562; |x|>1.5: 520/252 up share 0.674; FDR<0.05 & |x|>1: 1577/1227 (0.562)
+  centre +0.160: |x|>0.5: 4928/5284 up share 0.483; |x|>1.0: 1430/1379 up share 0.509; |x|>1.5: 465/298 up share 0.609; FDR<0.05 & |x|>1: 1430/1379 (0.509)
+  centre +0.180: |x|>0.5: 4707/5603 up share 0.457; |x|>1.0: 1360/1448 up share 0.484; |x|>1.5: 446/312 up share 0.588; FDR<0.05 & |x|>1: 1360/1448 (0.484)
+
+(b) chrM
+  date 250310: Spearman(offset, chrM) = +0.200 (n=6)
+  date 250731: Spearman(offset, chrM) = -0.657 (n=6)
+  pooled: mean log2(1-chrM) mut - ctrl = -0.0026
+  250310: mean log2(1-chrM) mut - ctrl = -0.0220
+  250731: mean log2(1-chrM) mut - ctrl = +0.0167
+
+(c) mutant-minus-control offset on the library-size scale (Welch 95% CI)
+  pooled: +0.156 (SE 0.147, df 8.8, 95% CI -0.178 to +0.490)
+  250310: +0.284 (SE 0.302, df 3.5, 95% CI -0.610 to +1.178)
+  250731: +0.028 (SE 0.091, df 2.2, 95% CI -0.334 to +0.391)
+exit 0
+end 2026-12-19T21:37:29Z

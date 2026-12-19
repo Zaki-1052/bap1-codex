@@ -1,0 +1,21 @@
+start 2026-12-19T21:29:13Z
+cmd: conda run --prefix /home/ubuntu/miniconda3/envs/R_env Rscript code/v8_de_fitted.R
+Genotype offset implied by each scale, mean log2(size factor) mut - ctrl (positive = mutant libraries scaled down more):
+  fitted_to_lab    -0.051   per library: +0.46 +0.96 -0.62 -0.45 -0.54 -0.40 +0.90 +0.23 -0.48 -0.45 -0.57 -0.53
+  idxstats_mapped  -0.060   per library: +0.57 +0.75 -0.44 -0.46 -0.53 -0.48 +1.10 +0.02 -0.54 -0.49 -0.58 -0.47
+  reads_in_peaks   +0.053   per library: +0.16 +1.09 -0.84 -0.44 -0.63 -0.28 +0.86 +0.31 -0.28 -0.45 -0.58 -0.50
+  TMM_peaks        +0.119   per library: +0.20 +1.11 -0.82 -0.58 -0.76 -0.41 +0.95 +0.33 -0.22 -0.50 -0.58 -0.52
+   counts           scale     N   sig    up  down up_share lab_sig
+   <char>          <char> <int> <int> <int> <int>    <num>   <int>
+1:  reads   fitted_to_lab 75867 17712 12616  5096   0.7123   13422
+2:  reads idxstats_mapped 75867 12024  8214  3810   0.6831   13422
+3:  frags   fitted_to_lab 75867 16873 12093  4780   0.7167   13422
+4:  frags idxstats_mapped 75867 11355  7806  3549   0.6875   13422
+   both_same_sign lab_only new_only r_padj_log10
+            <int>    <int>    <int>        <num>
+1:          13296      126     4416           NA
+2:          11927     1495       97           NA
+3:          13042      380     3831       0.9722
+4:          11218     2204      137           NA
+exit 0
+end 2026-12-19T21:31:09Z

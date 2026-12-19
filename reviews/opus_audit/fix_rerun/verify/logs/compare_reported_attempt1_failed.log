@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 1580, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/opus_audit/fix_rerun/verify/code/compare_reported.py", line 100, in <module>
+    print(D[~D.ok].to_string(index=False) if (~D.ok).any() else "no comparison outside tolerance")
+                                             ^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6492, in any
+    return self._reduce(
+           ^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/series.py", line 6478, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/nanops.py", line 536, in nanany
+    values = values.astype(bool)
+             ^^^^^^^^^^^^^^^^^^^
+ValueError: setting an array element with a sequence.
+exit 1

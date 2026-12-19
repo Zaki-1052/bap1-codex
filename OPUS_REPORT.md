@@ -25,7 +25,7 @@ Claude Opus 5.5 took over from Astra at 09:54 UTC on December 19, 2026, with Cla
 ## What changed since the 14:32 version of this report
 
 - **H3K27me3 (finding 3) is revised.** The H3K27me3 excess at active sites gaining H2AK119ub shrinks from 0.66 to about 0.4 once acetylation level and loss, H2AK119ub level and width are balanced. At equal H2AK119ub change, H3K27ac loss predicts H3K27me3 gain about equally. The "consistent with H2AK119ub-dependent PRC2 recruitment" reading is withdrawn in favour of two partly separable associations.
-- **RING1B is restated.** Raw Hox and domain losses mixed two signal-fraction groups. The scaled Hox loss lies inside the control–control null and is unsupported. The robust RING1B result is a gain at H2AK119ub-gained sites. RING1B is now reported on Cole's three 260810 pairs.
+- **RING1B is restated.** Raw Hox and domain losses mixed two signal-fraction groups. The scaled Hox loss is not established: two of three 260810 mutants are similar in size to the control–control scatter, and a null built from three pairings cannot judge it. The robust RING1B result is a gain at H2AK119ub-gained sites. RING1B is now reported on Cole's three 260810 pairs.
 - **Two claims made during the audit were withdrawn:**
   - Ctrl3 "probably heterozygous": it is Cre-positive and Bap1-intact per the PI;
   - RING1B "two mutants not deleted": unflagged PCR duplicates; deduplicated, the genotype cannot be determined.
@@ -129,7 +129,7 @@ All CUT&RUN numbers are log2 mutant/control of a **share of each library's reads
 - "Consistent with H2AK119ub-dependent PRC2 recruitment" as an H2AK119ub-specific reading (see 9).
 - RING1B loss at Hox and domains as a Bap1 effect.
   - Raw values (Hox −0.66, domains −0.42) mix two signal-fraction groups: −0.08 in pairs 1–2 vs −0.77 in pairs 3–4.
-  - Scaled Hox (−0.43 on the 260810 pairs) lies inside the control–control null (±0.37).
+  - Scaled Hox is −0.43 on the 260810 pairs, but per mutant −0.27 and −0.35 (similar in size to the leave-one-out control scatter −0.25, +0.33, −0.12) and −0.65 for mut3. A null of three pairings cannot judge it, so a RING1B loss at Hox is not established.
   - Scaled ub-down (−0.24) is borderline.
 - At Hox, H2AK119ub share still falls on every date (−0.63; P12 −0.44). Against their own ±250 kb surroundings HoxA (4/4 dates) and HoxB (3/4) still fall. H3K27me3 share is unchanged (−0.07) and Hox genes stay silent. The "Hox uncoupling" therefore rests on H2AK119ub alone.
 - P12 H3K27me3 "weak-IP pattern; every bound class falls". Active sites and other ub peaks rise in all pairs.
@@ -172,7 +172,7 @@ All CUT&RUN numbers are log2 mutant/control of a **share of each library's reads
 
 [PDF](investigations/ub_composition/figures/polycomb_classes.pdf) · [Code](investigations/ub_composition/code/figure_polycomb.py) · [Data](investigations/ub_composition/results/figure_polycomb_data.tsv).
 - **A–E.** Class shares by assay; dots are same-date pairs.
-  - The RING1B panel shows raw shares of all four pairs, including the 260430 pair Cole asked to ignore.
+  - The RING1B panel shows raw shares of the three 260810 pairs (filled, bar at their mean); the 260430 pair Cole asked to ignore is drawn as open markers outside the mean.
   - Its raw losses reflect a signal-fraction difference between pairs and should not be read as Bap1 effects (see C above).
 - **F.** Adult H3K27me3 domain share falls with region sets not called from the compared libraries. These are domain-minus-quiet contrasts with active and bivalent bins removed: −0.32 with adult control peaks, −0.32 with the 2022 peaks, −0.34 with P12 control peaks and −0.17 with mutant-defined peaks.
 - **P12 H3K27me3.** Domains fall at both dates. Quiet chromatin rises on 2024-12-06 (+0.42, +0.34) but not on 2023-08-15 (+0.03, −0.01), and active sites and other H2AK119ub peaks rise in all four pairs, so the "weak-IP" reading fits one date at most. After signal-fraction scaling, Hox H3K27me3 is lower at P12 (−0.27, 4/4 pairs), while adult Hox H3K27me3 is unchanged (−0.02). The cohorts differ, so recovery with age cannot be inferred.
@@ -204,7 +204,7 @@ The closest prior work is the lab's own manuscript. A delegated scan consulted 4
 |---|---|
 | Normalization | The principle is established: a relative normalization treats its reference set as unchanged (Lovén et al. 2012; Egan et al. 2016; Reske et al. 2020). New here: the demonstration on these data and on the lab's 99th-percentile rule. The panel-level consequences above. An ESC benchmark showing that the rule, and eight other retrospective methods, miss a calibrated global rise. |
 | Gain scaled to activity | The categorical gain at active sites is in the manuscript and in cell-line and ESC studies (Wang 2018; Campagne 2019; Kolovos 2020). No source reported a gain graded by H3K27ac level over kilobases. Calibrated ESC evidence is split (Fursova 2021 vs Conway 2021 reanalysed here). |
-| H3K27me3 and Hox | H3K27me3 moving from Polycomb-high to low-level sites after BAP1 loss is shown in ESCs (Conway 2021). The H3K27me3–acetylation association found here is consistent with the known antagonism of H3K27ac and H3K27me3. The Hox observation is now limited to H2AK119ub share loss with unchanged H3K27me3 share and silent Hox genes. RING1B loss at Hox is not supported. |
+| H3K27me3 and Hox | H3K27me3 moving from Polycomb-high to low-level sites after BAP1 loss is shown in ESCs (Conway 2021). The H3K27me3–acetylation association found here is consistent with the known antagonism of H3K27ac and H3K27me3. The Hox observation is now limited to H2AK119ub share loss with unchanged H3K27me3 share and silent Hox genes. RING1B loss at Hox is not established. |
 
 ## The manuscript's defence of its scale, answered with the measurements here
 
@@ -216,7 +216,7 @@ The Methods (`repos/astra-sources/research/bap1-paper.md`, line 499) give five r
 | Total H2Aub was unchanged on the immunoblot. | One unquantified blot cannot resolve a 17–26% difference, and it favours no normalization. If the total is in fact unchanged, the depth scale is the closer one. On it, 1J/1M keep their direction at about half the size, and 1L does not. |
 | A single genome-wide factor cannot produce concordant, locus-specific changes. | True for contrasts between loci within a library. But one factor moves the genotype difference of every class by the same amount, and on the H2AK119ub scale every class without gains turns negative. |
 | DiffBind on unnormalized BAMs recovered the same directions. | DiffBind's default is the depth scale used here. On it, domains (−0.165) and unmarked chromatin (−0.164) fall alike. Held out, a same-size bottom tail of domains measures −0.35 beyond the average change of unmarked chromatin, versus −0.57 for the same-size tail of unmarked windows. ([specific](investigations/ub_composition/specific/README.md)) |
-| Loci that lost H2Aub also lost Ring1B (S2C); H2Aub decreases coincided with H3K27me3 decreases and H3K27ac increases (4M). | RING1B: after signal-fraction scaling, the losses at Hox and DiffBind-down sites lie within or at the control–control null. The only S2-type matrices found use the 260430 pair. H3K27me3 share falls in domains under both nulls, but a per-nucleus loss is not shown. |
+| Loci that lost H2Aub also lost Ring1B (S2C); H2Aub decreases coincided with H3K27me3 decreases and H3K27ac increases (4M). | RING1B: after signal-fraction scaling, the losses at Hox (−0.43) and DiffBind-down sites (−0.24) are of the same order as the control–control scatter and rest largely on one mutant (mut3), so they are not established. The only S2-type matrices found use the 260430 pair. H3K27me3 share falls in domains under both nulls, but a per-nucleus loss is not shown. |
 
 ## Assessment of Astra's main claims
 

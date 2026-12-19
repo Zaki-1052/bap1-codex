@@ -1,5 +1,15 @@
 # Class shares in RING1B, P12 H2AK119ub and H3K27me3 libraries
 
+> **Correction note (added by the closing-audit docfix delegate for primary Opus, December 19, 2026, about 21:45 UTC).** This report is kept as written. The closing audit revised two readings ([audit summary](../../../reviews/opus_audit/SUMMARY.md); [current numbers](../README.md#closing-audit-corrections-december-19-about-2140-utc)).
+>
+> - **RING1B (bottom line 1 and section 1).** Report RING1B on the three 260810 pairs that Cole designated, with the 260430 pair as a sensitivity.
+>   - The raw losses at Hox and in domains follow the library signal fraction (R_quiet 1.04, 0.91, 0.59; 0.70 for 260430), driven mainly by mut3.
+>   - After scaling, Hox is −0.43 on the 260810 pairs (−0.34 on all four). mut1 and mut2 are of similar size to the leave-one-out control scatter, mut3 is clearly larger, and a null of three control pairings cannot judge it. The Hox loss is not supported as a Bap1 effect. ub-down (−0.24) is borderline.
+>   - The robust result is the gain at H2AK119ub-up sites: +0.42 on the 260810 pairs (+0.40 on all four).
+>   - "mut1 and mut2 sit inside the control range" refers to the losses. Both carry the mutant gain. Their genotype cannot be determined from floxed-core coverage once duplicates are collapsed; the lab record stands.
+>   - Sources: [ring1b_propagation](../../../reviews/opus_audit/ring1b_propagation/README.md), [verifier](../../../reviews/opus_audit/code_delegates_2/verify/README.md).
+> - **P12 H3K27me3.** The sentence "raw P12 H3K27me3 libraries show the weak-IP pattern: quiet +0.20, every bound class down" is in the hypothesis register (12:57 entry), not in this README. It was false. Section 4 below already shows why: active sites and other H2AK119ub peaks rise on both dates, and quiet chromatin rises on 2024-12-06 only. Other revisions to this report are listed in the [parent README](../README.md#superseded-statements-in-delegated-reports).
+
 Delegated analysis for primary Opus (O1 follow-up). It applies the class-share method of
 [../code/composition.py](../code/composition.py) and [../code/summarize.py](../code/summarize.py)
 to three more assays. The adult control-defined 50 bp label array and the counting rule are unchanged.

@@ -1,0 +1,286 @@
+start 2026-12-19T21:39:21Z
+== dba.count 
+    bRemoveDuplicates = FALSE, bScaleControl = TRUE, bSubControl = is.null(DBA$greylist), 
+                      bSubControl = bSubControl, maxGap = maxGap)
+            bSubControl = bSubControl, maxGap = maxGap)
+== dba.normalize 
+    library = DBA_LIBSIZE_DEFAULT, background = FALSE, spikein = FALSE, 
+        deflib <- DBA_LIBSIZE_FULL
+        deflib <- DBA_LIBSIZE_BACKGROUND
+                deflib <- DBA_LIBSIZE_FULL
+    if (length(library) == 1 && library[1] == DBA_LIBSIZE_DEFAULT) {
+== pv.allDEedgeR 
+    bSubControl = FALSE, bTagwise = TRUE, bGLM = FALSE, filter = filter, 
+            pv.DEedgeR_parallel, pv, NULL, bSubControl, bFullLibrarySize, 
+                pv.DEedgeR_parallel, pv, TRUE, bSubControl, bFullLibrarySize, 
+                  pv$contrasts[[i]]$name2, bSubControl = bSubControl, 
+                    bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+== pv.allDESeq2 
+function (pv, block, bSubControl = FALSE, bFullLibrarySize = FALSE, 
+            pv.DESeq2_parallel, pv, NULL, bSubControl, bFullLibrarySize, 
+                pv.DESeq2_parallel, pv, TRUE, bSubControl, bFullLibrarySize, 
+                  pv$contrasts[[i]]$name2, bSubControl = bSubControl, 
+                    pv$contrasts[[i]]$name2, bSubControl = bSubControl, 
+== pv.counts 
+    minCount = 0, bSubControl = FALSE) 
+    if (bSubControl) {
+    pv$bSubControl <- bSubControl
+== pv.countsMA 
+                  background = FALSE, bSubControl = dosub)
+                dedata <- pv.DEinitDESeq2(pv, bSubControl = pv$norm$DESeq2$bSubControl, 
+                  bSubControl = dosub)
+                dedata <- pv.DEinitedgeR(pv, bSubControl = pv$norm$edgeR$bSubControl, 
+== pv.DBA 
+                  DBA_LIBSIZE_PEAKREADS), bParallel = TRUE, bSubControl = pv$norm$edgeR$bSubControl, 
+                block = block, bSubControl = pv$norm$edgeR$bSubControl, 
+                  DBA_LIBSIZE_PEAKREADS), bParallel = setParallel, 
+                params, pv.allDESeq2, pv, bSubControl = pv$norm$DESeq2$bSubControl, 
+                  DBA_LIBSIZE_PEAKREADS), bTagwise = bTagwise, 
+            results <- pv.listadd(results, pv.allDESeq2(pv, bSubControl = pv$norm$DESeq2$bSubControl, 
+== pv.DBAreport 
+                edger <- pv.edgeRdesign(pv, bSubControl = pv$norm$edgeR$bSubControl, 
+                  name2, method = "edgeR", bSubControl = con$edgeR$bSubControl, 
+                method = "edgeR", bSubControl = con$edgeR$block$bSubControl, 
+                deseq2 <- pv.DESeq2design(pv, bSubControl = pv$norm$DESeq2$bSubControl, 
+                filter = 0, noSub = !pv$norm$DESeq2$bSubControl)
+== pv.DEedgeR 
+    blockList = NULL, bSubControl = FALSE, bFullLibrarySize = FALSE, 
+        bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+    res$bSubControl <- bSubControl
+== pv.DEedgeR_parallel 
+function (contrast, pv, blockList, bSubControl, bFullLibrarySize, 
+            crec$name2, blockList = blockList, bSubControl = bSubControl, 
+== pv.DEinit 
+    bSubControl = FALSE, bFullLibrarySize = FALSE, removeComps = 0, 
+    s1 <- pv.get_reads(pv, g1, bSubControl = bSubControl)
+    s2 <- pv.get_reads(pv, g2, bSubControl = bSubControl)
+        libsize <- as.numeric(pv$class[PV_READS, c(g1, g2)])
+== pv.DEinitDESeq2 
+function (pv, bSubControl = FALSE, bFullLibrarySize = FALSE, 
+    counts <- pv.get_reads(pv, srcmask, bSubControl = bSubControl, 
+            libsize <- as.numeric(pv$class[PV_READS, ])
+== pv.DEinitedgeR 
+function (pv, bSubControl = FALSE, bFullLibrarySize, bRawCounts = FALSE, 
+    counts <- pv.get_reads(pv, srcmask, bSubControl = bSubControl, 
+                libsize <- as.numeric(pv$class[PV_READS, srcmask])
+== pv.DESeq2 
+    bSubControl = TRUE, bFullLibrarySize = FALSE, bTagwise = TRUE, 
+        method = "DESeq2", bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+    res$DEdata <- DESeq2::estimateDispersions(res$DEdata, fitType = "local")
+    res$bSubControl <- bSubControl
+== pv.DESeq2_parallel 
+function (contrast, pv, blockList, bSubControl, bFullLibrarySize, 
+            crec$name2, bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+== pv.DESeq2ContrastResults 
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+== pv.DESeq2design 
+function (pv, bSubControl = TRUE, bFullLibrarySize = TRUE, existing = NULL, 
+    res$DEdata <- pv.DEinitDESeq2(pv, bSubControl = bSubControl, 
+        else if (bSubControl != existing$bSubControl) {
+        else if (!is.null(pv$config$DESeq2$fitType)) {
+            if (pv$config$DESeq2$fitType != existing$fitType) {
+        if (!is.null(pv$config$DESeq2$fitType)) {
+== pv.designAnalysis_parallel 
+        res <- pv.edgeRdesign(pv, bSubControl = pv$norm$edgeR$bSubControl, 
+        res <- pv.DESeq2design(pv, bSubControl = pv$norm$DESeq2$bSubControl, 
+== pv.doRenormalize 
+        normalize = normfacs, bSubControl = norm$bSubControl, 
+== pv.edgeRdesign 
+function (pv, bSubControl = TRUE, bTagwise = TRUE, bWeighting = FALSE, 
+        else if (bSubControl != existing$bSubControl) {
+        res$DEdata <- pv.DEinitedgeR(pv, bSubControl = bSubControl, 
+        res$bSubControl <- bSubControl
+== pv.formatNorm 
+        if (norm$bSubControl) {
+            res$control.subtract <- norm$bSubControl
+== pv.get_reads 
+function (pv, peaksets, bSubControl = FALSE, numReads) 
+    if (is.null(bSubControl)) {
+        bSubControl <- FALSE
+            if (bSubControl) {
+            if (bSubControl) {
+== pv.loadPre3 
+    bSubControlD <- bSubControlE <- TRUE
+            bSubControlD <- con$DESeq2$bSubControl
+            bSubControlE <- con$edgeR$bSubControl
+== pv.normalize 
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+                libSizes <- DBA_LIBSIZE_BACKGROUND
+            libSizes <- DBA_LIBSIZE_BACKGROUND
+    if (is.null(pv$bSubControl)) {
+        norm$bSubControl <- is.null(pv$greylist)
+== pv.normalizeOffsets 
+function (pv, offsets = offsets, norm, method = method, bSubControl = bSubControl, 
+    counts <- pv.DEinitedgeR(pv, bSubControl = bSubControl, bRawCounts = TRUE, 
+== pv.normfacsRLE 
+function (pv, norm, method, bSubControl = FALSE, filter = 0, 
+        deseq <- pv.DEinitDESeq2(pv, bSubControl = bSubControl, 
+        edger <- pv.DEinitedgeR(pv, bSubControl = bSubControl, 
+== pv.normfacsTMM 
+function (pv, norm, method, bSubControl = FALSE, filter = 0, 
+        edger <- pv.DEinitedgeR(pv, bSubControl = bSubControl, 
+== pv.normFactors 
+    res <- pv.DEedgeR(pv, g1, !g1, "1", "2", bSubControl = bMinus, 
+== pv.normLibsize 
+        libsize <- as.numeric(pv$class[PV_READS, ])
+== pv.normTMM 
+    res <- pv.DEedgeR(pv, g1, !g1, "1", "2", bSubControl = bMinus, 
+== pv.parallelFactor 
+                filter = 0, bSubControl = FALSE, score = DBA_SCORE_READS)
+== pv.readsInPeaks 
+function (pv, bSubControl = bSubControl, filter = filter, filterFun = filterFun) 
+    counts <- pv.DEinitedgeR(pv, bSubControl = bSubControl, bRawCounts = TRUE, 
+function (pv, group1, group2, label1 = "Group 1", label2 = "Group 2", 
+    bSubControl = TRUE, bFullLibrarySize = FALSE, bTagwise = TRUE, 
+    bGLM = TRUE, blockList = NULL, filter = 0, filterFun = max) 
+{
+    if (!requireNamespace("DESeq2", quietly = TRUE)) {
+        stop("Package DESeq2 not installed", call. = FALSE)
+    }
+    res <- NULL
+    targets <- NULL
+    if (!is.null(blockList)) {
+        targets <- pv.blockFactors(pv, group1, group2, label1, 
+            label2, blockList)
+        if (is.null(targets)) {
+            return(res)
+        }
+    }
+    res$DEdata <- pv.DEinit(pv, group1, group2, label1, label2, 
+        method = "DESeq2", bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+        targets = targets, filter = filter, filterFun = filterFun)
+    res$counts <- DESeq2::counts(res$DEdata)
+    if (!is.null(blockList)) {
+        message("DESeq2 multi-factor analysis")
+        attr <- blockList[[1]]$attribute
+        if (attr == "Replicate") {
+            DESeq2::design(res$DEdata) <- formula(~Replicate + 
+                group)
+        }
+        else if (attr == "Tissue") {
+            DESeq2::design(res$DEdata) <- formula(~Tissue + group)
+        }
+        else if (attr == "Factor") {
+            DESeq2::design(res$DEdata) <- formula(~Factor + group)
+        }
+        else if (attr == "Condition") {
+            DESeq2::design(res$DEdata) <- formula(~Condition + 
+                group)
+        }
+        else if (attr == "Caller") {
+            DESeq2::design(res$DEdata) <- formula(~Caller + group)
+        }
+        else if (attr == "Treatment") {
+            DESeq2::design(res$DEdata) <- formula(~Treatment + 
+                group)
+        }
+        else if (attr == "Block") {
+            DESeq2::design(res$DEdata) <- formula(~Block + group)
+        }
+        else {
+            warning("Unsupported blocking attribute: ", attr, 
+                call. = FALSE)
+            return(NULL)
+        }
+        fdebug(sprintf("pv.DESeq blocking analysis: %d db (%s/%s)", 
+            sum(res$de$padj < 0.05), label1, label2))
+    }
+    if (!bFullLibrarySize) {
+        res$DEdata <- DESeq2::estimateSizeFactors(res$DEdata)
+    }
+    res$facs <- DESeq2::sizeFactors(res$DEdata)
+    res$DEdata <- DESeq2::estimateDispersions(res$DEdata, fitType = "local")
+    res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+    res$de <- DESeq2::results(res$DEdata)
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+    res$de <- res$de[order(res$de$padj), ]
+    res$de <- cbind(as.numeric(rownames(res$de)), res$de$pvalue, 
+        res$de$padj)
+    colnames(res$de) <- c("id", "pval", "padj")
+    rownames(res$de) <- res$de[, 1]
+    res$de <- data.frame(res$de)
+    res$bSubControl <- bSubControl
+    res$bFullLibrarySize <- bFullLibrarySize
+    return(res)
+}
+<bytecode: 0x55c3865cd4d8>
+<environment: namespace:DiffBind>
+function (pv, contrast, shrink = TRUE, lfc = 0) 
+{
+    if (is.null(pv$DESeq2)) {
+        stop("Can not test contrast: model has not been run", 
+            call. = FALSE)
+    }
+    res <- NULL
+    if (contrast$contrastType != "byname") {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    else {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    if (shrink) {
+        if (contrast$contrastType == "byname") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else if (contrast$contrastType == "results1") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast[[1]], lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                contrast = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "ashr"))
+        }
+    }
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+    res$de <- res$de[order(res$de$padj), ]
+    res$de <- cbind(as.numeric(rownames(res$de)), res$de$pvalue, 
+        res$de$padj, res$de$log2FoldChange)
+    colnames(res$de) <- c("id", "pval", "padj", "fold")
+    rownames(res$de) <- res$de[, 1]
+    res$de <- data.frame(res$de)
+    return(res)
+}
+<bytecode: 0x55c3865aeeb8>
+<environment: namespace:DiffBind>
+function (pv, norm = norm, method = method, libFun = libFun, 
+    background = background, spikes = "") 
+{
+    norm$lib.fun <- libFun
+    if (background[1] != FALSE) {
+        norm$background <- TRUE
+    }
+    if (method == DBA_DESEQ2) {
+        if (is.null(spikes)) {
+            norm$norm.facs <- norm$lib.sizes/libFun(norm$lib.sizes)
+        }
+        else {
+            norm$norm.facs <- spikes/libFun(spikes)
+        }
+    }
+    else if (method == DBA_EDGER) {
+        if (is.null(spikes)) {
+            norm$norm.facs <- rep(1, length(norm$lib.sizes))
+        }
+        else {
+            stop(paste("Library normalization invalid for edgeR when using spike-ins.", 
+                "Try normalize=DBA_NORM_TMM."), call. = FALSE)
+        }
+    }
+    return(norm)
+}
+<bytecode: 0x55c3862e7c18>
+<environment: namespace:DiffBind>
+DiffBind version: 3.16.0 
+exit 0
+end 2026-12-19T21:39:34Z

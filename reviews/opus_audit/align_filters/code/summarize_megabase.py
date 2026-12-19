@@ -139,13 +139,14 @@ def main():
     for s in SETTINGS + ["L30"]:
         x = d[(d.setting == s) & (d.chrom == "chr8") & d.mb.between(30, 42)]
         tot = d[d.setting == s].groupby(["pair", "genotype"]).readable.sum()
-        v = []
+        v, per = [], {}
         for pair, dp in x.groupby("pair"):
             n = dp.groupby("genotype").readable.sum()
             if set(n.index) != {"mut", "ctrl"}:
                 continue
             v.append(np.log2((n["mut"] / tot[(pair, "mut")]) / (n["ctrl"] / tot[(pair, "ctrl")])))
-        blk.append({"setting": s, "chr8_30_43_readable_log2_mut_ctrl_mean": np.mean(v), "min": np.min(v), "max": np.max(v), "n_pairs": len(v)})
+            per[f"pair_{pair}"] = v[-1]
+        blk.append({"setting": s, "chr8_30_43_readable_log2_mut_ctrl_mean": np.mean(v), "min": np.min(v), "max": np.max(v), "n_pairs": len(v), **per})
     blk = pd.DataFrame(blk)
     blk.round(4).to_csv(HERE / "results/megabase_chr8_block.tsv", sep="\t", index=False)
     say(blk.round(3).to_string())

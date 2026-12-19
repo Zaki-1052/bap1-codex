@@ -110,7 +110,7 @@ p_asrun_anchor = p_asrun[asrun_anchor]; del p_asrun, sig
 # --- normalized bias ---------------------------------------------------------------------------
 bw = np.full(len(w), np.nan); bw[fin] = 1.0 / w[fin]
 mean_b = np.nanmean(bw[fin & auto]); bn = bw / mean_b
-for lo_, hi_ in [(0.5, 2.0), (0.1, 10.0)]:
+for lo_, hi_ in ([(0.5, 2.0)] if (len(sys.argv) > 4 and sys.argv[4] == 'fast') else [(0.5, 2.0), (0.1, 10.0)]):  # 'fast': [0.5,2] only
     inb = fin & (bn >= lo_) & (bn <= hi_)
     bb = np.where(inb, bn, -1.0)
     prod = bb[i1] * bb[i2]
@@ -134,7 +134,6 @@ for lo_, hi_ in [(0.5, 2.0), (0.1, 10.0)]:
         d.to_csv(f"{OUT}/v2_{TP}_{COND}_asrun_anchor_calls.tsv.gz", sep="\t", index=False)
     del p, prod, ok
 
-del p, prod, ok
 # --- approximate corrected -x All rerun: intra p from FitHiC2's spline ------------------------
 tab = pd.read_csv(PASS1, sep="\t")
 x = tab.avgGenomicDist.to_numpy(float); y = tab.contactProbability.to_numpy(float)
