@@ -84,7 +84,7 @@ All CUT&RUN numbers are log2 mutant/control of a **share of each library's reads
 6. **On the depth scale, chromatin without gains loses share because the gains force it.**
    - Domains fall −0.165 and unmarked chromatin −0.164.
    - The lab scale makes these losses two to three times larger.
-   - Across nine retrospective normalizations (22 variants), the adult H2AK119ub scale spans −0.28 (lab) to +0.65. Within that range, domains, quiet chromatin, flanks, gene bodies and other control H2AK119ub peaks change sign. Hox and DiffBind-down peaks lose on every scale except some of the uniform-background bound scales (at the 1–5% quantile bounds, DiffBind-down +0.05 to +0.14 and Hox −0.06 to +0.03).
+   - Across nine retrospective normalizations (22 variants), the adult H2AK119ub scale spans −0.28 (lab) to +0.38 for methods that do not rely on background bounds, and to +0.65 with them. Within that range, domains, quiet chromatin, flanks, gene bodies and other control H2AK119ub peaks change sign. Hox and DiffBind-down peaks lose on every scale except some of the uniform-background bound scales (at the 1–5% quantile bounds, DiffBind-down +0.05 to +0.14 and Hox −0.06 to +0.03).
    - Gene bodies: median −0.23 (70% of genes negative) on the depth scale and −0.48 (87%) on the lab scale. Over all gene territory −0.04 versus −0.31.
 7. **Whether Polycomb domains lose H2AK119ub specifically depends on the comparator.**
 

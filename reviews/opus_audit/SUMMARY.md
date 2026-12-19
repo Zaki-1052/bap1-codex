@@ -115,7 +115,7 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 ## 7. Normalization stretch goal
 
 - **Literature** ([norm_literature](norm_literature/README.md), verified): Cole's premise is right. An end-added spike corrects library preparation, not lysis. But the percentile rule also removes lysis only by assuming top-peak height is invariant, and Bap1 gains violate that.
-- **Computation** ([norm_compare](norm_compare/README.md), verifier pending): nine retrospective methods, validated on the fly-calibrated ESC Bap1-KO data. **None recovers the calibrated ESC H2AK119ub rise.** The lab percentile rule recovers about 4% of it (+0.06/+0.07 of +1.43/+1.72). For the adult data, the H2AK119ub scale spans −0.28 (lab) to +0.65 across methods. Across that range, domains, quiet chromatin and gene bodies change sign, and down calls run from 104 to 12,082. Active-site and gained-peak increases hold on every scale.
+- **Computation** ([norm_compare](norm_compare/README.md), verified): nine retrospective methods, validated on the fly-calibrated ESC Bap1-KO data. **None recovers the calibrated ESC H2AK119ub rise.** The lab percentile rule recovers about 4% of it (+0.06/+0.07 of +1.43/+1.72). For the adult data, the H2AK119ub scale spans −0.28 (lab) to +0.38 across methods that do not rely on background bounds, and to +0.65 with them. Across that range, domains, quiet chromatin and gene bodies change sign, and down calls run from 104 to 12,082. Active-site and gained-peak increases hold on every scale.
 - **Recommendation:**
   - Report within-library contrasts.
   - Show absolute statements across stated scales, with break-even values.
