@@ -1,6 +1,6 @@
 # Verification of unit `atac_counts`
 
-Adversarial verifier for primary Opus. Started 21:03 UTC, December 19, 2026; last updated 21:50 UTC. Read-only on lab files. My code is in [code/](code/), logs with UTC timestamps are in [logs/](logs/) and tables are in [results/](results/). Scratch work is in `/data2/codex/work/scratch/opus_audit/atac_counts_verify/`.
+Adversarial verifier for primary Opus. Started 21:03 UTC, December 19, 2026; last updated 21:58 UTC. Read-only on lab files. My code is in [code/](code/), logs with UTC timestamps are in [logs/](logs/) and tables are in [results/](results/). Scratch work is in `/data2/codex/work/scratch/opus_audit/atac_counts_verify/`.
 
 I tried to refute each critical, major or minor finding in [../README.md](../README.md) with my own checks. The main differences from the auditor's route:
 
@@ -15,8 +15,8 @@ I tried to refute each critical, major or minor finding in [../README.md](../REA
 |---|---|---|---|
 | AC1: text and plots come from two DiffBind runs | major | **confirmed** | All counts and the BED/matrix identities reproduce exactly. Two refinements below. |
 | AC2: the gain excess depends on scale | major | **confirmed, with refinements** | The independent edgeR recount reproduces the up shares. No consistent large-effect asymmetry survives a correct re-centring. |
-| AC5: mates counted as reads | minor | **confirmed; effect corrected** | The mechanism is confirmed independently. Real read counting adds 6–8% of calls under every library-size definition tested, not 11%. |
-| AC4: consensus differs from Methods; Epi control uses 5 files | minor | **confirmed, one correction** | Exact bedtools rebuild with 5 files; only 5,635 regions match with 6. The Ctr2 peak file is on EC2 after all, at another path. |
+| AC5: mates counted as reads | minor | **confirmed; effect corrected** | The mechanism is confirmed independently. Real read counting adds 6–8% of calls under every library-size definition tested. Exact doubling, the auditor's proxy, adds 10% on my counts. |
+| AC4: consensus differs from Methods; Epi control uses 5 files | minor | **confirmed, with corrections** | The Epi rebuild is exact: 5 files reproduce it, while 6 files match only 5,635 regions. **The full-peak consensus rule is recovered**: per genotype at least 2 of 5 peak files, merged, union. The auditor called it unrecovered. 250731 ctrl6 and mut6 peaks are excluded. The Ctr2 peak file is on EC2 at another path. |
 | AC6: S6D promoter wording | minor | **confirmed** (numbers exact) | Better classed as a wording note: the sentence reads naturally as up vs down, which holds. |
 | AC7: "6%" should be 5% | minor | **confirmed** | 4,159 / 75,867 = 5.48%. No coherent denominator gives 6%. |
 
@@ -90,7 +90,7 @@ AC3 and AC8 are notes and outside the refutation remit. I did not re-test them.
 - **The lab's own Fold column.** DiffBind shrinks this column (`pv.DESeq2ContrastResults`, `shrink=TRUE`, apeglm or ashr by contrast type); FDR comes from the unshrunk Wald test.
   - Re-centred at its shrunk median (+0.086): |x| > 1 gives 60.9% up. That under-corrects, because shrinkage pulls the median toward zero.
   - Re-centred at the composition offset of the unshrunk scales (+0.16 to +0.18): |x| > 1 gives 50.9–48.4% up (1,430/1,379 to 1,360/1,448). |x| > 0.5 gives 48.3–45.7%.
-  - Only the extreme tail, |x| > 1.5, stays gain-biased: 58.8–60.9%, about 760 regions ([log](logs/v14_tail_chrM.log)).
+  - Only the extreme tail, |x| > 1.5, stays gain-biased: 58.8–60.9%, about 760 regions ([log](logs/v14_tail_chrM.log)). This uses the lab table as it stands, which still includes chrX and the 53 Cre-window calls; it is not cleaned of genotype-linked loci.
 - **Conclusion.** "About 0.85:1 under composition scales" holds for significant calls. Large effects are roughly balanced, and the pooled bias is weak and inconsistent between dates. "Not a stable biological property" stands. The auditor's claim needs no softening here.
 
 **Refinement 2: chrM does not drive the genotype offset.**
@@ -98,6 +98,7 @@ AC3 and AC8 are notes and outside the refutation remit. I did not re-test them.
 - **chrM share.** Across the 12 libraries, Spearman with the offset is −0.04 ([results/v10_frip_offsets.tsv](results/v10_frip_offsets.tsv)). Within a date it is +0.20 at 250310 and −0.66 at 250731 (n = 6 each).
 - **chrM in the denominator.** Mutant minus control mean log2(1 − chrM share) is −0.003 pooled, −0.022 at 250310 and +0.017 at 250731. Counting chrM reads in the library size therefore barely moves mutants relative to controls.
 - **Correction to the auditor.** The statement that the offsets "follow the chrM share" should be dropped for the genotype offset.
+- **Date assignment.** The chrM shares independently support the date assignment that the per-date results rest on. Libraries 1–3 have at most 3.1% chrM and libraries 4–6 at least 7.1%, in both genotypes ([results/v10_frip_offsets.tsv](results/v10_frip_offsets.tsv)).
 - The background-bin TMM variant (72%) was not re-checked.
 
 ## AC5. Mates counted as reads
@@ -125,7 +126,17 @@ Calls on all 75,867 regions. The lab table has 13,422.
 
 - On the 74,435 autosomal regions the excess is the same: +5.9% to +8.3%. With the as-run sizes, reads give 13,478 calls and fragments 12,443, against the lab's 13,161.
 - **Which reconstruction matches the lab.** The closest match to the lab total and call set is real read counting with all MAPQ≥15 reads as library sizes: 13,251 calls, with 783 calls differing from the lab set.
-- **Why the auditor gets more.** The auditor's +11.1% (13,083 against 11,778) used exactly doubled fragment counts, which is not the same as counting reads. Their own fragment count (11,778) also differs from my featureCounts `-p` count with the same library sizes (12,443). Fragment definitions differ: proper pairs from parquet, against featureCounts pairs with either mate overlapping.
+- **Why the auditor gets more.** The auditor's +11.1% (13,083 against 11,778) used exactly doubled fragment counts. I tested that proxy on my own matrices ([code/v17_doubled.R](code/v17_doubled.R), [log](logs/v17_doubled.log)), with the as-run sizes on autosomal regions:
+
+  | Counts | Calls | Change from fragments |
+  |---|---|---|
+  | Fragments | 12,443 | — |
+  | Fragments × 2 | 13,685 | +10.0% |
+  | Real reads | 13,478 | +8.3% |
+
+  - Reads per fragment are 1.91–1.97 per library, not 2.
+  - So exact doubling overstates the read-counting effect by about 2 points. That accounts for most of the gap between my 8% and the auditor's 11%.
+  - The auditor's fragment baseline (11,778) also differs from my featureCounts `-p` count at the same library sizes (12,443). This is probably the fragment definition (proper pairs from parquet, against featureCounts pairs with either mate overlapping), but I did not establish it.
 - The exact lab count is not reproduced by any variant. The BAM differences (mut1 +4.1%; the 250731 inputs absent) and the unknown library-size definition remain.
 - **Corrected effect:**
   - Counting reads instead of fragments adds 6–8% of calls under every library-size definition tested.
@@ -150,9 +161,25 @@ Calls on all 75,867 regions. The lab table has 13,422.
 - **Correction: the Ctr2 subtracted file is on EC2** ([log](logs/v12_ctr2_found.log)). The auditor says it is absent on EC2. It is missing only at the path that `ATAC_instance.csv` names. A copy sits at `/data2/rs_256/hic/cool/mariner_hi-c/peaks/atac_seq/raw/250310_ATAC_N702_N503_…_peaks.narrowPeak_subtracted.bed`, 87,621 rows, identical to my rebuild.
   - Its Ctr1 neighbour in that folder is byte-identical (md5) to the `Func_annotation_v2` copy.
   - That folder holds 10 of the 12 files: it lacks 250731 Ctr3 and Mut3.
-  - The conclusion stands: `Epi/ATAC_ctrl.bed` was built without this file even though a copy existed.
+  - The conclusion stands: `Epi/ATAC_ctrl.bed` was built without this file, and a copy exists on EC2 now. I cannot tell whether it existed when the Epi consensus was made.
 
-**Search for the full-peak peak list** ([code/v16_peaklist_search.sh](code/v16_peaklist_search.sh), [log](logs/v16_peaklist_search.log)). I spent a few minutes, by design. I found no text-like file of 75,860–75,870 lines (0.5–30 MB) under `DPA/`, `Func_annotation_v2/`, `hic/cool/paper/`, `diffbind_rep/`, `mariner_hi-c/peaks/` or `genomewide_plots/`, apart from the results table itself. The rule remains unrecovered. I did not re-test the 12-file containment (75,867 of 75,867).
+**The full-peak consensus rule is recovered** ([code/v19_consensus_match.py](code/v19_consensus_match.py), [log](logs/v19_consensus_match.log), [code/v20_consensus_rule.sh](code/v20_consensus_rule.sh), [log](logs/v20_consensus_rule.log)). This contradicts the auditor's "exact rule unrecovered".
+- **The lab script.** `mariner_hi-c/peaks/atac_seq/generate_consensus.sh` sits beside `raw/`. It does the following:
+  - assigns 250310 replicates 1–3 and 250731 replicates 1–2 only (`Ctr[12]_3…`, `[mM]ut[12]_3…`; its comment reads "Batch 2 (250731): 2 control + 2 mutant replicates");
+  - keeps chr1–19, X and Y;
+  - per genotype, runs `bedtools multiinter`, keeps coverage ≥ 2, then `merge`;
+  - writes `consensus_all_combined.bed` as the union of the control and mutant consensus.
+- **The match.** All 75,867 DiffBind table regions equal rows of `consensus_all_combined.bed` (78,674 rows), with table `Peak_Start` = BED start, so DiffBind read the 0-based BED start as 1-based. No other `consensus_*.bed` comes close.
+- **Independent rebuild.** My bedtools rebuild from the 10 files in `raw/` reproduces `consensus_all_combined.bed` exactly: 78,674 of 78,674, with 69,192 control and 70,300 mutant regions.
+- **Dropped regions.** 2,807 consensus regions are not in the table. 251 are on chrY, none overlap the lab blacklist, and their widths run 1–3,978 bp (median 228). Why DiffBind dropped them is not established; it may be a count filter.
+- **Consequences:**
+  - The Methods' "≥2 replicates within a condition" is what was run.
+  - The ≥150 bp filter was not applied.
+  - Only 5 of the 6 peak files per genotype were used: the 250731 ctrl6 and mut6 peak files are excluded. Their BAMs are still counted.
+  - The auditor's "Ctr2 peaks were present when the consensus was made" is right.
+  - The auditor's statement that the Methods rule "is not what was run" is half right: the replicate rule matches and the width filter does not.
+
+**Earlier search** ([code/v16_peaklist_search.sh](code/v16_peaklist_search.sh), [log](logs/v16_peaklist_search.log)). I first searched for a text file of exactly 75,860–75,870 lines and found none. It failed because DiffBind drops regions, so the input list is longer (78,674 rows). The listing of `mariner_hi-c/peaks/` ([log](logs/v18_peaks_parent.log)) found the list.
 
 ## AC6. S6D annotation
 
@@ -182,10 +209,18 @@ The only way to reach 6% is double rounding, 5.48 → 5.5 → 6. Confirmed.
 
 ## Limitations
 
-- **BAMs.** All recounts use the lab's 251126 realignments, not the DiffBind input BAMs, which are absent on EC2. The auditor reports that mut1 has 4.1% more fragments than the lab's MACS2 input. The date and library numbering (ctrl/mut 1–3 = 250310) follows `ATAC_instance.csv` and the auditor's MACS2 fragment-total identity check, which I did not repeat.
-- **Library sizes.** The DiffBind library sizes as run are unknown. I used idxstats mapped reads; the auditor used inferred "as run" counts. Library-size-scale results, including the AC5 call increment, depend on this choice.
+- **BAMs.** All recounts use the lab's 251126 realignments, not the DiffBind input BAMs. Those are absent at the sample-sheet path; I did not search for them elsewhere. The auditor reports that mut1 has 4.1% more fragments than the lab's MACS2 input. The date and library numbering (ctrl/mut 1–3 = 250310) follows `ATAC_instance.csv` and the auditor's MACS2 fragment-total identity check, which I did not repeat.
+- **Library sizes.** The DiffBind library sizes as run are unknown.
+  - The AC2 edgeR fits use idxstats mapped reads.
+  - The AC5 DESeq2 runs (v13, v17) test four definitions, including the auditor's inferred as-run sizes.
+  - Call totals on the library-size scale depend on this choice. The read-versus-fragment increment does not change much: 6–8%.
 - **Not re-checked.** I did not re-check AC3 (vector, Cre and regional clusters), AC8 (processing details), the background-bin TMM scale, the summit-run recount, or the `snp_blocks` items.
-- **Resources.** Three threads throughout. featureCounts ran from 21:11 to 21:20 UTC.
+- **Resources.** Each job used at most three threads, but some overlapped:
+  - featureCounts (`-T 3`, 21:11–21:20 UTC) overlapped the v4 shape check and the v5 bedtools rebuild;
+  - v13 (DESeq2, 21:37–21:44) overlapped v14–v16;
+  - v17 overlapped v18–v20.
+
+  Briefly, about 4–5 cores were busy.
 
 ## Proposed changes to the auditor's report
 
@@ -198,15 +233,19 @@ The only way to reach 6% is double rounding, 5.48 → 5.5 → 6. Confirmed.
    - Report the 77% library-scale reference for 250731 → 250310.
 3. **AC5:**
    - Replace "exactly 2× fragment counts" with "counts of overlapping reads (≈1.94–2.04× fragments by region width)".
-   - Replace "about 11% more calls" with "about 6–8% more calls than fragment counting under every library-size definition tested". The 11% came from exact doubling.
+   - Replace "about 11% more calls" with "about 6–8% more calls than fragment counting under every library-size definition tested". Exact doubling gives +10.0% on my counts (v17), which accounts for most of the 11%.
    - The best-matching reconstruction is reads with all-MAPQ≥15 library sizes: 13,251 calls against 13,422; 12,945 lab calls recovered with the same sign. Its fragment counterpart has 12,422 calls.
    - Soften "explains most of the gap between the runs" to "may explain part of the gap".
-4. **AC4/AC8:** the 250310 Ctr2 subtracted peak file is on EC2 at `mariner_hi-c/peaks/atac_seq/raw/`. Replace "absent on EC2" with "absent at the sample-sheet path".
+4. **AC4/AC8:**
+   - The 250310 Ctr2 subtracted peak file is on EC2 at `mariner_hi-c/peaks/atac_seq/raw/`. Replace "absent on EC2" with "absent at the sample-sheet path".
+   - Replace "exact rule unrecovered" with the recovered rule: `mariner_hi-c/peaks/atac_seq/generate_consensus.sh`, per genotype at least 2 of 5 peak files, merged, union of genotypes, no width filter. It gives `consensus_all_combined.bed` (78,674 rows), and DiffBind kept 75,867 of them.
+   - Add for Methods: the 250731 ctrl6 and mut6 peak files were excluded from the consensus, though their BAMs were counted.
 5. **AC6:** downgrade to a note.
 
 **Proposed `hypotheses.md` entry for Opus to integrate.** Verification of `atac_counts`, December 19, 21:50 UTC.
 - AC1, AC4 and AC7 are confirmed exactly. No plot of the full-peak run was found.
+- The full-peak consensus rule is recovered: `generate_consensus.sh`, at least 2 of 5 peak files per genotype, union, no width filter. It excludes the ctrl6 and mut6 peak files.
 - AC2 is confirmed with an independent engine and independent counts. Large effects are balanced after re-centring.
-- AC5's mechanism is confirmed (offset +0.01 with reads, +1.03 with fragments). Its impact is 6–8%, not 11%.
+- AC5's mechanism is confirmed (offset +0.01 with reads, +1.03 with fragments). Its impact is 6–8% for real read counting; exact doubling gives 10% on the same counts.
 - AC6's numbers are exact; it is reclassified as a wording note.
 - The Ctr2 peak file is present on EC2 at another path.

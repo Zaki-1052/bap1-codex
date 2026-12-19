@@ -1,0 +1,35 @@
+1. non-RING1B rows: 24 current vs 24 pre-audit; identical: True
+   total rows current/pre-audit: 36 30 ; C rows unique by class: True
+   RING1B units: ['260430_p4', '260810_p1', '260810_p2', '260810_p3'] ; Hox pairs: ['260430_p4', '260810_p1', '260810_p2', '260810_p3']
+2-4. class | recomputed 260810 mean (min,max) | table | 260430 recomputed / table | (3m+p4)/4 vs pre-audit 4-pair
+   H3K27me3-only domains      -0.2998 (-0.798,+0.137) -0.2998 True | -0.3431/-0.3431 True | -0.3106 vs -0.3106 True
+   Hox clusters               -0.6819 (-1.287,-0.066) -0.6819 True | -0.5758/-0.5758 True | -0.6554 vs -0.6554 True
+   DiffBind H2AK119ub down    -0.4689 (-1.016,+0.009) -0.4689 True | -0.5051/-0.5051 True | -0.4780 vs -0.4780 True
+   DiffBind H2AK119ub up      +0.1086 (-0.219,+0.283) +0.1086 True | -0.0840/-0.0840 True | +0.0605 vs +0.0605 True
+   Control active sites       -0.1966 (-0.480,-0.030) -0.1966 True | -0.3585/-0.3585 True | -0.2371 vs -0.2371 True
+   Quiet chromatin            +0.2035 (-0.056,+0.470) +0.2035 True | +0.1341/+0.1341 True | +0.1862 vs +0.1862 True
+3. fix_rerun ring1b_other_assays_all4_vs_260810.tsv:
+                                              source             quantity       pairs      mean       min       max  n_units  n_neg
+               other_assays unit_effects (raw share)             me3_only        all4 -0.310631 -0.797542  0.136565        4      3
+               other_assays unit_effects (raw share)             bivalent        all4 -0.447648 -0.941336  0.018947        4      3
+               other_assays unit_effects (raw share)               active        all4 -0.237090 -0.480365 -0.030066        4      4
+               other_assays unit_effects (raw share)             ub_other        all4  0.108496  0.051581  0.171097        4      0
+               other_assays unit_effects (raw share)                flank        all4  0.112843 -0.022237  0.293184        4      1
+               other_assays unit_effects (raw share)                quiet        all4  0.186182 -0.056117  0.470494        4      1
+               other_assays unit_effects (raw share)                ov_up        all4  0.060468 -0.218726  0.283214        4      2
+               other_assays unit_effects (raw share)              ov_down        all4 -0.477956 -1.015550  0.008820        4      3
+               other_assays unit_effects (raw share) me3_only_minus_quiet        all4 -0.496814 -1.268040  0.192682        4      3
+               other_assays unit_effects (raw share)   active_minus_quiet        all4 -0.423271 -0.950859 -0.023350        4      4
+               other_assays unit_effects (raw share)  ov_down_minus_quiet        all4 -0.664139 -1.486050  0.064937        4      3
+other_assays snr_diagnostic (signal-fraction scaled)         adj_me3_only        all4 -0.051043 -0.228840  0.104730        4      2
+other_assays snr_diagnostic (signal-fraction scaled)           adj_active        all4 -0.006657 -0.153730  0.114050        4      2
+other_assays snr_diagnostic (signal-fraction scaled)         adj_bivalent        all4 -0.148383 -0.254540 -0.032932        4      4
+other_assays snr_diagnostic (signal-fraction scaled)            adj_ov_up        all4  0.397297  0.310940  0.527150        4      0
+other_assays snr_diagnostic (signal-fraction scaled)          adj_ov_down        all4 -0.202785 -0.392330 -0.043218        4      4
+                    hox_pair_effects / hox_snr_check              hox_raw        all4 -0.655395 -1.287200 -0.066260        4      4
+                    hox_pair_effects / hox_snr_check           hox_scaled        all4 -0.342865 -0.588455 -0.094945        4      4
+               other_assays unit_effects (raw share)             me3_only 260810_only -0.299797 -0.797542  0.136565        3      2
+               other_assays unit_effects (raw share)             bivalent 260810_only -0.391052 -0.941336  0.018947        3      2
+               other_assays unit_effects (raw share)               active 260810_only -0.196632 -0.480365 -0.030066        3      3
+               other_assays unit_effects (raw share)             ub_other 260810_only  0.127468 
+ALL PANEL C CHECKS PASS: True

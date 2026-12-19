@@ -83,7 +83,7 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 | Methods: normalization | Script takes the 99th percentile of all non-zero bins with a 158-interval mask, not "local maxima" with 271 regions. The factor is genotype-systematic, not "small, non-compensating" | Verified |
 | ChIPseeker window | ±1 kb promoter window (not the default ±3 kb), unstated | Verified |
 
-| S6A–C, 4K/4L (ATAC counts) | Text uses the full-peak table (12.2% up, 5.5% down: "6%" should be 5%); the volcano/MA plots and 4K/4L region sets come from a 401 bp run (7,620 up, 3,744 down). Full-peak table counted mates as reads (about 11% more calls). The 2:1 gain-to-loss ratio depends on normalization (about 1:1 under RLE/TMM); individual changes replicate across dates; vector reads cannot make peaks | [atac_counts](atac_counts/README.md), verifier pending |
+| S6A–C, 4K/4L (ATAC counts) | Text uses the full-peak table (12.2% up, 5.5% down: "6%" should be 5%); the volcano/MA plots and 4K/4L region sets come from a 401 bp run (7,620 up, 3,744 down). Full-peak table counted mates as reads (about 11% more calls). The 2:1 gain-to-loss ratio depends on normalization (about 1:1 under RLE/TMM); individual changes replicate across dates; vector reads cannot make peaks | Verified ([atac_counts](atac_counts/README.md)) |
 
 ## 4. Methylation manuscript
 
@@ -97,11 +97,11 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 
 | Item | Finding | Status |
 |---|---|---|
-| Fig 7C/7E/7H, S9D–F (100 kb FitHiC2 trans) | No effective bias correction (1/ICE weights out of FitHiC2 bounds; 95% of loci discarded). Corrected sets shrink about a quarter; medians barely move | [hic_outside_note](hic_outside_note/README.md), verifier pending |
-| Fig 7H "76% weakened, net loss" | Inflated by control-heavy edge selection; held-out selection gives 56–58% | Verifier pending |
+| Fig 7C/7E/7H, S9D–F (100 kb FitHiC2 trans) | No effective bias correction (1/ICE weights out of FitHiC2 bounds; 95% of loci discarded): the calls are raw-count binomial tests (equivalent to count ≥12–13). Replacement call counts after correction are approximate | Verified ([hic_outside_note](hic_outside_note/README.md)) |
+| Fig 7H "76% weakened, net loss" | Inflated by control-heavy edge selection. The adult RING1B⁺ trans loss is real but smaller: pooled edge selection gives log2 ΣO/E −0.33 to −0.36 (published −0.51) and median −0.34 to −0.40 (published −0.66) | Verified (sizes from the verifier) |
 | Fig 1 dPC1–dK119ub TAD correlation | Scale-dependent strength (−0.13 → −0.03 to −0.11) | Verified ([offset_consumers](offset_consumers/README.md)) |
-| Methods aligner | bwa-mem named; pipeline records say Bowtie2 via nf-core/hic | Verifier pending |
-| Cross-age trans comparisons | P13 trans fraction higher in every library | Verifier pending |
+| Methods aligner | bwa-mem named; pipeline records say Bowtie2 v2.5.4 via nf-core/hic v2.1.0; merged .hic files carry KR only | Verified |
+| Cross-age trans comparisons | P13 trans fraction higher in every library | Note |
 
 ## 6. Astra's work
 

@@ -1,4 +1,5 @@
 start 2026-12-19T21:36:46Z
+cmd: ls -la paper/reference/diffbind/fullpeak_diffbind; find DPA, hic/cool/paper, mariner_hi-c/peaks, diffbind_rep, genomewide_plots -maxdepth 6 -type f ! -name "._*" ( -iname "*atac*volcano*" -o -iname "*atac*MA*plot*" -o -iname "*atac*_MA*" ) (inline; the last pattern also matched _MATH1 file names)
 == fullpeak_diffbind folder
 total 71076
 drwxrwxr-x 2 ubuntu ubuntu      290 Nov 13 09:56 .

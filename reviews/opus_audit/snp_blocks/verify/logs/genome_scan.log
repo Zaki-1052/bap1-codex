@@ -1,0 +1,52 @@
+# 2026-12-19T21:52:35Z python -I code/genome_scan.py <scratch> results
+2026-12-19T21:53:54Z library windows 117484 calls {'B6': 88741, 'unmeasured': 23129, 'carrier': 4417, 'ambiguous': 1197}
+2026-12-19T21:53:55Z linked libraries (auditor's animals) concordance on my calls
+  animal                lib1               lib2  joint  carrier_either  discordant
+0    A18  H2AK119ubLateCtrl2   H3K27acLateCtrl1   1024              60           2
+1    A18  H2AK119ubLateCtrl2  H3K27me3LateCtrl1   1143              61           0
+2    A18    H3K27acLateCtrl1  H3K27me3LateCtrl1    882              47           0
+3    A19  H2AK119ubLateCtrl3    RNAseqLateCtrl6   1157              49           5
+4    A20  H2AK119ubLateCtrl4    RNAseqLateCtrl7   1154              46           3
+5    A24   H2AK119ubLateMut2    H3K27acLateMut1    961              37           0
+6    A24   H2AK119ubLateMut2   H3K27me3LateMut1   1109              48           2
+7    A24     H3K27acLateMut1   H3K27me3LateMut1    895              35           2
+8    A25   H2AK119ubLateMut3     RNAseqLateMut6   1168              49           7
+9    A26   H2AK119ubLateMut4     RNAseqLateMut7   1154              44           3
+2026-12-19T21:53:57Z closest library pairs on my calls (discordant share of carrier windows <= 0.15)
+                       lib1                   lib2  carrier_either  discordant      frac             gt1             gt2
+1339       H3K27acLateCtrl1      H3K27me3LateCtrl1              47           0  0.000000            ctrl            ctrl
+1155      H2AK119ubLateMut2        H3K27acLateMut1              37           0  0.000000             mut             mut
+921      H2AK119ubLateCtrl2      H3K27me3LateCtrl1              61           0  0.000000            ctrl            ctrl
+1846         RNAseqLateMut6         RNAseqLateMut7              57           1  0.017544             mut             mut
+911      H2AK119ubLateCtrl2       H3K27acLateCtrl1              60           2  0.033333            ctrl            ctrl
+1165      H2AK119ubLateMut2       H3K27me3LateMut1              48           2  0.041667             mut             mut
+1188      H2AK119ubLateMut3      H2AK119ubLateMut4              47           2  0.042553             mut             mut
+406                ATACmut2               ATACmut3              68           3  0.044118             mut             mut
+1372        H3K27acLateMut1       H3K27me3LateMut1              35           2  0.057143             mut             mut
+1014     H2AK119ubLateCtrl4        RNAseqLateCtrl7              46           3  0.065217            ctrl            ctrl
+1252      H2AK119ubLateMut4         RNAseqLateMut7              44           3  0.068182             mut             mut
+1761        RNAseqLateCtrl6         RNAseqLateMut6              63           5  0.079365            ctrl             mut
+1762        RNAseqLateCtrl6         RNAseqLateMut7              64           6  0.093750            ctrl             mut
+950      H2AK119ubLateCtrl3      H2AK119ubLateMut3              51           5  0.098039            ctrl             mut
+971      H2AK119ubLateCtrl3        RNAseqLateCtrl6              49           5  0.102041            ctrl            ctrl
+666   DevWT_H2AK119ub_late1  DevWT_H2AK119ub_late2             136          14  0.102941  wt_development  wt_development
+1216      H2AK119ubLateMut3         RNAseqLateMut7              45           5  0.111111             mut             mut
+1722        RNAseqLateCtrl4        RNAseqLateCtrl7              53           6  0.113208            ctrl            ctrl
+1251      H2AK119ubLateMut4         RNAseqLateMut6              48           6  0.125000             mut             mut
+951      H2AK119ubLateCtrl3      H2AK119ubLateMut4              50           7  0.140000            ctrl             mut
+1215      H2AK119ubLateMut3         RNAseqLateMut6              49           7  0.142857             mut             mut
+1826         RNAseqLateMut4         RNAseqLateMut6              56           8  0.142857             mut             mut
+2026-12-19T21:54:11Z animals: mut 25, ctrl 25; windows tested 1823; permutation 5% quantile of min p 0.00149
+2026-12-19T21:54:11Z windows with fwer_perm < 0.05 by chromosome: {'chr8': '33-71 (n=28)'}
+2026-12-19T21:54:11Z best 10 windows outside chr8
+animal chrom   mb  n_mut  n_ctrl  mut_carriers  ctrl_carriers         p  fwer_perm
+1305    chr4   58     25      25            22             15  0.050671   0.920398
+1704    chr7   94     15      18             3             10  0.072442   0.950249
+1306    chr4   59     25      25            19             12  0.079207   0.965174
+1500    chr5  140     14      14             3              8  0.120112   0.990050
+1694    chr7   84     24      21             8             12  0.139663   1.000000
+1699    chr7   89     25      25             8             14  0.153647   1.000000
+1695    chr7   85     21      18            11             14  0.179890   1.000000
+1502    chr5  142     19      21             4              9  0.186140   1.000000
+1446    chr5   79     10      11             0              3  0.214286   1.000000
+1481    chr5  118     25      25             5             10  0.216534   1.000000
