@@ -1,7 +1,9 @@
 <!-- investigations/contacts/audit.md -->
 # Two corrections for the Hi-C figures
 
-## Figure 4G reverses H3K27me3 gains and losses
+## The original Figure 4G reversed H3K27me3 gains and losses
+
+**Update during the final audit.** The laboratory files changed after the initial review. The [new replay](../../reviews/audit_contacts/test_replay.log) found that every one of the 10,233 updated source labels now agrees with the corrected sign, without changing the underlying counts, effects or PC1 summaries. The [file record](../../reviews/audit_contacts/live/verified.tsv) distinguishes the versions. The archived observations below refer to the original staging.
 
 In the [saved panel](source/panel_G_original.pdf), the violin marked “up in cKO” plots the bins with a **decrease** in H3K27me3. The [corrected plot](figures/panel_G_corrected.pdf) uses the same 25 kb bins, same control PC1 and same DiffBind estimates. In adults, bins gaining H3K27me3 sit farther toward A on average. Most bins in both groups sit in A at the early timepoint.
 
@@ -24,17 +26,17 @@ The [source excerpts](source/panel_G_excerpts.txt) show where the staging code t
 
 The H3K27me3 reference BigWigs labeled by genotype provide a signal check over the 401 bp summit windows. The primary investigator’s [hash comparison](../../results/core/reference_identity.tsv) identifies both P12 inputs as single tracks, P12_me3_ctrl_230815_2 and P12_me3_mut_230815_2. The adult tracks did not match an individual input byte for byte. Treat them as one track per genotype with unresolved contributors. Mutant minus control agrees with Fold at 9,529 of 10,249 significant early peaks (93.0%) and 6,544 of 7,063 adult peaks (92.7%). Agreement across all autosomal peaks drops to 77.4% and 75.9%. The narrow windows and normalized signal tracks can differ from full-peak differential estimates. I did not establish an exact adult normalized count file for these full peaks. See [sign checks](results/direction_checks.tsv) and [peak-level data](results/direction_peaks.tsv.gz).
 
-This correction applies to the current file staged for the Hi-C figure under `/data2/rs_256/hic/cool/paper/Figure4_development`. Several earlier exploratory scripts already used the correct convention. I found no reason here to reverse the lab's other histone results. The Figure 4H and 4I data use control peak membership, a separate definition. The plot alone cannot test an age-by-genotype interaction or show whether a mark causes a compartment change. The tested peak sets differ by age. I did not edit the shared source or establish whether a later layout has already corrected the labels.
+This correction applies to the initial export staged for the Hi-C figure under `/data2/rs_256/hic/cool/paper/Figure4_development`. Several earlier exploratory scripts already used the correct convention. I found no reason here to reverse the lab's other histone results. The Figure 4H and 4I data use control peak membership, a separate definition. The plot alone cannot test an age-by-genotype interaction or show whether a mark causes a compartment change. The tested peak sets differ by age. I did not edit the shared source.
 
 **Coordinate check.** The historical bin assignment divides the workbook midpoint by 25,000 without subtracting one. Converting to the zero-based summit first moves one significant adult peak to the preceding bin. Counts, fractions and medians remain unchanged. I also corrected a one-base mask discrepancy affecting one significant peak in my secondary clean-peak validation. The plotted bin tables are byte-identical before and after this correction. [Boundary cases](results/direction_edge_cases.tsv) · [Sensitivity](results/direction_coordinate_sensitivity.tsv) · [Execution note](logs/environment_notes.md)
 
-**To fix the source**, change the condition in `scripts/stage_fig4_data.py` panel G to `g.Fold > 0` for up, revise the comments, README and notebook descriptions, and regenerate the panel. Update the counts to bins if using this version. Confirm that future workbooks use this direction.
+**When using older exports**, verify that `scripts/stage_fig4_data.py` panel G uses `g.Fold > 0` for up and that plot labels and descriptions reflect the bin counts. The live export now uses this convention. Confirm that future workbooks use the same direction.
 
 [Reconstruction code](code/panel_direction.py) · [validation and figure code](code/direction_figure.py) · [workbook, track, source and PC1 paths with hashes](results/direction_files.tsv) · [additional inputs](results/direction_validation_files.tsv) · [reconstruction log](logs/panel_direction-full_peak_mask.log) · [validation log](logs/direction_figure-full_peak_mask.log)
 
 ## The newer 3 × 3 loop tables used TMM
 
-The Hi-C Figure 2 README describes loess offsets. The current generating script in `/data2/rs_256/hic/cool/diffhic_troubleshoot/scripts/10_build_loop_table.R` calls edgeR's calcNormFactors with the default TMM. A [separate implementation](code/loops.R) explicitly using TMM reproduces the saved log2 fold changes and FDRs to numerical precision, including **all 76,907 calls** across the two ages. The tables are labeled “diffhic” but this analysis does not call diffHic's loess normalization function.
+The earlier Hi-C Figure 2 README described loess offsets. Its revision now describes TMM. The generating script, now under `/data2/rs_256/hic/cool/diffhic/diffhic_troubleshoot/scripts/10_build_loop_table.R`, calls edgeR's calcNormFactors with the default TMM. A [separate implementation](code/loops.R) explicitly using TMM reproduces the saved log2 fold changes and FDRs to numerical precision, including **all 76,907 calls** across the two ages. The tables are labeled “diffhic” but this analysis does not call diffHic's loess normalization function.
 
 | Hi-C label | Tested | Higher in mutant | Lower in mutant | FDR ≥ 0.05 |
 |---|---:|---:|---:|---:|

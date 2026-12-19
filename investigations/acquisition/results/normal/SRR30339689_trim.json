@@ -1,0 +1,55 @@
+{
+  "run": "SRR30339689",
+  "route": "normalized_sra",
+  "total_pairs": 7653440,
+  "filtered_pairs": 7576554,
+  "summary": {
+    "fastp_version": "1.0.1",
+    "sequencing": "paired end (101 cycles + 101 cycles)",
+    "before_filtering": {
+      "total_reads": 15306880,
+      "total_bases": 1545994880,
+      "q20_bases": 1516773738,
+      "q30_bases": 1469090064,
+      "q20_rate": 0.981099,
+      "q30_rate": 0.950255,
+      "read1_mean_length": 101,
+      "read2_mean_length": 101,
+      "gc_content": 0.52236
+    },
+    "after_filtering": {
+      "total_reads": 15153108,
+      "total_bases": 1522880660,
+      "q20_bases": 1498759422,
+      "q30_bases": 1453218573,
+      "q20_rate": 0.984161,
+      "q30_rate": 0.954256,
+      "read1_mean_length": 100,
+      "read2_mean_length": 100,
+      "gc_content": 0.521647
+    }
+  },
+  "filtering": {
+    "passed_filter_reads": 15153108,
+    "low_quality_reads": 150912,
+    "too_many_N_reads": 464,
+    "too_short_reads": 2396,
+    "too_long_reads": 0
+  },
+  "duplication": {
+    "rate": 0.138439
+  },
+  "pairs": [
+    "0001",
+    "0002",
+    "0003"
+  ],
+  "hashes": {
+    "0001.trim1.fq.gz": "2b0c456d2f4a92d7f4ec85b348dc901d2d7ed650d5d72e88cbd6dfd1a8d8f8b0",
+    "0001.trim2.fq.gz": "22bb5528dafbe271918eb8663dd1128eb249fd294c149773f24e86b982cadd9f",
+    "0002.trim1.fq.gz": "12460e31d99e106cc3a3ae214467ec35cca0afedeb8105053b9f5359e3c54b12",
+    "0002.trim2.fq.gz": "033b6f3eb325d51115d74e122f9bc78cce0792ef61612fbaaa5386f4a0bdf798",
+    "0003.trim1.fq.gz": "04e46a203afb9ca006673b3951be9d01094919c76db6521ccb91ca0d36d18ee7",
+    "0003.trim2.fq.gz": "d5dc5bbc88af13b0237a2d8d644d30d776c95594d28d1b06df179a36badc2d52"
+  }
+}

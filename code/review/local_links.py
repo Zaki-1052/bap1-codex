@@ -16,16 +16,22 @@ def scan(dirs):
             parts=f.relative_to(BASE).parts
             if set(parts)&{'preflight','setup','.git','instructions','legacy'}:continue
             docs+=1
+            base=f.parent
+            if parts==('investigations','polycomb','earlier','before_reference_check','resume.md'):
+                # Exact, hashed snapshot. Resolve its historical links relative
+                # to the location where the original resume file was written.
+                base=BASE/'investigations/polycomb'
+                print('Archived file',f.relative_to(BASE),'checking at original location',base)
             inside=False
             for j,line in enumerate(f.read_text().splitlines(),1):
-                if line.lstrip().startswith('```'):
+                if line.lstrip().startswith(('```','~~~')):
                     inside=not inside;continue
                 if inside:continue
                 for m in re.finditer(r'\[[^\]\n]+\]\(([^)\s]+)\)',line):
                     u=urlsplit(m.group(1))
                     if u.scheme or not u.path or u.netloc:continue
                     links+=1
-                    dest=(f.parent/unquote(u.path)).resolve()
+                    dest=(base/unquote(u.path)).resolve()
                     if not dest.is_relative_to(BASE) or not dest.exists():
                         bad.append((str(f.relative_to(BASE)),j,m.group(1)))
     print('Markdown files',docs,'local links',links,'missing or out of tree',len(bad))

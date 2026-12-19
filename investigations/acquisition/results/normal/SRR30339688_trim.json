@@ -1,0 +1,64 @@
+{
+  "run": "SRR30339688",
+  "route": "normalized_sra",
+  "total_pairs": 9734722,
+  "filtered_pairs": 9610556,
+  "summary": {
+    "fastp_version": "1.0.1",
+    "sequencing": "paired end (101 cycles + 101 cycles)",
+    "before_filtering": {
+      "total_reads": 19469444,
+      "total_bases": 1966413844,
+      "q20_bases": 1923331323,
+      "q30_bases": 1857748751,
+      "q20_rate": 0.978091,
+      "q30_rate": 0.944739,
+      "read1_mean_length": 101,
+      "read2_mean_length": 101,
+      "gc_content": 0.531345
+    },
+    "after_filtering": {
+      "total_reads": 19221112,
+      "total_bases": 1884586755,
+      "q20_bases": 1850873452,
+      "q30_bases": 1790961600,
+      "q20_rate": 0.982111,
+      "q30_rate": 0.950321,
+      "read1_mean_length": 98,
+      "read2_mean_length": 98,
+      "gc_content": 0.530793
+    }
+  },
+  "filtering": {
+    "passed_filter_reads": 19221112,
+    "low_quality_reads": 240102,
+    "too_many_N_reads": 232,
+    "too_short_reads": 7998,
+    "too_long_reads": 0
+  },
+  "duplication": {
+    "rate": 0.0805141
+  },
+  "pairs": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006"
+  ],
+  "hashes": {
+    "0001.trim1.fq.gz": "f5fb516027a87ad16872fae8bcc631cf11dddcf09d7f59e91ef40c0ffbc42521",
+    "0001.trim2.fq.gz": "48db3831c9894044a97eb79feaf5cd4bfebce6bc787b0b89c639bfeafef47460",
+    "0002.trim1.fq.gz": "820df4fbf095ea3a95e0bf1030aeeee7992ec1eeb1af0090bf595640cb395993",
+    "0002.trim2.fq.gz": "004c566974738593db110d3cfe195a2c3e9431619a994a6914e5e5733af4f12d",
+    "0003.trim1.fq.gz": "832df922bc7e5bb9491b675f0dddff49a6f9d45b90b9527cb5bc548fc41074f4",
+    "0003.trim2.fq.gz": "b330ac4a26d2ce9ea9bcf375fb120ee95cacc30f47eaae87180abd05bc3e08c2",
+    "0004.trim1.fq.gz": "dc8624a372c37f3fab8a1919a08008866f89c2cb8e7553a1f8c04b3e6f1cdb43",
+    "0004.trim2.fq.gz": "75ced0eaaa57097ca2696eae41f07d3720cdfbc9a58a60c4691875ce553312a4",
+    "0005.trim1.fq.gz": "076285833fa37919a178889c3c53f6a042cac3144e2b04acd8f41377931ba7fe",
+    "0005.trim2.fq.gz": "fd4c1945321181174f0a41a9ad63ae476a84f8d7c66e5542cacf27b56877a19c",
+    "0006.trim1.fq.gz": "fef3309608cd4c30050aaea4340eec7bce832b0050f35d98083120a247c5e189",
+    "0006.trim2.fq.gz": "1e65b204baaa5a532bc52e0c7c1f991fc0ff4c5ef34b60221049e709fb85e754"
+  }
+}

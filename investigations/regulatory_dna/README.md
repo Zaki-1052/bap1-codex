@@ -7,7 +7,7 @@ I started with two groups of disjoint 500 bp windows where total modified CG nor
 
 ![Matched control and mutant measurements, pairs and sensitivity](figures/matched.png)
 
-[PDF](figures/matched.pdf) · [Groups and controls](results/figure_groups.tsv) · [Individual pairs](results/figure_individual_pairs.tsv.gz) · [Plot code](figure.py) · [Two collections and absolute frequencies](replication.md) · [Matching H2AK119ub and genomic position](geography.md) · [Independent audit](../../reviews/match_audit/README.md).
+[PDF](figures/matched.pdf) · [Groups and controls](results/figure_groups.tsv) · [Individual pairs](results/figure_individual_pairs.tsv.gz) · [Plot code](figure.py) · [Two collections and absolute frequencies](replication.md) · [Matching H2AK119ub and genomic position](geography.md) · [Independent audit](../../reviews/match_audit/README.md) · [New batch omissions and cell-mixture limits](../../reviews/integrated/assessment.md).
 
 Panel D shows the mean of two adult sex-specific effects for each of 2,433 matched pairs. The color requires the indicated directions separately in **both** sexes. Only 978 pairs met the strict joint direction and 48 met its reverse. In 1,779 pairs the first effect was lower than the second in both sexes. The pairs come from a separate one-to-one match with a remaining H imbalance. The better-matched means in panels A–C use overlap weights.
 
@@ -28,6 +28,8 @@ One group has increased H3K4me3 and RING1B. The other has decreased H3K27ac. I e
 | Adult genotype difference, 5hmCG | −2.77 | −1.84 | **−0.93** [−1.25, −0.61] |
 
 All differences are in percentage points. Genotype effects are mutant minus control and age interactions subtract P12 from adult genotype effects. Values are independently rounded. Total modified includes a small untyped fraction. Independent controls were **not** forced to the tabulated means. All eight reference and evaluation assignments give adult effects of −9.33 to −8.00 in the first group, +3.52 to +4.97 in the other. The direct difference in interactions ranges from −12.01 to −10.38. Genomic intervals omit each chromosome with fitted weights fixed. The assignments reuse four pools per age and genotype. They are not eight biological replicates.
+
+The adult separation is 13.91, 13.26, 12.73 and 12.98 points in the female batch 1, female batch 2, male batch 1 and male batch 2 comparisons respectively. A t interval over the four differences gives [12.41,14.03] conditional on this repeated assignment design. On identical positions in the laboratory and ten external or younger reference profiles, this specific control-DNA-matched separation exceeds their range by 3.28 points. Further balancing on normal activity or on the other chromatin responses removes clear evidence of such an excess. Far fewer loci are covered by all twelve mature cell profiles. On those positions alone the original matched comparison does not exceed the range either. [Controls and scope](../../reviews/integrated/assessment.md).
 
 [Main estimates, including every observed matched pool for adult effects](results/gain_quadratic_main_effects.tsv.gz) · [All assignments and control terms](results/gain_quadratic_main_assignments.tsv.gz) · [Support](results/gain_quadratic_main_support.tsv.gz) · [Weights](results/gain_quadratic_main_weights.parquet).
 

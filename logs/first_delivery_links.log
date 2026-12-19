@@ -1,0 +1,61 @@
+2026-12-19T06:09:02Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/code/review/local_links.py 
+84c4490e907b3572f7b262b790e15d11f36706fb6171eabe98e09e1085c09e07  research/code/review/local_links.py
+Markdown files 361 local links 11870 missing or out of tree 48
+investigations/polycomb/earlier/before_reference_check/resume.md 4 ACTIVE_ASSIGNMENT.md
+investigations/polycomb/earlier/before_reference_check/resume.md 6 logs/ac_release.json
+investigations/polycomb/earlier/before_reference_check/resume.md 12 logs/chunk_54.log
+investigations/polycomb/earlier/before_reference_check/resume.md 12 logs/chunk_orchestration.txt
+investigations/polycomb/earlier/before_reference_check/resume.md 12 results/public_me3.tsv
+investigations/polycomb/earlier/before_reference_check/resume.md 13 logs/parmar_step_15.log
+investigations/polycomb/earlier/before_reference_check/resume.md 13 logs/parmar_orchestration.txt
+investigations/polycomb/earlier/before_reference_check/resume.md 13 results/parmar_libraries.tsv
+investigations/polycomb/earlier/before_reference_check/resume.md 13 logs/parmar_skip.log
+investigations/polycomb/earlier/before_reference_check/resume.md 13 logs/interrupted_raw.txt
+investigations/polycomb/earlier/before_reference_check/resume.md 14 conway_plan.md
+investigations/polycomb/earlier/before_reference_check/resume.md 14 conway_record.md
+investigations/polycomb/earlier/before_reference_check/resume.md 14 logs/interrupted_raw.txt
+investigations/polycomb/earlier/before_reference_check/resume.md 14 logs/conway_orchestration.txt
+investigations/polycomb/earlier/before_reference_check/resume.md 14 code/worker_limit.py
+investigations/polycomb/earlier/before_reference_check/resume.md 14 logs/ac_release.json
+investigations/polycomb/earlier/before_reference_check/resume.md 15 logs/ac_driver.log
+investigations/polycomb/earlier/before_reference_check/resume.md 15 code/marker_stages.sh
+investigations/polycomb/earlier/before_reference_check/resume.md 21 code/adult_stages.sh
+investigations/polycomb/earlier/before_reference_check/resume.md 21 early.md
+investigations/polycomb/earlier/before_reference_check/resume.md 22 code/marker_stages.sh
+investigations/polycomb/earlier/before_reference_check/resume.md 23 code/coding_joint.py
+investigations/polycomb/earlier/before_reference_check/resume.md 23 code/me1_forecast.py
+investigations/polycomb/earlier/before_reference_check/resume.md 23 code/me1_condition.py
+investigations/polycomb/earlier/before_reference_check/resume.md 23 code/parmar_check.py
+investigations/polycomb/earlier/before_reference_check/resume.md 23 logs/me1_preflight.log
+investigations/polycomb/earlier/before_reference_check/resume.md 23 results/paper_site_candidates.tsv
+investigations/polycomb/earlier/before_reference_check/resume.md 23 results/paper_site_contacts.tsv
+investigations/polycomb/earlier/before_reference_check/resume.md 24 conway_plan.md
+investigations/polycomb/earlier/before_reference_check/resume.md 24 conway_record.md
+investigations/polycomb/earlier/before_reference_check/resume.md 24 code/conway_counts.py
+investigations/polycomb/earlier/before_reference_check/resume.md 24 code/conway_matrix.py
+investigations/polycomb/earlier/before_reference_check/resume.md 24 code/conway_contrasts.py
+investigations/polycomb/earlier/before_reference_check/resume.md 24 code/conway_rates.py
+investigations/polycomb/earlier/before_reference_check/resume.md 24 questions.md
+investigations/polycomb/earlier/before_reference_check/resume.md 25 README.md
+investigations/polycomb/earlier/before_reference_check/resume.md 25 workflow_notes.md
+investigations/polycomb/earlier/before_reference_check/resume.md 25 questions.md
+investigations/polycomb/earlier/before_reference_check/resume.md 25 next.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 README.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 timing.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 genes.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 readouts.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 manuscript.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 specificity.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 ../cohorts/README.md
+investigations/polycomb/earlier/before_reference_check/resume.md 29 readouts.md#direct-remeasurement-from-the-adult-count-export
+memory/handoffs/closing_science.md 24 ../../figures/
+Traceback (most recent call last):
+  File "/data2/codex/research/code/review/local_links.py", line 37, in <module>
+    scan(p.parse_args().folders)
+  File "/data2/codex/research/code/review/local_links.py", line 33, in scan
+    if bad:raise ValueError('Unresolved links')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unresolved links
+exit 1 at 2026-12-19T06:09:05Z

@@ -147,7 +147,7 @@ def verify_loops():
 
 def index_maps():
     input_files=[cool_path(age,s) for age in AGES for s in SAMPLES]+[SIZES]
-    d=COOL/'diffhic_troubleshoot'
+    d=Path(os.environ.get('DIFFHIC_DATA', COOL/'diffhic/diffhic_troubleshoot'))
     for tp in AGES:
         prefix='' if tp=='adult' else 'P13_'
         input_files.extend(d/'results'/f'{prefix}raw_5x5_native_{kb}kb.rds' for kb in [5,10,25])

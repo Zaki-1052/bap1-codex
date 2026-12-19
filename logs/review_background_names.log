@@ -1,0 +1,75 @@
+2026-12-19T05:57:23Z
+cwd /data2/codex
+run bash research/reviews/final/backgrounds.sh 
+47387f599b81ee5cf8cbc111766aeb77e6253604211cf12fda86f8e2913b1c88  research/reviews/final/backgrounds.sh
+bedtools v2.26.0
+3d614aec23df88cec721157612bf32eeea3f05b9f8740d1f39e964efe3362d55  /data2/rs_256/workdir/Func_annotation_v2/mm10_permutation_mask.bed
+299a44b9fe9d88537fdd24cfabe55ed7511e7f8f003536f2c5499129de6cda1d  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/ATAC_consensus.bed
+10f73a0f054f2c8f88838e9acb400b6386c56666546eb9052683dd9e2142c6d5  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/ATAC_up.bed
+eab69414ba4b82a78fb0a9a94ee674aca73f835471ec9d266c75e12d7602de2e  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/ATAC_down.bed
+f5baa3f651a98294b4e0c6048c25724411d13bfc7a64ead3ba29a4faa2bd640d  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K119ub_consensus.bed
+2ae791db6458e13a597a3aed87c4d08b4691b3ea09f9e09c934a5a69a2e78d04  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K119ub_up.bed
+2bea87f36ffced2853d4b59caf175fc8a6f3d38d0ed968ff0f7fede998af1e10  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K119ub_down.bed
+2e38246737ef10bf4fc35668470696c4375916c0b4fe6dcff0d039b55a9aa705  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K27ac_consensus.bed
+f58f070629e620b1b355304d10646e2343f043e29b7bbe99e5d1ccf267ca9bff  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K27ac_up.bed
+10c25fc2b34a43667149406dbcfc5e6c900b25317a861c8036922f8d70d08839  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K27ac_down.bed
+6f56d5a42848fff5ad09869c52b0a5784b5e46c7185290bd666d4af2aa969162  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K27me3_consensus.bed
+6d11fb359b070464e084ae64d9caf2ffcaf00fc6eba7d8140c3a0e85769db340  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K27me3_up.bed
+549016b2e3a3838af7dec26b567f58462317e3e4a8b0badd9dc8fd93aa322943  /data2/rs_256/workdir/overlap/runs/261206_TAD_chr1chr2_fix/beds/K27me3_down.bed
+    mark group  rows without_consensus_overlap
+1   ATAC    up  9037                      2562
+2   ATAC  down  4070                      1448
+3 K119ub    up 16412                      1735
+4 K119ub  down  5002                       713
+5  K27ac    up  4994                         1
+6  K27ac  down  6586                         0
+7 K27me3    up  2270                         1
+8 K27me3  down  4747                         1
+       
+        FALSE  TRUE
+  FALSE 13328     0
+  TRUE      0  9822
+        coordinated
+positive FALSE  TRUE
+   FALSE 17053  6018
+   TRUE     28    51
+
+	Fisher's Exact Test for Count Data
+
+data:  comparison
+p-value = 9.412e-13
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 3.190116 8.506783
+sample estimates:
+odds ratio 
+    5.1609 
+
+
+Hypermethylated  Hypomethylated 
+           6862            2962 
+
+FALSE  TRUE 
+ 1782  6589 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+exit 0 at 2026-12-19T05:57:30Z

@@ -12,11 +12,15 @@
 
 ### Manuscript checks
 
-- [Figure 4G and loop normalization](audit.md). The staged Hi-C Figure 4G direction is reversed. A [corrected plot](figures/panel_G_corrected.pdf) preserves the bin set. The newer 3 × 3 loop estimates reproduce using edgeR TMM.
+- [Figure 4G and loop normalization](audit.md). The original staging reversed Figure 4G. The updated lab file corrects all 10,233 labels, and the [reconstruction](figures/panel_G_corrected.pdf) preserves the bin set. The newer 3 × 3 loop estimates reproduce using edgeR TMM.
 - [ABC threshold artifact](abc.md). I recovered 14,457 omitted condition measurements on selected links. The effect on classification of individual links is substantial. [Utility](code/restore_pairs.py) · [Recovered values](results/abc_restored_pairs.tsv.gz)
 - [Biomodal Section 41](k36.md). The six-mark logistic regression reproduces on 483 complete genes, all selected for a significant H3K36me2 peak. The pathway labels cannot measure enzyme-specific contributions. [Original and reproduced coefficients](results/legacy_6mark.tsv)
 
 The reports separate genomic uncertainty, assay replication and mechanism. These are exploratory observational analyses on shared cohorts. [Predictions and decisions](plan.md) · [Methods](methods.md) · [Hi-C methods](hic_methods.md) · [Literature](reading.md) · [Checkpoint](checkpoint.md) · [Proposed central index entries](handoff.md)
+
+## Updated laboratory files
+
+During this study the lab updated the Hi-C panel staging and moved the 3 × 3 loops. [The source comparison](../../reviews/audit_contacts/live/verified.tsv) preserves both versions' hashes. The included results reflect the initial staging. [The tested patch](../../reviews/audit_contacts/replay.patch) is already applied to this code. New runs report the actual incoming labels and reject partially reversed exports. The revised default path is `hic/cool/diffhic/diffhic_troubleshoot` under LAB_RS. Set DIFFHIC_DATA for a different copy. On fresh workspaces regenerate the audit and map file inventories before calling verify. The original source paths in the retained inventories deliberately record the files at the time. [Frozen file hashes](../../reviews/final/contacts_original.sha256) · [Pilot rerun](../../reviews/audit_contacts/test_replay.log).
 
 ## Reproduction on EC2
 

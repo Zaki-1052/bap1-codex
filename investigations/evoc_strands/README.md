@@ -1,7 +1,7 @@
 <!-- investigations/evoc_strands/README.md -->
 # What happens to the two strands as neurons mature?
 
-**At sites of normal DNA modification gain, Bap1 mutants develop a smaller difference between the strands of a CpG.** In controls, 5hmCG accounts for most of the growing difference over age. In the mutants that part still grows. Most of the adult genotype difference in the fitted relationship instead comes from 5mCG.
+**At sites of normal DNA modification gain, adult Bap1 mutants show a smaller difference between the strands of a CpG.** In controls, 5hmCG accounts for most of the growing difference over age. In the mutants that part still grows. Most of the adult genotype difference in the fitted relationship instead comes from 5mCG.
 
 The most useful distinction is between the **amount** of modified DNA at a CpG and **which strand** carries more. In one set of regions both strands lose modification in the adult mutant. In another both gain. In both sets the strands become more alike in their total modified fraction. A regulatory model that only predicts the average has a second, different observation to explain.
 
@@ -35,6 +35,8 @@ Units are percentage points. Adult effect means mutant minus control. The last c
 1. The four adult T differences were −1.478, −1.575, −1.425 and −1.545 in M1, M2, F1 and F2. Their mean is close to the EM-seq prediction test, −1.484. At P12 the values were −0.020, −0.030, −0.223 and −0.178. The P12 mean −0.113 has an approximate t interval of [−0.276, +0.051] across these four comparisons. I would avoid calling P12 unaffected.
 2. About two thirds of the adult change is M. Its signed contribution minus half of the T change is −0.244 [−0.320, −0.169] over chromosome omissions. This direct comparison supports the predicted larger contribution from M. These coefficients do not measure the amounts deposited or converted by enzymes.
 3. **Identical CpGs in every pool** give 78,951–83,323 locations per selection. The T effect is −0.118 at P12 and −1.444 in adults. The difference of effects is **−1.326** [−1.463, −1.189]. Control M strand preference increases +0.795 [0.678, 0.913] over age, while mutant M preference changes −0.084 [−0.183, 0.015]. Control and mutant H preferences increase by +2.040 and +1.596. Restricting all samples to three calls per strand gives a T interaction of −1.156. Age is confounded with some preparation differences. No early EM cohort tests that result.
+
+I also [withheld entire adult batches and redefined the comparison](../../reviews/integrated/assessment.md). The total effect recurs even on the smaller, unselected sample. That sample has only about 3,200 gain CpGs per assignment and does not resolve a difference between the two chemical contributions. The larger sample supports the bigger measured M contribution. The magnitude of this split need not recur at every sequence or locus.
 
 [Full estimates including control terms and uncertainty](results/estimates.tsv.gz) · [All library measurements and site counts](results/measurements.tsv.gz) · [Independent fits](results/independent_fits.tsv) · [Age and batch definitions](../cohorts/README.md). Unless otherwise stated, brackets describe 95% genomic intervals from omitting whole autosomes with the observed pools fixed. Pool intervals also work with repeated selections. Neither accounts for every uncertainty or for selecting an interesting result from the entire investigation.
 

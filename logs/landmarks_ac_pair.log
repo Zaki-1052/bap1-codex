@@ -1,0 +1,19 @@
+2026-12-19T05:26:30Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/investigations/masking/landmarks.py ac_2 
+caf5cbc6667383db229f9db5d309c735ec8ce96774deebb440b92f5a9053634f  research/investigations/masking/landmarks.py
+Panel 140508 /data2/codex/research/investigations/masking/results/locus_mask.parquet 682ef6eac7ab4055a14e719e14eddd28ae6639f1a315216b62c022141f5e27f6 /data2/codex/research/investigations/acquisition/results/ring_early_only.parquet b4e318969eb218d7051ee78f16210b440f946cabe8a66fe9743b07bf10baa301
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/masking/landmarks.py", line 195, in <module>
+    run(opt.parse_args().tag)
+  File "/data2/codex/research/investigations/masking/landmarks.py", line 133, in run
+    x,groups=loci()
+             ^^^^^^
+  File "/data2/codex/research/investigations/masking/landmarks.py", line 36, in loci
+    positive[u.index]=comp.ctrl_ac.to_numpy(bool)
+                      ^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'ctrl_ac'
+exit 1 at 2026-12-19T05:26:40Z

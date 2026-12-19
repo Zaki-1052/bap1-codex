@@ -73,7 +73,10 @@ def inspect(age, orig):
     assert (check._merge=='both').all()
     for col in ['Fold','FDR','PC1_ctrl','n_peaks']:
         np.testing.assert_allclose(check[col+'_source'],check[col],rtol=1e-9,atol=1e-12)
-    assert (check.direction.eq('up')==(check.Fold<0)).all()
+    assert check.direction.isin(['up','down']).all() and check.Fold.ne(0).all()
+    bins['source_direction']=bins.merge(
+        orig[['chrom','start','end','timepoint','direction']],
+        on=['chrom','start','end','timepoint'],how='left',validate='one_to_one')['direction'].to_numpy()
     print(age,'source vs corrected',pd.crosstab(check.direction,check.corrected_direction))
     return paths,d,bins,summary
 
@@ -88,7 +91,12 @@ def main():
         f,p,bins,summary=inspect(age,orig)
         paths.extend(f); frames.append(bins); summaries.extend(summary); peaks.append(p)
     d=pd.concat(frames,ignore_index=True)
-    d['source_direction']=np.where(d.Fold>0,'down','up')
+    # The original export reversed every label. The revised export corrected every label.
+    # Reject partial mismatches. Never derive the source label from the reconstructed sign.
+    agrees=d.source_direction.eq('up').eq(d.Fold.gt(0))
+    assert agrees.all() or (~agrees).all(), 'Inconsistent labeling of Figure 4G'
+    revised=bool(agrees.all())
+    print('4G source labels', 'corrected' if revised else 'historical, reversed')
     s=[]
     for label,d0 in [('exact_source',d),('clean_nonmixed',d[d.clean&~d.mixed])]:
         for (tp,g),q in d0.groupby(['timepoint','corrected_direction'],sort=False):
@@ -105,7 +113,7 @@ def main():
     file_index(paths,'direction_files.tsv')
     src=ROOT/'source'
     src.mkdir(exist_ok=True)
-    shutil.copy2(paths[4],src/'panel_G_original.pdf')
+    shutil.copy2(paths[4],src/('panel_G_revised.pdf' if revised else 'panel_G_original.pdf'))
     # Extract just the relevant cells for review. No execution of source notebooks.
     cells=json.loads(paths[2].read_text())['cells']
     lines=['# Source extracts. Figure4_development, panel G. For review only.']
@@ -116,6 +124,6 @@ def main():
         s=''.join(c['source'])
         if 'F4G_k27me3' in s or 'Fold = log₂(control/cKO)' in s:
             lines.extend([str(paths[2])+f' cell index {i}',s])
-    (src/'panel_G_excerpts.txt').write_text('\n'.join(lines)+'\n')
+    (src/('panel_G_revised_excerpts.txt' if revised else 'panel_G_excerpts.txt')).write_text('\n'.join(lines)+'\n')
 
 if __name__=='__main__': main()

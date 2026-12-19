@@ -1,0 +1,14 @@
+<!-- reviews/final/README.md -->
+# Corrections and verification
+
+**Audit in progress.** This is the closing task requested by Zara in [her scope update](../../memory/communications.md#instructions-on-scope-and-final-audit). The [scientific report](../../FINDINGS.md) describes the observations. This review documents which existing and new results are safe to use, where the logic or implementation changed, and what remains uncertain. The lab originals are read-only.
+
+## Immediate cautions
+
+* **Hi-C Figures 1C and 2E.** Hold the current enrichment inferences while the backgrounds are reconstructed. In 1C the finite-population null assumes that every selected query is drawn from the listed background. At 2,562 of 9,037 ATAC gains and 1,735 of 16,412 H2AK119ub gains, the query does not even overlap the assigned consensus. I recovered these counts with [bedtools](backgrounds.sh) independently of the [Python test](../audit_contacts/overlap.py). [All four marks](overlap_inputs.tsv). In 2E the stated four-mark region space is not where the software places most intervals. The [R test](../audit_contacts/test_space.log) found 1,409 of 59,928 fully inside in 12 draws. A correction of the spatial expectation and an association among actually tested peaks are different questions. [Audit data](../audit_contacts/).
+* **Adult methylation §74.** Set aside the 5.16 odds ratio for the overlap of the GST increase list with coordinated gene-body changes. The §11 export explicitly selects on the significance of 5mCG. The next join retains missing GST annotations that are effectively classified outside the up list. I independently recovered 51/79 versus 6,018/23,071 in the original comparison, 9,824 selected rows in the GST export and 6,069 of 6,589 coordinated entries retained in its companion file. [R check and exact tests](../../logs/review_background_names.log) · [Counts](gst_backgrounds.tsv) · [Reconstructed definitions](../audit_methylation/).
+* **Hi-C Figure 4G.** The live laboratory export now corrects the original label inversion. Keep the archived original and [corrected plot](../../investigations/contacts/audit.md) separate. [Revised source evidence](../audit_contacts/live/verified.tsv) · [Map relocation and code changes](../../logs/contacts_relocations.log) · [Recomputed 171-domain control](panel_checks.tsv).
+
+## Biological checks already completed
+
+[Adult and P12 RNA versions](../../investigations/rna/REPORT.md) · [Original DMR variance model](../../investigations/assay_model/README.md) · [Effect of the updated adult counts](../../investigations/counts/versions.md) · [Previously misread TET comparison](../tet_legacy/README.md) · [Gene interval and figure assignments](../../investigations/polycomb/manuscript.md) · [K36 labels and pooled DNA](../../investigations/cohorts/README.md) · [Independent assessment and new sample omissions](../integrated/assessment.md).
