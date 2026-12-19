@@ -1,0 +1,119 @@
+2026-12-19T07:19:24Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/reviews/final/histone/check_signal.R 
+a629095ce2af847f37aede3da92b2013a2fe8f685e5c818e603fb195486f61ad  research/reviews/final/histone/check_signal.R
+ contrast       adjust   train        arm train_size ref_size   ess ref_ess
+       up  development younger difference      12209    23787 10632   13275
+       up held_control younger difference      12211    26438 11213   17184
+       up         both younger difference      11906    19972 10059   11959
+       up   no_balance younger difference      12223    28060 12223   28060
+       up  development   older difference      12209    23787 10632   13275
+       up held_control   older difference      12211    26306 11148   16595
+       up         both   older difference      11901    20329 10075   12185
+       up   no_balance   older difference      12223    28060 12223   28060
+       dn  development younger difference      12752    25448  6101    9817
+       dn held_control younger difference      12942    26153  7921   12853
+       dn         both younger difference      11711    20439  5934    8854
+       dn   no_balance younger difference      12969    27314 12969   27314
+       dn  development   older difference      12752    25448  6101    9817
+       dn held_control   older difference      12727    26289  7553   12197
+       dn         both   older difference      11994    20678  5933    9008
+       dn   no_balance   older difference      12969    27314 12969   27314
+ up_vs_dn  development younger difference      10993     9025  4258    2915
+ up_vs_dn held_control younger difference      11493    11404  6086    5245
+ up_vs_dn         both younger difference       8072     6617  3443    2541
+ up_vs_dn   no_balance younger difference      12223    12969 12223   12969
+ up_vs_dn  development   older difference      10993     9025  4258    2915
+ up_vs_dn held_control   older difference      11524    11288  5839    4753
+ up_vs_dn         both   older difference       8238     6950  3640    2644
+ up_vs_dn   no_balance   older difference      12223    12969 12223   12969
+ external   trained held_ctrl held_mut    effect   minimum    maximum
+  0.01666 -0.117772 -0.087691 -0.09472 -0.007031 -0.020879  0.0008429
+  0.25650  0.013489  0.072686  0.12028  0.047598  0.027006  0.0690283
+  0.02737 -0.008706 -0.008282 -0.04216 -0.033881 -0.047971 -0.0176263
+  0.74327  0.547520  0.596486  0.76104  0.164551  0.105991  0.2746010
+  0.01666 -0.085293 -0.118933 -0.10044  0.018496 -0.003276  0.0534793
+  0.22959  0.013196  0.015595  0.07845  0.062850  0.049862  0.0880596
+  0.02419 -0.005335 -0.057119 -0.05061  0.006514 -0.021196  0.0382839
+  0.74327  0.544656  0.596922  0.76859  0.171671  0.129440  0.2071398
+ -0.02687  0.065640  0.075723  0.26704  0.191320  0.168585  0.2027535
+ -0.34817 -0.024040 -0.089134  0.01677  0.105908  0.074794  0.1243081
+ -0.03083  0.003848  0.027528  0.22831  0.200784  0.172083  0.2189832
+ -1.00977 -0.836303 -0.728265 -0.86436 -0.136097 -0.284507 -0.0433052
+ -0.02687  0.027089  0.112703  0.25289  0.140184  0.065591  0.2275837
+ -0.30960 -0.024957 -0.007086  0.06249  0.069571  0.006386  0.1341055
+ -0.02889 -0.001245  0.089281  0.23138  0.142099  0.068707  0.2320821
+ -1.00977 -0.821552 -0.739256 -0.88567 -0.146418 -0.206937 -0.0675396
+  0.02543 -0.195986 -0.164814 -0.34065 -0.175835 -0.191447 -0.1661733
+  0.45651  0.023124  0.120276  0.05516 -0.065111 -0.089602 -0.0315297
+  0.03965 -0.013151 -0.032106 -0.22168 -0.189578 -0.211743 -0.1581049
+  1.20242  0.948445  0.909297  1.11620  0.206902  0.103194  0.3841903
+  0.02543 -0.133374 -0.223305 -0.33216 -0.108853 -0.205123 -0.0071877
+  0.40519  0.025365  0.006003 -0.01258 -0.018588 -0.087329  0.0567383
+  0.03612 -0.004503 -0.125093 -0.23600 -0.110911 -0.215149 -0.0151609
+  1.20242  0.936448  0.917054  1.13591  0.218860  0.135959  0.2846018
+24 frequency cells and 144 sample effects confirmed
+
+   dn other    up 
+12874 14717 12062 
+   contrast metric        arm     n ref_n     ctrl       mut   effect pair_min
+1        up  share      group 12062 27591 21.75302 21.449444 -0.30358 -1.37535
+2        up  share     others 12062 27591 21.15609 21.408534  0.25244 -0.37122
+3        up  share difference 12062 27591  0.59693  0.040909 -0.55602 -1.00413
+4        up   odds      group 12062 27591 -1.84775 -1.873230 -0.02548 -0.11603
+5        up   odds     others 12062 27591 -1.89826 -1.876422  0.02184 -0.03189
+6        up   odds difference 12062 27591  0.05051  0.003192 -0.04732 -0.08414
+7        dn  share      group 12874 26779 19.20750 19.767892  0.56039  0.27519
+8        dn  share     others 12874 26779 22.00785 21.872019 -0.13583 -1.07252
+9        dn  share difference 12874 26779 -2.80035 -2.104127  0.69623  0.36245
+10       dn   odds      group 12874 26779 -2.07264 -2.021135  0.05151  0.02534
+11       dn   odds     others 12874 26779 -1.82596 -1.837151 -0.01119 -0.08964
+12       dn   odds difference 12874 26779 -0.24669 -0.183984  0.06270  0.03524
+13 up_vs_dn  share      group 12062 12874 21.75302 21.449444 -0.30358 -1.37535
+14 up_vs_dn  share     others 12062 12874 19.20750 19.767892  0.56039  0.27519
+15 up_vs_dn  share difference 12062 12874  2.54552  1.681552 -0.86397 -1.65054
+16 up_vs_dn   odds      group 12062 12874 -1.84775 -1.873230 -0.02548 -0.11603
+17 up_vs_dn   odds     others 12062 12874 -2.07264 -2.021135  0.05151  0.02534
+18 up_vs_dn   odds difference 12062 12874  0.22489  0.147904 -0.07699 -0.14137
+   pair_max date_mean       lo       hi
+1   0.15421  -0.38033 -1.46036  0.69971
+2   0.47843   0.20273 -0.41570  0.82116
+3  -0.32422  -0.58306 -1.05072 -0.11539
+4   0.01378  -0.03189 -0.12333  0.05955
+5   0.04250   0.01770 -0.03590  0.07131
+6  -0.02872  -0.04960 -0.08784 -0.01135
+7   0.71763   0.52607  0.25152  0.80061
+8   0.20854  -0.20987 -1.13676  0.71702
+9   1.34770   0.73594  0.05786  1.41402
+10  0.06554   0.04849  0.02330  0.07368
+11  0.01829  -0.01731 -0.09512  0.06049
+12  0.11498   0.06581  0.01109  0.12053
+13  0.15421  -0.38033 -1.46036  0.69971
+14  0.71763   0.52607  0.25152  0.80061
+15 -0.41678  -0.90639 -1.74209 -0.07069
+16  0.01378  -0.03189 -0.12333  0.05955
+17  0.06554   0.04849  0.02330  0.07368
+18 -0.03975  -0.08038 -0.14907 -0.01170
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+PASS
+exit 0 at 2026-12-19T07:19:28Z

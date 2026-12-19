@@ -1,0 +1,18 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.3 20.0.0 0.24.1
+chromosomes [1, 5, 12, 19] half-open left endpoint range 10000000 15000000 MAPQ >=30
+Dev early 40830 ['H2AK119ub_ctrl_early_1', 'H2AK119ub_ctrl_early_2', 'H2AK119ub_ctrl_early_3', 'H2AK119ub_ctrl_early_4'] largest log-mean error 4.973799150320701e-14
+Dev late 40830 ['H2AK119ub_ctrl_late_1', 'H2AK119ub_ctrl_late_2', 'H2AK119ub_ctrl_late_3', 'H2AK119ub_ctrl_late_4'] largest log-mean error 4.973799150320701e-14
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/arraylike.py:399: RuntimeWarning: divide by zero encountered in log2
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+GenoEarly ctrl 39337 ['ctrl1', 'ctrl2', 'ctrl3', 'ctrl4'] largest log-mean error inf
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/histone_overlap/controls.py", line 110, in <module>
+    if __name__=='__main__':main(Path(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/histone_overlap/controls.py", line 63, in main
+    if name!='GenoLate':check_counts(name,md)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/histone_overlap/controls.py", line 52, in check_counts
+    assert np.max(np.abs(err))<1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,61 @@
+2026-12-19T07:23:31Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/final/histone/placement.py 
+3124c87c4f2a5e8074993384ca1b58a080e17607687fc42e98c3731de87546bc  research/reviews/final/histone/placement.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 0.8.0
+Direct enumeration passed for 180 width and target combinations, plus containment and prefix check.
+S1G_candidate fullpeak Dev 40286 [('Dev_up', 12224, 12224), ('Dev_dn', 12969, 12969)]
+S1G_candidate fullpeak GenoEarly 38741 [('GenoEarly_up', 2540, 2540), ('GenoEarly_dn', 269, 269)]
+S1G_candidate fullpeak GenoLate 40637 [('GenoLate_up', 16412, 16412), ('GenoLate_dn', 5002, 5002)]
+H2AZ summit devH2Az 29221 [('devH2Az_up', 8491, 8202), ('devH2Az_dn', 3001, 2798)]
+H2AZ summit devH2Azac 22834 [('devH2Azac_up', 4344, 4118), ('devH2Azac_dn', 4306, 4086)]
+H2AZ summit devH2Azub 14348 [('devH2Azub_up', 29, 24), ('devH2Azub_dn', 2053, 1702)]
+H2AZ summit geH2Az 29081 [('geH2Az_up', 12, 10), ('geH2Az_dn', 3, 1)]
+H2AZ summit geH2Azac 21458 [('geH2Azac_up', 1627, 1492), ('geH2Azac_dn', 1299, 1245)]
+H2AZ summit geH2Azub 10944 [('geH2Azub_up', 5809, 3262), ('geH2Azub_dn', 20, 6)]
+H2AZ summit glH2Az 17869 [('glH2Az_up', 3551, 3437), ('glH2Az_dn', 1172, 1117)]
+H2AZ summit glH2Azac 18896 [('glH2Azac_up', 2521, 2440), ('glH2Azac_dn', 1299, 1228)]
+H2AZ summit glH2Azub 8522 [('glH2Azub_up', 8237, 6757), ('glH2Azub_dn', 5, 1)]
+H2AZ summit glK119ub 40637 [('glK119ub_up', 9900, 9311), ('glK119ub_dn', 1600, 1522)]
+H2AZ fullpeak devH2Az 29221 [('devH2Az_up', 8492, 8492), ('devH2Az_dn', 3001, 3001)]
+H2AZ fullpeak devH2Azac 22834 [('devH2Azac_up', 4344, 4344), ('devH2Azac_dn', 4306, 4305)]
+H2AZ fullpeak devH2Azub 14348 [('devH2Azub_up', 29, 29), ('devH2Azub_dn', 2053, 2053)]
+H2AZ fullpeak geH2Az 29081 [('geH2Az_up', 12, 12), ('geH2Az_dn', 3, 3)]
+H2AZ fullpeak geH2Azac 21458 [('geH2Azac_up', 1626, 1626), ('geH2Azac_dn', 1298, 1298)]
+H2AZ fullpeak geH2Azub 10944 [('geH2Azub_up', 5810, 5810), ('geH2Azub_dn', 20, 20)]
+H2AZ fullpeak glH2Az 17869 [('glH2Az_up', 3551, 3551), ('glH2Az_dn', 1172, 1172)]
+H2AZ fullpeak glH2Azac 18896 [('glH2Azac_up', 2520, 2520), ('glH2Azac_dn', 1299, 1299)]
+H2AZ fullpeak glH2Azub 8522 [('glH2Azub_up', 8237, 8237), ('glH2Azub_dn', 5, 5)]
+H2AZ fullpeak glK119ub 40637 [('glK119ub_up', 16412, 16412), ('glK119ub_dn', 5002, 5002)]
+                             min    median       max       std  size
+study         geometry                                              
+H2AZ          fullpeak -2.756426  0.076873  3.053588  0.950420   400
+              summit   -2.734564  0.026736  2.886848  0.957202   400
+S1G_candidate fullpeak -1.981655 -0.130991  1.414956  0.959272    36
+Same direction, broad H2AK119ub:
+        study geometry  query      target  different_group  archived_n  archived_hits  archived_mean  archived_sd  archived_z  archived_log2OR  duplicate_prefix_mean  error_in_SE     n  hit_peaks  pairs  prefix_expected  legal_expected  reverses  informative
+S1G_candidate fullpeak Dev_up GenoLate_up             True       12224           4559        430.777       21.936     188.190         1.161096             430.705715    -0.324970 12224       4550   4559       430.705715     2736.875644     False         True
+S1G_candidate fullpeak Dev_dn GenoLate_up             True       12969           1729        460.210       22.578      56.195        -1.307384             460.178133    -0.141140 12969       1716   1729       460.178133     2898.582332      True         True
+S1G_candidate fullpeak Dev_up GenoLate_dn             True       12224           1058        110.367       10.925      86.742        -0.230103             110.191721    -1.604381 12224       1054   1058       110.191721     3063.792869      True         True
+S1G_candidate fullpeak Dev_dn GenoLate_dn             True       12969           1003        117.844       11.346      78.017        -0.506904             117.619161    -1.981655 12969        968   1003       117.619161     3279.338689      True         True
+                        size  sum
+study         geometry           
+H2AZ          fullpeak   113   80
+              summit      22    4
+S1G_candidate fullpeak    17    9
+Affected directional comparisons, with three counts >=10
+        study geometry        query       target  different_group  archived_n  archived_hits  archived_mean  archived_sd  archived_z  archived_log2OR  duplicate_prefix_mean  error_in_SE     n  hit_peaks  pairs  prefix_expected  legal_expected  reverses  informative
+S1G_candidate fullpeak       Dev_dn GenoEarly_up             True       12969            372         80.860        9.082      32.056        -1.129936              80.921303     0.674994 12969        372    372        80.921303      770.487321      True         True
+S1G_candidate fullpeak       Dev_dn  GenoLate_up             True       12969           1729        460.210       22.578      56.195        -1.307384             460.178133    -0.141140 12969       1716   1729       460.178133     2898.582332      True         True
+S1G_candidate fullpeak       Dev_up  GenoLate_dn             True       12224           1058        110.367       10.925      86.742        -0.230103             110.191721    -1.604381 12224       1054   1058       110.191721     3063.792869      True         True
+S1G_candidate fullpeak       Dev_dn  GenoLate_dn             True       12969           1003        117.844       11.346      78.017        -0.506904             117.619161    -1.981655 12969        968   1003       117.619161     3279.338689      True         True
+S1G_candidate fullpeak GenoEarly_up       Dev_dn             True        2540            372         70.794        9.383      32.102        -1.226398              70.742934    -0.544235  2540        343    372        70.742934      899.399102      True         True
+S1G_candidate fullpeak GenoEarly_up  GenoLate_dn             True        2540             28         26.800        5.450       0.220        -3.512162              26.877115     1.414956  2540         27     28        26.877115      693.917801      True         True
+S1G_candidate fullpeak  GenoLate_up       Dev_up             True       16412           4559        375.211       20.459     204.494        -0.089248             374.983996    -1.109558 16412       4257   4559       374.983996     6433.803937      True         True
+S1G_candidate fullpeak  GenoLate_dn       Dev_up             True        5002           1058        130.404       12.418      74.698        -0.331320             130.426612     0.182093  5002        973   1058       130.426612     2117.233617      True         True
+S1G_candidate fullpeak  GenoLate_up       Dev_dn             True       16412           1729        422.726       22.551      57.926        -0.464893             422.817641     0.406373 16412       1652   1729       422.817641     2644.340240      True         True
+         H2AZ   summit   devH2Az_up devH2Azac_dn             True        8491            262         10.595        3.272      76.841        -0.598007              10.614096     0.583625  8202        256    256        10.252267      633.645332      True         True
+         H2AZ   summit devH2Azac_dn   devH2Az_up             True        4306            262         10.843        3.286      76.425        -0.655504              10.816481    -0.807037  4086        246    246        10.263851      659.294802      True         True
+         H2AZ   summit devH2Azac_dn  glH2Azub_up             True        4306            621         10.789        3.296     185.150         0.237892              10.828495     1.198262  4086        604    606        10.275251      775.957276      True         True
+PASS
+exit 0 at 2026-12-19T07:24:29Z

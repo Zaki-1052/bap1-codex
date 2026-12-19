@@ -1,0 +1,32 @@
+2026-12-19T07:25:25Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -u research/reviews/final/histone/verify_placement.py 
+1026b9197f5b57d5c5cb3d15746d8f23ecc08856f9bf2fc01c331e40bb9be7ea  research/reviews/final/histone/verify_placement.py
+Exhaustive rank check passed. Seed 11472, independent placements, 512 replicates.
+S1G_candidate Dev_up checked 6258688 placements
+S1G_candidate Dev_dn checked 6640128 placements
+S1G_candidate GenoLate_up checked 8402944 placements
+S1G_candidate GenoLate_dn checked 2561024 placements
+H2AZ glH2Az_up checked 1818112 placements
+H2AZ glH2Az_dn checked 600064 placements
+H2AZ glH2Azub_up checked 4217344 placements
+H2AZ glH2Azac_up checked 1290240 placements
+        study       query      target     n  pairs  prediction      mean      sd  mc_SE_units      low     high
+S1G_candidate      Dev_up GenoLate_up 12224   4559   2736.8756 2739.3477 46.5207       1.2024 2649.000 2833.225
+S1G_candidate      Dev_up GenoLate_dn 12224   1058   3063.7929 3063.5117 47.6528      -0.1335 2969.550 3157.000
+S1G_candidate      Dev_dn GenoLate_up 12969   1729   2898.5823 2896.7656 48.1824      -0.8532 2807.775 2996.225
+S1G_candidate      Dev_dn GenoLate_dn 12969   1003   3279.3387 3281.7363 50.0099       1.0848 3181.325 3376.225
+S1G_candidate GenoLate_up      Dev_up 16412   4559   6433.8039 6435.5684 65.7726       0.6070 6315.875 6570.225
+S1G_candidate GenoLate_up      Dev_dn 16412   1729   2644.3402 2643.7461 51.0053      -0.2636 2541.775 2742.225
+S1G_candidate GenoLate_dn      Dev_up  5002   1058   2117.2336 2120.1523 42.4614       1.5554 2039.775 2202.675
+S1G_candidate GenoLate_dn      Dev_dn  5002   1003    844.1585  844.1016 27.2120      -0.0473  794.000  899.000
+         H2AZ   glH2Az_up glK119ub_up  3551    965   1761.0029 1761.0488 29.8266       0.0348 1703.000 1820.225
+         H2AZ   glH2Az_up glK119ub_dn  3551    636    248.1744  249.1172 15.3417       1.3905  219.000  281.000
+         H2AZ   glH2Az_dn glK119ub_up  1172    916    558.3527  559.3867 17.1346       1.3654  525.775  590.000
+         H2AZ   glH2Az_dn glK119ub_dn  1172      7     82.2830   82.5352  8.7466       0.6522   66.000  101.000
+         H2AZ glH2Azub_up glK119ub_up  8237   2825   3393.7638 3392.8008 47.9138      -0.4548 3295.550 3485.225
+         H2AZ glH2Azub_up glK119ub_dn  8237    346    479.8014  479.6875 21.4288      -0.1203  441.000  521.000
+         H2AZ glH2Azac_up glK119ub_up  2520    788   1155.6893 1153.4902 27.6226      -1.8014 1102.550 1207.000
+         H2AZ glH2Azac_up glK119ub_dn  2520    243     86.8593   87.6016  9.7144       1.7289   68.000  106.000
+PASS
+exit 0 at 2026-12-19T07:25:50Z

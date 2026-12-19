@@ -1,0 +1,52 @@
+2026-12-19T07:16:24Z
+cwd /data2/codex
+run /data2/codex/work/environments/mariner_env/bin/Rscript --vanilla research/reviews/final/histone/overlap_check.R 
+187c95f256b103f9978b9bc5e9bf72d79389d82320d0571434ee5ac76317b766  research/reviews/final/histone/overlap_check.R
+adult GenoLate K27ac 40648 query peaks, 10859 any, 10377 reciprocal
+adult GenoLate K27me3 40648 query peaks, 10374 any, 9936 reciprocal
+adult GenoLate ATAC 40648 query peaks, 23368 any, 23341 reciprocal
+adult K27ac GenoLate 25040 query peaks, 10507 any, 10377 reciprocal
+adult K27ac K27me3 25040 query peaks, 370 any, 366 reciprocal
+adult K27ac ATAC 25040 query peaks, 20129 any, 20116 reciprocal
+adult K27me3 GenoLate 18111 query peaks, 10174 any, 9936 reciprocal
+adult K27me3 K27ac 18111 query peaks, 376 any, 366 reciprocal
+adult K27me3 ATAC 18111 query peaks, 4419 any, 4416 reciprocal
+adult ATAC GenoLate 74151 query peaks, 30189 any, 23341 reciprocal
+adult ATAC K27ac 74151 query peaks, 27281 any, 20116 reciprocal
+adult ATAC K27me3 74151 query peaks, 5636 any, 4416 reciprocal
+development Dev GenoEarly 40283 query peaks, 28661 any, 26362 reciprocal
+development Dev GenoLate 40283 query peaks, 28796 any, 26152 reciprocal
+development GenoEarly Dev 38757 query peaks, 26733 any, 26362 reciprocal
+development GenoEarly GenoLate 38757 query peaks, 25137 any, 24161 reciprocal
+development GenoLate Dev 40648 query peaks, 26395 any, 26152 reciprocal
+development GenoLate GenoEarly 40648 query peaks, 24898 any, 24161 reciprocal
+PASS all 216 primary cell counts, 12 contextual comparisons, developmental geometry and annotations
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] GenomicRanges_1.58.0 GenomeInfoDb_1.42.0  IRanges_2.40.0      
+[4] S4Vectors_0.44.0     BiocGenerics_0.52.0 
+
+loaded via a namespace (and not attached):
+[1] zlibbioc_1.52.0         httr_1.4.7              compiler_4.4.2         
+[4] R6_2.6.1                tools_4.4.2             XVector_0.46.0         
+[7] GenomeInfoDbData_1.2.13 UCSC.utils_1.2.0        jsonlite_2.0.0         
+exit 0 at 2026-12-19T07:16:50Z

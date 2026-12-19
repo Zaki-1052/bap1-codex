@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/histone_overlap/controls.py", line 112, in <module>
+    if __name__=='__main__':main(Path(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/histone_overlap/controls.py", line 56, in main
+    out.mkdir(exist_ok=False)
+  File "/data2/codex/work/environments/astra/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: 'controls'

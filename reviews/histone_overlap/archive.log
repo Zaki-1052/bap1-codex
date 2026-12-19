@@ -1,0 +1,219 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] regioneReloaded_1.8.0 regioneR_1.38.0       GenomicRanges_1.58.0 
+[4] GenomeInfoDb_1.42.0   IRanges_2.40.0        S4Vectors_0.44.0     
+[7] BiocGenerics_0.52.0  
+
+loaded via a namespace (and not attached):
+ [1] SummarizedExperiment_1.36.0 gtable_0.3.6               
+ [3] rjson_0.2.23                ggplot2_3.5.2              
+ [5] ggrepel_0.9.6               Biobase_2.66.0             
+ [7] lattice_0.22-6              vctrs_0.6.5                
+ [9] tools_4.4.2                 bitops_1.0-9               
+[11] generics_0.1.4              curl_6.2.2                 
+[13] parallel_4.4.2              tibble_3.3.0               
+[15] cluster_2.1.8.1             pkgconfig_2.0.3            
+[17] Matrix_1.7-3                BSgenome_1.74.0            
+[19] RColorBrewer_1.1-3          lifecycle_1.0.4            
+[21] GenomeInfoDbData_1.2.13     stringr_1.5.1              
+[23] compiler_4.4.2              farver_2.1.2               
+[25] Rsamtools_2.22.0            Biostrings_2.74.0          
+[27] codetools_0.2-20            RCurl_1.98-1.16            
+[29] yaml_2.3.10                 pillar_1.11.0              
+[31] crayon_1.5.3                openssl_2.3.2              
+[33] BiocParallel_1.40.0         DelayedArray_0.32.0        
+[35] cachem_1.1.0                abind_1.4-8                
+[37] RSpectra_0.16-2             tidyselect_1.2.1           
+[39] stringi_1.8.7               Rtsne_0.17                 
+[41] reshape2_1.4.4              dplyr_1.1.4                
+[43] restfulr_0.0.15             fastmap_1.2.0              
+[45] grid_4.4.2                  cli_3.6.5                  
+[47] SparseArray_1.6.0           magrittr_2.0.3             
+[49] S4Arrays_1.6.0              dichromat_2.0-0.1          
+[51] XML_3.99-0.17               scales_1.4.0               
+[53] UCSC.utils_1.2.0            XVector_0.46.0             
+[55] httr_1.4.7                  matrixStats_1.5.0          
+[57] umap_0.2.10.0               reticulate_1.43.0          
+[59] png_0.1-8                   askpass_1.2.1              
+[61] memoise_2.0.1               BiocIO_1.16.0              
+[63] rtracklayer_1.66.0          rlang_1.1.6                
+[65] Rcpp_1.1.0                  glue_1.8.0                 
+[67] jsonlite_2.0.0              plyr_1.8.9                 
+[69] R6_2.6.1                    MatrixGenerics_1.18.0      
+[71] GenomicAlignments_1.42.0    zlibbioc_1.52.0            
+function (A, B, count.once = FALSE, ...) 
+{
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!hasArg(B)) 
+        stop("B is missing")
+    if (count.once) {
+        return(length(which(overlapRegions(A, B, only.boolean = TRUE, 
+            ...))))
+    }
+    else {
+        return(overlapRegions(A, B, only.count = TRUE, ...))
+    }
+}
+<bytecode: 0x56498fa40418>
+<environment: namespace:regioneR>
+function (A, genome, mask, max.retries = 5, ...) 
+{
+    gam <- getGenomeAndMask(genome = genome, mask = mask)
+    genome <- toDataframe(genome)
+    genome$chr <- as.character(genome$chr)
+    mask.chr <- as.character(seqnames(mask))
+    mask.start <- start(mask)
+    mask.end <- end(mask)
+    chrs <- as.numeric(genome$end)
+    chrs <- cumsum(chrs)
+    genome.length <- chrs[length(chrs)]
+    getValidReg <- function(reg.width) {
+        reg.start <- round(runif(1) * (genome.length - reg.width))
+        num.chr.start <- which(chrs >= reg.start)[1]
+        num.chr.end <- which(chrs >= reg.start + reg.width)[1]
+        if (num.chr.start != num.chr.end) {
+            return(NA)
+        }
+        if (num.chr.start > 1) 
+            reg.start <- reg.start - chrs[num.chr.start - 1]
+        reg.end <- reg.start + reg.width
+        chr <- genome[num.chr.start, 1]
+        if (any(mask.chr == chr & mask.start < reg.end & mask.end > 
+            reg.start)) {
+            return(NA)
+        }
+        return(list(chr = chr, start = reg.start, end = reg.end))
+    }
+    reg.widths <- width(A) - 1
+    rand.reg.list <- lapply(reg.widths, getValidReg)
+    retries <- 0
+    nas <- which(is.na(rand.reg.list))
+    while (length(nas) > 0 & retries < max.retries) {
+        rand.reg.list[nas] <- lapply(reg.widths[nas], getValidReg)
+        retries <- retries + 1
+        nas <- which(is.na(rand.reg.list))
+    }
+    return(rand.reg.list)
+}
+<bytecode: 0x56498fa38450>
+<environment: namespace:regioneR>
+/data2/rs_256/workdir/overlap/runs/260623_K27ac_me3_K119ub_K4me3_ATAC/260623_K27ac_me3_K119ub_K4me3_ATAC_permtest.rds 
+                                                                                   "ecc462bc2d0c3d2b5a5565f27677b8ee" 
+[1] "genoMatriXeR"
+attr(,"package")
+[1] "regioneReloaded"
+NULL
+[1] "parameters"    "multiOverlaps" "matrix"       
+Formal class 'genoMatriXeR' [package "regioneReloaded"] with 3 slots
+  ..@ parameters   :List of 13
+  ..@ multiOverlaps:List of 25
+  ..@ matrix       :List of 1
+List of 13
+ $ Alist        : chr [1:123320] "list(adult_K27ac_down = new(\"GRanges\", seqnames = new(\"Rle\", " "    values = structure(1:19, levels = c(\"chr17\", \"chr10\", \"chr4\", " "    \"chr3\", \"chr1\", \"chr16\", \"chr13\", \"chr18\", \"chr19\", \"chr6\", " ...
+ $ Blist        : chr "NULL"
+ $ sampling     : chr "FALSE"
+ $ fraction     : chr "0.15"
+ $ min_sampling : chr "0.15"
+ $ ranFUN       : chr "resampleRegions"
+ $ evFUN        : chr "numOverlaps"
+ $ ntimes       : int 10000
+ $ universe     : NULL
+ $ adj_pv_method: chr "BH"
+ $ nc           : NULL
+ $ matOrder     : NULL
+ $ errors       : NULL
+  order.id              name n_regionA n_regionB  z_score   p_value n_overlaps
+1        1  adult_K27ac_down      5340      5340 269.8560 9.999e-05       5340
+2        2    adult_K27ac_up      5340      3282 -16.1241 9.999e-05          0
+3        3 adult_K27me3_down      5340      1554 -10.9560 9.999e-05          0
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1       385.2223     18.36082   3.6928482       1e-04
+2       236.2631     14.65279  -0.2206505       1e-04
+3       110.4847     10.08442  -0.1499275       1e-04
+/data2/rs_256/workdir/overlap/runs/260924_Milo_H2AK119ub_crosswise/260924_Milo_H2AK119ub_crosswise_permtest.rds 
+                                                                             "dfb6fd9a2ca35e170cacfdf7b5e9ffdc" 
+[1] "genoMatriXeR"
+attr(,"package")
+[1] "regioneReloaded"
+NULL
+[1] "parameters"    "multiOverlaps" "matrix"       
+Formal class 'genoMatriXeR' [package "regioneReloaded"] with 3 slots
+  ..@ parameters   :List of 13
+  ..@ multiOverlaps:List of 6
+  ..@ matrix       :List of 1
+List of 13
+ $ Alist        : chr [1:7837] "list(DevControl_down = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr1\", " "\"chr10\", \"chr11\", \"chr12\", \"chr13\", \"chr14\", \"chr15\", \"chr16\", " "\"chr17\", \"chr18\", \"chr19\", \"chr2\", \"chr3\", \"chr4\", \"chr5\", \"chr6\", " ...
+ $ Blist        : chr "NULL"
+ $ sampling     : chr "FALSE"
+ $ fraction     : chr "0.15"
+ $ min_sampling : chr "0.15"
+ $ ranFUN       : chr "resampleRegions"
+ $ evFUN        : chr "numOverlaps"
+ $ ntimes       : int 10000
+ $ universe     : NULL
+ $ adj_pv_method: chr "BH"
+ $ nc           : NULL
+ $ matOrder     : NULL
+ $ errors       : NULL
+  order.id            name n_regionA n_regionB  z_score   p_value n_overlaps
+1        1 DevControl_down      7869      7869 162.5286 9.999e-05       7869
+2        2   DevControl_up      7869      6164 -58.7553 9.999e-05          0
+3        3  GenoEarly_down      7869       269  -6.3991 9.999e-05         33
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1      2380.3340    33.770465  1.83218795       1e-04
+2      1864.1892    31.728042 -0.66234960       1e-04
+3        81.4023     7.563966 -0.07213717       1e-04
+/data2/rs_256/workdir/overlap/runs/260928_Milo_H2AK119ub_crosswise/260928_Milo_H2AK119ub_crosswise_permtest.rds 
+                                                                             "3182f03ff86ff07198256e48da1ef7f3" 
+[1] "genoMatriXeR"
+attr(,"package")
+[1] "regioneReloaded"
+NULL
+[1] "parameters"    "multiOverlaps" "matrix"       
+Formal class 'genoMatriXeR' [package "regioneReloaded"] with 3 slots
+  ..@ parameters   :List of 13
+  ..@ multiOverlaps:List of 6
+  ..@ matrix       :List of 1
+List of 13
+ $ Alist        : chr [1:7837] "list(DevControl_down = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr1\", " "\"chr10\", \"chr11\", \"chr12\", \"chr13\", \"chr14\", \"chr15\", \"chr16\", " "\"chr17\", \"chr18\", \"chr19\", \"chr2\", \"chr3\", \"chr4\", \"chr5\", \"chr6\", " ...
+ $ Blist        : chr "NULL"
+ $ sampling     : chr "FALSE"
+ $ fraction     : chr "0.15"
+ $ min_sampling : chr "0.15"
+ $ ranFUN       : chr "randomizeRegionsMasked"
+ $ evFUN        : chr "numOverlaps"
+ $ ntimes       : int 10000
+ $ universe     : NULL
+ $ adj_pv_method: chr "BH"
+ $ nc           : NULL
+ $ matOrder     : NULL
+ $ errors       : NULL
+  order.id            name n_regionA n_regionB   z_score   p_value n_overlaps
+1        1 DevControl_down      7869      7869 1721.3322 9.999e-05       7869
+2        2   DevControl_up      7869      6164   -4.0071 9.999e-05          0
+3        3  GenoEarly_down      7869       269   37.9867 9.999e-05         33
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1        20.7812    4.5593865 19.40461008       1e-04
+2        16.2620    4.0582512 -0.04517211       1e-04
+3         0.7111    0.8500053  0.42822478       1e-04
+

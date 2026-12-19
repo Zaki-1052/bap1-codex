@@ -1,0 +1,73 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 bedtools v2.31.1
+
+adult GenoLate K27ac all overlaps 11019 reciprocal 10377
+adult GenoLate K27me3 all overlaps 10666 reciprocal 9936
+adult GenoLate ATAC all overlaps 30224 reciprocal 23341
+adult K27ac K27me3 all overlaps 381 reciprocal 366
+adult K27ac ATAC all overlaps 27308 reciprocal 20116
+adult K27me3 ATAC all overlaps 5639 reciprocal 4416
+development Dev GenoEarly all overlaps 29089 reciprocal 26362
+development Dev GenoLate all overlaps 29082 reciprocal 26152
+development GenoEarly GenoLate all overlaps 25926 reciprocal 24161
+                              measure  estimate      low     high direction      series    query    target population  hits1    n1  hits2    n2
+                pp_gain_vs_loss_query    2.9413   1.9854   4.1046        up       adult GenoLate      ATAC        all   1956 16415    449  5003
+     diff_log2OR_target_up_minus_down   -1.1155  -1.3630  -0.8975        up       adult GenoLate      ATAC        all   1956 16415   1172 16415
+                pp_gain_vs_loss_query    4.9411   4.2406   5.6803        dn       adult GenoLate      ATAC        all   1172 16415    110  5003
+     diff_log2OR_target_up_minus_down    0.8242   0.4245   1.2303        dn       adult GenoLate      ATAC        all    449  5003    110  5003
+diff_log2OR_gain_gain_minus_loss_loss    1.3721   1.0924   1.7079      both       adult GenoLate      ATAC        all   1956 16415    110  5003
+                pp_gain_vs_loss_query   -1.7997  -3.7041   0.3701        up       adult GenoLate      ATAC     target   1956  9958    449  2094
+     diff_log2OR_target_up_minus_down   -1.1723  -1.4371  -0.9388        up       adult GenoLate      ATAC     target   1956  9958   1172  9958
+                pp_gain_vs_loss_query    6.5163   5.0072   7.9893        dn       adult GenoLate      ATAC     target   1172  9958    110  2094
+     diff_log2OR_target_up_minus_down    0.9079   0.4834   1.3344        dn       adult GenoLate      ATAC     target    449  2094    110  2094
+diff_log2OR_gain_gain_minus_loss_loss    0.7141   0.3917   1.0794      both       adult GenoLate      ATAC     target   1956  9958    110  2094
+                pp_gain_vs_loss_query   -0.3141  -2.2777   1.7158        up       adult GenoLate      ATAC reciprocal   1846  9947    395  2093
+     diff_log2OR_target_up_minus_down   -1.0555  -1.3139  -0.8303        up       adult GenoLate      ATAC reciprocal   1846  9947   1030  9947
+                pp_gain_vs_loss_query    5.2426   3.6788   6.7513        dn       adult GenoLate      ATAC reciprocal   1030  9947    107  2093
+     diff_log2OR_target_up_minus_down    0.6653   0.2262   1.0948        dn       adult GenoLate      ATAC reciprocal    395  2093    107  2093
+diff_log2OR_gain_gain_minus_loss_loss    0.6593   0.2969   1.0520      both       adult GenoLate      ATAC reciprocal   1846  9947    107  2093
+                pp_gain_vs_loss_query   -7.4353  -9.5584  -5.1816        up       adult     ATAC  GenoLate        all   2126  9038   1260  4070
+     diff_log2OR_target_up_minus_down   -0.0310  -0.2176   0.1740        up       adult     ATAC  GenoLate        all   2126  9038    532  9038
+                pp_gain_vs_loss_query    3.0853   2.0425   4.1642        dn       adult     ATAC  GenoLate        all    532  9038    114  4070
+     diff_log2OR_target_up_minus_down    1.7496   1.3673   2.1769        dn       adult     ATAC  GenoLate        all   1260  4070    114  4070
+diff_log2OR_gain_gain_minus_loss_loss    1.2187   0.8318   1.6550      both       adult     ATAC  GenoLate        all   2126  9038    114  4070
+                pp_gain_vs_loss_query  -19.9579 -23.7355 -16.4156        up       adult     ATAC  GenoLate     target   2126  5234   1260  2080
+     diff_log2OR_target_up_minus_down   -0.1599  -0.3799   0.0738        up       adult     ATAC  GenoLate     target   2126  5234    532  5234
+                pp_gain_vs_loss_query    4.6835   2.7034   6.7347        dn       adult     ATAC  GenoLate     target    532  5234    114  2080
+     diff_log2OR_target_up_minus_down    2.1313   1.6910   2.6254        dn       adult     ATAC  GenoLate     target   1260  2080    114  2080
+diff_log2OR_gain_gain_minus_loss_loss    0.8726   0.4776   1.3118      both       adult     ATAC  GenoLate     target   2126  5234    114  2080
+                pp_gain_vs_loss_query  -16.8913 -20.5704 -13.5505        up       adult     ATAC  GenoLate reciprocal   1846  4228   1030  1701
+     diff_log2OR_target_up_minus_down   -0.0059  -0.2447   0.2421        up       adult     ATAC  GenoLate reciprocal   1846  4228    395  4228
+                pp_gain_vs_loss_query    3.0521   1.1175   4.8794        dn       adult     ATAC  GenoLate reciprocal    395  4228    107  1701
+     diff_log2OR_target_up_minus_down    1.7148   1.2885   2.1759        dn       adult     ATAC  GenoLate reciprocal   1030  1701    107  1701
+diff_log2OR_gain_gain_minus_loss_loss    0.6593   0.2969   1.0520      both       adult     ATAC  GenoLate reciprocal   1846  4228    107  1701
+                pp_gain_vs_loss_query    3.0631   2.2331   3.7857        up development      Dev GenoEarly        all    725 12223    372 12969
+     diff_log2OR_target_up_minus_down    1.9166   1.2133   2.7660        up development      Dev GenoEarly        all    725 12223     43 12223
+                pp_gain_vs_loss_query   -0.6814  -1.0950  -0.2853        dn development      Dev GenoEarly        all     43 12223    134 12969
+     diff_log2OR_target_up_minus_down   -1.7794  -2.4687  -1.0384        dn development      Dev GenoEarly        all    372 12969    134 12969
+diff_log2OR_gain_gain_minus_loss_loss   -0.2403  -0.9474   0.4772      both development      Dev GenoEarly        all    725 12223    134 12969
+                pp_gain_vs_loss_query    6.9573   5.4179   8.3049        up development      Dev GenoEarly     target    725  6846    372 10240
+     diff_log2OR_target_up_minus_down    1.9719   1.2650   2.8248        up development      Dev GenoEarly     target    725  6846     43  6846
+                pp_gain_vs_loss_query   -0.6805  -1.2431  -0.1266        dn development      Dev GenoEarly     target     43  6846    134 10240
+     diff_log2OR_target_up_minus_down   -1.8090  -2.5033  -1.0659        dn development      Dev GenoEarly     target    372 10240    134 10240
+diff_log2OR_gain_gain_minus_loss_loss    0.5158  -0.1885   1.2195      both development      Dev GenoEarly     target    725  6846    134 10240
+                pp_gain_vs_loss_query    6.9355   5.4909   8.2086        up development      Dev GenoEarly reciprocal    682  6498    336  9438
+     diff_log2OR_target_up_minus_down    2.0509   1.3689   2.9016        up development      Dev GenoEarly reciprocal    682  6498     32  6498
+                pp_gain_vs_loss_query   -0.5883  -0.9878  -0.1842        dn development      Dev GenoEarly reciprocal     32  6498    102  9438
+     diff_log2OR_target_up_minus_down   -1.8773  -2.5492  -1.1995        dn development      Dev GenoEarly reciprocal    336  9438    102  9438
+diff_log2OR_gain_gain_minus_loss_loss    0.4860  -0.1600   1.1224      both development      Dev GenoEarly reciprocal    682  6498    102  9438
+                pp_gain_vs_loss_query   24.0015  19.9172  27.9038        up development      Dev  GenoLate        all   4551 12223   1716 12969
+     diff_log2OR_target_up_minus_down    1.6352   1.2939   2.0242        up development      Dev  GenoLate        all   4551 12223   1054 12223
+                pp_gain_vs_loss_query    1.1591  -0.6039   2.9416        dn development      Dev  GenoLate        all   1054 12223    968 12969
+     diff_log2OR_target_up_minus_down   -0.8622  -1.2709  -0.3997        dn development      Dev  GenoLate        all   1716 12969    968 12969
+diff_log2OR_gain_gain_minus_loss_loss    1.9513   1.6756   2.2643      both development      Dev  GenoLate        all   4551 12223    968 12969
+                pp_gain_vs_loss_query    5.9924   1.3110  10.6152        up development      Dev  GenoLate     target   4551 11083   1716  4893
+     diff_log2OR_target_up_minus_down    1.5975   1.2441   2.0034        up development      Dev  GenoLate     target   4551 11083   1054 11083
+                pp_gain_vs_loss_query  -10.2733 -13.0464  -7.4626        dn development      Dev  GenoLate     target   1054 11083    968  4893
+     diff_log2OR_target_up_minus_down   -0.7161  -1.1460  -0.2267        dn development      Dev  GenoLate     target   1716  4893    968  4893
+diff_log2OR_gain_gain_minus_loss_loss   -0.0920  -0.3774   0.2268      both development      Dev  GenoLate     target   4551 11083    968  4893
+                pp_gain_vs_loss_query    6.0010   1.4793  10.5210        up development      Dev  GenoLate reciprocal   4169 10190   1600  4583
+     diff_log2OR_target_up_minus_down    1.5870   1.2544   1.9671        up development      Dev  GenoLate reciprocal   4169 10190    935 10190
+                pp_gain_vs_loss_query  -10.0912 -12.7160  -7.3918        dn development      Dev  GenoLate reciprocal    935 10190    883  4583
+     diff_log2OR_target_up_minus_down   -0.7533  -1.1934  -0.2496        dn development      Dev  GenoLate reciprocal   1600  4583    883  4583
+diff_log2OR_gain_gain_minus_loss_loss   -0.1256  -0.4179   0.1864      both development      Dev  GenoLate reciprocal   4169 10190    883  4583
+PASS
