@@ -130,6 +130,6 @@ DiffBind calls on BAMs are on the library-size scale and unaffected. Panel-level
 
 ## 8. Operational notes
 
-- `/data/fastq` (lab) was emptied at 20:01:35 UTC during the audit. This sandbox cannot write there; the cause is outside this session.
-- An unused third adult RING1B experiment (260522, index 41–44) exists as tracks.
+- The FASTQ files in `/data/fastq` (lab) were removed at 20:01:35 UTC during the audit; the fastqc/multiqc folders and reports remain. This sandbox cannot write there; the cause is outside this session. The Bap1-locus reads from three 260812 libraries survive in `work/retained/opus/fastq_260812_bap1_locus/`.
+- The 260522 PRC2/PRC1 panel (EZH2, SUZ12, JARID2, RING1B; index 29–44) exists only as tracks, and all 16 fail an IP-quality gate: about 1× territory in every class, like IgG, while the same code recovers 23–28× bivalent enrichment in 260810 RING1B controls ([prc2_panel](../../investigations/prc2_panel/README.md)). Do not use them as occupancy data.
 - Several agents reported the advisor tool rate-limited.

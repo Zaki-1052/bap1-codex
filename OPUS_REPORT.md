@@ -154,6 +154,8 @@ All CUT&RUN numbers are log2 mutant/control of a **share of each library's reads
 - The single unquantified immunoblot cannot decide it.
 - No retrospective normalization recovers a known calibrated change (section 7 below).
 
+**Whether PRC2 follows H2AK119ub gain at active sites, beyond acetylation loss.** H3K27me3 cannot separate the two (A3). The only PRC2 occupancy panel (260522) fails IP-quality checks (A22, added after the handoff).
+
 ## Main figure
 
 ![H2AK119ub composition](investigations/ub_composition/figures/ub_composition_main.png)
@@ -257,7 +259,7 @@ The open link is whether the submitted panels used these tracks; the 1J/1M noteb
    - the 260812 "Bap1 mut" H3K27ac library;
    - the genotypes of 260810 RING1B index 2 and 4.
 5. **Extend the Cre exclusion list** to chr8:43–72 Mb, so that chr8:30–72 Mb is flagged for genotype contrasts (the tightly Cre-linked core is about 47.5–69 Mb; 44–46 Mb cannot be read).
-6. **Recover the BAMs of the unused third adult RING1B experiment** (260522, index 41–44) as an independent replicate.
+6. **Repeat PRC2 CUT&RUN rather than rescue the 260522 panel.** All 16 EZH2, SUZ12, JARID2 and RING1B tracks of 260522 fail a pre-stated IP-quality gate (about 1× territory in every class; the same code recovers 23–28× bivalent enrichment in the 260810 RING1B controls; [prc2_panel](investigations/prc2_panel/README.md), A22). JARID2 and SUZ12 with an IgG per genotype would test whether PRC2 follows H2AK119ub gain beyond acetylation loss, which these data leave open.
 
 ## Advice and process
 
@@ -270,5 +272,5 @@ The open link is whether the submitted panels used these tracks; the 1J/1M noteb
   - Two of the literature agent's web queries included the PI's surname and "UC San Diego" with general topic words; no lab data or unpublished text was sent.
   - Two subagents used broad `pkill` patterns (about 10:19 and 13:00 UTC); neither matched a running process of mine.
   - Two claims reported to Zara during the audit were withdrawn the same day. Both were recorded at 16:18: Ctrl3 'probably heterozygous' (withdrawn 19:30 after the PI's note) and RING1B 'two mutants not deleted' (reported to Zara as a conflict with the PI's note at about 19:35, withdrawn 19:58).
-  - `/data/fastq` (lab, not writable by this sandbox) was emptied at 20:01:35 UTC; Zara was told by Slack.
+  - The FASTQ files in `/data/fastq` (lab, not writable by this sandbox) were removed at 20:01:35 UTC; the QC folders remain. Zara was told by Slack (21:25, corrected 23:01).
 - **Model provenance.** 16 turns between 14:52 and 15:23 UTC ran on `claude-opus-4-8` (waits, a Slack read, a link check); all analysis ran on Opus 5.5.

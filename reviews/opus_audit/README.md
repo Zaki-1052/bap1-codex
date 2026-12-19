@@ -40,7 +40,7 @@ All checks here come after the outcomes they check were seen. They look for defe
 
 ## Operational note
 
-`/data/fastq` (lab, read-only to this sandbox) was emptied at 20:01:35 UTC on December 19, during the audit. Audit processes cannot write there (`test -w` fails); the cause is outside this session. Nine of the twelve 260812 libraries could not be processed for the genotype sweep.
+The FASTQ files in `/data/fastq` (lab, read-only to this sandbox) were removed at 20:01:35 UTC on December 19, during the audit; the fastqc/multiqc folders and reports remain (corrected 23:01 UTC). Audit processes cannot write there (`test -w` fails); the cause is outside this session. Nine of the twelve 260812 libraries could not be processed for the genotype sweep. The Bap1-locus reads of the other three are preserved in `work/retained/opus/fastq_260812_bap1_locus/`.
 
 ## Register of findings
 
