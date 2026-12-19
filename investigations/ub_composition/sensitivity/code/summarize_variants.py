@@ -20,13 +20,16 @@ READABLE = CLASSES[:7]
 META = Path("/data2/codex/research/investigations/fragments/results/public_metadata.tsv")
 PRIMARY = Path("/data2/codex/research/investigations/ub_composition/results/date_effects.tsv")
 TIER_NAMES = {0: "no_gene", 1: "genic_unmatched", 2: "genic_filtered", 3: "genic_T1_low", 4: "genic_T2_mid", 5: "genic_T3_top"}
-DIST_NAMES = ["in_peak", "0-0.5kb", "0.5-1kb", "1-2kb", "2-5kb", "5-10kb", "10-20kb", "20-50kb", ">50kb"]
+DIST_NAMES = ["in_peak", "0-0.5kb", "0.5-1kb", "1-2kb", "2-5kb", "5-10kb", "10-20kb", "20-50kb", "50-100kb",
+              "100-200kb", "200-500kb", ">500kb"]
+NDIST = len(DIST_NAMES)
 FULL_PAIRS = ["SRR37101563", "SRR37101567", "SRR37101568", "SRR37101569", "SRR37101574", "SRR37101575"]
 
 
 def decode_main(df):
     c = df.code.to_numpy()
-    df = df.assign(lab=c % 8, ovl=(c // 8) % 4, dac=(c // 32) % 9, tierN=(c // 288) % 6, tierT=(c // 1728) % 6)
+    df = df.assign(lab=c % 8, ovl=(c // 8) % 4, dac=(c // 32) % NDIST, tierN=(c // (32 * NDIST)) % 6,
+                   tierT=(c // (32 * NDIST * 6)) % 6)
     return df
 
 
@@ -166,18 +169,20 @@ def main():
     trr.to_csv(out / "flank_territory.tsv", sep="\t", index=False)
 
     # ---------- (e) full mm10 versus laboratory index, 3 single pairs ----------
-    fx = cnt[(cnt.variant == "q30_dedup") & (cnt.scheme == "fullx") & cnt.srr.isin(FULL_PAIRS)].copy()
-    fx["labfull"] = fx.code % 8
-    fx["lablab"] = fx.code // 8
-    fx["hidden"] = (fx.lablab == 7) & (fx.labfull != 7)
+    fxa = cnt[(cnt.scheme == "fullx") & cnt.srr.isin(FULL_PAIRS) & cnt.variant.isin(["q30_dedup", "q1_dedup"])].copy()
+    fxa["labfull"] = fxa.code % 8
+    fxa["lablab"] = fxa.code // 8
+    fxa["hidden"] = (fxa.lablab == 7) & (fxa.labfull != 7)
     rows = []
     hidden_rows = []
-    for mapping in ["lab", "full"]:
-        sub = fx[fx.mapping == mapping]
+    # q30_dedup is the primary filter; q1_dedup admits multi-mapping reads (MAPQ 1-29) that land in repeats
+    for variant, mapping in [(v, mp) for v in ["q30_dedup", "q1_dedup"] for mp in ["lab", "full"]]:
+        pre = "" if variant == "q30_dedup" else "q1__"
+        sub = fxa[(fxa.mapping == mapping) & (fxa.variant == variant)]
         for labels, col in [("lab_labels", "lablab"), ("full_labels", "labfull")]:
             s, tot = class_table(sub, col)
             e = add_contrast(effects(s, meta))
-            rows.append(long_effects(e, f"{mapping}_map__{labels}"))
+            rows.append(long_effects(e, f"{pre}{mapping}_map__{labels}"))
         # full labels split into lab-readable and lab-hidden territory
         t = sub.groupby(["srr", "labfull", "hidden"])["count"].sum().unstack([1, 2], fill_value=0)
         tot = sub[sub.labfull != 7].groupby("srr")["count"].sum()
@@ -191,9 +196,10 @@ def main():
         sh["all__labhidden"] = sh[[c for c in sh.columns if c.endswith("labhidden") and not c.startswith("quiet__")]].sum(axis=1)
         e = effects(sh, meta)
         e["me3_only__labreadable_minus_quiet__labreadable"] = e["me3_only__labreadable"] - e["quiet__labreadable"]
-        rows.append(long_effects(e, f"{mapping}_map__full_labels_split"))
+        rows.append(long_effects(e, f"{pre}{mapping}_map__full_labels_split"))
         hs = sh.copy()
         hs.insert(0, "mapping", mapping)
+        hs.insert(0, "variant", variant)
         hidden_rows.append(hs.reset_index())
     # primary lab mapping and lab labels for the same three pairs, from the main scheme (sanity)
     lfe = pd.concat(rows, ignore_index=True)
@@ -268,7 +274,9 @@ def main():
                  "genic_T3_top": lambda d: d.tierN == 5, "genic_other": lambda d: d.tierN.between(1, 4)}
     excl = {"all_readable": lambda d: d.lab != 7,
             "excl_ctrl_me3": lambda d: ~d.lab.isin([5, 6, 7]),
-            "excl_ctrl_me3_and_diffbind_ub": lambda d: ~d.lab.isin([5, 6, 7]) & ~d.ovl.isin([1, 2])}
+            "excl_ctrl_me3_and_diffbind_ub": lambda d: ~d.lab.isin([5, 6, 7]) & ~d.ovl.isin([1, 2]),
+            # quiet classes only (>= 5 kb from every control peak of any mark) and no DiffBind ub peak of any kind
+            "quiet_only_no_diffbind": lambda d: d.lab.isin([0, 1]) & (d.ovl == 0)}
     rows = []
     dens = []
     tsh = m.assign(genotype=m.srr.map(meta.set_index("srr").genotype), date=m.srr.map(meta.set_index("srr").date))
@@ -276,16 +284,17 @@ def main():
         for gs, fg in gene_sets.items():
             sub = m[fe(m) & fg(m)]
             tsub = tm[fe(tm) & fg(tm)]
-            c = sub.groupby(["srr", "dac"])["count"].sum().unstack(fill_value=0).reindex(columns=range(9), fill_value=0)
-            sh = c.div(tot, axis=0)
+            c = sub.groupby(["srr", "dac"])["count"].sum().unstack(fill_value=0).reindex(columns=range(NDIST), fill_value=0)
+            sh = c.div(tot, axis=0).replace(0, np.nan)
             sh.columns = DIST_NAMES
             e = effects(sh, meta)
             rows.append(long_effects(e, gs, {"exclusion": ex}))
-            tb = tsub.groupby("dac")["count"].sum().reindex(range(9), fill_value=0)
+            tb = tsub.groupby("dac")["count"].sum().reindex(range(NDIST), fill_value=0)
             tfrac = tb / tread
             enr = sh.div(tfrac.to_numpy(), axis=1)  # share / territory share = density relative to genome average
             enr = enr.join(meta.set_index("srr")[["date", "genotype"]])
-            g = enr.groupby(["date", "genotype"])[DIST_NAMES].apply(lambda x: np.exp(np.log(x).mean()))
+            with np.errstate(divide="ignore", invalid="ignore"):
+                g = enr.groupby(["date", "genotype"])[DIST_NAMES].apply(lambda x: np.exp(np.log(x).mean()))
             g = g.reset_index().melt(id_vars=["date", "genotype"], var_name="distance", value_name="enrichment_vs_readable_mean")
             g.insert(0, "gene_set", gs)
             g.insert(0, "exclusion", ex)

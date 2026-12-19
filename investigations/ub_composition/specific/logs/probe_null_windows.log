@@ -1,0 +1,44 @@
+corr A,B all null windows 0.855
+windows overlapping DiffBind up 0.021 down 0.001
+f_up spearman with B (held) 0.224  with A 0.223
+f_down spearman with B (held) -0.01  with A -0.011
+f_genic spearman with B (held) -0.013  with A 0.018
+qfrac spearman with B (held) 0.026  with A 0.038
+T spearman with B (held) 0.417  with A 0.41
+loss5 2153 B mean -0.543 f_up>0 0.0 f_down>0 0.0 genic 0.431 qfrac 0.562 T med 21.1
+gain5 2153 B mean 0.869 f_up>0 0.261 f_down>0 0.0 genic 0.321 qfrac 0.569 T med 84.5
+all 43060 B mean -0.176 f_up>0 0.021 f_down>0 0.001 genic 0.414 qfrac 0.587 T med 42.6
+no DiffBind overlap 42122 held loss5 -0.543 gain5 0.758 corrAB 0.836
+chrom      chr1     chr10     chr11     chr12     chr13     chr14     chr15     chr16     chr17     chr18     chr19      chr2      chr3      chr4      chr5      chr6     chr7     chr8      chr9
+mean     -0.088    -0.126    -0.321    -0.243    -0.227    -0.128    -0.174    -0.135    -0.272    -0.136    -0.188    -0.173    -0.154    -0.163    -0.128    -0.155    -0.27    -0.14    -0.246
+size   3701.000  2454.000  2047.000  2057.000  2214.000  2284.000  1851.000  1926.000  1496.000  1601.000  1120.000  3034.000  3088.000  2396.000  2688.000  2718.000  2037.00  2110.00  2238.000
+1Mb bins with >=5 windows 2284 corr of bin means A vs B 0.96
+top 1Mb bins by mean(A+B)/2
+               A      B   k     AB
+chrom mb                          
+chr4  113 -1.095 -0.752   5 -0.923
+chr17 39  -0.952 -0.797   5 -0.874
+      32  -1.105 -0.529   6 -0.817
+chr5  145 -0.873 -0.761   7 -0.817
+chr7  4   -0.932 -0.688   5 -0.810
+      141 -0.886 -0.669   8 -0.777
+      18  -0.946 -0.592   9 -0.769
+chr17 20  -0.722 -0.759   6 -0.741
+chr12 113 -0.818 -0.659  18 -0.738
+chr7  26  -0.732 -0.740   5 -0.736
+      85  -0.860 -0.610   8 -0.735
+chr4  139 -0.951 -0.501  10 -0.726
+               A      B   k     AB
+chrom mb                          
+chr10 37   0.843  0.780  13  0.811
+chr4  75   0.863  0.772  11  0.818
+chr5  13   0.876  0.846  33  0.861
+chr14 107  0.957  0.809  28  0.883
+chr2  82   1.016  0.906  26  0.961
+chr8  52   1.004  0.920  26  0.962
+chr6  20   0.978  0.969  17  0.974
+chr4  20   1.104  1.006  30  1.055
+chr6  19   1.096  1.069  21  1.082
+chr5  84   1.235  1.082  23  1.159
+chr1  113  1.355  1.240  26  1.297
+      114  1.426  1.315  22  1.371

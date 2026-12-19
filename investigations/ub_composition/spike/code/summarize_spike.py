@@ -157,7 +157,21 @@ for lib in libs["library"]:
                          max_over_median=x.max() / max(np.median(x), 0.5), zero_bins=int((x == 0).sum()),
                          gini=gini(x), gini_poisson_expected=float(np.mean(sims)),
                          gini_poisson_sd=float(np.std(sims))))
-unif = pd.DataFrame(unif); unif.to_csv(f"{OUT}/ecoli_uniformity.tsv", sep="\t", index=False)
+unif = pd.DataFrame(unif)
+# replication gradient: growing E. coli has more DNA near oriC (~3,925,744) than near the terminus (dif ~1,588,800).
+# Fit log(bin count + 0.5) on scaled distance from oriC (0 = oriC, 1 = terminus), masked bins excluded.
+ORIC = 3_925_744
+centers = (np.arange(full) + 0.5) * BIN
+d = np.abs(centers - ORIC); d = np.minimum(d, ECOLI_LEN - d) / (ECOLI_LEN / 2)
+keep = np.array([b not in mask_bins for b in range(full)])
+oriter = {}
+for lib in libs["library"]:
+    y = np.log(binmat[lib].values[:full][keep] + 0.5)
+    slope, icpt, rr, pp, se = stats.linregress(d[keep], y)
+    oriter[lib] = (math.exp(-slope), rr)
+unif["ori_ter_ratio_fit"] = unif["library"].map(lambda l: oriter[l][0])
+unif["ori_ter_r"] = unif["library"].map(lambda l: oriter[l][1])
+unif.to_csv(f"{OUT}/ecoli_uniformity.tsv", sep="\t", index=False)
 
 # zero-coverage runs in the pooled data (candidate strain-specific islands)
 pooled = binmat[list(libs["library"])].sum(axis=1).values[:full]
@@ -224,7 +238,11 @@ pd.DataFrame(junc).to_csv(f"{OUT}/puc19_junction_reads.tsv", sep="\t", index=Fal
 # ---- preliminary ratios within this collection date (one control/mutant pair per mark)
 summ.to_csv(f"{OUT}/library_summary.tsv", sep="\t", index=False)
 rat = []
-for which, col in [("raw_pairs", "ecoli_pairs_masked"), ("unique_fragments", "ecoli_unique_masked")]:
+one_pair = all((g.genotype == "ctrl").sum() == 1 and (g.genotype == "mut").sum() == 1 for _, g in summ.groupby("mark")) \
+    and {"H2AK119ub", "H3K27ac", "H3K27me3"} <= set(summ["mark"])
+if not one_pair:
+    print("ratio block skipped: table is not the one-pair-per-mark pilot design (see expansion_stats.py)")
+for which, col in ([("raw_pairs", "ecoli_pairs_masked"), ("unique_fragments", "ecoli_unique_masked")] if one_pair else []):
     r = {}
     for mark, g in summ.groupby("mark"):
         c = g[g.genotype == "ctrl"].iloc[0]; m = g[g.genotype == "mut"].iloc[0]
@@ -239,5 +257,5 @@ for which, col in [("raw_pairs", "ecoli_pairs_masked"), ("unique_fragments", "ec
         lr = r["H2AK119ub"][0] - r[other][0]; var = r["H2AK119ub"][1] + r[other][1]
         rat.append(dict(count=which, contrast=f"H2AK119ub vs {other} (double ratio)", log2=lr / math.log(2),
                         ratio=math.exp(lr), lo95=math.exp(lr - 1.96 * var ** .5), hi95=math.exp(lr + 1.96 * var ** .5)))
-pd.DataFrame(rat).to_csv(f"{OUT}/preliminary_ratios.tsv", sep="\t", index=False)
+if one_pair: pd.DataFrame(rat).to_csv(f"{OUT}/preliminary_ratios.tsv", sep="\t", index=False)
 print(summ.to_string()); print(pd.DataFrame(rat).to_string())

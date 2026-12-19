@@ -1,0 +1,59 @@
+                                            0       1           2     3
+variant                                 exact    snap  readable50  both
+me3_only_mean_log2                     0.0025 -0.0002      0.0027   0.0
+me3_only_maxabs_log2                    0.003  0.0007       0.003   0.0
+bivalent_mean_log2                    -0.0485 -0.0002     -0.0482   0.0
+bivalent_maxabs_log2                   0.0512  0.0009      0.0511   0.0
+active_mean_log2                      -0.0248 -0.0002     -0.0246   0.0
+active_maxabs_log2                     0.0277  0.0008      0.0276   0.0
+ub_other_mean_log2                     0.0117 -0.0003       0.012   0.0
+ub_other_maxabs_log2                    0.013  0.0008      0.0132   0.0
+flank_mean_log2                        0.0036  0.0002      0.0033   0.0
+flank_maxabs_log2                      0.0044  0.0005      0.0042   0.0
+quiet_genic_mean_log2                  0.0015    -0.0      0.0015   0.0
+quiet_genic_maxabs_log2                0.0017  0.0001      0.0018   0.0
+quiet_inter_mean_log2                  0.0025  0.0001      0.0024   0.0
+quiet_inter_maxabs_log2                0.0026  0.0003      0.0026   0.0
+ub_up_any_count_mean_log2             -0.0013     0.0     -0.0013   0.0
+ub_down_any_count_mean_log2           -0.0018     0.0     -0.0018   0.0
+libraries_with_identical_class_counts       0       0           0    12
+max_abs_count_diff_any_class            49662   10533       52098     0
+excluded_vs_unreadable_max_abs          30412   30412           0     0
+variant                 group  variant_mean_over_dates  original_mean_over_dates  diff_mean  max_abs_diff_any_date
+  exact              me3_only                  -0.1644                   -0.1646     0.0001                 0.0004
+  exact              bivalent                  -0.1558                   -0.1544    -0.0014                 0.0025
+  exact                active                   0.3317                    0.3296     0.0021                 0.0028
+  exact              ub_other                   0.1980                    0.1987    -0.0007                 0.0013
+  exact                 flank                   0.1623                    0.1614     0.0009                 0.0021
+  exact           quiet_genic                  -0.2098                   -0.2101     0.0003                 0.0004
+  exact           quiet_inter                  -0.1264                   -0.1265     0.0001                 0.0003
+  exact                 quiet                  -0.1637                   -0.1639     0.0002                 0.0004
+  exact         outside_peaks                  -0.0579                   -0.0584     0.0005                 0.0009
+  exact             ub_up_any                   0.7114                    0.7111     0.0004                 0.0004
+  exact           ub_down_any                  -0.5119                   -0.5118    -0.0001                 0.0002
+  exact  me3_only_minus_quiet                  -0.0007                   -0.0006    -0.0001                 0.0004
+  exact me3_only_minus_active                  -0.4961                   -0.4941    -0.0020                 0.0026
+variant                both   exact  readable50    snap
+group                                                  
+active                  0.0  0.0028      0.0028  0.0004
+bivalent                0.0  0.0025      0.0027  0.0004
+flank                   0.0  0.0021      0.0019  0.0002
+me3_only                0.0  0.0004      0.0003  0.0003
+me3_only_minus_active   0.0  0.0026      0.0027  0.0001
+me3_only_minus_quiet    0.0  0.0004      0.0004  0.0004
+outside_peaks           0.0  0.0009      0.0008  0.0001
+quiet                   0.0  0.0004      0.0003  0.0001
+quiet_genic             0.0  0.0004      0.0004  0.0000
+quiet_inter             0.0  0.0003      0.0002  0.0002
+ub_down_any             0.0  0.0002      0.0003  0.0002
+ub_other                0.0  0.0013      0.0009  0.0003
+ub_up_any               0.0  0.0004      0.0004  0.0002
+                  exact        snap  readable50        both  original_50bp
+me3_only       41406171    41610932    41136185    41373450       41373450
+bivalent        1842560     1926188     1835277     1918050        1918050
+active         60096193    61265594    59681753    60887650       60887650
+ub_other       49526992    49614205    49248849    49385750       49385750
+flank         257803132   257174441   253004708   252241700      252241700
+quiet_genic   415469359   415268048   409205559   409012050      409012050
+quiet_inter   542059779   541344778   532160669   531454350      531454350
+excluded     1094541187  1094541187  1116472373  1116472373     1116472800

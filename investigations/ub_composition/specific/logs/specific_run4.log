@@ -1,0 +1,36 @@
+pooled readable totals {('mut', '2023-09-27'): 17646694, ('ctrl', '2023-09-27'): 27275201, ('mut', '2024-01-03'): 14883991, ('ctrl', '2024-01-03'): 17054556, ('mut', '2024-07-25'): 43881649, ('ctrl', '2024-07-25'): 34161858, ('mut', '2025-05-14'): 24675579, ('ctrl', '2025-05-14'): 27410599}
+quiet shifts (excl Cre+blacklist) {'q01': [-0.1408, -0.20634, -0.17893, -0.14379], 'q0': [-0.10102, -0.18671, -0.14147, -0.09343]} incl {'q01': [-0.13812, -0.20365, -0.17595, -0.1413], 'q0': [-0.09773, -0.18289, -0.13798, -0.09075]}
+K27me3_ctrl intervals 15198 autosomal 15091
+K119ub_consensus intervals 41354 autosomal 40852
+me3 q01 density ratio k = 4.31
+me3/q01/primary0 placed 15091 of 15091 unplaced 0
+me3/q01/primary1 placed 15091 of 15091 unplaced 0
+me3/q01/primary2 placed 15091 of 15091 unplaced 0
+me3/q01/samewidth placed 15091 of 15091 unplaced 0
+me3 q0 density ratio k = 4.411
+me3/q0/primary0 placed 15091 of 15091 unplaced 0
+me3/q0/primary1 placed 15091 of 15091 unplaced 0
+me3/q0/primary2 placed 15091 of 15091 unplaced 0
+me3/q0/samewidth placed 15091 of 15091 unplaced 0
+ub q01 density ratio k = 4.837
+ub/q01/primary0 placed 13618 of 13618 unplaced 0
+ub/q01/primary1 placed 13617 of 13617 unplaced 0
+ub/q01/primary2 placed 13617 of 13617 unplaced 0
+ub/q01/samewidth placed 40852 of 40852 unplaced 0
+ub q0 density ratio k = 4.951
+ub/q0/primary0 placed 13618 of 13618 unplaced 0
+ub/q0/primary1 placed 13617 of 13617 unplaced 0
+ub/q0/primary2 placed 13617 of 13617 unplaced 0
+ub/q0/samewidth placed 40852 of 40852 unplaced 0
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 681, in <module>
+    main()
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 676, in main
+    analyse(G, a, out, me3, ub, nulls)
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 649, in analyse
+    dens_rows += density_strata(G, P, nd, ref, dict(universe=uname, subset=sname, tmin=tmin))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/ub_composition/specific/code/specific.py", line 459, in density_strata
+    for name, (t, w) in {"peaks": (P, np.ones(len(P)))} | nulls.items():
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+TypeError: unhashable type: 'DataFrame'

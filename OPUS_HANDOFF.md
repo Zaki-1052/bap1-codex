@@ -18,6 +18,8 @@ Astra's proposed strand question (`memory/handoffs/next_session.md`) deferred.
 
 - 10:08 UTC. O1 leg 1 first numbers (`investigations/ub_composition/`, `logs/summary_v1.log`, `results/date_effects.tsv`). Adult ub, 4 same-date pairs, log2 mut/ctrl share: control H3K27me3-only domains −0.165, quiet −0.164 (difference −0.001; dates +0.036, −0.042, +0.013, −0.010). Active +0.33, flanks ≤5 kb +0.16, other ub peaks +0.20. DiffBind up-peak share 8.4–9.4% → 13.5–15.7%. DiffBind down peaks −0.51 (selected on decrease). Not yet interpreted; Fable consulted next.
 
+- 10:16–11:06 UTC. Cross-tab: DiffBind-down peaks are 31% of domain ub fragments; rest of domains ≈ intergenic quiet. ESC positive control works (share method sees −0.44 domain depletion in Bap1-KO ESC; cerebellum pooled −0.001 [−0.053,+0.052]). Blind reimplementation matches ≤0.003. Sensitivity: robust to filters/full mm10; domain−quiet depends on distance to H3K27ac (−0.23 near, +0.24 far); quiet ub falls monotonically with distance from active elements; silent gene bodies lose most. O2: P12 already shows 46% of adult ub gain and 33% of ac loss at canonical elements, no precedence. Gain scales with control H3K27ac level and is nucleosomal (peaks 1–2 kb from ATAC summits), arguing against an accessibility artifact. O3: matched within PC1 quintile × distance, domain−quiet: ub A −0.15 (4/4), B +0.21 (0/4); RING1B A −0.60, B −0.18; P12 H3K27me3 −0.54; H3K27me1 −0.05. Spike pilot: E. coli abundant and uniform, but per-mark ratios vary 5-fold; expansion running.
+
 ## Unresolved objections
 
 None recorded yet.
@@ -35,7 +37,7 @@ Launched ~10:13 UTC as background Claude subagents (Workflow tool denied in this
 
 ## Slack
 
-No messages sent. Destination must be verified against Astra thread `1797595986.735489` in `D09HUJEU48H` before first send.
+Destination verified 10:00 UTC (Astra test thread `1797595986.735489` reply from U09HUJEN1L1; Opus test thread `1797673741.719239` reply "It worked!"). Sent 10:53 UTC question `1797677606.794169` (E. coli spike-in, enzyme lot, nuclei counts, IgG, blot quantification). Awaiting reply; check thread and DM at breaks.
 
 ## Last completed step / next action
 

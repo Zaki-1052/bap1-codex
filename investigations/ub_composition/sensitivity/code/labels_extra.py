@@ -16,7 +16,9 @@ gene and a silent gene is called expressed):
   3 bottom tertile      4 middle tertile      5 top tertile     (tertiles over matched, in-model genes)
 
 Distance codes: 0 bin overlaps a peak; outside peaks, distance from bin centre to nearest peak edge
-  1 (0,0.5] kb  2 (0.5,1]  3 (1,2]  4 (2,5]  5 (5,10]  6 (10,20]  7 (20,50]  8 >50 kb (or no peak on chromosome)
+  1 (0,0.5] kb  2 (0.5,1]  3 (1,2]  4 (2,5]  5 (5,10]  6 (10,20]  7 (20,50]  8 (50,100]  9 (100,200]
+  10 (200,500]  11 >500 kb (or no peak on chromosome). (First version stopped at 8 = >50 kb; the far bin
+  was split after review because it carried most of the weight in the distance-matched comparisons.)
 """
 import argparse
 import sys
@@ -37,7 +39,8 @@ TX2GENE = RNA_DIR / "gencode_vM10_transcript_gene.tsv"
 SALMON = Path("/data2/codex/work/retained/rna/public_salmon")
 # adult controls RNAseqLateCtrl1..7 (public_rnaseq_samples.tsv, stage adult, group ctrl)
 CTRL = ["SRR37101610", "SRR37101609", "SRR37101593", "SRR37101582", "SRR37101571", "SRR37101560", "SRR37101549"]
-DIST_EDGES = np.array([500, 1000, 2000, 5000, 10000, 20000, 50000])  # bp
+DIST_EDGES = np.array([500, 1000, 2000, 5000, 10000, 20000, 50000, 100000, 200000, 500000])  # bp
+NDIST = len(DIST_EDGES) + 2  # in-peak class + one class per interval + open-ended far class
 
 
 def gene_table():
@@ -99,7 +102,7 @@ def paint_max(arr, starts, ends, value):
 
 def distance_classes(nb, peaks):
     """Distance class per bin to the nearest interval in peaks (DataFrame start, end on one chromosome)."""
-    dac = np.full(nb, 8, dtype=np.uint8)
+    dac = np.full(nb, NDIST - 1, dtype=np.uint8)
     if len(peaks) == 0:
         return dac
     p = peaks.sort_values("start")
@@ -124,8 +127,8 @@ def distance_classes(nb, peaks):
     right_d = np.where(j < len(ms), ms[np.minimum(j, len(ms) - 1)] - centre, np.iinfo(np.int64).max)
     left_d = np.where(left_d < 0, 0, left_d)  # centre inside the previous merged peak
     d = np.minimum(left_d, right_d)
-    cls = 1 + np.searchsorted(DIST_EDGES, d, side="left")  # (0,500] -> 1 ... >50000 -> 8
-    dac[:] = np.minimum(cls, 8)
+    cls = 1 + np.searchsorted(DIST_EDGES, d, side="left")  # (0,500] -> 1 ... >500000 -> NDIST-1
+    dac[:] = np.minimum(cls, NDIST - 1)
     dac[inpk] = 0
     return dac
 
@@ -153,7 +156,7 @@ def main():
                 paint_max(t, ss.start.to_numpy(np.int64), ss.end.to_numpy(np.int64), val)
             arrays[f"{tcol}_{chrom}"] = t
         arrays[f"dac_{chrom}"] = distance_classes(nb, ac[ac.chrom == chrom])
-        print(chrom, "dac", np.bincount(arrays[f"dac_{chrom}"], minlength=9).tolist(),
+        print(chrom, "dac", np.bincount(arrays[f"dac_{chrom}"], minlength=NDIST).tolist(),
               "tierN", np.bincount(arrays[f"tierN_{chrom}"], minlength=6).tolist(), file=sys.stderr, flush=True)
     np.savez_compressed(a.out, **arrays)
 

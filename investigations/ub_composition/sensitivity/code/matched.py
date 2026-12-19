@@ -19,7 +19,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from summarize_variants import load, decode_main, effects, long_effects, summarise, DIST_NAMES
+from summarize_variants import load, decode_main, effects, long_effects, summarise, DIST_NAMES, NDIST
 
 
 def strata_counts(m, sel, key):
@@ -75,12 +75,21 @@ def main():
     for name, sel in [("me3_only", is_me3), ("quiet", is_quiet), ("quiet_inter", lambda d: d.lab == 0),
                       ("quiet_genic", is_qg), ("bivalent", lambda d: d.lab == 5), ("ub_other", lambda d: d.lab == 3),
                       ("flank", lambda d: d.lab == 2)]:
-        c = strata_counts(m, sel(m), ["dac"]).reindex(columns=range(9), fill_value=0)
+        c = strata_counts(m, sel(m), ["dac"]).reindex(columns=range(NDIST), fill_value=0)
         c.columns = DIST_NAMES
         sh = c.div(tot, axis=0).replace(0, np.nan)
         e = effects(sh, meta)
         lf = long_effects(e, f"by_distance_{name}")
         rows.append(lf)
+        if name == "me3_only":
+            e_me3 = e.set_index("date")[DIST_NAMES]
+        if name == "quiet":
+            e_q = e.set_index("date")[DIST_NAMES]
+    # per-stratum me3_only minus quiet at the same distance class, per date (no reweighting)
+    dd = (e_me3 - e_q).reset_index()
+    dd.insert(1, "n_ctrl", np.nan)
+    dd.insert(2, "n_mut", np.nan)
+    rows.append(long_effects(dd, "by_distance_me3_only_minus_quiet"))
     # ---- 2. expression tiers inside quiet gene bodies, standardised to all quiet genic territory ----
     for tcol in ["tierN", "tierT"]:
         sh = {}
@@ -97,7 +106,7 @@ def main():
         rows.append(long_effects(e, f"expression_std_dac_{tcol}"))
         # per tier x distance (unstandardised), for traceability
         for t, name in [(2, "filtered"), (3, "T1_low"), (4, "T2_mid"), (5, "T3_top")]:
-            c = strata_counts(m, (m.lab == 1) & (m[tcol] == t), ["dac"]).reindex(columns=range(9), fill_value=0)
+            c = strata_counts(m, (m.lab == 1) & (m[tcol] == t), ["dac"]).reindex(columns=range(NDIST), fill_value=0)
             c.columns = DIST_NAMES
             e = effects(c.div(tot, axis=0).replace(0, np.nan), meta)
             rows.append(long_effects(e, f"by_distance_quiet_genic_{tcol}_{name}"))
@@ -111,7 +120,7 @@ def main():
                       ("quiet_genic_T3_top", lambda d: (d.lab == 1) & (d.tierN == 5)),
                       ("quiet_genic_T1_low", lambda d: (d.lab == 1) & (d.tierN == 3)),
                       ("quiet_genic_filtered", lambda d: (d.lab == 1) & (d.tierN == 2))]:
-        b = tm[sel(tm)].groupby("dac")["count"].sum().reindex(range(9), fill_value=0)
+        b = tm[sel(tm)].groupby("dac")["count"].sum().reindex(range(NDIST), fill_value=0)
         tt.append(pd.DataFrame({"class": name, "distance": DIST_NAMES, "bp": b.to_numpy() * 50,
                                 "fraction_of_class": b.to_numpy() / b.sum()}))
     pd.concat(tt).to_csv(out / "matched_territory_by_distance.tsv", sep="\t", index=False)

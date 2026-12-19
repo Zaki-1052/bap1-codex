@@ -15,14 +15,15 @@ import numpy as np
 import pandas as pd
 
 BIN = 50
-EDGES = np.array([500, 1000, 2000, 5000, 10000, 20000, 50000])
+EDGES = np.array([500, 1000, 2000, 5000, 10000, 20000, 50000, 100000, 200000, 500000])
 R = Path("/data2/codex/work/retained/opus/ub_composition")
 AC = "/data2/rs_256/workdir/Func_annotation_v2/subtracted_bedfiles/consensus/Epi/K27ac_ctrl.bed"
 HERE = Path(__file__).resolve().parent.parent
 
 
 def main(n=20000):
-    z = np.load(R / "labels_50bp_extra.npz")
+    zf = np.load(R / "labels_50bp_extra.npz")
+    z = {k: zf[k] for k in zf.files}  # decompress once; NpzFile item access re-reads the array every time
     genes = pd.read_csv(HERE / "results" / "gene_expression_tiers.tsv", sep="\t")
     ac = pd.read_csv(AC, sep="\t", header=None, usecols=[0, 1, 2], names=["chrom", "start", "end"])
     rng = np.random.default_rng(20261219)
@@ -49,7 +50,7 @@ def main(n=20000):
     cl["dcent"] = d
     g = cl.groupby("id", sort=False).agg(any_ovl=("ovl", "any"), dmin=("dcent", "min")).reset_index()
     q = q.merge(g, on="id", how="left")
-    q["dac_chk"] = np.where(q.any_ovl, 0, np.minimum(1 + np.searchsorted(EDGES, q.dmin.fillna(1e12), side="left"), 8))
+    q["dac_chk"] = np.where(q.any_ovl, 0, np.minimum(1 + np.searchsorted(EDGES, q.dmin.fillna(1e12), side="left"), len(EDGES) + 1))
     bad_d = q[q.dac_chk != q.dac_arr]
     # tiers by direct predicate
     for tcol in ["tierN", "tierT"]:

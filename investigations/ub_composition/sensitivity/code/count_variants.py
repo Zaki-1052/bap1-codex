@@ -12,8 +12,8 @@ One parquet load per library. Filters (fragments are proper autosomal pairs; map
 Duplicates are collapsed AFTER the MAPQ filter, matching ../../code/composition.py.
 
 Label schemes (per-bin integer codes; counts are bincounts of the midpoint bin code):
-  main  = lab + 8*(ovl + 4*(dac + 9*(tierN + 6*tierT)))   lab: primary 5 kb labels; ovl: DiffBind ub overlay;
-                                                         dac/tierN/tierT from labels_extra.py      (10,368 codes)
+  main  = lab + 8*(ovl + 4*(dac + 12*(tierN + 6*tierT)))   lab: primary 5 kb labels; ovl: DiffBind ub overlay;
+                                                         dac/tierN/tierT from labels_extra.py      (13,824 codes)
   flank = lab2k + 8*lab20k                                labels rebuilt with 2 kb and 20 kb flanks  (64 codes)
   fullx = labfull + 8*lab                                 labels with full-mm10 readability x primary labels (64)
 Outputs per library: <mapping>_<srr>.tsv.gz (variant, scheme, code, count; nonzero only) and a JSON receipt.
@@ -34,7 +34,8 @@ LABELS = {"base": R / "labels_50bp.npz", "extra": R / "labels_50bp_extra.npz", "
           "f20k": R / "labels_50bp_flank20000.npz", "full": R / "labels_50bp_fullmm10_flank5000.npz"}
 FRAG = {"lab": Path("/data2/codex/work/retained/fragments"), "full": Path("/data2/codex/work/retained/masking/fragments")}
 LAB_FAI = Path("/home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10.fa.fai")
-NCODE = {"main": 8 * 4 * 9 * 6 * 6, "flank": 64, "fullx": 64}
+NDIST = 12  # distance classes in labels_extra.py
+NCODE = {"main": 8 * 4 * NDIST * 6 * 6, "flank": 64, "fullx": 64}
 VARIANTS = ["q30_dedup", "q30_all", "q1_dedup", "q42_dedup", "q30_dedup_lt150", "q30_dedup_150to300", "q30_dedup_gt300"]
 
 SCHEME = {}  # filled in the parent before fork; shared copy-on-write
@@ -52,7 +53,9 @@ def load_schemes():
                  z["f20k"][f"lab_{c}"].size, z["full"][f"lab_{c}"].size}
         if len(sizes) != 1:
             raise RuntimeError(f"{c}: label arrays differ in length {sizes}")
-        SCHEME[("main", c)] = lab + 8 * (ovl + 4 * (dac + 9 * (tn + 6 * tt)))
+        if int(dac.max()) >= NDIST:
+            raise RuntimeError(f"{c}: distance class {int(dac.max())} exceeds NDIST")
+        SCHEME[("main", c)] = lab + 8 * (ovl + 4 * (dac + NDIST * (tn + 6 * tt)))
         SCHEME[("flank", c)] = z["f2k"][f"lab_{c}"].astype(np.uint16) + 8 * z["f20k"][f"lab_{c}"].astype(np.uint16)
         SCHEME[("fullx", c)] = z["full"][f"lab_{c}"].astype(np.uint16) + 8 * lab
 
