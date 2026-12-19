@@ -35,7 +35,7 @@ Could we compare the CSVs, code or run IDs behind the current 1C and 2E, includi
 
 ## Figure 2E · Placement of chromatin peaks
 
-The 24 histone and ATAC cells come from `261101_HM_in_loops/spatial_fullpeak`. The script passes 76,172 intervals to the genome argument of randomizeRegions. With regioneR 1.38.0, each interval end acts as a chromosome length. The start is ignored. In 12 replay draws only **1,409 of 59,928 placements** stayed wholly inside the intended four-assay footprint. This behavior also predicts all 24 archived null means within 1.46 Monte Carlo standard errors.
+The 24 histone and ATAC cells come from `261101_HM_in_loops/spatial_fullpeak`. The script passes 76,172 intervals to the genome argument of randomizeRegions. With regioneR 1.38.0, each interval end acts as a chromosome length. The start is ignored. In 12 replay draws only **1,409 of 59,928 placements** stayed wholly inside the intended four-assay footprint. The largest discrepancy between this model and the 24 archived null means was 1.46 Monte Carlo standard errors.
 
 For H3K27ac gains at strengthened anchors, the saved run found 570 hits among 4,994 peaks and expected 242. Restricting to the 4,965 peaks fully inside the intended space retains all 570 hits. The original placement model predicts about 241 here. Requiring the randomized peaks to fit inside the same space raises that expectation to 799. Dot color describes base-pair coverage. Shading tests peak counts. These statistics point in opposite directions in 7 of 24 cells.
 
