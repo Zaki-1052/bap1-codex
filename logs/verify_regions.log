@@ -1,0 +1,14 @@
+2026-12-19T08:05:03Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/verification/regions.py 
+e3c3213864fa7f07ae941b74779b96ee6cac83d302a4e06c30381b159ca78cc2  research/verification/regions.py
+Both count archives, 211,420 ordered CpGs, 16 evoC sum checks and eight common adult pools passed.
+Both count archives, 211,420 ordered CpGs, 16 evoC sum checks and eight common adult pools passed.
+Traceback (most recent call last):
+  File "/data2/codex/research/verification/regions.py", line 155, in <module>
+    verify()
+  File "/data2/codex/research/verification/regions.py", line 100, in verify
+    assert cp.pos0.equals(source.pos0) and cp.chrom.equals(source.chrom)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1 at 2026-12-19T08:05:09Z

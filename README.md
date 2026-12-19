@@ -5,11 +5,11 @@
 
 A second feature of the phenotype became visible when Zara provided the two DNA strands separately. **The strand favored by the local sequence loses part of its advantage in both groups**, including where the total rises. Two sequencing chemistries agree on the average. The same 24 adult mice contributed to both assays. Individual CpG changes agree weakly at this depth.
 
-[Open the offline reader](Review.html) · [Scientific report](FINDINGS.md) · [Corrections for the next draft](reviews/final/README.md) · [Verify the principal results locally](verification/README.md) · [Status](STATUS.md)
+[Two-page summary](Review.pdf) · [Open the offline reader](Review.html) · [Scientific report](FINDINGS.md) · [Corrections for the next draft](reviews/final/README.md) · [Verify the principal results locally](verification/README.md) · [Status](STATUS.md)
 
 ![Changes in total modification and sequence-associated strand bias at the same CpGs](verification/same_sites.png)
 
-[Download this figure](verification/same_sites.pdf) · [Data and interpretation](verification/README.md). The figure restricts the comparison to the same sampled CpGs in both assays. It retains 63–66% of the matched window weight. The 55% and 69% above describe the larger window analysis.
+[Download this figure](verification/same_sites.pdf) · [Data and interpretation](verification/README.md) · [BED files for the two groups, CpG coordinates and weights](verification/README.md#inspect-the-exact-regions). The figure restricts the comparison to the same sampled CpGs in both assays. It retains 63–66% of the matched window weight. The 55% and 69% above describe the larger window analysis.
 
 ## Figures to read next
 

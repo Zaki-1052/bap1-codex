@@ -11,6 +11,8 @@ python -B verification/check.py
 
 The program decodes the original two targeted archives, checks library pairing and the underlying sequence design, reconstructs the developmental region selections and recalculates **174 estimates and their intervals** with fixed matching weights, plus the overall sequence results. I [tested this in a new directory](logs/isolated_verification.log) with just the program and [17 inputs](verification/inputs.sha256). It also rejected a deliberately incorrect EM sample assignment in that temporary copy. It does not regenerate genomic alignments, the sequence lookup or matching weights.
 
+**To check the corrections** with the same environment, run `python -B verification/report_tables.py`. The [recount](verification/README.md#recount-the-corrections-and-secondary-results) uses the measured pool counts, p values, assignments and model results in the downloaded directory. The [locus files](verification/README.md#inspect-the-exact-regions) preserve the exact windows, weights and common CpGs in plain-text formats. Reconstructing the plotted estimates from those exports and the binary archives [recovered all 16 estimates and their genomic intervals](logs/verify_region_tables.log).
+
 **To examine a claim**, start with [the scientific report](FINDINGS.md) or [the corrections](reviews/final/README.md). Each section links the study report, figures and data. The [question register](memory/hypotheses.md) records what had already been seen, the unsuccessful tests and the order of later predictions. The [reproduction inputs](manifests/inputs.tsv) and [large products kept separately](manifests/retained_files.tsv) are inventories, with source checksums in the studies and run logs. The [grant scope](manifests/grant_scope.md) distinguishes proposed experiments, delivered measurements and uncertain pilot material.
 
 ## Rebuilding from laboratory or public inputs
@@ -57,7 +59,11 @@ The private [initial package list](environments/astra-initial.txt), [final Pytho
 
 ## Offline reading
 
+[Review.pdf](Review.pdf) is a printable two-page summary. It incorporates the verified vector figure and the manuscript audit. To rebuild it in a separate output copy, first regenerate [the figure](verification/README.md) as needed, then run `python -B verification/brief.py` from the research folder with PyMuPDF 1.26.0 and Matplotlib 3.11.2. [Source](verification/brief.py) · [Final output check](logs/brief_final.log). The [first](logs/brief_test.log) and [second](logs/brief_font.log) attempts caught a font path type and a heading wider than its margin. I inspected both rendered pages after fixing them.
+
 Open [Review.html](Review.html) in the project directory. The reader uses local files. Keep the relative directory structure when copying it. The Markdown reports are the source text, and opening them directly works without the reader. Use the [reader generator](code/review/reader.py) with the private mariner Python and Markdown-it-py 4.0.0 after editing the source pages. From the workspace root after activation run `"$MARINER/bin/python" -B research/code/review/reader.py`.
+
+The [reader test](code/review/reader_test.py) checks every internal page and section link, local file or directory and inline image size. It exercises browsing, search, section scrolling and mobile navigation in a scratch copy with Firefox at 1,280 and 390 pixels. After activation from the workspace root the command is `"$PY" -Bu research/code/review/reader_test.py`. It requires Firefox and Pillow. The test copy omits graphics and reserves their real dimensions. I also viewed the original with images. [Browser check](logs/browser_test.log). The headless environment logs graphics and shutdown warnings. Both navigation tests passed.
 
 ## Verification and limits
 

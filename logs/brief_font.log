@@ -1,0 +1,16 @@
+2026-12-19T08:08:49Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/verification/brief.py 
+aef87a3603287c62ddb51c2da46d372517d72c4efa9d390fd63cc7be55615261  research/verification/brief.py
+Traceback (most recent call last):
+  File "/data2/codex/research/verification/brief.py", line 139, in <module>
+    research(doc)
+  File "/data2/codex/research/verification/brief.py", line 59, in research
+    setup(doc, 1, "BAP1 AND NEURONAL DEVELOPMENT")
+  File "/data2/codex/research/verification/brief.py", line 51, in setup
+    text(461, 35, "19 DEC 2026      ·      " + str(n) + " / 2", 8.3, "Bold", muted)
+  File "/data2/codex/research/verification/brief.py", line 27, in text
+    assert x + font.text_length(string, fontsize=size) <= limit, string
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 19 DEC 2026      ·      1 / 2
+exit 1 at 2026-12-19T08:08:49Z

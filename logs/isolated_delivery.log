@@ -1,0 +1,45 @@
+2026-12-19T08:09:45Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/verification/test_download.py 
+e0c03868726cde9a9d0f361489b8b9a12aad277340010073309bb9f9670a0999  research/verification/test_download.py
+Program /data2/codex/research/verification/check.py b3fda89d1588b5e8bd41634e348a14b2fe5f624bb8fc45c8eb59e25c73f3782a
+Using only 118884555 bytes across 17 inputs in an isolated directory.
+Using 3.12.16 pandas 2.3.3 NumPy 2.3.5 Arrow 20.0.0 SciPy 1.18.1
+Both count archives, 211,420 ordered CpGs, 16 evoC sum checks and eight common adult pools passed.
+First screen: 83834 normal gains with 3138 joint K4/RING1B only, 7037 Ac loss only, 121 both.
+Normal gains, adult strand slope changes: evoC (total, 5mCG, 5hmCG) [-1.5058 -0.9973 -0.5019] EM -1.4836
+Strong sequence preference, adult gaps: [8.0226 4.9142]
+core KR common sites 3395 to 3611 retained weight [0.6298 0.6535]
+core KR adult total -8.757 same-site adult changes in amount and slope [-9.293  -9.204  -1.6661 -1.9551]
+core Ac common sites 6074 to 6378 retained weight [0.6344 0.6556]
+core Ac adult total 4.4641 same-site adult changes in amount and slope [ 4.1104  4.0285 -0.9421 -1.194 ]
+core KR_minus_Ac adult total -13.2211 same-site adult changes in amount and slope [-13.4034 -13.2325  -0.724   -0.7611]
+common KR common sites 3366 to 3581 retained weight [0.6092 0.633 ]
+common KR adult total -5.146 same-site adult changes in amount and slope [-5.9599 -5.8181 -1.379  -1.3203]
+common Ac common sites 5994 to 6282 retained weight [0.6178 0.6499]
+common Ac adult total -0.4127 same-site adult changes in amount and slope [-0.9578 -0.8439 -0.9346 -1.2547]
+common KR_minus_Ac adult total -4.7332 same-site adult changes in amount and slope [-5.002  -4.9742 -0.4444 -0.0657]
+PASS 174 estimates and genomic intervals, all adult pool values for the transferred effects, and the main strand results.
+Files used: 17
+INPUT e3bb065e862d450848bd789894cb692ffe0c6f612c33521de4dcf54f92cbdf56 investigations/acquisition/results/libraries.tsv
+INPUT 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5 investigations/acquisition/results/windows.parquet
+INPUT 9a230dbb45cd8bddb17ad2ce028053d9eb45b5b6e3034f485f95b92a8b505124 investigations/cohorts/results/deep_EM_evoC.tsv
+INPUT 7c8ecb7c8f2fe9a7dd5fab61b6be2d2f73949e2e2c0817236e5967c3f1f70fdb investigations/direction/results/em_panel.parquet
+INPUT ff7dab93e5788a15db3e032931d67f32f4343d01cadeebb7abebc2cf02ec7c7a investigations/em_strands/input/cg_strands.zip
+INPUT 73cd1085e72544630fa87ad7a3e8e12a5e66bca9b608c570ae7617cb105a86b7 investigations/em_strands/results/effects.tsv.gz
+INPUT 5a199362c3464529c188aecb2ce74235733636ba1bb9aca5a4d5aefb5b15a08c investigations/evoc_strands/extract/sites.tsv.gz
+INPUT 901aaf7980bf1bde8951a3c577db8938a5177fae66ab602fec4d265d2bc50bec investigations/evoc_strands/extract/spec.json
+INPUT b113e161a59f2407d977e097e885c60fc74efca8ce2b2aa3b5656a2a1fcc949d investigations/evoc_strands/input/evoc_strands.zip
+INPUT c4ed69b4cd681f40770a8268b0a7ba29c85f112c843f0c3d3c9328a56c567a9e investigations/evoc_strands/results/estimates.tsv.gz
+INPUT c527eda4e4b965964313d3e3d442ded9ec3fb0fbc23948f58921a0b9a23f23c1 investigations/evoc_strands/results/rates.tsv.gz
+INPUT 782f4e842a59b70d28ed52d0bae9adcc2a37a21e79aa74c8cc35156f34aaa682 investigations/regulatory_dna/results/calibration_gain_quadratic.tsv
+INPUT d56c9f90f545db30890d5824bea6e738fa7b5e426a064747cb693c5a4aad4fdd investigations/regulatory_dna/results/gain_quadratic_main_effects.tsv.gz
+INPUT 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240 investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet
+INPUT 614a0b498430ef98d83821d3ca9a1709bef6a24662ad138e52d46d10b21a9834 reviews/audit_primary/transfer.tsv
+INPUT 26747a9eb220d0ea5a80114662b6f43e0b730a55ee4ef5fa4ca976c0bd74f0e9 verification/score_differences.tsv.gz
+INPUT 349658faa274e0d781b27936c536ebcf8398cf26f32388c43e7ca027e00c1ff2 verification/window_dna.parquet
+
+Negative control response 1 ['    assert tag==("ctrl" if s.condition=="control" else "mut")+"_"+s.sex[0].upper()+str(s.batch)', '           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^', 'AssertionError']
+PASS retrieved filenames, numerical calculations, and rejection of altered EM labels.
+Private disposable copy removed.
+exit 0 at 2026-12-19T08:09:58Z

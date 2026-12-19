@@ -1,0 +1,29 @@
+2026-12-19T08:01:14Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -B -c import\ sys\;\ sys.path.insert\(0\,\ \"research/verification\"\)\;\ import\ tables\;\ tables.corrected_dna\(\)\;\ tables.raw_exposure\(\) research/verification/tables.py 
+5c8904d11077dd575f3d36ae14b2f02c976d238f0e036aae7b9d1b4b8329e472  research/verification/tables.py
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/data2/codex/research/verification/tables.py", line 122, in corrected_dna
+    local = gst.merge(x.reset_index(), left_on=["chrom", "start", "gene"], right_on=["chrom", "start", "name"],
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 10859, in merge
+    return merge(
+           ^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 170, in merge
+    op = _MergeOperation(
+         ^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 813, in __init__
+    self._validate_validate_kwd(validate)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 1658, in _validate_validate_kwd
+    raise MergeError(
+pandas.errors.MergeError: Merge keys are not unique in right dataset; not a one-to-one merge
+P12_peaks 31583 regions checked from all eight pools, three BH families
+P12_genes 20098 regions checked from all eight pools, three BH families
+adult_peaks 40497 regions checked from all eight pools, three BH families
+adult_genes 20109 regions checked from all eight pools, three BH families
+Adult K119ub_Up mc (4967, 16471, 2243, 19085) OR and interval [3.242  2.9714 3.5371]
+Adult K119ub_Up modc (5466, 16471, 2219, 19085) OR and interval [3.7752 3.3764 4.221 ]
+Adult K119ub_Down mc (784, 4941, 2420, 19085) OR and interval [1.2988 1.1153 1.5124]
+Adult K119ub_Down modc (848, 4941, 2252, 19085) OR and interval [1.5486 1.3625 1.7602]
+exit 1 at 2026-12-19T08:01:17Z

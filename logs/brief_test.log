@@ -1,0 +1,23 @@
+2026-12-19T08:08:39Z
+cwd /data2/codex
+run /data2/codex/work/environments/astra/bin/python -Bu research/verification/brief.py 
+5c6f7646ccde0726bbc5d1d7a8a24c629f9258245e2baaed58d28b1a7e84412e  research/verification/brief.py
+Traceback (most recent call last):
+  File "/data2/codex/research/verification/brief.py", line 139, in <module>
+    research(doc)
+  File "/data2/codex/research/verification/brief.py", line 59, in research
+    setup(doc, 1, "BAP1 AND NEURONAL DEVELOPMENT")
+  File "/data2/codex/research/verification/brief.py", line 50, in setup
+    text(38, 35, "FERGUSON LAB     /     " + label, 8.4, "Bold", teal)
+  File "/data2/codex/research/verification/brief.py", line 29, in text
+    page.insert_text((x, y), string, fontname=face, fontfile=file, fontsize=size, color=color)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pymupdf/utils.py", line 2348, in insert_text
+    rc = img.insert_text(
+         ^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pymupdf/utils.py", line 3587, in insert_text
+    xref = self.page.insert_font(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pymupdf/__init__.py", line 9522, in insert_font
+    raise ValueError("bad fontfile")
+ValueError: bad fontfile
+exit 1 at 2026-12-19T08:08:40Z

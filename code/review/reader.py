@@ -6,6 +6,7 @@ import html
 from pathlib import Path
 from urllib.parse import urlsplit,unquote,quote
 import re
+import struct
 import sys
 import markdown_it
 from markdown_it import MarkdownIt
@@ -93,6 +94,21 @@ def rewrite(current,dest,pages,links,inline):
     return "#"+page["name"]+"/"+quote(anchor,safe="._-")
 
 
+def set_image_size(token, dest):
+    """Reserve a local figure's layout before following a link to a later section."""
+    path=ROOT/unquote(urlsplit(dest).path)
+    with path.open("rb") as stream:
+        header=stream.read(24)
+    if header[:16]!=b"\x89PNG\r\n\x1a\n\x00\x00\x00\x0dIHDR":
+        raise ValueError(f"Expected a local PNG with a readable header at {path}")
+    width,height=struct.unpack(">II",header[16:])
+    if min(width,height)<1:
+        raise ValueError(f"Invalid PNG size at {path}")
+    token.attrSet("width",str(width))
+    token.attrSet("height",str(height))
+    token.attrSet("loading","lazy")
+
+
 def body(d,pages,links):
     root=d["raw"]
     for t in d["tokens"]:
@@ -103,7 +119,7 @@ def body(d,pages,links):
                 dest=rewrite(root,i.attrGet(k),pages,links,image)
                 i.attrSet(k,dest)
                 if not dest.startswith("#"):
-                    if image:i.attrSet("loading","lazy")
+                    if image:set_image_size(i,dest)
                     else:
                         i.attrSet("rel","noopener noreferrer")
                         i.attrSet("target","_blank")
