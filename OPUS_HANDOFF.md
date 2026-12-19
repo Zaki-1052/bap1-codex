@@ -35,9 +35,15 @@ Session log: 736 assistant turns on `claude-opus-5-5`; 16 turns between 14:52 an
 - Megabase loss tail in poorly mappable DNA.
 - Red team's unconfirmed segregating non-B6 blocks (being settled).
 
-## Running jobs
+## Running jobs (16:22 UTC)
 
-None at 16:10 UTC. Eleven delegated agents finished before the audit (verify, sensitivity, esc_control, lab_trace, specific, other_assays, spike, opus_redteam, opus_factcheck, opus_freshread, literature).
+- Workflow `wf_1114ba55-18d` (task `wjt558w93`): audit wave 1, 14 units + verifiers → `reviews/opus_audit/<unit>/`.
+- Workflow `wf_c13ee81b-e2b` (task `w8xdh8fls`): wave 2, RING1B propagation and genotype sweeps over all modalities.
+- Earlier: eleven delegated agents finished before the audit; a first wave-1 launch as plain agents was stopped at 16:09 (partials in `work/scratch/opus_audit_aborted_first_launch/`).
+
+## Audit results so far
+
+- S1/S2 ([settle_ctrl3](reviews/opus_audit/settle_ctrl3/README.md)): Ctrl3 retention of floxed Bap1 core 0.51 (likely fl/+ with Cre). RING1B "mutants" 260810_index_2 and _4 show no Bap1 deletion; _6 and 260430_10 do. All RING1B genotype contrasts must be restated by pair.
 
 ## Slack
 
