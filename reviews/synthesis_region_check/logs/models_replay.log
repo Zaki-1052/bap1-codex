@@ -1,0 +1,84 @@
+bash code/run.sh models replay /data2/codex/work/scratch/synthesis_region_check/replay
+Sun Dec 20 03:25:36 UTC 2026
+5d28930e564ab5c037e3c99f3b9c8cada3d69d464ecda34741fd1f9809c0aca4  code/estimates.py
+1695a566386ec1121953d787890e63f24a01ec565f3e2b63e4774a606d7ec769  code/models.py
+12717b51efa3cbb9463c956c20a5fa36a9b7c0b806a86a1b8e6861ee4b9deaa4  code/plot.py
+62f0d9f2caef69522ff80d37e90c080746ad496f86b416a867218545d992ac66  code/rank.py
+ce99e0bb20bdfddd463993ca173feeebf03983b7f815111acab17ec58823ae01  code/shape.py
+34bee07b5ffba9c5e807ee50248f01ff68f4e39ad9b7085fe8ee818547be35b9  code/shared.py
+bfb9b2178a7338ef933cb1a381f527ec47d8e6995a4b280bc92e5ce6fc3c2dbc  code/sources.py
+36ecdaa1a3f382a8ee74d00a7133e3fc944f64bac3941a56d3d49b0bd90707a9  code/run.sh
+f58bfcee53c6582b93a82222db4b9abff28870ea022f7106d7bef402561d7b5f  plan.md
+/data2/codex/work/environments/astra/bin/python
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+{'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.18.1', 'h5py': '3.15.1', 'pyarrow': '20.0.0', 'pyBigWig': '0.3.30', 'scikit-learn': '1.10.0', 'pysam': '0.24.1', 'bioframe': '0.8.0'}
+research /data2/codex/research work /data2/codex/work output /data2/codex/work/scratch/synthesis_region_check/replay
+full 16 comparisons 16 fits per fold 86553 bins
+full_CAC 4 comparisons 5 fits per fold 86553 bins
+pilot 17 comparisons 18 fits per fold 85645 bins
+pilot_without_k36 7 comparisons 8 fits per fold 85645 bins
+pilot_independent_baseline 7 comparisons 8 fits per fold 85645 bins
+pilot_independent_baseline 7 comparisons 8 fits per fold 85645 bins
+outcome                                                F_T  F_share  adult_T  adult_share
+panel             comparison                                                             
+full              add_PC_given_RNA_levels              NaN      NaN  0.00916      0.03828
+                  add_PC_given_no_RNA                  NaN      NaN  0.01040      0.03675
+                  add_RNA_change_given_RNA_levels      NaN      NaN  0.01436      0.07421
+                  add_RNA_given_PC                     NaN      NaN  0.02056      0.07991
+                  add_U_given_RNA_levels               NaN      NaN  0.03230      0.00151
+                  add_U_given_no_RNA                   NaN      NaN  0.03163      0.00223
+                  added_K36                            NaN      NaN  0.00987      0.00026
+                  added_PC                             NaN      NaN  0.01112      0.00550
+                  added_RNA                            NaN      NaN  0.02056      0.07991
+                  added_U                              NaN      NaN  0.02214      0.00052
+                  added_acetylation                    NaN      NaN  0.02766      0.01027
+                  added_activity                       NaN      NaN  0.07357      0.12145
+                  added_architecture                   NaN      NaN  0.01337      0.01004
+                  added_earlyPC                        NaN      NaN  0.00052      0.00246
+                  added_histone_U                      NaN      NaN  0.02990      0.00199
+                  added_u                              NaN      NaN  0.00198      0.00092
+full_CAC          add_PC_given_CAC                     NaN      NaN  0.00403      0.00821
+                  add_RNA_changes_given_CAC            NaN      NaN  0.01021      0.07541
+                  added_CAC                            NaN      NaN  0.09555      0.00228
+                  added_both_U_after_CAC               NaN      NaN  0.00240      0.00085
+pilot             CC_after_Ub                      0.00002  0.00001      NaN          NaN
+                  PC                               0.01070  0.00953      NaN          NaN
+                  RNA_change                       0.01169  0.06689      NaN          NaN
+                  Ub                               0.02662  0.00161      NaN          NaN
+                  Ub_after_CC                      0.02660  0.00161      NaN          NaN
+                  Ub_after_merged                  0.00236  0.00064      NaN          NaN
+                  Ub_after_pilot_em                0.01681  0.00121      NaN          NaN
+                  Ub_after_pilot_wg                0.02343  0.00150      NaN          NaN
+                  Ub_after_pilots                  0.01543  0.00116      NaN          NaN
+                  Ub_after_pilots_drop3139         0.01875  0.00130      NaN          NaN
+                  Ub_after_retain_em_drop_wg3139   0.01598  0.00118      NaN          NaN
+                  merged_after_Ub                  0.08305  0.00204      NaN          NaN
+                  pilot_em_after_Ub                0.02073  0.00069      NaN          NaN
+                  pilot_wg_after_Ub                0.00668  0.00014      NaN          NaN
+                  pilots_after_Ub                  0.02461  0.00076      NaN          NaN
+                  pilots_drop3139_after_Ub         0.01657  0.00051      NaN          NaN
+                  retain_em_drop_wg3139_after_Ub   0.02301  0.00074      NaN          NaN
+pilot_without_k36 PC                               0.01558  0.01221      NaN          NaN
+                  RNA_change                       0.01870  0.06505      NaN          NaN
+                  Ub                               0.04029  0.00322      NaN          NaN
+                  Ub_after_merged                  0.00513  0.00160      NaN          NaN
+                  Ub_after_pilots                  0.02434  0.00249      NaN          NaN
+                  merged_after_Ub                  0.08744  0.00170      NaN          NaN
+                  pilots_after_Ub                  0.02634  0.00067      NaN          NaN
+population            x       y     n  pearson  spearman
+       all all_CAC_diff F_share 85645  0.00187   0.19204
+       all    emseq_CAC F_share 85645  0.00878   0.08729
+       all     wgbs_CAC F_share 85645  0.01280   0.05872
+       all  all_CC_diff F_share 85645 -0.02744  -0.02424
+       all     emseq_CC F_share 85645  0.00017   0.00026
+       all adult_ub_raw F_share 85645 -0.11534  -0.05775
+       all   P13_change F_share 85645  0.43932   0.50462
+       all adult_change F_share 85645  0.42542   0.41527
+       all   cov_change F_share 85645  0.34805   0.16921
+refit_checks.tsv 21 834 bytes 4e7ed5eb7b83cec1c9944067147a11f195f83169e7dddd488819f2535b3607a6
+model_gains.tsv 228 29107 bytes bbc73bb6c2ae2c7b3216956c45dcc0a57409dbef7226312b153303fe07a4490a
+metric_sensitivity.tsv 108 7144 bytes 0beb727adb4bb33a10898b431f97605f4df1f6b0b37073a4e9694b16d614d557
+refit_chrom.tsv 4332 363413 bytes 2e9904f1d3e538c6a52ee1b159b7be3079a126d3cebde4523597bbd836a15017
+variables.tsv 58 90270 bytes 56400124e11ecba6cd0fc075db794e3d50e6c62c87361114d8fcfcf1cdfcedb6
+Sun Dec 20 03:26:31 UTC 2026
+exit 0

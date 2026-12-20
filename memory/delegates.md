@@ -142,3 +142,5 @@ After the 03:10 UTC [complete transition](../logs/context-events/d1bc8c97c61da8e
 
 * `/root/regioncheck`, Codex thread `01a2916e-c91e-7f52-8188-669aa3eec6af` as reported by delegate, verifies the 25 kb and 1 Mb tables, disjoint comparisons and a one-signal alternative. Output under `reviews/synthesis_region_check/`.
 * `/root/genecheck`, Codex thread `01a2916e-a57e-7e11-9f25-71ffee2b803d` reported by delegate, independently reconstructs the matched within-gene comparison and disjoint CA analysis. Output under `reviews/synthesis_gene_check/`.
+
+Both reviewers completed by 03:32 UTC. I checked the new coverage and denominator choices, read the code and relevant tables, ran the supplied portable tests, and inspected the two vector figures. [Regional findings](../reviews/synthesis_region_check/README.md) · [Independent verification](../logs/synthesis_region_primary.log) · [Gene findings](../reviews/synthesis_gene_check/README.md) · [Independent verification](../logs/synthesis_gene_primary.log). The gene result motivated [S10](../investigations/gene_contacts/plan.md). No outstanding agents.

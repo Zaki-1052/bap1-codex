@@ -1,0 +1,60 @@
+Sun Dec 20 03:17:36 UTC 2026
+bash code/run.sh site_checks code/site_tests.py 
+a21e911fca61c0fee3cd940c30250a3af5e98c81ae0a842f46e3c05587ee60a6  code/decomposition.py
+2994be247d6bbb0720ee5b6356af733a7c8d6d72c45ae96009a65b49c2c04318  code/dna.py
+ff120a9a7841a23abe9589b83ce638431ad7aed514580c39a712a8a86e0c8561  code/inputs.py
+34c11b005dc233f8d07f37826777426018b8e5d172d73d73694c22af82da86e1  code/run.sh
+c6290a797b378a4441ca9698e458a72b7fdfa0234048ede522607fd998cf5f8c  code/site_tests.py
+185fddfc36c01300747d0b78b7300bf851f94248ab0500b65306aa46fdf69f04  code/support.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python
+numpy 2.3.5
+pandas 2.3.3
+bioframe 0.8.0
+pyarrow 20.0.0
+scipy 1.18.1
+paired estimates compared 398016 maximum absolute difference 8.453062626756491e-06
+arm                                         difference    inside      rest
+test      fold subset                 n                                   
+THearly   1    all                    1446    0.675790 -0.057142 -0.732931
+               defined                1360    0.714758 -0.066301 -0.781059
+               same_gene_unrestricted 1446    1.715354  0.366222 -1.349132
+          2    all                    1452    0.736308  0.209819 -0.526488
+               defined                1376    0.788650  0.223115 -0.565535
+               same_gene_unrestricted 1452    1.570486  0.584902 -0.985584
+all       all  all                    2351    1.717955  0.357004 -1.360951
+               defined                2237    1.712074  0.375512 -1.336562
+               forward                1153    1.745944  0.360645 -1.385299
+               min100                 1696    1.524883  0.380313 -1.144570
+               read_weighted          2351    1.724608  0.324290 -1.400318
+               reverse                1198    1.691018  0.353501 -1.337517
+               sites25                2063    1.718210  0.294884 -1.423326
+all_gains all  all                    2353    1.716454  0.355557 -1.360897
+body      all  all                    1525    1.757480  0.565841 -1.191639
+               defined                1520    1.762189  0.567169 -1.195020
+               same_gene_unrestricted 1525    1.718906  0.560038 -1.158867
+test subset       assess   order    n  inside  rest  joint  product_marginal  both_M_up  F_ok  F_down_both
+ all    all          all up_down 2351    1283  1733    819        945.741812        618  2237          505
+ all    all          all down_up 2351    1035   616    149        271.186729         26  2237            6
+ all    all       batch1 up_down 2351    1210  1766    804        908.915355        576  2237          450
+ all    all       batch1 down_up 2351    1085   582    172        268.596342         20  2237            8
+ all    all       batch2 up_down 2351    1303  1656    791        917.808592        588  2237          467
+ all    all       batch2 down_up 2351    1005   690    176        294.959592         25  2237            8
+ all    all both_batches up_down 2351     932  1574    502        623.976180        379  2237          271
+ all    all both_batches down_up 2351     719   500     61        152.913654          5  2237            2
+ all    all     all_four up_down 2351     544  1388    239        321.170566        183  2237           96
+ all    all     all_four down_up 2351     387   353     12         58.107614          0  2237            0
+test  subset    n metric             comparison  estimate  genome_lower  genome_upper
+ all defined 2237      F        inside_rest_all  0.633515      0.609978      0.657052
+ all defined 2237      F      inside_rest_B1_B2  0.559017      0.530003      0.588032
+ all defined 2237      F      inside_rest_B2_B1  0.570952      0.543405      0.598500
+ all defined 2237      F           inside_B1_B2  0.582219      0.535910      0.628528
+ all defined 2237      F             rest_B1_B2  0.925706      0.915438      0.935973
+ all defined 2237      F             cov_inside 20.291578     12.989254     27.593902
+ all defined 2237      F               cov_rest  7.714484      6.880128      8.548839
+ all defined 2237      F             cov_shared  8.444229      7.651538      9.236919
+ all defined 1377      F             RNA_inside  0.260361      0.208909      0.311812
+ all defined 1377      F               RNA_rest  0.344370      0.290849      0.397890
+ all defined 1377      F     RNA_rho_difference -0.084009     -0.137848     -0.030170
+ all defined 1377      F RNA_vs_within_gene_gap  0.094237      0.032971      0.155503
+Sun Dec 20 03:17:42 UTC 2026
+exit=0

@@ -1,0 +1,48 @@
+Sun Dec 20 03:21:18 UTC 2026
+bash code/run.sh mirror code/mirror.py 
+a21e911fca61c0fee3cd940c30250a3af5e98c81ae0a842f46e3c05587ee60a6  code/decomposition.py
+2994be247d6bbb0720ee5b6356af733a7c8d6d72c45ae96009a65b49c2c04318  code/dna.py
+ff120a9a7841a23abe9589b83ce638431ad7aed514580c39a712a8a86e0c8561  code/inputs.py
+26c9f972949dec8218430a1b2e0639a5e708041162bea257f9edbf430076d2cb  code/mirror.py
+1c44f7a59526d1bcdca6ef8461e1ac70df8236b1a6762144f665047e3b2d3395  code/neighbors.py
+34c11b005dc233f8d07f37826777426018b8e5d172d73d73694c22af82da86e1  code/run.sh
+c6290a797b378a4441ca9698e458a72b7fdfa0234048ede522607fd998cf5f8c  code/site_tests.py
+185fddfc36c01300747d0b78b7300bf851f94248ab0500b65306aa46fdf69f04  code/support.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python
+numpy 2.3.5
+pandas 2.3.3
+bioframe 0.8.0
+pyarrow 20.0.0
+scipy 1.18.1
+{'chrom': 'chr1', 'possible_anchors': 625, 'candidates': 349, 'selected': 87, 'site_pairs': 11604}
+{'chrom': 'chr2', 'possible_anchors': 439, 'candidates': 216, 'selected': 71, 'site_pairs': 8473}
+{'chrom': 'chr3', 'possible_anchors': 364, 'candidates': 208, 'selected': 50, 'site_pairs': 6155}
+{'chrom': 'chr4', 'possible_anchors': 381, 'candidates': 233, 'selected': 53, 'site_pairs': 6412}
+{'chrom': 'chr5', 'possible_anchors': 368, 'candidates': 226, 'selected': 52, 'site_pairs': 7713}
+{'chrom': 'chr6', 'possible_anchors': 387, 'candidates': 206, 'selected': 56, 'site_pairs': 6240}
+{'chrom': 'chr7', 'possible_anchors': 102, 'candidates': 88, 'selected': 18, 'site_pairs': 2509}
+{'chrom': 'chr8', 'possible_anchors': 229, 'candidates': 208, 'selected': 41, 'site_pairs': 5162}
+{'chrom': 'chr9', 'possible_anchors': 95, 'candidates': 44, 'selected': 20, 'site_pairs': 2469}
+{'chrom': 'chr10', 'possible_anchors': 319, 'candidates': 155, 'selected': 48, 'site_pairs': 8090}
+{'chrom': 'chr11', 'possible_anchors': 69, 'candidates': 39, 'selected': 20, 'site_pairs': 2523}
+{'chrom': 'chr12', 'possible_anchors': 226, 'candidates': 135, 'selected': 35, 'site_pairs': 5433}
+{'chrom': 'chr13', 'possible_anchors': 394, 'candidates': 195, 'selected': 47, 'site_pairs': 6235}
+{'chrom': 'chr14', 'possible_anchors': 302, 'candidates': 195, 'selected': 49, 'site_pairs': 6912}
+{'chrom': 'chr15', 'possible_anchors': 184, 'candidates': 48, 'selected': 22, 'site_pairs': 3303}
+{'chrom': 'chr16', 'possible_anchors': 235, 'candidates': 164, 'selected': 35, 'site_pairs': 6136}
+{'chrom': 'chr17', 'possible_anchors': 118, 'candidates': 53, 'selected': 20, 'site_pairs': 2698}
+{'chrom': 'chr18', 'possible_anchors': 243, 'candidates': 106, 'selected': 28, 'site_pairs': 3664}
+{'chrom': 'chr19', 'possible_anchors': 111, 'candidates': 58, 'selected': 25, 'site_pairs': 3138}
+         n_anchor      n_pairs  ...  focal_log2tpm  other_log2tpm
+count  777.000000   777.000000  ...     505.000000     513.000000
+mean    54.958816   134.966538  ...       3.645360       2.856532
+std     31.269915   137.285386  ...       1.869714       2.162021
+min     10.000000    10.000000  ...       0.000000       0.000000
+25%     33.000000    42.000000  ...       2.510118       0.656240
+50%     48.000000    88.000000  ...       3.952565       3.046504
+75%     71.000000   176.000000  ...       4.947764       4.657256
+max    206.000000  1098.000000  ...       8.285451       8.397379
+
+[8 rows x 7 columns]
+Sun Dec 20 03:21:36 UTC 2026
+exit=0

@@ -1,0 +1,60 @@
+bash code/run.sh signs first /data2/codex/research/reviews/synthesis_region_check/results
+Sun Dec 20 03:27:06 UTC 2026
+5d28930e564ab5c037e3c99f3b9c8cada3d69d464ecda34741fd1f9809c0aca4  code/estimates.py
+1695a566386ec1121953d787890e63f24a01ec565f3e2b63e4774a606d7ec769  code/models.py
+12717b51efa3cbb9463c956c20a5fa36a9b7c0b806a86a1b8e6861ee4b9deaa4  code/plot.py
+62f0d9f2caef69522ff80d37e90c080746ad496f86b416a867218545d992ac66  code/rank.py
+ce99e0bb20bdfddd463993ca173feeebf03983b7f815111acab17ec58823ae01  code/shape.py
+34bee07b5ffba9c5e807ee50248f01ff68f4e39ad9b7085fe8ee818547be35b9  code/shared.py
+639b12178bf3a939f01f3e491f578448ac93d155e74d221c52900637ffbc1987  code/signs.py
+bfb9b2178a7338ef933cb1a381f527ec47d8e6995a4b280bc92e5ce6fc3c2dbc  code/sources.py
+7f3ed7f218fbe034c9080efd3b3e6be975a103ddc1f20250a33b0c799f66a882  code/run.sh
+0511bfb6eed51ae83bf477233101b33b5ce53d693e7485eebf1d0681bea5e6da  plan.md
+/data2/codex/work/environments/astra/bin/python
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+{'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.18.1', 'h5py': '3.15.1', 'pyarrow': '20.0.0', 'pyBigWig': '0.3.30', 'scikit-learn': '1.10.0', 'pysam': '0.24.1', 'bioframe': '0.8.0'}
+research /data2/codex/research work /data2/codex/work output /data2/codex/research/reviews/synthesis_region_check/results
+second   scope            signs  top_count  top_n  top_fraction  rest_count  rest_n  rest_fraction  difference  diff_lo  diff_hi  ratio  ratio_lo  ratio_hi
+ share average             T_up        832    857        0.9708       31090   84788         0.3667      0.6041   0.5884   0.6199 2.6476    2.5773    2.7199
+ share average      second_down        591    857        0.6896       50384   84788         0.5942      0.0954   0.0449   0.1459 1.1605    1.0786    1.2487
+ share average T_up_second_down        581    857        0.6779       17489   84788         0.2063      0.4717   0.4200   0.5233 3.2867    3.0578    3.5328
+ share average T_down_second_up         15    857        0.0175       20803   84788         0.2454     -0.2279  -0.2420  -0.2137 0.0713    0.0316    0.1612
+ share average M_up_second_down        589    857        0.6873       31763   84788         0.3746      0.3127   0.2623   0.3630 1.8346    1.7042    1.9750
+ share  batch1             T_up        813    857        0.9487       32625   84788         0.3848      0.5639   0.5449   0.5829 2.4654    2.3915    2.5416
+ share  batch1      second_down        594    857        0.6931       51155   84788         0.6033      0.0898   0.0441   0.1354 1.1488    1.0757    1.2269
+ share  batch1 T_up_second_down        575    857        0.6709       18859   84788         0.2224      0.4485   0.4009   0.4962 3.0165    2.8164    3.2308
+ share  batch1 T_down_second_up         25    857        0.0292       19867   84788         0.2343     -0.2051  -0.2207  -0.1896 0.1245    0.0788    0.1968
+ share  batch1 M_up_second_down        588    857        0.6861       33404   84788         0.3940      0.2921   0.2445   0.3398 1.7415    1.6232    1.8685
+ share  batch2             T_up        829    857        0.9673       34250   84788         0.4039      0.5634   0.5468   0.5799 2.3947    2.3389    2.4518
+ share  batch2      second_down        582    857        0.6791       48527   84788         0.5723      0.1068   0.0627   0.1509 1.1866    1.1117    1.2665
+ share  batch2 T_up_second_down        568    857        0.6628       18968   84788         0.2237      0.4391   0.3937   0.4844 2.9627    2.7744    3.1637
+ share  batch2 T_down_second_up         14    857        0.0163       20978   84788         0.2474     -0.2311  -0.2468  -0.2154 0.0660    0.0223    0.1953
+ share  batch2 M_up_second_down        578    857        0.6744       32277   84788         0.3807      0.2938   0.2503   0.3372 1.7717    1.6604    1.8905
+ share    both             T_up        801    857        0.9347       21252   84788         0.2506      0.6840   0.6625   0.7055 3.7289    3.5889    3.8745
+ share    both      second_down        516    857        0.6021       37788   84788         0.4457      0.1564   0.1065   0.2063 1.3510    1.2427    1.4687
+ share    both T_up_second_down        494    857        0.5764       10366   84788         0.1223      0.4542   0.4036   0.5047 4.7149    4.3385    5.1239
+ share    both T_down_second_up          8    857        0.0093        8786   84788         0.1036     -0.0943  -0.1074  -0.0811 0.0901    0.0130    0.6244
+ share    both M_up_second_down        510    857        0.5951       22377   84788         0.2639      0.3312   0.2810   0.3813 2.2549    2.0668    2.4600
+     H average             T_up        832    857        0.9708       31090   84788         0.3667      0.6041   0.5884   0.6199 2.6476    2.5773    2.7199
+     H average      second_down        482    857        0.5624       51295   84788         0.6050     -0.0426  -0.0878   0.0027 0.9297    0.8577    1.0077
+     H average T_up_second_down        470    857        0.5484       16263   84788         0.1918      0.3566   0.3076   0.4056 2.8592    2.6243    3.1152
+     H average T_down_second_up         13    857        0.0152       18666   84788         0.2201     -0.2050  -0.2186  -0.1913 0.0689    0.0318    0.1493
+     H average M_up_second_down        478    857        0.5578       30533   84788         0.3601      0.1976   0.1505   0.2448 1.5489    1.4239    1.6848
+     H  batch1             T_up        813    857        0.9487       32625   84788         0.3848      0.5639   0.5449   0.5829 2.4654    2.3915    2.5416
+     H  batch1      second_down        487    857        0.5683       51827   84788         0.6113     -0.0430  -0.0868   0.0008 0.9297    0.8606    1.0042
+     H  batch1 T_up_second_down        467    857        0.5449       17606   84788         0.2076      0.3373   0.2904   0.3842 2.6243    2.4186    2.8475
+     H  batch1 T_down_second_up         24    857        0.0280       17942   84788         0.2116     -0.1836  -0.1980  -0.1692 0.1323    0.0879    0.1994
+     H  batch1 M_up_second_down        480    857        0.5601       32143   84788         0.3791      0.1810   0.1360   0.2260 1.4774    1.3639    1.6004
+     H  batch2             T_up        829    857        0.9673       34250   84788         0.4039      0.5634   0.5468   0.5799 2.3947    2.3389    2.4518
+     H  batch2      second_down        457    857        0.5333       49122   84788         0.5794     -0.0461  -0.0824  -0.0098 0.9204    0.8597    0.9855
+     H  batch2 T_up_second_down        442    857        0.5158       17527   84788         0.2067      0.3090   0.2686   0.3495 2.4950    2.3149    2.6891
+     H  batch2 T_down_second_up         13    857        0.0152       18942   84788         0.2234     -0.2082  -0.2230  -0.1935 0.0679    0.0261    0.1765
+     H  batch2 M_up_second_down        452    857        0.5274       30829   84788         0.3636      0.1638   0.1259   0.2017 1.4505    1.3509    1.5576
+     H    both             T_up        801    857        0.9347       21252   84788         0.2506      0.6840   0.6625   0.7055 3.7289    3.5889    3.8745
+     H    both      second_down        370    857        0.4317       38392   84788         0.4528     -0.0211  -0.0653   0.0232 0.9535    0.8605    1.0565
+     H    both T_up_second_down        348    857        0.4061        9096   84788         0.1073      0.2988   0.2524   0.3452 3.7851    3.3997    4.2142
+     H    both T_down_second_up          7    857        0.0082        7331   84788         0.0865     -0.0783  -0.0897  -0.0669 0.0945    0.0173    0.5158
+     H    both M_up_second_down        363    857        0.4236       20975   84788         0.2474      0.1762   0.1311   0.2213 1.7122    1.5386    1.9055
+signs.tsv 40 6979 bytes 5fee030c5acf08fe786c1019fe9dde3a29cc5cad9636fb1c66a576308bd1dede
+Sun Dec 20 03:27:13 UTC 2026
+exit 0

@@ -1,0 +1,35 @@
+Sun Dec 20 03:16:10 UTC 2026
+bash code/run.sh count_contrasts code/decomposition.py --raw 
+4231518240c7c52bc7cda9972bbbb3c6133464c68201ccc1a73033bf2dc76e80  code/decomposition.py
+2994be247d6bbb0720ee5b6356af733a7c8d6d72c45ae96009a65b49c2c04318  code/dna.py
+ff120a9a7841a23abe9589b83ce638431ad7aed514580c39a712a8a86e0c8561  code/inputs.py
+34c11b005dc233f8d07f37826777426018b8e5d172d73d73694c22af82da86e1  code/run.sh
+185fddfc36c01300747d0b78b7300bf851f94248ab0500b65306aa46fdf69f04  code/support.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python
+numpy 2.3.5
+pandas 2.3.3
+bioframe 0.8.0
+pyarrow 20.0.0
+scipy 1.18.1
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/decomposition.py", line 159, in <module>
+    main()
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/decomposition.py", line 150, in main
+    a, obs, groups,known = ratio_summary("genes",g,pools["sample"].tolist())
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/decomposition.py", line 61, in ratio_summary
+    np.testing.assert_allclose([mean,*means],ref[["mean","F1","F2","M1","M2"]].to_numpy(),atol=1e-8,rtol=1e-9)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 850, in assert_array_compare
+    val = comparison(x, y)
+          ^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1706, in compare
+    return np._core.numeric.isclose(x, y, rtol=rtol, atol=atol,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/numeric.py", line 2497, in isclose
+    & isfinite(y)
+      ^^^^^^^^^^^
+TypeError: ufunc 'isfinite' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''
+Sun Dec 20 03:16:12 UTC 2026
+exit=1

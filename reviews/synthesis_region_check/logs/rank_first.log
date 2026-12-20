@@ -1,0 +1,54 @@
+bash code/run.sh rank first /data2/codex/research/reviews/synthesis_region_check/results
+Sun Dec 20 03:16:53 UTC 2026
+5d28930e564ab5c037e3c99f3b9c8cada3d69d464ecda34741fd1f9809c0aca4  code/estimates.py
+62f0d9f2caef69522ff80d37e90c080746ad496f86b416a867218545d992ac66  code/rank.py
+34bee07b5ffba9c5e807ee50248f01ff68f4e39ad9b7085fe8ee818547be35b9  code/shared.py
+bfb9b2178a7338ef933cb1a381f527ec47d8e6995a4b280bc92e5ce6fc3c2dbc  code/sources.py
+4fe5eb43724ea8899229c52b2d1da4e6a2a2126f24f1326877414c7e08ea5efd  code/run.sh
+6c1614cb486a6560d8eb7c47225d3dddb1189cac863eb32e645d0d3c826cab37  plan.md
+/data2/codex/work/environments/astra/bin/python
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+{'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.18.1', 'h5py': '3.15.1', 'pyarrow': '20.0.0', 'pyBigWig': '0.3.30', 'scikit-learn': '1.10.0', 'pysam': '0.24.1', 'bioframe': '0.8.0'}
+research /data2/codex/research work /data2/codex/work output /data2/codex/research/reviews/synthesis_region_check/results
+           population female_CG            predictor1   predictor2 second_outcome  bins  r1_total  r1_second  r2_total  r2_second      det  genome_lo  genome_hi  positive_chrom  min_chrom  max_chrom
+                  all         F             emseq_CAC   P13_change          share 85645   0.39190    0.00878   0.03689    0.43932  0.17185    0.16004    0.18366              19    0.11116    0.21496
+                  all         F             emseq_CAC   P13_change              H 85645   0.39190    0.10256   0.03689    0.44857  0.17201    0.15931    0.18472              19    0.10634    0.21919
+                  all         F             emseq_CAC   P13_change              M 85645   0.39190    0.21867   0.03689   -0.27986 -0.11774   -0.12683   -0.10866               0   -0.16009   -0.07026
+                  all         F             emseq_CAC adult_change          share 85645   0.39190    0.00878   0.07361    0.42542  0.16608    0.15100    0.18115              19    0.10259    0.21687
+                  all         F             emseq_CAC adult_change              H 85645   0.39190    0.10256   0.07361    0.45413  0.17042    0.15355    0.18730              19    0.10692    0.22844
+                  all         F             emseq_CAC   cov_change          share 85645   0.39190    0.00878  -0.16482    0.34805  0.13785    0.12002    0.15568              19    0.07736    0.23207
+                  all         F             emseq_CAC   cov_change              H 85645   0.39190    0.10256  -0.16482    0.32656  0.14488    0.12504    0.16473              19    0.07523    0.25309
+                  all         F          adult_ub_raw   P13_change          share 85645   0.48207   -0.11534   0.03689    0.43932  0.21604    0.20223    0.22984              19    0.16843    0.26755
+                  all         F          adult_ub_raw   P13_change              H 85645   0.48207   -0.00966   0.03689    0.44857  0.21660    0.20246    0.23074              19    0.17257    0.27288
+                  all         F          adult_ub_raw   cov_change          share 85645   0.48207   -0.11534  -0.16482    0.34805  0.14877    0.12982    0.16773              19    0.07814    0.21611
+                  all         F          adult_ub_raw   cov_change              H 85645   0.48207   -0.00966  -0.16482    0.32656  0.15583    0.13494    0.17672              19    0.07620    0.23543
+                  all         F              wgbs_CAC   P13_change          share 85645   0.23051    0.01280   0.03689    0.43932  0.10080    0.09158    0.11001              19    0.06941    0.13792
+                  all         F              wgbs_CAC   P13_change              H 85645   0.23051    0.06398   0.03689    0.44857  0.10104    0.09150    0.11058              19    0.07130    0.14230
+                  all         F  wgbs_CAC_without3139   P13_change          share 85645   0.18663   -0.00709   0.03689    0.43932  0.08225    0.07341    0.09109              19    0.05601    0.12442
+                  all         F  wgbs_CAC_without3139   P13_change              H 85645   0.18663    0.03991   0.03689    0.44857  0.08224    0.07312    0.09137              19    0.05724    0.12845
+                  all         F emseq_CAC_without3139   P13_change          share 85645   0.33434    0.00437   0.03689    0.43932  0.14672    0.13490    0.15854              19    0.08904    0.18579
+                  all         F emseq_CAC_without3139   P13_change              H 85645   0.33434    0.08514   0.03689    0.44857  0.14683    0.13431    0.15935              19    0.08531    0.19182
+                  all         F              emseq_CC   P13_change          share 85645   0.02013    0.00017   0.03689    0.43932  0.00884    0.00546    0.01222              18   -0.01463    0.03072
+                  all         F              emseq_CC   P13_change              H 85645   0.02013    0.00431   0.03689    0.44857  0.00887    0.00550    0.01224              18   -0.01423    0.03275
+        male_baseline         F             emseq_CAC   P13_change          share 28022   0.36911    0.20798   0.23172    0.42862  0.11002    0.09807    0.12196              19    0.08259    0.17852
+        male_baseline         F             emseq_CAC   P13_change              H 28022   0.36911    0.24328   0.23172    0.43160  0.10294    0.09175    0.11412              19    0.07785    0.16698
+        male_baseline         F             emseq_CAC   P13_change              M 28022   0.36911    0.14733   0.23172   -0.16170 -0.09382   -0.10440   -0.08325               0   -0.15416   -0.07088
+                  all        F2             emseq_CAC   P13_change          share 85645   0.36779    0.00413   0.03540    0.41371  0.15201    0.14151    0.16251              19    0.09374    0.19061
+                  all        F2             emseq_CAC   P13_change              H 85645   0.36779    0.09435   0.03540    0.41945  0.15093    0.13974    0.16212              19    0.09043    0.19488
+                  all        F2             emseq_CAC   P13_change              M 85645   0.36779    0.21524   0.03540   -0.25832 -0.10263   -0.11039   -0.09486               0   -0.14072   -0.05810
+other_female_baseline        F2             emseq_CAC   P13_change          share 27298   0.33068    0.18876   0.20531    0.38020  0.08697    0.07878    0.09516              19    0.06524    0.12844
+other_female_baseline        F2             emseq_CAC   P13_change              H 27298   0.33068    0.22340   0.20531    0.38638  0.08190    0.07416    0.08964              19    0.06167    0.12183
+other_female_baseline        F2             emseq_CAC   P13_change              M 27298   0.33068    0.13211   0.20531   -0.12671 -0.06902   -0.07565   -0.06240               0   -0.10642   -0.05177
+                  all        F1             emseq_CAC   P13_change          share 85645   0.36245    0.01233   0.03336    0.42392  0.15324    0.14097    0.16551              19    0.10038    0.19412
+                  all        F1             emseq_CAC   P13_change              H 85645   0.36245    0.09971   0.03336    0.42976  0.15244    0.13951    0.16538              19    0.09387    0.19840
+                  all        F1             emseq_CAC   P13_change              M 85645   0.36245    0.19936   0.03336   -0.27140 -0.10502   -0.11487   -0.09518               0   -0.14237   -0.06368
+other_female_baseline        F1             emseq_CAC   P13_change          share 28086   0.31836    0.19233   0.20746    0.38931  0.08404    0.07475    0.09333              19    0.06243    0.14054
+other_female_baseline        F1             emseq_CAC   P13_change              H 28086   0.31836    0.22462   0.20746    0.39475  0.07907    0.07036    0.08778              19    0.05829    0.13250
+other_female_baseline        F1             emseq_CAC   P13_change              M 28086   0.31836    0.11434   0.20746   -0.13641 -0.06715   -0.07531   -0.05899               0   -0.11472   -0.04734
+           within_1Mb         F             emseq_CAC   P13_change          share 85050   0.35849    0.00850  -0.01128    0.44541  0.15977    0.14742    0.17213              19    0.10645    0.20004
+           within_1Mb         F             emseq_CAC   P13_change              H 85050   0.35849    0.11089  -0.01128    0.44588  0.16110    0.14835    0.17384              19    0.10932    0.20750
+           within_1Mb         F             emseq_CAC   P13_change              M 85050   0.35849    0.20380  -0.01128   -0.30449 -0.10686   -0.11556   -0.09815               0   -0.14165   -0.07065
+response_rank.tsv 189 38031 bytes 6fbc6f457b699ba9ec32e75551ccfd3611c36c67784f7b0ccf4c115e1517635f
+response_rank_chrom.tsv 3591 330646 bytes b75afe8cb03c8f2849b666293a6c570b9e58fb4702f32dfbd9333c1a1ea60eda
+Sun Dec 20 03:16:58 UTC 2026
+exit 0

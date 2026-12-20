@@ -1,0 +1,33 @@
+Sun Dec 20 03:22:47 UTC 2026
+bash code/run.sh mirror_test code/mirror_test.py 
+a21e911fca61c0fee3cd940c30250a3af5e98c81ae0a842f46e3c05587ee60a6  code/decomposition.py
+2994be247d6bbb0720ee5b6356af733a7c8d6d72c45ae96009a65b49c2c04318  code/dna.py
+ff120a9a7841a23abe9589b83ce638431ad7aed514580c39a712a8a86e0c8561  code/inputs.py
+26c9f972949dec8218430a1b2e0639a5e708041162bea257f9edbf430076d2cb  code/mirror.py
+7738d4fe91703b018fa1fefd0b9f41652010180cac54d29099871d9d911f153b  code/mirror_test.py
+1c44f7a59526d1bcdca6ef8461e1ac70df8236b1a6762144f665047e3b2d3395  code/neighbors.py
+34c11b005dc233f8d07f37826777426018b8e5d172d73d73694c22af82da86e1  code/run.sh
+c6290a797b378a4441ca9698e458a72b7fdfa0234048ede522607fd998cf5f8c  code/site_tests.py
+185fddfc36c01300747d0b78b7300bf851f94248ab0500b65306aa46fdf69f04  code/support.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python
+numpy 2.3.5
+pandas 2.3.3
+bioframe 0.8.0
+pyarrow 20.0.0
+scipy 1.18.1
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/mirror_test.py", line 125, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/mirror_test.py", line 87, in main
+    t,changes=prepare()
+              ^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/mirror_test.py", line 47, in prepare
+    changes[tag]=metrics(*[x[:,8:] for x in X])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/decomposition.py", line 13, in metrics
+    assert np.all(T>=S-1e-7)
+           ^^^^^^^^^^^^^^^^^
+AssertionError
+Sun Dec 20 03:22:49 UTC 2026
+exit=1

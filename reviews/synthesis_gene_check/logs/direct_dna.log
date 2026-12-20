@@ -1,0 +1,23 @@
+Sun Dec 20 03:14:20 UTC 2026
+bash code/run.sh direct_dna code/dna.py 
+e8b08b24abe247f4b4a0e19a35f6825d1106cfbf21bc0946cdf105bead2ec167  code/dna.py
+9a736166c16fcc20ac8bc205029f1b7e7bc5470b900d526bf52719b8b3d88082  code/inputs.py
+34c11b005dc233f8d07f37826777426018b8e5d172d73d73694c22af82da86e1  code/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python
+numpy 2.3.5
+pandas 2.3.3
+bioframe 0.8.0
+pyarrow 20.0.0
+scipy 1.18.1
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/dna.py", line 174, in <module>
+    main()
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/dna.py", line 132, in main
+    pools,juvenile = dna_libraries()
+                     ^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/inputs.py", line 54, in dna_libraries
+    assert len(pools)==8 and pools.sample.is_unique and pools.em_sample.is_unique
+                             ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'is_unique'
+Sun Dec 20 03:14:21 UTC 2026
+exit=1

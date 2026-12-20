@@ -1,0 +1,36 @@
+bash code/run.sh sources first /data2/codex/research/reviews/synthesis_region_check/results
+Sun Dec 20 03:15:02 UTC 2026
+34bee07b5ffba9c5e807ee50248f01ff68f4e39ad9b7085fe8ee818547be35b9  code/shared.py
+bfb9b2178a7338ef933cb1a381f527ec47d8e6995a4b280bc92e5ce6fc3c2dbc  code/sources.py
+4fe5eb43724ea8899229c52b2d1da4e6a2a2126f24f1326877414c7e08ea5efd  code/run.sh
+6c1614cb486a6560d8eb7c47225d3dddb1189cac863eb32e645d0d3c826cab37  plan.md
+/data2/codex/work/environments/astra/bin/python
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+{'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.18.1', 'h5py': '3.15.1', 'pyarrow': '20.0.0', 'pyBigWig': '0.3.30', 'scikit-learn': '1.10.0', 'pysam': '0.24.1', 'bioframe': '0.8.0'}
+research /data2/codex/research work /data2/codex/work output /data2/codex/research/reviews/synthesis_region_check/results
+direct CAC [{'field': 'emseq CAC directly from tracks', 'n': 95, 'missing': np.int64(0), 'max_abs_difference': np.float64(3.590641262096739e-08), 'threshold': 1e-05}, {'field': 'wgbs CAC directly from tracks', 'n': 95, 'missing': np.int64(50), 'max_abs_difference': np.float64(3.552713678800501e-15), 'threshold': 1e-05}, {'field': 'deep CAC directly from tracks', 'n': 95, 'missing': np.int64(0), 'max_abs_difference': np.float64(8.881784197001252e-16), 'threshold': 1e-05}]
+chr1 bins 7498 sample means 359904 peak error 2.2557316015081597e-09
+chr2 bins 6290 sample means 301920 peak error 1.9811636775557417e-09
+chr3 bins 5576 sample means 267648 peak error 1.4046861451788573e-09
+chr4 bins 5775 sample means 277200 peak error 2.6275017717125593e-09
+chr5 bins 5748 sample means 275904 peak error 1.440341179659299e-09
+chr6 bins 5468 sample means 262464 peak error 1.5153887034102809e-09
+chr7 bins 5038 sample means 241824 peak error 1.8323333961234312e-09
+chr8 bins 4415 sample means 211920 peak error 1.3067591453364003e-09
+chr9 bins 4369 sample means 209712 peak error 1.1661995813483372e-09
+chr10 bins 4543 sample means 218064 peak error 2.090985162794823e-09
+chr11 bins 4449 sample means 213552 peak error 1.382360892421275e-09
+chr12 bins 4239 sample means 203472 peak error 1.2927330317324959e-09
+chr13 bins 4470 sample means 214560 peak error 1.1748966244340409e-09
+chr14 bins 4232 sample means 203136 peak error 1.4916707868906087e-09
+chr15 bins 3516 sample means 168768 peak error 8.87666828930378e-10
+chr16 bins 3510 sample means 168480 peak error 1.8187904515798436e-09
+chr17 bins 3456 sample means 165888 peak error 1.5949837006701273e-09
+chr18 bins 3112 sample means 149376 peak error 1.1499565744088613e-09
+chr19 bins 2093 sample means 100464 peak error 5.576055173150962e-10
+pilot_omission.parquet 87797 1796528 bytes 6f70558662d415f8caebee8afbfb5382546595753aa577b68a8c632e18a1a16d
+cac_recount.tsv 95 10705 bytes e3806795f20ec9d8aa8a5ff304c3e2f69f3da1edb96725a8223062dfe451a175
+external_checks.tsv 49 2062 bytes 791c82c486e9f9b5c2eedf438c2834151c399b8cb0cc505f721f69992153fa7d
+source_files.tsv 71 9168 bytes a7d58e62963da033cedcc490bfe23deaf7587362044bddb4336f32c8cd783b9e
+Sun Dec 20 03:16:29 UTC 2026
+exit 0

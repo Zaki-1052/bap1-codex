@@ -1,0 +1,23 @@
+Sun Dec 20 03:14:30 UTC 2026
+bash code/run.sh independent_dna code/dna.py 
+885d7b9b080d6900ed0d24272dd61267f8806372aa0255f121e731199851a7b7  code/dna.py
+ff120a9a7841a23abe9589b83ce638431ad7aed514580c39a712a8a86e0c8561  code/inputs.py
+34c11b005dc233f8d07f37826777426018b8e5d172d73d73694c22af82da86e1  code/run.sh
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] /data2/codex/work/environments/astra/bin/python
+numpy 2.3.5
+pandas 2.3.3
+bioframe 0.8.0
+pyarrow 20.0.0
+scipy 1.18.1
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/dna.py", line 174, in <module>
+    main()
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/dna.py", line 141, in main
+    p,a,e,support = grouped_signals(c,index,ids,juvenile)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_gene_check/code/dna.py", line 28, in grouped_signals
+    assert support.sum()==index.loc[chrom, "dyads"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Sun Dec 20 03:14:35 UTC 2026
+exit=1
