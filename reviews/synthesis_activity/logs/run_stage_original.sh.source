@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# research/reviews/synthesis_activity/code/run_stage.sh
+set -euo pipefail
+: "${PY:?Source research/code/activate.sh from the workspace first.}"
+d="$RESEARCH/reviews/synthesis_activity"
+export TMPDIR="$WORK/scratch/synthesis_activity" XDG_CACHE_HOME="$WORK/scratch/synthesis_activity/cache" MPLCONFIGDIR="$WORK/scratch/synthesis_activity/matplotlib"
+mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR" "$d"/{logs,results,figures}
+cd "$d"
+stage="$1"
+suffix="${2:-}"
+file="logs/${stage}${suffix}.log"
+test ! -e "$file" || { echo "Log exists, specify a new suffix." >&2; exit 1; }
+(
+ trap 'echo "UTC end $(date -u -Iseconds) exit $?"' EXIT
+ echo "UTC start $(date -u -Iseconds)"
+ echo "Running $PY code/$stage.py"
+ sha256sum "code/$stage.py"
+ "$PY" "code/$stage.py"
+) > "$file" 2>&1

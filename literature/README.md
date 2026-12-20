@@ -95,3 +95,7 @@ The [variant study](../investigations/variant/README.md) relates to Cole's inter
 [Reference enzyme measurements and opposing explanations](../reviews/strand_biology/literature.md), [references with figures and identifiers](../reviews/strand_biology/references.tsv), [primary biochemical controls](../reviews/strand_biology/enzymes.md), [literature-based predictions tested in the lab data](../investigations/evoc_strands/specificity.md) and [remaining limitations](../reviews/strand_biology/tests.md). These include the distinction between a population strand difference and the joint states read on individual duplexes. The same-age [independent reprocessing](../investigations/nanopore/README.md) of marginal positions does not reconstruct the original duplex calls.
 
 * [Opus 5.5 novelty scan for the H2AK119ub composition findings](opus_novelty.md) (December 19, 2026).
+
+## Phase 2 evidence
+
+[Summary of recruitment and catalytic alternatives](../reviews/synthesis_mechanism/README.md) · [Experimental contrasts](../reviews/synthesis_mechanism/evidence.md) · [Bibliographic evidence and reading limits](../reviews/synthesis_mechanism/sources.tsv). Includes the opposing predictions about H3K36me2 before and after ubiquitin deposition and what a selective interaction test would add.

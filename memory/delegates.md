@@ -124,3 +124,8 @@ Primary thread `01a29126-8521-72c0-8935-280a1e38566e`. New delegates have distin
 * `/root/activity` reviews held-control predictions of the proportional H3K27ac account. [Design](../reviews/synthesis_activity/decision.md).
 * `/root/contact` checks the changed Hi-C versions and whether cis and trans contact changes separate at the same externally defined regions.
 * `/root/literature` evaluates primary mechanistic evidence for reader specificity, catalytic output and reciprocal targeting.
+
+At 02:24 UTC, [mechanistic review](../reviews/synthesis_mechanism/README.md) and [acetylation review](../reviews/synthesis_activity/README.md) completed. I read both, checked the counterevidence and the mathematical bound, and reran the acetylation tables' [numerical check](../logs/synthesis_activity_primary.log). The activity analyst found that a shared flattening of observed control values cannot predict adult acetylation in the Zhao-defined contrast. The biochemical assessment identifies both an informative recent precedent and a challenge to it in our measured adult H3K36me2 profiles.
+
+* `/root/maturation` examines whether the new spatial profile at the original matched loci can arise from a shift along measured normal profiles. Earlier cell mixture results concerned a different outcome.
+* `/root/recount` attempts to refute the new spatial result from independent calculations, selected source queries and a statistical critique. All requests are limited to the assigned review and scratch or retained directory. No overlapping write permissions.
