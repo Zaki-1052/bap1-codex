@@ -31,6 +31,7 @@ FEATURES={
   'synthesis/papers.md':'Decisions for the manuscripts',
   'synthesis/README.md':'Figures and verification'}
 GUIDES={
+  'investigations/gene_contacts/chemistry_check.md':'Matched CpGs in three DNA assays',
   'investigations/gene_contacts/activity.md':'Normal activity and DNA',
   'investigations/discordance/context.md':'Do the sites gain Polycomb?',
   'investigations/discordance/regional.md':'Regional chromatin and DNA',

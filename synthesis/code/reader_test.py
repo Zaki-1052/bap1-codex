@@ -28,7 +28,7 @@ def static_test(page):
     with (ROOT/'synthesis/data/reader.tsv').open() as f:
         manifest=list(csv.DictReader(f,delimiter='\t'))
     assert set(r['id'] for r in manifest)==set(marks.pages)
-    assert len(marks.pages)==len(manifest)==75
+    assert len(marks.pages)==len(manifest)==77
     for r in manifest:
         src=ROOT/r['source']
         assert src.is_file() and hashlib.sha256(src.read_bytes()).hexdigest()==r['sha256'],r
@@ -56,7 +56,7 @@ TEST=r'''
  let pass=false,report=[];
  function check(q,label){if(!q)throw Error(label);report.push(label)}
  try{
-   check(pages.size===75 && items.length===75 && active==="synthesis","75 tabs, report first");
+   check(pages.size===77 && items.length===77 && active==="synthesis","77 tabs, report first");
    check(article.querySelectorAll("img").length===5 && toc.options.length>12,"five figures and selector");
    check(article.querySelector('a[href="synthesis/genes.html#Ank3/Adult/H"]'),"locus links");
    if(innerWidth<870){

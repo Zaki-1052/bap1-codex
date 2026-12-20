@@ -1,0 +1,124 @@
+2026-12-20T05:23:29+00:00
+bash code/run.sh other_chemistry code/chemistry_contrasts.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+72f6b9bb3252da443a962a43370682b88a870e16d6f7282611cdaa6fd9cbb8c5  code/chemistry_contrasts.py
+16c049d0e3cdbe131f2579d711266a772b71aed7706693cde428a5a3e60b69a4  code/chemistry_sites.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7  code/mutant.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+407f1cd5f0dc9e8d09b2c0156ec99a79a3140139c469d079592b19675f15102f  code/scale_bound_check.py
+1b2fb02cffd028263240481f1d57052ffe95c3be1f38b615a1bb056dcdd86e0c  code/scale_change.py
+e6356a14822e47f243181b4d8fe5d1f1c5e271df966492227db43a530432c8aa  code/scale_counts.py
+79fff231545c39dd0de3f9d21fd16256370de337d11bc48cfd3f34ff443b210b  code/scale_ipm.py
+53454ac74602b7651d54b08c6b0547de0b310334b96b522da78b6313ddbb588c  code/scale_joint.py
+d56d3be817b9a89906d4d757ee173493252aa40d008f0838f75fcb4c91356e86  code/scale_strata.py
+3c7345225af5f9d61154b5be0892d42b2a1676cce4beac2f7e37de83f1202660  code/scale_support.py
+4ed809f10a61f3a93a7e5d4aa4b04d0d2a844d25bef3a01c5965edbc7cc6b07b  code/secondary.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+EM, both local tails of the same genes
+assay         panel  minimum samples  ranking       weight group  genes  high_sites  low_sites  chromosomes       measure    high     low     gap      lo      hi
+   EM        random        1     all     ac20 paired_genes   top  147.0       317.0      304.0           19            EM  4.3444 -1.2889  5.6333  3.8100  7.4566
+   EM        random        1     all     ac20 paired_genes   top  147.0       317.0      304.0           19          evoC  4.7545 -1.8942  6.6487  4.7975  8.4999
+   EM        random        1     all     ac20 paired_genes   top  147.0       317.0      304.0           19 EM_minus_evoC -0.4101  0.6054 -1.0154 -2.4876  0.4568
+   EM        random        1     all P21ratio paired_genes   top   99.0       183.0      185.0           19            EM  2.5778 -0.2089  2.7866  1.2004  4.3729
+   EM        random        1     all P21ratio paired_genes   top   99.0       183.0      185.0           19          evoC  2.3685 -1.5453  3.9138  2.1577  5.6699
+   EM        random        1     all P21ratio paired_genes   top   99.0       183.0      185.0           19 EM_minus_evoC  0.2093  1.3364 -1.1271 -2.4185  0.1642
+   EM        random        3     all     ac20 paired_genes   top  137.0       293.0      272.0           19            EM  4.1737 -1.2189  5.3926  3.6601  7.1251
+   EM        random        3     all     ac20 paired_genes   top  137.0       293.0      272.0           19          evoC  4.8768 -1.9281  6.8049  5.0895  8.5203
+   EM        random        3     all     ac20 paired_genes   top  137.0       293.0      272.0           19 EM_minus_evoC -0.7031  0.7092 -1.4123 -2.7479 -0.0767
+   EM        random        3     all P21ratio paired_genes   top   92.0       166.0      166.0           19            EM  2.3749 -0.3200  2.6949  1.0411  4.3487
+   EM        random        3     all P21ratio paired_genes   top   92.0       166.0      166.0           19          evoC  2.1559 -1.1808  3.3367  1.4111  5.2624
+   EM        random        3     all P21ratio paired_genes   top   92.0       166.0      166.0           19 EM_minus_evoC  0.2190  0.8608 -0.6418 -2.0886  0.8049
+   EM developmental        1     all     ac20 paired_genes   top  240.0      2876.0     1336.0           19            EM  6.5037 -2.7995  9.3031  8.0609 10.5453
+   EM developmental        1     all     ac20 paired_genes   top  240.0      2876.0     1336.0           19          evoC  6.7779 -2.5066  9.2845  7.8789 10.6901
+   EM developmental        1     all     ac20 paired_genes   top  240.0      2876.0     1336.0           19 EM_minus_evoC -0.2742 -0.2928  0.0186 -0.9808  1.0180
+   EM developmental        1     all P21ratio paired_genes   top  164.0      1656.0     1097.0           19            EM  6.9667  0.3280  6.6387  4.8016  8.4759
+   EM developmental        1     all P21ratio paired_genes   top  164.0      1656.0     1097.0           19          evoC  7.2356  0.9417  6.2939  4.2284  8.3593
+   EM developmental        1     all P21ratio paired_genes   top  164.0      1656.0     1097.0           19 EM_minus_evoC -0.2688 -0.6137  0.3449 -0.6987  1.3884
+   EM developmental        3     all     ac20 paired_genes   top  229.0      2636.0     1232.0           19            EM  6.6000 -2.6083  9.2082  7.8726 10.5439
+   EM developmental        3     all     ac20 paired_genes   top  229.0      2636.0     1232.0           19          evoC  6.8990 -2.3703  9.2694  7.6168 10.9219
+   EM developmental        3     all     ac20 paired_genes   top  229.0      2636.0     1232.0           19 EM_minus_evoC -0.2991 -0.2379 -0.0611 -1.1340  1.0117
+   EM developmental        3     all P21ratio paired_genes   top  159.0      1533.0     1015.0           19            EM  6.9883  0.2152  6.7731  4.9604  8.5859
+   EM developmental        3     all P21ratio paired_genes   top  159.0      1533.0     1015.0           19          evoC  7.3773  0.7162  6.6610  4.4716  8.8505
+   EM developmental        3     all P21ratio paired_genes   top  159.0      1533.0     1015.0           19 EM_minus_evoC -0.3890 -0.5011  0.1121 -0.9651  1.1893
+assay       panel  minimum   samples ranking       weight group  genes  high_sites  low_sites  chromosomes     measure   high     low    gap      lo      hi
+ WGBS        dyad        1 matched_1    ac20 paired_genes   top  580.0     21581.0    21057.0           19        WGBS 2.4468 -0.4128 2.8596  1.5023  4.2169
+ WGBS        dyad        1 matched_1    ac20 paired_genes   top  580.0     21581.0    21057.0           19        evoC 4.5082 -0.5862 5.0944  4.6635  5.5252
+ WGBS        dyad        1 matched_1    ac20 paired_genes   top  580.0     21581.0    21057.0           19 evoC_female 4.6606 -0.5949 5.2555  4.8228  5.6883
+ WGBS same_strand        1 matched_1    ac20 paired_genes   top  568.0     14777.0    14477.0           19        WGBS 2.3028 -0.2170 2.5198  0.4133  4.6262
+ WGBS same_strand        1 matched_1    ac20 paired_genes   top  568.0     14777.0    14477.0           19        evoC 4.5521 -0.5099 5.0620  4.5849  5.5391
+ WGBS same_strand        1 matched_1    ac20 paired_genes   top  568.0     14777.0    14477.0           19 evoC_female 4.6984 -0.4698 5.1682  4.7273  5.6090
+ WGBS        dyad        1 matched_2    ac20 paired_genes   top  463.0      4750.0     4899.0           19        WGBS 4.2176  0.6291 3.5884  0.8209  6.3560
+ WGBS        dyad        1 matched_2    ac20 paired_genes   top  463.0      4750.0     4899.0           19        evoC 4.7795 -0.7296 5.5091  4.5044  6.5138
+ WGBS        dyad        1 matched_2    ac20 paired_genes   top  463.0      4750.0     4899.0           19 evoC_female 5.0764 -0.5621 5.6385  4.9146  6.3624
+ WGBS same_strand        1 matched_2    ac20 paired_genes   top  406.0      3146.0     3253.0           19        WGBS 3.7897  0.7284 3.0613 -0.8202  6.9429
+ WGBS same_strand        1 matched_2    ac20 paired_genes   top  406.0      3146.0     3253.0           19        evoC 4.5783 -0.7302 5.3085  4.4207  6.1962
+ WGBS same_strand        1 matched_2    ac20 paired_genes   top  406.0      3146.0     3253.0           19 evoC_female 4.9917 -0.4729 5.4646  4.6753  6.2539
+ WGBS        dyad        1   cross_1    ac20 paired_genes   top  495.0      5948.0     5921.0           19        WGBS 2.6963 -0.2664 2.9627  0.7699  5.1554
+ WGBS        dyad        1   cross_1    ac20 paired_genes   top  495.0      5948.0     5921.0           19        evoC 4.7259 -0.4678 5.1936  4.3767  6.0105
+ WGBS        dyad        1   cross_1    ac20 paired_genes   top  495.0      5948.0     5921.0           19 evoC_female 4.8780 -0.1686 5.0466  3.9719  6.1213
+ WGBS same_strand        1   cross_1    ac20 paired_genes   top  425.0      4020.0     3917.0           19        WGBS 2.9010  0.2494 2.6516 -0.7891  6.0922
+ WGBS same_strand        1   cross_1    ac20 paired_genes   top  425.0      4020.0     3917.0           19        evoC 5.0172 -0.5962 5.6134  4.3707  6.8561
+ WGBS same_strand        1   cross_1    ac20 paired_genes   top  425.0      4020.0     3917.0           19 evoC_female 5.3275 -0.2603 5.5879  4.1096  7.0661
+ WGBS        dyad        1   cross_2    ac20 paired_genes   top  578.0     17265.0    17195.0           19        WGBS 3.8339  0.1803 3.6536  2.3799  4.9273
+ WGBS        dyad        1   cross_2    ac20 paired_genes   top  578.0     17265.0    17195.0           19        evoC 4.3046 -0.3342 4.6387  4.1180  5.1595
+ WGBS        dyad        1   cross_2    ac20 paired_genes   top  578.0     17265.0    17195.0           19 evoC_female 4.6012 -0.3417 4.9429  4.4563  5.4294
+ WGBS same_strand        1   cross_2    ac20 paired_genes   top  565.0     11702.0    11767.0           19        WGBS 4.5560 -0.5515 5.1075  3.5903  6.6247
+ WGBS same_strand        1   cross_2    ac20 paired_genes   top  565.0     11702.0    11767.0           19        evoC 4.3851 -0.3389 4.7240  4.2279  5.2202
+ WGBS same_strand        1   cross_2    ac20 paired_genes   top  565.0     11702.0    11767.0           19 evoC_female 4.7138 -0.4037 5.1175  4.6113  5.6238
+ WGBS        dyad        1  all_four    ac20 paired_genes   top  204.0       698.0      720.0           19        WGBS 7.8814 -0.5678 8.4493  3.8819 13.0166
+ WGBS        dyad        1  all_four    ac20 paired_genes   top  204.0       698.0      720.0           19        evoC 5.5776 -0.8139 6.3916  4.9758  7.8074
+ WGBS        dyad        1  all_four    ac20 paired_genes   top  204.0       698.0      720.0           19 evoC_female 6.2148 -0.5330 6.7478  5.1341  8.3615
+ WGBS same_strand        1  all_four    ac20 paired_genes   top   84.0       177.0      194.0           18        WGBS 3.4369  1.8666 1.5703 -6.2092  9.3499
+ WGBS same_strand        1  all_four    ac20 paired_genes   top   84.0       177.0      194.0           18        evoC 3.7495 -0.9346 4.6840  2.5484  6.8196
+ WGBS same_strand        1  all_four    ac20 paired_genes   top   84.0       177.0      194.0           18 evoC_female 4.1703 -0.6609 4.8312  2.0336  7.6288
+assay  panel  minimum samples ranking       weight group  genes  high_sites  low_sites  chromosomes              measure   high    low    gap     lo     hi
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19                EM_F1  4.304 -1.174  5.478  2.524  8.431
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19                EM_F2  4.508 -0.836  5.344  3.331  7.357
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19                EM_M1  3.400 -1.977  5.377  2.564  8.190
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19                EM_M2  5.165 -1.169  6.334  3.623  9.046
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19                   EM  4.344 -1.289  5.633  3.810  7.457
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19            EM_female  4.406 -1.005  5.411  3.668  7.154
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19              EM_male  4.283 -1.573  5.856  3.475  8.237
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19              evoC_F1  5.277 -2.552  7.829  5.317 10.341
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19              evoC_F2  4.902 -0.820  5.721  3.143  8.299
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19              evoC_M1  3.259 -2.729  5.987  2.146  9.829
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19              evoC_M2  5.580 -1.477  7.057  4.935  9.179
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19                 evoC  4.754 -1.894  6.649  4.798  8.500
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19          evoC_female  5.089 -1.686  6.775  5.097  8.453
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19            evoC_male  4.420 -2.103  6.522  4.077  8.968
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19     EM_minus_evoC_F1 -0.973  1.378 -2.351 -5.407  0.705
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19     EM_minus_evoC_F2 -0.393 -0.016 -0.377 -3.751  2.996
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19     EM_minus_evoC_M1  0.141  0.752 -0.610 -4.542  3.322
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19     EM_minus_evoC_M2 -0.415  0.308 -0.723 -2.740  1.295
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19        EM_minus_evoC -0.410  0.605 -1.015 -2.488  0.457
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19 EM_minus_evoC_female -0.683  0.681 -1.364 -2.913  0.185
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19   EM_minus_evoC_male -0.137  0.530 -0.667 -2.793  1.460
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19       EM_by_depth_F1  4.928 -1.028  5.956  3.229  8.684
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19       EM_by_depth_F2  4.375 -0.853  5.228  3.180  7.276
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19       EM_by_depth_M1  3.439 -1.312  4.751  2.180  7.322
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19       EM_by_depth_M2  5.134 -1.201  6.335  3.788  8.882
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19          EM_by_depth  4.469 -1.099  5.568  3.749  7.386
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19   EM_by_depth_female  4.651 -0.941  5.592  3.802  7.383
+   EM random        1     all    ac20 paired_genes   top  147.0       317.0      304.0           19     EM_by_depth_male  4.287 -1.256  5.543  3.276  7.811
+Insufficient support rows 0 2040
+exit=0 2026-12-20T05:23:34+00:00

@@ -9,6 +9,8 @@ December 20, 2026 at 05:19 UTC. Primary Astra `01a29126-8521-72c0-8935-280a1e385
 
 * [Gene and contact ranking](../investigations/gene_contacts/README.md) · [Analysis at matched scale](../investigations/gene_contacts/activity.md) · [Final restricted opinion and assessment](../reviews/synthesis_final_critique/assessment.md) · [Newer Hi-C check](../synthesis/hic/README.md) · [All integrated figures and checks](../synthesis/README.md). The [brief](../Synthesis.pdf) and [reader](../Synthesis.html) are complete. Final download test and private handoff remain.
 
+**05:28 UTC.** The [first Git snapshot](../synthesis/logs/snapshot.log) passed on all 19,606 files. The [later matched-site test](../investigations/gene_contacts/chemistry_check.md) verifies the direction of the total change using EM-seq and WGBS, with narrower support and disagreement on size in the pilot. [Direct check](../synthesis/logs/chemistry_source.log). All science jobs finished. Updated PDF, reader and chemistry files ready for the release check. Check synthesis/logs/final_snapshot.log before resuming. Final DM and status remain.
+
 ---
 
 ## Historical handoff before Phase 2

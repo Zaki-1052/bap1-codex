@@ -7,7 +7,7 @@
 
 Across genes ranked by H3K27ac in an independent normal reference, the 5hmCG gap between the highest and lowest fifths narrows from 17.15 to 14.47 points after Bap1 deletion. **Within the top 584 genes it widens**, from 6.25 to 8.04 points between high and low positions. The more acetylated regions gain modified CG and lose less 5hmCG, even as they lose more of the 5hmCG share. [Evidence and limits](investigations/gene_contacts/scale.md).
 
-Gene activity helps predict the chemical balance along a gene. Local chromatin helps predict where the total changes. The strongest H3K27me3 sites also show weaker [distant contact preference](reviews/synthesis_contacts/README.md) by P13. The [regulated centers](investigations/discordance/cores.md) challenge a single developmental delay. The experiments leave open how the changes arise within individual neurons.
+Gene activity helps predict the chemical balance along a gene. Local chromatin helps predict where the total changes. The strongest H3K27me3 sites also show weaker [distant contact preference](reviews/synthesis_contacts/README.md) by P13. The [regulated centers](investigations/discordance/cores.md) challenge a single developmental delay. An [EM-seq and WGBS comparison](investigations/gene_contacts/chemistry_check.md) supports the local increase in total modified CG. The experiments leave open how the changes arise within individual neurons.
 
 I recommend matching granule-lineage states and measuring both DNA forms with RNA and accessibility, adding an intermediate cohort near P21. The present studies share samples, including the same 24 donors for both adult DNA assays. No decision or transfer is needed to read the results.
 

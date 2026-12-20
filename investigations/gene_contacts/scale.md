@@ -47,6 +47,8 @@ In the top fifth, mean gene 5hmCG decreases from 24.91% to 22.63%. In the lowest
 
 The high positions show a greater fall in the share, but they also gain 4.55 points of modified CG while the low positions lose 0.59. I separated the local H difference using the [exact identity](scale_methods.md#separating-the-two-terms) for a change in a product. Changes in the amount contribute +2.115 and changes in composition −0.323, net +1.792. The share and total terms are calculated in each bin and stratum before averaging. Multiplying the displayed averages won't reproduce the decomposition.
 
+An [additional chemistry check](chemistry_check.md) supports this difference in total modified CG. Using the earlier random EM-seq sample at 621 shared CpGs across 147 of the 584 genes, the high-minus-low difference in total is +5.63 points by EM-seq and +6.65 by evoC. The same distinction using the whole 5 kb coverage is +5.13. The assays share donors. The small WGBS pilot supports the direction but gives smaller estimates in the two planned comparisons.
+
 Over the other 2,338 genes, the H gap changes by −0.007 [−0.031, +0.017] points. The direct top-minus-rest comparison is +1.800 [1.554, 2.045] points. This is a comparison of averages. The median gap change in the top group is +1.49. In the remainder it is −0.01. [Top, other and all genes](../../reviews/synthesis_scale_check/top_summary.tsv) · [Local chemical terms](results/scale_fifths_terms.tsv) · [Direct tests](results/scale_overlap.tsv).
 
 ### How often do these changes occur together?

@@ -101,6 +101,9 @@ def dna(doc):
     assert end<148,end
     heading(168,'The same DNA viewed at two scales')
     label(38,186,'Adult 5hmCG gap in percentage points, higher minus lower H3K27ac in a normal P20 reference',9.45,color=MID)
+    orth=tab(LINK/'chemistry_check.tsv').query("panel=='random' and minimum==1 and weight=='paired_genes' and group=='top' and ranking=='ac20'").set_index('measure')
+    assert orth.genes.eq(147).all() and (orth.high_sites+orth.low_sites).eq(621).all()
+    np.testing.assert_allclose(orth.loc[['EM','evoC'],'gap'],[5.63,6.65],atol=.005)
     a=tab(SRC/'contrast_levels.tsv').set_index('group')
     def xx(v):
         return 199+14*v
@@ -127,13 +130,13 @@ def dna(doc):
     label(188,335,'Open circles show the individual DNA pools. Large dots give the means.',9.1,color=MID)
     rule(348)
     heading(372,'Why the local difference widens')
-    end=para(393,'In the 584 highest-ranked genes, the more acetylated regions gain modified DNA. This partly offsets a larger fall in the proportion of modified CG carrying 5hmC. A gene average hides the distinction.')
+    end=para(393,'In the top 584 genes, the more acetylated positions gain modified CG, partly offsetting a larger fall in its 5hmCG share. On 621 shared CpGs in 147 of these genes, the high-minus-low change in total is +5.63 points by EM-seq and +6.65 by evoC.')
     assert end<437,end
     b=tab(SRC/'contrast_high.tsv').set_index(['mark','side'])
     q=tab(SRC/'contrast_fifths.tsv')
     q=q[q.fifth==5].iloc[0]
     cols=[45,309,443,564]
-    row(454,['Mutant − control, points','Lower H3K27ac','Higher H3K27ac','High − low'],cols,True)
+    row(454,['Mutant − control, 584 genes (points)','Lower H3K27ac','Higher H3K27ac','High − low'],cols,True)
     for i,(key,name) in enumerate([('T','Total modified CG'),('H','5hmCG among all CGs'),('F','5hmCG share')]):
         lo=b.loc[(key,'low'),'effect'];hi=b.loc[(key,'high'),'effect']
         row(476+i*22,[name,number(lo),number(hi),number(hi-lo)],cols)

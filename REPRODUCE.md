@@ -3,11 +3,12 @@
 
 ## Phase 2 starting points
 
-Use the [current reproduction guide](synthesis/README.md) for the new synthesis, gene viewer and four-page brief. To check the science locally, start in a separate copy of the downloaded research folder. Specify a writable scratch path with TMPDIR for the third command.
+Use the [current reproduction guide](synthesis/README.md) for the new synthesis, gene viewer and four-page brief. To check the science locally, start in a separate copy of the downloaded research folder. Specify a writable scratch path with TMPDIR for the last command.
 
 ~~~bash
 python -B synthesis/code/verify.py
 python -B synthesis/code/verify_mutant.py
+python -B synthesis/code/verify_chemistry.py
 python -B synthesis/code/replay_scale.py --viewer
 ~~~
 

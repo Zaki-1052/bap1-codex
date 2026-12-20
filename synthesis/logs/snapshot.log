@@ -1,0 +1,229 @@
+2026-12-20T05:19:23+00:00
+bash code/run.sh snapshot code/revision.py 5de531b2832bba69d9ca3dacfbb852c40e9b3f9e 
+08d75c87b94cc17a0b49697be2fc826a6b24e2052ca7080ddf3ca6d4f30ee124  code/brief.py
+b42ec8d4eeec9d59215b07d05319876adc92272da78ddf2df7829e804668462b  code/closure_versions.py
+d20398f0ba7cfc2def1c9a5a0003aa3f9f1934f3007c24b1d7f539a321592e8d  code/contrast_figure.py
+1c07a2e3f2ea1c199a1f178b112a357c62c895be363dc8420d4a86f8b6ef3094  code/explore.py
+b8d8877579b657ea378f995307879556b070435f7e500715efeb497372393f1b  code/explore_test.py
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c  code/figures.py
+afcf69ad04af01f0a9d1d27163328531a34e82a0c966a4772e3ea6a981bc885e  code/files.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd  code/isolated.py
+3010a0af4be662192bae221bd98b1a5901ab35268859212c4d19d815b553b943  code/live_sources.py
+2018128334ae1464b7b0966dfdd967cdb46d1ce3c201673554d3866aa156e4a4  code/reader.py
+43c81b64195c42c2d302f3beb9310c67ed1870eb565ed1205c6e63bc7a2b5ff6  code/reader_test.py
+b153a697e24f7d3abcd0f17439a435b341ebcd330cdf1a0a0efbfa9af1fc31c5  code/refresh.py
+d4ab12b9f5156e7f55859c96da34738d12b03b30eee5f6e35d887044df006549  code/replay_scale.py
+9eaf10684d0d58c1b1e152ceaf77b6f838924b5e02aff400252dfb6aaf85d6b5  code/revision.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a  code/verify.py
+124bef0f31a80ebab2400d4c983f19915a813bec662e9b0e7d5a68ab5d4fb950  code/verify_mutant.py
+a00b4a05adafcf225844c0978ff754b6fb0a9fae0f95499bf778dc4737e1b36a  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+scipy 1.18.1
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+matplotlib 3.11.2
+pymupdf 1.26.0
+Recovering 5de531b2832bba69d9ca3dacfbb852c40e9b3f9e 19606 tracked files
+All files recovered 6514291383 bytes
+read 339c2f59422331a17cfd7d765f1db6bcc62e325c30cbe31498a4b85ca0347e54 SYNTHESIS.md
+read e209362df58c35617c4103d9c9cf5502fb600a2f09268348c101d464151eebd9 Synthesis.html
+read 9bd66c794f54160ecc3789dcff08509f5ff444275f856fd7f64e63af23fd3888 Synthesis.pdf
+read 0ab6fce6d15726c6f2b4a1be72bec94f485e4a302af0befcc22b56fa7072bf26 synthesis/genes.html
+read 90ace25d8db88bf51fc591acd630043a0ffbd9be3b7c7d0f13c76600547082b4 synthesis/data/brief_contacts.tsv
+read f65c8af57de12624429bba0a0d2f6370ce8bb7409233ee106831a100d3ec0af2 synthesis/data/reader.tsv
+read 6b02b2769f5a0ca35d2cfe66462b6bcf15dafa265159cbe3625bfaa4dfe2f058 Review.pdf
+read 8183cf7224d6b2fe88aabec8314acf8231d7d067d9243b9cf7b004645dddc2a9 Review.html
+read 3c6a35cc4f007bc7388ea52b7ffa5ed1087630d8e7c31182bd1c98f6d3a86109 FINDINGS.md
+read 3ffc329b831acc9baa822014e1dcec4a3cc7da17d0ed7ad1e935495392b60062 OPUS_REPORT.md
+read 1fe22a1b9bf9858aa26165ab13b2e3ceb5ce4f362c17935415a7bd502079d0dc reviews/FABLE_REVIEW.md
+execute /data2/codex/work/environments/astra/bin/python -Bu verification/check.py
+Using 3.12.16 pandas 2.3.3 NumPy 2.3.5 Arrow 20.0.0 SciPy 1.18.1
+Both count archives, 211,420 ordered CpGs, 16 evoC sum checks and eight common adult pools passed.
+First screen: 83834 normal gains with 3138 joint K4/RING1B only, 7037 Ac loss only, 121 both.
+Normal gains, adult strand slope changes: evoC (total, 5mCG, 5hmCG) [-1.5058 -0.9973 -0.5019] EM -1.4836
+Strong sequence preference, adult gaps: [8.0226 4.9142]
+core KR common sites 3395 to 3611 retained weight [0.6298 0.6535]
+core KR adult total -8.757 same-site adult changes in amount and slope [-9.293  -9.204  -1.6661 -1.9551]
+core Ac common sites 6074 to 6378 retained weight [0.6344 0.6556]
+core Ac adult total 4.4641 same-site adult changes in amount and slope [ 4.1104  4.0285 -0.9421 -1.194 ]
+core KR_minus_Ac adult total -13.2211 same-site adult changes in amount and slope [-13.4034 -13.2325  -0.724   -0.7611]
+common KR common sites 3366 to 3581 retained weight [0.6092 0.633 ]
+common KR adult total -5.146 same-site adult changes in amount and slope [-5.9599 -5.8181 -1.379  -1.3203]
+common Ac common sites 5994 to 6282 retained weight [0.6178 0.6499]
+common Ac adult total -0.4127 same-site adult changes in amount and slope [-0.9578 -0.8439 -0.9346 -1.2547]
+common KR_minus_Ac adult total -4.7332 same-site adult changes in amount and slope [-5.002  -4.9742 -0.4444 -0.0657]
+PASS 174 estimates and genomic intervals, all adult pool values for the transferred effects, and the main strand results.
+Files used: 17
+result verification/check.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu verification/report_tables.py
+P12_peaks 31583 regions checked from all eight pools, three BH families
+P12_genes 20098 regions checked from all eight pools, three BH families
+adult_peaks 40497 regions checked from all eight pools, three BH families
+adult_genes 20109 regions checked from all eight pools, three BH families
+Adult K119ub_Up mc (4967, 16471, 2243, 19085) OR and interval [3.242  2.9714 3.5371]
+Adult K119ub_Up modc (5466, 16471, 2219, 19085) OR and interval [3.7752 3.3764 4.221 ]
+Adult K119ub_Down mc (784, 4941, 2420, 19085) OR and interval [1.2988 1.1153 1.5124]
+Adult K119ub_Down modc (848, 4941, 2252, 19085) OR and interval [1.5486 1.3625 1.7602]
+Changed calls 11 joint genes 5559 within one point supported 179 local GST 14563 OR and interval [2.3554 1.9291 2.8758]
+6 H2AK119ub pairs, amount changes [-7.46, 7.36] difference and interval [-14.8177 -16.0561 -13.5793]
+3 H2AK119ub pairs, amount changes [-7.26, 7.7] difference and interval [-14.9612 -16.3376 -13.5848]
+Developmental losses full adult decreases (4078, 12963, 5559, 27307)
+Developmental losses summit adult decreases (1057, 12920, 2286, 27283)
+H3K27me3 counts and peak intersections 4752 1897 54 53 three-mark RNA counts (35, 44, 213, 716)
+Hi-C 110 overlap estimates, three loop rules, four developmental ratios
+RNA transcript values, intervals and q, 398 interaction calls, all 21 subsets and long-gene slopes
+PASS selected report values and table relationships
+result verification/report_tables.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/verify.py
+Source hashes for all four figures match.
+Spatial effects, all four pool contrasts and chromosome intervals 12
+Within gene 2351 defined share 2237 age interaction 1.7131732647260107 1.482417232432677 1.9439292970193445
+Between and within genes in 71200 grid bins. Recovered all 4 variance partitions and both activity tails.
+Matched genes, assignments, correlations and absolute closeness 24 rows. Verified paired review figure values.
+Direct 19-fold fits from the scale panel, predicting the opposite DNA batch: 72
+Verified 48 Hi-C rows, maturity differences, 300 spatial ablations, and the disjoint 25 kb table.
+PASS 41 inputs 400054095 bytes
+result synthesis/code/verify.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/verify_mutant.py
+threshold 1.0 comparisons 41195 genes 1391
+F exact ranks [np.float64(0.17273727384660456), np.float64(0.13243746721927907), np.float64(0.21303708047393005)] fixed intervals 0.1320217213429 0.2134528263503
+T exact ranks [np.float64(-0.05327089716209306), np.float64(-0.09075117483763662), np.float64(-0.015790619486549508)] fixed intervals -0.09058826302239 -0.01595353130179
+F-T exact ranks [np.float64(0.22600817100869763), np.float64(0.17914052349295656), np.float64(0.2728758185244387)] fixed intervals 0.1782707047935 0.2737456372239
+threshold 1.5 comparisons 14300 genes 449
+F exact ranks [np.float64(0.16337911399172467), np.float64(0.06891572036612617), np.float64(0.2578425076173232)] fixed intervals 0.06783542779814 0.2589228001853
+T exact ranks [np.float64(-0.13551053007393515), np.float64(-0.2177887205665715), np.float64(-0.05323233958129882)] fixed intervals -0.2176682859789 -0.05335277416894
+F-T exact ranks [np.float64(0.2988896440656598), np.float64(0.19723791126648132), np.float64(0.4005413768648383)] fixed intervals 0.1959061477946 0.4018731403367
+PASS association, order and support in both genotypes at both ages.
+result synthesis/code/verify_mutant.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/brief.py
+page 1 placed
+page 2 placed
+page 3 placed
+page 4 placed
+1 324 words inside sheet
+2 308 words inside sheet
+3 325 words inside sheet
+4 384 words inside sheet
+Synthesis.pdf 172431 9bd66c794f54160ecc3789dcff08509f5ff444275f856fd7f64e63af23fd3888
+result synthesis/code/brief.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu code/review/local_links.py README.md SYNTHESIS.md REPRODUCE.md STATUS.md CONTINUATION.md memory/MEMORY.md memory/delegates.md memory/hypotheses.md memory/communications.md literature/synthesis.md investigations/discordance investigations/gene_contacts synthesis reviews/synthesis_activity reviews/synthesis_contacts reviews/synthesis_critique reviews/synthesis_final_critique reviews/synthesis_gene_check reviews/synthesis_maturation reviews/synthesis_mechanism reviews/synthesis_partner_check reviews/synthesis_reading reviews/synthesis_recount reviews/synthesis_region_check reviews/synthesis_scale_check
+Markdown files 77 local links 3283 missing or out of tree 0
+result code/review/local_links.py 0
+execute /data2/codex/work/environments/mariner_env/bin/python -Bu synthesis/code/reader.py
+Renderer 3.13.5 | packaged by conda-forge | (main, Jun 16 2025, 08:27:50) [GCC 13.3.0] 4.0.0
+Rendering SYNTHESIS.md
+Rendering investigations/gene_contacts/scale.md
+Rendering investigations/discordance/chemistry.md
+Rendering investigations/gene_contacts/README.md
+Rendering investigations/discordance/README.md
+Rendering investigations/discordance/cores.md
+Rendering reviews/synthesis_contacts/README.md
+Rendering synthesis/papers.md
+Rendering synthesis/README.md
+Rendering investigations/gene_contacts/activity.md
+Rendering investigations/discordance/context.md
+Rendering investigations/discordance/regional.md
+Rendering investigations/discordance/precision.md
+Rendering reviews/synthesis_maturation/README.md
+Rendering reviews/synthesis_activity/README.md
+Rendering reviews/synthesis_mechanism/README.md
+Rendering reviews/synthesis_contacts/versions.md
+Rendering synthesis/hic/README.md
+Rendering literature/synthesis.md
+Rendering investigations/cohorts/README.md
+Rendering manifests/grant_scope.md
+Rendering memory/hypotheses.md
+Rendering memory/delegates.md
+Rendering REPRODUCE.md
+Rendering synthesis/earlier/README.md
+Rendering FINDINGS.md
+Rendering reviews/final/README.md
+Rendering OPUS_REPORT.md
+Rendering reviews/opus_audit/SUMMARY.md
+Rendering reviews/FABLE_REVIEW.md
+Rendering memory/pi_notes.md
+Rendering reviews/opus_fable/README.md
+Rendering investigations/gene_contacts/methods.md
+Rendering investigations/gene_contacts/plan.md
+Rendering investigations/gene_contacts/scale_methods.md
+Rendering investigations/gene_contacts/scale_plan.md
+Rendering investigations/discordance/chemistry_plan.md
+Rendering investigations/discordance/comparisons.md
+Rendering investigations/discordance/context_plan.md
+Rendering investigations/discordance/plan.md
+Rendering investigations/discordance/precision_plan.md
+Rendering investigations/discordance/regional_plan.md
+Rendering investigations/discordance/reproduce.md
+Rendering reviews/synthesis_activity/decision.md
+Rendering reviews/synthesis_activity/geography.md
+Rendering reviews/synthesis_activity/methods.md
+Rendering reviews/synthesis_activity/sensitivity.md
+Rendering reviews/synthesis_contacts/design.md
+Rendering reviews/synthesis_contacts/literature.md
+Rendering reviews/synthesis_contacts/methods.md
+Rendering reviews/synthesis_contacts/reproduce.md
+Rendering reviews/synthesis_critique/assessment.md
+Rendering reviews/synthesis_critique/response.md
+Rendering reviews/synthesis_final_critique/assessment.md
+Rendering reviews/synthesis_final_critique/response.md
+Rendering reviews/synthesis_gene_check/README.md
+Rendering reviews/synthesis_gene_check/methods.md
+Rendering reviews/synthesis_gene_check/plan.md
+Rendering reviews/synthesis_maturation/decision.md
+Rendering reviews/synthesis_maturation/methods.md
+Rendering reviews/synthesis_maturation/reproduce.md
+Rendering reviews/synthesis_mechanism/evidence.md
+Rendering reviews/synthesis_mechanism/scope.md
+Rendering reviews/synthesis_partner_check/README.md
+Rendering reviews/synthesis_partner_check/methods.md
+Rendering reviews/synthesis_partner_check/plan.md
+Rendering reviews/synthesis_reading/README.md
+Rendering reviews/synthesis_reading/checks.md
+Rendering reviews/synthesis_recount/README.md
+Rendering reviews/synthesis_recount/design.md
+Rendering reviews/synthesis_recount/methods.md
+Rendering reviews/synthesis_region_check/README.md
+Rendering reviews/synthesis_region_check/methods.md
+Rendering reviews/synthesis_region_check/plan.md
+Rendering reviews/synthesis_scale_check/README.md
+Count 75 links Counter({'file': 2180, 'phase 1': 709, 'reader': 514, 'web': 200, 'image': 25, 'archived source': 4, 'front': 2, 'transcript archive note': 1})
+Synthesis.html 1580038 e209362df58c35617c4103d9c9cf5502fb600a2f09268348c101d464151eebd9
+result synthesis/code/reader.py 0
+Rebuilds byte-identical to the 4-page PDF, plotted Hi-C values, reader and source manifest. Earlier documents unchanged.
+execute /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/reader_test.py
+Reader e209362df58c35617c4103d9c9cf5502fb600a2f09268348c101d464151eebd9
+75 source files and hashes, 610 internal links, 1581 unique local files and directories, 21 image dimensions
+709 historical reader links including section targets
+No remote images, scripts or style sheets
+Firefox test 1310 exit 0 diagnostics 141 1760
+PASS navigation, section jumps, search, layout, version labels and shortcuts
+Firefox visual 1310 exit 0 diagnostics 141 1818
+Firefox test 390 exit 0 diagnostics 141 1760
+PASS navigation, section jumps, search, layout, version labels and shortcuts
+Firefox visual 390 exit 0 diagnostics 141 1760
+result synthesis/code/reader_test.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/explore_test.py
+viewer 0ab6fce6d15726c6f2b4a1be72bec94f485e4a302af0befcc22b56fa7072bf26
+All positions, ranks, H3K27ac scores, sample IDs and 3003216 bin fractions recovered.
+Firefox test 1320 exit 0 diagnostics 141 1760
+PASS selection, plot size, search, measurements, 64 exported values, zoom and gene changes
+Firefox visual 1320 exit 0 diagnostics 141 1767
+Firefox test 390 exit 0 diagnostics 141 1825
+PASS selection, plot size, search, measurements, 64 exported values, zoom and gene changes
+Firefox visual 390 exit 0 diagnostics 141 1767
+result synthesis/code/explore_test.py 0
+execute /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/files.py
+Phase 2 file checks 1227 Counter({'.tsv': 329, '.log': 305, '.py': 160, '.gz': 126, '.md': 85, '.parquet': 78, '.txt': 30, '.source': 22, '.sh': 18, '.csv': 15, '.pdf': 12, '.png': 11, '.sha256': 11, '.svg': 8, '.json': 6, '.pq': 2, '': 2, '.bash': 2, '.in': 2, '.html': 2, '.r': 1})
+PDFs 12 pages 15
+Hashes brief_sources.sha256 8
+Hashes contrast_sources.sha256 4
+Hashes figure_sources.sha256 7
+Hashes gene_sources.sha256 8
+Hashes verify.sha256 41
+inputs 152 records with complete fields
+retained_files 109 records with complete fields
+result synthesis/code/files.py 0
+Temporary directory removed. All release checks passed.
+exit=0 2026-12-20T05:21:10+00:00

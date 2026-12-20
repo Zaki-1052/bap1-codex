@@ -56,7 +56,7 @@ def main():
             print('result',name,proc.returncode,flush=True)
             proc.check_returncode()
         for f in ['verification/check.py','verification/report_tables.py','synthesis/code/verify.py',
-                  'synthesis/code/verify_mutant.py','synthesis/code/brief.py']:
+                  'synthesis/code/verify_mutant.py','synthesis/code/verify_chemistry.py','synthesis/code/brief.py']:
             run(f)
         current=['README.md','SYNTHESIS.md','REPRODUCE.md','STATUS.md','CONTINUATION.md','memory/MEMORY.md',
                  'memory/delegates.md','memory/hypotheses.md','memory/communications.md','literature/synthesis.md',

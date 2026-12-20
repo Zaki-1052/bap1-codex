@@ -8,6 +8,8 @@ Active before wrap-up. Actual weekly log work/context-events/weekly/01a29126-852
 2. Verify the latest [reader](Synthesis.html), [PDF](Synthesis.pdf) and scientific checks from a local Git export with [revision.py](synthesis/code/revision.py). Use synthesis/logs/snapshot.log to check the status before running again. Keep the original history and reports. Leave the supplied transcript and preflight files untouched.
 3. Recheck the permitted private Slack DM and replies before final delivery there and in the primary session. Verify receipt and record it. Save the final local revision and state. No changes to lab originals and no other recipients.
 
+**05:28 UTC.** The [first Git snapshot](synthesis/logs/snapshot.log) passed on all 19,606 files. The [later matched-site test](investigations/gene_contacts/chemistry_check.md) verifies the direction of the total change using EM-seq and WGBS, with narrower support and disagreement on size in the pilot. [Direct check](synthesis/logs/chemistry_source.log). All science jobs finished. Updated PDF, reader and chemistry files ready for the release check. Check synthesis/logs/final_snapshot.log before resuming. Final DM and status remain.
+
 ---
 
 ## Historical handoff before Phase 2

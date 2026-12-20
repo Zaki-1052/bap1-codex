@@ -1,0 +1,63 @@
+2026-12-20T05:25:34+00:00
+bash code/run.sh chemistry_pools code/chemistry_pools.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+72f6b9bb3252da443a962a43370682b88a870e16d6f7282611cdaa6fd9cbb8c5  code/chemistry_contrasts.py
+432229fc546803d4580736fdb412ab01fc6ce01b0bd1103fff187ffef2d4ddad  code/chemistry_pools.py
+16c049d0e3cdbe131f2579d711266a772b71aed7706693cde428a5a3e60b69a4  code/chemistry_sites.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7  code/mutant.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+407f1cd5f0dc9e8d09b2c0156ec99a79a3140139c469d079592b19675f15102f  code/scale_bound_check.py
+1b2fb02cffd028263240481f1d57052ffe95c3be1f38b615a1bb056dcdd86e0c  code/scale_change.py
+e6356a14822e47f243181b4d8fe5d1f1c5e271df966492227db43a530432c8aa  code/scale_counts.py
+79fff231545c39dd0de3f9d21fd16256370de337d11bc48cfd3f34ff443b210b  code/scale_ipm.py
+53454ac74602b7651d54b08c6b0547de0b310334b96b522da78b6313ddbb588c  code/scale_joint.py
+d56d3be817b9a89906d4d757ee173493252aa40d008f0838f75fcb4c91356e86  code/scale_strata.py
+3c7345225af5f9d61154b5be0892d42b2a1676cce4beac2f7e37de83f1202660  code/scale_support.py
+4ed809f10a61f3a93a7e5d4aa4b04d0d2a844d25bef3a01c5965edbc7cc6b07b  code/secondary.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+ panel  minimum  ranking       weight          group         assay    mean      lo     hi      F1      F2      M1      M2
+random        1 P21ratio paired_genes           rest            EM  0.6078  0.1048 1.1108  0.3985  0.4202  1.0728  0.5397
+random        1 P21ratio paired_genes           rest          evoC  0.7007 -0.0218 1.4232  0.8400  0.0942  1.1814  0.6873
+random        1 P21ratio paired_genes           rest EM_minus_evoC -0.0929 -0.5963 0.4105 -0.4414  0.3260 -0.1086 -0.1476
+random        1 P21ratio paired_genes           rest   EM_by_depth  0.6284  0.2001 1.0568  0.4198  0.4827  1.0176  0.5937
+random        1 P21ratio paired_genes            top            EM  2.7866  0.0021 5.5711  2.7179  4.6556  0.4603  3.3128
+random        1 P21ratio paired_genes            top          evoC  3.9138  1.4868 6.3407  2.6095  5.9578  2.9013  4.1864
+random        1 P21ratio paired_genes            top EM_minus_evoC -1.1271 -2.8081 0.5538  0.1084 -1.3022 -2.4410 -0.8736
+random        1 P21ratio paired_genes            top   EM_by_depth  2.9288  0.4109 5.4468  2.9298  4.5866  0.7979  3.4011
+random        1 P21ratio paired_genes top_minus_rest            EM  2.1788 -1.0554 5.4131  2.3194  4.2354 -0.6125  2.7731
+random        1 P21ratio paired_genes top_minus_rest          evoC  3.2131  0.1084 6.3177  1.7696  5.8637  1.7199  3.4991
+random        1 P21ratio paired_genes top_minus_rest EM_minus_evoC -1.0342 -3.0137 0.9452  0.5498 -1.6283 -2.3324 -0.7261
+random        1 P21ratio paired_genes top_minus_rest   EM_by_depth  2.3004 -0.5908 5.1917  2.5100  4.1039 -0.2197  2.8075
+random        1     ac20 paired_genes           rest            EM  1.2027  0.5901 1.8153  1.2327  0.9212  0.9205  1.7364
+random        1     ac20 paired_genes           rest          evoC  1.3896  0.7224 2.0568  0.9856  1.7141  1.7870  1.0717
+random        1     ac20 paired_genes           rest EM_minus_evoC -0.1869 -1.3997 1.0258  0.2471 -0.7929 -0.8665  0.6647
+random        1     ac20 paired_genes           rest   EM_by_depth  1.3389  0.9280 1.7498  1.1532  1.2993  1.1884  1.7148
+random        1     ac20 paired_genes            top            EM  5.6333  4.8841 6.3825  5.4777  5.3439  5.3771  6.3343
+random        1     ac20 paired_genes            top          evoC  6.6487  5.0960 8.2015  7.8288  5.7214  5.9874  7.0573
+random        1     ac20 paired_genes            top EM_minus_evoC -1.0154 -2.4506 0.4198 -2.3510 -0.3774 -0.6103 -0.7229
+random        1     ac20 paired_genes            top   EM_by_depth  5.5677  4.4342 6.7011  5.9564  5.2280  4.7511  6.3351
+random        1     ac20 paired_genes top_minus_rest            EM  4.4306  4.1997 4.6615  4.2450  4.4227  4.4567  4.5979
+random        1     ac20 paired_genes top_minus_rest          evoC  5.2591  3.0610 7.4572  6.8431  4.0073  4.2004  5.9855
+random        1     ac20 paired_genes top_minus_rest EM_minus_evoC -0.8285 -3.1101 1.4531 -2.5981  0.4154  0.2562 -1.3876
+random        1     ac20 paired_genes top_minus_rest   EM_by_depth  4.2288  3.3023 5.1552  4.8032  3.9287  3.5628  4.6203
+exit=0 2026-12-20T05:25:35+00:00
