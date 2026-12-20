@@ -141,4 +141,4 @@ By 02:43 UTC all five focused Phase 2 reviews and computations had finished. [Ch
 After the 03:10 UTC [complete transition](../logs/context-events/d1bc8c97c61da8ef81ed83dd9660366b.json), two new independent reviews are in progress. Read-only with respect to all primary products. Each has its own review directory and disposable scratch. No lab changes, messages or additional agents.
 
 * `/root/regioncheck`, Codex thread `01a2916e-c91e-7f52-8188-669aa3eec6af` as reported by delegate, verifies the 25 kb and 1 Mb tables, disjoint comparisons and a one-signal alternative. Output under `reviews/synthesis_region_check/`.
-* `/root/genecheck` independently reconstructs the matched within-gene comparison and disjoint CA analysis. Output under `reviews/synthesis_gene_check/`.
+* `/root/genecheck`, Codex thread `01a2916e-a57e-7e11-9f25-71ffee2b803d` reported by delegate, independently reconstructs the matched within-gene comparison and disjoint CA analysis. Output under `reviews/synthesis_gene_check/`.
