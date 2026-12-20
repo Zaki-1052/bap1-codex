@@ -1,0 +1,63 @@
+2026-12-20T03:50:25+00:00
+bash code/run.sh resolution code/resolution.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+RNA control counts pooled, quantiles [0.000e+00 1.000e+00 1.200e+01 1.140e+02 3.640e+02 7.880e+02 2.586e+04]
+Zero counts 4695 zero in controls 6512
+all 62567 bins 2922 genes
+long 41485 bins 966 genes
+high 38072 bins 1946 genes
+strict 38327 bins 1871 genes
+level              between                          within                        
+outcome                 T1      T2      F1      F2      T1      T2      F1      F2
+test                                                                              
+A_first             0.0553  0.0510  0.1249  0.1353  0.0051  0.0049  0.0071  0.0093
+A_last              0.0312  0.0296  0.1203  0.1320  0.0046  0.0042  0.0072  0.0094
+P12                 0.0874  0.1134  0.2613  0.2435  0.0867  0.1026  0.0369  0.0393
+U_first             0.0777  0.0764  0.0056  0.0035  0.0064  0.0078  0.0016  0.0018
+U_last              0.0537  0.0550  0.0010  0.0003  0.0059  0.0072  0.0017  0.0019
+ac_over_RNA         0.0814  0.0821  0.0555  0.0536  0.0756  0.0765  0.0159  0.0141
+external            0.3234  0.3556  0.5788  0.5695  0.2384  0.2662  0.0596  0.0690
+external_ac         0.2906  0.3197  0.5121  0.5146  0.2384  0.2662  0.0596  0.0690
+external_ac10       0.1916  0.2210  0.3370  0.3313  0.1565  0.1794  0.0391  0.0421
+external_ac20       0.2922  0.3199  0.5036  0.5087  0.2384  0.2660  0.0567  0.0648
+external_ac_added   0.2032  0.2063  0.2507  0.2711  0.1516  0.1637  0.0227  0.0296
+external_added      0.2359  0.2422  0.3175  0.3260  0.1516  0.1637  0.0227  0.0296
+extra_RNA           0.0328  0.0359  0.0667  0.0549  0.0000  0.0000  0.0000  0.0000
+extra_external      0.2029  0.2090  0.0714  0.0872  0.1516  0.1637  0.0227  0.0296
+full                0.4718  0.5016  0.7469  0.7388  0.2552  0.2833  0.0930  0.0995
+granule             0.1205  0.1466  0.5074  0.4823  0.0867  0.1026  0.0369  0.0393
+granule_added       0.0330  0.0332  0.2461  0.2388  0.0000  0.0000  0.0000  0.0000
+lab_RNA             0.1140  0.1334  0.4702  0.4518  0.0869  0.1027  0.0435  0.0465
+lab_RNA_added       0.0266  0.0200  0.2088  0.2083  0.0002  0.0001  0.0066  0.0072
+lab_ac              0.1954  0.2154  0.5257  0.5055  0.1626  0.1791  0.0595  0.0606
+lab_ac_added        0.1080  0.1020  0.2644  0.2619  0.0758  0.0766  0.0225  0.0213
+lab_ub              0.0887  0.1152  0.3088  0.2875  0.0935  0.1105  0.0395  0.0416
+later_over_earlier  0.1005  0.0989  0.1666  0.1775  0.0820  0.0865  0.0175  0.0228
+normal              0.3629  0.3956  0.6210  0.6033  0.2442  0.2713  0.0841  0.0883
+normal_added        0.2755  0.2822  0.3597  0.3598  0.1574  0.1687  0.0472  0.0490
+normal_plus_A       0.4182  0.4465  0.7459  0.7385  0.2493  0.2761  0.0913  0.0976
+normal_plus_U       0.4406  0.4719  0.6266  0.6068  0.2506  0.2791  0.0857  0.0901
+other               0.0968  0.1227  0.3586  0.3305  0.0867  0.1026  0.0369  0.0393
+other_added         0.0094  0.0093  0.0973  0.0869  0.0000  0.0000  0.0000  0.0000
+shape              -0.0069 -0.0083  0.0026 -0.0001  0.0250  0.0266  0.0283  0.0312
+exit=0 2026-12-20T03:50:37+00:00

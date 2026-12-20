@@ -1,0 +1,26 @@
+2026-12-20T03:41:21+00:00
+bash code/run.sh metrics code/metrics.py 
+1e90fa6beee9ed877591b31abdccac3a4919733bf4478c147049db41037be941  code/common.py
+94a963eb73234e65acb2d8ed9381520468064087134545a4fa6012ea5cb9eff8  code/cytosines.py
+bbaaac2ce0217a291ac5f9bf264298026190b1e5344a78c04b4300eb6e1c32e6  code/independent.py
+b2d8248ed5aedefa3288cd41bc0c3f7c54664988c12615cacd245ba30ed76701  code/metrics.py
+8d7ee880e6c569071f168237430e324abb9ea9e6d8e3799158b811d662447624  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+scipy 1.18.1
+h5py 3.15.1
+pyarrow 20.0.0
+Verified peak 390 rows. Max absolute error 4.996003610813204e-13
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_partner_check/code/metrics.py", line 165, in <module>
+    main()
+  File "/data2/codex/research/reviews/synthesis_partner_check/code/metrics.py", line 160, in main
+    both.append(validate(label,tab,v))
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_partner_check/code/metrics.py", line 147, in validate
+    assert ref.triples==s.sum() and ref.genes==round(w.sum())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1 2026-12-20T03:41:47+00:00

@@ -1,0 +1,101 @@
+2026-12-20T03:45:28+00:00
+bash code/run.sh independent_reference code/covariates.py 
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+common bins 66978 triples 277858
+fitted raw [nan nan nan nan]
+fitted shape [0.01566505 0.01510016 0.02499703 0.02384161]
+fitted P12 [0.07337624 0.09459268 0.10128622 0.09632658]
+fitted granule [0.08010083 0.10194784 0.28695599 0.27124453]
+fitted granule_only [0.02555241 0.02666479 0.27411624 0.25983435]
+fitted other [0.07458397 0.09600522 0.18238957 0.17038172]
+fitted other_only [0.01684653 0.01657667 0.15402419 0.14276004]
+fitted P7 [0.07536624 0.0966396  0.1757126  0.16698512]
+fitted adult [0.07314083 0.09452881 0.28621149 0.27056429]
+fitted acetyl [0.2136888  0.24612438 0.24320706 0.2438498 ]
+fitted acetyl_only [0.20362905 0.23718619 0.20837467 0.21111418]
+fitted external [0.2390839  0.27317609 0.32965394 0.3206286 ]
+fitted external_only [0.21965267 0.25508586 0.31967803 0.31172795]
+fitted own [0.07444555 0.09570993 0.23312512 0.21965918]
+fitted local [0.0780321  0.09857614 0.26390077 0.24913329]
+fitted both [0.0778225  0.09843634 0.26811179 0.25296986]
+fitted joint [0.24925932 0.28375262 0.34045137 0.33082083]
+summarized raw
+summarized granule
+summarized P12
+summarized shape
+summarized granule_only
+summarized P7
+summarized other_only
+summarized other
+summarized adult
+summarized external
+summarized acetyl
+summarized acetyl_only
+     source        group direction outcome    which   rows  genes   mean     lo     hi     F1     F2     M1     M2
+   adult_gc          all       all       T high_low 174429   2132  0.553  0.389  0.716  0.678  0.641  0.439  0.453
+   adult_gc          all       all       F high_low 174429   2132 -2.121 -2.293 -1.949 -2.444 -2.155 -1.987 -1.898
+   adult_gc        other       all       T high_low  40123   1079  0.257  0.065  0.448  0.381  0.284  0.158  0.204
+   adult_gc        other       all       F high_low  40123   1079 -1.824 -2.019 -1.629 -2.108 -1.811 -1.741 -1.635
+   adult_gc         same       all       T high_low 134306   1946  0.567  0.391  0.743  0.700  0.667  0.424  0.477
+   adult_gc         same       all       F high_low 134306   1946 -2.122 -2.316 -1.927 -2.451 -2.158 -1.972 -1.904
+   adult_gc  P13_other15       all       T high_low  16295    424  0.209 -0.027  0.445  0.325  0.270  0.125  0.114
+   adult_gc  P13_other15       all       F high_low  16295    424 -1.792 -2.190 -1.393 -2.002 -1.703 -1.904 -1.558
+   adult_gc   P13_same15       all       T high_low  92557   1332  0.617  0.395  0.840  0.775  0.733  0.456  0.505
+   adult_gc   P13_same15       all       F high_low  92557   1332 -2.193 -2.417 -1.969 -2.530 -2.259 -1.989 -1.993
+   adult_gc both_other15       all       T high_low   9888    325  0.350 -0.013  0.714  0.583  0.352  0.207  0.260
+   adult_gc both_other15       all       F high_low   9888    325 -1.908 -2.580 -1.237 -2.001 -1.893 -1.991 -1.747
+adult_other          all       all       T high_low 177822   1971  0.335  0.164  0.507  0.475  0.410  0.202  0.255
+adult_other          all       all       F high_low 177822   1971 -1.687 -1.898 -1.477 -1.953 -1.710 -1.584 -1.504
+adult_other        other       all       T high_low  43372   1014  0.103 -0.056  0.263  0.264  0.099 -0.015  0.064
+adult_other        other       all       F high_low  43372   1014 -1.370 -1.603 -1.138 -1.632 -1.297 -1.298 -1.254
+adult_other         same       all       T high_low 134450   1804  0.375  0.184  0.567  0.513  0.470  0.221  0.297
+adult_other         same       all       F high_low 134450   1804 -1.700 -1.947 -1.453 -1.980 -1.741 -1.562 -1.516
+adult_other  P13_other15       all       T high_low  18407    405  0.200 -0.030  0.430  0.314  0.281  0.058  0.148
+adult_other  P13_other15       all       F high_low  18407    405 -1.289 -1.662 -0.916 -1.417 -1.114 -1.400 -1.225
+adult_other   P13_same15       all       T high_low  93660   1229  0.382  0.151  0.613  0.520  0.503  0.205  0.300
+adult_other   P13_same15       all       F high_low  93660   1229 -1.715 -1.967 -1.462 -1.999 -1.778 -1.533 -1.548
+adult_other both_other15       all       T high_low   9823    301  0.318 -0.018  0.655  0.604  0.265  0.126  0.279
+adult_other both_other15       all       F high_low   9823    301 -1.344 -1.794 -0.895 -1.466 -1.223 -1.364 -1.324
+summarized external_only
+summarized both
+summarized own
+summarized local
+summarized joint
+group         P13_other15                  all                other              
+target                  F    F-T      T      F    F-T      T      F    F-T      T
+model                                                                            
+P12                 0.193  0.245 -0.053  0.306  0.221  0.085  0.226  0.194  0.031
+P7                  0.151  0.208 -0.058  0.257  0.171  0.086  0.187  0.156  0.031
+acetyl              0.153  0.115  0.038  0.211  0.111  0.100  0.170  0.093  0.077
+acetyl_only         0.179  0.154  0.025  0.257  0.168  0.089  0.205  0.140  0.065
+adult               0.048  0.099 -0.051  0.155  0.072  0.084  0.093  0.061  0.032
+both                0.055  0.104 -0.049  0.135  0.057  0.078  0.050  0.021  0.029
+external            0.066  0.037  0.029  0.140  0.037  0.104  0.102  0.031  0.071
+external_only       0.074  0.058  0.016  0.146  0.049  0.096  0.109  0.047  0.061
+granule             0.047  0.106 -0.059  0.153  0.069  0.085  0.092  0.058  0.034
+granule_only        0.044  0.136 -0.092  0.153  0.078  0.075  0.095  0.083  0.012
+joint               0.045  0.034  0.011  0.114  0.023  0.091  0.068  0.011  0.057
+local               0.059  0.108 -0.049  0.137  0.059  0.078  0.053  0.024  0.028
+other               0.131  0.184 -0.053  0.228  0.142  0.086  0.162  0.130  0.032
+other_only          0.136  0.225 -0.089  0.242  0.161  0.081  0.177  0.164  0.013
+own                 0.077  0.130 -0.053  0.183  0.100  0.083  0.099  0.070  0.029
+raw                 0.206  0.320 -0.114  0.367  0.302  0.065  0.259  0.268 -0.008
+shape               0.230  0.323 -0.093  0.376  0.296  0.080  0.281  0.274  0.007
+exit=0 2026-12-20T03:45:59+00:00
