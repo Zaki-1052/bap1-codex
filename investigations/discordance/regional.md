@@ -11,7 +11,7 @@
 
 | Measurement in the lowest and highest fifths of the quiet H2AK119ub map | Lowest 454 | Highest 454 | Rank correlation across all 2,270 |
 |---|---:|---:|---:|
-| Adult Δtotal modified CG, points | −0.39 | +0.63 | .570 |
+| Adult Δtotal modified CG, points | −0.385 | +0.625 | .570 |
 | Adult Δ5hmCG share, points | −0.30 | −0.66 | −.102 |
 | Adult Δprotected CAC, points | −0.27 | +0.82 | .460 |
 | Adult ΔMeCP2-GST rank, percentile points | −1.19 | +3.54 | .554 |
@@ -36,7 +36,7 @@ The change in total and in share correlate at .033. The two chemical quantities 
 
 ## What each measurement adds
 
-I trained on other chromosomes and asked how much each predictor set reduced squared error on the held chromosome. An increase of 0.01 in the table corresponds to one percent of observed bin-to-bin outcome variance. It is conditional on other variables and model choice. Removing one of two redundant measures can cost very little even when both are biologically relevant. “Activity” here combines H3K27ac, accessibility and several present and earlier nuclear RNA measurements. RNA is a subset of that group. H2AK119ub and acetylation groups include early and adult contrasts. PC1 includes P13 and adult. I retained average levels when excluding the response terms.
+I trained on other chromosomes and asked how much each predictor set reduced squared error on the held chromosome. An increase of 0.01 in the table corresponds to one percent of observed bin-to-bin outcome variance. It is conditional on other variables and model choice. Removing one of two redundant measures can cost very little even when both are biologically relevant. “Activity” here combines H3K27ac, accessibility and several present and earlier nuclear RNA measurements. RNA is a subset of that group. H2AK119ub and acetylation groups include early and adult contrasts. PC1 includes P13 and adult. Dropping a histone or compartment change retains its average level. Removing the RNA group removes abundances along with changes. The activity comparison removes those same RNA variables and the acetylation and accessibility changes.
 
 | Set added last | Total CG | 5hmCG share | Protected CAC |
 |---|---:|---:|---:|
@@ -59,7 +59,7 @@ I trained on other chromosomes and asked how much each predictor set reduced squ
 
 When measured CAC change enters the model, the extra information from the two H2AK119ub changes for total CG falls from **.0299 to .0024**. The chromosome omission ranges are [.0256, .0342] and [.0015, .0033]. The analogous nonlinear comparison is .0177 versus .0030. This happens both between and within megabases. Adding CAC last improves linear prediction for total by .0956 and for share by .0023. The [local four-group test](README.md#how-specific-is-the-flanking-association) shows a related attenuation when CAC changes are balanced. One possible explanation is an increased opportunity to methylate DNA in both contexts. Another is altered retention or representation of cells with different regional methylomes.
 
-A serious objection is that the two adult DNA assays share their sources. I used CAC in the four **male** pilots to predict total CG in **female** pools. The EM and WGBS pilots share the same four mice. Together their CAC estimates add .0246 [.0209, .0283] to total after all marks, .0008 [.0002, .0013] to share in 85,645 usable bins. The H2AK119ub increment for total falls from .0266 to .0154. The analogous pilot CC variables hardly change it (.0266). The less complete attenuation with pilot CAC could reflect its lower precision. The 5hmCG vs total distinction holds in the [same genes using sex and batch splits](chemistry.md#do-separate-dna-donors-give-a-similar-distinction). These are partly distinct animals, with only two pools per genotype in each female comparison, and both directions reuse the cohorts. [All estimates](results/disjoint_predictions.tsv) · [Chromosome values](results/disjoint_blocks.tsv.gz)
+A serious objection is that the two adult DNA assays share their sources. I used CAC in the four **male** pilots to predict total CG in **female** pools. The EM and WGBS pilots share the same four mice. Together their CAC estimates add .0246 [.0209, .0283] to total after all marks, .0008 [.0002, .0013] to share in 85,645 usable bins. The H2AK119ub increment for total falls from .0266 to .0154. The analogous pilot CC variables hardly change it (.0266). The less complete attenuation with pilot CAC could reflect its lower precision. The 5hmCG vs total distinction holds in the [same genes using sex and batch splits](chemistry.md#do-separate-dna-donors-give-a-similar-distinction). The four males and twelve females here are distinct animals. The female endpoint has two pools per genotype. H3K36 covariates include animals from both sexes in the second DNA batch. Reversing a comparison can reuse the same cohorts. [All estimates](results/disjoint_predictions.tsv) · [Chromosome values](results/disjoint_blocks.tsv.gz)
 
 The result argues against an explanation solely in terms of exchanging 5mC with 5hmC at fixed total. It neither establishes a causal role for non-CG methylation nor licenses replacing total CG with a recombinant affinity measurement. The [GST and non-CG study](../noncg/README.md) supports a contribution of protected CAC to GST binding, with important limits on specificity.
 

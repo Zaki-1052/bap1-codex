@@ -10,7 +10,7 @@
 | What happens when acetylation and ubiquitin responses separate? | The comparison below, [complete estimates](results/effects.tsv.gz) and [control and held-date diagnostics](results/held_summary.tsv) |
 | Can DNA lose modification at the center of a gaining region? | [Exceptions and normal development](cores.md) · [Seven reference profiles](../../reviews/synthesis_maturation/README.md) |
 | Where do normal features and other histone marks improve the prediction? | [Chromatin context](context.md) |
-| Are the 25 kb and 1 Mb changes related? | [Nuclear RNA, other marks and DNA](regional.md) |
+| Are the 25 kb and 1 Mb changes related? | [Nuclear RNA, other marks and DNA](regional.md) · [Sensitivity to measurement error](precision.md) |
 | What does a gene-body rise in 5mCG mean? | [Chemical composition and peaks in the same genes](chemistry.md) |
 
 All genotype differences below are mutant minus control in mouse Math1-Cre cerebellum. DNA differences are percentage points. One evoC pool of three mice is one observation. Each age has four pools per genotype. The adult EM-seq pools use those same 24 mice. Bulk preparations are enriched for granule nuclei. The two observed ages belong to different cohorts and processing series. Repeated assignment of the same libraries to different roles tests sensitivity without adding replication.

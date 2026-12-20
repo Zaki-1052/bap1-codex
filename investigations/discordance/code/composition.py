@@ -65,8 +65,8 @@ def avg(z,name,which=(0,1,2,3)):
     return z[[name+str(i) for i in which]].mean(axis=1,skipna=False).to_numpy()
 
 def categorical(z,unit):
-    sets={'all':z.defined,'legacy_opposing':z.oppose&z.defined,'all_clean':z.defined&z.clean_v2,
-          'opposing':z.oppose&z.defined&z.clean_v2, 'depth':z.strong&z.clean_v2}
+    sets={'all':pd.Series(True,index=z.index),'legacy_opposing':z.oppose,'all_clean':z.clean_v2,
+          'opposing':z.oppose&z.clean_v2, 'depth':z.strong&z.clean_v2}
     if unit=='genes':
         sets.update(short=z.width.lt(10000),long=z.width.ge(50000),long_clear=z.width.ge(50000)&z.isolated)
     else:
@@ -75,9 +75,6 @@ def categorical(z,unit):
             sets[k+'_depth']=sets[k]&z.strong
     for k,use in sets.items():
         if k not in ['all','legacy_opposing']:use=use&z.clean_v2
-        if k=='all':use=pd.Series(True,index=z.index)
-        if k=='legacy_opposing':use=z.oppose
-        if k=='opposing':use=z.oppose&z.clean_v2
         yield k,z.loc[use&z.defined],int(use.sum())
 
 def values(z,test):

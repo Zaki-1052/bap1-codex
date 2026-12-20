@@ -1,0 +1,89 @@
+2026-12-20T03:19:47+00:00
+bash code/run.sh denominator_check code/composition.py 
+b6faeab88ef8cd954a41478b4f00a15f2bd6d65a70f72dcb12c8f03219635851  code/activity_error.py
+1e8cddb5fe82b1c22caea9877df95526f1a0ebd82526deb077fc6470467e97f5  code/activity_inputs.py
+a1eea786161ded7c8b2c438aa434cd5ee94f6f5e54add034c97e7b2577aa2bb3  code/balance.py
+b14e488f773a31871702872e716ff9bacdd8eae6c1b51cc0f88b091730fd3b3b  code/cac_balance.py
+fd5e44954b140dfdf2dbf92c7864ac6636b4d662e090860e5816a92d84e20ac8  code/check_pilots.py
+5fd8e5d7cb6c2d303bd76d8b1605e82e21c20a16c879c44deab519f78519829e  code/collate_marks.py
+9944bf143d76594908603656368d4288ab703e91c600c1f2645a98ebbf1d7eaa  code/composition.py
+f4dec6d85c2a24cc11727768f7d12395ac72ac109176c4349e8d0717439ac660  code/context_data.py
+0803ccd0ed2c4290f7ac2962ce8c22f89050fc13c840ce524103a18ed227ab73  code/context_model.py
+9c016e73830f24a4e622c78b8d50d28feeb11ef1e10c7ba116165befac02c0ec  code/context_readout.py
+b9f14847135811c7c25acb70dcd385e05d64f9294603f93fc1144797900a94ba  code/date_precision.py
+f631cb2bc4e0c9d3695bd31875a68a0088ddc88d4c9d90d8226de7e83e7fa19b  code/describe.py
+d65bb870ddfdef1aa2512f6f625112e30c56fb48031bbd01be3160143b6e0bf9  code/disjoint.py
+98e353c83b1d5c899ecb7ea8da01a6b7e92289b3deb3697ab676f1e5a349f6bb  code/dynamic_range.py
+55cdf886ccc6367f9fcae61428778f56046dea3ebe54a7b84ec994853238e3c4  code/estimate.py
+e422dcbede79c17b5e7a8fb281baf70fd54ffa76121933e954fbf7ad50ceb33f  code/extract_ch.py
+c64d6b7cf56cd92ecf3aac4cd030b11de048ffa62570a057b0692f248682c1b9  code/map_test.py
+fbdf2f99817ebb48e718ce925a45057670c423d8390a83c90d8a798b55ffdd5a  code/mark_ratios.py
+df52e600ca181176e2478fd4cffbf4b9a9e03cf4d3a39c3665195e17d6167b71  code/marks.py
+89841c0d3f092f30d05ce4ef3ddc455e22eea30a19b0b1132e902b3b1ed08a59  code/measure.py
+bebb79ce3045e784743afa762d0a3080bc847fa92213e936b3f6031f4e4e2289  code/overlap.py
+42f2d3684e4ac5c9a48d10744c2b63e96ef2d0a37180e23d117be233d022e1f2  code/paired_chemistry.py
+7b3601a4219302d3d2a0b9f5f31d64e083c59fcbf837e7b448f7127d6d69b1d5  code/panels.py
+b48563917c934aa1e89fc6ae83a95d0c075cab979ae2e9d5988098b732986a68  code/pilot_ch.py
+c50e6153c9c1be7265ab60f170722fd84b3adefd207b7e98538013bf38d98dcd  code/profiles.py
+38e63ef8077625826cca9e6ec1e4b034a060bc088f839cc80c6eedc366b785ab  code/regional_data.py
+40da7518d88be82d95e56443e1c4e76ca90c0dc49802f62ae5e329a252fc6f9a  code/regional_model.py
+d2eab4a58ea43eda6cdb9ea85f22855f5a8e83947db10ad6b9bc1c353b781284  code/regions.py
+d8432017e99f6dcf3621c019765d8a5957bfa8a279285066c1000c802c2875c3  code/same_gene.py
+81224d6f8d22e0aa8ec6713d6ce7012ba8349f0571183b5b5b337fcf37c608cb  code/tree_recovery.py
+e533291d4230e679cd05d327000386da49eb7cb709a30511f785685c929e7823  code/weight.py
+45b5f0bc89cabb1ad2badc3e107f0c20449e4903863f074bda8938d4fba07db2  code/window_check.py
+820ff37921a3bc00fe583a94b745e539694c18eca9a8cdcc83c4759d439b1f95  code/within_control.py
+9e44201c3f71e3cf2841557f804f554793f3957779a71a7a342e9cf86ff3757e  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas 2.3.3
+numpy 2.3.5
+scipy 1.18.1
+scikit-learn 1.10.0
+pyBigWig 0.3.30
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+read genes 20109 20031 18365
+read peaks 40497 40239 39990
+metric                                  H      M      S      T  amount  composition   cross  joint_M_amount  joint_M_composition  sex_amount  sex_composition     sq_M  sq_amount  sq_composition
+unit  group           before n                                                                                                                                                                   
+genes all             20109  20031 -0.997  0.878 -0.120 -0.120  -0.171        1.049   1.675           2.893                4.690       1.929            3.886    7.583      2.056           3.853
+      all_clean       18365  18306 -1.010  0.899 -0.111 -0.112  -0.165        1.064   1.726           2.972                4.767       1.970            3.945    7.738      2.109           3.903
+      depth           17583  17583 -1.041  0.954 -0.087 -0.088  -0.144        1.098   1.737           2.709                4.907       1.773            4.045    7.616      1.841           4.039
+      legacy_opposing 5559   5559  -2.771  3.600  0.830  0.829   0.585        3.015   5.196           4.075               13.355       1.450           10.754   17.430      1.477          10.757
+      long            3987   3987  -1.202  1.212  0.010  0.008  -0.046        1.258   1.585           1.807                5.851       1.004            5.044    7.657      1.014           5.058
+      long_clear      3171   3171  -1.148  1.159  0.011  0.009  -0.047        1.206   1.630           1.842                5.861       1.008            5.030    7.703      1.027           5.046
+      opposing        5111   5111  -2.779  3.625  0.846  0.846   0.598        3.027   5.269           4.108               13.433       1.451           10.800   17.541      1.474          10.799
+      short           6333   6275  -0.707  0.433 -0.274 -0.274  -0.310        0.743   2.058           4.899                4.079       3.492            3.169    8.978      3.870           3.050
+peaks Down            4916   4893  -0.130 -1.169 -1.298 -1.302  -0.996       -0.172   1.350           7.090                4.312       6.384            3.501   11.402      6.415           3.637
+      Down_depth      4162   4162  -0.089 -1.178 -1.267 -1.272  -0.993       -0.185   1.549           7.002                4.589       6.292            3.828   11.591      6.228           3.815
+      Invariant       18916  18717  0.075 -0.154 -0.079 -0.081  -0.220        0.066   3.239           9.528                6.893       7.947            5.284   16.420      7.908           5.273
+      Invariant_depth 16182  16182  0.058 -0.216 -0.158 -0.160  -0.254        0.038   3.257           9.332                7.162       7.698            5.505   16.494      7.704           5.534
+      Up              16158  16127  0.598  2.524  3.122  3.128   1.822        0.702  11.243          21.186               16.263      15.557           10.589   37.449     15.565          10.642
+      Up_depth        14246  14246  0.507  2.451  2.958  2.963   1.755        0.696  11.302          20.149               16.431      14.491           10.673   36.580     14.498          10.780
+      all             40497  40239  0.257  0.815  1.072  1.074   0.512        0.303   6.350          14.082               10.480      10.917            7.276   24.562     10.907           7.305
+      all_clean       39990  39737  0.262  0.808  1.070  1.071   0.513        0.295   6.255          13.959               10.378      10.843            7.217   24.337     10.832           7.251
+      depth           34590  34590  0.225  0.766  0.992  0.993   0.484        0.282   6.364          13.507               10.670      10.327            7.432   24.177     10.325           7.488
+      legacy_opposing 1471   1470  -6.188  9.559  3.371  3.370   2.218        7.341  39.584          29.168               81.727       9.433           61.761  110.896      9.376          61.935
+      opposing        1442   1441  -6.158  9.497  3.338  3.336   2.199        7.297  38.991          28.729               80.674       9.273           60.904  109.402      9.233          61.178
+metric                                      F      H      M      S      T  amount  composition
+unit  group      training n     tested                                                        
+genes all_clean  0,2      9962  18306  -2.370 -1.692  2.025  0.332  0.327   0.186        1.838
+                 1,3      9196  18306  -2.975 -2.165  2.534  0.369  0.372   0.218        2.316
+      long       0,2      2345  3987   -2.651 -2.065  2.472  0.408  0.403   0.248        2.224
+                 1,3      2244  3987   -3.180 -2.524  2.845  0.321  0.323   0.182        2.663
+      long_clear 0,2      1797  3171   -2.682 -2.087  2.528  0.442  0.436   0.273        2.256
+                 1,3      1717  3171   -3.225 -2.560  2.912  0.352  0.354   0.204        2.708
+      short      0,2      2728  6275   -2.232 -1.320  1.609  0.289  0.283   0.126        1.483
+                 1,3      2477  6275   -2.808 -1.697  2.150  0.453  0.458   0.264        1.886
+peaks Down       0,2      1104  4893   -1.625 -1.237  1.142 -0.095 -0.109  -0.157        1.299
+                 1,3      1058  4893   -2.249 -1.731  1.196 -0.535 -0.536  -0.427        1.622
+      Invariant  0,2      5397  18717  -2.428 -1.118  2.256  1.137  1.137   0.631        1.624
+                 1,3      4953  18717  -2.976 -1.616  2.421  0.805  0.808   0.424        1.997
+      Up         0,2      5706  16127  -3.729 -1.402  4.867  3.465  3.468   2.208        2.660
+                 1,3      5315  16127  -4.116 -1.778  5.019  3.242  3.246   2.067        2.952
+      all_clean  0,2      12207 39737  -2.963 -1.262  3.376  2.114  2.114   1.297        2.079
+                 1,3      11326 39737  -3.443 -1.702  3.526  1.823  1.826   1.116        2.410
+exit=0 2026-12-20T03:19:54+00:00
