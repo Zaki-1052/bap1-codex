@@ -707,3 +707,9 @@ All units checked existing results after their outcomes were known. Numbers comp
 - **Preparation check.** The 260522 RING1B controls reach bivalent 1.53 and 1.13 (Spearman 0.86 and 0.54 with the 260810 profile). Fails.
 - **Method positive control.** The same code on the three 260810 RING1B control base tracks gives domains 7.60–10.39 and bivalent 23.25–28.38, matching the fragment-based 7.2–9.4 and 21.6–26.4. The flat profiles therefore belong to the 260522 tracks, not to the pipeline.
 - **Consequences.** No genotype contrast was computed (P1, P2 and P4 untested). H2AK119ub-dependent PRC2 recruitment remains untested in these data. A3's two partly separable associations stand unchanged. The lab should not use these tracks as occupancy data; a repeat with an IgG per genotype is the test.
+
+# Phase 2 · Biological synthesis
+
+## S1. What happens to DNA when the chromatin changes separate?
+
+[Decision and predictions before extraction](../investigations/discordance/plan.md). Fable proposed the Opus groups. We already knew their withheld chromatin measurements, opposite DNA directions in selected normally gaining windows and broader links to H2AK119ub, RNA and compartments. Test whether focal and outer DNA changes separate on the same support. Include the original matched windows and a separate selection of RING1B summits from the same experiments. Treat measurement of CAC as secondary. New regional comparisons use uncapped intervals unless the hypothesis concerns a specified position inside or outside them.

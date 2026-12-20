@@ -1,6 +1,6 @@
 # Phase 2 · Scientific synthesis
 
-**December 20, 2026 at 01:58 UTC.** Current primary `01a29126-8521-72c0-8935-280a1e38566e`. [Assignment](setup/phase-2/request.source.md) · [Working synthesis](SYNTHESIS.md) · [Backlog](CONTINUATION.md) · [Handover](memory/communications.md#phase-2-handover). Active, before wrap-up. The weekly reading was 99% at startup. Enter wrap-up when 40% or less remains. Reading Astra, Opus, both audits, Fable and the underlying evidence. No inherited work running, no delegates yet, no pending requests.
+**December 20, 2026 at 02:02 UTC.** Current primary `01a29126-8521-72c0-8935-280a1e38566e`. [Assignment](setup/phase-2/request.source.md) · [Working synthesis](SYNTHESIS.md) · [Backlog](CONTINUATION.md) · [Handover](memory/communications.md#phase-2-handover). Active, before wrap-up. The weekly reading was 99% at startup. Enter wrap-up when 40% or less remains. Reading Astra, Opus, both audits, Fable and the underlying evidence. The [discordant chromatin comparison](investigations/discordance/plan.md) is in preparation. [Three reviewers](memory/delegates.md#phase-2-initial-focused-checks) are examining developmental contrasts, 3D organization and biochemical evidence. No open user request for inputs.
 
 ---
 

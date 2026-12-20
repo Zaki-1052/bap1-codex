@@ -116,3 +116,11 @@ All three follow-up reviews have returned. I verified the evidence linked below 
 * [Versions](../reviews/paper_versions/README.md), `01a28d5c-073f-7720-9db9-70e3f8387ba4`. The two older Illustrator panels are recognizably different from the current outputs. I inspected both previews and the two current PNGs, traced the current notebook cells and checked the data tables against 51 candidate exports and the reviewer's SVG comparison. This prompted the explicit request for the local artwork in the forwardable note.
 * [Statistical critique](../reviews/paper_null_critique/README.md), `01a28d5c-393e-75c1-85a4-5983f03b0d3a`. I agree that the within-assay and spatial hypotheses differ. I independently recovered the exact two H3K27ac expectations and four same-chromosome and pooled alternatives using [R](../paper/check.R). [Laboratory sequence order](../logs/paper_order.log) explains the difference in containment counts. I kept the special case of correct H3K27ac loss label counts in the technical report.
 * [Supplement](../reviews/paper_supplement/README.md), `01a28d5c-8e02-7e60-85ee-60866df612b9`. I examined the replay, the 32 cells and the patch. The S1 stage was later fixed on the lab server. I confirmed identity with the tested change and reran the new unmodified scripts in [private scratch](../logs/paper_live_staging.log). The original S1 overlap numbers are unchanged. The [uncapped comparison](../paper/fullpeaks/compared_with_cap.tsv) covers all 24 P12 chromatin cells.
+
+## Phase 2 · Initial focused checks
+
+Primary thread `01a29126-8521-72c0-8935-280a1e38566e`. New delegates have distinct output directories and no authority to contact Zara or edit the live records. The spawn interface returned paths, not thread UUIDs. Check for IDs at handoff.
+
+* `/root/activity` reviews held-control predictions of the proportional H3K27ac account. [Design](../reviews/synthesis_activity/decision.md).
+* `/root/contact` checks the changed Hi-C versions and whether cis and trans contact changes separate at the same externally defined regions.
+* `/root/literature` evaluates primary mechanistic evidence for reader specificity, catalytic output and reciprocal targeting.
