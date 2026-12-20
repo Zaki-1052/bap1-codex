@@ -1,8 +1,10 @@
 # Phase 2 · Scientific synthesis and delivery in progress
 
-December 20, 2026 at 04:28 UTC. Primary Astra `01a29126-8521-72c0-8935-280a1e38566e`, following first Astra `01a2892e-247f-7590-a929-97837dfa3737` and Opus `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. [Assignment](setup/phase-2/request.source.md) · [Current synthesis](SYNTHESIS.md) · [Manuscript decisions](synthesis/papers.md) · [Figures and checks](synthesis/README.md) · [Remaining steps](CONTINUATION.md). The weekly log showed 87% remaining at 04:21 UTC. Active before wrap-up. Start wrap-up at 40% or below.
+December 20, 2026 at 04:32 UTC. Primary Astra `01a29126-8521-72c0-8935-280a1e38566e`, following first Astra `01a2892e-247f-7590-a929-97837dfa3737` and Opus `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. [Assignment](setup/phase-2/request.source.md) · [Current synthesis](SYNTHESIS.md) · [Manuscript decisions](synthesis/papers.md) · [Figures and checks](synthesis/README.md) · [Remaining steps](CONTINUATION.md). The weekly log showed 87% remaining at 04:21 UTC. Active before wrap-up. Start wrap-up at 40% or below.
 
 [Gene continuity and Hi-C](investigations/gene_contacts/README.md) and [DNA at two scales](investigations/gene_contacts/activity.md) give the new integrated evidence. All science jobs, eight delegated reviews and both restricted critiques have finished. [Current synthesis checkpoint](memory/handoffs/phase_two_synthesis.md) · [Version change in Figure 2E](synthesis/hic/README.md) · [Communications](memory/communications.md#phase-2-handover). None of the lab files changed through this work. A first draft and all four integrated figures are saved in revision `2029b69`. Complete final editorial checks, reader, printable summary and private handoff. No outstanding request for information or permissions.
+
+**Current check, 04:32 UTC.** Rereading the DNA tables raised a consequential question for the synthesis. [S12](investigations/gene_contacts/scale_plan.md) tests whether the normal 5hmCG difference narrows across genes but widens within them under one acetylation ranking. The existing S10 figures alone cannot establish this. Primary Astra, no new delegate. The earlier tasks have completed through S11. Editorial review, reader, printable summary and handoff follow this check. Weekly reading 87%, active before wrap-up.
 
 ---
 

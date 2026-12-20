@@ -1,12 +1,14 @@
 # Phase 2 · Current tasks
 
-December 20, 2026 at 04:28 UTC. Primary Astra `01a29126-8521-72c0-8935-280a1e38566e`, following first Astra `01a2892e-247f-7590-a929-97837dfa3737` and Opus `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. [User message](setup/phase-2/request.source.md) · [Active brief](setup/phase-2/astra-synthesis.source.md) · [Working report](SYNTHESIS.md). **Read the [latest checkpoint](memory/handoffs/phase_two_synthesis.md) before resuming.** Scientific work through S11 is in `2029b69`. All eight reviewers and both Claude consultations have returned. No job or competing writer.
+December 20, 2026 at 04:32 UTC. Primary Astra `01a29126-8521-72c0-8935-280a1e38566e`, following first Astra `01a2892e-247f-7590-a929-97837dfa3737` and Opus `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. [User message](setup/phase-2/request.source.md) · [Active brief](setup/phase-2/astra-synthesis.source.md) · [Working report](SYNTHESIS.md). **Read the [latest checkpoint](memory/handoffs/phase_two_synthesis.md) before resuming.** Scientific work through S11 is in `2029b69`. All eight reviewers and both Claude consultations have returned. No job or competing writer.
 
 Wrap-up has **not** begun. The actual weekly log work/context-events/weekly/01a29126-8521-72c0-8935-280a1e38566e.jsonl showed 87% remaining at 04:21. At 40% or lower follow PHASE_2.md, aiming to retain 30–40%. Never estimate usage from context. No need to spend to the threshold.
 
 1. Review [SYNTHESIS](SYNTHESIS.md) and [papers](synthesis/papers.md) critically. Keep Phase 1 and Opus reports distinct. Check changing lab versions proportionately, without monitoring the lab. [Latest 2E](synthesis/hic/README.md) was [reported privately](memory/communications.md#phase-2-handover) at 04:24 UTC. No other outstanding question.
 2. Make a printable lab summary and accessible local reader alongside the primary Markdown. Preserve existing versions and integrate the [four verified figures](synthesis/README.md) and key reviewer evidence.
 3. Update the overview, reproduction and recovery records. Check all new links, artifacts and relevant calculations in a separate clean copy. Preserve local revision and deliver to Zara in the one verified private Slack DM and the primary session.
+
+**Current check, 04:32 UTC.** Rereading the DNA tables raised a consequential question for the synthesis. [S12](investigations/gene_contacts/scale_plan.md) tests whether the normal 5hmCG difference narrows across genes but widens within them under one acetylation ranking. The existing S10 figures alone cannot establish this. Primary Astra, no new delegate. The earlier tasks have completed through S11. Editorial review, reader, printable summary and handoff follow this check. Weekly reading 87%, active before wrap-up.
 
 ---
 

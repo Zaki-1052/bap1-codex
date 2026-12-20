@@ -780,3 +780,7 @@ Earlier lab results and Fable suggested both a loss of long contacts and an incr
 ## S11. Does the new Hi-C 2E source preserve the previous width assessment?
 
 Live source comparison found changes in four of the 86 earlier Hi-C source records. The lab had replaced the primary 2E spatial analysis with a tested-universe label shuffle. The shared staging now makes 2E subject to the annotation-versus-full-interval issue too. [Version-specific results and reproduction](../synthesis/hic/README.md). The 24 label-shuffle calls reproduce using annotation widths. The H2AK119ub-loss versus stronger loop result changes from q .04569 to .45916 on full peaks. The gain versus stronger loop sign crosses zero without statistical resolution. The other 22 calls and directions hold. This check entered late because of a source change. It does not affect the direct contact or gene analysis.
+
+## S12. Does the normal 5hmCG difference narrow at both scales?
+
+[Decision and prior exposure](../investigations/gene_contacts/scale_plan.md). The same-gene high-versus-low external acetylation contrast is already 4.811 points in adult control 5hmCG. Its increase by .352 point despite a .621 point reduction of the share contrast prompted a new test during the scientific review. Compare gene averages with positions in those genes on the same reference rankings, test the compression explanation directly and check an additional reference. This is a targeted challenge to the central interpretation, not a new cohort.

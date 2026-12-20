@@ -8,6 +8,8 @@ December 20, 2026 at 03:54 UTC. Primary `01a29126-8521-72c0-8935-280a1e38566e` h
 
 * [Gene and contact ranking](../investigations/gene_contacts/README.md) · [Analysis at matched scale](../investigations/gene_contacts/activity.md) · [Final restricted opinion and assessment](../reviews/synthesis_final_critique/assessment.md) · [Newer Hi-C check](../synthesis/hic/README.md) · [All integrated figures and checks](../synthesis/README.md). No outstanding job. Finish editorial review, visual summary, local reader and private handoff.
 
+**Current check, 04:32 UTC.** Rereading the DNA tables raised a consequential question for the synthesis. [S12](../investigations/gene_contacts/scale_plan.md) tests whether the normal 5hmCG difference narrows across genes but widens within them under one acetylation ranking. The existing S10 figures alone cannot establish this. Primary Astra, no new delegate. The earlier tasks have completed through S11. Editorial review, reader, printable summary and handoff follow this check. Weekly reading 87%, active before wrap-up.
+
 ---
 
 ## Historical handoff before Phase 2
