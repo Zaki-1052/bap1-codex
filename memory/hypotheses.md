@@ -784,3 +784,5 @@ Live source comparison found changes in four of the 86 earlier Hi-C source recor
 ## S12. Does the normal 5hmCG difference narrow at both scales?
 
 [Decision and prior exposure](../investigations/gene_contacts/scale_plan.md). The same-gene high-versus-low external acetylation contrast is already 4.811 points in adult control 5hmCG. Its increase by .352 point despite a .621 point reduction of the share contrast prompted a new test during the scientific review. Compare gene averages with positions in those genes on the same reference rankings, test the compression explanation directly and check an additional reference. This is a targeted challenge to the central interpretation, not a new cohort.
+
+**S12 initial result.** On Zhao nominal P20 H3K27ac rankings, the adult gap in the fraction of all CGs carrying 5hmC narrows by 2.685 points across genes but widens by 0.352 within. The 5hmCG *share* narrows at both scales. The [two-scale challenge](../investigations/gene_contacts/scale_plan.md#qualifications-to-test-after-reading-the-first-results) now needs the distribution across genes and a joint compression test before interpretation.

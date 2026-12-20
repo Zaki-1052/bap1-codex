@@ -1,0 +1,72 @@
+Sun Dec 20 04:42:44 UTC 2026
+Running verify
+f8f16f962088d40f8b049a8f824a7d23d129bbe8a3ee567c74b8a443cfa4b90b  research/reviews/synthesis_scale_check/verify.py
+1bff313cde661d29904219f3777548e4441590dfef11f1114b683b763b3ea664  research/reviews/synthesis_scale_check/qualify.py
+5bb4b1f69521416488120e94b3e7b29958dc309f040a851c3024d3536ec7aa48  research/reviews/synthesis_scale_check/replay.sh
+research/reviews/synthesis_scale_check/verify.py
+Python 3.12.16 numpy 2.3.5 pandas 2.3.3 pyarrow 20.0.0 scipy 1.18.1
+Transport test with all slopes on a small example: -1.0 0.29999999999999993
+all ac20 62567 2922
+all P21ratio 62567 2922
+all P21_input 62567 2922
+all P21_IP 62567 2922
+shared ac20 62567 2922
+shared P21ratio 62567 2922
+many_CGs ac20 54513 2756
+many_CGs P21ratio 54513 2756
+interior ac20 51041 2211
+interior P21ratio 51041 2211
+long ac20 41485 966
+long P21ratio 41485 966
+  table     measure  values  max_absolute_error
+weights      within  250268        0.000000e+00
+weights     between  250268        0.000000e+00
+ levels       level    9600        5.556444e-12
+changes    estimate    1800        7.913670e-13
+changes   sample_lo    1800        5.879741e-13
+changes   sample_hi    1800        6.039613e-13
+changes          df    1800        1.440625e-12
+changes      amount     360        4.864997e-13
+changes composition     360        4.958256e-13
+ bounds     control     144        4.948930e-12
+ bounds      mutant     144        4.321876e-12
+ bounds     mut_min     144        4.710898e-12
+ bounds     mut_max     144        4.982681e-12
+ bounds  pooled_low     144        4.883205e-12
+ bounds pooled_high     144        5.096368e-12
+ bounds     min_low     144        3.323564e-12
+ bounds    max_high     144        4.929390e-12
+ bounds    low_mean     144        1.646683e-12
+ bounds   high_mean     144        4.741096e-12
+ bounds       low_1     144        3.527845e-12
+ bounds       low_2     144        4.401812e-12
+ bounds       low_3     144        3.655742e-12
+ bounds       low_4     144        4.632739e-12
+ bounds      high_1     144        4.929390e-12
+ bounds      high_2     144        5.503153e-12
+ bounds      high_3     144        5.282885e-12
+ bounds      high_4     144        4.764189e-12
+Verified 250268 bin assignments, 9600 library values, 1800 effects, 144 ranges.
+	Command being timed: "/data2/codex/work/environments/astra/bin/python research/reviews/synthesis_scale_check/verify.py"
+	User time (seconds): 7.76
+	System time (seconds): 0.74
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 577576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 158679
+	Voluntary context switches: 117
+	Involuntary context switches: 50
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

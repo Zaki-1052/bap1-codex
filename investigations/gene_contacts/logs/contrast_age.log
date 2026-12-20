@@ -1,0 +1,105 @@
+2026-12-20T04:35:44+00:00
+bash code/run.sh contrast_age code/scale_change.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7  code/mutant.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+d0e5d745f8cb105652959fc8e0ce250e0231b72aa27b7f9dc3b8fe5ac6fa6cbf  code/scale_change.py
+4ed809f10a61f3a93a7e5d4aa4b04d0d2a844d25bef3a01c5965edbc7cc6b07b  code/secondary.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+{'scope': 'all', 'reference': 'ac20'} 62567 2922
+{'scope': 'all', 'reference': 'ac14'} 62567 2922
+{'scope': 'all', 'reference': 'ac10'} 62567 2922
+{'scope': 'all', 'reference': 'P21ratio'} 62567 2922
+{'scope': 'all', 'reference': 'P21_IP'} 62567 2922
+{'scope': 'all', 'reference': 'P21_input'} 62567 2922
+{'scope': 'all', 'reference': 'P7ratio'} 62567 2922
+{'scope': 'all', 'reference': 'P7_input'} 62567 2922
+{'scope': 'all', 'reference': 'c_adult_ac'} 62567 2922
+{'scope': 'shared', 'reference': 'ac20'} 62567 2922
+{'scope': 'shared', 'reference': 'P21ratio'} 62567 2922
+{'scope': 'long', 'reference': 'ac20'} 41485 966
+{'scope': 'long', 'reference': 'P21ratio'} 41485 966
+{'scope': 'many_CGs', 'reference': 'ac20'} 54513 2756
+{'scope': 'many_CGs', 'reference': 'P21ratio'} 54513 2756
+{'scope': 'interior', 'reference': 'ac20'} 51041 2211
+{'scope': 'interior', 'reference': 'P21ratio'} 51041 2211
+stage                                     P12   adult interaction     P12   adult interaction     P12   adult interaction
+mark                                        H       H           H       T       T           T       F       F           F
+reference  scale                genes                                                                                    
+P21_IP     between              1168  -0.2970 -1.8935     -1.5964  0.1081  1.4933      1.3852 -0.4394 -3.1498     -2.7104
+           within               2922  -0.0175  0.3363      0.3538  0.0895  0.8562      0.7667 -0.0312 -0.2262     -0.1950
+           within_minus_between 2922   0.2796  2.2298      1.9503 -0.0186 -0.6371     -0.6185  0.4082  2.9236      2.5154
+P21_input  between              1168  -0.0458 -0.5693     -0.5236  0.0432  0.0649      0.0216 -0.0838 -0.5839     -0.5001
+           within               2922   0.0292  0.0294      0.0002  0.0067  0.0402      0.0335  0.0407  0.0117     -0.0290
+           within_minus_between 2922   0.0750  0.5987      0.5238 -0.0365 -0.0247      0.0119  0.1244  0.5956      0.4712
+P21ratio   between              1168  -0.2564 -1.6039     -1.3475  0.0555  1.3890      1.3335 -0.3734 -2.8035     -2.4301
+           within               2922  -0.0065  0.3081      0.3146  0.0768  0.7382      0.6615 -0.0258 -0.1867     -0.1609
+           within_minus_between 2922   0.2499  1.9119      1.6621  0.0213 -0.6507     -0.6720  0.3476  2.6168      2.2692
+P7_input   between              1168  -0.0999 -1.2948     -1.1949  0.0730  0.3068      0.2338 -0.1685 -1.5481     -1.3796
+           within               2922   0.0021  0.0324      0.0303  0.0634  0.2089      0.1456  0.0010 -0.0707     -0.0716
+           within_minus_between 2922   0.1020  1.3272      1.2252 -0.0096 -0.0979     -0.0882  0.1695  1.4775      1.3080
+P7ratio    between              1168   0.0102 -0.2769     -0.2871 -0.3019  0.5978      0.8997  0.1236 -0.9520     -1.0756
+           within               2922   0.0398  0.2556      0.2159  0.0534  0.2830      0.2296  0.0652  0.0131     -0.0521
+           within_minus_between 2922   0.0296  0.5325      0.5030  0.3553 -0.3149     -0.6701 -0.0584  0.9651      1.0235
+ac10       between              1168  -0.2276 -1.5959     -1.3683  0.0831  1.7091      1.6260 -0.2813 -2.9497     -2.6684
+           within               2922   0.0454  0.5295      0.4841  0.2508  1.3493      1.0986  0.0950 -0.1996     -0.2945
+           within_minus_between 2922   0.2731  2.1254      1.8524  0.1676 -0.3598     -0.5274  0.3762  2.7502      2.3739
+ac14       between              1168  -0.3219 -2.5046     -2.1827 -0.0329  2.0292      2.0621 -0.4066 -4.2159     -3.8093
+           within               2922  -0.0054  0.4002      0.4056  0.1945  1.5860      1.3914  0.0124 -0.4975     -0.5100
+           within_minus_between 2922   0.3165  2.9048      2.5883  0.2274 -0.4432     -0.6707  0.4190  3.7183      3.2993
+ac20       between              1168  -0.3070 -2.6847     -2.3777 -0.1501  1.9015      2.0516 -0.3627 -4.4105     -4.0478
+           within               2922  -0.0123  0.3523      0.3647  0.1113  1.7184      1.6071  0.0136 -0.6208     -0.6344
+           within_minus_between 2922   0.2947  3.0370      2.7424  0.2614 -0.1831     -0.4445  0.3763  3.7897      3.4134
+c_adult_ac between              1168  -0.1518 -2.2613     -2.1096 -0.3367  1.5223      1.8590 -0.0890 -3.7252     -3.6362
+           within               2922   0.0135  0.4064      0.3929  0.0328  1.4064      1.3736  0.0923 -0.4348     -0.5271
+           within_minus_between 2922   0.1653  2.6678      2.5025  0.3695 -0.1159     -0.4854  0.1813  3.2903      3.1091
+scope reference                scale statistic  bins  genes mark       stage  estimate  sample_lo  sample_hi     df  amount  composition
+  all      ac20               within  contrast 22684   2922    H         P12   -0.0123    -0.1229     0.0983 5.0000  0.0027      -0.0150
+  all      ac20               within  contrast 22684   2922    H       adult    0.3523     0.3058     0.3989 3.0000  0.5948      -0.2425
+  all      ac20               within  contrast 22684   2922    H interaction    0.3647     0.2539     0.4754 6.0890  0.5921      -0.2275
+  all      ac20               within     slope 62567   2922    H         P12   -0.0123    -0.1046     0.0799 5.0000  0.0323      -0.0446
+  all      ac20               within     slope 62567   2922    H       adult    0.9451     0.8444     1.0458 3.0000  1.0981      -0.1530
+  all      ac20               within     slope 62567   2922    H interaction    0.9575     0.8468     1.0681 7.8694  1.0659      -0.1084
+  all      ac20              between  contrast 26254   1168    H         P12   -0.3070    -0.5535    -0.0604 5.0000 -0.0261      -0.2809
+  all      ac20              between  contrast 26254   1168    H       adult   -2.6847    -3.0971    -2.2723 3.0000  0.7118      -3.3965
+  all      ac20              between  contrast 26254   1168    H interaction   -2.3777    -2.7708    -1.9847 6.0910  0.7379      -3.1156
+  all      ac20              between     slope 62567   2922    H         P12   -0.2117    -0.4518     0.0283 5.0000 -0.0313      -0.1805
+  all      ac20              between     slope 62567   2922    H       adult   -1.3931    -1.6235    -1.1628 3.0000  0.9006      -2.2938
+  all      ac20              between     slope 62567   2922    H interaction   -1.1814    -1.4538    -0.9089 8.0000  0.9319      -2.1133
+  all      ac20 within_minus_between  contrast 39404   2922    H         P12    0.2947     0.1504     0.4389 5.0000  0.0288       0.2659
+  all      ac20 within_minus_between  contrast 39404   2922    H       adult    3.0370     2.5781     3.4959 3.0000 -0.1170       3.1540
+  all      ac20 within_minus_between  contrast 39404   2922    H interaction    2.7424     2.3094     3.1753 3.9231 -0.1458       2.8882
+  all      ac20 within_minus_between     slope 62567   2922    H         P12    0.1994     0.0401     0.3587 5.0000  0.0635       0.1359
+  all      ac20 within_minus_between     slope 62567   2922    H       adult    2.3383     2.0129     2.6636 3.0000  0.1975       2.1408
+  all      ac20 within_minus_between     slope 62567   2922    H interaction    2.1388     1.8349     2.4428 5.1896  0.1340       2.0049
+scope  reference  scale statistic  bins  genes mark stage  control  mutant  mut_min  mut_max  pooled_low  pooled_high  min_low  max_high  low_mean  high_mean   low_1   low_2   low_3   low_4  high_1  high_2  high_3  high_4
+  all       ac20 within  contrast 22684   2922    H adult   4.8112  5.1636   5.1324   5.2049     -0.0009       4.8121  -0.0006    4.8264   -0.0005     4.8117 -0.0006 -0.0003 -0.0006 -0.0003  4.8145  4.8264  4.7931  4.8127
+  all       ac14 within  contrast 22684   2922    H adult   4.4587  4.8589   4.8108   4.9213     -0.0103       4.4689  -0.0142    4.4921   -0.0083     4.4670 -0.0007 -0.0061 -0.0122 -0.0142  4.4921  4.4767  4.4427  4.4564
+  all       ac10 within  contrast 22684   2922    H adult   4.3831  4.9126   4.8738   4.9464     -0.0003       4.3835  -0.0020    4.4156   -0.0007     4.3839 -0.0003 -0.0002 -0.0004 -0.0020  4.4156  4.3860  4.3357  4.3982
+  all   P21ratio within  contrast 22684   2922    H adult  -0.0284  0.2797   0.2659   0.2972     -0.2686       0.2402  -0.2806    0.2490   -0.2606     0.2322 -0.2585 -0.2357 -0.2806 -0.2674  0.2204  0.2392  0.2201  0.2490
+  all     P21_IP within  contrast 22684   2922    H adult   0.1403  0.4767   0.4185   0.5190     -0.1866       0.3270  -0.1954    0.3367   -0.1751     0.3155 -0.1700 -0.1731 -0.1620 -0.1954  0.2815  0.3367  0.3152  0.3286
+  all  P21_input within  contrast 22684   2922    H adult   0.0919  0.1213   0.0799   0.1451     -0.0414       0.1333  -0.0646    0.1508   -0.0465     0.1384 -0.0646 -0.0368 -0.0235 -0.0612  0.1247  0.1500  0.1508  0.1282
+  all    P7ratio within  contrast 22684   2922    H adult   0.6060  0.8616   0.8415   0.9087     -0.0865       0.6925  -0.1048    0.7120   -0.0828     0.6888 -0.1048 -0.0829 -0.0682 -0.0753  0.6831  0.7120  0.6738  0.6862
+  all   P7_input within  contrast 22684   2922    H adult   0.5954  0.6277   0.5947   0.6531     -0.0011       0.5964  -0.0072    0.6172   -0.0027     0.5981 -0.0012 -0.0018 -0.0072 -0.0006  0.5898  0.5791  0.6172  0.6061
+  all c_adult_ac within  contrast 22684   2922    H adult   5.2448  5.6513   5.6176   5.6911     -0.0009       5.2457  -0.0021    5.2818   -0.0010     5.2459 -0.0004 -0.0021 -0.0000 -0.0017  5.2818  5.2319  5.2266  5.2433
+exit=0 2026-12-20T04:35:56+00:00

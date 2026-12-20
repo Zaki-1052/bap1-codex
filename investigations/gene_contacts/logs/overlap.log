@@ -1,0 +1,73 @@
+2026-12-20T04:42:04+00:00
+bash code/run.sh overlap code/scale_support.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7  code/mutant.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+42ee9c270dc2c1138dbc83dc062636fda179c1e1b889162bdccd5590a87c70da  code/scale_bound_check.py
+d0e5d745f8cb105652959fc8e0ce250e0231b72aa27b7f9dc3b8fe5ac6fa6cbf  code/scale_change.py
+d2d1e8d3597a6d1ac09f0f19457041c14b66c5f461e117fd4ca197711945f020  code/scale_joint.py
+d56d3be817b9a89906d4d757ee173493252aa40d008f0838f75fcb4c91356e86  code/scale_strata.py
+64cc09ad1fdaab750e36fa80e6abd6f14a6ffc4402f45aa2878b76c0599af585  code/scale_support.py
+4ed809f10a61f3a93a7e5d4aa4b04d0d2a844d25bef3a01c5965edbc7cc6b07b  code/secondary.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+Checked all primary group effects. -1 is all but top fifth.
+gene_rank    match           which  top_n  other_n  top_neff  other_neff  signal_gap  high_ac20  low_ac20   adult  adult_lo  adult_hi
+     ac20     full             top    584     2338  584.0000   2338.0000      1.8003    -1.3637   -3.1641  1.7922    1.5542    2.0302
+     ac20     full           other    584     2338  584.0000   2338.0000      0.3950    -3.0379   -3.4329 -0.0073   -0.0314    0.0167
+     ac20     full top_minus_other    584     2338  584.0000   2338.0000      1.4053     1.6741    0.2688  1.7995    1.5543    2.0447
+     ac20   common             top    134      219  134.0000    219.0000      1.2231    -2.0874   -3.3105  0.4990    0.4549    0.5430
+     ac20   common           other    134      219  134.0000    219.0000      0.9802    -2.3679   -3.3482  0.3101    0.2232    0.3970
+     ac20   common top_minus_other    134      219  134.0000    219.0000      0.2429     0.2805    0.0376  0.1888    0.0761    0.3015
+     ac20 weighted             top    134      219   88.5925    101.4174      1.1229    -2.1927   -3.3155  0.5319    0.2950    0.7688
+     ac20 weighted           other    134      219   88.5925    101.4174      1.1322    -2.2035   -3.3358  0.5882    0.2836    0.8927
+     ac20 weighted top_minus_other    134      219   88.5925    101.4174     -0.0094     0.0109    0.0202 -0.0562   -0.5623    0.4498
+ P21ratio     full             top    584     2338  584.0000   2338.0000      1.2695    -1.9647   -3.2342  1.1543    0.9396    1.3691
+ P21ratio     full           other    584     2338  584.0000   2338.0000      0.5276    -2.8878   -3.4153  0.1520    0.1387    0.1653
+ P21ratio     full top_minus_other    584     2338  584.0000   2338.0000      0.7420     0.9231    0.1811  1.0023    0.7904    1.2143
+ P21ratio   common             top    423     2131  423.0000   2131.0000      0.8150    -2.5315   -3.3465  0.4116    0.2574    0.5657
+ P21ratio   common           other    423     2131  423.0000   2131.0000      0.5008    -2.9105   -3.4113  0.1555    0.1366    0.1744
+ P21ratio   common top_minus_other    423     2131  423.0000   2131.0000      0.3141     0.3789    0.0648  0.2560    0.1078    0.4042
+ P21ratio weighted             top    423     2131  407.8182   1229.5842      0.7150    -2.6414   -3.3564  0.2972    0.1683    0.4261
+ P21ratio weighted           other    423     2131  407.8182   1229.5842      0.7208    -2.6417   -3.3625  0.4391    0.3825    0.4956
+ P21ratio weighted top_minus_other    423     2131  407.8182   1229.5842     -0.0058     0.0003    0.0061 -0.1419   -0.2665   -0.0172
+ adult_gc     full             top    584     2338  584.0000   2338.0000      1.1866    -2.0560   -3.2426  0.9365    0.8173    1.0558
+ adult_gc     full           other    584     2338  584.0000   2338.0000      0.5483    -2.8650   -3.4133  0.2064    0.1477    0.2651
+ adult_gc     full top_minus_other    584     2338  584.0000   2338.0000      0.6384     0.8090    0.1707  0.7301    0.5837    0.8765
+ adult_gc   common             top    506     2039  506.0000   2039.0000      1.0090    -2.2943   -3.3033  0.6414    0.5045    0.7783
+ adult_gc   common           other    506     2039  506.0000   2039.0000      0.5050    -2.9055   -3.4105  0.1452    0.1160    0.1745
+ adult_gc   common top_minus_other    506     2039  506.0000   2039.0000      0.5040     0.6112    0.1072  0.4962    0.3369    0.6554
+ adult_gc weighted             top    506     2039  476.7128    876.1470      0.9247    -2.3934   -3.3181  0.4795    0.3546    0.6044
+ adult_gc weighted           other    506     2039  476.7128    876.1470      0.9302    -2.3940   -3.3242  0.5224    0.4629    0.5818
+ adult_gc weighted top_minus_other    506     2039  476.7128    876.1470     -0.0055     0.0006    0.0061 -0.0429   -0.2015    0.1158
+   local gene_rank comparator  top_n  other_n  mass  high_ac20  low_ac20   adult  adult_lo  adult_hi
+    ac20      ac20  remaining    134      219  68.0     0.0109    0.0202 -0.0562   -0.5623    0.4498
+    ac20      ac20       next    134      215  68.0     0.0108    0.0201 -0.0581   -0.5567    0.4405
+    ac20  P21ratio  remaining    423     2131 394.0     0.0003    0.0061 -0.1419   -0.2665   -0.0172
+    ac20  P21ratio       next    404      549 349.0     0.0010    0.0040 -0.1478   -0.2276   -0.0680
+    ac20  adult_gc  remaining    506     2039 455.0     0.0006    0.0061 -0.0429   -0.2015    0.1158
+P21ratio      ac20  remaining    436     1992 359.0     1.0024    0.3101  0.8565    0.6098    1.1033
+P21ratio      ac20       next    362      523 260.0     0.6367    0.2019  0.5970    0.2738    0.9203
+P21ratio  P21ratio  remaining    404      962 229.0     0.1113    0.0462 -0.1335   -0.3522    0.0853
+P21ratio  P21ratio       next    395      522 206.0     0.0488    0.0302 -0.2334   -0.4514   -0.0155
+P21ratio  adult_gc  remaining    520     1955 501.0     0.3194    0.1045  0.1376    0.0817    0.1935
+exit=0 2026-12-20T04:42:07+00:00

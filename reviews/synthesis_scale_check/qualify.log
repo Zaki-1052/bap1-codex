@@ -1,0 +1,43 @@
+Sun Dec 20 04:42:53 UTC 2026
+Running qualify
+f8f16f962088d40f8b049a8f824a7d23d129bbe8a3ee567c74b8a443cfa4b90b  research/reviews/synthesis_scale_check/verify.py
+1bff313cde661d29904219f3777548e4441590dfef11f1114b683b763b3ea664  research/reviews/synthesis_scale_check/qualify.py
+5bb4b1f69521416488120e94b3e7b29958dc309f040a851c3024d3536ec7aa48  research/reviews/synthesis_scale_check/replay.sh
+research/reviews/synthesis_scale_check/qualify.py
+scale_fifths.tsv 7b33c1d88aed4ea434bb6b1041d3a7cf1714ae5bbdbbfdf8b8d586734591802b
+    group  genes  bins  bins_per_tail      mean    median        lo       hi   pool_lo  pool_hi  positive  negative  both_pos  both_neg        F1        F2       M1        M2
+      all   2922 62567          11342  0.352337  0.171736  0.288337 0.416336  0.305753 0.398920      1613      1309      1095       837  0.390993  0.351405 0.346970  0.319978
+      top    584 13409           2441  1.792203  1.491391  1.698072 1.886334  1.554198 2.030209       447       137       360        97  1.967264  1.862632 1.695706  1.643210
+remaining   2338 49158           8901 -0.007322 -0.009642 -0.075188 0.060544 -0.031382 0.016737      1166      1172       735       740 -0.002737 -0.026078 0.010074 -0.010547
+reference  min_positive_ratio  min_negative_ratio  required_shift_points
+     ac20           14.177532           10.044718               4.128436
+ P21ratio           22.447101           10.459938               3.038864
+     both           14.177532           10.044718               4.128436
+reference  offset   control   mutant    shift  shift_lo  shift_hi       low     high   excess  excess_lo  excess_hi  min_omit  max_omit  variable_min  variable_max  variable_affine_max
+     ac20     NaN  4.811225 5.163562 0.352337  0.288337  0.416336 -0.000882 4.812107 0.351455   0.287028   0.415882  0.324813  0.359277     -0.978755      5.789981             5.653826
+ P21ratio   0.010 -0.028383 0.279688 0.308071  0.238410  0.377732 -0.268594 0.240210 0.039478  -0.111657   0.190613  0.010595  0.080076     -2.266551      2.238168             1.999469
+ P21ratio   0.001 -0.012430 0.300989 0.313419  0.245314  0.381524 -0.256722 0.244292 0.056697  -0.087456   0.200851  0.029236  0.099346     -2.259833      2.247403             2.008637
+ P21ratio   0.050 -0.018327 0.289407 0.307734  0.238650  0.376817 -0.258202 0.239875 0.049531  -0.098134   0.197197  0.017870  0.088298     -2.267641      2.249314             2.011018
+	Command being timed: "/data2/codex/work/environments/astra/bin/python research/reviews/synthesis_scale_check/qualify.py"
+	User time (seconds): 2.69
+	System time (seconds): 0.30
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 448472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 84858
+	Voluntary context switches: 98
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

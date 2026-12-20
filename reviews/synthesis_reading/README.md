@@ -1,0 +1,24 @@
+<!-- reviews/synthesis_reading/README.md -->
+# A lab meeting reading of the Phase 2 draft
+
+**Keep the chemical distinction. Give the exceptions equal prominence.** The amount of modified CG and its hydroxymethylated share describe the tissue response well. One change in how developing cells use regulatory elements could affect both. The deletion also perturbs [BAP1 functions other than ubiquitin removal](../synthesis_mechanism/evidence.md). Neither the spatial differences nor the failed proportional model count the causal pathways.
+
+I reviewed [SYNTHESIS](../../SYNTHESIS.md) and the [paper recommendations](../../synthesis/papers.md) at `2029b69`. The main signs and effect estimates I checked hold. [Targeted recalculations](checks.md) used existing measurements. No new cohort or genome-wide search entered this review.
+
+## Three observations worth presenting together
+
+* **The response outside gain peaks drives the age contrast.** At the 2,351 genes, the adult minus P12 change in the genotype effect on 5hmCG is −1.524 [−1.941, −1.108] points elsewhere and +.189 [−.067, .444] inside, using pool contrasts. The latter is unresolved. Of 783 genes with measurable shares and opposite adult point estimates in the reported direction, 505 lose share on both sides. [Age effects](../synthesis_gene_check/results/development.tsv) · [Counts](../synthesis_gene_check/results/same_gene_share.tsv).
+* **Which other CGs matter?** In 645 eligible genes, restricting both parts to ATAC peaks barely moves the average inside (+.453 to +.459) but changes the remainder from −1.636 to +.338. The gap falls from +2.090 to +.121 [−.099, .341 across chromosomes]. Mutant measurements could help define these ATAC peaks. This sensitivity identifies a different population of sites and cannot attribute the contrast to accessibility. [Rows for ATAC](../synthesis_gene_check/results/geography.tsv) · [Definition](../synthesis_gene_check/methods.md).
+* **The matched regulatory centers give the converse.** At H3K4me3/RING1B gain and acetylation loss centers, 5hmCG falls in both groups (−2.24 and −1.46 points). The share changes by +.80 [−.06, 1.66] and −5.83 points, respectively. The direct difference, acetylation loss minus H3K4me3/RING1B gain, is −6.63 [−7.74, −5.52] by chromosome omission. Of the +14.81-point difference in total, +14.01 comes from 5mCG. These are [weighted pool summaries](../../investigations/discordance/code/describe.py) on the [original spatial support](../../investigations/discordance/results/effects.tsv.gz), distinct from the narrower external-reference set.
+
+## Changes before manuscript use
+
+1. **Figure 5 RNA counts depend on the actual cutoff.** At five animals per group the draft's 1,099 early versus 884–1,091 adult calls use adjusted P alone. Including the 1.5-fold magnitude in the Figure 5B legend gives 567 early versus 614 adult (565–650), higher in 20 of 21 overlapping subsets. With 10,333 common genes it gives 288 versus 448 (407–470), higher in all 21. These are reanalyses. Keep the evidence for larger recurring changes. [Thresholds and direct comparisons](../final/rna/README.md) · [All counts](../final/rna/call_summary.tsv).
+2. **P13 GST bound.** Link the [corrected audit](../opus_audit/gst_young/verify/README.md). The 8–13% divides a P13 upper limit by different adult point estimates on log₂ fragment share. It does not bound specific binding. Runs differ.
+3. **Hi-C.** The 1.5-fold criterion in [14,300 comparisons](../../investigations/gene_contacts/README.md#does-the-other-gene-still-have-more-contacts-in-mutants) applies to four means of three libraries. The 53.3% and 47.4% weight focal genes equally. Separately, 7 of 231 eligible strengthened Polycomb pairs join two strongest sites, yet 7 of the 9 eligible pairs joining such sites strengthen. All seven are short. [Reverse denominator](../synthesis_contacts/results/loop_membership.tsv).
+
+**What makes distant folding distinctive?** The 430 strongest H3K27me3 windows and the 8,179 comparators move similarly toward A in adult [mean PC1](../synthesis_contacts/results/marks.tsv), +.119 and +.123. Yet the ratio of their preferences for contacts across chromosomes [falls by 22.3%](../synthesis_contacts/results/contrasts.tsv) [13.0%, 30.6% over libraries]. This gives a direct reason to separate the PC1 and long-range contact observations. The two classes still differ in which partners are available.
+
+**Timing question for the lab.** The [center difference after subtracting outer DNA](../synthesis_maturation/README.md) is already +2.01 points at P12. P21 can test how that difference grows and whether it remains within matched states. If the goal is to order the first changes, are matched granule-lineage preparations at or before P12 available for the missing chromatin and DNA comparison?
+
+Reviewer thread `01a291b9-f46a-7892-87d1-800f4a54ea72`. Findings returned privately to primary Astra.
