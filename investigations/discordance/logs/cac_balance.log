@@ -1,0 +1,108 @@
+2026-12-20T02:55:55+00:00
+bash code/run.sh cac_balance code/cac_balance.py 
+a1eea786161ded7c8b2c438aa434cd5ee94f6f5e54add034c97e7b2577aa2bb3  code/balance.py
+b14e488f773a31871702872e716ff9bacdd8eae6c1b51cc0f88b091730fd3b3b  code/cac_balance.py
+fd5e44954b140dfdf2dbf92c7864ac6636b4d662e090860e5816a92d84e20ac8  code/check_pilots.py
+5fd8e5d7cb6c2d303bd76d8b1605e82e21c20a16c879c44deab519f78519829e  code/collate_marks.py
+afe085cafd2b5cc314ebd18b2f462c35ad6d6be18b5a6b43ee76c4eba4057919  code/composition.py
+f4dec6d85c2a24cc11727768f7d12395ac72ac109176c4349e8d0717439ac660  code/context_data.py
+0803ccd0ed2c4290f7ac2962ce8c22f89050fc13c840ce524103a18ed227ab73  code/context_model.py
+9c016e73830f24a4e622c78b8d50d28feeb11ef1e10c7ba116165befac02c0ec  code/context_readout.py
+f631cb2bc4e0c9d3695bd31875a68a0088ddc88d4c9d90d8226de7e83e7fa19b  code/describe.py
+d65bb870ddfdef1aa2512f6f625112e30c56fb48031bbd01be3160143b6e0bf9  code/disjoint.py
+98e353c83b1d5c899ecb7ea8da01a6b7e92289b3deb3697ab676f1e5a349f6bb  code/dynamic_range.py
+55cdf886ccc6367f9fcae61428778f56046dea3ebe54a7b84ec994853238e3c4  code/estimate.py
+e422dcbede79c17b5e7a8fb281baf70fd54ffa76121933e954fbf7ad50ceb33f  code/extract_ch.py
+c64d6b7cf56cd92ecf3aac4cd030b11de048ffa62570a057b0692f248682c1b9  code/map_test.py
+fbdf2f99817ebb48e718ce925a45057670c423d8390a83c90d8a798b55ffdd5a  code/mark_ratios.py
+df52e600ca181176e2478fd4cffbf4b9a9e03cf4d3a39c3665195e17d6167b71  code/marks.py
+89841c0d3f092f30d05ce4ef3ddc455e22eea30a19b0b1132e902b3b1ed08a59  code/measure.py
+bebb79ce3045e784743afa762d0a3080bc847fa92213e936b3f6031f4e4e2289  code/overlap.py
+42f2d3684e4ac5c9a48d10744c2b63e96ef2d0a37180e23d117be233d022e1f2  code/paired_chemistry.py
+7b3601a4219302d3d2a0b9f5f31d64e083c59fcbf837e7b448f7127d6d69b1d5  code/panels.py
+b48563917c934aa1e89fc6ae83a95d0c075cab979ae2e9d5988098b732986a68  code/pilot_ch.py
+c50e6153c9c1be7265ab60f170722fd84b3adefd207b7e98538013bf38d98dcd  code/profiles.py
+38e63ef8077625826cca9e6ec1e4b034a060bc088f839cc80c6eedc366b785ab  code/regional_data.py
+40da7518d88be82d95e56443e1c4e76ca90c0dc49802f62ae5e329a252fc6f9a  code/regional_model.py
+d2eab4a58ea43eda6cdb9ea85f22855f5a8e83947db10ad6b9bc1c353b781284  code/regions.py
+d8432017e99f6dcf3621c019765d8a5957bfa8a279285066c1000c802c2875c3  code/same_gene.py
+81224d6f8d22e0aa8ec6713d6ce7012ba8349f0571183b5b5b337fcf37c608cb  code/tree_recovery.py
+e533291d4230e679cd05d327000386da49eb7cb709a30511f785685c929e7823  code/weight.py
+45b5f0bc89cabb1ad2badc3e107f0c20449e4903863f074bda8938d4fba07db2  code/window_check.py
+820ff37921a3bc00fe583a94b745e539694c18eca9a8cdcc83c4759d439b1f95  code/within_control.py
+9e44201c3f71e3cf2841557f804f554793f3957779a71a7a342e9cf86ff3757e  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas 2.3.3
+numpy 2.3.5
+scipy 1.18.1
+scikit-learn 1.10.0
+pyBigWig 0.3.30
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+outcome                        CAC  CAC_ctrl  adult_T  adult_share
+comparison   zone  model                                          
+A_vs_neither core  baseline  0.366     0.001    3.493       -0.862
+                   control   0.304     0.015    3.450       -0.655
+                   response  0.004     0.003    2.780       -0.744
+             mid   baseline  1.585     0.019    2.538       -2.861
+                   control   1.711     0.274    2.619       -2.763
+                   response  0.047     0.019    1.771       -2.489
+             outer baseline  0.616     0.019    1.274       -2.167
+                   control   0.585     0.208    1.250       -2.098
+                   response  0.010     0.014    0.712       -1.814
+U_vs_neither core  baseline -0.015     0.000   -0.294       -0.009
+                   control   0.009    -0.069   -0.326        0.122
+                   response -0.000     0.000   -0.275       -0.036
+             mid   baseline  2.015    -0.020    1.181        0.606
+                   control   2.041    -1.342    1.166        0.355
+                   response  0.053    -0.023    0.223        0.737
+             outer baseline  0.966    -0.002    0.945       -0.246
+                   control   0.905    -0.836    0.900       -0.325
+                   response  0.013    -0.009    0.222       -0.035
+both_vs_A    core  baseline  0.112    -0.001   -0.304        3.207
+                   control   0.178    -0.120   -0.264        2.686
+                   response -0.002    -0.001   -1.162        3.496
+             mid   baseline  3.788    -0.011    1.286        0.911
+                   control   3.850    -0.719    1.214        0.681
+                   response  0.052    -0.023   -0.484        1.280
+             outer baseline  1.785    -0.006    0.991        0.045
+                   control   1.787    -0.655    0.982       -0.072
+                   response  0.020    -0.015   -0.132        0.619
+both_vs_U    core  baseline  0.493     0.000    3.482        2.354
+                   control   0.473    -0.036    3.512        1.909
+                   response  0.003     0.001    1.894        2.788
+             mid   baseline  3.357     0.028    2.642       -2.556
+                   control   3.519     0.897    2.668       -2.437
+                   response  0.046     0.018    1.064       -1.946
+             outer baseline  1.435     0.015    1.320       -1.876
+                   control   1.467     0.389    1.332       -1.845
+                   response  0.017     0.008    0.359       -1.159
+                      ess  mid_ub_D  mid_ac_D  core_ub_D  core_ac_D
+model    group                                                     
+baseline A         95.940     0.347    -0.915     -0.005     -0.741
+         U        132.076     0.679    -0.291      0.312     -0.060
+         both     297.367     0.852    -0.993      0.380     -0.791
+         neither  174.834     0.269    -0.185     -0.050     -0.052
+control  A         98.781     0.352    -0.923     -0.009     -0.747
+         U        142.003     0.706    -0.295      0.315     -0.065
+         both     317.196     0.861    -1.001      0.381     -0.796
+         neither  182.585     0.276    -0.187     -0.054     -0.055
+response A         90.257     0.352    -0.900     -0.016     -0.706
+         U        127.405     0.666    -0.264      0.282     -0.061
+         both     148.549     0.708    -0.776      0.275     -0.655
+         neither  134.689     0.352    -0.247     -0.037     -0.068
+                      ess          max_weight         worst       
+                      min      max        min    max    min    max
+model    group                                                    
+baseline A         73.166  144.834      0.024  0.056  0.006  0.010
+         U         63.826  190.919      0.021  0.058  0.006  0.010
+         both     189.752  395.602      0.013  0.039  0.006  0.010
+         neither  124.065  225.904      0.018  0.034  0.006  0.010
+response A         67.156  124.921      0.022  0.060  0.011  0.017
+         U         68.822  183.586      0.024  0.060  0.011  0.017
+         both     108.242  193.447      0.021  0.046  0.011  0.017
+         neither   98.872  188.961      0.019  0.045  0.011  0.017
+exit=0 2026-12-20T02:56:16+00:00
