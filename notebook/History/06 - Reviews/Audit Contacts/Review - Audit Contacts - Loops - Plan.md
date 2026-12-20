@@ -1,0 +1,13 @@
+<!-- reviews/audit_contacts/loops/plan.md -->
+# Resolution choice sensitivity
+
+**Dec 19, 06:10 UTC.** I traced the Figure 2A selection and matched each historical coordinate to the 3 × 3 data. I inspected former calls, the first comparisons and some 25 kb extraction checks. No alternative raw count model has run yet. The [graph reconstruction](../candidates.py) already fixes a finest-available rule independent of the differential ranking.
+
+The archived merge graph groups per-resolution candidates if both ordered anchor starts differ by at most 10 kb, transitively. The selected candidate has the lowest formerly estimated FDR. Coordinates then enter a fresh differential test using many of the same pixels. This can bias both magnitude and statistical calibration. A QQ plot alone cannot identify false calls. Former effect directions correlate with current logFC. The candidate set also comes from HiCCUPS on these replicate maps and former count filtering.
+
+1. Reproduce the archived 3 × 3 tests from fresh raw observed data at every available resolution. Check each saved count and compare the fitted logFC, p, FDR and direction with the lab table.
+2. Repeat taking the finest available candidate per cluster before masking and filtering. Use genomic order to break ties. This prioritizes positional precision and may reduce power. Test one-candidate clusters separately as a restriction requiring no ranking. Compare all 3 × 3 estimates on a shared cluster basis for the first two rules.
+3. Fit all candidates at native resolution. Multiply the smallest p in each cluster by the number tested in the cluster and cap at one. Apply BH across clusters per age. This allows a signal at any resolution while accounting conservatively for that search. Also retain per-age BH across all tested rows as an alternative definition.
+4. Check whether direction and strength of the Figure 2 associations with RNA and chromatin persist. Carry the corrected comparison units through the new tests. The original candidate universe and shared replicate maps still limit inference. Distinguish changes in selection, window size, normalization and detectable opportunities. Avoid treating different counts of discoveries as genotype-by-age tests.
+
+All new models use raw observations, the previously identified three libraries per group, robust edgeR quasi-likelihood, and per-resolution TMM with library sizes recomputed after filtering. Within-resolution BH at 0.05 preserves the lab convention unless a different family is explicitly named. Match historical masks for reproduction, use BED coordinates for new tests. Preserve per-replicate counts and final analysis inputs here. No primary assay files are changed.

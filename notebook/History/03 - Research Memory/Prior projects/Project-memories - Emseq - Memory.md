@@ -1,0 +1,19 @@
+- [SLURM resource preferences](feedback_slurm-resources.md) — over-provision, never below MacBook specs (12 CPU / 32GB), max walltime always
+- [BAP1-KO genome-wide effect](feedback_genome-wide-effect.md) — genome-wide mCH shift is expected biology, not confounding; do not interpret high lambda_GC as artifact
+- [No install.packages in scripts](feedback_no-install-in-scripts.md) — never embed package installs or availability guards in scripts; use bare library() only
+- [Never suggest skipping output](feedback_never-suggest-skipping.md) — never offer to skip/degrade output to save effort; fix the dependency, don't work around it
+- [Run commands with tee](feedback_run-commands-with-tee.md) — hand scripts as CLI commands (Rscript/python) with 2>&1 | tee to a log file, not RStudio source()
+- [Plots show all values](feedback_plots-show-all-values.md) — every violin/boxplot must annotate n per group and actual summary values (median, etc.) on the figure
+- [No lazy subagents](feedback_no-lazy-subagents.md) — do not delegate straightforward edits to subagents/workflows; do the work manually unless the user explicitly allows agents
+- [Outputs in the repo](feedback_outputs-in-repo.md) — all results, reference data, plots, tables go in the repo; only files too large for the laptop (methylKit, BigWigs) live externally
+- [Edit tool not commands](feedback_edit-tool-not-commands.md) — always use Edit/Write tools to modify files, never sed/perl/awk; shell edits hide diffs from the user and cannot be reversed in the UI
+- [NEVER run scripts](feedback_never-run-scripts.md) — ABSOLUTE: never execute scripts or state-changing commands, even trivial ones; hand the command to the user and stop
+- [Direction convention](feedback_direction-convention.md) — mCH direction must use edger_logFC not mch_diff; they disagree for 14% of significant genes at mCH levels
+- [Log dir script](feedback_log-dir-script.md) — log directories managed by scripts/utils/create_log_dirs.sh; update it when adding section groups
+- [Stop and ask](feedback_stop-and-ask.md) — when uncertain about project conventions, STOP and ask; never reason to "it's fine"
+- [CODE_DIR for repo data](feedback_code-dir-for-repo-data.md) — files under data/ and results/ use CODE_DIR, not DATA_DIR; they differ on Expanse
+- [Debug thoroughly](feedback_debug-thoroughly.md) — never patch just the errored line; grep the full file for the same pattern before writing any fix. Resync cost is enormous.
+- [No smoke tests on Expanse](feedback_no-smoke-tests.md) — never suggest incremental/step-by-step testing on the cluster; submit the full pipeline, diagnose from output
+- [Expanse workflow](feedback_expanse-workflow.md) — git push/pull to sync repo, no chained ssh (2FA), rsync -avhzP always, give commands for the shell they're already in
+- [Always use dependencies](feedback_always-use-deps.md) — never hand-roll what a package does; deps are always good, avoiding them is a failure mode
+- [Side-by-side comparisons](feedback_side-by-side-comparisons.md) — when debugging plots, produce side-by-side panels of old vs new; never replace and compare from memory

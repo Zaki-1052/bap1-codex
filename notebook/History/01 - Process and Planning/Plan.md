@@ -1,0 +1,16 @@
+<!-- research/PLAN.md -->
+# Current scientific priorities
+
+**The science and final audit are complete.** Use the [current report](FINDINGS.md), [correction register](reviews/final/README.md) and [execution guide](REPRODUCE.md). See the [closing register and final goal](memory/closing.md) and [Zara's instructions](memory/communications.md#instructions-on-scope-and-final-audit) from 04:16 UTC. The earlier priorities below explain the scope of the substantive questions.
+
+The [additional Hi-C note](paper/README.md) and [full-width peak review](memory/fullpeaks.md) are ready. The [review handoff](memory/handoffs/reviewers.md) and [possible next session](memory/handoffs/next_session.md) supersede the historical questions below for future work.
+
+## Questions at the start of closeout
+
+1. **What distinguishes incomplete removal of DNA modification from incomplete acquisition?** The [control-history comparison](investigations/acquisition/README.md) survives endpoint matching. The [broader balance](investigations/acquisition/broader_match.md) is an important qualification. Next assess cell-state mixtures, regional context and the specific contribution of chromatin in both directions. Challenge the [timing hypotheses](investigations/kinetics/README.md) with [independent substrate preferences](investigations/sequence/predictions.md).
+2. **How much does masking the genome affect the lab's conclusions?** The historical CUT&RUN reference has many additional Ns. Compare the exact indexed sequences and the impact of that difference on the same libraries, locations and effects. Keep historical results available throughout. [Tests](investigations/masking/plan.md).
+3. **What part of maturation changes?** [The raw H3K27ac interaction](investigations/fragments/results/ac_interactions.tsv) now agrees with the original track signal. [The finer comparisons](investigations/nuclear/history.md) show sensitivity to stage, population, activity and measurement. Evaluate establishment versus maintenance of active chromatin, the 3D phenotype and single-cell references. Check both the early and adult effect on total modification with exact counts and the TET comparison. Several measures disagree at the same sites.
+4. **How does the RNA response relate to DNA chemistry within the same genes?** Separate unspliced, junction and exonic nuclear RNA. Test whether control methylation, expression and cell-state specificity explain the strong intronic association with the 5hmCG share, and whether local elements change differently from the rest of the gene. Distinguish a widespread transcriptional or Brd4-associated response from a selective contact phenotype. [Initial results](investigations/long_genes/checkpoint.md).
+5. **What does the lab need before using these findings?** Complete the read-level tests, independent review and comparisons of experimental cohorts, consolidate negative results and the evidence for revisions in the manuscript. Provide fully auditable analytical commands and QC and distinguish replication in different mice from confirmation of counts in the same mice.
+
+[Full test history](memory/hypotheses.md) · [Earlier roadmap](memory/handoffs/after_counts.md) · [Current operations](STATUS.md)

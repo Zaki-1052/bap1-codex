@@ -1,0 +1,6 @@
+<!-- investigations/nanopore/endpoint_plan.md -->
+# How much of the association follows the ending total?
+
+01:33 UTC. [The cortical test](logs/cortex.log) gave an ACE strand slope of +1.02 in Li-defined normal loss, below +5.71 in stable regions. It became slightly negative (−0.35) at losses ending below 40% modified CG. Thus normal loss and a low endpoint could each index this pattern.
+
+For both the [Li cortical measurement](cortex_plan.md) and the lab cerebellar controls, screen on the four split definitions, using three P0 controls and one P39 cortical control or two P12 and two adult cerebellar pools. Compare loss with apparent stability, then with gain after matching the **screening total endpoint** in five-point bins. Use the remaining controls to quantify the actual imbalance at the test endpoint. Examine changes across endpoint bins. Use the same external ACE and nanopore measurements on the same CpGs in both tissue comparisons. I expect attenuation given the dependence on how much modified DNA remains. A difference among groups at similar observed total would require going beyond the screen's total methylation level alone, but would still permit effects of screening noise, starting chemistry, cell composition, timing, enrichment, other modifications or sample processing. No stage, condition or response is randomized here.

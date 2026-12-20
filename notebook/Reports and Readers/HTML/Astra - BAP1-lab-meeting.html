@@ -1,0 +1,772 @@
+<!doctype html>
+<!-- astra-bap1/BAP1-lab-meeting.html -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What did we miss across our BAP1 datasets? · Ferguson Lab</title>
+<style>
+/* --- Tokens --- */
+:root {
+  --surface: #F7F8FA;
+  --surface-raised: #FFFFFF;
+  --text: #1E2328;
+  --text-secondary: #4A5568;
+  --accent: #2E6B8A;
+  --accent-light: #E8F1F5;
+  --emphasis: #D4713B;
+  --emphasis-light: #FDF0E8;
+  --subtle: #8B95A2;
+  --border: #D8DCE2;
+  --loss: #2C7BB6;
+  --gain: #D7191C;
+  --warn-bg: #FFF3CD;
+  --warn-border: #E6C85C;
+  --warn-text: #6B5900;
+  --sidebar-bg: #EEF0F3;
+  --sidebar-active: #2E6B8A;
+  --row-alt: #F2F4F7;
+  --code-bg: #ECEEF2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface: #1A1D23;
+    --surface-raised: #22262E;
+    --text: #E1E4E8;
+    --text-secondary: #9CA3AF;
+    --accent: #5BA3C9;
+    --accent-light: #1E3040;
+    --emphasis: #E8935A;
+    --emphasis-light: #3A2A1A;
+    --subtle: #6B7585;
+    --border: #353A44;
+    --loss: #5BA3C9;
+    --gain: #E07060;
+    --warn-bg: #3A3520;
+    --warn-border: #8A7A30;
+    --warn-text: #E6D88A;
+    --sidebar-bg: #16191F;
+    --sidebar-active: #5BA3C9;
+    --row-alt: #1E222A;
+    --code-bg: #282C34;
+  }
+}
+:root[data-theme="dark"] {
+  --surface: #1A1D23;
+  --surface-raised: #22262E;
+  --text: #E1E4E8;
+  --text-secondary: #9CA3AF;
+  --accent: #5BA3C9;
+  --accent-light: #1E3040;
+  --emphasis: #E8935A;
+  --emphasis-light: #3A2A1A;
+  --subtle: #6B7585;
+  --border: #353A44;
+  --loss: #5BA3C9;
+  --gain: #E07060;
+  --warn-bg: #3A3520;
+  --warn-border: #8A7A30;
+  --warn-text: #E6D88A;
+  --sidebar-bg: #16191F;
+  --sidebar-active: #5BA3C9;
+  --row-alt: #1E222A;
+  --code-bg: #282C34;
+}
+
+/* --- Reset --- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--surface);
+}
+
+/* --- Layout --- */
+.page { display: flex; min-height: 100vh; }
+
+nav.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 220px;
+  min-width: 220px;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 1.5rem 0;
+  font-size: 13px;
+  z-index: 10;
+}
+nav.sidebar .nav-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--accent);
+  padding: 0 1rem 0.75rem;
+  letter-spacing: -0.01em;
+}
+nav.sidebar a {
+  display: block;
+  padding: 0.35rem 1rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  transition: background 0.15s, border-color 0.15s;
+}
+nav.sidebar a:hover { background: var(--accent-light); }
+nav.sidebar a.active {
+  color: var(--sidebar-active);
+  border-left-color: var(--sidebar-active);
+  font-weight: 600;
+  background: var(--accent-light);
+}
+nav.sidebar .nav-group { margin-top: 1rem; }
+nav.sidebar .nav-group-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--subtle);
+  padding: 0 1rem 0.25rem;
+}
+
+main {
+  flex: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem 4rem;
+}
+
+/* --- Typography --- */
+h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+h1 .subtitle {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 3rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--accent);
+  letter-spacing: -0.01em;
+}
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 1.5rem 0 0.75rem;
+}
+p { margin-bottom: 0.75rem; max-width: 65ch; }
+code {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, monospace;
+  font-size: 0.85em;
+  background: var(--code-bg);
+  padding: 0.15em 0.35em;
+  border-radius: 3px;
+}
+
+/* --- Stat tiles --- */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.stat {
+  flex: 1;
+  min-width: 140px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+}
+.stat .value {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--emphasis);
+  line-height: 1.2;
+}
+.stat .label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+.stat.highlight { border-color: var(--emphasis); background: var(--emphasis-light); }
+.stat.highlight .value { color: var(--emphasis); }
+
+/* --- Tables --- */
+.table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+thead th {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  position: sticky;
+  top: 0;
+}
+tbody td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+tbody tr:nth-child(even) { background: var(--row-alt); }
+td.num {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  text-align: right;
+}
+
+/* --- Method/result boxes --- */
+.method {
+  background: var(--accent-light);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+.method .tag {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15em 0.5em;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-right: 0.5rem;
+}
+
+/* --- Plots --- */
+.plot-wrap {
+  margin: 1.25rem 0;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.plot-wrap img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.plot-caption {
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border);
+}
+
+/* --- Direction bar --- */
+.dir-bar {
+  display: flex;
+  height: 32px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0.75rem 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+.dir-bar .loss { background: var(--loss); display: flex; align-items: center; justify-content: center; }
+.dir-bar .gain { background: var(--gain); display: flex; align-items: center; justify-content: center; }
+
+/* --- Warning banner --- */
+.warn {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-text);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* --- Collapsible --- */
+details {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin: 0.75rem 0;
+}
+details summary {
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--accent);
+  user-select: none;
+}
+details summary:hover { background: var(--accent-light); border-radius: 6px; }
+details[open] summary { border-bottom: 1px solid var(--border); border-radius: 6px 6px 0 0; }
+details .inner { padding: 1rem; }
+
+/* --- Responsive --- */
+@media (max-width: 1000px) {
+  nav.sidebar { display: none; }
+  main { padding: 1.5rem 1rem; }
+}
+
+/* --- New badge --- */
+.badge-new {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: var(--emphasis);
+  color: #fff;
+  padding: 0.1em 0.4em;
+  border-radius: 3px;
+  margin-left: 0.4em;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* --- Focus --- */
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+</style>
+<style>
+/* Meeting diagrams, notes and projection controls */
+:root{--sea:#14776f;--sea-bg:#e3f3ef;--rust:#a04d20;--deep:#153f57;--paper:#fff;--pitch:#153f57;--ice:#e6f2f5}
+:root[data-theme=dark]{--sea:#70d6bd;--sea-bg:#163c37;--rust:#f2aa76;--deep:#b7e3fb;--paper:#22262e;--pitch:#102e40;--ice:#e6f2f5}
+html{scroll-padding-top:12px}
+body{font-variant-numeric:tabular-nums}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--emphasis);outline-offset:3px}
+button:disabled{cursor:default;opacity:.32}
+main{min-width:0}
+section{padding-block:1.8rem 2.5rem;border-bottom:1px solid var(--border)}
+section:first-child{padding-top:0}
+.labeline,.smallcap,.ref,.count,.tagline{font:600 .76em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.085em;text-transform:uppercase}
+.labeline{color:var(--accent);display:flex;align-items:center;gap:.85em;margin-bottom:.95em}
+.labeline:before{content:"";display:inline-block;width:2.4em;height:3px;background:var(--emphasis)}
+.lead{font-size:1.15em;color:var(--text-secondary);max-width:70ch;line-height:1.45;margin:0 0 1.35em}
+.scene h1{color:var(--deep);font-size:clamp(2.2rem,4vw,3.85rem);line-height:1.03;letter-spacing:-.047em;font-weight:720;max-width:20ch;margin:0 0 .38em;text-wrap:balance}
+.scene h2{margin:0 0 .45em;padding:0;border:0;color:var(--deep);font-weight:670;font-size:2em;letter-spacing:-.036em;line-height:1.13;text-wrap:balance}
+.scene h3{font-weight:660;font-size:1.12em;line-height:1.25;letter-spacing:-.02em;margin:0 0 .36em}
+.scene p:last-child{margin-bottom:0}
+.scene strong{font-weight:670}
+.ink{color:var(--accent)}.green{color:var(--sea)}.amber{color:var(--rust)}
+.smallcap{color:var(--accent);display:block;margin:0 0 .54em}
+.schematic{display:block;width:100%;height:auto}
+.schematic text{font-family:system-ui,-apple-system,sans-serif;fill:var(--text)}
+.schematic .sub{fill:var(--text-secondary);font-size:16px}
+.schematic .art{fill:var(--accent)}.schematic .teal{fill:var(--sea)}.schematic .warm{fill:var(--rust)}
+.rule{margin-top:1.25em;padding:.85em 1.15em;border-left:4px solid var(--emphasis);background:var(--emphasis-light);line-height:1.4}
+.rule strong{color:var(--rust)}
+.method{font-size:.95em;line-height:1.45;margin-top:1.25em}
+.method .tag{font-size:.77em}
+.heroart{border:1px solid var(--border);background:var(--surface-raised);border-radius:9px;overflow:hidden;margin:.7em 0 1.25em}
+.credit{display:flex;align-items:baseline;justify-content:space-between;gap:1em;flex-wrap:wrap;color:var(--text-secondary);font-size:.93em}
+.credit b{color:var(--deep);font-size:1.12em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2em}
+.cols>div{min-width:0}
+.stack,.decision,.lane{display:grid;align-items:center;gap:1em}
+.stack{grid-template-columns:30% 1fr;padding:.63em .3em;border-bottom:1px solid var(--border);line-height:1.35}
+.stack code{font-size:.91em;color:var(--accent);font-weight:650;background:none;padding:0}
+.stack:last-child{border:none}
+.pull{background:var(--pitch);color:#fff;padding:1.5em 1.42em;border-radius:9px;display:flex;flex-direction:column;justify-content:center;gap:1em}
+.pull blockquote{font:normal 1.4em/1.35 Georgia,serif;letter-spacing:-.013em}
+.pull .smallcap{color:#aedfd7;margin:0}
+.pull p{font-size:.9em;color:var(--ice);line-height:1.45}
+.brief{grid-template-columns: .9fr 1.25fr}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1em;margin-top:1em}
+.minor{font-size:.91em;color:var(--text-secondary);line-height:1.43}
+.trio article{border-top:3px solid var(--accent);padding:.85em .1em 0}
+.trio article:nth-child(2){border-color:var(--sea)}
+.trio article:nth-child(3){border-color:var(--emphasis)}
+.trio article b{display:block;margin-bottom:.3em}
+.running{display:grid;grid-template-columns:1fr 2em 1fr 2em 1fr;align-items:stretch;margin:1em 0}
+.running article{padding:1.1em 1em;background:var(--surface-raised);border:1px solid var(--border);border-radius:8px;}
+.running article:nth-child(3){background:var(--accent-light);border-color:var(--accent)}
+.arr{align-self:center;justify-self:center;color:var(--accent);font-size:1.5em}
+.lines{margin-top:.5em;display:grid;gap:.36em}
+.lines span{font-size:.88em;border-top:1px solid var(--border);padding-top:.36em}
+.paper{padding:1.12em 1.28em;border:1px solid var(--border);border-radius:8px;background:var(--surface-raised)}
+.paper ul,.inner ul{padding-left:1.15em}
+.paper li+li,.inner li+li{margin-top:.4em}
+.lane{grid-template-columns:2.6em 1fr 1.9fr;gap:.94em;position:relative;padding:.62em 0;line-height:1.35}
+.lane+.lane{border-top:1px solid var(--border)}
+.lane .number{font:600 1.06em/2.1 ui-monospace,monospace;text-align:center;border-radius:50%;width:2.1em;background:var(--accent-light);color:var(--accent)}
+.lane b{display:block;font-size:1.08em;color:var(--deep)}
+.lane small{font-size:.8em;color:var(--text-secondary)}
+.lane.live .number{background:var(--emphasis-light);color:var(--rust)}
+.lane.planned .number{background:transparent;border:1px dashed var(--subtle)}
+.lane .action{font-weight:650;color:var(--sea)}
+.equations{display:flex;gap:1.2em;justify-content:center;flex-wrap:wrap;font-size:1.12em;letter-spacing:-.01em;padding:1.1em 0}
+.equations mark{color:var(--rust);padding:.1em .3em;background:var(--emphasis-light);border-radius:4px}
+.equations b{color:var(--rust)}
+.chain{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1em;margin:1.4em 0 1.2em}
+.chain:before{content:"";position:absolute;top:1.1em;left:1em;right:1em;border-top:2px solid var(--border)}
+.chain article{position:relative}
+.chain i{display:grid;place-items:center;background:var(--accent);color:var(--paper);font:600 1em ui-monospace,monospace;border-radius:50%;width:2.2em;height:2.2em;box-shadow:0 0 0 .35em var(--surface);margin-bottom:.9em}
+.chain article:nth-child(3) i{background:var(--emphasis)}
+.chain article:last-child i{background:var(--sea)}
+.chip{display:inline-block;padding:.22em .5em;background:var(--sea-bg);color:var(--sea);font-size:.77em;font-weight:650;border-radius:4px;margin-right:.45em}
+.critique{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;padding:1.15em 0;border-top:1px solid var(--border)}
+.critique>div{line-height:1.42}
+.critique:last-of-type{border-bottom:1px solid var(--border)}
+.critique .smallcap{color:var(--rust)}
+.critique div:nth-child(2) .smallcap{color:var(--sea)}
+.plot-caption{font-size:.83em;line-height:1.4}
+details{font-size:.94em;line-height:1.53}
+details summary{padding:.7em 1em}
+.inner{color:var(--text-secondary)}
+.ref{font-size:.78em;margin-top:1.15em;text-transform:none;letter-spacing:0;color:var(--text-secondary);overflow-wrap:anywhere;border-top:1px solid var(--border);padding-top:.8em}
+.ref a,.inner a{color:var(--accent);text-underline-offset:3px}
+.mast{display:flex;gap:.75em;align-items:center;padding:0 1rem;margin-bottom:1.7rem;color:var(--accent);line-height:1.2}
+.mast b{font-weight:700}.mast small{font-size:.8em;display:block;color:var(--text-secondary);margin-top:.35em}
+nav.sidebar .nav-group-label{color:var(--text-secondary)}
+nav.sidebar a{padding:.5em 1.1rem}
+nav.sidebar .nav-group{margin-top:1.55rem}
+.navnum{font:500 .83em ui-monospace,monospace;margin-right:.8em;opacity:.8}
+.keys{font-size:12px;color:var(--text-secondary);padding:2em 1.2rem}
+.controls{position:fixed;bottom:0;right:0;left:220px;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--paper);border-top:1px solid var(--border);z-index:20;min-height:56px;padding:8px 12px}
+.controls button{font-size:14px;padding:.52em .87em;border-radius:5px;border:1px solid var(--border);background:var(--surface-raised);line-height:1.25;font-weight:550}
+.controls button:hover:not(:disabled){background:var(--accent-light)}
+.controls .primary{background:var(--pitch);color:#fff;border-color:var(--pitch)}
+.controls .primary:hover:not(:disabled){background:#286786}
+.count{color:var(--text-secondary);letter-spacing:.04em;min-width:65px;text-align:center;font-size:13px}
+#progress{position:absolute;top:-2px;left:0;height:3px;background:var(--emphasis);transition:width .18s}
+#location{flex:1;max-width:420px;color:var(--accent);font-size:14px;font-weight:650}
+html:not(.js) .controls{display:none}
+body.present nav.sidebar{display:none}
+body.present .controls{left:0}
+body.present .page{min-height:0}
+body.present main{width:100%;max-width:none;padding:0}
+body.present section{display:none}
+body.present section.current{display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - 60px);border:0;padding:1.65em 0;margin:0 auto;width:min(88vw,141vh,1520px);font-size:clamp(16px,min(1.56vw,2.56vh),30px)}
+body.present .scene h1{font-size:2.84em;max-width:21ch}
+body.present .scene h2{font-size:2.12em}
+body.present .scene .lead{font-size:1.12em;margin-bottom:1.1em}
+body.present details:not([open]){display:none}
+body.present .scene details[open]{font-size:.92em}
+body.present .plot-wrap{margin:.4em 0}
+body.present .slidebody{margin-block:auto}
+body.present .heroart{margin:.5em 0 1em}
+body.present .scene p.lead{max-width:78ch}
+body.present .scene .labeline{margin-bottom:.8em}
+body.present section.current{padding-block:1.2em}
+body.present .method,body.present .rule{margin-bottom:0}
+body.present .plot-caption{font-size:.79em}
+@media (max-height:680px) and (min-width:721px){body.present section.current{width:min(91vw,135vh);font-size:max(14px,2.42vh)}}
+:root[data-theme=dark] .method .tag,:root[data-theme=dark] thead th{color:#101b23}
+:root[data-theme=dark] .chain i{color:#101b23}
+body.present{padding-bottom:60px}
+body:not(.present) main{padding-bottom:26vh}
+body:not(.present) section{scroll-margin-top:6px}
+body:not(.present) section:last-child{min-height:75vh}
+@media(max-width:1000px){.controls{left:0}#location{display:none}}
+@media(max-width:720px){
+ .brief,.cols,.trio,.critique,.running,.chain{grid-template-columns:1fr;gap:.9em}
+ .chain:before{display:none}.chain article{display:grid;grid-template-columns:2.4em auto;column-gap:.7em}
+ .chain article p{grid-column:2}.chain article i{grid-row:1/3}
+ .lane{grid-template-columns:2.5em 1fr}.lane>div:last-child{grid-column:2}
+ .arr{transform:rotate(90deg)}.stack{grid-template-columns:36% auto}
+ .controls{padding:7px 5px;gap:4px}.controls button{font-size:13px;padding:.55em .61em}
+ .controls #print,.controls #full{display:none}.count{font-size:11px;min-width:43px}
+ .scene h2,body.present .scene h2{font-size:1.65em}
+ .scene h1,body.present .scene h1{font-size:2.05em}
+ .heroart,.plot-wrap{overflow-x:auto}.schematic{min-width:610px}
+ body.present section.current{padding:.7em 0;width:92vw}.lead{font-size:1em}
+ .equations{font-size:.95em;justify-content:flex-start}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@page{size:landscape;margin:11mm}
+@media print{
+ :root,:root[data-theme=dark]{--surface:white;--surface-raised:white;--text:#1E2328;--text-secondary:#4A5568;--deep:#153f57;--accent:#2E6B8A;--sea:#14776f;--rust:#a04d20;--accent-light:#E8F1F5;--emphasis-light:#FDF0E8;--border:#D8DCE2}
+ html,body,.page,main{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;background:white!important}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .controls,nav.sidebar,details{display:none!important}
+ body section,body.present section.current,body.present section,body:not(.present) section:last-child{display:block!important;break-after:page;min-height:0!important;border:0!important;padding:3mm 0 0!important;width:100%!important;font-size:12pt!important;margin:0!important}
+ .scene h1{font-size:30pt!important}.scene h2{font-size:24pt!important}
+ .scene .lead{margin-bottom:8pt!important}
+ body section:last-child{break-after:auto!important}
+ .schematic{max-height:90mm}.heroart,.plot-wrap{margin:8pt 0}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="sidebar" aria-label="Meeting sections">
+<div class="mast"><svg width="41" height="40" viewBox="0 0 44 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 32Q19 -14 40 32"/><path d="M4 32Q11 7 21 32M21 32Q32 7 40 32"/></g><g fill="var(--emphasis)"><circle cx="4" cy="32" r="3.6"/><circle cx="21" cy="32" r="3.6"/><circle cx="40" cy="32" r="3.6"/></g></svg><div><b>Ferguson Lab</b><small>UC San Diego</small></div></div>
+<div class="nav-group"><div class="nav-group-label">The assignment</div>
+<a href="#question"><span class="navnum">01</span>Our question</a>
+<a href="#brief"><span class="navnum">02</span>The instructions</a>
+<a href="#workspace"><span class="navnum">03</span>The workspace</a>
+<a href="#memory"><span class="navnum">04</span>Context recovery</a></div>
+<div class="nav-group"><div class="nav-group-label">The investigation</div>
+<a href="#people"><span class="navnum">05</span>Who did what</a>
+<a href="#prediction"><span class="navnum">06</span>A prediction</a>
+<a href="#comparison"><span class="navnum">07</span>Across assays</a>
+<a href="#critique"><span class="navnum">08</span>What changed</a></div>
+<div class="nav-group"><div class="nav-group-label">Back to the lab</div>
+<a href="#synthesis"><span class="navnum">09</span>When to stop</a>
+<a href="#discussion"><span class="navnum">10</span>Lab discussion</a></div>
+<div class="keys">← → &nbsp; Navigate<br>P &nbsp; Presentation view<br>N &nbsp; Speaker notes<br>F &nbsp; Full screen</div>
+</nav>
+<main id="talk">
+<section class="scene" id="question" aria-labelledby="question-title"><div class="slidebody"><div class="labeline">Ferguson Lab &nbsp; / &nbsp; UC San Diego</div><h1 id="question-title">What did we miss across our BAP1 datasets?</h1><p class="lead">I gave an AI investigator the lab’s data, code and open questions. I wanted to see which connections it would pursue on its own.</p><div class="heroart">
+<svg class="schematic" viewBox="0 0 1020 275" role="img" aria-labelledby="heroTitle heroDesc">
+<title id="heroTitle">Different assays describe the same genomic neighborhood</title>
+<desc id="heroDesc">Schematic tracks show Hi-C contacts, CUT and RUN, accessible DNA, DNA modifications and RNA across an illustrative genome region. These shapes are not experimental data.</desc>
+<defs>
+<pattern id="ticks" width="26" height="8" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="var(--border)" stroke-width="2"/></pattern>
+<linearGradient id="peak" x2="0" y2="1"><stop stop-color="var(--accent)" stop-opacity=".86"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".27"/></linearGradient>
+</defs>
+<rect x="356" y="24" width="84" height="214" fill="var(--emphasis-light)"/>
+<rect x="739" y="24" width="84" height="214" fill="var(--accent-light)"/>
+<g fill="none" stroke="var(--border)" stroke-width="1"><path d="M182 78H983M182 134H983M182 171H983M182 224H983"/></g>
+<g font-size="16" font-weight="600"><text x="27" y="64">Hi-C</text><text x="27" y="123">CUT&amp;RUN</text><text x="27" y="164">Accessibility</text><text x="27" y="201">5mC / 5hmC</text><text x="27" y="230">Nuclear RNA</text></g>
+<g stroke-width="3" fill="none"><path d="M203 78Q300 0 392 78Q456 13 520 78M778 78Q868 2 958 78" stroke="var(--accent)" opacity=".6"/><path d="M392 78C461 2 701 2 778 78" stroke="var(--emphasis)" stroke-width="4"/><path d="M520 78Q629 36 708 78M268 78Q441 -30 636 78" stroke="var(--sea)" opacity=".75"/></g>
+<g fill="var(--emphasis)"><circle cx="392" cy="78" r="6"/><circle cx="778" cy="78" r="6"/></g>
+<path d="M182 133L203 128 210 130 236 119 249 125 271 121 294 128 320 120 334 122 357 105 361 113 368 103 372 105 386 89 394 97 403 96 410 100 420 115 434 122 463 129 475 126 497 132 503 120 511 123 524 114 536 121 564 123 580 128 600 124 637 127 670 117 691 127 714 122 735 129 742 116 757 119 766 108 780 105 793 112 810 117 818 125 840 129 872 125 891 126 905 122 924 126 946 127 957 119 973 125 983 130V134H182Z" fill="url(#peak)"/>
+<path d="M182 169L239 166 265 168 301 167 313 161 320 167 360 169 377 166 389 146 393 141 401 162 412 166 428 168 492 165 504 156 515 166 538 167 631 166 643 154 651 166 740 168 755 166 763 162 777 143 781 147 790 160 799 162 808 166 920 168 933 158 944 167 983 169" stroke="var(--sea)" stroke-width="3" fill="none"/>
+<circle cx="192" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="210.1" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="228.2" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="246.3" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="264.4" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="282.5" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="300.6" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="318.70000000000005" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="336.8" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="354.9" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="373" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="391.1" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="409.20000000000005" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="427.3" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="445.40000000000003" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="463.5" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="481.6" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="499.70000000000005" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="517.8" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="535.9000000000001" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="554" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="572.1" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="590.2" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="608.3" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="626.4000000000001" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="644.5" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="662.6" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="680.7" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="698.8000000000001" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="716.9000000000001" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="735" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="753.1" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="771.2" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="789.3000000000001" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="807.4000000000001" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="825.5" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="843.6" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="861.7" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="879.8000000000001" cy="194" r="5.5" fill="var(--surface-raised)" stroke="var(--accent)" stroke-width=".9"/><circle cx="897.9000000000001" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="916" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="934.1" cy="194" r="5.5" fill="var(--emphasis)" stroke="var(--accent)" stroke-width=".9"/><circle cx="952.2" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/><circle cx="970.3000000000001" cy="194" r="5.5" fill="var(--accent)" stroke="var(--accent)" stroke-width=".9"/>
+<g fill="var(--accent)"><path d="M392 223h413v2H392z"/><rect x="392" y="215" width="38" height="18"/><rect x="537" y="215" width="77" height="18"/><rect x="717" y="215" width="21" height="18"/><rect x="777" y="215" width="73" height="18"/></g>
+<g fill="none" stroke="var(--accent)" stroke-width="2.5"><path d="M450 218l7 6-7 6m23-12 7 6-7 6m151-12 7 6-7 6m23-12 7 6-7 6"/></g>
+<rect x="182" y="243" width="801" height="6" fill="url(#ticks)"/><text x="982" y="264" text-anchor="end" class="sub" style="font-size:14px">Schematic tracks · shared genomic coordinates</text>
+</svg></div>
+<div class="credit"><b>Zara Alibhai</b><span>BAP1 and neuronal development &nbsp;·&nbsp; Lab meeting</span></div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>Cole and I had already seen how quickly we could request another plot mid-meeting. We wanted to try giving the model the scientific question itself.</li><li>An observation in an old analysis could become interesting when we looked at another assay. The track shapes are illustrative.</li><li>I’ll show the instructions, the decisions I kept, one prediction and one comparison the lab can challenge.</li></ul><div class="ref">Meeting note · astra-bap1/astra-sources/research/astra-goal.md<br>Scientific brief · astra-bap1/GOAL.md</div></div></details></section>
+<section class="scene" id="brief" aria-labelledby="brief-title"><div class="slidebody"><div class="labeline">Design &nbsp; / &nbsp; The brief</div><h2 id="brief-title">I chose the question. Astra chose the analyses.</h2><p class="lead">We asked how BAP1 loss affects the developing neuronal genome. Each document answered a different question for the investigator.</p><div class="cols brief"><div class="pull"><span class="smallcap">From my launch prompt</span><blockquote>“Challenge our interpretations, prioritize accuracy and leave an independently auditable research record.”</blockquote><p>A correction to a claim we liked would count as a useful result.</p></div>
+<div>
+<div class="stack"><code>GOAL.md</code><span>What do Cole and I want to learn?</span></div><div class="stack"><code>AGENTS.md</code><span>Which decisions can Astra make?</span></div><div class="stack"><code>CONTEXT.md</code><span>What has the lab already tried or disputed?</span></div><div class="stack"><code>WORKSPACE.md</code><span>Where can it work and save evidence?</span></div><div class="stack"><code>SETUP.md</code><span>How do I launch and recover the run?</span></div>
+</div></div>
+<div class="rule"><strong>One disagreement went into the brief.</strong> Jai asked whether several assays might all reflect the same broad shift in chromatin state.</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>I had the planning session interview me about what to delegate. My normal pair-programming instructions would have made the investigator wait for me at every step.</li><li>I supplied manuscripts, the grant, methods, meeting notes, previous scripts and plots. The grant included proposed experiments, so the agent still had to establish what existed.</li><li>I told it to start from established sample labels and investigate discrepancies that could change the answer. A polished interpretation in a lab note was a claim to check.</li><li>Cole found agreement across assays informative. Jai asked what each assay contributed beyond a shared change. Both views went into the context.</li></ul><div class="ref">Original request · research/CONTINUATION.md, historical record<br>Lab discussion · astra-bap1/CONTEXT.md, “Does each additional measurement tell us something new?”</div></div></details></section>
+<section class="scene" id="workspace" aria-labelledby="workspace-title"><div class="slidebody"><div class="labeline">Design &nbsp; / &nbsp; Environment</div><h2 id="workspace-title">What could the investigator change?</h2><p class="lead">I gathered the Mac and Expanse projects on our shared EC2 instance. Cole wanted the lab’s other work to stay untouched.</p><div class="heroart">
+<svg class="schematic" viewBox="0 0 1010 295" role="img" aria-label="Shared lab sources are read-only. Astra can write to copied projects, scratch and the separate research record. Zara reviews the record and supplies decisions.">
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="var(--accent)"/></marker></defs>
+<g font-size="15" font-weight="650" letter-spacing="1.4"><text x="34" y="34" class="art">LAB SOURCES</text><text x="371" y="34" class="art">ASTRA ON EC2</text><text x="759" y="34" class="art">LAB REVIEW</text></g>
+<g fill="var(--surface)" stroke="var(--border)"><rect x="32" y="62" width="223" height="156" rx="10"/><rect x="750" y="62" width="228" height="156" rx="10"/></g>
+<g font-size="22" font-weight="650"><text x="52" y="98">Read only</text><text x="771" y="98">Zara &amp; Cole</text></g>
+<g font-size="18"><text x="52" y="136">Lab files</text><text x="52" y="165">Shared software</text><text x="52" y="194">Data archives</text><text x="771" y="136">Figures &amp; tables</text><text x="771" y="165">Code &amp; logs</text><text x="771" y="194">Claims &amp; critiques</text></g>
+<g font-size="18"><g transform="translate(0 0)"><rect x="351" y="53" width="305" height="51" rx="6" fill="var(--accent-light)"/><text x="367" y="85" class="art" font-weight="700">repos/</text><text x="477" y="85">Working copies</text></g><g transform="translate(0 61)"><rect x="351" y="53" width="305" height="51" rx="6" fill="var(--accent-light)"/><text x="367" y="85" class="art" font-weight="700">work/</text><text x="477" y="85">Scratch &amp; packages</text></g><g transform="translate(0 122)"><rect x="351" y="53" width="305" height="51" rx="6" fill="var(--sea-bg)"/><text x="367" y="85" class="teal" font-weight="700">research/</text><text x="477" y="85">Evidence &amp; reports</text></g></g>
+<g stroke="var(--accent)" stroke-width="2.6" fill="none" marker-end="url(#tip)"><path d="M255 139H302V79H344"/><path d="M656 201H695V141H743"/><path d="M862 218V260H504V233" stroke-dasharray="6 4"/></g>
+<text x="287" y="165" class="sub">Copy</text><text x="690" y="126" class="sub">Sync</text>
+<text x="681" y="284" text-anchor="middle" class="sub">Questions, decisions and additional exports</text>
+</svg></div>
+<div class="method"><span class="tag">Supervision</span> I controlled transfers, access and usage. Astra could install software, run analyses and ask me for help in a private Slack thread.</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>The sandbox gave the investigator write access to these three project trees. We checked the actual mounts and used disposable files for write tests.</li><li>I packed the Mariner environment from Expanse. Astra could use shared environments read-only or build its own.</li><li>We tested authentication, package downloads and two-way Slack on EC2. Native web search worked even when shell DNS failed. Making the resolver directory readable fixed the latter.</li><li>I kept the downloadable record separate from the large intermediates. My local notes now live beside the research copy.</li></ul><div class="ref">Environment · astra-bap1/WORKSPACE.md and SETUP.md<br>Evidence · setup/verification/preflight.md and research/memory/communications.md</div></div></details></section>
+<section class="scene" id="memory" aria-labelledby="memory-title"><div class="slidebody"><div class="labeline">Design &nbsp; / &nbsp; Continuity</div><h2 id="memory-title">Could a new session recover an objection?</h2><p class="lead">We tested recovery with a statistical question from the project. The same adult control enters two comparisons with opposite signs.</p><div class="paper"><div class="smallcap">The practice problem</div><div class="equations"><div>Adult mutant <b>−</b> <mark>adult control</mark></div><div><mark>Adult control</mark> <b>−</b> P12 control</div></div><p class="minor">Noise in the shared control alone can make the two differences look inversely related.</p></div>
+<div class="running">
+<article><span class="smallcap">Save</span><h3>Primary Astra</h3><p class="minor">Records the open objection, relevant files and next comparison.</p></article><span class="arr" aria-hidden="true">→</span>
+<article><span class="smallcap">On disk</span><div class="lines"><span>STATUS.md</span><span>CONTINUATION.md</span><span>memory/MEMORY.md</span></div></article><span class="arr" aria-hidden="true">→</span>
+<article><span class="smallcap">Recover</span><h3>Fresh session</h3><p class="minor">Restated the objection and the pending genotype-by-age test before using tools.</p></article>
+</div><div class="method"><span class="tag">Check</span> We changed a record between sessions. The resumed session quoted the new text.</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>We first tried native notes and history. The account returned HTTP 404. We chose ordinary files that both the lab and the model could read.</li><li>A SessionStart hook supplied the scientific brief and the latest records. We compared the response with fresh markers and file hashes. A successful hook log alone cannot show what the model received.</li><li>For the direct comparison, ask whether the mutant–control difference changed from early to adult. This example was an isolated recovery exercise.</li><li>When authentication later failed, resuming the conversation restored access. Interrupted alignment jobs still needed separate checkpoints.</li></ul><div class="ref">Exercise · setup/prompts/continuity-test.md and cold-recovery.md<br>Results · setup/verification/preflight.md, “Cold recovery” and “Step 20”</div></div></details></section>
+<section class="scene" id="people" aria-labelledby="people-title"><div class="slidebody"><div class="labeline">Workflow &nbsp; / &nbsp; Changing assignments</div><h2 id="people-title">Each handoff changed the question</h2><p class="lead">Each investigator could read the earlier work. The next assignment depended on what we still needed to understand.</p><div class="lane "><span class="number">01</span><div><b>Astra</b><small>Discovery &amp; audit</small></div><div><span class="action">Investigate.</span> Which relationships have we missed? Check our scripts and your own.</div></div><div class="lane "><span class="number">02</span><div><b>Opus</b><small>Continuation &amp; audit</small></div><div><span class="action">Challenge.</span> Which findings survive changes in normalization or sample assumptions?</div></div><div class="lane "><span class="number">03</span><div><b>Fable</b><small>First scientific review</small></div><div><span class="action">Interpret.</span> What explains several observations together? What still doesn’t fit?</div></div><div class="lane live"><span class="number">04</span><div><b>Astra</b><small>Fresh session · working draft</small></div><div><span class="action">Synthesize.</span> Which competing explanations can the existing evidence distinguish?</div></div><div class="lane planned"><span class="number">05</span><div><b>Fable</b><small>Closing review · planned</small></div><div><span class="action">Reassess.</span> What should we keep, qualify or withdraw after the second pass?</div></div>
+<div class="rule"><strong>One shared record.</strong> The models saw one another’s work. Agreement between them doesn’t add biological replicates.</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>The planning conversation on my laptop was separate from the EC2 research sessions.</li><li>Astra delegated specific questions about RNA, contacts and assay controls. The primary investigator had to reconcile the answers and keep the live records current.</li><li>I asked Opus to consider a different direction if the evidence warranted it. Its handoff documents the completed continuation and audit. Fable also advised Opus, separately from its written review.</li><li>I gave the second Astra session all available criticism from the outset. This was a research collaboration. We didn’t design a blinded model comparison.</li><li>At the snapshot used here, the second Astra session had begun its working synthesis. The final Fable review was planned.</li></ul><div class="ref">Assignments · setup/prompts/launch.md, fable-review.md, astra-synthesis.md and fable-final.md<br>Research record · STATUS.md, OPUS_HANDOFF.md and CONTINUATION.md</div></div></details></section>
+<section class="scene" id="prediction" aria-labelledby="prediction-title"><div class="slidebody"><div class="labeline">Investigation &nbsp; / &nbsp; An unseen export</div><h2 id="prediction-title">Astra made a prediction before I sent the file</h2><p class="lead">Would adult mutants show a smaller difference between the two strands at CpGs that normally gain modification?</p><div class="chain">
+<article><i>A</i><h3>Notice a pattern</h3><p class="minor">EM-seq suggested a weaker relationship between sequence preference and the strand difference.</p></article>
+<article><i>B</i><h3>Write it down</h3><p class="minor">Astra recorded the predicted direction for evoC and which chemical form might contribute more.</p></article>
+<article><i>C</i><h3>Ask the lab</h3><p class="minor">I supplied the strand-resolved evoC export. Astra checked the counts against the earlier combined data.</p></article>
+<article><i>D</i><h3>Check the result</h3><p class="minor">The average relationship weakened in both assays. Agreement at individual CpGs was weak.</p></article>
+</div>
+<div class="cols">
+<div class="paper"><span class="smallcap green">What we gained</span><h3>A measurement with another chemistry</h3><p class="minor">evoC separated the contributions of 5mCG and 5hmCG to the observed change.</p></div>
+<div class="paper"><span class="smallcap amber">What stayed the same</span><h3>The adult mice</h3><p class="minor">The adult assays shared donors. The comparison can’t establish replication in another cohort.</p></div>
+</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>At a CpG, the flanking sequence can favor one orientation in a biochemical reference. We compared the two strand measurements at a common genomic position. This does not identify which enzyme was present in a mouse.</li><li>We already knew the EM-seq pattern and had seen combined evoC values. The strand-resolved evoC export was new. This was an exploratory prediction, with prior exposure documented.</li><li>The main fit attributed more of the adult reduction to 5mCG. The chemical split was less certain in sensitivity analyses. A simple proportional reduction captured much of the overall pattern.</li><li>The assay measured populations of DNA strands. It cannot tell us whether a particular DNA duplex was asymmetric.</li></ul><div class="ref">FINDINGS.md · “A prediction tested on newly supplied data”<br>investigations/evoc_strands/ · predictions.md, README.md, timing.md<br>Verification · reviews/audit_primary/agreement.tsv</div></div></details></section>
+<section class="scene" id="comparison" aria-labelledby="comparison-title"><div class="slidebody"><div class="labeline">Investigation &nbsp; / &nbsp; One comparison across assays</div><h2 id="comparison-title">Did all measures change together with age?</h2><p class="lead">Astra compared the same 213 pairs of genomic regions in Hi-C and DNA data. The mutant age contrast was close to control for compartment PC1 and smaller for the other measures shown.</p><div class="plot-wrap"><svg class="schematic" viewBox="0 0 1040 314" role="img" aria-labelledby="chartTitle chartText"><title id="chartTitle">Age change in separation of genomic groups, mutant divided by control</title><desc id="chartText">Compartment PC1 ratio 1.07, long to nearer contacts 0.77, 5hmCG 0.71, 5mCG 0.64. Whiskers are library-based Fieller intervals. One means the same change in each genotype.</desc>
+<text x="26" y="34" font-size="17" font-weight="650" class="art">Measurement</text>
+<text x="327" y="34" font-size="17" font-weight="650" class="art">Age contrast in mutants / controls</text>
+<text x="1007" y="34" text-anchor="end" class="sub">Ratio</text>
+<rect x="16" y="53" width="1008" height="94" rx="6" fill="var(--accent-light)"/>
+<rect x="16" y="156" width="1008" height="95" rx="6" fill="var(--sea-bg)"/>
+<path d="M327 47V257" stroke="var(--border)" stroke-width="1" /><text x="327" y="278" text-anchor="middle" font-size="16" class="sub">0</text><path d="M425 47V257" stroke="var(--border)" stroke-width="1" /><text x="425" y="278" text-anchor="middle" font-size="16" class="sub">0.25</text><path d="M523 47V257" stroke="var(--border)" stroke-width="1" /><text x="523" y="278" text-anchor="middle" font-size="16" class="sub">0.5</text><path d="M620 47V257" stroke="var(--border)" stroke-width="1" /><text x="620" y="278" text-anchor="middle" font-size="16" class="sub">0.75</text><path d="M718 47V257" stroke="var(--rust)" stroke-width="2.3" stroke-dasharray="6 4"/><text x="718" y="278" text-anchor="middle" font-size="16" class="warm">1</text><path d="M816 47V257" stroke="var(--border)" stroke-width="1" /><text x="816" y="278" text-anchor="middle" font-size="16" class="sub">1.25</text><path d="M914 47V257" stroke="var(--border)" stroke-width="1" /><text x="914" y="278" text-anchor="middle" font-size="16" class="sub">1.5</text>
+<g font-size="20" font-weight="580" transform="translate(0 78)"><text x="33" y="7">Hi-C compartment PC1</text><g stroke="var(--accent)" stroke-width="3.3"><path d="M696 -8V8M696 0H796M796 -8V8"/></g><circle r="8" cx="745" fill="var(--accent)" stroke="var(--paper)" stroke-width="1.6"/><text x="1007" y="8" text-anchor="end" font-weight="700" style="font-variant-numeric:tabular-nums">1.07</text></g><g font-size="20" font-weight="580" transform="translate(0 124)"><text x="33" y="7">Long vs. nearer contacts</text><g stroke="var(--accent)" stroke-width="3.3"><path d="M569 -8V8M569 0H699M699 -8V8"/></g><circle r="8" cx="630" fill="var(--accent)" stroke="var(--paper)" stroke-width="1.6"/><text x="1007" y="8" text-anchor="end" font-weight="700" style="font-variant-numeric:tabular-nums">0.77</text></g><g font-size="20" font-weight="580" transform="translate(0 181)"><text x="33" y="7">5hmCG</text><g stroke="var(--sea)" stroke-width="3.3"><path d="M593 -8V8M593 0H621M621 -8V8"/></g><circle r="8" cx="606" fill="var(--sea)" stroke="var(--paper)" stroke-width="1.6"/><text x="1007" y="8" text-anchor="end" font-weight="700" style="font-variant-numeric:tabular-nums">0.71</text></g><g font-size="20" font-weight="580" transform="translate(0 227)"><text x="33" y="7">5mCG</text><g stroke="var(--sea)" stroke-width="3.3"><path d="M553 -8V8M553 0H601M601 -8V8"/></g><circle r="8" cx="576" fill="var(--sea)" stroke="var(--paper)" stroke-width="1.6"/><text x="1007" y="8" text-anchor="end" font-weight="700" style="font-variant-numeric:tabular-nums">0.64</text></g>
+<text class="warm" x="718" y="302" text-anchor="middle" font-weight="600" font-size="16">Equal age contrasts</text>
+</svg>
+<div class="plot-caption">Points show the ratio of changes in group separation from early to adult. Lines show library-based Fieller intervals. Source · development_ratios.tsv</div></div>
+<div class="rule"><strong>Read the ratio carefully.</strong> A value near 1 means the two genotypes changed by similar amounts. They could still have started at different levels.</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>An external normal granule-cell series identified regions where contacts shifted toward or away from CpG-rich DNA. Astra paired regions on the same chromosome with similar sequence and average compartment score. The pairs are genomic comparisons, not pairs of animals.</li><li>For each sample, subtract the mean of the loss group from the gain group. Within each genotype, compute adult minus early for that separation. Divide the mutant change by the control change. Both 5mCG changes are negative, so their ratio is positive.</li><li>The Hi-C and DNA series used different early time points and preparations. The ratio compares the magnitude of the observed changes. It doesn’t measure developmental speed or establish causal order.</li><li>The contact measure is the log ratio of long to nearer contacts on the same chromosome. Whiskers use the library-based Fieller limits from the matched study. They describe uncertainty within a row. Compare the rows descriptively.</li></ul><div class="ref"><div class="table-wrap"><table><thead><tr><th>Change in separation</th><th>Control</th><th>Mutant</th><th>Ratio interval</th></tr></thead><tbody><tr><td>Hi-C compartment PC1</td><td class="num">+0.748</td><td class="num">+0.800</td><td class="num">0.944 to 1.199</td></tr><tr><td>Long vs. nearer contacts</td><td class="num">−0.351</td><td class="num">−0.272</td><td class="num">0.619 to 0.951</td></tr><tr><td>5hmCG</td><td class="num">+2.464</td><td class="num">+1.761</td><td class="num">0.680 to 0.753</td></tr><tr><td>5mCG</td><td class="num">−2.866</td><td class="num">−1.825</td><td class="num">0.578 to 0.701</td></tr></tbody></table></div>DNA changes in percentage points. Hi-C rows use PC1 units and log₂ contact ratio.<br>investigations/architecture/ · code/retention.py · results/match_balance.tsv and results/development_ratios.tsv, mid rows, lib_lo and lib_hi<br>External reference · Tan, Shi et al., <a href="https://doi.org/10.1126/science.adh3253" target="_blank" rel="noopener">Science, doi:10.1126/science.adh3253</a></div></div></details></section>
+<section class="scene" id="critique" aria-labelledby="critique-title"><div class="slidebody"><div class="labeline">Critique &nbsp; / &nbsp; What changed</div><h2 id="critique-title">What survived the audit?</h2><p class="lead">I asked the investigators to check their own work and the lab’s earlier analyses. Some conclusions needed narrower wording. Others had to go.</p><div class="critique"><div><span class="smallcap">Normalization</span>Did active regions gain H2AK119ub in absolute terms?</div><div><span class="smallcap">Keep the relative claim</span>Opus found a shift toward active regions relative to quiet regions. The amount per nucleus remained unresolved.</div></div>
+<div class="critique"><div><span class="smallcap">Sample identity</span>Did the control sample carry a Bap1 deletion?</div><div><span class="smallcap">Withdraw the inference</span>Cole confirmed that the control carried Cre and had intact Bap1. Opus withdrew its earlier genotype inference.</div></div>
+<div class="critique"><div><span class="smallcap">Reproducibility</span>Would our checker catch a wrong sample assignment?</div><div><span class="smallcap">Test the checker</span>Astra swapped EM labels in a disposable copy. The verification failed as intended.</div></div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>Within one sequencing library, we can ask what fraction of the signal is concentrated at active relative to quiet chromatin. An absolute change per nucleus requires a different calibration.</li><li>The sample example is why the investigator needed access to lab knowledge and a person who could answer a question. It also shows why drafts and withdrawn claims need to stay distinguishable.</li><li>Astra exported a clean copy, rebuilt its reader and checked selected numerical relationships using retained inputs. That establishes a specific level of reproducibility. We didn’t reprocess every assay from raw reads.</li></ul><div class="ref">OPUS_REPORT.md · “What changed since the 14:32 version of this report” and section A<br>verification/README.md · logs/isolated_verification.log · logs/complete_copy.log</div></div></details></section>
+<section class="scene" id="synthesis" aria-labelledby="synthesis-title"><div class="slidebody"><div class="labeline">Synthesis &nbsp; / &nbsp; The second Astra session</div><h2 id="synthesis-title">What would change our minds?</h2><p class="lead">I opened a fresh conversation with the same research record. Astra could read the earlier opinions immediately and reconsider which questions mattered.</p><div class="heroart"><svg class="schematic" viewBox="0 0 1020 259" role="img" aria-label="Follow existing evidence to competing explanations. If an analysis could change the claim, run a focused test. If not, write the limit and identify the missing measurement.">
+<defs><marker id="tip2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--accent)"/></marker></defs>
+<g stroke="var(--accent)" stroke-width="2.6" fill="none" marker-end="url(#tip2)"><path d="M220 127H282"/><path d="M575 127H617V64H693"/><path d="M575 127H617V192H693"/></g>
+<rect x="25" y="67" width="195" height="120" rx="9" fill="var(--accent-light)"/>
+<rect x="290" y="42" width="285" height="170" rx="10" fill="var(--pitch)"/>
+<rect x="700" y="17" width="296" height="94" rx="9" fill="var(--sea-bg)"/>
+<rect x="700" y="145" width="296" height="94" rx="9" fill="var(--emphasis-light)"/>
+<g font-size="21" text-anchor="middle" font-weight="650">
+<text x="122" y="111">Existing results</text><text x="122" y="140">&amp; criticism</text>
+<text x="122" y="167" class="sub">All investigators</text>
+<text x="432" y="90" style="fill:white"><tspan x="432">Could the available</tspan><tspan x="432" dy="28">evidence distinguish</tspan><tspan x="432" dy="28">the explanations?</tspan></text>
+<text x="432" y="182" style="fill:#b6dce8;font-size:16px">State the predictions first.</text>
+<text x="654" y="50" class="teal" font-size="16">YES</text><text x="654" y="179" class="warm" font-size="16">NO</text>
+<text x="848" y="56" class="teal">Test the difference</text><text x="848" y="84" class="sub">Which claim changes?</text>
+<text x="848" y="184" class="warm">Name the uncertainty</text><text x="848" y="212" class="sub">What measurement is missing?</text>
+</g></svg></div>
+<div class="method"><span class="tag">Stopping rule</span> Draft the synthesis as you go. Finish early if more work won’t change the interpretation. Leave time for criticism and a handoff.</div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>I worried that a second open-ended search would generate more results than we could meaningfully evaluate. I changed the success criterion.</li><li>Astra’s first proposal was a more elaborate explanation of the strand difference. My question was what an additional model could actually establish about the biology.</li><li>We added PHASE_2.md to the context hook. It points to existing work by scientific question. The weekly account reminder asks the investigator to finish work in flight and reserve time for verification.</li><li>The synthesis was in progress in the snapshot used here. Fable’s closing assignment asks which conclusions to keep, qualify or withdraw.</li></ul><div class="ref">PHASE_2.md · setup/prompts/astra-synthesis.md · setup/prompts/fable-final.md<br>Research snapshot · STATUS.md and SYNTHESIS.md, working draft</div></div></details></section>
+<section class="scene" id="discussion" aria-labelledby="discussion-title"><div class="slidebody"><div class="labeline">Ferguson Lab &nbsp; / &nbsp; Discussion</div><h2 id="discussion-title">Which assay changes the explanation?</h2><p class="lead">Jai asked whether several measurements could reflect the same broader change in chromatin. I’d like to put that question to the lab.</p><div class="pull"><span class="smallcap">Start with the Hi-C comparison</span><blockquote>If we took the contact data away, what would we believe differently about the DNA phenotype?</blockquote></div>
+<div class="trio">
+<article><b>What would we defend?</b><p class="minor">Choose one sentence we could put in a lab talk today.</p></article>
+<article><b>What else could explain it?</b><p class="minor">Name the strongest alternative that still fits the measurements.</p></article>
+<article><b>What would separate them?</b><p class="minor">Which experiment would give us different answers under the two explanations?</p></article>
+</div>
+<div class="method"><span class="tag">Look back</span> <a class="ink" href="#comparison">Matched regions</a> &nbsp;·&nbsp; <a class="ink" href="#prediction">Strand prediction</a> &nbsp;·&nbsp; <a class="ink" href="#critique">Audit decisions</a></div></div><details><summary>Speaker notes &amp; sources</summary><div class="inner"><ul><li>Ask the lab to name one specific comparison. Would it distinguish a change in the overall amount of modified DNA from a change in its composition?</li><li>We can discuss transcription, cell composition and developmental timing as alternatives without ordering them causally.</li><li>The first run produced an auditable archive. The second asks what belongs in a biological explanation. We still own the scientific conclusions.</li></ul><div class="ref">Start in the local vault · START.md<br>Project design · astra-bap1/PROCESS.md and CONTEXT.md<br>Evidence · research/FINDINGS.md, OPUS_REPORT.md and the latest SYNTHESIS.md</div></div></details></section></main></div>
+<div class="controls" role="group" aria-label="Walkthrough controls">
+<div id="progress"></div>
+<span id="location"></span>
+<button id="mode" class="primary" title="Switch between reading and presenting (P)">Present</button>
+<button id="notes" title="Speaker notes for this section (N)" aria-pressed="false">Notes</button>
+<button id="theme" title="Switch color theme">Dark</button>
+<button id="print" title="Print slides or save a PDF">Print</button>
+<button id="full" title="Toggle full screen (F)">Full screen</button>
+<button id="back" title="Previous section (left arrow)" aria-label="Previous section">←</button>
+<span class="count" id="count" aria-live="polite" aria-atomic="true"></span>
+<button id="next" title="Next section (right arrow)" aria-label="Next section">→</button>
+</div>
+<script>
+(function() {
+  var links = document.querySelectorAll('nav.sidebar a');
+  var sections = [];
+  links.forEach(function(a) {
+    var id = a.getAttribute('href');
+    if (id && id.startsWith('#')) {
+      var el = document.getElementById(id.slice(1));
+      if (el) sections.push({ el: el, link: a });
+    }
+  });
+  function update() {
+    var scrollY = window.scrollY + 80;
+    var current = null;
+    for (var i = sections.length - 1; i >= 0; i--) {
+      if (sections[i].el.offsetTop <= scrollY) { current = sections[i]; break; }
+    }
+    links.forEach(function(a) { a.classList.remove('active'); });
+    if (current) current.link.classList.add('active');
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+(function(){
+  const byId = id => document.getElementById(id);
+  const sections = Array.from(document.querySelectorAll('main section'));
+  const anchors = Array.from(document.querySelectorAll('nav.sidebar a'));
+  const note = i => sections[i].querySelector('details');
+  let active = 0, presenting = false;
+  const number = n => String(n).padStart(2,'0');
+  function update(){
+    byId('count').textContent = number(active+1)+' / '+number(sections.length);
+    byId('location').textContent = anchors[active].lastChild.textContent;
+    byId('mode').textContent = presenting ? 'Read' : 'Present';
+    byId('back').disabled = active===0;
+    byId('next').disabled = active===sections.length-1;
+    byId('notes').setAttribute('aria-pressed',String(note(active).open));
+    byId('notes').textContent = note(active).open ? 'Hide notes' : 'Notes';
+    byId('progress').style.width = ((active+1)/sections.length*100)+'%';
+    sections.forEach((s,i)=>{
+      s.classList.toggle('current',i===active);
+      if (i===active) anchors[i].setAttribute('aria-current','step');
+      else anchors[i].removeAttribute('aria-current');
+      if(presenting) anchors[i].classList.toggle('active',i===active);
+    });
+  }
+  function jump(index, setHash=true){
+    const target=Math.max(0,Math.min(sections.length-1,index));
+    if(presenting && target!==active) note(active).open=false;
+    active=target;
+    update();
+    if (presenting) window.scrollTo(0,0);
+    else sections[active].scrollIntoView({block:'start'});
+    if(setHash && location.hash!=='#'+sections[active].id)
+      history.replaceState(null,'','#'+sections[active].id);
+  }
+  function toggleMode(){
+    presenting=!presenting;
+    if(presenting) sections.forEach((s,i)=>note(i).open=false);
+    document.body.classList.toggle('present',presenting);
+    jump(active);
+  }
+  function toggleNotes(){
+    const target=note(active);
+    target.open=!target.open;
+    update();
+    if(target.open) requestAnimationFrame(()=>{
+      const bottom=target.getBoundingClientRect().bottom;
+      if(bottom>innerHeight-78)window.scrollBy(0,bottom-innerHeight+82);
+    });
+    else if(presenting)window.scrollTo(0,0);
+  }
+  function scrollState(){
+    if(presenting)return;
+    let i=0;
+    sections.forEach((s,n)=>{if(s.getBoundingClientRect().top<=80)i=n;});
+    if(Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-2)i=sections.length-1;
+    if(i!==active){active=i;update();}
+  }
+  function openHash(){
+    const i=sections.findIndex(s=>'#'+s.id===location.hash);
+    if(i>=0)jump(i,false);
+  }
+  async function full(){
+    if(document.fullscreenElement) await document.exitFullscreen();
+    else if(document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
+  }
+  document.documentElement.classList.add('js');
+  byId('mode').onclick=toggleMode;
+  byId('notes').onclick=toggleNotes;
+  byId('back').onclick=()=>jump(active-1);
+  byId('next').onclick=()=>jump(active+1);
+  byId('theme').onclick=()=>{
+    const el=document.documentElement;
+    el.dataset.theme=el.dataset.theme==='dark'?'light':'dark';
+    byId('theme').textContent=el.dataset.theme==='dark'?'Light':'Dark';
+  };
+  byId('print').onclick=()=>window.print();
+  byId('full').onclick=full;
+  if(!document.fullscreenEnabled)byId('full').hidden=true;
+  document.addEventListener('fullscreenchange',()=>{
+    byId('full').textContent=document.fullscreenElement?'Exit full screen':'Full screen';
+  });
+  sections.forEach((s,i)=>note(i).addEventListener('toggle',()=>{if(i===active) update()}));
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',event=>{
+    const i=sections.findIndex(s=>'#'+s.id===a.getAttribute('href'));
+    if(i>=0){event.preventDefault();jump(i);}
+  }));
+  window.addEventListener('scroll',scrollState,{passive:true});
+  window.addEventListener('hashchange',openHash);
+  window.addEventListener('keydown',e=>{
+    if(e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input,textarea,select,[contenteditable]'))return;
+    const key=e.key.toLowerCase();
+    if(key==='arrowright'||(presenting&&key==='pagedown'))jump(active+1);
+    else if(key==='arrowleft'||(presenting&&key==='pageup'))jump(active-1);
+    else if(key==='p')toggleMode();
+    else if(key==='n')toggleNotes();
+    else if(key==='f'&&document.fullscreenEnabled)full();
+    else if(key==='home'&&presenting)jump(0);
+    else if(key==='end'&&presenting)jump(sections.length-1);
+    else if(key==='escape'&&presenting&&!document.fullscreenElement)toggleMode();
+    else return;
+    e.preventDefault();
+  });
+  update();
+  openHash();
+  if(window.innerWidth>760)toggleMode();
+})();
+</script>
+</body>
+</html>

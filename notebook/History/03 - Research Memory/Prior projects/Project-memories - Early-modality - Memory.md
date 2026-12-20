@@ -1,0 +1,13 @@
+- [Surface important facts first](decision-presentation-focus.md) — #1 failure mode: important facts buried in long output; flag surprises up top, lead with what changes a decision
+- [No dates in names](no-dates-in-names.md) — never write the year or a date in file/directory names (incl. timestamped run dirs), titles, headings or notes
+- [Simplest correct analysis](simplest-correct-analysis.md) — propose the simplest correct stats method with a reason; no option menus per knob; clicks on my options are not decisions
+- [Invented-mechanism scope creep](invented-mechanism-scope-creep.md) — never design a scheme for a perceived conflict, write it into instructions, then cite it to edit code; make the literal minimal change, ask one plain question
+- [Timecourse focal question](timecourse-focal-question.md) — genes gaining 5hmC in Control and not Mutant (reduced TET); no any-sig sets, no broad combinations
+- [Stay inside the project](stay-inside-project.md) — never inspect or manage the machine outside the project; keep to the question asked
+- [Never degrade data](feedback-never-degrade-data.md) — never substitute wrong-timepoint or lower-quality data when the correct files appear missing; ask where they are
+- [Ask, don't branch](feedback-ask-dont-branch.md) — ask the user to check a fact rather than writing conditional logic around not knowing it
+- [Bigwig timepoints](project-bigwig-timepoints.md) — mariner_hi-c/peaks/bws is LATE not P12; confirm every bigwig's timepoint before P12 use
+- [Default adult timepoint](default-adult-timepoint.md) — default to adult/late for new analyses; P12 is secondary; HPC dir names (early/late-output) are run order not timepoint
+- [No obvious parentheticals](feedback-no-obvious-parentheticals.md) — never annotate outputs with notes explaining the obvious absence of data; let the absence speak
+- [Never write for PI](feedback-never-write-for-pi.md) — all prose is for Zara only; never frame docs as PI deliverables; follow anti-AI style guide
+- [HPC sync and organization](feedback-hpc-sync-organization.md) — give cmds for the tmux session, never ssh expanse "cmd"; sync must be trivial; group outputs so one path covers them

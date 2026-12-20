@@ -1,0 +1,14 @@
+<!-- reviews/synthesis_contacts/handoff.md -->
+# Phase 2 contact review handoff
+
+Completed by delegate `/root/contact` for primary Astra. No separate Codex thread identifier was supplied to this delegate. Only the parent or session registry can provide it. I sent no external messages and did not modify the laboratory inputs, prior analyses or central records. All jobs are complete. The reusable blocks and extracts are inside this directory. The scratch folder contains only reproducible caches and a reading copy of a public paper.
+
+## Proposed hypothesis register entry
+
+Does a general loss of Polycomb clustering account for gains in short loops and weaker distant contacts? The lab had already described both directions, and Fable interpreted weaker trans contacts as evidence for partial loss of clustering. In a [pre-specified within-study comparison](design.md), I fixed sites by control H3K27me3 and used all pair opportunities in the 12 earlier Hi-C libraries with an expanded Cre mask. **Among the 430 strongest 25 kb sites, preference for each other after accounting for each site's contact totals falls 20.6% in long cis and 22.7% in trans at P13, 23.7% and 25.1% in adults.** Short cis falls 4.1% in adults. A common 224-bin subset and exclusion of Hox retain the distant result. Adult PC1 shifts similarly at strong and less extreme sites. Relative H2AK119ub at strong sites falls against the less extreme class at both stages. The equivalent adult H3K27me3 contrast is weak when selection uses separate controls.
+
+The [loop follow-up](results/short_loops.tsv) was motivated by this result. At 437 distinct short P13 Polycomb loop pairs, adult enrichment is 15.5% higher with chromosome and distance adjustment, 5.0% higher [−0.3, 10.6] after also accounting for endpoint totals. At 8,179 less extreme H3K27me3 sites the changes across all nearby partners of the same class are +5.7% and −0.4%. Only 7/231 eligible stronger adult Polycomb pairs connect two top sites. These data support selective weakening of distant strong-site association alongside increased local contacts more generally. Per-nucleus amount, cellular state and molecular cause remain unresolved.
+
+[Summary](README.md) · [Methods](methods.md) · [Figure](figures/preference.pdf) · [All estimates](results/contrasts.tsv) · [Independent fit](logs/verify_count.log) · [Reproduction](reproduce.md).
+
+**Current versions.** [Lab version review](versions.md). Revised 100 kb FitHiC2 biases are used correctly on supplied bins. The 7H union remains detection-dependent. The finest-resolution loop selection is in place. 1C and S1F have corrected masking and tested populations but use summit annotation coordinates labeled full peaks. All 72 tested mark directions hold with restored full widths. The 2E staged table now aligns the displayed interval O/E with the updated spatial sampler. Its base-pair odds ratio remains a different statistic.

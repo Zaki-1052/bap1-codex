@@ -1,0 +1,34 @@
+<!-- investigations/sequence/gu_results.md -->
+# Which observations survive the external control problem?
+
+**The large losses after Dnmt3a1 or N-terminal deletion recur in both cortical series. The absolute methylation level in the sorted series is questionable.** Its nominally methylated control and the genomic reads share a strong sequence association absent or much weaker in whole cortex. These are Gu et al.'s P21 experiments, separate from the Ferguson Lab data. The small Dnmt3a2 effects are especially sensitive to which material we compare.
+
+![Positive control and genomic sequence dependence in every library](figures/gu_controls.png)
+
+[PDF](figures/gu_controls.pdf) · [Plotted results and denominators](results/gu_display.tsv) · [Checks and code](gu_report.py) · [Earlier observations and predictions](em_check.md) · [Independent review](../../reviews/gu_critique/README.md) · [Methods](reproduce.md).
+
+## What the data show
+
+Both series in [Gu et al.](https://doi.org/10.1038/s41588-022-01063-6) include two WT, two Dnmt3a1 KO, two Dnmt3a2 KO and two Dnmt3a1 N-terminal deletion libraries. Whole tissue and isolated cortical neuronal nuclei can differ in biology and preparation. GEO and the paper identify EM-seq in both. In the [source audit](results/gu_sequencing.tsv), `emseq_protocol` refers to whether the kit name was recovered from the extraction description. The processing field additionally identifies the method for the sorted material. A conversion statistic on unmethylated bases does not quantify the recovery of pre-existing modification. The EM-seq detection method uses [TET2 to protect methylated cytosines](https://doi.org/10.1101/gr.266551.120).
+
+I used four disjoint blocks of the public sequencing records per library. Two million pairs at the start and ten million each beginning at 25%, 50% and 75% of the run. This totals 512 million read pairs across all samples. I looked separately for protected C at known CGs on pUC19 and at CGs on lambda, without inferring the original state of every molecule. The table presents physical fragments and CG observations on them. Adjacent calls on one fragment and reads at the same position are dependent. These are denominators, not sample sizes for a binomial test.
+
+| Measurement in the P21 study | Sorted nuclei libraries | Whole tissue libraries |
+|---|---:|---:|
+| pUC19 fragments with CG calls | 2,811 | 552 |
+| pUC19 CG retained, all sampled blocks | 32,663 / 44,723 | 7,998 / 8,069 |
+| Mean per library and full range | 73.05% (72.00–73.95) | 99.13% (98.15–99.90) |
+| pUC19 CG retained, excluding initial 2M pairs | 30,908 / 42,259 | 7,429 / 7,498 |
+| Lambda CG retained, all sampled blocks | 4,506 / 528,248 | 284 / 318,704 |
+
+Removing the anomalous segment seen in the Ferguson Lab control with a 20-base margin gives 73.62% and 99.13% means in these **external** samples. Within the same dyad, pUC19 exhibits a slope of +20.95 to +25.65 percentage points per single-orientation score SD for the independent TET substrate score in every sorted library, versus −0.87 to +1.21 in the whole-cortex libraries. Higher scores predict more apparent retention. Technical controls with a range of effects in one experiment cannot supply a correction in another. The Ferguson Lab positive controls outside their own suspect segment show a much smaller slope. [All sensitivity choices](results/gu_spike_final.tsv) · [Slopes](results/gu_spike_slopes_final.tsv) · [Per-position counts](results/gu_positive_final.tsv.gz) · [Later blocks](results/gu_spike_late.tsv).
+
+**The direction predicted from the controls recurs in mouse DNA.** In a separate analysis of genomic sequences in the first eight million pairs from each of the same 16 libraries, I required an unambiguous sequence match, a compatible mate, Q20, filtered duplicates and coverage on opposite strands of the same CpG. There are 41,056–43,450 retained dyads per sorted sample and 45,735–47,539 in whole tissue. Exact sites differ among the samples. The simple slope of plus-minus strand difference on the external TET score difference ranges from +10.76 to +13.81 in sorted nuclei and −1.57 to −0.61 in whole cortex. Shifting the control sequence by 21 bases gives a mean +0.19 in sorted and +0.07 in whole tissue. At |score difference| ≥1 the range of gaps on the higher-scoring strand is +13.76 to +18.55 points versus −1.60 to −0.56. The comparison persists on either mate, in later and earlier read segments, with a fragment-length limit and without deduplication. [Every sample and check](results/genomic_strands_complete.tsv.gz) · [Counts](results/genomic_strands_complete_sums.tsv.gz) · [Implementation](strand_signature.py). The initial two-million control block overlaps that genomic sample. The measurements concern different DNA sequences.
+
+## An important alternative
+
+The plasmid could have started with incomplete modification. A genuine biological difference between sorted and whole tissue might coexist with that technical difference. The independent reviewer observed that control **site-to-site** differences in mutant libraries predict the WT genomic discrepancy even at the same central six bases and after using previously unused control blocks. Ten additional points of plasmid recovery predict 2.45 points of sorted-minus-whole difference across 41,039 independently high-modification positions with matching 8-mers, compared with 0.05 across 12,953 low positions. The control doesn't contain all sequence contexts. A [2024 study](https://doi.org/10.1186/s12864-024-10605-7) found no comparable consequential TET2 motif bias in its human material. These data support a likely measurement contribution in this cohort. They do not prove the specific failing reaction or estimate the biological fraction of the discrepancy.
+
+## Implication for Bap1
+
+At sites selected for normal T gain in cerebellum, the same CpGs in sorted nuclei and whole cortex lose 24.52 and 21.31 points respectively under Dnmt3a1 deletion. The N-terminal effects in the group gaining H3K4me3 and RING1B are −8.99 and −8.51. The earlier observation of susceptibility is still informative. A larger selective loss at RING1B gains than at other normally gaining positions was weak in both. The new [independent summit calculation](../../reviews/gu_critique/summit_effects.tsv) and [sequence-stratified review](../../reviews/gu_critique/README.md) show why absolute levels, small changes and apparent genotype-by-sequence interactions deserve different caution. The estimate for Dnmt3a2 across the common grid is +0.31 in the sorted series and −0.73 in whole cortex in the reviewer's equal-site calculation. I would not use those small differences to distinguish mechanisms. The [unrelated Dnmt3a cerebellar study](../cerebellar_dnmt/README.md) and [Li cortical WGBS](../direction/cortex.md) add independent measurements. None directly assays where DNMT3A binds in Bap1 mutants.
