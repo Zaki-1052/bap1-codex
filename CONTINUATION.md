@@ -1,3 +1,15 @@
+# Phase 2 · Current work
+
+December 20, 2026 at 01:58 UTC. Primary Astra `01a29126-8521-72c0-8935-280a1e38566e` after Phase 1 Astra `01a2892e-247f-7590-a929-97837dfa3737` and Opus `4632e8ff-15b6-45b6-9a22-f3e59eb1bde7`. [Handover](memory/communications.md#phase-2-handover) · [User goal](setup/phase-2/request.source.md) · [Brief](setup/phase-2/astra-synthesis.source.md). Active. Enter wrap-up at 40% weekly remaining or less and keep it active until Zara changes it. Retain 30–40%, consult before spending the reserve. Initial account reading 99%. No inherited jobs, agents, or requests. No new jobs yet.
+
+1. Reconcile the [Astra](FINDINGS.md), [Opus](OPUS_REPORT.md) and [Fable](reviews/FABLE_REVIEW.md) arguments with both audits, [Cole](memory/pi_notes.md), search history, measurements and literature. Evaluate scale, development, tissue composition and dependence.
+2. Decide which contrasts can distinguish activity from ubiquitin at similar loci and what the exceptional DNA response means. Record alternatives and decision thresholds before substantial tests.
+3. Keep [SYNTHESIS](SYNTHESIS.md) current. Obtain criticism, check the evidence, figures, links and reproduction, update the register, overview and handoff, then deliver privately to Zara.
+
+---
+
+## Historical handoff before Phase 2
+
 <!-- research/CONTINUATION.md -->
 # Resuming the Bap1 investigation
 

@@ -1,3 +1,11 @@
+# Phase 2 · Biological synthesis
+
+December 20, 2026 at 01:58 UTC. Primary `01a29126-8521-72c0-8935-280a1e38566e` is synthesizing the accumulated evidence. [Working account](../SYNTHESIS.md) · [Backlog](../CONTINUATION.md) · [Handover](communications.md#phase-2-handover) · [Central register](hypotheses.md) · [PI notes](pi_notes.md). No inherited jobs. [Opus](../OPUS_HANDOFF.md) completed A22 after the first handoff. Distinguish the [standalone Fable reading](../reviews/FABLE_REVIEW.md) from its [earlier advice](../reviews/opus_fable/README.md). Use both corrected records to interpret earlier findings.
+
+---
+
+## Historical handoff before Phase 2
+
 <!-- research/memory/MEMORY.md -->
 # BAP1 research memory
 

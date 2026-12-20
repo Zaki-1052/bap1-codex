@@ -1,3 +1,11 @@
+# Phase 2 · Scientific synthesis
+
+**December 20, 2026 at 01:58 UTC.** Current primary `01a29126-8521-72c0-8935-280a1e38566e`. [Assignment](setup/phase-2/request.source.md) · [Working synthesis](SYNTHESIS.md) · [Backlog](CONTINUATION.md) · [Handover](memory/communications.md#phase-2-handover). Active, before wrap-up. The weekly reading was 99% at startup. Enter wrap-up when 40% or less remains. Reading Astra, Opus, both audits, Fable and the underlying evidence. No inherited work running, no delegates yet, no pending requests.
+
+---
+
+## Historical handoff before Phase 2
+
 <!-- research/STATUS.md -->
 # Ready for scientific review
 
