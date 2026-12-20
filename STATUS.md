@@ -1,6 +1,8 @@
 <!-- research/STATUS.md -->
 # Ready for scientific review
 
+**December 20 at 01:37 UTC, after Opus and Fable.** Zara asked for a quick assessment, not a new analysis run. [Opus report](OPUS_REPORT.md) · [Audit](reviews/opus_audit/SUMMARY.md) · [Fable review](reviews/FABLE_REVIEW.md) · [Astra assessment](memory/review_readback.md). These postdate the December 19 Astra handoff and reader. No jobs launched. For a later return under Zara's direction, prioritize the discordant H2AK119ub and H3K27ac groups before a more elaborate strand model. Earlier status below is historical.
+
 Updated December 19, 2026 at 08:45 UTC. Primary thread `01a2892e-247f-7590-a929-97837dfa3737`. **The investigation, audit and subsequent Hi-C request are complete.** No experimental data transfer, paid service, permission or decision is required for this review.
 
 **Start here.** [Two-page biological summary](Review.pdf) · [Searchable offline reader](Review.html) · [Detailed report](FINDINGS.md) · [Corrections](reviews/final/README.md) · [Verification](verification/README.md). The [primary snapshot](logs/revision_export.log) at `31e0af6` recovered all 13,011 files in a clean directory and reproduced the main estimates and reader. The [expanded export](logs/complete_copy.log) at `ba8728f` recovered 13,208 tracked files, both numerical tests, 13,508 local links and a byte-identical rebuild of the 282-page reader. The subsequent [note release](logs/paper_note_release.log) clarified how the maximum Monte Carlo discrepancy is rounded and passed the PDF text, layout and Word readback checks. [Browser](logs/handoff_browser.log) · [File checks](logs/handoff_file_checks.log).

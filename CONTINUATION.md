@@ -1,6 +1,8 @@
 <!-- research/CONTINUATION.md -->
 # Resuming the Bap1 investigation
 
+**December 20 at 01:37 UTC, after Opus and Fable.** Zara asked for a quick assessment, not a new analysis run. [Opus report](OPUS_REPORT.md) · [Audit](reviews/opus_audit/SUMMARY.md) · [Fable review](reviews/FABLE_REVIEW.md) · [Astra assessment](memory/review_readback.md). These postdate the December 19 Astra handoff and reader. No jobs launched. For a later return under Zara's direction, prioritize the discordant H2AK119ub and H3K27ac groups before a more elaborate strand model. Earlier status below is historical.
+
 **The current assignment is complete.** Primary Astra thread `01a2892e-247f-7590-a929-97837dfa3737` since December 18 12:48 UTC. Same thread after Git repair at 13:22 and authentication restart at 18:52. No earlier production thread. Original objective, as submitted by Zara, follows.
 
 > /goal Read and follow setup/prompts/launch.md. Investigate how BAP1 loss shapes neuronal development across the available modalities, as defined in GOAL.md. Challenge our interpretations, prioritize accuracy and leave an independently auditable research record. Follow AGENTS.md for private Slack updates to Zara in D09HUJEU48H. Monday night is a review point.

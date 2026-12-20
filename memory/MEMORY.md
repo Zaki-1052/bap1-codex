@@ -1,6 +1,8 @@
 <!-- research/memory/MEMORY.md -->
 # BAP1 research memory
 
+**December 20 at 01:37 UTC, after Opus and Fable.** Zara asked for a quick assessment, not a new analysis run. [Opus report](../OPUS_REPORT.md) · [Audit](../reviews/opus_audit/SUMMARY.md) · [Fable review](../reviews/FABLE_REVIEW.md) · [Astra assessment](../memory/review_readback.md). These postdate the December 19 Astra handoff and reader. No jobs launched. For a later return under Zara's direction, prioritize the discordant H2AK119ub and H3K27ac groups before a more elaborate strand model. Earlier status below is historical.
+
 **The requested investigation and final audit are complete as of December 19, 2026.** [Zara's added Hi-C note](communications.md#hi-c-note-requested-after-the-main-audit) is complete in [paper](../paper/README.md). [Review handoff](handoffs/reviewers.md) · [Future Astra priorities](handoffs/next_session.md). Primary thread `01a2892e-247f-7590-a929-97837dfa3737`. [Zara's closing instruction](communications.md#instructions-on-scope-and-final-audit) supersedes the initial open-ended schedule. [STATUS](../STATUS.md) · [Continuation](../CONTINUATION.md) · [Two-page summary](../Review.pdf) · [Full report](../FINDINGS.md) · [Offline reader](../Review.html).
 
 **Zara prefers full-width peaks for regional analyses.** Use the downloaded `repos/early-modality/data/fullpeak/` BEDs for adult and P12 H3K27ac and H3K27me3. [Her exact instruction](communications.md#default-peak-geometry) · [File and coordinate guide](fullpeaks.md). Keep full peaks distinct from capped peaks and summit windows. Reproduce archived analyses with their original units. State a reason for focal measurements.
