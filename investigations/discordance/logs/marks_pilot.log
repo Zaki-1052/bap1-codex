@@ -1,0 +1,26 @@
+2026-12-20T02:09:05+00:00
+bash code/run.sh marks_pilot code/marks.py pilot 
+e422dcbede79c17b5e7a8fb281baf70fd54ffa76121933e954fbf7ad50ceb33f  code/extract_ch.py
+e988c8075737d5aaaa2444fa6f21752893732276be1b3d140773194cd33dd05b  code/marks.py
+89841c0d3f092f30d05ce4ef3ddc455e22eea30a19b0b1132e902b3b1ed08a59  code/measure.py
+d2eab4a58ea43eda6cdb9ea85f22855f5a8e83947db10ad6b9bc1c353b781284  code/regions.py
+9e44201c3f71e3cf2841557f804f554793f3957779a71a7a342e9cf86ff3757e  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas 2.3.3
+numpy 2.3.5
+scipy 1.18.1
+scikit-learn 1.10.0
+pyBigWig 0.3.30
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/discordance/code/marks.py", line 134, in <module>
+    metadata()
+  File "/data2/codex/research/investigations/discordance/code/marks.py", line 43, in metadata
+    assert meta.name.is_unique and meta.gt.isin(['ctrl','mut']).all()
+                                   ^^^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'isin'
+exit=1 2026-12-20T02:09:06+00:00

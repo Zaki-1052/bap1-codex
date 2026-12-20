@@ -1,0 +1,33 @@
+2026-12-20T02:06:43+00:00
+bash code/run.sh regions code/regions.py 
+e422dcbede79c17b5e7a8fb281baf70fd54ffa76121933e954fbf7ad50ceb33f  code/extract_ch.py
+f507bc71f185df8edecf2254ccf7d5799744bb31970d9bab4442d5b093f59602  code/regions.py
+9e44201c3f71e3cf2841557f804f554793f3957779a71a7a342e9cf86ff3757e  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas 2.3.3
+numpy 2.3.5
+scipy 1.18.1
+scikit-learn 1.10.0
+pyBigWig 0.3.30
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+            ref  full_clean   clean  far_clean  prom  island  distal
+panel                                                               
+element   19105       18570   18213      17752  5617    4767   12791
+ring        879         871     849        831    94      13     778
+window   131550      130921  128459     125432  7427     327  123871
+ATAC centers: 14132 single: 12222
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/discordance/code/regions.py", line 182, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/data2/codex/research/investigations/discordance/code/regions.py", line 180, in main
+    select_elements(reg.query("panel=='element'"))
+  File "/data2/codex/research/investigations/discordance/code/regions.py", line 149, in select_elements
+    u1,u2,u3=np.quantile(u[elig],[.3,.6,.7])
+                         ~^^^^^^
+IndexError: boolean index did not match indexed array along axis 0; size of axis is 2 but size of corresponding boolean axis is 19105
+exit=1 2026-12-20T02:06:45+00:00
