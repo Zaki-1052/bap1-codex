@@ -1,0 +1,27 @@
+2026-12-20T04:21:13+00:00
+bash code/run.sh versions code/live_sources.py 
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c  code/figures.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd  code/isolated.py
+3010a0af4be662192bae221bd98b1a5901ab35268859212c4d19d815b553b943  code/live_sources.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a  code/verify.py
+124bef0f31a80ebab2400d4c983f19915a813bec662e9b0e7d5a68ab5d4fb950  code/verify_mutant.py
+a00b4a05adafcf225844c0978ff754b6fb0a9fae0f95499bf778dc4737e1b36a  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+scipy 1.18.1
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+matplotlib 3.11.2
+pymupdf 1.26.0
+86 source entries 86 distinct
+changed /data2/rs_256/hic/cool/paper/Figure2_active_cis_loops/scripts/panelE_overlap/run_261220_spatial.R b8f033c53bb6a6b3bf66b613967e4814186c0323916f591c11bfd6f15b3d483f absent
+changed /data2/rs_256/hic/cool/paper/Figure2_active_cis_loops/results/F2E_overlap_enrichment.csv 12a4b13bac9b7d19b1a87de5947309b8efd948b90455464a22787dd14fb96069 9494ece331ae02e6b0e4e1ec9bd9d53b9b9c1105783e068bc5e925b6cb0c457b
+changed /data2/rs_256/hic/cool/paper/Figure2_active_cis_loops/results/panelE_overlap/HM_in_loops_spatial_combined.csv 9b7318d1cf1fb1bd19f9c729a27e67859e2df6f85cf52f5ece29780d0daec168 absent
+changed /data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/scripts/panelC_overlap/label_shuffle.R 99d0ad41f598d5023eba641d2d04d1152cb75e24fd1fac1698e4d03df2cbd14a 3af1308e1fd8cf1a226845c4256ec7a455701094690b75a9ebf498b391e838d2
+Traceback (most recent call last):
+  File "/data2/codex/research/synthesis/code/live_sources.py", line 30, in <module>
+    assert all(r[4] for r in out)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1 2026-12-20T04:21:14+00:00

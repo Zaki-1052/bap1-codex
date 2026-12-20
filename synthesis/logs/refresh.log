@@ -1,0 +1,50 @@
+2026-12-20T04:23:03+00:00
+bash code/run.sh refresh code/refresh.py capture 
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c  code/figures.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd  code/isolated.py
+3010a0af4be662192bae221bd98b1a5901ab35268859212c4d19d815b553b943  code/live_sources.py
+b153a697e24f7d3abcd0f17439a435b341ebcd330cdf1a0a0efbfa9af1fc31c5  code/refresh.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a  code/verify.py
+124bef0f31a80ebab2400d4c983f19915a813bec662e9b0e7d5a68ab5d4fb950  code/verify_mutant.py
+a00b4a05adafcf225844c0978ff754b6fb0a9fae0f95499bf778dc4737e1b36a  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+scipy 1.18.1
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+matplotlib 3.11.2
+pymupdf 1.26.0
+Sources 10
+            sign_changed  within_mark_call_changed
+geometry                                          
+annotation             0                         0
+full                   1                         1
+      query          target  query_n  query_hits  other_n  other_hits  log2_OR  chr_lo  chr_hi  lab_log2_OR  lab_q_annotation  q_six   q_24
+   K27ac_up        loops_up     4994         486    20044        1017   1.0128  0.7986  1.2271       1.0047            0.0000 0.0000 0.0000
+   K27ac_up      loops_down     4994         212    20044        2888  -1.9219 -2.3597 -1.4840      -1.9549            0.0000 0.0000 0.0000
+   K27ac_up loops_invariant     4994        2019    20044       12597  -1.3174 -1.4838 -1.1511      -1.3227            0.0000 0.0000 0.0000
+ K27ac_down        loops_up     6585         239    18453        1264  -0.9630 -1.2071 -0.7189      -0.9584            0.0000 0.0000 0.0000
+ K27ac_down      loops_down     6585        1708    18453        1392   2.1016  1.8458  2.3574       2.0960            0.0000 0.0000 0.0000
+ K27ac_down loops_invariant     6585        3930    18453       10686   0.1055 -0.0243  0.2352       0.1107            0.0084 0.0127 0.0139
+  K27me3_up        loops_up     2269         258    15840        2394  -0.4706 -0.8300 -0.1112      -0.3928            0.0001 0.0000 0.0000
+  K27me3_up      loops_down     2269         232    15840         479   1.8701  1.4388  2.3015       1.8672            0.0000 0.0000 0.0000
+  K27me3_up loops_invariant     2269         770    15840        3285   0.9735  0.7283  1.2187       0.9928            0.0000 0.0000 0.0000
+K27me3_down        loops_up     4747         752    13362        1900   0.1839 -0.0261  0.3938       0.1490            0.0389 0.0075 0.0085
+K27me3_down      loops_down     4747          93    13362         618  -1.2726 -1.9193 -0.6258      -1.2720            0.0000 0.0000 0.0000
+K27me3_down loops_invariant     4747         714    13362        3341  -0.9125 -1.0796 -0.7454      -0.9088            0.0000 0.0000 0.0000
+  K119ub_up        loops_up    16411        2001    24221        2966  -0.0070 -0.1171  0.1032       0.0485            0.3008 0.8867 0.8867
+  K119ub_up      loops_down    16411        2306    24221        1427   1.3846  1.1474  1.6219       1.4144            0.0000 0.0000 0.0000
+  K119ub_up loops_invariant    16411        7557    24221        9241   0.4684  0.3507  0.5861       0.5151            0.0000 0.0000 0.0000
+K119ub_down        loops_up     5002         592    35630        4375  -0.0595 -0.3242  0.2053      -0.1470            0.0457 0.4592 0.3993
+K119ub_down      loops_down     5002         330    35630        3403  -0.5783 -0.9943 -0.1622      -0.5897            0.0000 0.0000 0.0000
+K119ub_down loops_invariant     5002        1627    35630       15171  -0.6210 -0.7418 -0.5003      -0.6773            0.0000 0.0000 0.0000
+    ATAC_up        loops_up     9037        1876    64926        4736   1.7354  1.5893  1.8816       1.7316            0.0000 0.0000 0.0000
+    ATAC_up      loops_down     9037         309    64926        5844  -1.4801 -1.7953 -1.1650      -1.4832            0.0000 0.0000 0.0000
+    ATAC_up loops_invariant     9037        2889    64926       31002  -0.9595 -1.0639 -0.8551      -0.9701            0.0000 0.0000 0.0000
+  ATAC_down        loops_up     4070          87    69893        6525  -2.2290 -2.5023 -1.9557      -2.2197            0.0000 0.0000 0.0000
+  ATAC_down      loops_down     4070         990    69893        5163   2.0111  1.8271  2.1951       2.0099            0.0000 0.0000 0.0000
+  ATAC_down loops_invariant     4070        1577    69893       32314  -0.4428 -0.6274 -0.2581      -0.4472            0.0000 0.0000 0.0000
+max change 0.08753513143664583
+24 mark comparisons reconstructed, 18 other cells agree with earlier staging.
+exit=0 2026-12-20T04:23:18+00:00

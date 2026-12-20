@@ -1,0 +1,330 @@
+#!/usr/bin/env Rscript
+
+# ============================================================================
+# label_shuffle.R  --  fast hypergeometric label-shuffle permutation test
+# ----------------------------------------------------------------------------
+# Hypergeometric label shuffle: you supply A sets, B sets, a universe and ntimes.
+# Standalone (no regioneR); the spatial alternative lives in regioneReloaded.R.
+#
+# WHEN TO USE THIS vs regioneReloaded.R
+# -------------------------------------
+#   label_shuffle.R (here) : the null is "relabel which regions of a fixed,
+#       CLOSED set are the query" -- e.g. of all K27ac consensus peaks, which
+#       ones are the DiffBind-UP peaks; of all TADs, which are the up-TADs.
+#       Positions never move. Use for compartment / TAD / DEG enrichment and
+#       structure-in-structure.
+#   regioneReloaded.R      : the null is SPATIAL -- place the regions randomly
+#       somewhere in the genome (or a masked sub-space). Use when there is no
+#       closed set to relabel, e.g. HM peaks scattered within the called-peak
+#       footprint and asked whether they sit in loop anchors.
+#
+# WHY IT IS FAST (and why 1,000,000 perms is trivial here)
+# --------------------------------------------------------
+# A label-shuffle IS the hypergeometric distribution. If the universe has N
+# regions, K of which overlap target B, and the query A has |A| regions, then
+# under random relabelling the overlap count follows Hypergeometric(N, K, |A|).
+# Resampling a GRanges and re-counting overlaps per permutation gives the same
+# answer far more slowly (~0.5 s / 1000 perms). We instead draw the whole null in one vectorised rhyper() call -- 1e6 draws in a few ms.
+# (This is the same test the Fig 2/3 super-enhancer analysis used, just done in
+# R against arbitrary A/B/universe sets.)
+#
+# OVERLAP = PER-REGION MEMBERSHIP. Each query region counts once if it overlaps
+# B at all (overlapsAny), which is exactly what the hypergeometric models. A
+# region spanning two target features is still one "success".
+#
+# EFFECT SIZES (reported next to the permutation p, never multiplied into it):
+#   expected = |A| * K / N                 regions of A expected to overlap B
+#   log2FE   = log2(observed / expected)   directional fold-enrichment
+#   log2OR   = log2 odds ratio of the region-count 2x2 (Haldane-corrected)
+#
+# RUN
+#   conda activate R_env && Rscript label_shuffle.R
+# walks you through: run title, A sets (subsets to test), B sets (targets), the
+# universe (the closed set A is drawn from -- e.g. a mark's full peak set), and
+# ntimes. Autosomes only; blacklist + gaps + chr6/8 artifacts masked on load.
+# Or source() it from another script to reuse ls_test() / save_ls_results().
+# ============================================================================
+
+# Self-contained (2026-12-20): no regioneR / regioneReloaded. BED loading uses rtracklayer + GenomicRanges;
+# the loader, mask and prompt helpers below were copied verbatim from regioneReloaded.R (outputs verified identical).
+suppressPackageStartupMessages({ library(rtracklayer); library(GenomicRanges); library(GenomeInfoDb)
+                                 library(ggplot2); library(reshape2) })
+setwd("/data2/rs_256/workdir/overlap/")
+DEFAULTS <- list(bed_dirs = c("diffpeaks/regions/analyze", "diffpeaks/regions/TAD_analyze",
+                              "diffpeaks/regions/loops", "peaks/consensus"))
+AUTOSOMES <- paste0("chr", 1:19)
+.stdin_con <- NULL
+
+ask <- function(prompt, default = NULL) {
+  label <- if (!is.null(default) && nzchar(as.character(default)))
+    sprintf("%s [%s]: ", prompt, paste(default, collapse = " ")) else
+    sprintf("%s: ", prompt)
+  cat(label)
+  if (interactive()) {
+    ans <- readline()
+  } else {
+    if (is.null(.stdin_con)) {
+      .stdin_con <<- file("stdin")
+      open(.stdin_con, blocking = TRUE)   # required for incremental line reads
+    }
+    ans <- readLines(.stdin_con, n = 1)
+    if (length(ans) == 0) ans <- ""       # EOF -> treat as default
+  }
+  ans <- trimws(ans)
+  if (!nzchar(ans)) return(default)
+  ans
+}
+
+ask_yes_no <- function(prompt, default = TRUE) {
+  d <- if (isTRUE(default)) "Y/n" else "y/N"
+  repeat {
+    ans <- ask(prompt, d)
+    if (identical(ans, d)) return(default)
+    ans <- tolower(substr(ans, 1, 1))
+    if (ans %in% c("y")) return(TRUE)
+    if (ans %in% c("n")) return(FALSE)
+    cat("  Please answer y or n.\n")
+  }
+}
+
+ask_int <- function(prompt, default) {
+  repeat {
+    ans <- ask(prompt, default)
+    n <- suppressWarnings(as.integer(ans))
+    if (!is.na(n)) return(n)
+    cat("  Please enter a whole number.\n")
+  }
+}
+
+# Parse a selection string against a vector of item names.
+# Accepts: "all", numbers/ranges ("1 3 5-8,12"), or a regex pattern ("/K27").
+parse_selection <- function(sel, items) {
+  if (is.null(sel) || !nzchar(sel)) return(character(0))
+  if (tolower(sel) == "all") return(items)
+
+  # pattern mode: prefix with "/" or fall back to pattern if no digits present
+  if (startsWith(sel, "/")) {
+    pat <- substring(sel, 2)
+    hit <- grep(pat, items, value = TRUE)
+    return(hit)
+  }
+
+  # numeric / range mode
+  toks <- unlist(strsplit(sel, "[ ,]+"))
+  idx <- integer(0)
+  looks_numeric <- all(grepl("^[0-9]+(-[0-9]+)?$", toks))
+  if (looks_numeric) {
+    for (t in toks) {
+      if (grepl("-", t)) {
+        rng <- as.integer(strsplit(t, "-")[[1]])
+        idx <- c(idx, seq(rng[1], rng[2]))
+      } else {
+        idx <- c(idx, as.integer(t))
+      }
+    }
+    idx <- idx[idx >= 1 & idx <= length(items)]
+    return(items[unique(idx)])
+  }
+
+  # otherwise treat the whole string as a regex pattern
+  grep(sel, items, value = TRUE)
+}
+
+print_menu <- function(items) {
+  w <- nchar(length(items))
+  for (i in seq_along(items)) {
+    cat(sprintf("  %*d  %s\n", w, i, items[i]))
+  }
+}
+
+# Read a BED as mm10 GRanges, UCSC seqnames, autosomes only.
+# Falls back to a minimal chrom/start/end parser for files whose score/extra
+# columns aren't spec-compliant (e.g. decimal scores) and break import().
+read_bed_mm10 <- function(path, apply_mask = TRUE) {
+  gr <- tryCatch(rtracklayer::import(path, format = "BED"),
+                 error = function(e) NULL)
+  if (is.null(gr)) {
+    df <- read.table(path, header = FALSE, sep = "\t", stringsAsFactors = FALSE,
+                     comment.char = "#", fill = TRUE, colClasses = "character")
+    df <- df[, 1:3, drop = FALSE]
+    names(df) <- c("chrom", "start", "end")
+    df <- df[grepl("^(chr)?[0-9XYM]", df$chrom), , drop = FALSE]   # drop header lines
+    gr <- GRanges(seqnames = df$chrom,
+                  ranges = IRanges(start = as.integer(df$start) + 1L,  # BED is 0-based
+                                   end   = as.integer(df$end)))
+  }
+  seqlevelsStyle(gr) <- "UCSC"
+  gr <- keepStandardChromosomes(gr, pruning.mode = "coarse")
+  keep <- intersect(seqlevels(gr), AUTOSOMES)
+  gr <- keepSeqlevels(gr, keep, pruning.mode = "coarse")
+  gr <- sort(gr)
+  # Auto-clean: drop any feature overlapping the whole-genome mask (blacklist +
+  # gaps + chr6/chr8 artifacts) so NO loaded set - query, target, or universe -
+  # can contribute a real overlap from an excluded region. This makes pre-washing
+  # bed files unnecessary. apply_mask=FALSE only when loading the mask itself.
+  if (apply_mask && exists("MASK_MM10") && length(MASK_MM10)) {
+    gr <- gr[!overlapsAny(gr, MASK_MM10)]
+  }
+  gr
+}
+
+# Whole-genome mask: ENCODE blacklist + assembly gaps + chr6/chr8 artifacts (autosomes); applied on load.
+MASK_FILE <- "/data2/rs_256/workdir/Func_annotation_v2/mm10_permutation_mask.bed"
+MASK_MM10 <- if (file.exists(MASK_FILE)) reduce(read_bed_mm10(MASK_FILE, apply_mask = FALSE)) else {
+  warning("mask file not found (", MASK_FILE, "); nothing masked."); GRanges() }
+
+discover_regions <- function(dirs) {
+  files <- character(0)
+  for (d in dirs) {
+    if (dir.exists(d)) {
+      f <- list.files(d, pattern = "\\.bed(\\.gz)?$", full.names = TRUE,
+                      recursive = TRUE)
+      files <- c(files, f)
+    }
+  }
+  files <- files[!grepl("^\\._", basename(files))]   # drop macOS AppleDouble junk
+  files <- unique(normalizePath(files))              # a dir may be nested under another
+  if (!length(files)) stop("No .bed files found in: ", paste(dirs, collapse = ", "))
+  nms <- tools::file_path_sans_ext(basename(files))
+  # de-duplicate names (same basename in two dirs) by appending parent dir
+  if (any(duplicated(nms))) {
+    dup <- duplicated(nms) | duplicated(nms, fromLast = TRUE)
+    nms[dup] <- paste0(nms[dup], "@", basename(dirname(files[dup])))
+  }
+  cat(sprintf("Loading %d bed files (autosomes only; blacklist + gaps + artifacts masked out)...\n",
+              length(files)))
+  setNames(lapply(files, read_bed_mm10), nms)
+}
+
+
+CLIP <- 10   # cap log2 effect sizes so a zero-overlap pair reads as bounded, not -Inf
+
+# ---------------------------------------------------------------------------
+# ls_test(): the engine. Alist/Blist are named lists of GRanges; `universe`
+# is a single GRanges (the closed set the A regions are a labelling of).
+# Returns one row per A x B pair.
+# ---------------------------------------------------------------------------
+ls_test <- function(Alist, Blist, universe, ntimes = 1e6L, seed = 42L) {
+  stopifnot(length(universe) > 0)
+  set.seed(seed)
+  N  <- length(universe)
+  # K = number of UNIVERSE regions overlapping each target (the population successes)
+  Kj <- vapply(Blist, function(B) sum(overlapsAny(universe, B)), integer(1))
+  cl <- function(x) pmax(-CLIP, pmin(CLIP, x))
+
+  rows <- list()
+  for (an in names(Alist)) {
+    A <- Alist[[an]]; k <- length(A)
+    if (k > N)
+      warning(sprintf("query '%s' (%d) is larger than the universe (%d); |A| capped to N.", an, k, N))
+    k <- min(k, N)
+    for (bn in names(Blist)) {
+      K <- Kj[[bn]]
+      obs <- sum(overlapsAny(A, Blist[[bn]]))
+      # null distribution of the overlap count, drawn directly (1e6 in ~ms)
+      nd <- rhyper(ntimes, m = K, n = N - K, k = k)
+      mu <- mean(nd); sdv <- sd(nd)
+      z  <- if (sdv > 0) (obs - mu) / sdv else 0
+      # two-sided empirical p with the add-one correction
+      p_perm <- min(1, (min(sum(nd >= obs), sum(nd <= obs)) * 2 + 1) / (ntimes + 1))
+      expct  <- k * K / N
+      a <- obs; b <- k - obs; c <- K - obs; d <- N - k - K + obs
+      rows[[length(rows) + 1]] <- data.frame(
+        QuerySet = an, TargetSet = bn,
+        n_query = k, n_universe = N, n_target_in_universe = K,
+        observed = obs, expected = round(expct, 2),
+        log2FE = if (obs == 0) -CLIP else round(cl(log2(obs / expct)), 4),
+        log2OR = round(cl(log2(((a + .5) * (d + .5)) / ((b + .5) * (c + .5)))), 4),
+        z = round(z, 3), p_perm = p_perm, null_mean = round(mu, 2),
+        direction = ifelse(obs >= expct, "enriched", "depleted"),
+        stringsAsFactors = FALSE)
+    }
+  }
+  tab <- do.call(rbind, rows)
+  tab$padj <- p.adjust(tab$p_perm, method = "BH")
+  tab[order(tab$padj, -abs(tab$log2OR)), ]
+}
+
+# ---------------------------------------------------------------------------
+# save_ls_results(): write the combined table, the significant subset, and a
+# log2OR heatmap (query x target) with significance stars.
+# ---------------------------------------------------------------------------
+stars <- function(p) ifelse(p < 1e-3, "***", ifelse(p < 1e-2, "**", ifelse(p < 0.05, "*", "")))
+
+save_ls_results <- function(tab, out_dir, prefix) {
+  dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
+  pp <- function(x) file.path(out_dir, paste0(prefix, x))
+  write.csv(tab, pp("_combined_results.csv"), row.names = FALSE)
+  write.csv(tab[tab$padj < 0.05, ], pp("_significant_results.csv"), row.names = FALSE)
+
+  tab$lab <- paste0(sprintf("%+.2f", tab$log2OR), stars(tab$padj))
+  lim <- max(1e-3, quantile(abs(tab$log2OR), 0.98, na.rm = TRUE))
+  p <- ggplot(tab, aes(TargetSet, QuerySet, fill = log2OR)) +
+    geom_tile(color = "white", linewidth = 0.4) +
+    geom_text(aes(label = lab), size = 2.9) +
+    scale_fill_gradient2(low = "#2166ac", mid = "white", high = "#b2182b",
+                         midpoint = 0, limits = c(-lim, lim), oob = scales::squish,
+                         name = "log2 OR") +
+    labs(title = prefix, subtitle = "hypergeometric label-shuffle; * padj<0.05 ** <0.01 *** <0.001",
+         x = "target (structural component)", y = "query (shuffled within universe)") +
+    theme_minimal(base_size = 11) +
+    theme(axis.text.x = element_text(angle = 40, hjust = 1))
+  ggsave(pp("_log2OR_heatmap.pdf"), p,
+         width = 2 + 0.9 * length(unique(tab$TargetSet)),
+         height = 2 + 0.6 * length(unique(tab$QuerySet)), limitsize = FALSE)
+
+  cat(sprintf("Saved to %s/  (%d pairs, %d significant at padj<0.05)\n",
+              out_dir, nrow(tab), sum(tab$padj < 0.05)))
+  invisible(tab)
+}
+
+# ---------------------------------------------------------------------------
+# Interactive driver (mirrors regioneReloaded.R::run_one but for the label-
+# shuffle). Reuses ask / parse_selection / print_menu / discover_regions.
+# ---------------------------------------------------------------------------
+run_one_ls <- function(all_regions, item_names) {
+  cat("\n----------------------------------------------------------------\n")
+  title <- gsub("[^A-Za-z0-9._-]+", "_", ask("Run title (output folder under runs/)", "label_shuffle_run"))
+  out_dir <- file.path("runs", title); dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+
+  cat("\nAvailable sets:\n"); print_menu(item_names)
+  A_names <- parse_selection(ask("A sets = the subsets to TEST (shuffled within the universe)", "all"), item_names)
+  if (!length(A_names)) { cat("No A sets matched. Aborting.\n"); return(invisible()) }
+  cat(sprintf("  A (%d): %s\n", length(A_names), paste(A_names, collapse = ", ")))
+
+  B_names <- parse_selection(ask("B sets = the TARGETS (structural components; held fixed)", "all"), item_names)
+  if (!length(B_names)) { cat("No B sets matched. Aborting.\n"); return(invisible()) }
+  cat(sprintf("  B (%d): %s\n", length(B_names), paste(B_names, collapse = ", ")))
+
+  cat("\nUniverse = the CLOSED set the A regions are a labelling of (e.g. a mark's full peak set).\n")
+  cat("  1  a single set from the menu (recommended)\n  2  union of several sets\n  3  a universe BED file (path)\n")
+  uc <- ask_int("Universe option", 1L)
+  universe <- switch(as.character(uc),
+    "1" = { u <- parse_selection(ask("Universe set (pick ONE)", A_names[1]), item_names); all_regions[[u[1]]] },
+    "2" = { u <- parse_selection(ask("Sets whose union is the universe", "all"), item_names)
+            reduce(do.call(c, unname(all_regions[u]))) },
+    "3" = { p <- ask("Path to universe BED", ""); read_bed_mm10(p) },
+    all_regions[[A_names[1]]])
+
+  ntimes <- ask_int("Number of permutations (label-shuffle is cheap; 1e6 recommended)", 1000000L)
+
+  tab <- ls_test(all_regions[A_names], all_regions[B_names], universe, ntimes = ntimes)
+  save_ls_results(tab, out_dir, title)
+  cat(sprintf("Run '%s' complete. Outputs in %s/\n", title, out_dir))
+  invisible(tab)
+}
+
+main_ls <- function() {
+  cat("================================================================\n")
+  cat(" label_shuffle.R  -  hypergeometric label-shuffle (mm10, autosomes)\n")
+  cat("================================================================\n")
+  dirs <- DEFAULTS$bed_dirs
+  if (ask_yes_no("Use a different bed directory?", FALSE)) dirs <- ask("Bed directory path", dirs[1])
+  all_regions <- discover_regions(dirs); item_names <- names(all_regions)
+  cat(sprintf("Found %d sets.\n", length(item_names)))
+  repeat { run_one_ls(all_regions, item_names); if (!ask_yes_no("\nSet up another run?", FALSE)) break }
+  if (!is.null(.stdin_con)) try(close(.stdin_con), silent = TRUE)
+  cat("\nAll runs complete.\n")
+}
+
+if (sys.nframe() == 0) main_ls()

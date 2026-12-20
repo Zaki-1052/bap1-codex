@@ -1,0 +1,45 @@
+2026-12-20T04:10:41+00:00
+bash code/run.sh isolated code/isolated.py 
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c  code/figures.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd  code/isolated.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a  code/verify.py
+a00b4a05adafcf225844c0978ff754b6fb0a9fae0f95499bf778dc4737e1b36a  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+scipy 1.18.1
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+matplotlib 3.11.2
+pymupdf 1.26.0
+Independent copy 44 files, no lab variables
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Source hashes for all four figures match.
+Spatial effects, all four pool contrasts and chromosome intervals 12
+Within gene 2351 defined share 2237 age interaction 1.7131732647260107 1.482417232432677 1.9439292970193445
+Between and within genes in 71200 grid bins. Recovered all 4 variance partitions and both activity tails.
+Matched genes, assignments, correlations and absolute closeness 24 rows. Verified paired review figure values.
+Direct 19-fold fits from the scale panel, predicting the opposite DNA batch: 72
+Verified 48 Hi-C rows, maturity differences, 300 spatial ablations, and the disjoint 25 kb table.
+PASS 41 inputs 400054095 bytes
+wrote gene_chemistry
+wrote contact_choice
+wrote gene_scale
+wrote position
+Sources 7
+Figure reproduced contact_choice.pdf af04cc9a9314d4296afe710024dcd58f5dac389edc64461aa390dbf207438c80
+Figure reproduced contact_choice.png d4a01983ee2a18e1ca2ff35bec1130178d1f48b478e6c6f668d918ab60120f53
+Figure reproduced contact_choice.svg 7a3d7522b47656594847fde4a5440b3656ad9fd4f399b961db7ee5e91249c15e
+Figure reproduced gene_chemistry.pdf e99f60d108701fe5b408cd0717cc57c939b65120a026c8f36a017462ec941de6
+Figure reproduced gene_chemistry.png 8867aecdfd58076e9b0971290fb5536874e09b996a04d9d091212ae31fbd6ab3
+Figure reproduced gene_chemistry.svg 5494ae21ec49be980c3b87bc7aec9e794b9d92180e176eb4d8d5940c8fc6c1ee
+Figure reproduced gene_scale.pdf 2a16d68be2150fa24e8bfa66be55c412a4f097fd7496a424e728bbd9923cd358
+Figure reproduced gene_scale.png 1a2437d12c720d5473bbdf3c3827974836eb97cd4995bf3e8186f8d67fbd91c7
+Figure reproduced gene_scale.svg d095542c352355917d62adca615138d0fc5b3ef0149f01bac9c76483388b3427
+Figure reproduced position.pdf f1188d68a4328ae17778fb734a4a7ffcc2cd3974868ec1a6b16bd88ecb3eaa85
+Figure reproduced position.png d0d3ebbd38047efa737fe2a94b22fdee114d6d6c8f4dca80e6b76e4308717651
+Figure reproduced position.svg 7dae7a071262614de4e4a155ad460f47ddb9de1b4bfa2eb2aee4ef3619a7d5f8
+Control label exchange rejected by the spatial calculation, exit 1
+Clean-copy check passed.
+exit=0 2026-12-20T04:11:10+00:00

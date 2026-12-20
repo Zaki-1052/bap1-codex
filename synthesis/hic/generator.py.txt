@@ -1,0 +1,85 @@
+#!/usr/bin/env python
+"""Fig 2 - stage the tables behind panels A, C, E, F into results/ (panel D has its own
+generator, k27ac_contact_scatter.py). Nothing is recomputed here except the panel-E tidy reshape.
+
+A, C, F  <- the edgeR 3x3 adult loop calls (cool/loops_edger; one loop per mariner duplicate group at its
+            FINEST resolution, 2026-12-19): 38,055 loops = 4,133 strengthened / 2,925 weakened / 30,997 invariant.
+            Tables there are written by loops_edger/scripts/fig2{A,C,F}_*.py (provenance
+            copies in scripts/edger3x3/).
+E        <- overlap-project run 261220_loops_2E (/data2/rs_256/workdir/overlap/runs), finest-pick loops:
+   marks x loops : HM_in_loops_labelshuffle - label-shuffle, query = DiffBind up/down full peaks of a mark,
+                   universe = all DiffBind-tested peaks of that mark (as Fig 1C). Chosen over the spatial
+                   version 2026-12-20 (spatial outputs stay in the run dir, HM_in_loops_spatial/).
+   RNA   x loops : DEG_in_loops        - label-shuffle, universe = all tested genes
+   cmpt  x loops : loop_in_cmpt        - label-shuffle, query = unique loop anchors per direction, universe = all
+                   loop anchors (query subset checked); DISPLAYED transposed (compartment rows, loop columns)
+   Every block is label-shuffle. Colour options: log2OE (obs / hypergeometric expectation) and log2OR (Haldane 2x2).
+   Provenance copies of the run scripts + engines in scripts/panelE_overlap/.
+
+Run: conda activate cooltools && python scripts/stage_fig2_data.py
+"""
+import shutil
+from pathlib import Path
+import pandas as pd
+
+HERE = Path(__file__).resolve().parent.parent
+RES = HERE / "results"
+DH = Path("/data2/rs_256/hic/cool/edger_differential/loops_edger/results")
+RUNS = Path("/data2/rs_256/workdir/overlap/runs")
+RUN = RUNS / "261220_loops_2E"
+
+# ---------------- A: slim volcano table
+L = pd.read_csv("/data2/rs_256/hic/cool/paper/reference/loops/edger_3x3_loops_adult_annotated.tsv", sep="\t", low_memory=False)
+A = L[["chr1", "start1", "end1", "chr2", "start2", "end2", "logFC", "FDR", "direction", "significant"]]
+A.to_csv(RES / "F2A_loop_volcano.csv", index=False)
+print("A:", A.direction.value_counts().to_dict(), "total", len(A))
+
+# ---------------- C, F: copy the loops_edger tables as-is
+shutil.copy2(DH / "anchor_type_composition_adult.csv", RES / "F2C_anchor_type_composition.csv")
+shutil.copy2(DH / "F2F_fate_by_class_adult.csv", RES / "F2F_loop_fate_by_class.csv")
+print("C, F: copied")
+
+# ---------------- E: copy raw run outputs, then tidy
+EO = RES / "panelE_overlap"; EO.mkdir(exist_ok=True)
+SRC = {
+    "DEG_in_loops_combined_results.csv": RUN / "DEG_in_loops/DEG_in_loops_combined_results.csv",
+    "loop_in_cmpt_combined_results.csv": RUN / "loop_in_cmpt/loop_in_cmpt_combined_results.csv",
+    "HM_in_loops_labelshuffle_combined_results.csv": RUN / "HM_in_loops_labelshuffle/HM_in_loops_labelshuffle_combined_results.csv",
+}
+for dst, src in SRC.items():
+    shutil.copy2(src, EO / dst)
+
+LOOPCOLS = [("loops_up", "loops up"), ("loops_down", "loops down"), ("loops_invariant", "loops invariant")]
+ANCH = {"loops_up": "anchors_up", "loops_down": "anchors_down", "loops_invariant": "anchors_invariant"}
+MARKROWS = [("DEG_up", "RNA up"), ("DEG_down", "RNA down"), ("ATAC_up", "ATAC up"), ("ATAC_down", "ATAC down"),
+            ("K27ac_up", "H3K27ac up"), ("K27ac_down", "H3K27ac down"),
+            ("K27me3_up", "H3K27me3 up"), ("K27me3_down", "H3K27me3 down"),
+            ("K119ub_up", "H2Aub up"), ("K119ub_down", "H2Aub down")]
+CMPTROWS = [("A_cmpt", "A compartment"), ("B_cmpt", "B compartment"), ("PC1_up", "PC1 up"), ("PC1_down", "PC1 down")]
+
+hm = pd.read_csv(EO / "HM_in_loops_labelshuffle_combined_results.csv").rename(columns={"log2FE": "log2OE"})
+deg = pd.read_csv(EO / "DEG_in_loops_combined_results.csv").rename(columns={"log2FE": "log2OE"})
+marks = pd.concat([hm, deg], ignore_index=True).set_index(["QuerySet", "TargetSet"])
+lc = pd.read_csv(EO / "loop_in_cmpt_combined_results.csv").rename(columns={"log2FE": "log2OE"}).set_index(["QuerySet", "TargetSet"])
+
+out = []
+for i, (q, rl) in enumerate(MARKROWS):
+    for j, (t, cl) in enumerate(LOOPCOLS):
+        r = marks.loc[(q, t)]
+        out.append(dict(block="marks", row_i=i, col_j=j, row=rl, col=cl, query=q, target=t,
+                        engine="label-shuffle",
+                        n_query=int(r.n_query), observed=int(r.observed),
+                        pct_in_region=100 * r.observed / r.n_query,
+                        log2OE=r.log2OE, log2OR=r.log2OR, z=r.z, padj=r.padj, sig=bool(r.padj < 0.05)))
+for i, (t, rl) in enumerate(CMPTROWS):            # transposed: query = loop set, target = compartment
+    for j, (q, cl) in enumerate(LOOPCOLS):
+        r = lc.loc[(ANCH[q], t)]
+        out.append(dict(block="compartments", row_i=i, col_j=j, row=rl, col=cl, query=q, target=t,
+                        engine="label-shuffle", n_query=int(r.n_query), observed=int(r.observed),
+                        pct_in_region=100 * r.observed / r.n_query,   # % of the LOOP set's anchors in the compartment
+                        log2OE=r.log2OE, log2OR=r.log2OR, z=r.z, padj=r.padj, sig=bool(r.padj < 0.05)))
+E = pd.DataFrame(out)
+E.to_csv(RES / "F2E_overlap_enrichment.csv", index=False)
+print(f"E: {len(E)} cells, {int((~E.sig).sum())} n.s.")
+print(E[~E.sig][["row", "col", "log2OE", "log2OR", "padj"]].to_string(index=False))
+

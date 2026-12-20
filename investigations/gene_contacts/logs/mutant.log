@@ -1,0 +1,85 @@
+2026-12-20T04:13:56+00:00
+bash code/run.sh mutant code/mutant.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7  code/mutant.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+chr1 42450
+chr2 22402
+chr3 12727
+chr4 19935
+chr5 30565
+chr6 17591
+chr7 16416
+chr8 12993
+chr9 18163
+chr10 12586
+chr11 19239
+chr12 13245
+chr13 16731
+chr14 10596
+chr15 6353
+chr16 12307
+chr17 11945
+chr18 7855
+chr19 6134
+common 310233 3390
+target                                  F     F-T       T
+condition group      rows   genes                        
+other_1.0 all_four   41195  1391   0.1727  0.2260 -0.0533
+          ctrl_P13   75405  1935   0.2399  0.2570 -0.0171
+          ctrl_adult 72979  2140   0.2002  0.2321 -0.0318
+          ctrl_both  51973  1656   0.1897  0.2226 -0.0330
+          mut_P13    76563  1917   0.2303  0.2530 -0.0226
+          mut_adult  72064  2137   0.2261  0.2444 -0.0183
+          mut_both   52321  1634   0.1937  0.2498 -0.0561
+other_1.5 all_four   14300  449    0.1634  0.2989 -0.1355
+          ctrl_P13   30878  683    0.1929  0.2968 -0.1039
+          ctrl_adult 25387  745    0.1754  0.3099 -0.1345
+          ctrl_both  17907  517    0.1710  0.2875 -0.1166
+          mut_P13    32484  720    0.2143  0.3267 -0.1123
+          mut_adult  26126  797    0.1567  0.2610 -0.1043
+          mut_both   18839  549    0.1617  0.2851 -0.1234
+same_1.0  all_four   197693 2764   0.4136  0.3065  0.1071
+          ctrl_P13   234828 3091   0.3784  0.2938  0.0846
+          ctrl_adult 237254 3024   0.3936  0.3033  0.0903
+          ctrl_both  213822 2904   0.4049  0.3090  0.0959
+          mut_P13    233670 3106   0.3792  0.2906  0.0886
+          mut_adult  238169 3043   0.3822  0.2918  0.0904
+          mut_both   213927 2930   0.3903  0.2910  0.0993
+same_1.5  all_four   118526 1565   0.4938  0.3267  0.1670
+          ctrl_P13   159209 1969   0.4496  0.3002  0.1494
+          ctrl_adult 157979 1932   0.4819  0.3140  0.1679
+          ctrl_both  132784 1690   0.4890  0.3087  0.1803
+          mut_P13    160342 2021   0.4395  0.3000  0.1395
+          mut_adult  163420 1955   0.4720  0.3294  0.1426
+          mut_both   136204 1727   0.4751  0.3154  0.1597
+measured              ctrl_P13  ctrl_adult  mut_P13  mut_adult
+condition assignment                                          
+other_1.0 ctrl_P13      1.0000      0.6532   0.6937     0.6572
+          ctrl_adult    0.5679      1.0000   0.5518     0.6775
+          ctrl_both     1.0000      1.0000   0.7783     0.8014
+other_1.5 ctrl_P13      1.0000      0.8962   0.9712     0.8989
+          ctrl_adult    0.8651      1.0000   0.8607     0.9317
+          ctrl_both     1.0000      1.0000   0.9899     0.9872
+exit=0 2026-12-20T04:15:19+00:00

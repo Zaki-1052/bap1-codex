@@ -1,0 +1,26 @@
+#!/usr/bin/env Rscript
+# ============================================================================
+# 261220  Fig 2E upper block, LABEL-SHUFFLE alternative to HM_in_loops_spatial (for comparison).
+# Question: of all DiffBind-tested peaks of a mark, are the up / down peaks more often at loop anchors than
+# that mark's peaks in general? (Same question + universe as Fig 1C / Supp 1F.)
+#   query    = {mark}_up / {mark}_down   DiffBind full peaks, FDR < 0.05 (261219_HM_in_cmpt_tested/beds_adult)
+#   universe = {mark}_tested             all DiffBind-tested full peaks of that mark (query subset checked)
+#   targets  = loops_{up,down,invariant} merged anchors (this run's beds/)
+#   peaks masked on load (whole-peak drop, identical for query and universe); loop anchors masked likewise.
+# Engine: label_shuffle.R ls_test (rhyper 1e6, seed 42); log2FE (= log2 O/E) and log2OR reported.
+# ============================================================================
+HERE <- "/data2/rs_256/workdir/overlap/runs/261220_loops_2E"
+PEAKS <- "/data2/rs_256/workdir/overlap/runs/261219_HM_in_cmpt_tested/beds_adult"
+source("/data2/rs_256/workdir/overlap/label_shuffle.R")
+pk <- function(n) read_bed_mm10(file.path(PEAKS, paste0(n, ".bed")))
+lp <- function(n) read_bed_mm10(file.path(HERE, "beds", paste0(n, ".bed")))
+LOOPS <- c("loops_up", "loops_down", "loops_invariant"); TG <- setNames(lapply(LOOPS, lp), LOOPS)
+rows <- list()
+for (mk in c("K27ac", "K27me3", "K119ub", "ATAC")) {
+  A <- setNames(lapply(paste0(mk, c("_up", "_down")), pk), paste0(mk, c("_up", "_down"))); U <- pk(paste0(mk, "_tested"))
+  for (q in names(A)) { f <- mean(overlapsAny(A[[q]], U, type = "equal"))
+    cat(sprintf("   %-12s n=%6d  universe %6d  %.1f%% identical to a universe row\n", q, length(A[[q]]), length(U), 100 * f)); stopifnot(f == 1) }
+  rows[[mk]] <- ls_test(A, TG, U, ntimes = 1000000L)
+}
+save_ls_results(do.call(rbind, rows), file.path(HERE, "HM_in_loops_labelshuffle"), "HM_in_loops_labelshuffle")
+cat("\n261220 HM-in-loops label-shuffle complete.\n")

@@ -1,6 +1,8 @@
 <!-- research/literature/README.md -->
 # What previous experiments establish
 
+[Phase 2 biological interpretation and primary studies](synthesis.md) · [Mechanism review](../reviews/synthesis_mechanism/README.md) · [Additional source metadata](../reviews/synthesis_mechanism/sources.tsv)
+
 The [bibliographic table](resolved.tsv) gives DOI, PubMed ID, indexed title, author list and journal. [Minto et al.](zic.tsv) is in a second table. I searched for neuronal chromatin maturation, enhancer 5hmC and 5mC profiles, TET perturbation, recognition of histone marks by DNMT3A and cell-specific methylome references. These are targeted searches. They cannot establish an absence of prior work.
 
 ## Developmental chromatin

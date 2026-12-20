@@ -1,0 +1,50 @@
+2026-12-20T04:23:53+00:00
+bash code/replay.sh labels
+8a85b65766f3b491a54e91921b91db0aa3820daeb493ac55090799a99800e7ee  code/label_replay.R
+e311c81645ea5204000322c4c60725508dab4a9f108ee44e8a8418b2be5f1ce5  code/replay.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] data.table_1.17.8    GenomicRanges_1.58.0 GenomeInfoDb_1.42.0 
+[4] IRanges_2.40.0       S4Vectors_0.44.0     BiocGenerics_0.52.0 
+
+loaded via a namespace (and not attached):
+[1] zlibbioc_1.52.0         httr_1.4.7              compiler_4.4.2         
+[4] R6_2.6.1                tools_4.4.2             XVector_0.46.0         
+[7] GenomeInfoDbData_1.2.13 UCSC.utils_1.2.0        jsonlite_2.0.0         
+          max_p       max_BH
+          <num>        <num>
+1: 1.665335e-16 1.665335e-16
+         query   target   geometry     n  hits     N all_hits       OR_log
+        <char>   <char>     <char> <int> <int> <int>    <int>        <num>
+1:   K119ub_up loops_up annotation 16412  1882 40642     4579  0.048525388
+2: K119ub_down loops_up annotation  5003   520 40642     4579 -0.146995266
+3:   K119ub_up loops_up       full 16411  2001 40632     4967 -0.006964364
+4: K119ub_down loops_up       full  5002   592 40632     4967 -0.059464869
+       p_perm    exact_p        adj  exact_adj
+        <num>      <num>      <num>      <num>
+1: 0.30083670 0.30004659 0.30083670 0.30004659
+2: 0.03807296 0.03778872 0.04568755 0.04534646
+3: 0.88645811 0.88672596 0.88645811 0.88672596
+4: 0.38263062 0.38263974 0.45915674 0.45916768
+All 48 exact overlap cells, exact probabilities and observed 24 simulations agree.
+exit=0 2026-12-20T04:24:06+00:00
