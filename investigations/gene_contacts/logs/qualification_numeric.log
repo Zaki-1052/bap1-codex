@@ -1,0 +1,66 @@
+2026-12-20T03:53:28+00:00
+bash code/run.sh qualification_numeric code/qualification.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+feature                                         T    ac20
+screen        group                 genes                
+all           ac20                  2922   1.7184  0.6759
+              ac20_minus_RNA        2880   2.0098  0.6495
+              ac20_minus_ac10       2922   0.3691  0.1664
+              ac20_minus_ac14       2922   0.1324  0.1146
+              ac20_minus_c_adult_ac 2922   0.3120  0.1492
+close_screen1 change                1079   0.3919  0.0757
+              full                  2922   1.7467  0.6759
+              matched               1079   0.3399  0.2846
+              same_genes            1079   0.7318  0.3604
+close_screen2 change                1083   0.2853  0.0782
+              full                  2922   1.6901  0.6759
+              matched               1083   0.4193  0.2807
+              same_genes            1083   0.7046  0.3589
+tight_screen1 change                468    0.4460  0.0591
+              full                  2922   1.7467  0.6759
+              matched               468    0.0185  0.2319
+              same_genes            468    0.4645  0.2911
+tight_screen2 change                490    0.2654  0.0622
+              full                  2922   1.6901  0.6759
+              matched               490    0.1037  0.2253
+              same_genes            490    0.3691  0.2875
+ variant   age  side  primary  division  margin  disagree  ambiguous
+ice_area   P13  same   159893    159893  159893         0          0
+ice_area   P13 other    30955     30955   30955         0          0
+ice_area adult  same   158650    158650  158650         0          0
+ice_area adult other    25468     25468   25468         0          0
+ ice_one   P13  same   160898    160898  160898         0          0
+ ice_one   P13 other    43994     43994   43994         0          0
+ ice_one adult  same   160438    160438  160438         0          0
+ ice_one adult other    45803     45803   45803         0          0
+raw_area   P13  same   159670    159670  159670         0          0
+raw_area   P13 other    32301     32301   32301         0          0
+raw_area adult  same   159506    159506  159506         0          0
+raw_area adult other    27522     27522   27522         0          0
+ raw_one   P13  same   161568    161563  161543         5         25
+ raw_one   P13 other    46945     46943   46930         2         15
+ raw_one adult  same   162122    162114  162082         8         40
+ raw_one adult other    49495     49492   49468         3         27
+exit=0 2026-12-20T03:53:35+00:00

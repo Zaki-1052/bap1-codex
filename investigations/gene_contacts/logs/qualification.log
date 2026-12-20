@@ -1,0 +1,66 @@
+2026-12-20T03:53:17+00:00
+bash code/run.sh qualification code/qualification.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+229c1fc6713632559d01a83ba6f5b8e65ec297d895e9fad032b8bad250cb2a53  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+feature                                         T    ac20
+screen        group                 genes                
+all           ac20                  2922   1.7184  0.6759
+              ac20_minus_RNA        2880   2.0098  0.6495
+              ac20_minus_ac10       2922   0.3691  0.1664
+              ac20_minus_ac14       2922   0.1324  0.1146
+              ac20_minus_c_adult_ac 2922   0.3120  0.1492
+close_screen1 change                1079   0.3919  0.0757
+              full                  2922   1.7467  0.6759
+              matched               1079   0.3399  0.2846
+              same_genes            1079   0.7318  0.3604
+close_screen2 change                1083   0.2853  0.0782
+              full                  2922   1.6901  0.6759
+              matched               1083   0.4193  0.2807
+              same_genes            1083   0.7046  0.3589
+tight_screen1 change                468    0.4460  0.0591
+              full                  2922   1.7467  0.6759
+              matched               468    0.0185  0.2319
+              same_genes            468    0.4645  0.2911
+tight_screen2 change                490    0.2654  0.0622
+              full                  2922   1.6901  0.6759
+              matched               490    0.1037  0.2253
+              same_genes            490    0.3691  0.2875
+Traceback (most recent call last):
+  File "/data2/codex/research/investigations/gene_contacts/code/qualification.py", line 108, in <module>
+    direct()
+  File "/data2/codex/research/investigations/gene_contacts/code/qualification.py", line 71, in direct
+    np.testing.assert_allclose(a.loc[k,['estimate','lo','hi']],t.loc[k,['estimate','lo','hi']].astype(float),atol=1e-7)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 850, in assert_array_compare
+    val = comparison(x, y)
+          ^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1706, in compare
+    return np._core.numeric.isclose(x, y, rtol=rtol, atol=atol,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/numeric.py", line 2500, in isclose
+    result |= isnan(x) & isnan(y)
+              ^^^^^^^^
+TypeError: ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''
+exit=1 2026-12-20T03:53:20+00:00
