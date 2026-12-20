@@ -135,3 +135,10 @@ At 02:24 UTC, [mechanistic review](../reviews/synthesis_mechanism/README.md) and
 By 02:43 UTC all five focused Phase 2 reviews and computations had finished. [Chromatin geography source check](../reviews/synthesis_recount/README.md) reviewed including the change of frequency denominator and scale sensitivity. [Maturation](../reviews/synthesis_maturation/README.md) checked by reading the methods and applying both verification programs to the distributed data, which [recovered](../logs/synthesis_maturation_primary.log) all 528 weighted means and three principal intervals. No delegated job remains active.
 
 [Restricted critique and assessment](../reviews/synthesis_critique/assessment.md), 02:53–02:55 UTC. The approved launcher requested claude-opus-5-5 and only claude-opus-4-8 reported positive output. The review influenced the [CAC balance](../investigations/discordance/code/cac_balance.py). I challenged its claims on sex, selection, persistence and which contrasts attenuated. The research thread list at 02:54 UTC showed only the two primary threads. No individual delegate IDs were available. No delegates or consultations remain outstanding.
+
+## Phase 2 regional and gene checks
+
+After the 03:10 UTC [complete transition](../logs/context-events/d1bc8c97c61da8ef81ed83dd9660366b.json), two new independent reviews are in progress. Read-only with respect to all primary products. Each has its own review directory and disposable scratch. No lab changes, messages or additional agents.
+
+* `/root/regioncheck`, Codex thread `01a2916e-c91e-7f52-8188-669aa3eec6af` as reported by delegate, verifies the 25 kb and 1 Mb tables, disjoint comparisons and a one-signal alternative. Output under `reviews/synthesis_region_check/`.
+* `/root/genecheck` independently reconstructs the matched within-gene comparison and disjoint CA analysis. Output under `reviews/synthesis_gene_check/`.
