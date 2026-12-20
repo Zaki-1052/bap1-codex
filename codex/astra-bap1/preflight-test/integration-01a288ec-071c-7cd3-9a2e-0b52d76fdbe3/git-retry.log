@@ -1,0 +1,48 @@
++ git --version
+git version 2.17.1
++ git init fixture-repo
+Initialized empty Git repository in /data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/fixture-repo/.git/
++ cd fixture-repo
++ git symbolic-ref HEAD refs/heads/main
++ git config --local user.name 'Integration Test'
++ git config --local user.email integration@example.invalid
++ printf '%s\n' 'First fixture line.'
++ cp fixture.txt ../original.txt
++ git add fixture.txt
++ git commit -m 'Add text fixture'
+[main (root-commit) 0a0359f] Add text fixture
+ 1 file changed, 1 insertion(+)
+ create mode 100644 fixture.txt
+++ git rev-parse HEAD
++ original=0a0359f666cde5b5eb1d50726e8600f857b10acf
++ git worktree add -b change ../linked
+Preparing ../linked (identifier linked)
+HEAD is now at 0a0359f Add text fixture
++ printf '%s\n' 'Second fixture line.'
++ git -C ../linked commit -am 'Extend text fixture'
+[change 3f078c8] Extend text fixture
+ 1 file changed, 1 insertion(+)
++ git merge --no-ff change -m 'Merge fixture change'
+Merge made by the 'recursive' strategy.
+ fixture.txt | 1 +
+ 1 file changed, 1 insertion(+)
++ git show 0a0359f666cde5b5eb1d50726e8600f857b10acf:fixture.txt
++ cmp ../original.txt ../recovered.txt
++ cmp fixture.txt ../linked/fixture.txt
+++ wc -l
++ test 2 = 2
++ git log '--format=%H %P %s' --all
+3f078c8078aeb147b6a7981dd73c9b64b25445cb 0a0359f666cde5b5eb1d50726e8600f857b10acf Extend text fixture
+e2a1d034e393e175738ae6f98bfeb1c08c286482 0a0359f666cde5b5eb1d50726e8600f857b10acf 3f078c8078aeb147b6a7981dd73c9b64b25445cb Merge fixture change
+0a0359f666cde5b5eb1d50726e8600f857b10acf  Add text fixture
++ git worktree list
+/data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/fixture-repo  e2a1d03 [main]
+/data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/linked        3f078c8 [change]
+++ git remote
++ test -z ''
+++ git status --porcelain
++ test -z ''
+++ git -C ../linked status --porcelain
++ test -z ''
++ echo PASS
+PASS

@@ -1,0 +1,18 @@
++ export TMPDIR=/data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/scratch
++ TMPDIR=/data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/scratch
++ mkdir wheel-source wheels
++ cp -R /data2/codex/work/cache/conda/packaging-26.4-pyhc364b38_0/site-packages/packaging /data2/codex/work/cache/conda/packaging-26.4-pyhc364b38_0/site-packages/packaging-26.4.dist-info wheel-source/
++ /data2/codex/work/environments/astra/bin/python -B -m wheel pack wheel-source -d wheels
+Repacking wheel as wheels/packaging-26.4-py3-none-any.whl...OK
++ sha256sum wheels/packaging-26.4-py3-none-any.whl
+dbcdad0085d1323502797021e99dadd811df729745e20c4dc85c3f9f1ac09bb4  wheels/packaging-26.4-py3-none-any.whl
++ venv/bin/python -m pip --version
+pip 25.0.1 from /data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/venv/lib/python3.12/site-packages/pip (python 3.12)
++ venv/bin/python -m pip --disable-pip-version-check install --no-index --find-links=wheels packaging==26.4
+Looking in links: wheels
+Processing ./wheels/packaging-26.4-py3-none-any.whl
+Installing collected packages: packaging
+Successfully installed packaging-26.4
++ venv/bin/python -I -
+/data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/venv/bin/python 26.4 /data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/venv/lib/python3.12/site-packages/packaging/__init__.py
+Version comparison passed
