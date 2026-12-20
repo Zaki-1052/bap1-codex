@@ -129,3 +129,7 @@ At 02:24 UTC, [mechanistic review](../reviews/synthesis_mechanism/README.md) and
 
 * `/root/maturation` examines whether the new spatial profile at the original matched loci can arise from a shift along measured normal profiles. Earlier cell mixture results concerned a different outcome.
 * `/root/recount` attempts to refute the new spatial result from independent calculations, selected source queries and a statistical critique. All requests are limited to the assigned review and scratch or retained directory. No overlapping write permissions.
+
+02:28 UTC. [Contact review](../reviews/synthesis_contacts/README.md) and [version checks](../reviews/synthesis_contacts/versions.md) finished. I read the comparisons, inspected the stated controls and [recovered](../logs/synthesis_contacts_primary.log) 312 group effects, six loop effects and 20 mark and PC1 comparisons from the saved summaries. All contact jobs ended. Two delegates remain on maturation and the spatial recount.
+
+By 02:43 UTC all five focused Phase 2 reviews and computations had finished. [Chromatin geography source check](../reviews/synthesis_recount/README.md) reviewed including the change of frequency denominator and scale sensitivity. [Maturation](../reviews/synthesis_maturation/README.md) checked by reading the methods and applying both verification programs to the distributed data, which [recovered](../logs/synthesis_maturation_primary.log) all 528 weighted means and three principal intervals. No delegated job remains active.

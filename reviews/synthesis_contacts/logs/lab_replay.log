@@ -1,0 +1,70 @@
+Start UTC 2026-12-20T02:21:33+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/versions.py 
+266fd3757667fe189c2ea3ffc67bedfe7c9307061bad1502695c3d26e074b5d2  code/anchors.py
+92bf71f8c869797323304896a11767367cb5295fa4fbd6a765e7a51038a9f708  code/contrasts.py
+4df857504adb5106cdb0c443bf5e1d4476ec8bcd593d9b8c27e3a1fcb229725a  code/excess.py
+931100a5c140a223c5927db36e998b85b81bd5921e2b10577976ea2b7f92ed37  code/figure.py
+ad49b6e736a016a325b19ed3a13158e261521d15975ed2ead3ce98dc28d96962  code/held_mark.py
+b27bad5d6e3941c85570a7947d0580acb6f0e4eae52737593866876d619e4e4e  code/independent.py
+526621cb3df17e3a508e093a78f43f80c93159914a54e29c6de3b4a516d638c5  code/mark_comparison.py
+00ac04b2fcdcddad6c839f099cfe5a0a77e34308c48aa40a1f71382d3daf002f  code/measure.py
+b251eed670e91ce7cd513e69912e27e921e5a7a6c907f995eba08a397511c2b7  code/pair_model.py
+b7695e60b1a735bf2e672b4d1c7993f9f9f946fe2361cc70513a40f8935d54d1  code/paired_questions.py
+454e4ac79c4410358c4d12a63f91f7ff5696068508cc10ba63bc249e2ca12215  code/short_loops.py
+411a6b5a7123c92d4ff3c4eb6720d202a3ff03980468a25fc370ff725576eebf  code/verify_portable.py
+a71befa6093b8fd0c5bebd12f9be720980ce64d953b3f6f1e122e1758301c0fc  code/versions.py
+Versions 2.3.3 2.3.5 1.18.1 3.1.5
+  age group  trans_before  thin_frac  trans_after_mask    pixels  bins  discarded  median_bias  n_hits  both_underflow  max_p_relative_error
+adult  ctrl     227688806   0.919749         206490074 115304436 23502          0     1.011992     441               0          4.925165e-07
+adult   mut     209416504   1.000000         206296838 114248918 23457          0     1.010418     260               0          4.409257e-07
+  P13  ctrl     397638809   1.000000         392611788 170237424 23460          0     1.028716    4438               1          4.881506e-07
+  P13   mut     402582817   0.987719         392911323 168753244 23468          0     1.032180    3049               1          4.703428e-07
+   selection   n  weaker  stronger  fraction_weaker    median  log2_ratio_sums
+         all 488     344       144         0.704918 -0.582257        -0.424358
+        both 132      78        54         0.590909 -0.187113        -0.214031
+control_only 267     266         1         0.996255 -1.057842        -1.065244
+ mutant_only  89       0        89         0.000000  0.838611         0.877630
+2A tested, previous finest comparison direction   down_in_mutant  non_significant  up_in_mutant
+_merge                                                   
+left_only                0                0             0
+right_only               0                0             0
+both                  2925            30997          4133
+2A exact sizes 38055 38066 39344 _merge
+both          38055
+right_only       11
+left_only         0
+Name: count, dtype: int64
+2A status {'non_significant': 30997, 'up_in_mutant': 4133, 'down_in_mutant': 2925}
+2F Polycomb 497 {'up_in_mutant': 247, 'non_significant': 236, 'down_in_mutant': 14}
+2F other 37558 {'down_in_mutant': 2911, 'non_significant': 30761, 'up_in_mutant': 3886}
+2E spatial 24 OR/OE sign disagreements 5
+3C shared anchors 61 56 315000.0 1575000.0
+P12_K119ub full regions 38942
+P12_K27ac full regions 28771
+P12_K27me3 full regions 25169
+adult_K119ub full regions 40852
+adult_K27ac full regions 25148
+adult_K27me3 full regions 18198
+adult_ATAC full regions 74245
+stage  assay    set     n  staged_matches_annotation  staged_matching_full  staged_401bp  staged_median  full_median  full_gt_10kb
+  P12 K119ub tested 38942                      38942                     0         38942          401.0       2381.0           397
+  P12  K27ac tested 28771                      28771                     0         28771          401.0       1888.0           123
+  P12 K27me3 tested 25169                      25169                     0         25169          401.0       1676.0           303
+adult K119ub tested 40852                      40852                     0         40850          401.0       2337.0           403
+adult  K27ac tested 25148                      25148                     0         25148          401.0       2091.0           208
+adult K27me3 tested 18198                      18198                     0         18198          401.0       2301.0           352
+adult   ATAC tested 74245                      74245                     0         69997          401.0        259.0             0
+sign changes 0
+Largest differences
+ stage       query       target geometry     n  hits  other_n  other_hits    log2OR  live_log2OR  change_vs_live  sign_diff
+adult  K27ac_down       PC1_up     full  6585   235    18453        1489 -1.243452      -1.2966        0.053148      False
+  P12 K119ub_down PC1_down_P13     full   269     6    38469        5948 -2.890423      -2.8507       -0.039723      False
+adult  K27ac_down       B_cmpt     full  6585   114    18453         518 -0.708350      -0.7353        0.026950      False
+adult  K27ac_down       A_cmpt     full  6585  6464    18453       17885  0.758024       0.7816       -0.023576      False
+  P12   K119ub_up PC1_down_P13     full  2540   712    36198        5242  1.202217       1.1803        0.021917      False
+  P12   K119ub_up   PC1_up_P13     full  2540   287    36198        9216 -1.420800      -1.4396        0.018800      False
+adult    K27ac_up       PC1_up     full  4994   776    20044         948  1.889844       1.9074       -0.017556      False
+adult   K119ub_up     TAD_down     full 16411  1448    24221         666  1.774499       1.7918       -0.017301      False
+All checks passed.
+End UTC 2026-12-20T02:21:41+00:00 exit 0

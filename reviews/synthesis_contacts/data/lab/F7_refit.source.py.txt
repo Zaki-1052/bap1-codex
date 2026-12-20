@@ -1,0 +1,85 @@
+#!/usr/bin/env python
+"""FitHiC2 trans significance at 100 kb (Fig 7C/E/F/H, Supp 9D-G), per timepoint, control and cKO.
+
+Replaces exploratory/polycomb_loops_development/scripts/fithic_trans{,_P13}.py (2026-12-19). Two changes:
+  1. Bias = (1/ICE weight) scaled to mean 1 over autosomal bins with a finite weight. FitHiC2 expects biases
+     centred on 1; the old runs passed raw 1/weight (median ~286), so FitHiC2 discarded 95% of bins and the
+     trans test ran on raw counts with no bias term. Bins with a non-finite weight or a scaled bias outside
+     FitHiC2's default bounds [0.5, 2] are dropped from the input (not passed as -1 placeholders).
+  2. Depth matching before calling: within a timepoint, the genotype with more autosomal trans contacts is
+     binomially thinned (every pixel, seed 42) to the other's trans total. Only the calls use the thinned map;
+     all O/E measurements downstream use the full-depth coolers.
+FitHiC2 call otherwise as before (Pletenev et al. setup): -r 100000 -x All, default bias bounds.
+
+Run:  python fithic_trans_100kb.py <adult|P13> <ctrl|mut>      (4 independent jobs)
+Out:  /data2/rs_256/hic/cool/exploratory/polycomb_loops_development/fithic_trans_dm/<tp>/<cond>_100_out/
+"""
+import warnings; warnings.simplefilter("ignore")
+import os, sys, gzip, shutil, glob, subprocess, json, numpy as np, pandas as pd, cooler
+
+TP, COND = sys.argv[1], sys.argv[2]
+R = 100_000; CH = 30_000_000; SEED = 42; BLO, BHI = 0.5, 2.0
+autos = [f"chr{i}" for i in range(1, 20)]
+COOL = {c: f"/data2/rs_256/hic/cool/cooltools/mark_saddle/{TP}/data/coolers/{c}_100kb.cool" for c in ("ctrl", "mut")}
+OUT = f"/data2/rs_256/hic/cool/exploratory/polycomb_loops_development/fithic_trans_dm/{TP}"
+os.makedirs(OUT, exist_ok=True)
+
+
+def bins_of(clr):
+    b = clr.bins()[:]
+    chrom = b.chrom.values.astype(str)
+    return b, chrom, np.isin(chrom, autos)
+
+
+def trans_total(path):
+    clr = cooler.Cooler(path); b, chrom, isauto = bins_of(clr); code = pd.factorize(chrom)[0]; tot = 0
+    for lo in range(0, clr.info["nnz"], CH):
+        p = clr.pixels()[lo:lo + CH]; b1, b2 = p.bin1_id.values, p.bin2_id.values
+        k = isauto[b1] & isauto[b2] & (code[b1] != code[b2]); tot += int(p["count"].values[k].sum())
+    return tot
+
+
+tot = {c: trans_total(COOL[c]) for c in ("ctrl", "mut")}
+lo_c = min(tot, key=tot.get)
+frac = 1.0 if COND == lo_c else tot[lo_c] / tot[COND]
+print(f"[{TP} {COND}] autosomal trans: ctrl {tot['ctrl']:,}  mut {tot['mut']:,}  -> thin {COND} by {frac:.4f}", flush=True)
+
+clr = cooler.Cooler(COOL[COND]); b, chrom, isauto = bins_of(clr); nb = len(b)
+mid = ((b.start + b.end) // 2).values; w = b.weight.values
+inv = np.where(np.isfinite(w) & (w > 0), 1.0 / np.where(w > 0, w, 1), np.nan)
+inv = inv / np.nanmean(inv[isauto])
+ok = isauto & np.isfinite(inv) & (inv >= BLO) & (inv <= BHI)
+print(f"[{TP} {COND}] bins: autosomal {isauto.sum()}, finite weight {np.isfinite(inv[isauto]).sum()}, "
+      f"kept (bias in [{BLO},{BHI}]) {ok.sum()}; bias 5/50/95% = {np.nanpercentile(inv[ok],[5,50,95]).round(3).tolist()}", flush=True)
+
+rng = np.random.default_rng(SEED)
+pre = f"{OUT}/{COND}_100"
+cov = np.zeros(nb); n_pairs = 0; n_inter = 0
+with gzip.open(f"{pre}_int.gz", "wt") as fi:
+    for lo in range(0, clr.info["nnz"], CH):
+        p = clr.pixels()[lo:lo + CH]
+        b1, b2, cnt = p.bin1_id.values, p.bin2_id.values, p["count"].values.astype(np.int64)
+        if frac < 1.0: cnt = rng.binomial(cnt, frac)
+        k = ok[b1] & ok[b2] & (cnt > 0)
+        b1, b2, cnt = b1[k], b2[k], cnt[k]
+        cov += np.bincount(b1, weights=cnt, minlength=nb) + np.bincount(b2, weights=cnt, minlength=nb)
+        pd.DataFrame({"c1": chrom[b1], "m1": mid[b1], "c2": chrom[b2], "m2": mid[b2], "n": cnt}).to_csv(
+            fi, sep="\t", header=False, index=False)
+        n_pairs += len(cnt); n_inter += int((chrom[b1] != chrom[b2]).sum())
+with gzip.open(f"{pre}_frag.gz", "wt") as ff, gzip.open(f"{pre}_bias.gz", "wt") as fb:
+    for i in np.where(ok)[0]:
+        ff.write(f"{chrom[i]}\t0\t{mid[i]}\t{int(cov[i])}\t1\n")
+        fb.write(f"{chrom[i]}\t{mid[i]}\t{inv[i]:.6f}\n")
+print(f"[{TP} {COND}] inputs: {n_pairs:,} pairs ({n_inter:,} inter); running fithic", flush=True)
+
+od = f"{pre}_out"; os.makedirs(od, exist_ok=True)
+FITHIC = shutil.which("fithic") or os.path.join(os.path.dirname(sys.executable), "fithic")
+r = subprocess.run([FITHIC, "-i", f"{pre}_int.gz", "-f", f"{pre}_frag.gz", "-t", f"{pre}_bias.gz",
+                    "-r", str(R), "-o", od, "-x", "All", "-p", "1"], capture_output=True, text=True)
+print(f"[{TP} {COND}] fithic rc {r.returncode}", r.stderr[-500:] if r.returncode else "", flush=True)
+json.dump(dict(tp=TP, cond=COND, trans_ctrl=tot["ctrl"], trans_mut=tot["mut"], thin_frac=frac, seed=SEED,
+               bins_kept=int(ok.sum()), pairs=n_pairs, inter_pairs=n_inter),
+          open(f"{pre}_run.json", "w"), indent=1)
+for f in (f"{pre}_int.gz",):   # 0.4 GB input; regenerable from this script
+    os.remove(f)
+print(f"[{TP} {COND}] DONE", flush=True)

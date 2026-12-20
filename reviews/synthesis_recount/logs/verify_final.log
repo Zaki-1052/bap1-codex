@@ -1,0 +1,70 @@
+bash run.sh verify_final recount
+2026-12-20T02:32:25+00:00
+d2157bcc1b041e663fb5e986c5a42e32fbf33cad6866856e1616367a990c4c39  run.sh
+144852eed4ac555a4ec82b5a79635b8121c067da88c7439a44626fe47e3a8442  code/recount.py
+f15cf0e5a807cf44f218cddd66eb5aef3617e1ff9b748d583364f3e0fd74357c  code/paths.py
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas=2.3.3 numpy=2.3.5 scipy=1.18.1 pyarrow=20.0.0 pysam=0.24.1 pyBigWig=0.3.30
+Analyzing /data2/codex/research/investigations/discordance/results
+Rows 1040 largest discrepancy by field
+ effect       4.720782e-07
+genome_lo    4.610093e-07
+genome_hi    4.831471e-07
+pool_lo      4.518354e-07
+pool_hi      4.179196e-07
+F1           2.977671e-07
+F2           4.592229e-07
+M1           4.667489e-07
+M2           4.973180e-07
+dtype: float64
+design   comparison             zone outcome  effect  genome_lo  genome_hi  pool_lo  pool_hi      F1      F2      M1      M2
+  main       A_vs_U             core adult_T   3.776      1.833      5.718    3.115    4.436   3.841   3.183   3.935   4.144
+  main       A_vs_U             core     CAC   0.296      0.056      0.535      NaN      NaN     NaN     NaN     NaN     NaN
+  main       A_vs_U              mid adult_T   1.453      0.275      2.632    1.207    1.700   1.332   1.551   1.312   1.619
+  main       A_vs_U              mid     CAC  -0.331     -0.945      0.284      NaN      NaN     NaN     NaN     NaN     NaN
+  main       A_vs_U            outer adult_T   0.350     -0.097      0.796    0.240    0.459   0.393   0.265   0.417   0.324
+  main       A_vs_U            outer     CAC  -0.320     -0.690      0.051      NaN      NaN     NaN     NaN     NaN     NaN
+  main       A_vs_U core_minus_outer adult_T   3.426      1.434      5.418    2.829    4.023   3.448   2.918   3.517   3.820
+  main       A_vs_U core_minus_outer     CAC   0.615      0.207      1.024      NaN      NaN     NaN     NaN     NaN     NaN
+  main U_vs_neither             core adult_T  -0.326     -1.066      0.414   -1.246    0.594   0.224   0.119  -0.892  -0.753
+  main U_vs_neither             core     CAC   0.009     -0.251      0.269      NaN      NaN     NaN     NaN     NaN     NaN
+  main U_vs_neither              mid adult_T   1.166      0.594      1.737    0.947    1.384   1.211   1.026   1.337   1.089
+  main U_vs_neither              mid     CAC   2.041      1.475      2.608      NaN      NaN     NaN     NaN     NaN     NaN
+  main U_vs_neither            outer adult_T   0.900      0.512      1.287    0.854    0.946   0.906   0.912   0.858   0.924
+  main U_vs_neither            outer     CAC   0.905      0.545      1.264      NaN      NaN     NaN     NaN     NaN     NaN
+  main U_vs_neither core_minus_outer adult_T  -1.226     -2.137     -0.314   -2.126   -0.325  -0.682  -0.794  -1.750  -1.677
+  main U_vs_neither core_minus_outer     CAC  -0.896     -1.314     -0.478      NaN      NaN     NaN     NaN     NaN     NaN
+  main    both_vs_A             core adult_T  -0.264     -2.354      1.827   -0.812    0.285  -0.740  -0.244   0.077  -0.147
+  main    both_vs_A             core     CAC   0.178     -0.076      0.432      NaN      NaN     NaN     NaN     NaN     NaN
+  main    both_vs_A              mid adult_T   1.214      0.118      2.311    0.927    1.502   1.447   1.007   1.223   1.180
+  main    both_vs_A              mid     CAC   3.850      3.285      4.415      NaN      NaN     NaN     NaN     NaN     NaN
+  main    both_vs_A            outer adult_T   0.982      0.618      1.347    0.933    1.032   1.006   1.000   0.986   0.938
+  main    both_vs_A            outer     CAC   1.787      1.427      2.147      NaN      NaN     NaN     NaN     NaN     NaN
+  main    both_vs_A core_minus_outer adult_T  -1.246     -3.428      0.936   -1.819   -0.673  -1.745  -1.245  -0.909  -1.085
+  main    both_vs_A core_minus_outer     CAC  -1.609     -1.996     -1.223      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           Ac             core adult_T   7.291      6.445      8.137    5.940    8.642   7.323   7.457   6.163   8.219
+ raw_U           Ac             core     CAC   4.273      3.615      4.932      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           Ac              mid adult_T   3.781      3.054      4.509    2.972    4.591   3.666   3.991   3.136   4.332
+ raw_U           Ac              mid     CAC   5.159      4.670      5.648      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           Ac            outer adult_T   2.877      2.568      3.186    2.509    3.244   2.853   3.012   2.561   3.081
+ raw_U           Ac            outer     CAC   3.423      3.008      3.837      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           Ac core_minus_outer adult_T   4.414      3.622      5.206    3.412    5.415   4.470   4.446   3.602   5.139
+ raw_U           Ac core_minus_outer     CAC   0.851      0.344      1.357      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           KR             core adult_T  -7.524     -8.737     -6.311   -8.102   -6.946  -7.633  -7.848  -7.611  -7.003
+ raw_U           KR             core     CAC  -0.947     -1.425     -0.470      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           KR              mid adult_T   0.254     -0.286      0.793   -0.107    0.614  -0.022   0.387   0.166   0.483
+ raw_U           KR              mid     CAC   3.066      2.529      3.603      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           KR            outer adult_T   1.240      0.975      1.506    1.051    1.429   1.219   1.214   1.122   1.406
+ raw_U           KR            outer     CAC   1.573      1.138      2.009      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U           KR core_minus_outer adult_T  -8.764     -9.858     -7.671   -9.199   -8.329  -8.853  -9.062  -8.734  -8.409
+ raw_U           KR core_minus_outer     CAC  -2.521     -3.030     -2.011      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U     KR_vs_Ac             core adult_T -14.815    -16.161    -13.468  -15.943  -13.686 -14.956 -15.305 -13.774 -15.222
+ raw_U     KR_vs_Ac             core     CAC  -5.220     -5.986     -4.455      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U     KR_vs_Ac              mid adult_T  -3.528     -4.279     -2.777   -4.141   -2.915  -3.689  -3.605  -2.970  -3.848
+ raw_U     KR_vs_Ac              mid     CAC  -2.093     -2.618     -1.568      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U     KR_vs_Ac            outer adult_T  -1.636     -2.011     -1.262   -1.873   -1.399  -1.634  -1.797  -1.439  -1.675
+ raw_U     KR_vs_Ac            outer     CAC  -1.849     -2.353     -1.345      NaN      NaN     NaN     NaN     NaN     NaN
+ raw_U     KR_vs_Ac core_minus_outer adult_T -13.178    -14.470    -11.886  -14.086  -12.271 -13.322 -13.508 -12.336 -13.547
+ raw_U     KR_vs_Ac core_minus_outer     CAC  -3.371     -4.110     -2.632      NaN      NaN     NaN     NaN     NaN     NaN
+exit=0
+2026-12-20T02:32:34+00:00

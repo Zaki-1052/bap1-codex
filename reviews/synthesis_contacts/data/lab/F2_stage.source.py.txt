@@ -1,0 +1,48 @@
+#!/usr/bin/env python
+"""261220 Fig 2E: stage beds for the loop reruns after the finest-resolution loop re-pick (2026-12-19).
+
+Loops  <- paper/reference/loops/edger_3x3_loops_adult_annotated.tsv (edgeR 3x3, finest pick; 38,055 loops).
+  loops_{up,down,invariant}.bed      merged anchors (both ends) per direction   -> SPATIAL / DEG targets (as 261101)
+  anchors_{up,down,invariant}.bed    unique anchor intervals per direction       -> label-shuffle QUERY
+  anchors_all.bed                    unique anchor intervals of all loops        -> label-shuffle UNIVERSE (query is a subset)
+HM queries + 4-mark consensus footprints, DEG sets <- 261101_HM_in_loops/beds (unchanged capped fullpeak inputs).
+Compartments <- 261219_HM_in_cmpt_tested/beds_adult (masked per 25 kb bin before merging).
+Run: /home/ubuntu/miniconda3/envs/cooltools/bin/python stage_beds.py
+"""
+import shutil
+from pathlib import Path
+import pandas as pd
+
+HERE = Path(__file__).resolve().parent; B = HERE / "beds"; B.mkdir(exist_ok=True)
+RUNS = HERE.parent
+L = pd.read_csv("/data2/rs_256/hic/cool/paper/reference/loops/edger_3x3_loops_adult_annotated.tsv", sep="\t", low_memory=False)
+DIR = {"up_in_mutant": "up", "down_in_mutant": "down", "non_significant": "invariant"}
+assert set(L.direction) == set(DIR), set(L.direction)
+
+def anchors(df):
+    a = pd.concat([df[["chr1", "start1", "end1"]].set_axis(["chr", "start", "end"], axis=1),
+                   df[["chr2", "start2", "end2"]].set_axis(["chr", "start", "end"], axis=1)])
+    return a.drop_duplicates().sort_values(["chr", "start", "end"]).reset_index(drop=True)
+
+def merged(a):
+    out = []
+    for c, g in a.groupby("chr", sort=True):
+        s0 = e0 = None
+        for s, e in zip(g.start, g.end):
+            if s0 is None: s0, e0 = s, e
+            elif s <= e0: e0 = max(e0, e)
+            else: out.append((c, s0, e0)); s0, e0 = s, e
+        out.append((c, s0, e0))
+    return pd.DataFrame(out, columns=["chr", "start", "end"])
+
+w = lambda df, n: df.to_csv(B / f"{n}.bed", sep="\t", header=False, index=False)
+w(anchors(L), "anchors_all")
+for d, tag in DIR.items():
+    a = anchors(L[L.direction == d]); w(a, f"anchors_{tag}"); m = merged(a); w(m, f"loops_{tag}")
+    print(f"{tag:10s} loops {int((L.direction == d).sum()):6d}  unique anchors {len(a):6d}  merged {len(m):6d}")
+src = RUNS / "261101_HM_in_loops" / "beds"
+for mk in ("K27ac", "K27me3", "K119ub", "ATAC"):
+    for s in ("_up", "_down", "_consensus"): shutil.copy2(src / f"{mk}{s}.bed", B)
+for s in ("DEG_all", "DEG_up", "DEG_down"): shutil.copy2(src / f"{s}.bed", B)
+for s in ("A_cmpt", "B_cmpt", "PC1_up", "PC1_down"): shutil.copy2(RUNS / "261219_HM_in_cmpt_tested" / "beds_adult" / f"{s}.bed", B)
+print("staged ->", B)

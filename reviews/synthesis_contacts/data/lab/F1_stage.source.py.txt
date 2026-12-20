@@ -1,0 +1,94 @@
+#!/usr/bin/env python
+"""Stage beds for 261219: HM/ATAC/DEG x compartment/TAD label-shuffle with corrected populations.
+Fixes vs 261206 (Fig 1C) and 261105 (Supp S1F):
+  * Query and universe come from the SAME DiffBind full-peak table: universe = every tested row (autosomes,
+    finite FDR/Fold), query = FDR<0.05 & Fold>0 (up) / Fold<0 (down). Query is a subset of the universe by
+    construction (old runs used Epi/P12 consensus beds as the universe; up to 1/3 of query peaks missed it).
+    No capping needed: no tested row is >10 kb.
+  * Compartment beds: the permutation mask is applied per 25 kb HOMER bin BEFORE merging (old runs merged
+    first and then dropped whole merged intervals touching the mask). Loaded in R with apply_mask = FALSE.
+  * TAD and DEG beds unchanged (copied from 261206 / 261105).
+Coordinates: DiffBind xlsx starts are 1-based (GRanges) -> BED start = start - 1.
+"""
+import os, shutil, numpy as np, pandas as pd
+HERE = os.path.dirname(os.path.abspath(__file__))
+REF = "/data2/rs_256/hic/cool/paper/reference"
+MASK = "/data2/rs_256/workdir/Func_annotation_v2/mm10_permutation_mask.bed"
+RUNS = "/data2/rs_256/workdir/overlap/runs"
+AUTO = [f"chr{i}" for i in range(1, 20)]
+
+mask = pd.read_csv(MASK, sep="\t", header=None, usecols=[0, 1, 2], names=["c", "s", "e"], dtype={0: str})
+mask = {c: g[["s", "e"]].to_numpy() for c, g in mask.groupby("c")}
+
+
+def masked(c, s, e):
+    """True where [s,e) overlaps any mask interval on chrom c (vectorised over s,e arrays)."""
+    m = mask.get(c)
+    if m is None: return np.zeros(len(s), bool)
+    m = m[np.argsort(m[:, 0])]; ends = np.maximum.accumulate(m[:, 1])
+    i = np.searchsorted(m[:, 0], e, side="left")            # mask intervals starting before e
+    return (i > 0) & (ends[np.maximum(i - 1, 0)] > s)
+
+
+def merge(df):
+    out = []
+    for c, g in df.sort_values(["chrom", "start"]).groupby("chrom", sort=False):
+        cs = ce = None
+        for s, e in zip(g.start, g.end):
+            if cs is None: cs, ce = s, e
+            elif s <= ce: ce = max(ce, e)
+            else: out.append((c, cs, ce)); cs, ce = s, e
+        if cs is not None: out.append((c, cs, ce))
+    return pd.DataFrame(out, columns=["chrom", "start", "end"])
+
+
+def write(d, name, df):
+    df = df[["chrom", "start", "end"]].copy(); df["chrom"] = df.chrom.astype(str)
+    df = df[df.chrom.isin(AUTO)].sort_values(["chrom", "start"])
+    df.to_csv(f"{d}/{name}.bed", sep="\t", header=False, index=False)
+    print(f"  {os.path.basename(d)}/{name:16s} n={len(df):6d}  {(df.end-df.start).sum()/1e6:8.2f} Mb")
+
+
+def marks(d, prefix, table):
+    for mk, f in table.items():
+        x = pd.read_excel(f"{REF}/diffbind/fullpeak_diffbind/{prefix}_{f}_annotated.xlsx",
+                          usecols=["seqnames", "start", "end", "Fold", "FDR"])
+        x = x.rename(columns={"seqnames": "chrom"}); x["chrom"] = x.chrom.astype(str)
+        x = x[x.chrom.isin(AUTO) & x.FDR.notna() & x.Fold.notna()].copy()
+        x["start"] = x.start.astype(int) - 1; x["end"] = x.end.astype(int)
+        write(d, f"{mk}_tested", x)
+        write(d, f"{mk}_up", x[(x.FDR < 0.05) & (x.Fold > 0)])
+        write(d, f"{mk}_down", x[(x.FDR < 0.05) & (x.Fold < 0)])
+
+
+def compartments(d, path, sfx=""):
+    pc = pd.read_csv(path, sep="\t", low_memory=False)
+    cols = list(pc.columns)
+    pc = pc.rename(columns={cols[1]: "chrom", cols[2]: "start", cols[3]: "end"})
+    ctrl = [c for c in cols[1:] if "ctrl_M" in c]; assert len(ctrl) == 3, ctrl
+    pc["chrom"] = pc.chrom.astype(str); pc = pc[pc.chrom.isin(AUTO)].copy()
+    pc["start"] = pc.start.astype(int); pc["end"] = pc.end.astype(int)
+    pc["wt"] = pc[ctrl].astype(float).mean(axis=1)
+    pc["diff"] = pd.to_numeric(pc["Difference"], errors="coerce"); pc["padj"] = pd.to_numeric(pc["p.adj"], errors="coerce")
+    keep = np.ones(len(pc), bool)
+    for c, idx in pc.groupby("chrom").groups.items():
+        g = pc.loc[idx]; keep[pc.index.get_indexer(idx)] = ~masked(c, g.start.to_numpy(), g.end.to_numpy())
+    print(f"  {os.path.basename(d)}: 25 kb bins {len(pc)}, masked {int((~keep).sum())}")
+    pc = pc[keep]
+    write(d, f"A_cmpt{sfx}", merge(pc[pc.wt > 0])); write(d, f"B_cmpt{sfx}", merge(pc[pc.wt < 0]))
+    write(d, f"PC1_up{sfx}", merge(pc[(pc["diff"] > 0) & (pc.padj < 0.05)]))
+    write(d, f"PC1_down{sfx}", merge(pc[(pc["diff"] < 0) & (pc.padj < 0.05)]))
+
+
+A, P = f"{HERE}/beds_adult", f"{HERE}/beds_P13"
+print("== adult ==")
+marks(A, "adult", {"K27ac": "H3K27ac", "K27me3": "H3K27me3", "K119ub": "H2AK119ub", "ATAC": "ATAC"})
+compartments(A, f"{REF}/homer/adult_compartments.txt")
+for n in ["TAD_all", "TAD_up", "TAD_down", "TAD_invariant", "DEG_all", "DEG_up", "DEG_down"]:
+    shutil.copy(f"{RUNS}/261206_TAD_chr1chr2_fix/beds/{n}.bed", f"{A}/{n}.bed")
+print("== P13 (P12 CUT&RUN, P13 Hi-C) ==")
+marks(P, "P12", {"K27ac": "H3K27ac", "K27me3": "H3K27me3", "K119ub": "H2AK119ub"})
+compartments(P, f"{REF}/homer/P13_compartments.txt", "_P13")
+for n in ["DEG_all", "DEG_up", "DEG_down"]:
+    shutil.copy(f"{RUNS}/261105_P13_HM_in_cmpt/beds/{n}.bed", f"{P}/{n}.bed")
+print("staged.")

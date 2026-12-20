@@ -1,0 +1,89 @@
+#!/usr/bin/env Rscript
+# ============================================================================
+# 261220  Fig 2E upper block: HM differential sets in loops (SPATIAL), finest-pick loops.
+# Supersedes 261101_HM_in_loops/spatial_* (which used randomizeRegions(genome = footprint data.frame):
+# regioneR treats a multi-row-per-chromosome data.frame badly and placements left the footprint).
+#
+# Query  : 8 HM/ATAC differential sets, capped fullpeak (unchanged 261101 inputs).
+# Target : loops {up, down, invariant}, merged anchors (stage_beds.py, edgeR 3x3 finest pick).
+# NULL   : each query region placed uniformly at random over all positions where it fits ENTIRELY inside one
+#          segment of the pooled 4-mark HM footprint (minus the perm mask). Exact rejection sampler: draw a
+#          uniform offset in the concatenated footprint, accept iff start + width - 1 <= that segment's end;
+#          redraw rejects. Each valid (segment, start) has equal probability. Widths preserved. Every
+#          permutation is checked to lie within the footprint (stopifnot).
+#          (regioneR randomizeRegions with genome = chromosomes + mask = footprint complement was also correct
+#          in spirit but took ~80 s/perm and leaked 0.07% of ATAC placements; not used.)
+# Stat   : numOverlaps(count.once = TRUE); 1e4 perms; two-sided empirical p; BH over the 24 pairs.
+# Effect : log2OR via pair_effect_sizes(universe = footprint) (as 261101); log2(O/E) and z from the perms.
+# Usage  : Rscript run_261220_spatial.R [ntimes] [cores]
+# ============================================================================
+args  <- commandArgs(trailingOnly = TRUE)
+NT    <- if (length(args) >= 1) as.integer(args[1]) else 10000L
+CORES <- if (length(args) >= 2) as.integer(args[2]) else 24L
+HERE  <- "/data2/rs_256/workdir/overlap/runs/261220_loops_2E"
+suppressWarnings(suppressMessages(source("/data2/rs_256/workdir/overlap/regioneReloaded.R")))
+suppressPackageStartupMessages({ library(regioneR); library(parallel); library(ggplot2) })
+BDIR <- file.path(HERE, "beds"); OUT <- file.path(HERE, "HM_in_loops_spatial"); PERQ <- file.path(OUT, "perq")
+dir.create(PERQ, showWarnings = FALSE, recursive = TRUE)
+rb <- function(n) read_bed_mm10(file.path(BDIR, paste0(n, ".bed")))
+
+SETS  <- c("K27ac_up","K27ac_down","K27me3_up","K27me3_down","K119ub_up","K119ub_down","ATAC_up","ATAC_down")
+LOOPS <- c("loops_up","loops_down","loops_invariant")
+ALL <- setNames(lapply(SETS, rb), SETS); TGT <- setNames(lapply(LOOPS, rb), LOOPS)
+HMSPACE <- reduce(do.call(c, lapply(c("K27ac","K27me3","K119ub","ATAC"), function(m) rb(paste0(m, "_consensus")))))
+HMSPACE <- reduce(GenomicRanges::setdiff(HMSPACE, MASK_MM10))
+SEG_CHR <- as.character(seqnames(HMSPACE)); SEG_S <- start(HMSPACE); SEG_E <- end(HMSPACE)
+SEG_L <- as.numeric(width(HMSPACE)); CUM <- c(0, cumsum(SEG_L)); TOT <- CUM[length(CUM)]
+cat(sprintf("footprint %.1f Mb, %d segments (longest %d bp)\n", TOT/1e6, length(SEG_L), max(SEG_L)))
+
+place <- function(w) {                     # exact uniform placement of widths w inside the footprint
+  n <- length(w); k <- integer(n); p <- numeric(n); todo <- seq_len(n)
+  while (length(todo)) {
+    u <- floor(runif(length(todo)) * TOT)                   # 0-based offset in the concatenation
+    kk <- findInterval(u, CUM, rightmost.closed = TRUE)      # segment index
+    pp <- SEG_S[kk] + (u - CUM[kk])                          # 1-based start
+    ok <- pp + w[todo] - 1 <= SEG_E[kk]
+    k[todo[ok]] <- kk[ok]; p[todo[ok]] <- pp[ok]; todo <- todo[!ok]
+  }
+  GRanges(SEG_CHR[k], IRanges(p, width = w))
+}
+CLIP <- 10
+stars <- function(p) ifelse(is.na(p),"", ifelse(p<1e-3,"***", ifelse(p<1e-2,"**", ifelse(p<0.05,"*",""))))
+
+run_query <- function(qn, seed = 42L) {
+  out_csv <- file.path(PERQ, paste0(qn, ".csv"))
+  if (file.exists(out_csv)) { cat("  [skip]", qn, "\n"); return(read.csv(out_csv, stringsAsFactors = FALSE)) }
+  A <- ALL[[qn]]; w <- width(A)
+  fits <- w <= max(SEG_L); if (!all(fits)) stop(sprintf("%s: %d regions wider than any footprint segment", qn, sum(!fits)))
+  obs <- vapply(TGT, function(B) numOverlaps(A, B, count.once = TRUE), numeric(1))
+  chunks <- rep(NT %/% CORES, CORES) + c(rep(1L, NT %% CORES), rep(0L, CORES - NT %% CORES)); chunks <- chunks[chunks > 0]
+  set.seed(seed); ws <- sample.int(.Machine$integer.max, length(chunks)); t0 <- Sys.time()
+  parts <- mclapply(seq_along(chunks), function(ci) {
+    set.seed(ws[ci]); m <- matrix(0, chunks[ci], length(TGT))
+    for (i in seq_len(chunks[ci])) {
+      r <- place(w)
+      if (i == 1L) stopifnot(all(overlapsAny(r, HMSPACE, type = "within")))
+      m[i, ] <- vapply(TGT, function(B) numOverlaps(r, B, count.once = TRUE), numeric(1))
+    }
+    m
+  }, mc.cores = CORES)
+  if (any(vapply(parts, function(x) !is.matrix(x), logical(1)))) stop(qn, ": worker failure")
+  nd <- do.call(rbind, parts); mu <- colMeans(nd); sdv <- apply(nd, 2, sd)
+  z <- ifelse(sdv > 0, (obs - mu) / sdv, 0)
+  p_perm <- vapply(seq_along(TGT), function(j) min(1, (2 * min(sum(nd[, j] >= obs[j]), sum(nd[, j] <= obs[j])) + 1) / (NT + 1)), numeric(1))
+  log2OE <- ifelse(obs == 0, -CLIP, pmax(-CLIP, pmin(CLIP, log2(obs / mu))))
+  es <- pair_effect_sizes(setNames(list(A), qn), TGT, universe = HMSPACE)
+  df <- data.frame(QuerySet = qn, TargetSet = names(TGT), n_query = length(A), observed = obs,
+                   null_mean = round(mu, 3), null_sd = round(sdv, 3), z = round(z, 3), p_perm = p_perm,
+                   log2OE_perm = round(log2OE, 4), stringsAsFactors = FALSE)
+  df <- merge(df, es, by = c("QuerySet","TargetSet")); df <- df[match(names(TGT), df$TargetSet), ]
+  write.csv(df, out_csv, row.names = FALSE)
+  cat(sprintf("  [done] %-12s n=%d ntimes=%d in %s\n", qn, length(A), NT, format(round(difftime(Sys.time(), t0), 1))))
+  df
+}
+cat(sprintf("=== 261220 HM-in-loops SPATIAL (exact footprint sampler) ntimes=%d cores=%d ===\n", NT, CORES))
+master <- do.call(rbind, lapply(SETS, run_query))
+master$padj <- p.adjust(master$p_perm, method = "BH")
+write.csv(master, file.path(OUT, "HM_in_loops_spatial_combined.csv"), row.names = FALSE)
+cat(sprintf("\nDONE: %d pairs, %d sig\n", nrow(master), sum(master$padj < 0.05)))
+print(master[, c("QuerySet","TargetSet","observed","null_mean","z","log2OE_perm","log2OR","padj")], row.names = FALSE)

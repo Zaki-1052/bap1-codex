@@ -1,0 +1,39 @@
+2026-12-20T02:26:06+00:00
+bash run.sh compare_cg_columns code/compare.py cg 
+2bebb2c0dd34493203faea5bed68f78a0ebdbdfb5cfadf043e326222e5e04900  code/cac.py
+c57a63e713ffb2c874328e35483f10210ae530a9c9f512dd6879b538da1eba18  code/cg.py
+ccfd2d58002eb0f9e6957339d05f50d05867d9bfd66e24fd744422827d204bb7  code/compare.py
+27c6120b0851ca9c3f81d5cae67c3021bbabfd6257de6d26e9e1c6b294954444  code/model.py
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+8e46097c910c36ecb92f846f4875647d91337266bef0be161bdf8afb339f6af1  run.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+scipy 1.18.1
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+Reproduced all unrestricted adult_T 18 max absolute difference 5.016341297903182e-08
+{'code': 'cg', 'support': 'lab', 'panel': 'original'} effects at three bands [[-8.789, -1.016, -0.21], [4.419, 2.896, 1.892], [13.207, 3.912, 2.102]]
+{'code': 'cg', 'support': 'lab', 'panel': 'raw_U'} effects at three bands [[-7.524, 0.254, 1.24], [7.291, 3.781, 2.877], [14.815, 3.528, 1.636]]
+{'code': 'cg', 'support': 'lab', 'panel': 'ring'} effects at three bands [[-13.634, -0.748, 0.453], [-2.96, 0.651, 0.458], [10.674, 1.399, 0.006]]
+{'code': 'cg', 'support': 'c1_depth5', 'panel': 'original'} effects at three bands [[-8.816, -1.021, -0.206], [4.43, 2.91, 1.911], [13.246, 3.931, 2.117]]
+{'code': 'cg', 'support': 'c1_depth5', 'panel': 'raw_U'} effects at three bands [[-7.538, 0.263, 1.262], [7.315, 3.791, 2.906], [14.853, 3.528, 1.645]]
+{'code': 'cg', 'support': 'c1_depth5', 'panel': 'ring'} effects at three bands [[-13.895, -0.785, 0.445], [-2.876, 0.653, 0.458], [11.019, 1.438, 0.013]]
+{'code': 'cg', 'support': 'c1_depth5_halves', 'panel': 'original'} effects at three bands [[-8.808, -0.995, -0.198], [4.471, 2.958, 1.942], [13.279, 3.953, 2.14]]
+{'code': 'cg', 'support': 'c1_depth5_halves', 'panel': 'raw_U'} effects at three bands [[-7.665, 0.256, 1.281], [7.44, 3.837, 2.962], [15.105, 3.58, 1.681]]
+{'code': 'cg', 'support': 'c1_depth5_halves', 'panel': 'ring'} effects at three bands [[-13.832, -0.72, 0.476], [-2.95, 0.654, 0.469], [10.882, 1.375, -0.006]]
+{'code': 'cg', 'support': 'c7_depth5', 'panel': 'original'} effects at three bands [[-8.789, -0.927, -0.203], [4.429, 3.063, 2.016], [13.218, 3.989, 2.219]]
+{'code': 'cg', 'support': 'c7_depth5', 'panel': 'raw_U'} effects at three bands [[-7.798, 0.49, 1.35], [7.224, 3.948, 3.029], [15.022, 3.458, 1.679]]
+{'code': 'cg', 'support': 'c7_depth5', 'panel': 'ring'} effects at three bands [[-14.043, -0.815, 0.45], [-3.33, 0.367, 0.391], [10.713, 1.183, -0.059]]
+{'code': 'cg', 'support': 'c12_depth5', 'panel': 'original'} effects at three bands [[-8.509, -1.822, 0.448], [3.4, 3.408, 1.937], [11.908, 5.23, 1.489]]
+{'code': 'cg', 'support': 'c12_depth5', 'panel': 'raw_U'} effects at three bands [[-10.03, -2.417, -0.379], [6.86, 5.767, 2.153], [16.89, 8.184, 2.531]]
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_maturation/code/compare.py", line 185, in <module>
+    summarize(code)
+  File "/data2/codex/research/reviews/synthesis_maturation/code/compare.py", line 119, in summarize
+    if y[...,0].min()<=0:raise ValueError(f'Bootstrap without arm {sc}, {tag}, {k}')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Bootstrap without arm w11F, c12_depth5, ring
+exit=1 2026-12-20T02:26:17+00:00

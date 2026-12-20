@@ -1,0 +1,159 @@
+bash run.sh refit_final refit
+2026-12-20T02:32:22+00:00
+d2157bcc1b041e663fb5e986c5a42e32fbf33cad6866856e1616367a990c4c39  run.sh
+71f41cc2fc26101ed6a78ee68a52ee2ca3f32f7044f427e3cfefc341a1500087  code/refit.py
+f15cf0e5a807cf44f218cddd66eb5aef3617e1ff9b748d583364f3e0fd74357c  code/paths.py
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas=2.3.3 numpy=2.3.5 scipy=1.18.1 pyarrow=20.0.0 pysam=0.24.1 pyBigWig=0.3.30
+Analyzing /data2/codex/research/investigations/discordance/results
+bioframe 0.8.0
+Peaks 19105 clean 18213 ATAC midpoints 14132
+Stated CG and CAC 13221 additional support 13221
+Disjoint spans 9167
+                split    total  classified  changed_vs_depth     other     both       U  neither       A
+rule  method                                                                                            
+group depth     16.33  13217.0     4221.33              0.00   8995.67  2263.89  702.33   783.67  471.44
+      geo       16.33  13217.0     4235.67            152.11   8981.33  2279.56  707.67   776.44  472.00
+      plot      16.33  13217.0     3056.22           3972.67  10160.78  1388.89  374.33   769.33  523.67
+      plot_geo  16.33  13217.0     3057.56           3963.00  10159.44  1392.67  378.67   764.67  521.56
+rank  depth     16.33  13217.0     5637.67              0.00   7579.33  2142.78  994.11  1630.78  870.00
+      geo       16.33  13217.0     5632.67            162.56   7584.33  2138.67  996.00  1630.67  867.33
+      plot      16.33  13217.0     5635.11            100.33   7581.89  2143.00  991.22  1634.78  866.11
+      plot_geo  16.33  13217.0     5632.67            162.56   7584.33  2138.67  996.00  1630.67  867.33
+Rotation 0 seconds 1.45
+Rotation 1 seconds 1.41
+Rotation 2 seconds 1.4
+Rotation 3 seconds 1.37
+Rotation 4 seconds 1.49
+Rotation 5 seconds 1.45
+Rotation 6 seconds 1.5
+Rotation 7 seconds 1.45
+Rotation 8 seconds 1.43
+Rotation 9 seconds 1.43
+Rotation 10 seconds 1.43
+Rotation 11 seconds 1.43
+Rotation 12 seconds 1.4
+Rotation 13 seconds 1.4
+Rotation 14 seconds 1.39
+Rotation 15 seconds 1.38
+Rotation 16 seconds 1.41
+Rotation 17 seconds 1.45
+Rotation 18 seconds 1.49
+Rotation 19 seconds 1.46
+Rotation 20 seconds 1.61
+Rotation 21 seconds 1.58
+Rotation 22 seconds 1.59
+Rotation 23 seconds 1.55
+Recalculated maximum weight error 2.9930932951560685e-07 largest L1 gap 6.812043276783799e-06
+                                        n      ess  core_adult  mid_adult  outer_adult  core_CAC  mid_CAC  outer_CAC
+variant                 group                                                                                       
+original                A         410.750   98.781       5.237      4.820        1.864     0.283    1.899      0.165
+                        U         722.667  142.003       1.462      3.367        1.514    -0.013    2.230      0.485
+                        both     2231.583  317.196       4.974      6.034        2.846     0.461    5.749      1.952
+                        neither   695.250  182.585       1.787      2.201        0.614    -0.021    0.188     -0.420
+plot_multipliers        A         521.917  129.160       5.828      5.859        2.405     0.360    4.072      1.228
+                        U         362.417   81.839       1.644      4.199        2.330    -0.016    4.459      1.593
+                        both     1405.000  231.910       5.613      6.915        3.574     0.672    8.254      3.233
+                        neither   715.333  172.982       1.809      2.722        1.185    -0.107    1.260      0.110
+rank                    A         851.000  282.775       4.855      5.465        2.265     0.259    3.315      0.898
+                        U        1002.583  276.725       1.296      3.943        1.901    -0.051    3.041      0.881
+                        both     2147.250  450.354       4.757      6.532        3.100     0.476    6.502      2.394
+                        neither  1624.750  530.155       1.589      2.684        1.034    -0.117    0.938     -0.057
+rank_per_library        A         848.417  283.435       4.863      5.465        2.268     0.259    3.310      0.903
+                        U        1003.667  277.121       1.281      3.947        1.903    -0.043    3.056      0.888
+                        both     2143.917  454.804       4.718      6.501        3.097     0.468    6.506      2.386
+                        neither  1624.500  528.491       1.582      2.691        1.046    -0.118    0.952     -0.046
+rank_plot_multipliers   A         847.500  282.807       4.841      5.501        2.266     0.258    3.331      0.897
+                        U        1000.333  278.385       1.281      3.946        1.901    -0.049    3.052      0.885
+                        both     2147.833  447.800       4.717      6.505        3.094     0.473    6.495      2.386
+                        neither  1628.167  530.272       1.585      2.682        1.039    -0.117    0.947     -0.052
+shared_controls_removed A         410.750  104.635       5.512      4.755        1.846     0.287    1.947      0.187
+                        U         722.667  148.630       1.358      3.324        1.529     0.005    2.271      0.524
+                        both     2231.583  437.497       5.664      6.107        2.947     0.542    6.026      2.176
+                        neither   695.250  235.645       1.926      2.117        0.485    -0.013   -0.054     -0.533
+spatially_disjoint      A         257.917   63.600       5.121      4.029        1.199     0.389    1.645     -0.062
+                        U         562.167   95.420       1.652      2.792        1.179    -0.096    2.400      0.464
+                        both     1541.833  191.810       4.513      5.294        2.278     0.447    5.553      1.676
+                        neither   477.583  107.505       1.763      1.870        0.244     0.086    0.179     -0.458
+core_adult
+contrast                 A_vs_U  A_vs_neither  ...  both_vs_A  both_vs_U
+variant                                        ...                      
+original                  3.776         3.450  ...     -0.264      3.512
+plot_multipliers          4.184         4.019  ...     -0.215      3.969
+rank                      3.559         3.266  ...     -0.098      3.461
+rank_per_library          3.582         3.281  ...     -0.145      3.437
+rank_plot_multipliers     3.560         3.257  ...     -0.124      3.435
+shared_controls_removed   4.154         3.586  ...      0.152      4.306
+spatially_disjoint        3.469         3.358  ...     -0.608      2.861
+
+[7 rows x 5 columns]
+mid_adult
+contrast                 A_vs_U  A_vs_neither  ...  both_vs_A  both_vs_U
+variant                                        ...                      
+original                  1.453         2.619  ...      1.214      2.668
+plot_multipliers          1.659         3.137  ...      1.056      2.715
+rank                      1.522         2.781  ...      1.067      2.590
+rank_per_library          1.518         2.774  ...      1.036      2.554
+rank_plot_multipliers     1.555         2.819  ...      1.004      2.559
+shared_controls_removed   1.431         2.637  ...      1.352      2.783
+spatially_disjoint        1.236         2.159  ...      1.266      2.502
+
+[7 rows x 5 columns]
+outer_adult
+contrast                 A_vs_U  A_vs_neither  ...  both_vs_A  both_vs_U
+variant                                        ...                      
+original                  0.350         1.250  ...      0.982      1.332
+plot_multipliers          0.075         1.221  ...      1.169      1.245
+rank                      0.364         1.231  ...      0.835      1.199
+rank_per_library          0.365         1.222  ...      0.830      1.194
+rank_plot_multipliers     0.365         1.227  ...      0.828      1.193
+shared_controls_removed   0.318         1.361  ...      1.100      1.418
+spatially_disjoint        0.020         0.955  ...      1.079      1.099
+
+[7 rows x 5 columns]
+core_CAC
+contrast                 A_vs_U  A_vs_neither  ...  both_vs_A  both_vs_U
+variant                                        ...                      
+original                  0.296         0.304  ...      0.178      0.473
+plot_multipliers          0.375         0.466  ...      0.312      0.688
+rank                      0.310         0.376  ...      0.218      0.527
+rank_per_library          0.302         0.377  ...      0.208      0.511
+rank_plot_multipliers     0.307         0.375  ...      0.215      0.522
+shared_controls_removed   0.281         0.300  ...      0.256      0.537
+spatially_disjoint        0.485         0.303  ...      0.058      0.543
+
+[7 rows x 5 columns]
+mid_CAC
+contrast                 A_vs_U  A_vs_neither  ...  both_vs_A  both_vs_U
+variant                                        ...                      
+original                 -0.331         1.711  ...      3.850      3.519
+plot_multipliers         -0.388         2.812  ...      4.182      3.794
+rank                      0.275         2.378  ...      3.187      3.462
+rank_per_library          0.254         2.358  ...      3.197      3.450
+rank_plot_multipliers     0.280         2.385  ...      3.164      3.443
+shared_controls_removed  -0.323         2.001  ...      4.079      3.756
+spatially_disjoint       -0.755         1.466  ...      3.908      3.153
+
+[7 rows x 5 columns]
+outer_CAC
+contrast                 A_vs_U  A_vs_neither  ...  both_vs_A  both_vs_U
+variant                                        ...                      
+original                 -0.320         0.585  ...      1.787      1.467
+plot_multipliers         -0.365         1.118  ...      2.005      1.640
+rank                      0.017         0.955  ...      1.496      1.513
+rank_per_library          0.015         0.949  ...      1.483      1.498
+rank_plot_multipliers     0.012         0.950  ...      1.488      1.501
+shared_controls_removed  -0.337         0.720  ...      1.989      1.652
+spatially_disjoint       -0.526         0.396  ...      1.738      1.212
+
+[7 rows x 5 columns]
+             core_adult                   mid_adult                   outer_adult                   mid_ub                   mid_ac                  
+                    min    max <lambda_0>       min    max <lambda_0>         min    max <lambda_0>    min    max <lambda_0>    min    max <lambda_0>
+contrast                                                                                                                                             
+A_vs_U            2.240  5.402         24     1.014  2.068         24       0.095  0.619         24 -0.434 -0.236          0 -0.899 -0.495          0
+A_vs_neither      2.374  4.177         24     1.922  3.248         24       0.900  1.522         24  0.007  0.207         24 -0.992 -0.597          0
+U_vs_neither     -1.376  0.727          6     0.684  1.449         24       0.575  1.124         24  0.347  0.558         24 -0.244  0.079          2
+both_vs_A        -0.867  0.269          6     0.320  1.934         24       0.556  1.483         24  0.438  0.626         24 -0.202  0.022          2
+both_vs_U         1.904  4.603         24     2.270  3.147         24       1.103  1.670         24  0.094  0.220         24 -1.026 -0.540          0
+exit=0
+2026-12-20T02:33:03+00:00

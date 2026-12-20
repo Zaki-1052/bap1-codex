@@ -1,0 +1,68 @@
+## Annotate the edgeR 3x3 loop table with anchor chromatin state — VERBATIM rules from the paper's
+## annotate_full_universe.R (same WT consensus beds, 8-type system). Only I/O changed.
+## Run: conda run -n R_pg Rscript scripts/11_annotate.R [adult|P13]
+suppressPackageStartupMessages({
+  library(GenomicRanges); library(rtracklayer)
+  library(TxDb.Mmusculus.UCSC.mm10.knownGene); library(org.Mm.eg.db)
+})
+args <- commandArgs(trailingOnly=TRUE); TP <- if(length(args)) args[1] else "adult"
+WIN  <- Sys.getenv("WINTAG", "3x3")
+ROOT <- Sys.getenv("TROOT", "/data2/rs_256/hic/cool/edger_differential/loops_edger")
+CONS <- "/data2/rs_256/hic/cool/paper/reference/peaks/consensus"
+EPI  <- file.path(CONS,"Epi"); P12 <- file.path(CONS,"P12")
+SPINE <- file.path(ROOT,"results",sprintf("edger_%s_loops_%s.tsv",WIN,TP))
+## adult = Epi(ctrl) consensus + Late mariner K4me1/K4me3 ; P13 = P12(ctrl) consensus + Early mariner K4me1/K4me3
+## NB: the P12 consensus dir has K27ac/K27me3/K119ub only — there is NO P12_K4me3_ctrl.bed, so P13 K4me3
+## comes from the mariner Early K4me3 peak bed (parallel to K4me1), just as adult K4me1 comes from mariner.
+MBED <- "/data2/rs_256/hic/cool/paper/reference/peaks/mariner_beds"
+if (TP=="adult"){ mdir<-EPI; k119<-"K119ub_ctrl_v3.bed"; k4me1<-file.path(MBED,"H3K4me1CerebellumLate1.bed");  k4me3<-file.path(EPI,"K4me3_ctrl.bed")
+} else {          mdir<-P12; k119<-"P12_K119ub_ctrl.bed"; k4me1<-file.path(MBED,"H3K4me1CerebellumEarly1.bed"); k4me3<-file.path(MBED,"H3K4me3CerebellumEarly2.bed") }
+pfx <- if (TP=="adult") "" else "P12_"
+TSS_THRESH <- 2000
+load_bed <- function(path,label){ df<-read.table(path,sep="\t",header=FALSE,quote="",comment.char="",stringsAsFactors=FALSE)
+  gr<-GRanges(df$V1,IRanges(df$V2+1L,df$V3)); cat(sprintf("  %-16s %7d (%s)\n",label,length(gr),basename(path))); gr }
+ov <- function(q,s) countOverlaps(q,s)>0L
+cat("[1] WT consensus beds (",TP,")\n")
+pk <- list(
+  h3k27ac  = load_bed(file.path(mdir,paste0(pfx,"K27ac_ctrl.bed")), "K27ac"),
+  h3k27me3 = load_bed(file.path(mdir,paste0(pfx,"K27me3_ctrl.bed")),"K27me3"),
+  h3k4me3  = load_bed(k4me3,                                       "K4me3"),
+  k119ub   = load_bed(file.path(mdir,k119),                         "K119ub"),
+  h3k4me1  = load_bed(k4me1,                                        "K4me1"),
+  ctcf     = load_bed(file.path(CONS,"CTCF.bed"),                   "CTCF"))
+biv <- intersect(pk$h3k4me3, pk$h3k27me3, ignore.strand=TRUE)
+txdb <- TxDb.Mmusculus.UCSC.mm10.knownGene; genes_gr <- suppressWarnings(genes(txdb))
+tss <- resize(genes_gr,1,"start")
+tss_dist <- function(a){ d<-suppressWarnings(distanceToNearest(a,tss)); o<-rep(NA_real_,length(a)); if(length(d))o[queryHits(d)]<-mcols(d)$distance; o }
+classify <- function(k27ac,k27me3,k4me3,k119,k4me1,bivalent,ctcf,dtss,thr=TSS_THRESH){
+  ## Rules revised 2026-12-19 (user): Bivalent_Promoter re-instated as K4me3 + K27me3 at a promoter (<= 2 kb from a
+  ## TSS) and placed BEFORE Repressed_Promoter, which now excludes K4me3; Polycomb (distal K27me3) excludes K27ac.
+  ## (Previously RP admitted K4me3 -> absorbed bivalent promoters; Bivalent caught only distal K4me3∩K27me3 overlaps.)
+  n<-length(k27ac); at<-rep("Other",n); prom<-!is.na(dtss)&dtss<=thr; dist<-is.na(dtss)|dtss>thr
+  is_ap<-k4me3&!k27me3&prom;                           at[is_ap]<-"Active_Promoter"
+  is_bv<-!is_ap&k4me3&k27me3&prom;                     at[is_bv]<-"Bivalent_Promoter"
+  is_rp<-!is_ap&!is_bv&k27me3&!k4me3&!k27ac&prom;      at[is_rp]<-"Repressed_Promoter"
+  is_pc<-!is_ap&!is_bv&!is_rp&k27me3&!k27ac&dist;      at[is_pc]<-"Polycomb"
+  is_ae<-!is_ap&!is_bv&!is_rp&!is_pc&k27ac&dist;       at[is_ae]<-"Active_Enhancer"
+  is_pe<-!is_ap&!is_bv&!is_rp&!is_pc&!is_ae&k4me1&!k27ac&!k27me3&dist; at[is_pe]<-"Poised_Enhancer"
+  is_ct<-!is_ap&!is_bv&!is_rp&!is_pc&!is_ae&!is_pe&ctcf; at[is_ct]<-"CTCF_Site"; at }
+ORDER <- c("Active_Promoter","Bivalent_Promoter","Repressed_Promoter","Polycomb","Active_Enhancer","Poised_Enhancer","CTCF_Site","Other")
+loop_type_of <- function(t1,t2){ p1<-match(t1,ORDER); p2<-match(t2,ORDER); ifelse(p1<=p2,paste(t1,t2,sep="-"),paste(t2,t1,sep="-")) }
+
+L <- read.delim(SPINE,header=TRUE,sep="\t",stringsAsFactors=FALSE)
+cat(sprintf("[2] %d loops | %s\n", nrow(L), paste(names(table(L$direction)),table(L$direction),sep="=",collapse=" ")))
+a1 <- GRanges(L$chr1,IRanges(L$start1,L$end1)); a2 <- GRanges(L$chr2,IRanges(L$start2,L$end2))
+flags <- function(a) data.frame(H3K27ac=ov(a,pk$h3k27ac),H3K27me3=ov(a,pk$h3k27me3),H3K4me3=ov(a,pk$h3k4me3),
+  K119ub=ov(a,pk$k119ub),H3K4me1=ov(a,pk$h3k4me1),Bivalent=ov(a,biv),CTCF=ov(a,pk$ctcf))
+f1<-flags(a1); f2<-flags(a2); d1<-tss_dist(a1); d2<-tss_dist(a2)
+t1<-classify(f1$H3K27ac,f1$H3K27me3,f1$H3K4me3,f1$K119ub,f1$H3K4me1,f1$Bivalent,f1$CTCF,d1)
+t2<-classify(f2$H3K27ac,f2$H3K27me3,f2$H3K4me3,f2$K119ub,f2$H3K4me1,f2$Bivalent,f2$CTCF,d2)
+out <- cbind(L, data.frame(anchor1_type=t1,anchor2_type=t2,loop_type=loop_type_of(t1,t2),
+  anchor1_H3K27ac=f1$H3K27ac,anchor1_H3K27me3=f1$H3K27me3,anchor1_H3K4me3=f1$H3K4me3,anchor1_K119ub=f1$K119ub,anchor1_H3K4me1=f1$H3K4me1,anchor1_CTCF=f1$CTCF,
+  anchor2_H3K27ac=f2$H3K27ac,anchor2_H3K27me3=f2$H3K27me3,anchor2_H3K4me3=f2$H3K4me3,anchor2_K119ub=f2$K119ub,anchor2_H3K4me1=f2$H3K4me1,anchor2_CTCF=f2$CTCF,
+  anchor1_distance_to_tss=d1,anchor2_distance_to_tss=d2))
+of <- file.path(ROOT,"results",sprintf("edger_%s_loops_%s_annotated.tsv",WIN,TP))
+write.table(out,of,sep="\t",quote=FALSE,row.names=FALSE)
+cat(sprintf("[3] wrote %s (%d rows)\n", basename(of), nrow(out)))
+cat("\nanchor1_type:\n"); print(sort(table(out$anchor1_type),decreasing=TRUE))
+cat("\ndirection x has-Active_Enhancer-anchor:\n"); print(table(out$direction, (out$anchor1_type=="Active_Enhancer")|(out$anchor2_type=="Active_Enhancer")))

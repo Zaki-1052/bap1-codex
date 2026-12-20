@@ -1,0 +1,43 @@
+Start UTC 2026-12-20T02:20:40+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/paired_questions.py 
+266fd3757667fe189c2ea3ffc67bedfe7c9307061bad1502695c3d26e074b5d2  code/anchors.py
+92bf71f8c869797323304896a11767367cb5295fa4fbd6a765e7a51038a9f708  code/contrasts.py
+4df857504adb5106cdb0c443bf5e1d4476ec8bcd593d9b8c27e3a1fcb229725a  code/excess.py
+c9a0f6f9805220b540255906667632b48afc9a60d80754f860e07b5f8b9c5512  code/figure.py
+ad49b6e736a016a325b19ed3a13158e261521d15975ed2ead3ce98dc28d96962  code/held_mark.py
+b27bad5d6e3941c85570a7947d0580acb6f0e4eae52737593866876d619e4e4e  code/independent.py
+526621cb3df17e3a508e093a78f43f80c93159914a54e29c6de3b4a516d638c5  code/mark_comparison.py
+00ac04b2fcdcddad6c839f099cfe5a0a77e34308c48aa40a1f71382d3daf002f  code/measure.py
+b251eed670e91ce7cd513e69912e27e921e5a7a6c907f995eba08a397511c2b7  code/pair_model.py
+b7695e60b1a735bf2e672b4d1c7993f9f9f946fe2361cc70513a40f8935d54d1  code/paired_questions.py
+454e4ac79c4410358c4d12a63f91f7ff5696068508cc10ba63bc249e2ca12215  code/short_loops.py
+a71befa6093b8fd0c5bebd12f9be720980ce64d953b3f6f1e122e1758301c0fc  code/versions.py
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+/data2/codex/research/reviews/synthesis_contacts/code/paired_questions.py:17: PerformanceWarning: indexing past lexsort depth may impact performance.
+  other=(common.loc[series,c] if c in ['ordinary','hub'] else f.loc[c])
+selection   scheme             ref     metric comparison  ctrl_log2  mut_log2  delta_log2     lo     hi     pct  pct_lo  pct_hi     df  two_sided_fraction  leave_lib_min  leave_lib_max
+      P13 balanced        ordinary preference      adult     0.8580    0.9352      0.0772 0.0094 0.1449  5.4938  0.6541 10.5662 2.2984                 0.1         0.0604         0.0888
+      P13 balanced             hub preference      adult     0.7516    0.8832      0.1315 0.0589 0.2042  9.5439  4.1638 15.2018 2.9366                 0.1         0.1118         0.1450
+      P13 balanced             all preference      adult    -0.0004    0.0367      0.0371 0.0155 0.0587  2.6041  1.0804  4.1508 2.8489                 0.1         0.0317         0.0419
+      P13 balanced both_CTCF_other preference      adult    -0.1882   -0.1546      0.0337 0.0143 0.0530  2.3602  0.9972  3.7416 3.4576                 0.1         0.0301         0.0390
+      P13 balanced        both_Enh preference      adult     0.1127    0.1829      0.0702 0.0457 0.0947  4.9864  3.2156  6.7876 2.7174                 0.1         0.0640         0.0754
+    adult balanced        ordinary preference      adult     1.0614    1.1682      0.1069 0.0568 0.1569  7.6880  4.0172 11.4883 3.7872                 0.1         0.0955         0.1194
+    adult balanced             hub preference      adult     0.9550    1.1162      0.1612 0.1000 0.2224 11.8223  7.1808 16.6647 3.8986                 0.1         0.1468         0.1756
+    adult balanced             all preference      adult     0.1367    0.2071      0.0704 0.0545 0.0863  5.0011  3.8500  6.1650 2.5816                 0.1         0.0662         0.0732
+    adult balanced both_CTCF_other preference      adult     0.0028    0.0690      0.0662 0.0546 0.0778  4.6947  3.8581  5.5381 3.7971                 0.1         0.0630         0.0686
+    adult balanced        both_Enh preference      adult     0.2245    0.3498      0.1254 0.1025 0.1483  9.0804  7.3599 10.8285 3.1872                 0.1         0.1196         0.1308
+End UTC 2026-12-20T02:20:41+00:00 exit 0

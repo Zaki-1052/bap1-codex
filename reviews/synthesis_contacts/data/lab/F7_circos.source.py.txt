@@ -1,0 +1,112 @@
+#!/usr/bin/env python
+"""Fig 7 — Ring1B trans circos. Chords = FitHiC2-significant Ring1B-based TRANS contacts
+(union_100 ∩ Ring1B, adult), coloured by contact change log2(cKO/ctrl) O/E (blue=lost, red=gained).
+Nodes = contact anchors, coloured by Ring1B DiffBind Fold (mean peak log2FC cKO/ctrl within ±50 kb, ±0.6 scale). No Hox/dev-TF bordering.
+Run: conda run -n cooltools python scripts/ring1b_circos.py
+Out -> figures/F7H_ring1b_circos.{png,pdf,svg} + results/ring1b_circos_edges.csv
+"""
+import os, numpy as np, pandas as pd, cooler
+import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+from matplotlib.path import Path; from matplotlib.patches import PathPatch, Wedge
+from matplotlib.colors import Normalize; from matplotlib.cm import ScalarMappable
+matplotlib.rcParams.update({"svg.fonttype":"none","pdf.fonttype":42,"ps.fonttype":42})
+autos=[f"chr{i}" for i in range(1,20)]; RES=100000
+HERE="/data2/rs_256/hic/cool/exploratory/polycomb_loops_development"
+COOL100={"ctrl":"/data2/rs_256/hic/cool/cooltools/mark_saddle/adult/data/coolers/ctrl_100kb.cool",
+         "mut": "/data2/rs_256/hic/cool/cooltools/mark_saddle/adult/data/coolers/mut_100kb.cool"}
+RB="/data2/rs_256/hic/cool/paper/reference/peaks/consensus/Epi/adult_ctrl_Ring1B.bed"
+VOLCANO="/data2/rs_256/hic/cool/paper/Figure7_ring1b/results/ring1b_volcano.csv"  # DiffBind 3v3 adult Ring1B (F7B)
+OUT="/data2/rs_256/hic/cool/paper/Figure7_ring1b/figures"; RES_="/data2/rs_256/hic/cool/paper/Figure7_ring1b/results"
+# --- Ring1B-based trans contacts (union ∩ Ring1B peak at both anchors) ---
+rb=pd.read_csv(RB,sep="\t",header=None).iloc[:,:3]; rb.columns=["chrom","start","end"]; rb=rb[rb.chrom.isin(autos)]
+byc={c:sub for c,sub in rb.groupby("chrom")}
+def at_ring(c,mid,w=50000):
+    s=byc.get(c)
+    return s is not None and bool(((s.start<mid+w)&(s.end>mid-w)).any())
+sig=pd.read_csv("/data2/rs_256/hic/cool/paper/Figure7_ring1b/results/trans_v2/adult/union_100_sig_anchor_trans.csv"); sig=sig[sig.chr1!=sig.chr2]  # v2: q<1e-3, top-0.5% K27me3 U ULR anchors
+sig=sig[[at_ring(c,m) and at_ring(c2,m2) for c,m,c2,m2 in
+         zip(sig.chr1,sig.fragmentMid1,sig.chr2,sig.fragmentMid2)]]
+print(f"Ring1B-based trans contacts: {len(sig)}")
+# --- contact O/E ctrl vs mut (adult merged, 100kb) ---
+def oe_for(cond):
+    clr=cooler.Cooler(COOL100[cond])
+    ext={c:clr.extent(c) for c in autos}; mat=clr.matrix(balance="weight")
+    from cooltools import expected_trans
+    import bioframe
+    vf=bioframe.make_viewframe([(x,0,int(clr.chromsizes[x]),x) for x in clr.chromsizes.index if x in autos])
+    et=expected_trans(clr,view_df=vf,clr_weight_name="weight",nproc=4)
+    avg={(r.region1,r.region2):r["balanced.avg"] for _,r in et.iterrows()}
+    out=[]
+    for r in sig.itertuples():
+        a=avg.get((r.chr1,r.chr2),avg.get((r.chr2,r.chr1),np.nan))
+        if not np.isfinite(a) or a<=0: out.append(np.nan); continue
+        i=int(r.fragmentMid1)//RES - 0; j=int(r.fragmentMid2)//RES
+        blk=mat.fetch(r.chr1,r.chr2); ni,nj=blk.shape
+        out.append(blk[i,j]/a if (0<=i<ni and 0<=j<nj) else np.nan)
+    return np.array(out)
+wt=oe_for("ctrl"); ko=oe_for("mut")
+lg=np.clip(np.log2(np.clip(ko,1e-3,None)/np.clip(wt,1e-3,None)),-2,2)
+sig=sig.assign(oe_wt=wt,oe_ko=ko,log2=lg).dropna(subset=["oe_wt","oe_ko"])
+sig.to_csv(f"{RES_}/ring1b_circos_edges.csv",index=False)
+# --- ΔRing1B per anchor: mean DiffBind Fold (log2 cKO/ctrl) of peaks within +-50kb ---
+_v=pd.read_csv(VOLCANO); _v=_v[_v.seqnames.isin(autos)]; _vbyc={c:s for c,s in _v.groupby("seqnames")}
+def dring(c,mid,w=50000):
+    s=_vbyc.get(c)
+    if s is None: return np.nan
+    m=(s.Peak_End>mid-w)&(s.Peak_Start<mid+w)
+    return float(s.Fold[m].mean()) if m.any() else np.nan
+# ===== ANCHOR-SLOT layout: each unique anchor = its own sector (width ∝ contact count), grouped by chromosome.
+# Genomic clustering no longer crushes anchors together -> chords land on distinct sectors, ΔRing1B band is wide. =====
+anch={}
+for r in sig.itertuples():
+    for c,m in [(r.chr1,int(r.fragmentMid1)),(r.chr2,int(r.fragmentMid2))]:
+        anch[(c,m)]=anch.get((c,m),0)+1
+order=sorted(anch.keys(), key=lambda cm:(autos.index(cm[0]),cm[1]))
+drv_of={cm:dring(*cm) for cm in order}
+chroms_present=[c for c in autos if any(cm[0]==c for cm in order)]
+GAPc=np.radians(1.2)                                   # gap between chromosomes
+usable=2*np.pi-GAPc*len(chroms_present)
+wt_=np.array([anch[cm]+6 for cm in order],float); wt_=wt_/wt_.sum()*usable   # width ∝ (degree+floor)
+span={}; cen={}; acc=0.0; prev=None
+for cm,w in zip(order,wt_):
+    if prev is not None and cm[0]!=prev: acc+=GAPc
+    span[cm]=(acc,acc+w); cen[cm]=acc+w/2; acc+=w; prev=cm[0]
+CE=matplotlib.colormaps["RdBu_r"]; NE=Normalize(-2,2)
+CN=matplotlib.colormaps["PuOr_r"]; NN=Normalize(-0.6,0.6)
+fig,ax=plt.subplots(figsize=(9.5,9.5)); ax.set_aspect("equal"); ax.axis("off"); ax.set_xlim(-1.5,1.5); ax.set_ylim(-1.5,1.5)
+Rc=1.0
+def chord(a1,a2,col,lw,al):
+    p1=np.array([np.cos(a1),np.sin(a1)])*Rc; p2=np.array([np.cos(a2),np.sin(a2)])*Rc; c=0.18*(p1+p2)
+    ax.add_patch(PathPatch(Path([p1,c,p2],[Path.MOVETO,Path.CURVE3,Path.CURVE3]),fill=False,edgecolor=col,lw=lw,alpha=al))
+# distribute each anchor's chord endpoints across its sector so individual contacts are traceable
+sigL=list(sig.itertuples(index=False))
+ends={cm:[] for cm in order}
+for i,r in enumerate(sigL):
+    a1=(r.chr1,int(r.fragmentMid1)); a2=(r.chr2,int(r.fragmentMid2))
+    ends[a1].append((cen[a2],i)); ends[a2].append((cen[a1],i))
+endang={}
+for cm,lst in ends.items():
+    lst.sort(); s0,s1=span[cm]; pad=(s1-s0)*0.14; n=len(lst)
+    for k,(pa,i) in enumerate(lst): endang[(cm,i)]=s0+pad+(s1-s0-2*pad)*((k+0.5)/max(n,1))
+# chords (weakest first so strong draw on top)
+for i in np.argsort(np.abs([r.log2 for r in sigL])):
+    r=sigL[i]; a1=(r.chr1,int(r.fragmentMid1)); a2=(r.chr2,int(r.fragmentMid2))
+    chord(endang[(a1,i)],endang[(a2,i)],CE(NE(r.log2)),0.4+1.5*abs(r.log2)/2,0.3+0.55*abs(r.log2)/2)
+# ΔRing1B band: one wide wedge per anchor sector
+RB_IN,RB_OUT=1.015,1.085
+for cm in order:
+    s0,s1=span[cm]; _val=drv_of[cm]
+    _fc=(0.8,0.8,0.8,1.0) if not np.isfinite(_val) else CN(NN(_val))
+    ax.add_patch(Wedge((0,0),RB_OUT,np.degrees(s0),np.degrees(s1),width=RB_OUT-RB_IN,
+                       facecolor=_fc,edgecolor="white",lw=0.3,zorder=5))
+# chromosome group arcs + labels (outside the band)
+for c in chroms_present:
+    cms=[cm for cm in order if cm[0]==c]; a0=span[cms[0]][0]; a1=span[cms[-1]][1]; am=(a0+a1)/2
+    aa=np.linspace(a0,a1,40); ax.plot(1.11*np.cos(aa),1.11*np.sin(aa),color="#333",lw=2.4,solid_capstyle="butt")
+    ax.text(1.19*np.cos(am),1.19*np.sin(am),c.replace("chr",""),ha="center",va="center",fontsize=7.5)
+cax1=fig.add_axes([0.90,0.55,0.018,0.32]); cb1=fig.colorbar(ScalarMappable(NE,CE),cax=cax1); cb1.set_label("chord: contact log2(cKO/ctrl)",fontsize=8)
+cax2=fig.add_axes([0.90,0.13,0.018,0.32]); cb2=fig.colorbar(ScalarMappable(NN,CN),cax=cax2); cb2.set_label("sector band: Ring1B DiffBind Fold log2(cKO/ctrl)",fontsize=8)
+nl=int((sig.log2<0).sum()); ng=int((sig.log2>0).sum())
+ax.set_title(f"Ring1B-based trans contacts (adult, n={len(sig)}; {nl} lost / {ng} gained)\neach sector = one anchor (width ∝ #contacts); band = Ring1B DiffBind Fold (±0.6)",fontsize=11,fontweight="bold")
+for e in ("png","pdf","svg"): fig.savefig(f"{OUT}/F7H_ring1b_circos.{e}",dpi=200,bbox_inches="tight")
+print(f"wrote F7H_ring1b_circos  edges={len(sig)} lost={nl} gained={ng}")

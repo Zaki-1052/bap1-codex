@@ -1,0 +1,47 @@
+#!/usr/bin/env Rscript
+# ============================================================================
+# 261219  HM/ATAC/DEG x compartment/TAD label-shuffle, corrected populations.
+# Supersedes 261206_TAD_chr1chr2_fix (Fig 1C) and 261105_P13_HM_in_cmpt (Supp S1F).
+#  * universe = every DiffBind-tested full peak of that mark (same table as the query), so the
+#    query is a subset of the universe (checked and printed below). Fullpeak only.
+#  * compartment beds masked per 25 kb bin before merging (stage_beds.py); loaded unmasked here.
+#  * peaks / DEGs masked on load (whole-peak drop, identical for query and universe).
+#  * TADs: whole domains, unmasked (as 261206).
+# Engine unchanged: label_shuffle.R ls_test (rhyper, 1e6, seed 42); effect = log2OR.
+# ============================================================================
+HERE <- "/data2/rs_256/workdir/overlap/runs/261219_HM_in_cmpt_tested"
+source("/data2/rs_256/workdir/overlap/label_shuffle.R")
+LS <- 1000000L
+UNMASKED <- "^(TAD|A_cmpt|B_cmpt|PC1_up|PC1_down)"
+mk_loader <- function(dir) function(n) read_bed_mm10(file.path(HERE, dir, paste0(n, ".bed")), apply_mask = !grepl(UNMASKED, n))
+check_subset <- function(A, U, tag) for (q in names(A)) {
+  f <- mean(overlapsAny(A[[q]], U, type = "equal"))
+  cat(sprintf("   %-8s %-12s n=%6d  %.1f%% identical to a universe row\n", tag, q, length(A[[q]]), 100 * f))
+  stopifnot(f == 1)
+}
+
+panel_marks <- function(dir, marks, targets, outname) {
+  bed <- mk_loader(dir); gl <- function(v) setNames(lapply(v, bed), v)
+  Bt <- gl(targets); rows <- list()
+  for (mk in marks) {
+    A <- gl(paste0(mk, c("_up", "_down"))); U <- bed(paste0(mk, "_tested"))
+    check_subset(A, U, mk)
+    rows[[mk]] <- ls_test(A, Bt, U, ntimes = LS)
+  }
+  Ad <- gl(c("DEG_up", "DEG_down")); Ud <- bed("DEG_all"); check_subset(Ad, Ud, "DEG")
+  rows[["DEG"]] <- ls_test(Ad, Bt, Ud, ntimes = LS)
+  save_ls_results(do.call(rbind, rows), file.path(HERE, outname), outname)
+}
+
+cat("\n######## adult (Fig 1C): marks/DEG x TAD + compartments ########\n")
+TADt <- c("TAD_up", "TAD_down", "TAD_invariant"); CMPT <- c("A_cmpt", "B_cmpt", "PC1_up", "PC1_down")
+panel_marks("beds_adult", c("K27ac", "K27me3", "K119ub", "ATAC"), c(TADt, CMPT), "HM_in_TAD_cmpt_fullpeak")
+
+cat("\n######## adult (Fig 1C): TADs in compartments ########\n")
+bedA <- mk_loader("beds_adult")
+tabB <- ls_test(setNames(lapply(TADt, bedA), TADt), setNames(lapply(CMPT, bedA), CMPT), bedA("TAD_all"), ntimes = LS)
+save_ls_results(tabB, file.path(HERE, "TAD_in_cmpt"), "TAD_in_cmpt")
+
+cat("\n######## P13 (Supp S1F): P12 marks/DEG x P13 compartments ########\n")
+panel_marks("beds_P13", c("K27ac", "K27me3", "K119ub"), paste0(CMPT, "_P13"), "P13_HM_in_cmpt_fullpeak")
+cat("\n261219 complete.\n")

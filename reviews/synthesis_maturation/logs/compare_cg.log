@@ -1,0 +1,25 @@
+2026-12-20T02:25:43+00:00
+bash run.sh compare_cg code/compare.py cg 
+2bebb2c0dd34493203faea5bed68f78a0ebdbdfb5cfadf043e326222e5e04900  code/cac.py
+c57a63e713ffb2c874328e35483f10210ae530a9c9f512dd6879b538da1eba18  code/cg.py
+a0471c6f7e63dcdc107ae6572b33d6e672fa0d88c0ebdd1ebafc0006610dafe3  code/compare.py
+27c6120b0851ca9c3f81d5cae67c3021bbabfd6257de6d26e9e1c6b294954444  code/model.py
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+8e46097c910c36ecb92f846f4875647d91337266bef0be161bdf8afb339f6af1  run.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+scipy 1.18.1
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_maturation/code/compare.py", line 184, in <module>
+    if len(sys.argv)==2:extract(code)
+                        ^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_maturation/code/compare.py", line 90, in extract
+    reconstructed=lab.groupby(['panel','arm','band']).observed.mean()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'mean'
+exit=1 2026-12-20T02:25:48+00:00

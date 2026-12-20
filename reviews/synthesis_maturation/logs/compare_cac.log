@@ -1,0 +1,28 @@
+2026-12-20T02:26:48+00:00
+bash run.sh compare_cac code/compare.py cac 
+2bebb2c0dd34493203faea5bed68f78a0ebdbdfb5cfadf043e326222e5e04900  code/cac.py
+c57a63e713ffb2c874328e35483f10210ae530a9c9f512dd6879b538da1eba18  code/cg.py
+1fe14ecf7834d384ee15e3c20a79c06dade17f9f25bc2cc63e5ae6e0508c019b  code/compare.py
+27c6120b0851ca9c3f81d5cae67c3021bbabfd6257de6d26e9e1c6b294954444  code/model.py
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+8e46097c910c36ecb92f846f4875647d91337266bef0be161bdf8afb339f6af1  run.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+scipy 1.18.1
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+CAC c12 unusable in every panel. One row in all 3 bands.
+Reproduced all unrestricted CAC 18 max absolute difference 4.404218167941565e-08
+{'code': 'cac', 'support': 'lab', 'panel': 'original'} effects at three bands [[-2.55, -0.286, -0.385], [1.874, 2.259, 1.447], [4.424, 2.545, 1.832]]
+{'code': 'cac', 'support': 'lab', 'panel': 'raw_U'} effects at three bands [[-0.947, 3.066, 1.573], [4.273, 5.159, 3.423], [5.22, 2.093, 1.849]]
+{'code': 'cac', 'support': 'lab', 'panel': 'ring'} effects at three bands [[-2.521, 1.385, 0.613], [-0.699, 1.338, 0.409], [1.822, -0.046, -0.204]]
+{'code': 'cac', 'support': 'c1', 'panel': 'original'} effects at three bands [[-2.546, -0.282, -0.383], [1.873, 2.249, 1.444], [4.419, 2.531, 1.826]]
+{'code': 'cac', 'support': 'c1', 'panel': 'raw_U'} effects at three bands [[-0.904, 3.029, 1.594], [4.276, 5.115, 3.403], [5.179, 2.086, 1.809]]
+{'code': 'cac', 'support': 'c1', 'panel': 'ring'} effects at three bands [[-2.568, 1.422, 0.601], [-0.713, 1.389, 0.406], [1.854, -0.033, -0.195]]
+{'code': 'cac', 'support': 'c7', 'panel': 'original'} effects at three bands [[-2.712, -0.343, -0.493], [1.626, 2.064, 1.275], [4.338, 2.407, 1.768]]
+{'code': 'cac', 'support': 'c7', 'panel': 'raw_U'} effects at three bands [[-1.474, 2.925, 1.553], [4.163, 5.11, 3.304], [5.637, 2.185, 1.751]]
+{'code': 'cac', 'support': 'c7', 'panel': 'ring'} effects at three bands [[-2.004, 1.514, 0.463], [-0.654, 1.344, 0.337], [1.35, -0.17, -0.126]]
+exit=0 2026-12-20T02:26:52+00:00

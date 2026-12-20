@@ -1,0 +1,60 @@
+Start UTC 2026-12-20T02:22:19+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/readout.py 
+266fd3757667fe189c2ea3ffc67bedfe7c9307061bad1502695c3d26e074b5d2  code/anchors.py
+92bf71f8c869797323304896a11767367cb5295fa4fbd6a765e7a51038a9f708  code/contrasts.py
+4df857504adb5106cdb0c443bf5e1d4476ec8bcd593d9b8c27e3a1fcb229725a  code/excess.py
+931100a5c140a223c5927db36e998b85b81bd5921e2b10577976ea2b7f92ed37  code/figure.py
+ad49b6e736a016a325b19ed3a13158e261521d15975ed2ead3ce98dc28d96962  code/held_mark.py
+b27bad5d6e3941c85570a7947d0580acb6f0e4eae52737593866876d619e4e4e  code/independent.py
+526621cb3df17e3a508e093a78f43f80c93159914a54e29c6de3b4a516d638c5  code/mark_comparison.py
+00ac04b2fcdcddad6c839f099cfe5a0a77e34308c48aa40a1f71382d3daf002f  code/measure.py
+b251eed670e91ce7cd513e69912e27e921e5a7a6c907f995eba08a397511c2b7  code/pair_model.py
+b7695e60b1a735bf2e672b4d1c7993f9f9f946fe2361cc70513a40f8935d54d1  code/paired_questions.py
+48283cee4129a77d09032b8b997f6980f5b8c8b18b69e7baf94ee2b5db3ba751  code/readout.py
+454e4ac79c4410358c4d12a63f91f7ff5696068508cc10ba63bc249e2ca12215  code/short_loops.py
+411a6b5a7123c92d4ff3c4eb6720d202a3ff03980468a25fc370ff725576eebf  code/verify_portable.py
+a71befa6093b8fd0c5bebd12f9be720980ce64d953b3f6f1e122e1758301c0fc  code/versions.py
+numpy 2.3.5
+scipy 1.18.1
+pandas 2.3.3
+matplotlib 3.11.2
+h5py 3.15.1
+pyBigWig 0.3.30
+openpyxl 3.1.5
+pyarrow 20.0.0
+3.12.16
+P13 leave M3 mutant out genotype            ctrl      mut       pct
+band   scheme                              
+long   balanced  2.38773  2.09138 -18.56875
+       raw       2.27291  1.94604 -20.27372
+middle balanced  1.42380  1.25290 -11.17127
+       raw       1.33624  1.14514 -12.40609
+short  balanced  0.54910  0.47888  -4.75066
+       raw       0.50231  0.42963  -4.91343
+trans  balanced  2.12120  1.79627 -20.16649
+       raw       2.02623  1.67096 -21.82738
+    panel    band comparison  ...  pct_lo  pct_hi  two_sided_fraction
+110   hub    long      adult  ... -30.473 -16.374                 0.1
+116   hub  middle      adult  ... -24.848 -10.947                 0.1
+122   hub   short      adult  ...  -6.386  -1.807                 0.1
+140   hub   trans      adult  ... -33.078 -16.106                 0.1
+674   hub    long        P13  ... -33.025  -5.971                 0.1
+680   hub  middle        P13  ... -20.366  -3.012                 0.1
+686   hub   short        P13  ... -10.176   0.425                 0.1
+704   hub   trans        P13  ... -39.005  -2.065                 0.1
+
+[8 rows x 9 columns]
+Strong versus ordinary change in within-library H2AK119ub ratio condition          ctrl    mut  contrast
+stage batch                             
+P12   230815      1.413  1.110    -0.303
+      241206      1.148  1.031    -0.116
+adult 2023-09-27  1.451  1.226    -0.226
+      2024-01-03  1.659  1.418    -0.241
+      2024-07-25  1.637  1.419    -0.218
+      2025-05-14  1.572  1.310    -0.262
+       size  sum
+stage           
+P12      24    0
+adult    48    0
+End UTC 2026-12-20T02:22:20+00:00 exit 0

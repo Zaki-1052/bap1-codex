@@ -1,0 +1,56 @@
+#!/usr/bin/env python
+"""One loop per mariner duplicate group, chosen by FINEST resolution (2026-12-19).
+
+mariner (downstream_analysis.R) called loops at 5/10/25 kb, grouped calls whose two anchor starts both lie
+within 10 kb of each other (L-infinity <= 10 kb, transitive -> connected components, same chromosome), and
+kept the member with the lowest FDR from its own earlier edgeR run (VC-normalised 5x5 windows). Picking the
+copy that tested most significant and then testing it again selects on the outcome, so that rule is replaced
+here by a choice fixed before any test: the finest resolution in the group (ties -> smallest start1, then
+start2). This follows the HiCCUPS convention of keeping the finer call when resolutions overlap.
+
+The groups are rebuilt from the per-resolution candidate tables and checked against the archived
+merged_all_loops_nonredundant.bedpe (same number of groups; the old min-FDR pick reproduces its coordinates).
+
+Out: results/finest_nonredundant_{adult,P13}.bedpe (chr1 start1 end1 chr2 start2 end2 resolution group
+n_in_group same_as_old) -> read by 04_extract_native.R / 08_extract_p13.R.
+Run: /home/ubuntu/miniconda3/envs/cooltools/bin/python scripts/03_select_finest.py
+"""
+import numpy as np, pandas as pd
+from pathlib import Path
+from scipy.spatial import cKDTree
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
+
+MAR = Path("/data2/rs_256/hic/cool/mariner_hi-c/loops/outputs")
+OUT = Path(__file__).resolve().parent.parent / "results"
+CO = ["chr1", "start1", "end1", "chr2", "start2", "end2", "resolution"]
+
+for age, tag in [("adult", "250402-late_outputs"), ("P13", "250831-early_outputs")]:
+    old = pd.read_table(MAR / tag / "bedpe_final/merged_all_loops_nonredundant.bedpe", na_values=["."])
+    parts = []
+    for k in (5, 10, 25):
+        b = pd.read_table(MAR / tag / f"edgeR_results_res_{k}kb/primary_analysis/all_results_primary.tsv")
+        b["resolution"] = 1000 * k
+        parts.append(b[CO + ["FDR"]])
+    v = pd.concat(parts, ignore_index=True)
+    assert (v.end1 - v.start1 == v.resolution).all() and (v.end2 - v.start2 == v.resolution).all()
+    assert v.chr1.eq(v.chr2).all()
+    ii, jj = [], []
+    for _, sub in v.groupby("chr1"):
+        p = cKDTree(sub[["start1", "start2"]].to_numpy()).query_pairs(10000, p=np.inf, output_type="ndarray")
+        idx = sub.index.to_numpy(); ii.append(idx[p[:, 0]]); jj.append(idx[p[:, 1]])
+    ii, jj = np.concatenate(ii), np.concatenate(jj)
+    n, v["group"] = connected_components(coo_matrix((np.ones(len(ii)), (ii, jj)), shape=(len(v), len(v))), directed=False)
+    assert n == len(old), (age, n, len(old))
+    oldpick = v.loc[v.groupby("group").FDR.idxmin()].sort_values("group")
+    assert (oldpick[CO].reset_index(drop=True).astype(str) == old[CO].astype(str)).all().all(), "old min-FDR pick not reproduced"
+    v["n_in_group"] = v.groupby("group").group.transform("size")
+    fin = v.sort_values(["group", "resolution", "start1", "start2"]).drop_duplicates("group")
+    oldkey = set(map(tuple, old[CO].astype(str).to_numpy()))
+    fin["same_as_old"] = [tuple(r) in oldkey for r in fin[CO].astype(str).to_numpy()]
+    fin = fin[CO + ["group", "n_in_group", "same_as_old"]].sort_values(["chr1", "start1", "start2"])
+    OUT.mkdir(exist_ok=True)
+    fin.to_csv(OUT / f"finest_nonredundant_{age}.bedpe", sep="\t", index=False)
+    print(f"{age}: {len(v)} candidates -> {n} groups (matches archive); finest pick differs from old in "
+          f"{(~fin.same_as_old).sum()} groups; by resolution {fin.resolution.value_counts().sort_index().to_dict()} "
+          f"(old {old.resolution.value_counts().sort_index().to_dict()})")

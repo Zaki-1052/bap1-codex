@@ -1,0 +1,164 @@
+2026-12-20T02:29:40+00:00
+bash code/run.sh maps code/map_test.py 
+a1eea786161ded7c8b2c438aa434cd5ee94f6f5e54add034c97e7b2577aa2bb3  code/balance.py
+fd5e44954b140dfdf2dbf92c7864ac6636b4d662e090860e5816a92d84e20ac8  code/check_pilots.py
+5fd8e5d7cb6c2d303bd76d8b1605e82e21c20a16c879c44deab519f78519829e  code/collate_marks.py
+f631cb2bc4e0c9d3695bd31875a68a0088ddc88d4c9d90d8226de7e83e7fa19b  code/describe.py
+55cdf886ccc6367f9fcae61428778f56046dea3ebe54a7b84ec994853238e3c4  code/estimate.py
+e422dcbede79c17b5e7a8fb281baf70fd54ffa76121933e954fbf7ad50ceb33f  code/extract_ch.py
+c64d6b7cf56cd92ecf3aac4cd030b11de048ffa62570a057b0692f248682c1b9  code/map_test.py
+fbdf2f99817ebb48e718ce925a45057670c423d8390a83c90d8a798b55ffdd5a  code/mark_ratios.py
+df52e600ca181176e2478fd4cffbf4b9a9e03cf4d3a39c3665195e17d6167b71  code/marks.py
+89841c0d3f092f30d05ce4ef3ddc455e22eea30a19b0b1132e902b3b1ed08a59  code/measure.py
+7b3601a4219302d3d2a0b9f5f31d64e083c59fcbf837e7b448f7127d6d69b1d5  code/panels.py
+b48563917c934aa1e89fc6ae83a95d0c075cab979ae2e9d5988098b732986a68  code/pilot_ch.py
+c50e6153c9c1be7265ab60f170722fd84b3adefd207b7e98538013bf38d98dcd  code/profiles.py
+a5829ec59aadee1510fd1055168bf300daced1f48559943ec63a49fe66f24b4e  code/regional_data.py
+d2eab4a58ea43eda6cdb9ea85f22855f5a8e83947db10ad6b9bc1c353b781284  code/regions.py
+e533291d4230e679cd05d327000386da49eb7cb709a30511f785685c929e7823  code/weight.py
+45b5f0bc89cabb1ad2badc3e107f0c20449e4903863f074bda8938d4fba07db2  code/window_check.py
+9e44201c3f71e3cf2841557f804f554793f3957779a71a7a342e9cf86ff3757e  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas 2.3.3
+numpy 2.3.5
+scipy 1.18.1
+scikit-learn 1.10.0
+pyBigWig 0.3.30
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+1 Mb 2270 bins used 84410
+outcome                           adult_T  adult_gst_response  adult_share  all_CAC_diff
+unit       predictor                                                                    
+1Mb        P12_ac_raw              -0.182              -0.179        0.376        -0.151
+           P12_ub_raw               0.441               0.375       -0.061         0.331
+           P13_change               0.162               0.068        0.534         0.143
+           adult_T                    NaN               0.585        0.002         0.704
+           adult_ac_raw            -0.297              -0.431        0.376        -0.384
+           adult_atac_raw           0.191               0.129       -0.023        -0.022
+           adult_change             0.115              -0.010        0.472         0.015
+           adult_k27_raw            0.353               0.277       -0.556         0.216
+           adult_k36me2_response    0.323               0.402        0.423         0.335
+           adult_share              0.002               0.122          NaN         0.192
+           adult_ub_raw             0.539               0.416       -0.231         0.346
+           adult_ub_response        0.485               0.645       -0.112         0.598
+           all_CAC_diff             0.704               0.781        0.192           NaN
+           cov_change              -0.269              -0.379        0.342        -0.273
+           me1_map                 -0.439              -0.557        0.032        -0.451
+           ub_genic                 0.493               0.575       -0.037         0.439
+           ub_inter                 0.590               0.544       -0.097         0.513
+           ub_map                   0.570               0.554       -0.102         0.460
+25kb       P12_ac_raw              -0.197              -0.128        0.108        -0.158
+           P12_ub_raw               0.306               0.167        0.139         0.258
+           P13_change               0.107               0.075        0.529         0.163
+           adult_T                    NaN               0.305        0.033         0.541
+           adult_ac_raw            -0.221              -0.159        0.190        -0.210
+           adult_atac_raw           0.089               0.059       -0.011         0.007
+           adult_change             0.083               0.034        0.438         0.071
+           adult_k27_raw            0.266               0.176       -0.275         0.211
+           adult_k36me2_response    0.206               0.173        0.198         0.176
+           adult_share              0.033               0.079          NaN         0.201
+           adult_ub_raw             0.413               0.241       -0.037         0.283
+           adult_ub_response        0.423               0.354       -0.055         0.454
+           all_CAC_diff             0.541               0.411        0.201           NaN
+           cov_change              -0.115              -0.113        0.176        -0.105
+within_1Mb P12_ac_raw              -0.226              -0.146        0.035        -0.204
+           P12_ub_raw               0.281               0.174        0.187         0.309
+           P13_change               0.058               0.075        0.478         0.157
+           adult_T                    NaN               0.296       -0.073         0.548
+           adult_ac_raw            -0.256              -0.140        0.149        -0.222
+           adult_atac_raw           0.064               0.064        0.020         0.041
+           adult_change             0.071               0.079        0.392         0.112
+           adult_k27_raw            0.285               0.225       -0.156         0.335
+           adult_k36me2_response    0.158               0.093        0.040         0.105
+           adult_share             -0.073               0.055          NaN         0.121
+           adult_ub_raw             0.424               0.291        0.025         0.410
+           adult_ub_response        0.410               0.298       -0.020         0.433
+           all_CAC_diff             0.548               0.422        0.121           NaN
+           cov_change              -0.118              -0.075        0.206        -0.106
+fifth                         1          2          3          4         5
+field                                                                     
+P12_T                    -0.244     -0.154     -0.107     -0.016     0.083
+P12_ac_raw                0.080      0.065      0.050      0.028    -0.001
+P12_share                 0.215      0.286      0.302      0.281     0.235
+P12_ub_raw               -0.293     -0.134     -0.075     -0.017     0.030
+P13_change               -0.016     -0.007      0.007      0.002     0.018
+adult_H                  -0.232     -0.369     -0.329     -0.455    -0.381
+adult_M                  -0.150      0.098      0.217      0.524     1.007
+adult_T                  -0.385     -0.273     -0.113      0.068     0.625
+adult_T_1                -0.384     -0.311     -0.162      0.023     0.585
+adult_T_2                -0.386     -0.234     -0.065      0.113     0.665
+adult_T_ctrl             79.446     79.765     81.112     82.053    85.104
+adult_ac_raw              0.094      0.116      0.105      0.076    -0.024
+adult_atac_raw           -0.134     -0.089     -0.070     -0.055    -0.020
+adult_change             -0.034     -0.021     -0.003      0.002     0.059
+adult_ctrl               -0.380      0.038      0.098      0.182     0.056
+adult_gst_response       -1.187     -1.355     -0.805      0.130     3.536
+adult_k27_raw            -0.084      0.055      0.146      0.286     0.554
+adult_k36me2_baseline    30.556     46.352     52.214     57.145    61.792
+adult_k36me2_meanrank    29.954     45.788     52.024     57.204    63.229
+adult_k36me2_response    -1.204     -1.127     -0.380      0.118     2.874
+adult_share              -0.302     -0.489     -0.468     -0.664    -0.658
+adult_share_ctrl          8.448     12.285     12.752     13.719    13.140
+adult_ub_raw             -0.596     -0.379     -0.241     -0.083     0.198
+adult_ub_response        -3.391     -2.886     -1.221      1.099     6.860
+all_CAC_base              3.407      5.022      5.660      6.155     6.906
+all_CAC_diff             -0.267     -0.381     -0.246     -0.058     0.822
+all_CC_diff               0.115      0.112      0.115      0.122     0.141
+all_other_CA_diff        -0.071     -0.084     -0.038      0.035     0.337
+cov_change                0.023      0.017     -0.012     -0.035    -0.079
+emseq_CAC                -0.212     -0.291     -0.096      0.105     1.108
+far_CAC_diff             -0.286     -0.420     -0.298     -0.136     0.700
+full_total               -0.426     -0.321     -0.164      0.008     0.520
+gc_frac                   0.415      0.429      0.426      0.421     0.400
+genes_bp               8358.289  11366.281  11525.637  11945.665  9631.630
+ntss                      0.367      0.334      0.284      0.242     0.139
+wgbs_CAC                 -0.215     -0.304     -0.090      0.103     1.002
+panel                     ac_top  early_hub        hub   hub_ring   ordinary
+field                                                                       
+P12_T                      0.259     -0.128     -0.091     -0.049      0.025
+P12_ac_raw                -0.091      0.075      0.073      0.020      0.055
+P12_share                  0.001      0.899      0.890      0.775      0.579
+P12_ub_raw                 0.198     -0.223     -0.202     -0.208     -0.007
+P13_change                -0.092      0.046      0.071      0.026      0.099
+adult_H                   -0.250      0.659      0.914      0.246      0.705
+adult_M                    5.222     -0.656     -0.827     -0.834     -1.010
+adult_T                    4.981      0.005      0.092     -0.588     -0.307
+adult_T_1                  4.802     -0.054      0.033     -0.658     -0.375
+adult_T_2                  5.161      0.065      0.151     -0.519     -0.239
+adult_T_ctrl              52.199     40.495     47.238     31.597     77.749
+adult_ac_raw              -0.239      0.229      0.241      0.212      0.208
+adult_atac_raw             0.045      0.043      0.062      0.057     -0.037
+adult_change              -0.052      0.095      0.120      0.045      0.123
+adult_ctrl                 1.418      0.273      0.011      0.064     -0.008
+adult_gst_response         1.199     -2.187     -2.108     -2.443     -1.204
+adult_k27_raw              0.612     -0.201     -0.258     -0.138     -0.182
+adult_k36me2_baseline     87.878     41.434     43.486     36.910     62.708
+adult_k36me2_meanrank     86.027     42.905     45.754     37.450     63.184
+adult_k36me2_response     -3.701      2.941      4.536      1.079      0.952
+adult_share               -4.150      1.197      1.481      0.894      0.922
+adult_share_ctrl          45.452     11.660     11.290     10.639     11.792
+adult_ub_raw               0.234     -0.426     -0.334     -0.405     -0.179
+adult_ub_response          1.126     -4.483     -3.349     -2.764     -4.549
+all_CAC_base               6.132      6.401      7.908      5.864      8.683
+all_CAC_diff               1.815     -0.162     -0.406     -0.533     -0.516
+all_CC_diff                0.106      0.070      0.074      0.061      0.096
+all_other_CA_diff          0.685     -0.081     -0.191     -0.208     -0.148
+cov_change                -0.109      0.077      0.147      0.081      0.055
+emseq_CAC                  1.969      0.075     -0.197     -0.432     -0.291
+far_CAC_diff               1.526     -0.144     -0.438     -0.511     -0.458
+full_total                 4.231      0.120      0.181     -0.504     -0.156
+gc_frac                    0.469      0.484      0.467      0.471      0.447
+genes_bp               20254.728  11815.972  12426.843  10971.592  10172.849
+ntss                       0.459      0.967      0.815      1.131      0.374
+wgbs_CAC                   1.047     -0.056     -0.354     -0.575     -0.301
+panel
+ac_top        427
+early_hub     426
+hub           427
+hub_ring      267
+ordinary     8122
+Name: n, dtype: int64
+exit=0 2026-12-20T02:29:47+00:00

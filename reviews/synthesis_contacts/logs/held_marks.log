@@ -1,0 +1,36 @@
+Start UTC 2026-12-20T02:20:24+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/held_mark.py 
+266fd3757667fe189c2ea3ffc67bedfe7c9307061bad1502695c3d26e074b5d2  code/anchors.py
+92bf71f8c869797323304896a11767367cb5295fa4fbd6a765e7a51038a9f708  code/contrasts.py
+4df857504adb5106cdb0c443bf5e1d4476ec8bcd593d9b8c27e3a1fcb229725a  code/excess.py
+c9a0f6f9805220b540255906667632b48afc9a60d80754f860e07b5f8b9c5512  code/figure.py
+ad49b6e736a016a325b19ed3a13158e261521d15975ed2ead3ce98dc28d96962  code/held_mark.py
+b27bad5d6e3941c85570a7947d0580acb6f0e4eae52737593866876d619e4e4e  code/independent.py
+526621cb3df17e3a508e093a78f43f80c93159914a54e29c6de3b4a516d638c5  code/mark_comparison.py
+00ac04b2fcdcddad6c839f099cfe5a0a77e34308c48aa40a1f71382d3daf002f  code/measure.py
+b251eed670e91ce7cd513e69912e27e921e5a7a6c907f995eba08a397511c2b7  code/pair_model.py
+454e4ac79c4410358c4d12a63f91f7ff5696068508cc10ba63bc249e2ca12215  code/short_loops.py
+a71befa6093b8fd0c5bebd12f9be720980ce64d953b3f6f1e122e1758301c0fc  code/versions.py
+stage  held_date     mask  n_select  n_ctrl  top_overlap   ctrl    mut   delta
+  P12     230815 complete         2       2          415 2.8288 2.5481 -0.2808
+  P12     230815   no_Hox         2       2          415 2.7908 2.5068 -0.2840
+  P12     241206 complete         2       2          416 3.3131 2.5967 -0.7164
+  P12     241206   no_Hox         2       2          416 3.2677 2.5495 -0.7182
+adult 2024-01-03 complete         3       1          388 2.1909 2.2228  0.0320
+adult 2024-01-03   no_Hox         3       1          388 2.1778 2.1962  0.0184
+adult 2024-07-25 complete         3       1          408 2.5862 2.3222 -0.2640
+adult 2024-07-25   no_Hox         3       1          408 2.5571 2.2876 -0.2695
+adult 2025-04-01 complete         2       2          371 2.1230 2.1222 -0.0009
+adult 2025-04-01   no_Hox         2       2          371 2.0950 2.0863 -0.0087
+Equal-date means stage  mask    
+P12    complete   -0.498584
+       no_Hox     -0.501124
+adult  complete   -0.077638
+       no_Hox     -0.086627
+Name: delta, dtype: float64
+('P12', 'complete') mean weighted by libraries -0.4986
+('P12', 'no_Hox') mean weighted by libraries -0.5011
+('adult', 'complete') mean weighted by libraries -0.0584
+('adult', 'no_Hox') mean weighted by libraries -0.0672
+End UTC 2026-12-20T02:20:44+00:00 exit 0

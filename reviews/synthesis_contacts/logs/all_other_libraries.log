@@ -1,0 +1,29 @@
+Start UTC 2026-12-20T02:09:34+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/measure.py --jobs 3 adult_ctrl_M2 adult_ctrl_M3 adult_mut_M1 adult_mut_M2 adult_mut_M3 P13_ctrl_M1 P13_ctrl_M2 P13_ctrl_M3 P13_mut_M1 P13_mut_M2 P13_mut_M3 
+266fd3757667fe189c2ea3ffc67bedfe7c9307061bad1502695c3d26e074b5d2  code/anchors.py
+00ac04b2fcdcddad6c839f099cfe5a0a77e34308c48aa40a1f71382d3daf002f  code/measure.py
+b251eed670e91ce7cd513e69912e27e921e5a7a6c907f995eba08a397511c2b7  code/pair_model.py
+a71befa6093b8fd0c5bebd12f9be720980ce64d953b3f6f1e122e1758301c0fc  code/versions.py
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_contacts/code/measure.py", line 160, in <module>
+    with ProcessPoolExecutor(max_workers=args.jobs) as pool:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 747, in __init__
+    self._call_queue = _SafeQueue(
+                       ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/concurrent/futures/process.py", line 177, in __init__
+    super().__init__(max_size, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 43, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+End UTC 2026-12-20T02:09:34+00:00 exit 1

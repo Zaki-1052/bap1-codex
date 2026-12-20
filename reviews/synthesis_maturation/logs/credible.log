@@ -1,0 +1,60 @@
+2026-12-20T02:28:16+00:00
+bash run.sh credible code/conditional.py 
+2bebb2c0dd34493203faea5bed68f78a0ebdbdfb5cfadf043e326222e5e04900  code/cac.py
+c57a63e713ffb2c874328e35483f10210ae530a9c9f512dd6879b538da1eba18  code/cg.py
+1fe14ecf7834d384ee15e3c20a79c06dade17f9f25bc2cc63e5ae6e0508c019b  code/compare.py
+c2c39a2ac3b5cf7f50a637277676a6313c966c07d0729c6f7d1e58efc81897f1  code/conditional.py
+27c6120b0851ca9c3f81d5cae67c3021bbabfd6257de6d26e9e1c6b294954444  code/model.py
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+8e46097c910c36ecb92f846f4875647d91337266bef0be161bdf8afb339f6af1  run.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+scipy 1.18.1
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+column                              core_effect  ...  outer_effect
+bands          threshold selection               ...              
+core+mid+outer 0         both            -7.501  ...         1.176
+                         lab             -7.470  ...         1.198
+                         public          -7.624  ...         1.196
+               2         both            -7.675  ...         1.258
+                         lab             -7.513  ...         1.230
+                         public          -7.813  ...         1.234
+core+outer     0         both            -7.549  ...         1.211
+                         lab             -7.479  ...         1.209
+                         public          -7.629  ...         1.222
+               2         both            -7.598  ...         1.266
+                         lab             -7.393  ...         1.248
+                         public          -7.705  ...         1.248
+outer          0         both            -7.479  ...         1.209
+                         lab             -7.479  ...         1.209
+                         none            -7.538  ...         1.262
+                         public          -7.557  ...         1.220
+               2         both            -7.392  ...         1.248
+                         lab             -7.393  ...         1.248
+                         public          -7.567  ...         1.221
+
+[19 rows x 3 columns]
+       panel  mature    metric    mean      lo      hi
+0      raw_U       1  observed  14.167   9.901  19.407
+1      raw_U       1      span  10.441   8.672  19.978
+2      raw_U       1    excess   3.726  -6.297   7.305
+3      raw_U       7  observed  14.167   9.901  19.407
+4      raw_U       7      span  24.053  21.660  48.351
+5      raw_U       7    excess  -9.886 -35.581  -6.826
+6      raw_U      12  observed  14.167   9.901  19.407
+7      raw_U      12      span  30.839  28.467  59.174
+8      raw_U      12    excess -16.672 -45.020 -14.029
+9   original       1  observed  10.657   8.976  12.537
+10  original       1      span   4.993   3.225  11.120
+11  original       1    excess   5.664  -0.775   8.164
+12  original       7  observed  10.657   8.976  12.537
+13  original       7      span  15.657  11.500  23.430
+14  original       7    excess  -5.000 -12.880  -0.783
+15  original      12  observed  10.657   8.976  12.537
+16  original      12      span  16.586  15.180  27.070
+17  original      12    excess  -5.929 -16.442  -4.372
+exit=0 2026-12-20T02:28:19+00:00

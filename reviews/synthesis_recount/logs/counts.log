@@ -1,0 +1,18 @@
+bash run.sh counts counts
+2026-12-20T02:27:56+00:00
+d2157bcc1b041e663fb5e986c5a42e32fbf33cad6866856e1616367a990c4c39  run.sh
+69f9a2745d66d8e01ffcd8025ecdf07455fef998e4cb16c1c717f0ba679e0f7f  code/counts.py
+f15cf0e5a807cf44f218cddd66eb5aef3617e1ff9b748d583364f3e0fd74357c  code/paths.py
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas=2.3.3 numpy=2.3.5 scipy=1.18.1 pyarrow=20.0.0 pysam=0.24.1 pyBigWig=0.3.30
+Analyzing /data2/codex/research/investigations/discordance/results
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_recount/code/counts.py", line 109, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/reviews/synthesis_recount/code/counts.py", line 97, in main
+    assert row[key]==old.loc[group,key],(key,row[key],old.loc[group,key])
+           ~~~^^^^^
+KeyError: 'comparison'
+exit=1
+2026-12-20T02:27:57+00:00

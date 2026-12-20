@@ -1,0 +1,33 @@
+2026-12-20T02:23:25+00:00
+bash run.sh cg code/cg.py 
+8766cf09b97ccf48a58af15347b70cdea667213527876416fae77f3c1bc96e44  code/cg.py
+27c6120b0851ca9c3f81d5cae67c3021bbabfd6257de6d26e9e1c6b294954444  code/model.py
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+8e46097c910c36ecb92f846f4875647d91337266bef0be161bdf8afb339f6af1  run.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+scipy 1.18.1
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_maturation/code/cg.py", line 107, in <module>
+    if __name__=='__main__':generate()
+                            ^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_maturation/code/cg.py", line 51, in generate
+    np.testing.assert_array_equal(h['pos10'],pos)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 806, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+(shapes (1362577,), (1362579,) mismatch)
+ ACTUAL: array([  3000826,   3001006,   3001017, ..., 195371270, 195371362,
+       195371429], shape=(1362577,), dtype=int32)
+ DESIRED: array([  3000826,   3001006,   3001017, ..., 195371270, 195371362,
+       195371429], shape=(1362579,))
+exit=1 2026-12-20T02:23:29+00:00

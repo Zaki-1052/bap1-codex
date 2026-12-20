@@ -1,0 +1,15 @@
+Start UTC 2026-12-20T02:04:40+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/versions.py --snapshot 
+68f659eacae5692ea1210add4055b8f036617157e850d7b66cfe664689d94f82  code/versions.py
+Versions 2.3.3 2.3.5 1.18.1 3.1.5
+/data2/codex/research/reviews/synthesis_contacts/code/versions.py:258: RuntimeWarning: invalid value encountered in divide
+  err=np.max(abs(p/q['p-value'].to_numpy()-1))
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_contacts/code/versions.py", line 293, in <module>
+    fithic()
+  File "/data2/codex/research/reviews/synthesis_contacts/code/versions.py", line 259, in fithic
+    assert np.isfinite(err) and err<1.e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+End UTC 2026-12-20T02:04:41+00:00 exit 1

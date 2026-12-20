@@ -1,6 +1,6 @@
 # Phase 2 · Biological synthesis
 
-December 20, 2026 at 02:24 UTC. Primary `01a29126-8521-72c0-8935-280a1e38566e` is synthesizing the accumulated evidence. [Working account](../SYNTHESIS.md) · [Backlog](../CONTINUATION.md) · [Handover](communications.md#phase-2-handover) · [Central register](hypotheses.md) · [PI notes](pi_notes.md). [Active comparison](../investigations/discordance/plan.md) and [delegated checks](delegates.md#phase-2-initial-focused-checks). No inherited jobs. [Opus](../OPUS_HANDOFF.md) completed A22 after the first handoff. Distinguish the [standalone Fable reading](../reviews/FABLE_REVIEW.md) from its [earlier advice](../reviews/opus_fable/README.md). Use both corrected records to interpret earlier findings.
+December 20, 2026 at 02:43 UTC. Primary `01a29126-8521-72c0-8935-280a1e38566e` is synthesizing the accumulated evidence. [Working account](../SYNTHESIS.md) · [Backlog](../CONTINUATION.md) · [Handover](communications.md#phase-2-handover) · [Central register](hypotheses.md) · [PI notes](pi_notes.md). [Active comparison](../investigations/discordance/plan.md) and [five completed reviews](delegates.md#phase-2-initial-focused-checks). No inherited jobs. [Opus](../OPUS_HANDOFF.md) completed A22 after the first handoff. Distinguish the [standalone Fable reading](../reviews/FABLE_REVIEW.md) from its [earlier advice](../reviews/opus_fable/README.md). Use both corrected records to interpret earlier findings.
 
 ---
 

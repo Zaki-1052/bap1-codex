@@ -1,0 +1,21 @@
+bash run.sh verify recount
+2026-12-20T02:32:08+00:00
+d2157bcc1b041e663fb5e986c5a42e32fbf33cad6866856e1616367a990c4c39  run.sh
+3956bd01079a93a855228e2ad354f90f1e0732b38a50d9864b36a79fdb6fc458  code/recount.py
+f15cf0e5a807cf44f218cddd66eb5aef3617e1ff9b748d583364f3e0fd74357c  code/paths.py
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas=2.3.3 numpy=2.3.5 scipy=1.18.1 pyarrow=20.0.0 pysam=0.24.1 pyBigWig=0.3.30
+Analyzing /data2/codex/research/investigations/discordance/results
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_recount/code/recount.py", line 136, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/codex/research/reviews/synthesis_recount/code/recount.py", line 120, in main
+    d=summarize(x)
+      ^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_recount/code/recount.py", line 108, in summarize
+    assert np.ptp(z)<1.e-10
+           ^^^^^^^^^^^^^^^^
+AssertionError
+exit=1
+2026-12-20T02:32:14+00:00

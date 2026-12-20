@@ -1,0 +1,49 @@
+bash run.sh final final
+2026-12-20T02:35:12+00:00
+d2157bcc1b041e663fb5e986c5a42e32fbf33cad6866856e1616367a990c4c39  run.sh
+0a137c674f91f20c433c524f55c98971d14842117680d90417302c8e80da6904  code/final.py
+f15cf0e5a807cf44f218cddd66eb5aef3617e1ff9b748d583364f3e0fd74357c  code/paths.py
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas=2.3.3 numpy=2.3.5 scipy=1.18.1 pyarrow=20.0.0 pysam=0.24.1 pyBigWig=0.3.30
+Analyzing /data2/codex/research/investigations/discordance/results
+Repeated centers {1: 8019, 2: 1077, 3: 18, 4: 10}
+Group support             row        
+           size nunique
+group                  
+A         19716    1469
+U         34688    2263
+both     107116    3398
+neither   33372    3137
+Independent fit - exported weight estimate max absolute gap 1.3359300000126417e-06
+Per assignment minimum ess, maximum single weight by refit                               ess  largest
+variant                                   
+original                  67.5994   0.0575
+plot_multipliers          52.8202   0.0569
+rank                     212.9567   0.0289
+rank_per_library         215.8514   0.0295
+rank_plot_multipliers    215.3512   0.0289
+shared_controls_removed   68.5284   0.0617
+spatially_disjoint        47.1315   0.0727
+T12 and adult raw_U checks, including windows lacking either calibrated support
+screen   n  cross  reverse  joint  joint_reverse  both  both_reverse
+   w11 673    353       32    203              5   253             9
+   w12 637    335       26    191              4   221             9
+   w21 679    364       33    210              6   255            11
+   w22 648    341       26    199              5   224            10
+Largest residual across rotations
+              mid_ac          mid_ub         core_adult         mid_adult         outer_adult        
+                 min     max     min     max        min     max       min     max         min     max
+contrast                                                                                             
+U_vs_neither -0.2440  0.0789  0.3474  0.5585    -1.3765  0.7266    0.6838  1.4492      0.5746  1.1235
+both_vs_A    -0.2023  0.0216  0.4379  0.6257    -0.8669  0.2692    0.3204  1.9343      0.5557  1.4833
+                                min_ess  largest  max_gap
+contrast     step                                        
+U_vs_neither cal_Ac           165.95313  0.03121  0.00434
+             cal_Ac_ATAC_K36  153.84097  0.03197  0.00476
+             control          166.12961  0.03117  0.00441
+both_vs_A    cal_Ac            82.26412  0.06025  0.00516
+             cal_Ac_ATAC_K36   75.96136  0.06555  0.00620
+             control           82.98356  0.06696  0.00555
+Complete
+exit=0
+2026-12-20T02:35:13+00:00

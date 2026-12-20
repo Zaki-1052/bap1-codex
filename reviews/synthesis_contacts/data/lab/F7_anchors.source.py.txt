@@ -1,0 +1,117 @@
+#!/usr/bin/env python
+"""Build the v2 trans anchor set + re-filtered FitHiC2 significant trans contacts.
+
+v2 definition (locked 2026-12-14), PER TIMEPOINT:
+  anchors = (K27me3 top-0.5% bins ranked at 25 kb, broadened to 100 kb)  UNION  (ULR anchors: >3 Mb
+            K27me3-K27me3 cis loop anchors, that-age bedpe, 100 kb bins)
+  trans contacts = FitHiC2 inter-chrom significances re-filtered to  q < 1e-3  with BOTH 100 kb anchors
+                   in the v2 set. The anchor set + q cut are post-hoc filters on the genome-wide
+                   *_100_out significance files from fithic_trans_100kb.py (depth-matched, rerun 2026-12-19).
+
+Rationale: matches Pletenev/NAR FitHiC2 setup (-r 100000, -x All) but tightens q from 0.05 -> 1e-3 so the
+trans network density (~568 adult edges) is comparable to the original cis-only-anchor version (433) while
+recovering trans-only Polycomb hubs (HoxC, HoxA-HoxC survives at q=4.6e-13) that the cis-only anchor set missed.
+
+Writes ONLY to results/trans_v2/ (staging). Does NOT overwrite any panel input. Schema is identical to the
+current {cond}_100_sig_anchor_trans.csv so it is a drop-in once panels are repointed.
+Run:  /home/ubuntu/miniconda3/envs/cooltools/bin/python build_trans_anchors_v2.py
+"""
+import warnings; warnings.simplefilter("ignore")
+import os, glob, numpy as np, pandas as pd, pyBigWig
+
+autos = [f"chr{i}" for i in range(1, 20)]
+MIN   = 3e6          # ULR cis-loop span threshold
+RFINE = 25000        # K27me3 quantile-ranking resolution
+FRAC  = 0.005        # top-0.5%
+QCUT  = 1e-3         # significance threshold (was 0.05, Pletenev)
+BIN   = 100000       # anchor / FitHiC2 resolution
+
+EXP   = "/data2/rs_256/hic/cool/exploratory/polycomb_loops_development"
+BEDPE = "/data2/rs_256/hic/cool/paper/reference/loops/k27me3_loops_bedpe"
+OUT   = "/data2/rs_256/hic/cool/paper/Figure7_ring1b/results/trans_v2"
+K27   = {"adult": "/data2/rs_256/hic/ref_bigwigs/H3K27me3Ctrl.bw",
+         "P13":   "/data2/rs_256/hic/ref_bigwigs/P12_H3K27me3_ctrl.bw"}
+ULRTAG= {"adult": "late", "P13": "early"}
+# 2026-12-19: depth-matched FitHiC2 calls with a mean-1 bias file (scripts/fithic_trans_100kb.py). The old
+# runs (fithic_trans, fithic_trans_P13) passed the raw inverse ICE weight (median ~286), so FitHiC2 set ~95% of
+# bins to -1 and inter-chromosomal priors were left uncorrected.
+SIGDIR= {"adult": f"{EXP}/fithic_trans_dm/adult", "P13": f"{EXP}/fithic_trans_dm/P13"}
+COLS  = ["chr1","fragmentMid1","chr2","fragmentMid2","contactCount","p-value","q-value","bias1","bias2","ExpCC"]
+
+
+def ulr_anchors(tp):
+    d = pd.read_csv(f"{BEDPE}/all_k27me3_k27me3_{ULRTAG[tp]}.bedpe", sep="\t", header=None).iloc[:, :6]
+    d.columns = ["c1","s1","e1","c2","s2","e2"]
+    d = d[(d.c1 == d.c2) & ((d.s2 - d.s1).abs() > MIN)]
+    A = set()
+    for r in d.itertuples():
+        A.add((r.c1, (r.s1 + r.e1) // 2 // BIN))
+        A.add((r.c2, (r.s2 + r.e2) // 2 // BIN))
+    return A
+
+
+def k27_top_anchors(tp):
+    bw = pyBigWig.open(K27[tp]); rows = []
+    for c in autos:
+        L = bw.chroms(c)
+        if not L: continue
+        n = L // RFINE
+        for i, v in enumerate(bw.stats(c, 0, n * RFINE, nBins=n, type="mean")):
+            rows.append((c, i * RFINE, 0.0 if v is None else float(v)))
+    bw.close()
+    df = pd.DataFrame(rows, columns=["chrom","start","v"])
+    thr = df.v.nlargest(int(len(df) * FRAC)).min()
+    top = df[df.v >= thr]
+    return set((c, s // BIN) for c, s in zip(top.chrom, top.start))   # broadened to 100 kb
+
+
+def filter_sig(tp, cond, anch):
+    f = glob.glob(f"{SIGDIR[tp]}/{cond}_100_out/*significances*.txt.gz")[0]
+    keep = []
+    for ch in pd.read_csv(f, sep="\t", chunksize=2_000_000):
+        ch.columns = [c.strip() for c in ch.columns]
+        qc = [c for c in ch.columns if "q" in c.lower()][-1]
+        sub = ch[(ch.iloc[:, 0] != ch.iloc[:, 2]) & (ch[qc] < QCUT)]
+        if not len(sub): continue
+        c1 = sub.iloc[:, 0].astype(str).to_numpy(); m1 = (sub.iloc[:, 1] // BIN).astype(int).to_numpy()
+        c2 = sub.iloc[:, 2].astype(str).to_numpy(); m2 = (sub.iloc[:, 3] // BIN).astype(int).to_numpy()
+        ab1 = [(a, int(b)) for a, b in zip(c1, m1)]
+        ab2 = [(a, int(b)) for a, b in zip(c2, m2)]
+        mask = np.array([(x in anch) and (y in anch) for x, y in zip(ab1, ab2)])
+        if not mask.any(): continue
+        sub = sub.iloc[mask].copy()
+        sub.columns = COLS[:sub.shape[1]]
+        idx = np.where(mask)[0]
+        sub["ab1"] = [str(ab1[i]) for i in idx]   # tuple repr, e.g. "('chr6', 492)" (matches existing files)
+        sub["ab2"] = [str(ab2[i]) for i in idx]
+        keep.append(sub)
+    out = pd.concat(keep, ignore_index=True) if keep else pd.DataFrame(columns=COLS + ["ab1","ab2"])
+    return out
+
+
+os.makedirs(OUT, exist_ok=True)
+K = ["chr1","fragmentMid1","chr2","fragmentMid2"]
+manifest = []
+for tp in ["adult", "P13"]:
+    od = f"{OUT}/{tp}"; os.makedirs(od, exist_ok=True)
+    U = ulr_anchors(tp); Kk = k27_top_anchors(tp); anch = U | Kk
+    # persist the anchor set as a 100 kb bed
+    ab = pd.DataFrame(sorted(anch), columns=["chrom","bin"])
+    ab["start"] = ab["bin"] * BIN; ab["end"] = ab["start"] + BIN
+    ab[["chrom","start","end"]].to_csv(f"{od}/anchors_100kb.bed", sep="\t", header=False, index=False)
+    print(f"[{tp}] anchors: ULR {len(U)}  K27me3-added {len(Kk - U)}  total {len(anch)}", flush=True)
+    per = {}
+    for cond in ["ctrl", "mut"]:
+        per[cond] = filter_sig(tp, cond, anch)
+        per[cond].to_csv(f"{od}/{cond}_100_sig_anchor_trans.csv", index=False)
+        print(f"[{tp}] {cond}: {len(per[cond])} sig trans contacts (q<{QCUT:g})", flush=True)
+    uni = pd.concat([per["ctrl"], per["mut"]]).sort_values("q-value").drop_duplicates(K)
+    uni.to_csv(f"{od}/union_100_sig_anchor_trans.csv", index=False)
+    print(f"[{tp}] union: {len(uni)} sig trans contacts", flush=True)
+    manifest.append(dict(tp=tp, ulr=len(U), k27_added=len(Kk - U), anchors=len(anch),
+                         ctrl=len(per["ctrl"]), mut=len(per["mut"]), union=len(uni)))
+
+pd.DataFrame(manifest).to_csv(f"{OUT}/MANIFEST.csv", index=False)
+print("\n=== v2 trans anchor build complete ===")
+print(pd.DataFrame(manifest).to_string(index=False))
+print(f"\nstaged under: {OUT}  (nothing existing overwritten)")

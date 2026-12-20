@@ -1,0 +1,16 @@
+Start UTC 2026-12-20T02:07:44+00:00
+prefix /data2/codex/work/environments/astra/bin/python
+command /data2/codex/work/environments/astra/bin/python -u code/pair_model.py 
+e56513e22ab4bd671679b1a1fc8cefe55c86447665f966b29e385952fb93759b  code/anchors.py
+c913445353283e9c715a8fed541e8452dd11569b356d30dd085f810885e9eaff  code/pair_model.py
+a71befa6093b8fd0c5bebd12f9be720980ce64d953b3f6f1e122e1758301c0fc  code/versions.py
+Traceback (most recent call last):
+  File "/data2/codex/research/reviews/synthesis_contacts/code/pair_model.py", line 132, in <module>
+    toy_tests()
+  File "/data2/codex/research/reviews/synthesis_contacts/code/pair_model.py", line 100, in toy_tests
+    v,t,log=diag.fit(diagonal,row,tolerance=1.e-8)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_contacts/code/pair_model.py", line 60, in fit
+    raise ArithmeticError(f'Margin mismatch after {max_iter} updates, max {worst}, L1 {total_error}')
+ArithmeticError: Margin mismatch after 500 updates, max 2.7080886322305986e-07, L1 1.3726026800443953e-07
+End UTC 2026-12-20T02:07:45+00:00 exit 1

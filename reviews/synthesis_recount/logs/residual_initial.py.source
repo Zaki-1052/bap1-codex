@@ -1,0 +1,48 @@
+# reviews/synthesis_recount/code/residual.py
+"""Test whether matching the other chromatin changes removes flanking associations."""
+from refit import *
+
+def main():
+    versions()
+    peaks,d=centers()
+    y,gen,eligible,samples=signal(peaks)
+    computed,rotations=reconstruct(peaks,gen,eligible,samples)
+    examples=[]
+    for rec in rotations.itertuples():
+        arm=computed[rec.split,'depth','group']
+        for positive,negative in [('U','neither'),('both','A')]:
+            v=arm[arm.isin([positive,negative])]
+            for fold in [0,1]:
+                x=covariates(peaks,d,y,rec,fold)
+                for step in ['control','cal_Ac','cal_Ac_ATAC_K36']:
+                    if step=='cal_Ac':
+                        for key in [*PRIMARY,'full']:
+                            x['AcChange_'+key]=y[key,'ac',rec.cal_ac,'mut']-y[key,'ac',rec.cal_ac,'ctrl']
+                    elif step=='cal_Ac_ATAC_K36':
+                        for mark in ['atac','k36me2']:
+                            for key in PRIMARY:
+                                x[mark+'change_'+key]=y[key,'adult',mark,'mut']-y[key,'adult',mark,'ctrl']
+                    u=x.loc[v.index]
+                    w=solve_weights(u,v.to_numpy(),[positive,negative])
+                    mu=[]
+                    outcomes_by_arm=[]
+                    u0=u.to_numpy(float)
+                    for label in [positive,negative]:
+                        sel=v.eq(label).to_numpy()
+                        mu.append(w[sel]@u0[sel])
+                        row=outcomes(d,y,rec,fold,v.index[sel],w[sel])
+                        outcomes_by_arm.append(row)
+                    a,b=outcomes_by_arm
+                    std=u0.std(0)
+                    gap=max(abs(mu[1]-mu[0])/np.where(std>1.e-7,std,1.))
+                    examples.append(dict(contrast=positive+'_vs_'+negative,step=step,rot=rec.Index,fold=fold,
+                                         min_ess=min(a['ess'],b['ess']),largest=max(a['largest'],b['largest']),max_gap=gap,
+                                         **{k:a[k]-b[k] for k in a if k not in ['n','ess','largest']}))
+    p=pd.DataFrame(examples)
+    write(p,'residual_fits.tsv')
+    m=p.groupby(['contrast','step']).mean(numeric_only=True)
+    write(m.reset_index(),'residual_means.tsv')
+    print(m[['min_ess','largest','max_gap']+[z+'_'+k for z in PRIMARY for k in ['adult','CAC','ub','ac','atac','k36me2']]].round(4).to_string())
+    q=p.groupby(['rot','contrast','step']).mean(numeric_only=True).groupby(['contrast','step'])
+    print(q[['min_ess','largest','max_gap','mid_adult','mid_CAC','mid_ub','mid_ac','outer_ac']].agg(['min','max']).round(4).to_string())
+if __name__=='__main__':main()

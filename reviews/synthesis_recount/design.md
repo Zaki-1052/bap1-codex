@@ -1,0 +1,18 @@
+<!-- reviews/synthesis_recount/design.md -->
+# Independent check of the change between the center and flanks
+
+December 20, 2026, 02:25 UTC. Requested by primary Astra after the [discordance profiles](../../investigations/discordance/plan.md), [planned matching](../../investigations/discordance/comparisons.md), and first results were visible. I have seen the preliminary numbers and code. This is a review with prior exposure, limited to two specified analyses. Only the four pooled comparisons contribute observed DNA replication per age.
+
+## Decision
+
+A local effect associated with loss of H3K27ac and a flanking effect associated with H2AK119ub could reflect changing concentrations of the marks, changing substrate or cellular context, or statistical selection. Testing synthesis requires that position, assay and rotation labels be correct, that DNA at the evaluation sites does not inadvertently define its own prediction, and that overlap is quantified. An error reversing either gradient would change the proposed interpretation. A result confined to a few heavily weighted samples or overlapping areas would narrow the claim. Reproducing the numbers cannot identify the enzyme or timing.
+
+* Recount every CG and CAC measurement and selected technical controls in a bounded set of sites directly from Tabix, FASTA and BigWigs. Use the largest-weight observation in each autosome and group for one prespecified rotation or assignment plus a reproducible sample of other loci. The subset was chosen to test coordinate and weight errors rather than estimate a new effect. Check the boundaries in the underlying reference and the filter derived from the historical track support. 
+* Compute core (500 bp), middle (1–2 kb) and outer (3–12.5 kb) genotype, spatial and group differences independently from the downloadable tables, including the main four groups, the two raw H2AK119ub-matched window groups and the first-screen counts. Reconstruct group membership from early and adult samples. Check selection, separation and the contribution of each date. Challenge reused screen labels by changing the treatment of repeated loci and conditioning on technical coverage. 
+* Main concern for the count of windows with concordant signs in both sexes is joint eligibility. A control used for evaluation in one sex contributes to the other sex’s calibration. Compare the intersection with the entire eligible population *before* this calibration. Evaluate changes in arm membership and the role of duplicated flanks. Do not infer independent replication from sampling the same DNA twice. 
+
+Stop once these controls distinguish implementation problems from limited support or biologically nonunique predictions. Positive changes are mutant minus control in percentage points unless otherwise specified.
+
+## Last planned check after the arithmetic review
+
+At 02:33 UTC the exact recalculation succeeded. The flanking H2AK119ub comparisons have residual differences on *both* the withheld H3K27ac measurement (−0.108 and −0.078 log₂ at 1–2 kb) and H3K36me2 (positive). For each of the two comparable pairs, refit separately and add an estimate of the local acetylation response from the balance-only collection, then accessibility and H3K36me2 responses. Compare what remains of the extra U contrast in the reserved assay date versus modified DNA on other DNA pools. Inspect residual H3K27ac on the held date. If it persists, matching one observed activity profile will have failed to rule out an activity-only explanation. This is a sensitivity analysis on potential intermediates after seeing the result. Separate weighting and reduced overlap limit comparisons with the main estimates. Stop after these targeted refits and the documentation.

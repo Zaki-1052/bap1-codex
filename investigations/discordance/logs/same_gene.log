@@ -1,0 +1,88 @@
+2026-12-20T02:40:39+00:00
+bash code/run.sh same_gene code/same_gene.py 
+a1eea786161ded7c8b2c438aa434cd5ee94f6f5e54add034c97e7b2577aa2bb3  code/balance.py
+fd5e44954b140dfdf2dbf92c7864ac6636b4d662e090860e5816a92d84e20ac8  code/check_pilots.py
+5fd8e5d7cb6c2d303bd76d8b1605e82e21c20a16c879c44deab519f78519829e  code/collate_marks.py
+afe085cafd2b5cc314ebd18b2f462c35ad6d6be18b5a6b43ee76c4eba4057919  code/composition.py
+f631cb2bc4e0c9d3695bd31875a68a0088ddc88d4c9d90d8226de7e83e7fa19b  code/describe.py
+d65bb870ddfdef1aa2512f6f625112e30c56fb48031bbd01be3160143b6e0bf9  code/disjoint.py
+55cdf886ccc6367f9fcae61428778f56046dea3ebe54a7b84ec994853238e3c4  code/estimate.py
+e422dcbede79c17b5e7a8fb281baf70fd54ffa76121933e954fbf7ad50ceb33f  code/extract_ch.py
+c64d6b7cf56cd92ecf3aac4cd030b11de048ffa62570a057b0692f248682c1b9  code/map_test.py
+fbdf2f99817ebb48e718ce925a45057670c423d8390a83c90d8a798b55ffdd5a  code/mark_ratios.py
+df52e600ca181176e2478fd4cffbf4b9a9e03cf4d3a39c3665195e17d6167b71  code/marks.py
+89841c0d3f092f30d05ce4ef3ddc455e22eea30a19b0b1132e902b3b1ed08a59  code/measure.py
+7b3601a4219302d3d2a0b9f5f31d64e083c59fcbf837e7b448f7127d6d69b1d5  code/panels.py
+b48563917c934aa1e89fc6ae83a95d0c075cab979ae2e9d5988098b732986a68  code/pilot_ch.py
+c50e6153c9c1be7265ab60f170722fd84b3adefd207b7e98538013bf38d98dcd  code/profiles.py
+38e63ef8077625826cca9e6ec1e4b034a060bc088f839cc80c6eedc366b785ab  code/regional_data.py
+40da7518d88be82d95e56443e1c4e76ca90c0dc49802f62ae5e329a252fc6f9a  code/regional_model.py
+d2eab4a58ea43eda6cdb9ea85f22855f5a8e83947db10ad6b9bc1c353b781284  code/regions.py
+d8432017e99f6dcf3621c019765d8a5957bfa8a279285066c1000c802c2875c3  code/same_gene.py
+81224d6f8d22e0aa8ec6713d6ce7012ba8349f0571183b5b5b337fcf37c608cb  code/tree_recovery.py
+e533291d4230e679cd05d327000386da49eb7cb709a30511f785685c929e7823  code/weight.py
+45b5f0bc89cabb1ad2badc3e107f0c20449e4903863f074bda8938d4fba07db2  code/window_check.py
+9e44201c3f71e3cf2841557f804f554793f3957779a71a7a342e9cf86ff3757e  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+pandas 2.3.3
+numpy 2.3.5
+scipy 1.18.1
+scikit-learn 1.10.0
+pyBigWig 0.3.30
+h5py 3.15.1
+pyarrow 20.0.0
+pysam 0.24.1
+matplotlib 3.11.2
+chr3 sites 276978 within gains 16644
+chr4 sites 456144 within gains 16487
+chr2 sites 463188 within gains 20346
+chr1 sites 505536 within gains 25012
+chr5 sites 521113 within gains 14877
+chr6 sites 349470 within gains 15792
+chr8 sites 285111 within gains 9723
+chr7 sites 381572 within gains 4433
+chr10 sites 306977 within gains 14253
+chr9 sites 343635 within gains 4177
+chr12 sites 256627 within gains 11000
+chr11 sites 426502 within gains 3009
+chr15 sites 234499 within gains 8212
+chr14 sites 228931 within gains 13082
+chr13 sites 265404 within gains 18605
+chr16 sites 207997 within gains 9655
+chr18 sites 188815 within gains 11709
+chr19 sites 180180 within gains 5208
+chr17 sites 273475 within gains 4948
+                              T      M      H      F  amount  composition  control_T  control_H
+test         arm    fold                                                                       
+ATAC         inside all   0.812  0.352  0.459  1.378   0.591       -0.061      6.756      2.850
+             rest   all   1.079  0.740  0.338 -0.867   0.531        0.285     16.665      6.390
+T            inside 1     2.264  2.213  0.046 -2.244   1.218        1.052     56.958     18.075
+                    2     2.523  2.200  0.322 -1.906   1.406        0.849     56.694     17.664
+             rest   1     0.918  1.351 -0.438 -1.659   0.519        0.847     58.345     11.493
+                    2     1.225  1.400 -0.175 -1.120   0.759        0.653     58.174     11.332
+TH           inside 1     1.929  1.778  0.149 -2.017   1.070        0.762     56.829     16.004
+                    2     2.145  1.776  0.372 -1.561   1.239        0.595     56.395     15.617
+             rest   1     1.132  1.722 -0.596 -2.214   0.614        1.136     57.487     14.471
+                    2     1.387  1.690 -0.303 -1.626   0.810        0.901     57.183     13.994
+THearly      inside 1     1.337  1.396 -0.057 -1.631   0.801        0.657     57.633     14.536
+                    2     1.532  1.326  0.210 -1.287   0.955        0.431     57.431     14.129
+             rest   1     0.635  1.362 -0.733 -2.109   0.337        1.071     57.636     12.996
+                    2     0.794  1.319 -0.526 -1.612   0.459        0.895     57.423     12.545
+all          inside all   1.718  1.358  0.357 -2.410   0.960        0.464     37.071     11.674
+             rest   all   0.409  1.768 -1.361 -1.941   0.235        1.539     81.609     14.403
+body         inside all   3.062  2.493  0.566 -1.605   1.672        0.829     60.013     18.884
+             rest   all   0.619  1.809 -1.192 -1.766   0.390        1.419     83.553     15.430
+high_cov     inside all   2.330  1.947  0.379 -2.325   1.258        0.736     46.762     14.988
+             rest   all   0.454  1.835 -1.383 -1.895   0.268        1.569     84.368     14.849
+outside_ATAC inside all   2.451  2.074  0.374 -2.351   1.334        0.794     49.046     15.796
+             rest   all   0.423  1.818 -1.397 -1.930   0.243        1.578     83.663     14.796
+unmatched    inside 1     1.617  1.338  0.276 -2.747   0.883        0.514     37.074     11.766
+                    2     1.818  1.378  0.438 -2.062   1.027        0.409     37.067     11.583
+             rest   1     0.345  1.869 -1.530 -2.133   0.181        1.694     81.704     14.573
+                    2     0.472  1.666 -1.191 -1.749   0.289        1.383     81.515     14.234
+versus_below inside all   1.969  1.311  0.652 -1.306   1.039        0.290     51.198     16.289
+             rest   all   0.398  0.770 -0.380 -1.247   0.050        0.728     53.881     14.981
+vs_unmarked  inside all   1.719  1.355  0.361 -2.402   0.961        0.460     37.058     11.672
+             rest   all   0.442  1.829 -1.388 -1.951   0.266        1.569     83.570     14.540
+exit=0 2026-12-20T02:41:13+00:00

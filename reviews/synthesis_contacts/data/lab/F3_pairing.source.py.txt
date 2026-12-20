@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Fig 3C replicate on the 3x3 (or 5x5) edgeR loop set — shared-anchor Polycomb loop-length
+exchange slopegraph. Faithful to paper Figure3/shared_anchor_exchange.py: at anchors shared
+between a LOST Polycomb loop and a GAINED Polycomb loop, draw one line per anchor from the lost
+(long) span to the gained (short) span. Paired Wilcoxon. Both pc defs; headline = both_anchors.
+Run: conda run -n cooltools python scripts/fig3C_shared_anchor.py [adult|P13]
+"""
+import os, sys, numpy as np, pandas as pd
+from scipy.stats import wilcoxon
+import matplotlib.pyplot as plt
+import os as _o, sys as _s; _s.path.insert(0, _o.path.abspath(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "../../../shared")))  # paper/shared: helpers (figstyle, paths, figsave, artifact_mask, ...)
+sys.path.insert(0, "/data2/rs_256/hic/cool/paper"); from figstyle import apply_style, save, CLASS
+apply_style()
+TP = sys.argv[1] if len(sys.argv) > 1 else "adult"
+ROOT = os.environ.get("TROOT", "/data2/rs_256/hic/cool/edger_differential/loops_edger")
+FIGURES = f"{ROOT}/figures"; RESULTS = f"{ROOT}/results"; WIN = os.environ.get("WINTAG", "3x3")
+UNIV = f"{RESULTS}/edger_{WIN}_loops_{TP}_annotated.tsv"
+CONS = "/data2/rs_256/hic/cool/paper/reference/peaks/consensus"
+# adult = Epi (ctrl) beds ; P13 = P12 (ctrl) beds — matches 11_annotate.R
+if TP == "adult": MDIR, PFX = f"{CONS}/Epi", ""
+else:             MDIR, PFX = f"{CONS}/P12", "P12_"
+TOL = 20_000
+UP, DN = CLASS["gained"], CLASS["lost"]
+
+import bioframe as bf
+L = pd.read_csv(UNIV, sep="\t", low_memory=False)
+L["span_length"] = L["span"]
+def bed(p):
+    d = pd.read_csv(p, sep="\t", header=None, usecols=[0,1,2], names=["chrom","start","end"])
+    return bf.merge(d.sort_values(["chrom","start"]))
+for name, f in (("me3", f"{PFX}K27me3_ctrl.bed"), ("ac", f"{PFX}K27ac_ctrl.bed")):
+    pk = bed(f"{MDIR}/{f}")
+    for a in ("1","2"):
+        d = L[[f"chr{a}",f"start{a}",f"end{a}"]].copy(); d.columns = ["chrom","start","end"]; d["_i"] = np.arange(len(L))
+        hit = np.zeros(len(L), bool); hit[bf.overlap(d, pk, how="inner", return_index=False)["_i"].unique()] = True
+        L[f"{name}_{a}"] = hit
+L["pc_both"]   = L.me3_1 & L.me3_2 & ~(L.ac_1 | L.ac_2)
+L["pc_either"] = (L.me3_1 | L.me3_2) & ~(L.ac_1 | L.ac_2)
+
+def anchors(df):
+    rows = []
+    for a in ("1","2"):
+        rows.append(pd.DataFrame({"loop_id": df.loop_id, "chrom": df[f"chr{a}"],
+            "pos": ((df[f"start{a}"] + df[f"end{a}"]) // 2).astype(int),
+            "span": df.span_length, "direction": df.direction}))
+    A = pd.concat(rows, ignore_index=True)
+    A["key"] = A.chrom + ":" + (A.pos // TOL * TOL).astype(str)
+    return A
+
+def run(defcol, tag):
+    pc = L[L[defcol]]
+    lost = anchors(pc[pc.direction == "down_in_mutant"]); gained = anchors(pc[pc.direction == "up_in_mutant"])
+    shared = set(lost.key) & set(gained.key); rows = []
+    for k in shared:
+        lo = lost[lost.key == k]; ga = gained[gained.key == k]
+        rows.append(dict(polycomb_def=tag, anchor=k, chrom=k.split(":")[0],
+            lost_span=lo.span.median(), gained_span=ga.span.median(), n_lost=len(lo), n_gained=len(ga)))
+    P = pd.DataFrame(rows)
+    if len(P): P["shorter"] = P.gained_span < P.lost_span
+    return P
+
+pairs, summ = [], []
+for defcol, tag in (("pc_both","both_anchors"), ("pc_either","either_anchor")):
+    P = run(defcol, tag); pairs.append(P)
+    if len(P) >= 1:
+        w, p = wilcoxon(P.lost_span, P.gained_span)
+        summ.append(dict(polycomb_def=tag, n_shared=len(P), n_shorter=int(P.shorter.sum()),
+            n_longer=int((~P.shorter).sum()), median_lost_Mb=P.lost_span.median()/1e6,
+            median_gained_kb=P.gained_span.median()/1e3, pct_shorter=100*P.shorter.mean(), paired_wilcoxon_p=p))
+        print(f"[{tag:13s}] shared={len(P):3d} | {int(P.shorter.sum())} shorter / {int((~P.shorter).sum())} LONGER "
+              f"({100*P.shorter.mean():.0f}%) | lost {P.lost_span.median()/1e6:.2f}Mb -> gained {P.gained_span.median()/1e3:.0f}kb | p={p:.2e}")
+PAIRS = pd.concat(pairs) if pairs else pd.DataFrame()
+PAIRS.to_csv(f"{RESULTS}/F3C_shared_anchor_pairs_{TP}.csv", index=False)
+pd.DataFrame(summ).to_csv(f"{RESULTS}/F3C_shared_anchor_summary_{TP}.csv", index=False)
+
+# ---- slopegraph: TWO panels, both_anchors (K27me3 on BOTH ends) | either_anchor (K27me3 on >=1 end) ----
+# User request: carry the either-anchor definition alongside both-anchor, not just the stricter both.
+DEFS = [("both_anchors", "both anchors K27me3+"), ("either_anchor", "either anchor K27me3+")]
+summ_by = {x["polycomb_def"]: x for x in summ}
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 4.4), sharey=True)
+for ax, (tag, lab) in zip(axes, DEFS):
+    P = PAIRS[PAIRS.polycomb_def == tag].copy()
+    if len(P):
+        for _, r in P.iterrows():
+            c = DN if r.gained_span < r.lost_span else "#b0b0b0"
+            ax.plot([0, 1], [r.lost_span/1e6, r.gained_span/1e6], color=c, lw=.7, alpha=.5, zorder=1,
+                    marker="o", ms=2.5, mfc=c, mec="none")
+        ml, mg = P.lost_span.median()/1e6, P.gained_span.median()/1e6
+        ax.plot([0, 1], [ml, mg], color="k", lw=2.4, zorder=3, marker="D", ms=7,
+                mfc="white", mec="k", solid_capstyle="round")
+        ax.annotate(f"{ml:.2f} Mb", (0, ml), xytext=(-7, 0), textcoords="offset points", ha="right", va="center", fontsize=8, color=DN, fontweight="bold")
+        ax.annotate(f"{mg*1000:.0f} kb", (1, mg), xytext=(7, 0), textcoords="offset points", ha="left", va="center", fontsize=8, color=UP, fontweight="bold")
+    # stats folded into a 2-line title (no more overlap with the panel label)
+    stat_line = ""
+    if tag in summ_by:
+        s = summ_by[tag]; stat_line = f"\nn={len(P)} · {s['pct_shorter']:.0f}% shorter · p={s['paired_wilcoxon_p']:.1e}"
+    ax.set_yscale("log"); ax.set_xticks([0, 1]); ax.set_xticklabels(["lost\n(down)", "gained\n(up)"], fontsize=8)
+    ax.set_xlim(-.6, 1.6); ax.set_title(lab + stat_line, fontsize=8.5)
+    for sp in ("top", "right"): ax.spines[sp].set_visible(False)
+axes[0].set_ylabel("loop span (Mb, log)")
+fig.suptitle(f"Shared-anchor K27me3 Polycomb loop-length exchange ({TP}, {WIN})", fontsize=9, y=1.04)
+fig.tight_layout(rect=(0, 0, 1, 0.97))
+save(fig, f"F3C_shared_anchor_slopegraph_{TP}", figdir=FIGURES)
+print("DONE", TP, WIN)

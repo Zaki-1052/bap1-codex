@@ -99,3 +99,5 @@ The [variant study](../investigations/variant/README.md) relates to Cole's inter
 ## Phase 2 evidence
 
 [Summary of recruitment and catalytic alternatives](../reviews/synthesis_mechanism/README.md) · [Experimental contrasts](../reviews/synthesis_mechanism/evidence.md) · [Bibliographic evidence and reading limits](../reviews/synthesis_mechanism/sources.tsv). Includes the opposing predictions about H3K36me2 before and after ubiquitin deposition and what a selective interaction test would add.
+
+[Polycomb contacts](../reviews/synthesis_contacts/literature.md) compares the effects of perturbing canonical PRC1, its catalytic activity and cohesin-related proteins in embryonic stem cells, and evidence on neuronal subclasses.
