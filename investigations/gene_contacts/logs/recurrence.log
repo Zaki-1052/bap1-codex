@@ -1,0 +1,60 @@
+2026-12-20T04:56:07+00:00
+bash code/run.sh recurrence code/scale_counts.py 
+0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6  code/anatomy.py
+9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125  code/covariates.py
+198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c  code/inputs.py
+82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109  code/local_contrasts.py
+cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7  code/mutant.py
+5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1  code/pixels.py
+6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8  code/qualification.py
+d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c  code/reference.py
+abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443  code/residuals.py
+3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1  code/resolution.py
+1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705  code/rna.py
+42ee9c270dc2c1138dbc83dc062636fda179c1e1b889162bdccd5590a87c70da  code/scale_bound_check.py
+d0e5d745f8cb105652959fc8e0ce250e0231b72aa27b7f9dc3b8fe5ac6fa6cbf  code/scale_change.py
+e6356a14822e47f243181b4d8fe5d1f1c5e271df966492227db43a530432c8aa  code/scale_counts.py
+79fff231545c39dd0de3f9d21fd16256370de337d11bc48cfd3f34ff443b210b  code/scale_ipm.py
+53454ac74602b7651d54b08c6b0547de0b310334b96b522da78b6313ddbb588c  code/scale_joint.py
+d56d3be817b9a89906d4d757ee173493252aa40d008f0838f75fcb4c91356e86  code/scale_strata.py
+64cc09ad1fdaab750e36fa80e6abd6f14a6ffc4402f45aa2878b76c0599af585  code/scale_support.py
+4ed809f10a61f3a93a7e5d4aa4b04d0d2a844d25bef3a01c5965edbc7cc6b07b  code/secondary.py
+043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1  code/similarity.py
+e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf  code/states.py
+a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb  code/strength.py
+d24761c6daecbb73ad41b510d551946eb8bb674bdfa9906f2b05b1a936d1a593  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../../code/activate.sh
+/data2/codex/work/environments/astra/bin/python Linux-5.4.0-1103-aws-x86_64-with-glibc2.27 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+scipy 1.18.1
+h5py 3.15.1
+matplotlib 3.11.2
+scikit-learn 1.10.0
+reference       timing  pattern  features  top  n_top  rest  n_rest  top_p  rest_p    delta     d_lo     d_hi   ratio  ratio_lo  ratio_hi
+     ac20        adult expected         H  447    584  1166    2338 0.7654  0.4987  26.6694  23.9394  29.3994  1.5348    1.4746    1.5974
+     ac20        adult expected all_three  288    584   212    2338 0.4932  0.0907  40.2475  35.1754  45.3196  5.4386    4.6620    6.3446
+     ac20        adult  reverse         H  137    584  1172    2338 0.2346  0.5013 -26.6694 -29.3994 -23.9394  0.4680    0.4143    0.5286
+     ac20        adult  reverse all_three    4    584    40    2338 0.0068  0.0171  -1.0259  -1.8726  -0.1792  0.4003    0.1370    1.1698
+     ac20 both_batches expected         H  360    584   735    2338 0.6164  0.3144  30.2067  26.6060  33.8074  1.9609    1.8364    2.0938
+     ac20 both_batches expected all_three  169    584    60    2338 0.2894  0.0257  26.3721  21.4198  31.3243 11.2763    8.5613   14.8523
+     ac20 both_batches  reverse         H   97    584   740    2338 0.1661  0.3165 -15.0414 -17.8485 -12.2343  0.5248    0.4467    0.6165
+     ac20 both_batches  reverse all_three    2    584     3    2338 0.0034  0.0013   0.2142  -0.3219   0.7502  2.6689    0.2347   30.3560
+     ac20          P12 expected         H  265    584  1178    2338 0.4538  0.5038  -5.0082 -10.7144   0.6979  0.9006    0.7960    1.0190
+     ac20          P12 expected all_three   36    584    65    2338 0.0616  0.0278   3.3842   0.9448   5.8237  2.2173    1.4549    3.3791
+     ac20          P12  reverse         H  319    584  1160    2338 0.5462  0.4962   5.0082  -0.6979  10.7144  1.1009    0.9895    1.2249
+     ac20          P12  reverse all_three   32    584    90    2338 0.0548  0.0385   1.6300  -1.0527   4.3127  1.4234    0.8217    2.4659
+ P21ratio        adult expected         H  369    584  1194    2338 0.6318  0.5107  12.1156   8.0850  16.1463  1.2372    1.1571    1.3229
+ P21ratio        adult expected all_three  145    584   179    2338 0.2483  0.0766  17.1727  13.9879  20.3574  3.2430    2.8245    3.7235
+ P21ratio        adult  reverse         H  215    584  1144    2338 0.3682  0.4893 -12.1156 -16.1463  -8.0850  0.7524    0.6777    0.8354
+ P21ratio        adult  reverse all_three   11    584    67    2338 0.0188  0.0287  -0.9821  -2.4553   0.4910  0.6573    0.3286    1.3146
+ P21ratio both_batches expected         H  271    584   761    2338 0.4640  0.3255  13.8549  10.1318  17.5780  1.4257    1.3045    1.5580
+ P21ratio both_batches expected all_three   72    584    53    2338 0.1233  0.0227  10.0619   7.4441  12.6796  5.4386    3.9296    7.5270
+ P21ratio both_batches  reverse         H  135    584   676    2338 0.2312  0.2891  -5.7972  -9.3295  -2.2648  0.7995    0.6877    0.9295
+ P21ratio both_batches  reverse all_three    3    584     9    2338 0.0051  0.0038   0.1288  -0.5858   0.8433  1.3345    0.2400    7.4200
+ P21ratio          P12 expected         H  287    584  1164    2338 0.4914  0.4979  -0.6423  -6.1910   4.9064  0.9871    0.8816    1.1052
+ P21ratio          P12 expected all_three   36    584    67    2338 0.0616  0.0287   3.2987   1.8359   4.7615  2.1511    1.7137    2.7001
+ P21ratio          P12  reverse         H  297    584  1174    2338 0.5086  0.5021   0.6423  -4.9064   6.1910  1.0128    0.9081    1.1295
+ P21ratio          P12  reverse all_three   23    584    57    2338 0.0394  0.0244   1.5004  -0.5988   3.5996  1.6154    0.8524    3.0614
+exit=0 2026-12-20T04:56:09+00:00

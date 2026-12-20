@@ -1,6 +1,5 @@
 # investigations/gene_contacts/code/scale_bound_check.py
 """Independent check of the arithmetic of the joint contrast set on archived weights."""
-import time
 import numpy as np
 import pandas as pd
 from scipy.optimize import minimize_scalar,linprog

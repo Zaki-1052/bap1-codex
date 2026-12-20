@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<!-- synthesis/code/explore.html.in -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>DNA changes along a gene · Ferguson Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132f46;--mid:#445f74;--teal:#006c58;--blue:#155c95;--plum:#893466;--rule:#cbdbe1;--pale:#eff6f5;--bg:#f7f9fa}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,.top{width:min(1190px,94%);margin:auto}
+a{color:var(--blue);text-underline-offset:.16em}
+a:hover{color:var(--teal)}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:13px 0;gap:12px;font-size:.89rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.115em;font-weight:740;color:var(--teal);font-size:.72rem}
+nav a{margin-right:15px}
+header{border-bottom:1px solid var(--rule)}
+main{padding:19px 0 38px}
+h1{font-size:clamp(1.55rem,3vw,2.18rem);letter-spacing:-.04em;line-height:1.12;margin:6px 0}
+p{margin:6px 0;color:var(--mid)}
+h2{font-size:1.15rem;margin:2px 0 5px;line-height:1.28;letter-spacing:-.02em}
+h3{font-size:.95rem;margin:3px 0 4px}
+strong{color:var(--ink)}
+.controls{display:grid;align-items:end;grid-template-columns:minmax(175px,1fr) minmax(163px,1fr) 135px minmax(188px,1fr) auto;gap:13px;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:13px 16px;margin:15px 0 9px}
+button,select,input{font:inherit;color:inherit;border:1px solid #93acb8;border-radius:5px;background:white;min-height:37px;max-width:100%;padding:5px 8px}
+select,input{width:100%}
+button{cursor:pointer;font-weight:620}
+button:hover,button:focus-visible,select:hover{background:var(--pale);border-color:var(--teal)}
+button:disabled{cursor:default;opacity:.45}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #da8637;outline-offset:3px}
+label{font-size:.795rem;display:block;margin:0 0 4px;font-weight:650}
+.action{background:var(--teal);color:#fff;border:1px solid var(--teal);font-size:.86rem;padding:6px 12px}
+.action:hover,.action:focus-visible{color:var(--ink)}
+.tiny{font-size:.82rem;color:var(--mid)}
+.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:17px}
+.choices button{color:var(--blue);padding:2px 7px;font-size:.8rem;min-height:28px;border-color:#ccdae0}
+#matches{font-weight:600;color:var(--teal);margin-right:9px}
+#notice{padding:9px 13px;background:#ffefd6;border-left:3px solid #be651a;margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(260px,1fr) minmax(450px,1.6fr);gap:23px;align-items:start}
+#idLabel{font-size:1.62rem;font-weight:740;font-style:italic;margin-right:.5em;vertical-align:middle}
+#description{border-top:2px solid var(--ink);padding:12px 0}
+#summaryText{margin:4px 0;line-height:1.52;font-size:.92rem}
+.kicker{font-size:.72rem;font-weight:720;letter-spacing:.03em}
+#headline{padding-top:4px}
+table{font-size:.86rem;width:100%;border-collapse:collapse;text-align:right;color:var(--ink);line-height:1.25}
+td,th{border-bottom:1px solid #deeaed;padding:5px 8px}
+th{font-size:.78rem;font-weight:640;color:var(--mid)}
+td:first-child,th:first-child{text-align:left}
+tfoot td,tbody tr.strong td{font-weight:680;background:var(--pale)}
+th abbr{text-decoration:none} .ctrl{color:var(--blue)}.mut{color:var(--plum)}
+.wide{overflow-x:auto;width:100%}
+.chart{border-top:1px solid var(--rule);padding:11px 0 6px}
+.chartHeader{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px}
+.legend{display:flex;gap:16px;font-size:.83rem;font-weight:650}
+#track{display:block;touch-action:pan-y;cursor:crosshair}
+svg text{font-family:inherit;fill:var(--mid);font-weight:470;font-variant-numeric:tabular-nums}
+#focus{padding:14px 15px;background:#f5f9fa;border:1px solid var(--rule);border-radius:8px;margin-top:9px}
+#focus .row{grid-template-columns:1fr 1.25fr}
+#focus table{font-size:.83rem}
+#focus td,#focus th{padding:4px 6px}
+#focus input{border:0;background:transparent;min-height:20px;padding:0;accent-color:var(--teal);cursor:pointer}
+.picker{display:flex;gap:.55em;align-items:center}
+.picker button{min-width:38px;min-height:32px;font-size:1rem;line-height:1.2}
+#pointName{margin:5px 0;color:var(--teal);font-weight:650}
+#tags{display:flex;gap:9px;flex-wrap:wrap}
+#histone{margin:10px 0 0}
+details{border-top:1px solid var(--rule);margin:16px 0;padding:11px 2px}
+summary{cursor:pointer;font-weight:650}
+details p{max-width:85ch;margin:11px 0}
+.tag{padding:2px 7px;background:var(--pale);color:var(--teal);font-weight:640;border-radius:4px;display:inline-block}
+#allData td{white-space:nowrap}
+#allData tr:hover td{background:var(--pale)}
+#allData button{font-weight:500;color:var(--blue);font-size:.84rem;min-height:25px;background:none;border:0;text-decoration:underline}
+small{font-size:.79rem}
+@media(max-width:900px){.controls{grid-template-columns:1fr 1fr}.row,#focus .row{grid-template-columns:1fr;gap:9px}.controls .action{grid-column:1/-1}.top{padding-top:14px}.legend{font-size:.77rem;gap:12px;flex-wrap:wrap}nav a{margin-right:10px}}
+@media(max-width:535px){body{font-size:14px}main{padding-top:11px}main,.top{width:93%}.top{gap:5px}.controls{padding:9px;gap:8px}.controls input,.controls select{font-size:.84rem}#focus{padding:10px}td,th{padding:5px 4px;font-size:.77rem}#focus th,#focus td{font-size:.76rem}#idLabel{display:block}.choices{gap:5px}p.tiny{line-height:1.35}}
+@media print{.controls,.choices,nav,.picker,#allData,details{display:none}#track{max-width:100%;height:auto}.chart,#focus{break-inside:avoid}.top{width:100%}main{width:100%;padding-top:0}#focus, #description{border-color:#94aab3}}
+</style>
+</head>
+<body>
+<header><div class="top"><span class="eyebrow">Ferguson Lab &nbsp;·&nbsp; Math1-Cre cerebellum</span><nav aria-label="Study"><a href="../Synthesis.html">Synthesis</a><a href="figures/scale_contrast.pdf">Figure</a><a href="data/gene_index.tsv.gz">Gene table</a><a href="#methods" id="readMethods">Methods</a></nav></div></header>
+<main>
+<h1>DNA changes along a gene</h1>
+<p>Compare the most and least acetylated parts of 2,922 genes. The ranking uses H3K27ac in a separate study of normal granule cells.</p>
+<noscript><p>This local viewer requires JavaScript. Open the summary table and figure above to inspect the results without it.</p></noscript>
+<div class="controls">
+<div><label for="find">Gene or Ensembl ID</label><input id="find" type="search" autocomplete="off" placeholder="Name or ID ↵"></div>
+<div><label for="genes">Choose a match</label><select id="genes"></select></div>
+<div><label for="age">DNA cohort</label><select id="age"><option>Adult</option><option>P12</option></select></div>
+<div><label for="measure">DNA measurement</label><select id="measure"><option value="H">5hmCG</option><option value="F">5hmCG share</option><option value="T">Total modified CG</option><option value="M">5mCG</option></select></div>
+<button class="action" id="export" type="button">Export gene TSV</button>
+</div>
+<div class="choices"><span id="matches" aria-live="polite"></span>Examples chosen after analysis <button data-name="Kirrel3">Kirrel3</button><button data-name="Ank3">Ank3</button><button data-name="Iqsec3">Iqsec3</button><button data-name="Slit3">Slit3</button></div>
+<div id="notice" hidden></div>
+<section class="row" id="description">
+<div><span id="idLabel"></span><span class="tiny" id="idCode"></span><div id="coords" class="tiny"></div><p id="summaryText"></p><div id="tags" class="tiny"></div></div>
+<div><div class="kicker" id="headline"></div><div class="wide" id="summary"></div></div>
+</section>
+<section class="chart" aria-labelledby="chartLabel">
+<div class="chartHeader"><h2 id="chartLabel">Measured 5 kb intervals</h2><div class="legend"><span style="color:var(--teal)">■ High H3K27ac</span><span style="color:#617485">■ Low H3K27ac</span><span style="color:#597080">□ Middle</span><span class="ctrl">● Control</span><span class="mut">◆ Mutant</span></div><button type="button" id="zoom" class="tiny" aria-pressed="false">Expand intervals</button></div>
+<div class="wide" id="plot"><svg id="track" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Genomic profile of normal acetylation, control and mutant DNA and their difference"></svg></div>
+<p class="tiny">Select a bar or move the slider to inspect a position. Blank spans lack eligible bins. Axes rescale by gene and measurement. Coordinates are mm10, zero-based, end excluded.</p>
+</section>
+<section id="focus" aria-labelledby="pointName"><div class="row">
+<div><div class="picker"><button type="button" id="prev" aria-label="Previous measured interval">←</button><input aria-label="Choose measured interval" id="bin" type="range" min="1" step="1"><button type="button" id="next" aria-label="Next measured interval">→</button></div>
+<h2 id="pointName" aria-live="polite"></h2><div id="details" class="tiny"></div><div id="histone" class="tiny"></div></div>
+<div><h3 id="libraryTitle"></h3><div class="wide" id="pools"></div><p class="tiny" id="replication"></p></div>
+</div></section>
+<details id="allData"><summary>Show every interval for this gene</summary><div class="wide" id="table"></div></details>
+<details id="methods"><summary>Measurements, selection and limits</summary>
+<p>The 62,567 positions are eligible 5 kb bins inside nonoverlapping GENCODE vM25 protein-coding spans from the <a href="../investigations/gene_contacts/methods.md">equal-distance Hi-C comparison</a>. They lie outside the first 2 kb and contain at least ten common CGs. Each retained gene has at least six sampled bins and a reference expression identifier. This favors long, well-covered genes. Missing genes or bases have no implied response.</p>
+<p><strong>Normal acetylation.</strong> The P20 score comes from control H3K27ac ChIP after labeling granule cells at P6 in <a href="https://doi.org/10.1038/s41556-026-02043-2" rel="noreferrer">Zhao et al.</a> The display shows mean signal per bin. I rank genes on mean log₂(signal + 0.05) over their eligible bins. High and low bins are the top and bottom fifth within this gene, rounding counts down. A second P21 ranking uses a separate source’s IP and input. Its log₂ ratio adds 0.01 to both. <a href="../investigations/gene_contacts/scale.md">Full analysis</a>.</p>
+<p><strong>DNA.</strong> Each 5mCG, 5hmCG and total value averages common CGs within a bin. 5mCG and 5hmCG are fractions of all measured CGs. Total includes modified calls of uncertain type. Share is 100 × 5hmCG / (5mCG + 5hmCG) in each bin and pool. The viewer averages bins equally, then averages the four pools in each group. Each pool contains DNA from three animals. The P12 suffixes are identifiers within sex. Both age groups use different animals and processing. A positive change means higher in mutant. The difference between high and low changes is a point estimate. No individual gene or bin is called significant here.</p>
+<p><strong>Other lab assays.</strong> Adult chromatin values show the change in mean within-library percentile rank on the 71,200-position parent panel. Larger values indicate a relative shift toward that location. The RNA value is an adjusted adult gene-level log₂ fold change, restricted to compatible annotations. These samples and ages can differ from the DNA cohorts. A blank RNA value means no estimate passed those conditions.</p>
+<p>The example genes were selected to show heterogeneity after seeing their results. The rankings, biological units, contact test and selection effects are described in the <a href="../Synthesis.html">local study reader</a>. The <a href="data/gene_index.tsv.gz">index</a> gives all genes and effects. <a href="../investigations/gene_contacts/results/grid.parquet">DNA measurements</a> · <a href="../investigations/gene_contacts/results/states.parquet">Chromatin and RNA</a> · <a href="../investigations/gene_contacts/results/scale_input.parquet">Normal signals</a> · <a href="../investigations/acquisition/results/libraries.tsv">DNA pool IDs</a></p>
+</details>
+<p class="tiny">Private research materials · This file contains the profiles. No connection to the laboratory is required.</p>
+</main>
+<script type="application/json" id="library">@@LIBRARY@@</script>
+<script type="application/octet-stream" id="records">@@RECORDS@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const meta=JSON.parse(el("library").textContent), names=meta.genes;
+const text=el("records").textContent, byName=new Map(names.map(g=>[g.symbol,g]));
+const labels={T:"Total modified CG",H:"5hmCG",M:"5mCG",F:"5hmCG share"};
+const fmt=x=>x.toLocaleString("en-US");
+const fixed=(v,p=2)=>v.toFixed(p).replace("-","−");
+const signed=(x,p=2)=>(x>=0?"+":"")+fixed(x,p);
+const mean=x=>x.reduce((a,b)=>a+b,0)/x.length;
+const measure=(b,k,age)=>b[k].slice(age==="Adult"?8:0,age==="Adult"?16:8);
+const group=g=>g.tier>0?"High":g.tier<0?"Low":"Middle";
+const tag=k=>'<span class="tag">'+k+'</span>';
+const tf=(list,fn)=>list.map(fn).join("");
+let gene,rows,metric,age,focus=0,anchors=[],zoomed=false;
+const clean=str=>String(str).replace(/[&<>"]/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]));
+function loadRecords(g){
+ const bytes=atob(text.slice(g.row*meta.stride,(g.row+g.bins)*meta.stride));
+ const data=Uint8Array.from(bytes,c=>c.charCodeAt(0));
+ const view=new DataView(data.buffer);
+ const vals=[];
+ for(let j=0;j<g.bins;j++){
+  const a=Array.from({length:57},(_,i)=>view.getFloat32((j*57+i)*4,true));
+  const [offset,n,tier,P20,P21,ub,ac,atac,me3]=a;
+  const M=a.slice(9,25),H=a.slice(25,41),T=a.slice(41,57),F=H.map((h,k)=>100*h/(h+M[k]));
+  vals.push({start:offset*5000,n,tier,P20,P21,ub,ac,atac,me3,M,H,T,F});
+ }
+ return vals;
+}
+function terms(bins){
+ const value=Array.from({length:8},(_,j)=>mean(bins.map(r=>r.ys[j])));
+ const c=mean(value.slice(0,4)),m=mean(value.slice(4));
+ return {c,m,d:m-c};
+}
+function tr(label,a,unit){
+ return '<tr><td>'+label+'</td><td class="ctrl">'+fixed(a.c)+unit+'</td><td class="mut">'+fixed(a.m)+unit+'</td><td><b>'+signed(a.d)+'</b></td></tr>';
+}
+function list(){
+ const q=el("find").value.toLowerCase().trim(), hits=names.filter(g=>g.symbol.toLowerCase().includes(q)||g.gene_id.toLowerCase().includes(q));
+ const exact=hits.find(g=>[g.symbol,g.gene_id,g.gene_id.split(".")[0]].some(v=>v.toLowerCase()===q));
+ const opts=el("genes");
+ opts.innerHTML='<option value="">Select gene</option>'+tf(hits,k=>'<option value="'+clean(k.symbol)+'">'+clean(k.symbol)+'</option>');
+ el("matches").textContent=fmt(hits.length)+(hits.length===1?" match":" matches");
+ opts.disabled=!hits.length;
+ const note=el("notice");
+ note.hidden=hits.length>0;
+ if(!hits.length)note.textContent="No matching gene in this selection. The previous profile remains visible.";
+ if(!q&&gene)opts.value=gene.symbol;
+ if(q && exact && exact!==gene)choose(exact.symbol,false);
+ return exact||hits[0];
+}
+function choose(name,reset=true){
+ const g=byName.get(name);
+ if(!g)return;
+ if(gene!==g){gene=g;rows=loadRecords(g);focus=rows.findIndex(b=>b.P20===Math.max(...rows.map(r=>r.P20)));}
+ if(reset){el("find").value="";list();}
+ el("genes").value=name;
+ update();
+}
+function update(){
+ age=el("age").value;metric=el("measure").value;
+ const label=labels[metric],g=gene;
+ document.title=g.symbol+" · "+label+" · "+age;
+ const ref="#"+encodeURIComponent(g.symbol)+"/"+age+"/"+metric;
+ if(location.hash!==ref)history.replaceState(null,"",ref);
+ el("idLabel").textContent=g.symbol;
+ el("idCode").textContent=g.gene_id;
+ el("coords").textContent=g.chrom+"  "+fmt(g.start)+" – "+fmt(g.end)+"  ("+(g.strand==="+"?"+":"−")+")  ·  "+fmt(g.bins)+" intervals";
+ el("tags").innerHTML=tag("Gene fifth "+g.fifth+" of 5")+" "+tag(g.gene_RNA_adult_log2fc===null?"No matched adult RNA estimate":"Adult RNA "+signed(g.gene_RNA_adult_log2fc)+" log₂");
+ for(const x of rows){
+  x.ys=measure(x,metric,age);
+  x.c=mean(x.ys.slice(0,4));x.m=mean(x.ys.slice(4));x.d=x.m-x.c;
+ }
+ const high=terms(rows.filter(b=>b.tier>0)),low=terms(rows.filter(b=>b.tier<0));
+ const gap={c:high.c-low.c,m:high.m-low.m,d:high.d-low.d};
+ const gapText=Math.abs(gap.d)<.005?"less than 0.005 points apart":fixed(Math.abs(gap.d))+" points "+(gap.d>0?"higher":"lower");
+ el("summaryText").innerHTML=Math.abs(gap.d)<.005?"The two "+label+" changes were less than 0.005 points apart.":"The "+label+" change was <strong>"+gapText+"</strong> in the more acetylated fifth of this gene.";
+ el("headline").textContent=age+" · "+label+" · mutant − control in points";
+ el("summary").innerHTML='<table><thead><tr><th>Normal H3K27ac</th><th>Control</th><th>Mutant</th><th>Change</th></tr></thead><tbody>'+
+ tr("All sampled bins",terms(rows),"%")+tr("Higher ("+g.n_per_tail+")",high,"%")+tr("Lower ("+g.n_per_tail+")",low,"%")+
+ '</tbody><tfoot>'+tr("High − low, points",gap,"")+'</tfoot></table>';
+ el("bin").max=String(rows.length);
+ el("chartLabel").textContent=label+" along "+g.symbol;
+ draw();selectBin(focus,true);
+ el("table").innerHTML='<table><thead><tr><th>Bin start</th><th>CGs</th><th>H3K27ac</th><th>P20 signal</th><th>Control %</th><th>Mutant %</th><th>Change (points)</th></tr></thead><tbody>'+
+ tf(rows,(x,i)=>'<tr><td><button data-j="'+i+'">'+fmt(x.start)+'</button></td><td>'+x.n+'</td><td>'+group(x)+'</td><td>'+fixed(x.P20,4)+'</td><td>'+fixed(x.c)+'</td><td>'+fixed(x.m)+'</td><td>'+signed(x.d)+'</td></tr>')+'</tbody></table>';
+}
+function draw(){
+ const left=56, width=Math.max(200,el("plot").clientWidth-83,zoomed?Math.ceil((gene.end-gene.start)/5000)*12:0);
+ const height=280,svg=el("track");
+ svg.setAttribute("width",width+left+23);svg.setAttribute("height",height);
+ const span=gene.end-gene.start, scale=width/span;
+ const pos=b=>left+(b-gene.start)*scale;
+ const bw=.90*5000*scale;
+ const maxRef=Math.max(...rows.map(b=>b.P20));
+ const maxY=Math.max(10,Math.ceil(Math.max(...rows.map(r=>Math.max(r.c,r.m)))/10)*10);
+ const step=Math.max(1,Math.ceil(Math.max(...rows.map(r=>Math.abs(r.d)))/2)*2);
+ let out="";
+ const words=(x,y,v,anchor="start",size=11)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="'+size+'">'+v+'</text>';
+ const line=(x0,x1,y0,y1,color,th=1)=>'<line x1="'+x0+'" x2="'+x1+'" y1="'+y0+'" y2="'+y1+'" stroke="'+color+'" stroke-width="'+th+'"/>';
+ const baseline=(y,lab)=>words(left-8,y+3,lab,"end")+line(left,left+width,y,y,"#d8e3e8");
+ out+=words(left,13,"Normal P20 H3K27ac  ·  signal",undefined,12);
+ out+=baseline(26,fixed(maxRef,2))+baseline(64,"0");
+ out+=words(left,84,labels[metric]+"  ·  %",undefined,12);
+ out+=baseline(95,maxY)+baseline(129,maxY/2)+baseline(163,"0");
+ out+=words(left,183,"Mutant − control  ·  points",undefined,12);
+ out+=baseline(194,"+"+step)+baseline(252,"−"+step)+line(left,left+width,223,223,"#7892a1");
+ out+=words(left-8,226,"0","end");
+ const xs=rows.map(r=>pos(r.start+2500));
+ anchors=xs;
+ out+='<rect id="pointer" x="0" y="20" width="'+Math.max(3,bw+2)+'" height="237" fill="#f5bc48" opacity=".24" stroke="#945306" stroke-width="1.1"/>';
+ rows.forEach((r,i)=>{
+  const x=xs[i], col=r.tier===1?"#00765e":r.tier===-1?"#637786":"#b8c9d1";
+  const h=maxRef>0?38*r.P20/maxRef:0;
+  const cy=163-68*r.c/maxY,my=163-68*r.m/maxY;
+  const rad=Math.max(.6,Math.min(3.5,bw*.29));
+  out+='<rect x="'+(x-bw/2)+'" y="'+(64-h)+'" width="'+bw+'" height="'+Math.max(.4,h)+'" fill="'+col+'"/>';
+  out+=line(x,x,cy,my,"#8095a6",1.4);
+  out+='<circle cx="'+x+'" cy="'+cy+'" r="'+rad+'" fill="#155c95" stroke="white" stroke-width=".4"/>';
+  out+='<path d="M'+x+' '+(my-rad-1)+' l'+(rad+1)+' '+(rad+1)+' l-'+(rad+1)+' '+(rad+1)+' l-'+(rad+1)+' -'+(rad+1)+' Z" fill="#893466" stroke="#fff" stroke-width=".5"/>';
+  const ah=29*Math.abs(r.d)/step;
+  out+='<rect x="'+(x-bw/2)+'" y="'+(r.d>0?223-ah:223)+'" width="'+bw+'" height="'+ah+'" fill="'+"#39556b"+'"/>';
+ });
+ const nt=width<250?2:(width<780?3:5);
+ for(let k=0;k<nt;k++){
+  const a=k/(nt-1);
+  out+=words(left+a*width,273,fmt(Math.round(gene.start+a*span)),k===0?"start":k+1===nt?"end":"middle");
+ }
+ svg.innerHTML=out;
+}
+function selectBin(j,scroll){
+ focus=Math.min(rows.length-1,Math.max(0,j));
+ const r=rows[focus],p=el("pointer"),x=anchors[focus];
+ p.setAttribute("x",x-Number(p.getAttribute("width"))/2);
+ el("bin").value=String(focus+1);
+ el("prev").disabled=focus===0;el("next").disabled=focus===rows.length-1;
+ el("pointName").textContent=gene.chrom+"  "+fmt(r.start)+" – "+fmt(r.start+5000);
+ el("details").textContent="Interval "+(focus+1)+" of "+rows.length+"  ·  "+r.n+" common CGs  ·  "+group(r)+" H3K27ac  ·  P20 signal "+fixed(r.P20,4);
+ el("histone").innerHTML="<strong>Adult chromatin change</strong> in percentile points<br>H2AK119ub "+signed(r.ub,1)+" &nbsp; H3K27ac "+signed(r.ac,1)+"<br>ATAC "+signed(r.atac,1)+" &nbsp; H3K27me3 "+signed(r.me3,1);
+ el("libraryTitle").textContent=age+" "+labels[metric]+" at this position";
+ const labs=age==="Adult"?["Female · batch 1","Female · batch 2","Male · batch 1","Male · batch 2"]:["Female · 1","Female · 2","Male · 1","Male · 2"];
+ const y=r.ys;
+ let html='<table><thead><tr><th>DNA pool</th><th>Control</th><th>Mutant</th><th>Points</th></tr></thead><tbody>';
+ labs.forEach((s,i)=>{html+=tr(s,{c:y[i],m:y[4+i],d:y[i+4]-y[i]},"%");});
+ el("pools").innerHTML=html+'</tbody><tfoot>'+tr("Mean",r,"%")+'</tfoot></table>';
+ el("replication").textContent=age==="Adult"?"Three mice per pool. Samples in the same row share sex and batch.":"Three mice per pool. Numbers within sex are labels. They do not establish matched pairs.";
+ if(scroll){
+  const box=el("plot");
+  if(x<box.scrollLeft+50||x>box.scrollLeft+box.clientWidth-32)box.scrollLeft=Math.max(0,x-box.clientWidth/2);
+ }
+}
+function tabContent(){
+ const header=["gene_id","symbol","mm10_chr","start","end","nCG","within_group","P20_signal","P21_log2_ratio",
+              "adult_ub_rank_change","adult_ac_rank_change","adult_atac_rank_change","adult_me3_rank_change",
+              ...["M","H","T","F"].flatMap(k=>meta.libraries.map(l=>k+"_pct_"+l))];
+ const lines=[header.join("\t"),...rows.map(r=>[gene.gene_id,gene.symbol,gene.chrom,r.start,r.start+5000,r.n,group(r),r.P20,r.P21,r.ub,r.ac,r.atac,r.me3,
+                                             ...r.M,...r.H,...r.T,...r.F].join("\t"))];
+ return lines.join("\n")+"\n";
+}
+function download(){
+ const link=document.createElement("a");
+ const u=URL.createObjectURL(new Blob([tabContent()],{type:"text/tab-separated-values;charset=utf-8"}));
+ link.href=u;link.download=gene.symbol+"_5kb.tsv";document.body.append(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(u),1000);
+}
+el("track").addEventListener("click",e=>{
+ const x=e.clientX-el("track").getBoundingClientRect().left;
+ const d=anchors.map(a=>Math.abs(a-x));selectBin(d.indexOf(Math.min(...d)),false);
+});
+el("bin").addEventListener("input",e=>selectBin(Number(e.target.value)-1,true));
+el("prev").onclick=()=>selectBin(focus-1,true);
+el("next").onclick=()=>selectBin(focus+1,true);
+el("find").oninput=()=>list();
+el("find").onkeydown=e=>{
+ if(e.key==="Enter"){const g=list();if(g)choose(g.symbol);}
+ if(e.key==="Escape"){el("find").value="";list();}
+};
+el("genes").onchange=e=>{if(e.target.value)choose(e.target.value);};
+el("age").onchange=el("measure").onchange=update;
+el("export").onclick=download;
+el("zoom").onclick=()=>{zoomed=!zoomed;el("zoom").setAttribute("aria-pressed",String(zoomed));el("zoom").textContent=zoomed?"Fit full gene":"Expand intervals";draw();selectBin(focus,true);};
+el("readMethods").onclick=e=>{e.preventDefault();el("methods").open=true;el("methods").scrollIntoView();};
+document.querySelectorAll("button[data-name]").forEach(b=>b.onclick=()=>choose(b.dataset.name));
+el("table").onclick=e=>{const b=e.target.closest("[data-j]");if(b){selectBin(Number(b.dataset.j),true);el("focus").scrollIntoView();}};
+let pending;
+window.addEventListener("resize",()=>{clearTimeout(pending);pending=setTimeout(()=>{draw();selectBin(focus,true);},150);});
+function initial(){
+ const [key,a,m]=location.hash.slice(1).split("/");
+ el("age").value=a==="P12"?"P12":"Adult";
+ el("measure").value=Object.keys(labels).includes(m)?m:"H";
+ const name=names.find(g=>[g.symbol,g.gene_id].includes(key));
+ choose(name?name.symbol:"Kirrel3");
+ if(key&&!name){
+  el("notice").textContent="This link did not identify an eligible gene. Showing the Kirrel3 example.";
+  el("notice").hidden=false;
+ }
+}
+window.addEventListener("hashchange",initial);
+initial();
+</script>
+</body></html>

@@ -3,9 +3,9 @@
 import numpy as np
 import pandas as pd
 from scipy.optimize import linprog
-from scale_change import materials,profile,bound,summary_samples
+from scale_change import materials,profile,bound
 from inputs import save
-from strength import interval,student
+from strength import interval
 
 READOUTS=['H','F','T','S']
 RANKINGS=['ac20','P21ratio']
@@ -43,7 +43,7 @@ def maximize(a,target):
     np.testing.assert_allclose(step@u[order]+start[0],target,atol=2.e-9)
     return base+step@v[order]
 
-def solve(x,y,w,verify=False):
+def solve(x,y,w,verify=False,method="highs"):
     a=segments(x,w)
     control=x@w
     target=y@w
@@ -60,8 +60,9 @@ def solve(x,y,w,verify=False):
             # vector components away from solver feasibility thresholds.
             for sign,value in [(-1,high),(1,low)]:
                 res=linprog(sign*1e6*a[:,1],A_eq=a[:,0][None,:]*1e6,b_eq=[target[0]*1e6],
-                            bounds=(0.,1.),method='highs')
+                            bounds=(0.,1.),method=method,options={'presolve':False})
                 assert res.success,res.message
+                print(method,sign,'objective',res.fun*sign/1e6,'iterations',res.nit,flush=True)
                 np.testing.assert_allclose(value,res.fun*sign/1e6,atol=3.e-6)
     return dict(c_between=control[0],m_between=target[0],c_within=control[1],m_within=target[1],
                 base_low=lo1,base_high=hi1,low=lo,high=hi,between_feasible=ok,
@@ -79,7 +80,7 @@ def weights(s,score,local):
         b/=b[b>0].sum()
     return np.column_stack([a,b])
 
-def main():
+def main(method="highs",prefix="scale_joint"):
     s,d,info=materials()
     assert s.cc.nunique()==19
     results=[];summary=[]
@@ -109,12 +110,12 @@ def main():
                                 x=c[:,j-1] if j else c.mean(1)
                                 y=m[:,j-1] if j else m.mean(1)
                                 verify=(omit==j==0 and age=='adult' and population=='all')
-                                solution=solve(x,y,w,verify=verify)
+                                solution=solve(x,y,w,verify=verify,method=method)
                                 results.append({**ids,'assignment':j,'lp':verify and solution['between_feasible'],**solution})
                     if omit==0:
                         print(score,local,population,len(q),'calculated',flush=True)
     table=pd.DataFrame(results)
-    save(table,'scale_joint.tsv.gz')
+    save(table,prefix+'.tsv.gz')
     parts=table.query("population=='all' and assignment==0")
     for key,q in parts.groupby(['reference','local','stage','mark']):
         assert q.omitted.tolist()==list(range(20))
@@ -127,7 +128,7 @@ def main():
                'affine_error':q.m_within-q.affine_prediction,'above':q.above,'below':q.below}[name]
             summary.append([*key,name,*interval(r.to_numpy())])
     z=pd.DataFrame(summary,columns=['reference','local','stage','mark','quantity','value','lo','hi'])
-    save(z,'scale_joint_range.tsv')
+    save(z,prefix+'_range.tsv')
     print(parts.query("omitted==0 and stage=='adult'").round(4).to_string(index=False))
     print(z.query("reference=='ac20' and stage=='adult' and quantity in ['above','below','affine_error']").round(4).to_string(index=False))
     print('LP-checked rows',int(table.lp.sum()))

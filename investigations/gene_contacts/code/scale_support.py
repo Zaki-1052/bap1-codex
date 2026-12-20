@@ -4,8 +4,8 @@ import numpy as np
 import pandas as pd
 from scale_strata import build,groups,SOURCES
 from scale_change import profile,summary_samples
-from inputs import TARGET,read,save,TRACK
-from strength import interval,student
+from inputs import TARGET,read,save
+from scipy.stats import t as student
 
 def sample_fields(mu):
     vals=summary_samples(mu)

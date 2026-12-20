@@ -85,3 +85,7 @@ In the same comparison 5hmCG falls by −.92 versus −1.27. Its share falls by 
 Selecting a high–low pair at similar control total and 5hmCG at both ages leaves 1,079 or 1,083 genes, with held differences in total of +.34 and +.42. Tightening the match leaves just 468 or 490 genes. The differences are now +.02 [−.14, .18] and +.10 [−.07, .27]. Much of the attenuation occurs simply by limiting the genes. Before selecting the closest positions in those same genes, the gaps are +.46 and +.37. The P20 signal contrast drops to .23 and .23 in the final pairs. The adult ubiquitin change also differs by only −.04 and −.09 percentile points.
 
 [Source contrasts](results/local_effects.tsv) · [Matched support and age comparison](results/local_checks.tsv) · [Which positions enter](results/selection_pairs.parquet). The normal ChIP signal predicts susceptibility. This comparison cannot show that acetylation has an additional causal role at fixed DNA chemistry or specify a P20 critical period. The two measures vary together in the population, and forcing one to be similar restricts the range of the other.
+
+## A later check on this interpretation
+
+The [same normal ranking applied to both scales](scale.md) exposes an exception. The adult 5hmCG gap narrows between genes but widens within the highest fifth. Matching on actual local H3K27ac largely removes the evidence for extra susceptibility of those genes. The [interactive viewer](../../synthesis/genes.html) includes all 2,922 genes.

@@ -1,0 +1,114 @@
+2026-12-20T04:57:01+00:00
+bash code/run.sh reproduction_scale code/replay_scale.py --viewer 
+d20398f0ba7cfc2def1c9a5a0003aa3f9f1934f3007c24b1d7f539a321592e8d  code/contrast_figure.py
+1c07a2e3f2ea1c199a1f178b112a357c62c895be363dc8420d4a86f8b6ef3094  code/explore.py
+b8d8877579b657ea378f995307879556b070435f7e500715efeb497372393f1b  code/explore_test.py
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c  code/figures.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd  code/isolated.py
+3010a0af4be662192bae221bd98b1a5901ab35268859212c4d19d815b553b943  code/live_sources.py
+b153a697e24f7d3abcd0f17439a435b341ebcd330cdf1a0a0efbfa9af1fc31c5  code/refresh.py
+d4ab12b9f5156e7f55859c96da34738d12b03b30eee5f6e35d887044df006549  code/replay_scale.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a  code/verify.py
+124bef0f31a80ebab2400d4c983f19915a813bec662e9b0e7d5a68ab5d4fb950  code/verify_mutant.py
+a00b4a05adafcf225844c0978ff754b6fb0a9fae0f95499bf778dc4737e1b36a  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+scipy 1.18.1
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+matplotlib 3.11.2
+pymupdf 1.26.0
+copy investigations/acquisition/results/libraries.tsv e3bb065e862d450848bd789894cb692ffe0c6f612c33521de4dcf54f92cbdf56
+copy investigations/gene_contacts/results/grid.parquet 4a6fac3b9de9a6232516de6cadac5b19d877c10c58a1b2cb8257f5dc8a63f4b6
+copy investigations/gene_contacts/results/scale_input.parquet 3ba62f3703ae94c97acc340208dd45dba53a62151aeece1649b9236cbc180c5a
+copy investigations/gene_contacts/results/secondary.parquet a50f68654344037ef31ea18c97270ba0d340fbbdb7ed111329a38b0fc5c59b90
+copy investigations/gene_contacts/code/anatomy.py 0f6586eb859d7694b6117863b0f44527823e8e053f6c91fa1c5164266694fee6
+copy investigations/gene_contacts/code/covariates.py 9cf01af4761c21e4b1959f08a5aa8826faa8bc8b12e7466d3a59e36289421125
+copy investigations/gene_contacts/code/inputs.py 198e2da7dccb06ca639b2adce97eea7c43c18955a45223cefd94eb7398b5dd1c
+copy investigations/gene_contacts/code/local_contrasts.py 82049447e64db8ccda01062598984e3550d0f30f9f7303ee9f7d0ffc088ff109
+copy investigations/gene_contacts/code/mutant.py cb9c6672736d3795286d2f64fdba182399366a6d40b40176e8584f780f14ffa7
+copy investigations/gene_contacts/code/pixels.py 5f598871579b3466cc225142ac1b0d20dd3f5273ab0ea27113223c1e4d2dd5e1
+copy investigations/gene_contacts/code/qualification.py 6d35c815bed98bb0e3659b96b97db1370941945250077bca6a8c3db6db1c15a8
+copy investigations/gene_contacts/code/reference.py d68c966674eda75e99f10c8f9686d5d9a4689e9afd256545b568858e8696720c
+copy investigations/gene_contacts/code/residuals.py abdf79e6914b94a169e0850d31b7e302118cbb85497cf6c4ff7600a948fcb443
+copy investigations/gene_contacts/code/resolution.py 3c7804ab88afc378d7d615925f33b027e6a88ee8567794ad99edd9a13f97bdb1
+copy investigations/gene_contacts/code/rna.py 1a008c862b65bdc6bc13a9df183267da03e724ba14463ee5badecf4ac9bac705
+copy investigations/gene_contacts/code/scale_bound_check.py 407f1cd5f0dc9e8d09b2c0156ec99a79a3140139c469d079592b19675f15102f
+copy investigations/gene_contacts/code/scale_change.py 1b2fb02cffd028263240481f1d57052ffe95c3be1f38b615a1bb056dcdd86e0c
+copy investigations/gene_contacts/code/scale_counts.py e6356a14822e47f243181b4d8fe5d1f1c5e271df966492227db43a530432c8aa
+copy investigations/gene_contacts/code/scale_ipm.py 79fff231545c39dd0de3f9d21fd16256370de337d11bc48cfd3f34ff443b210b
+copy investigations/gene_contacts/code/scale_joint.py 53454ac74602b7651d54b08c6b0547de0b310334b96b522da78b6313ddbb588c
+copy investigations/gene_contacts/code/scale_strata.py d56d3be817b9a89906d4d757ee173493252aa40d008f0838f75fcb4c91356e86
+copy investigations/gene_contacts/code/scale_support.py 3c7345225af5f9d61154b5be0892d42b2a1676cce4beac2f7e37de83f1202660
+copy investigations/gene_contacts/code/secondary.py 4ed809f10a61f3a93a7e5d4aa4b04d0d2a844d25bef3a01c5965edbc7cc6b07b
+copy investigations/gene_contacts/code/similarity.py 043552ab3d90677c73a344366babccd8d716f85a11097d3928670743b12ea0a1
+copy investigations/gene_contacts/code/states.py e22bbd6a11cb8afe1e1902de96afaeb59809c3440b86103f490af3a78cb5e3bf
+copy investigations/gene_contacts/code/strength.py a2c08979bada9705b85f4032451007ca0cf9ccede862b8394c2913c446f304cb
+copy reviews/synthesis_scale_check/verify.py f8f16f962088d40f8b049a8f824a7d23d129bbe8a3ee567c74b8a443cfa4b90b
+copy reviews/synthesis_scale_check/qualify.py 1bff313cde661d29904219f3777548e4441590dfef11f1114b683b763b3ea664
+copy synthesis/code/figures.py ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c
+copy synthesis/code/contrast_figure.py d20398f0ba7cfc2def1c9a5a0003aa3f9f1934f3007c24b1d7f539a321592e8d
+command /data2/codex/work/environments/astra/bin/python -Bu investigations/gene_contacts/code/scale_change.py
+exit 0   all c_adult_ac within  contrast 22684   2922    H adult   5.2448  5.6513   5.6176   5.6911     -0.0009       5.2457  -0.0021    5.2818   -0.0010     5.2459 -0.0004 -0.0021 -0.0000 -0.0017  5.2818  5.2319  5.2266  5.2433
+command /data2/codex/work/environments/astra/bin/python -Bu investigations/gene_contacts/code/scale_strata.py
+exit 0 All full-population contrasts reproduced.
+command /data2/codex/work/environments/astra/bin/python -Bu investigations/gene_contacts/code/scale_counts.py
+exit 0  P21ratio          P12  reverse all_three   23    584    57    2338 0.0394  0.0244   1.5004  -0.5988   3.5996  1.6154    0.8524    3.0614
+command /data2/codex/work/environments/astra/bin/python -Bu investigations/gene_contacts/code/scale_support.py
+exit 0 P21ratio  adult_gc  remaining    520     1955 501.0     0.3194    0.1045  0.1376    0.0817    0.1935
+command /data2/codex/work/environments/astra/bin/python -Bu investigations/gene_contacts/code/scale_joint.py
+exit 0 LP-checked rows 16
+command /data2/codex/work/environments/astra/bin/python -Bu investigations/gene_contacts/code/scale_bound_check.py
+exit 0 direct checks passed 144
+command /data2/codex/work/environments/astra/bin/python -Bu reviews/synthesis_scale_check/verify.py
+exit 0 Verified 250268 bin assignments, 9600 library values, 1800 effects, 144 ranges.
+command /data2/codex/work/environments/astra/bin/python -Bu reviews/synthesis_scale_check/qualify.py
+exit 0  P21ratio   0.050 -0.018327 0.289407 0.307734  0.238650  0.376817 -0.258202 0.239875 0.049531  -0.098134   0.197197  0.017870  0.088298     -2.267641      2.249314             2.011018
+command /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/contrast_figure.py
+exit 0 wrote scale_contrast
+copy synthesis/code/explore.py 1c07a2e3f2ea1c199a1f178b112a357c62c895be363dc8420d4a86f8b6ef3094
+copy synthesis/code/explore.html.in 8ada9e58c95735e1f9e0cac39950716f35e855cf82dc0a68d9308e1c87eb12d3
+copy results/core/genes.tsv.gz 91bbbff4249c4925ba0c43690aa17413006948eb29cd7b100abffbbd54a51bcb
+copy investigations/gene_contacts/results/states.parquet 2b804e0b50ed631546896a87bab53d92824aad19a7c678ffac14d3c7fd456d21
+command /data2/codex/work/environments/astra/bin/python -Bu synthesis/code/explore.py
+exit 0 genes.html 20032599 0ab6fce6d15726c6f2b4a1be72bec94f485e4a302af0befcc22b56fa7072bf26
+match investigations/gene_contacts/results/scale_bounds.tsv 754d2234b43260c82912a5ee7d74de6aebeee109398dd74ed6e0f93a7bbf56f1
+match investigations/gene_contacts/results/scale_change.tsv 4f955d19cb6697a68dc24bfa564b8a1563a4b5f97307e1f871463c137a239689
+match investigations/gene_contacts/results/scale_change_inputs.tsv 737e7d7881dba7ef51d3f5271d95cddff1935a4857ae2c5ede2ede8b0d961f0d
+match investigations/gene_contacts/results/scale_counts.tsv 66fdb371afdcb11d61a5f1898b8c494fe632747d27b29298ac983b1d3f7b6055
+match investigations/gene_contacts/results/scale_dual.tsv 2c4d001f1ed99910449baaedf80bbd53b6d7f8525835c671890a26a188bfdce7
+match investigations/gene_contacts/results/scale_exposures.parquet 4de12b20f62ae430c28f43d53a9efef2a67d943689ebe50b26c34d316b9326b4
+match investigations/gene_contacts/results/scale_fifths.tsv 7b33c1d88aed4ea434bb6b1041d3a7cf1714ae5bbdbbfdf8b8d586734591802b
+match investigations/gene_contacts/results/scale_fifths_terms.tsv 2f4690427fc7de63d49e9367494ba9b5936b7b7d127dd288bd2a6acaafd78ddf
+match investigations/gene_contacts/results/scale_genes.parquet 70bfbd9fd428880f740017bf33df1b28e8f67bfebc4a4a9d107e89c2b58efec4
+match investigations/gene_contacts/results/scale_joint.tsv.gz ba88427db7367d58eeed1828821d2e97244c1a2a52cf6870d113cc535e983a1f
+match investigations/gene_contacts/results/scale_joint_range.tsv 35d7bf63d64c7a6080b25f251bd185ae9d56344f1a96dd21e694a6ab21b51a60
+match investigations/gene_contacts/results/scale_libraries.tsv.gz dc493adb01683db712ad57318aeb954993f81cb845def827ecd4468c4432af61
+match investigations/gene_contacts/results/scale_overlap.tsv 0e4f6397700f9662e4ffe53c1b8b5aba5bb25e117bb66d1fd1ea60f57741f57a
+match investigations/gene_contacts/results/scale_weights.parquet cfab25822406bf11be28929e1f7e89d6a3a4a9e430ca1334ac6eb04de093aa7b
+match investigations/gene_contacts/results/fifth_samples.tsv.gz 1825ee83cffbd37bb6b6415b9e1a2300552e056d89ab3e88c37a9378d5b41ff9
+match reviews/synthesis_scale_check/agreement.tsv a1ffb48b9d8975e173d2666ca297fb70f26ffa31b08173ab1145ba129af28eff
+match reviews/synthesis_scale_check/chromosome.tsv f5a9c2640ab906ab272a78556c8b8a401798973cbfbb10b54179ecaab65f161c
+match reviews/synthesis_scale_check/effects.tsv 0c3c9205cf35e9795ce9f9ef7577c3e7e26dfa21d5f9262804203adf3131f41d
+match reviews/synthesis_scale_check/inputs.tsv e2c1988bc329173a9a4313488c294931bd9718cebb0880fd4a6598fb104de993
+match reviews/synthesis_scale_check/mixture_arms.tsv 5203c91668b10cacf1e4fb92020b2d5c676377ec9cfb276c30dff5bd77a8e737
+match reviews/synthesis_scale_check/mixture_limits.tsv b5d06445ffd27668f95af656173e39acd7beffed5fc6b3873a4345ccdf2f2f42
+match reviews/synthesis_scale_check/pools.tsv dd5c55dfbfe5f8fe841bbf7c7f089d2f0a03f69bac57ead8657e2514c5b59160
+match reviews/synthesis_scale_check/ranges.tsv 3db13c563599c506fccd01608214838a149b73e343c78cabce19b234a4c4e5a8
+match reviews/synthesis_scale_check/top_genes.tsv 3203e8a898aa178a0f700364f8789ba3590bb571ef70fb8e1d82779f10a5f1d1
+match reviews/synthesis_scale_check/top_summary.tsv 5d84aadd72ecb486b6866b4b59ddd31613d3193f409e2d28447cf47c27bab55f
+match reviews/synthesis_scale_check/within_range.tsv 6a373652d963c1dcdb3a5b63f8c486555a131d5af2b8939eb8251d04512a93f1
+match synthesis/data/contrast_fifths.tsv 209ae9c45ac9be44da7267494fc30f26eb0fbd0502630fa10187cfd2930b66d7
+match synthesis/data/contrast_high.tsv d6621b57e9394eefee3cc40872024565ed196ede0633311c1404add4e4416a0b
+match synthesis/data/contrast_levels.tsv facec3f572d6943709cc0862e492611594a1185b4708155e543d760bb1bd0c9a
+match synthesis/data/contrast_sources.sha256 f66052b41b256a4c1a2f4755afd839badee70da641a4db83372f774316fed13e
+match synthesis/data/contrast_terms.tsv a974c22c5f7474b2629a59e2a0a4002369fcecfb83b6bdb8b04fc4536574a983
+match synthesis/data/gene_index.tsv.gz 75f12b265083f8799e1ae9cc8277ec640c4cc02dc7ba210c33eeb48c95792603
+match synthesis/data/gene_sources.sha256 e9dbe97a3ec5959a494ab4fa9321dbe88b6442a52f0da860e661a898983fe5b4
+match synthesis/figures/scale_contrast.pdf d7e0b91501ace4942c995798f4af906aba83924295f3a29ca775a5e4bd1e3171
+match synthesis/figures/scale_contrast.png 02c8de23b9c5dfb55480d6839887f01520de1450bf206f9eeee06751632da9de
+match synthesis/figures/scale_contrast.svg f8f25b7546900052b1cbea6cec7b6a56d4f6eb5526dd88d6b07999d149da6800
+match synthesis/genes.html 0ab6fce6d15726c6f2b4a1be72bec94f485e4a302af0befcc22b56fa7072bf26
+Full and interior-point validation agree. Matched 37 files.
+exit=0 2026-12-20T04:58:56+00:00

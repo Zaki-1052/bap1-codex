@@ -4,7 +4,6 @@ import numpy as np
 import pandas as pd
 from scipy.stats import t as student
 from inputs import read,save,ROOT,TARGET,TRACK
-from strength import interval
 
 IDS=['chrom','start','gene']
 DAYS={'P12':0,'adult':8}
@@ -121,10 +120,10 @@ def bound(x,w):
     np.testing.assert_allclose(high+low,x@w,atol=1.e-9)
     return low,high
 
-def collect_profile(z,w,chrom,chem,terms,info,summaries,libraries,limits,bounded):
+def collect_profile(z,w,gene_ids,chem,terms,info,summaries,libraries,limits,bounded):
     # x contains the untransformed values at individual 5 kb bins for each library.
     ix=(w!=0)
-    z=dict(z,bins=int(ix.sum()),genes=int(len(np.unique(z.pop('gene')[ix]))))
+    z=dict(z,bins=int(ix.sum()),genes=len(np.unique(gene_ids[ix])))
     for k,x in chem.items():
         scores=w@x
         out=summary_samples(scores)
@@ -192,8 +191,8 @@ def analyze():
             print(labels,len(data),data.gene.nunique(),flush=True)
             modes=profile(data,score,name=='shared')
             for (level,stat),w in modes.items():
-                z=dict(**labels,scale=level,statistic=stat,gene=data.gene.to_numpy())
-                collect_profile(z,w,ch,y,terms,info,summary,libraries,limits,stat=='contrast' and level!='within_minus_between')
+                z=dict(**labels,scale=level,statistic=stat)
+                collect_profile(z,w,data.gene.to_numpy(),y,terms,info,summary,libraries,limits,stat=='contrast' and level!='within_minus_between')
             if name=='all':
                 rows.append(data[IDS].assign(reference=score,between=modes['between','contrast'],within=modes['within','contrast']))
     save(pd.DataFrame(TRACK,columns=['root','file','bytes','sha256']),'scale_change_inputs.tsv')
