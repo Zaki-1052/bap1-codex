@@ -1,6 +1,10 @@
 # Phase 2 · Biological synthesis
 
-December 20, 2026 at 02:43 UTC. Primary `01a29126-8521-72c0-8935-280a1e38566e` is synthesizing the accumulated evidence. [Working account](../SYNTHESIS.md) · [Backlog](../CONTINUATION.md) · [Handover](communications.md#phase-2-handover) · [Central register](hypotheses.md) · [PI notes](pi_notes.md). [Active comparison](../investigations/discordance/plan.md) and [five completed reviews](delegates.md#phase-2-initial-focused-checks). No inherited jobs. [Opus](../OPUS_HANDOFF.md) completed A22 after the first handoff. Distinguish the [standalone Fable reading](../reviews/FABLE_REVIEW.md) from its [earlier advice](../reviews/opus_fable/README.md). Use both corrected records to interpret earlier findings.
+December 20, 2026 at 03:10 UTC. Primary `01a29126-8521-72c0-8935-280a1e38566e` has completed the first comparative analyses and five reviews. No jobs running. [Checkpoint](handoffs/phase_two_analysis.md) · [Working synthesis](../SYNTHESIS.md) · [Remaining tasks](../CONTINUATION.md) · [Register and predictions](hypotheses.md#phase-2-biological-synthesis) · [Communications](communications.md#phase-2-handover) · [PI notes](pi_notes.md). Active before wrap-up.
+
+* [Spatial comparison](../investigations/discordance/README.md) · [Local exceptions](../investigations/discordance/cores.md) · [Control features](../investigations/discordance/context.md) · [Regional link](../investigations/discordance/regional.md) · [Gene chemistry](../investigations/discordance/chemistry.md) · [Rerun](../investigations/discordance/reproduce.md).
+* [Activity](../reviews/synthesis_activity/README.md) · [Contact preference](../reviews/synthesis_contacts/README.md) · [New Hi-C sources](../reviews/synthesis_contacts/versions.md) · [Mechanistic evidence](../reviews/synthesis_mechanism/README.md) · [Maturation](../reviews/synthesis_maturation/README.md) · [Recount](../reviews/synthesis_recount/README.md) · [Critique and reply](../reviews/synthesis_critique/assessment.md).
+* [Opus](../OPUS_HANDOFF.md) completed A22. Distinguish [standalone Fable review](../reviews/FABLE_REVIEW.md) from [earlier advice](../reviews/opus_fable/README.md). Keep estimates tied to their analysis population and assay. Early and adult cohorts differ. Both adult DNA assays share 24 mice. Use restored GENCODE and uncapped peaks. Non-CG remains secondary.
 
 ---
 
