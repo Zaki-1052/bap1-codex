@@ -1,0 +1,46 @@
+2026-12-20T05:08:39+00:00
+bash code/run.sh print_stage code/brief.py 
+e65ffd10536622a4beff221562ad4c389e736316f84de4c6170ca6982a15ded0  code/brief.py
+b42ec8d4eeec9d59215b07d05319876adc92272da78ddf2df7829e804668462b  code/closure_versions.py
+d20398f0ba7cfc2def1c9a5a0003aa3f9f1934f3007c24b1d7f539a321592e8d  code/contrast_figure.py
+1c07a2e3f2ea1c199a1f178b112a357c62c895be363dc8420d4a86f8b6ef3094  code/explore.py
+b8d8877579b657ea378f995307879556b070435f7e500715efeb497372393f1b  code/explore_test.py
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c  code/figures.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd  code/isolated.py
+3010a0af4be662192bae221bd98b1a5901ab35268859212c4d19d815b553b943  code/live_sources.py
+b153a697e24f7d3abcd0f17439a435b341ebcd330cdf1a0a0efbfa9af1fc31c5  code/refresh.py
+d4ab12b9f5156e7f55859c96da34738d12b03b30eee5f6e35d887044df006549  code/replay_scale.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a  code/verify.py
+124bef0f31a80ebab2400d4c983f19915a813bec662e9b0e7d5a68ab5d4fb950  code/verify_mutant.py
+a00b4a05adafcf225844c0978ff754b6fb0a9fae0f95499bf778dc4737e1b36a  code/run.sh
+79c9f786ec1f9984a48099e28f8fc107c13aed6d28cae65246acc641ea9fac2b  ../code/activate.sh
+/data2/codex/work/environments/astra/bin/python 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+scipy 1.18.1
+numpy 2.3.5
+pandas 2.3.3
+pyarrow 20.0.0
+matplotlib 3.11.2
+pymupdf 1.26.0
+Traceback (most recent call last):
+  File "/data2/codex/research/synthesis/code/brief.py", line 293, in <module>
+    build()
+  File "/data2/codex/research/synthesis/code/brief.py", line 274, in build
+    draw(d)
+  File "/data2/codex/research/synthesis/code/brief.py", line 99, in dna
+    start(doc,1,'DNA at two scales','Where active genes lose 5hmCG')
+  File "/data2/codex/research/synthesis/code/brief.py", line 75, in start
+    tag(38,33,'FERGUSON LAB    /    NEURONAL DEVELOPMENT')
+  File "/data2/codex/research/synthesis/code/brief.py", line 67, in tag
+    label(x,y,msg,8.4,'Bold',col)
+  File "/data2/codex/research/synthesis/code/brief.py", line 45, in label
+    page.insert_text((x,y),msg,fontname=style,fontfile=f,fontsize=size,color=color)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pymupdf/utils.py", line 2348, in insert_text
+    rc = img.insert_text(
+         ^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pymupdf/utils.py", line 3587, in insert_text
+    xref = self.page.insert_font(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pymupdf/__init__.py", line 9522, in insert_font
+    raise ValueError("bad fontfile")
+ValueError: bad fontfile
+exit=1 2026-12-20T05:08:40+00:00

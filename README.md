@@ -1,6 +1,24 @@
 <!-- research/README.md -->
 # BAP1 and maturation of the cerebellar genome
 
+## Phase 2 · Where active genes lose 5hmCG
+
+**Start with [SYNTHESIS.md](SYNTHESIS.md)** or the [four-page lab brief](Synthesis.pdf). [Open the searchable reader](Synthesis.html) · [Browse 2,922 genes locally](synthesis/genes.html) · [First figure](synthesis/figures/scale_contrast.pdf) · [Manuscript decisions](synthesis/papers.md) · [Checks and reproduction](synthesis/README.md) · [Inputs](manifests/inputs.tsv) · [Current status](STATUS.md)
+
+Across genes ranked by H3K27ac in an independent normal reference, the 5hmCG gap between the highest and lowest fifths narrows from 17.15 to 14.47 points after Bap1 deletion. **Within the top 584 genes it widens**, from 6.25 to 8.04 points between high and low positions. The more acetylated regions gain modified CG and lose less 5hmCG, even as they lose more of the 5hmCG share. [Evidence and limits](investigations/gene_contacts/scale.md).
+
+Gene activity helps predict the chemical balance along a gene. Local chromatin helps predict where the total changes. The strongest H3K27me3 sites also show weaker [distant contact preference](reviews/synthesis_contacts/README.md) by P13. The [regulated centers](investigations/discordance/cores.md) challenge a single developmental delay. The experiments leave open how the changes arise within individual neurons.
+
+I recommend matching granule-lineage states and measuring both DNA forms with RNA and accessibility, adding an intermediate cohort near P21. The present studies share samples, including the same 24 donors for both adult DNA assays. No decision or transfer is needed to read the results.
+
+For current Hi-C decisions use [the later version check](reviews/synthesis_contacts/versions.md) and [the 2E replacement](synthesis/hic/README.md). These postdate the earlier paper note. [History and instructions](memory/communications.md#phase-2-handover) · [Scientific register](memory/hypotheses.md#phase-2-biological-synthesis) · [Independent reviews](memory/delegates.md#phase-2-initial-focused-checks) · [Fable review](reviews/FABLE_REVIEW.md).
+
+---
+
+## Earlier reports and their original recommendations
+
+The following overview, `Review.html`, `Review.pdf`, `FINDINGS.md`, the earlier Hi-C note and the Opus report record previous stages. Each describes the files and evidence at that point. The new account and manuscript decisions above supersede earlier advice where the interpretation or the laboratory version changed.
+
 > **Opus 5.5 continuation (December 19, 2026):** start with [OPUS_REPORT.md](OPUS_REPORT.md). The closing audit of lab, Astra and Opus analyses is summarized in [reviews/opus_audit/SUMMARY.md](reviews/opus_audit/SUMMARY.md). It asks where H2AK119ub goes after Bap1 loss and finds that the lab's percentile normalization shifts every mutant library (H2AK119ub −0.28 log2). The rest of this page is Astra's record, unchanged.
 
 **Two groups of regions normally go from about 31% to 64% modified CG. In adult Bap1 mutants one reaches 55%, the other 69%.** The first group gains H3K4me3 and RING1B. The second loses H3K27ac. Both have less 5hmCG than controls. Even after matching the increase in H2AK119ub from raw fragment counts, their total modified CG changes in opposite directions.

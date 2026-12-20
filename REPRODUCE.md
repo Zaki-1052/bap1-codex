@@ -1,6 +1,18 @@
 <!-- research/REPRODUCE.md -->
 # Reproducing the investigation
 
+## Phase 2 starting points
+
+Use the [current reproduction guide](synthesis/README.md) for the new synthesis, gene viewer and four-page brief. To check the science locally, start in a separate copy of the downloaded research folder. Specify a writable scratch path with TMPDIR for the third command.
+
+~~~bash
+python -B synthesis/code/verify.py
+python -B synthesis/code/verify_mutant.py
+python -B synthesis/code/replay_scale.py --viewer
+~~~
+
+The last command also recomputes the reviewer’s tests. [Scale, gene and Hi-C stages](investigations/gene_contacts/scale_methods.md) · [Contact extraction](investigations/gene_contacts/methods.md) · [Regional and regulatory work](investigations/discordance/reproduce.md) · [Paper sources and 2E rerun](synthesis/hic/README.md). The first investigation’s verification below has different entry points.
+
 ## Start with the downloaded results
 
 **To verify the headline DNA results**, open a terminal in the downloaded `research` folder. With the packages in the [read-only check](verification/README.md), run the following.

@@ -1,0 +1,219 @@
+<!doctype html>
+<!-- synthesis/code/reader.html.in adapted from code/review/reader_frame.html.in -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>BAP1 and cerebellar development · Phase 2 · Ferguson Lab</title>
+<style>
+:root{--ink:#15314a;--muted:#4d6579;--teal:#006c67;--line:#d3e0e5;--wash:#f3f8f8;--brand:#10334b;--bar:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--bar) + 1.8rem)}
+body{margin:0;background:white;color:var(--ink);font:16px/1.58 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header{position:sticky;top:0;z-index:4;display:flex;align-items:center;gap:18px;height:var(--bar);background:var(--brand);padding:0 clamp(18px,3.2vw,55px);color:white}
+header a{color:#fff;text-decoration:none}
+header span{color:#c2dee7;font-size:14px}
+header .logo{letter-spacing:.08em;font-size:13px;font-weight:700}
+header .quick{margin-left:auto;display:flex;gap:20px;font-size:14px}
+.quick a:hover,.logo:hover{color:#9ce6d6}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:#4e3385}
+:focus-visible{outline:3px solid #c48318;outline-offset:4px}
+[hidden]{display:none!important}
+button,select,input{font:inherit;color:var(--ink);background:white;border:1px solid #b7c9d2;border-radius:5px}
+button,select{cursor:pointer;padding:5px 10px}
+button:hover{background:var(--wash)}
+#mobile{display:none}
+.layout{display:grid;grid-template-columns:minmax(260px,305px) minmax(0,1fr);max-width:1630px;margin:0 auto}
+aside{height:calc(100vh - var(--bar));position:sticky;top:var(--bar);display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--wash)}
+.controls{padding:25px 19px 13px;border-bottom:1px solid var(--line)}
+.controls label{display:block;font-size:13px;letter-spacing:.06em;font-weight:700;text-transform:uppercase;margin-bottom:9px}
+.controls input{height:41px;padding:8px 11px;width:100%;font-size:15px}
+#count{display:block;color:var(--muted);font-size:13px;margin-top:7px}
+#library{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:5px 12px 36px}
+.choice{display:block;color:var(--ink);font-size:14px;font-weight:500;line-height:1.34;text-decoration:none;border-left:3px solid transparent;border-bottom:1px solid var(--line);padding:10px 8px 10px 12px;overflow-wrap:anywhere}
+.choice small{display:block;font-size:11px;letter-spacing:.055em;color:var(--muted);margin-bottom:3px;text-transform:uppercase}
+.choice:not(:first-child):nth-child(-n+9) small{display:none}
+.choice:nth-child(-n+9){font-weight:600}
+.choice:hover{background:#e7f0f0}
+.choice[aria-current="page"]{border-left-color:#007970;background:#d9eeea;color:#005650}
+main{min-width:0;padding:26px clamp(26px,4.8vw,84px) 65px}
+.frame{max-width:1040px;margin:auto}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.tools select{min-width:0;max-width:73%;font-size:14px;width:480px;padding:8px}
+.tools button{font-size:14px}
+article{overflow-wrap:anywhere;min-height:60vh}
+.path{display:inline-block;font-family:ui-monospace,monospace;font-size:12.5px;text-decoration:none;margin-top:22px;color:#576b7c}
+h1,h2,h3,h4{line-height:1.18;text-wrap:pretty}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,3.0vw,43px);letter-spacing:-.023em;margin:13px 0 22px;max-width:36ch}
+h2{margin:2.2em 0 .75em;font-size:clamp(23px,2vw,29px);padding-top:1.2em;border-top:1px solid var(--line);color:var(--brand)}
+h3{margin:1.8em 0 .5em;font-size:21px}
+h4{font-size:18px}
+p,ul,ol,blockquote{max-width:83ch}
+article>h1+p{font-size:1.1em}
+p{margin:.8rem 0 1.15rem}
+p:has(img){max-width:100%}
+strong{font-weight:680}
+li+li{margin-top:.55em}
+img{display:block;max-width:100%;height:auto;margin:1.75em auto 1em}
+.wide{overflow:auto;margin:1.15rem 0 1.75rem}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top;min-width:6em}
+th{color:#0b5053;background:#e7f3f1}
+tr:nth-child(even){background:#f7fafb}
+td a, td code{overflow-wrap:anywhere}
+blockquote{margin:0;padding:0 1em;border-left:3px solid #a1c7c5;color:#385267}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.89em;background:#edf3f5;padding:.08em .25em;border-radius:3px}
+pre{padding:17px;border-radius:6px;overflow:auto;background:#eef4f6;font-size:14px}
+pre code{padding:0;font-size:1em}
+footer{display:flex;gap:20px;align-items:center;color:var(--muted);font-size:13px;margin-top:3em;padding-top:1em;border-top:1px solid var(--line)}
+footer a{margin-left:auto}
+#backdrop{display:none}
+@media(max-width:870px){
+:root{--bar:56px}
+header{gap:12px}
+header .quick{font-size:13px}
+header .optional,header span{display:none}
+.layout{display:block}
+#mobile{display:block;color:white;border-color:#84afb5;background:transparent;font-size:14px}
+aside{display:none;position:fixed;z-index:5;left:0;width:min(330px,85%);height:calc(100dvh - var(--bar))}
+body.menu aside{display:flex}
+body.menu #backdrop{display:block;position:fixed;inset:var(--bar) 0 0 0;z-index:3;background:#12263660}
+main{padding:19px 6% 48px}
+h1{font-size:33px}
+body{font-size:16px}
+.tools{padding-bottom:12px}
+.tools select{max-width:68%}
+.tools button{font-size:13px}
+.wide{border-right:1px solid var(--line)}
+}
+@media(max-width:450px){.quick a:nth-child(2){display:none}header .logo{font-size:12px}header .quick{gap:12px}h1{font-size:29px}}
+.historical{border-left:4px solid #c67426;background:#fff5e9;padding:10px 15px;font-size:.92rem;margin:16px 0}
+.note{font-size:.86em;color:var(--muted)}
+.path{overflow-wrap:anywhere}
+.choice:nth-child(-n+9){padding-top:12px;padding-bottom:12px}
+.frame{max-width:980px}
+article h1:first-of-type{letter-spacing:-.02em}
+h1~p{line-height:1.6}
+.choice small{line-height:1.25}
+a[href*="genes.html"]{font-weight:660}
+@media(max-width:450px){header{padding:0 10px;gap:8px}header .quick{font-size:12.5px;gap:9px}}
+@media print{
+header,aside,.tools,footer,#backdrop{display:none!important}
+.layout{display:block}
+main{padding:0}
+body{font-size:10pt}
+table{font-size:8pt}
+.wide,pre{overflow:visible}
+pre{white-space:pre-wrap}
+a{color:inherit} h1{font-size:24pt}h2{font-size:16pt}
+h1,h2,h3,h4{break-after:avoid}
+img,tr{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+<button type="button" aria-expanded="false" aria-controls="drawer" id="mobile">Index</button>
+<a class="logo" href="#synthesis">FERGUSON LAB</a>
+<span>BAP1 &nbsp; / &nbsp; Phase 2</span>
+<nav class="quick" aria-label="Main sections"><a href="Synthesis.pdf">Lab brief</a><a href="#synthesis-papers" class="optional">Manuscripts</a><a href="synthesis/genes.html">Genes</a><a class="optional" href="#synthesis-guide">Verify</a></nav>
+</header>
+<div class="layout">
+<div id="backdrop"></div>
+<aside id="drawer">
+<div class="controls">
+<label for="seek">Study index</label>
+<input id="seek" type="search" placeholder="Search text or title" autocomplete="off">
+<output id="count" for="seek">@@N@@ records</output>
+</div>
+<nav id="library" aria-label="Study index">
+@@CHOICES@@
+</nav>
+</aside>
+<main>
+<div class="frame">
+<div class="tools">
+<select id="toc" aria-label="Sections on this page"><option>On this page</option></select>
+<button id="print" type="button">Print page</button>
+</div>
+<noscript>For the reading index, enable JavaScript locally. You can also open <a href="README.md">README.md</a>, <a href="SYNTHESIS.md">SYNTHESIS.md</a> or the <a href="synthesis/papers.md">paper decisions</a>.</noscript>
+<article id="text"></article>
+<footer><span>Private research record &nbsp; · &nbsp; Source files open separately</span><a href="#synthesis">Synthesis</a><button type="button" id="top">Top</button></footer>
+</div>
+</main>
+</div>
+@@PAGES@@
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const seek=byId('seek'), toc=byId('toc'), article=byId('text'), library=byId('library');
+const items=Array.from(library.querySelectorAll('a'));
+const pages=new Map(items.map(a=>[a.dataset.key,byId('page-'+a.dataset.key)]));
+const normalized=s=>s.toLowerCase().replace(/\s+/g,' ');
+const index=new Map(items.map(a=>[a.dataset.key,normalized(a.textContent+' '+pages.get(a.dataset.key).content.textContent)]));
+let active='';
+function menu(on) {
+  document.body.classList.toggle('menu',on);
+  byId('mobile').setAttribute('aria-expanded',String(on));
+  if(on)seek.focus();
+}
+function render(){
+  const raw=location.hash.slice(1).split('/');
+  const key=pages.has(raw[0])?raw[0]:'synthesis';
+  let dest='';
+  try { dest=decodeURIComponent(raw.slice(1).join('/')); } catch(e){ dest=''; }
+  if(active!==key){
+    const page=pages.get(key);
+    article.replaceChildren(page.content.cloneNode(true));
+    for(const a of items){
+      if(a.dataset.key===key)a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    }
+    toc.replaceChildren(new Option('On this page',''));
+    article.querySelectorAll('h2,h3').forEach(h=>{
+       const label=(h.tagName==='H3'?'    ›  ':'')+h.textContent;
+       toc.add(new Option(label,h.id));
+    });
+    toc.disabled=toc.options.length<=1;
+    document.title=page.dataset.title+' · Ferguson Lab';
+    active=key;
+  }
+  menu(false);
+  const section=dest?Array.from(article.querySelectorAll('h1,h2,h3,h4,h5,h6')).find(h=>h.id===dest):null;
+  if(section) section.scrollIntoView({block:'start'});
+  else window.scrollTo(0,0);
+  toc.value='';
+}
+function search(){
+  const terms=normalized(seek.value.trim()).split(' ');
+  let n=0;
+  for(const a of items){
+    a.hidden=!terms.every(t=>index.get(a.dataset.key).includes(t));
+    if(!a.hidden)n++;
+  }
+  byId('count').textContent=n===0?'No match. Try fewer words.':n+' of '+items.length+' records';
+  library.scrollTop=0;
+}
+function jump(target){
+  if(location.hash===target)render();
+  else location.hash=target;
+}
+byId('top').addEventListener('click',()=>jump('#'+active));
+byId('mobile').addEventListener('click',()=>menu(!document.body.classList.contains('menu')));
+byId('backdrop').addEventListener('click',()=>menu(false));
+byId('print').addEventListener('click',()=>window.print());
+toc.addEventListener('change',()=>jump('#'+active+'/'+encodeURIComponent(toc.value)));
+seek.addEventListener('input',search);
+seek.addEventListener('keydown',e=>{if(e.key==='Enter'){ const first=items.find(a=>!a.hidden);if(first)jump(first.hash); }});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+document.addEventListener('click',e=>{
+ const target=e.target.closest('a');
+ if(target && target.getAttribute('href').startsWith('#') && target.hash===location.hash){e.preventDefault();render();}
+});
+window.addEventListener('hashchange',render);
+render();
+</script>
+</body>
+</html>
