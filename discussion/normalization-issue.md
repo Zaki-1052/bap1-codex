@@ -277,3 +277,284 @@ The thing I would most like you to take away while you're still listening to the
 But it cannot manufacture the difference between what happens at active elements and what happens in the rest of the genome through a single multiplicative factor.
 
 And that difference is very much there.
+
+Because I think **there genuinely is a loss of repressive function in heterochromatin**, and the normalization issue is entirely compatible with that.
+
+Actually, going back through the Hi-C results in light of your question, I think I undersold the evidence for the heterochromatic side of the phenotype in my previous answer. There's a particularly important analysis Astra did that directly addresses your objection.
+
+The distinction we need to make is between three things:
+
+1. Does heterochromatin lose its ability to maintain transcriptional repression?
+2. Does heterochromatin lose its characteristic three-dimensional organization?
+3. Does heterochromatin lose H2Aub molecules in absolute terms?
+
+We have considerable evidence for the first two. The normalization issue makes the third much harder to establish quantitatively.
+
+And these are mechanistically related questions, so I absolutely agree that we should interpret them together.
+
+## 1. The strongest evidence in your favor is actually in the Hi-C analysis
+
+Remember how I said that, averaged across all H3K27me3-only domains, H2Aub decreases almost identically to unmarked chromatin?
+
+Well, what happens if we specifically examine **the strongest Polycomb regions in the genome**, the ones that participate in those long-range interactions?
+
+Astra identified the 430 strongest H3K27me3 windows in the adult control genome, independently of whether they had detectable Hi-C interactions, and compared them with 8,179 less extreme windows.
+
+Then we measured what happened to H2Aub at those regions relative to one another, *within each library*.
+
+| Measurement | Early | Adult |
+|---|---:|---:|
+| Relative H2Aub enrichment at strongest Polycomb sites | **−13.5%** | **−15.2%** |
+| Preferential contacts at ≥3 Mb separation | **−21%** | **−24%** |
+| Preferential interchromosomal contacts | **−23%** | **−25%** |
+
+The early histone measurements are P12 and Hi-C is P13.
+
+The H2Aub estimates are −0.210 log₂ [−0.323, −0.097] and −0.238 log₂ [−0.316, −0.160], respectively. The decrease occurs on both early collection dates and **all four adult collection dates**.
+
+**These H2Aub results are invariant to Roman normalization.**
+
+[The exact analysis addressing Polycomb depletion](research/reviews/synthesis_contacts/README.md#does-this-imply-polycomb-depletion) · [Per-date H2Aub measurements](research/reviews/synthesis_contacts/results/ub_by_date.tsv) · [Hi-C figure](research/reviews/synthesis_contacts/figures/preference.pdf)
+
+That is a pretty compelling convergence of evidence.
+
+The regions that normally have the most extreme Polycomb character are losing relative H2Aub enrichment, and that same class of regions is losing its preferential physical association with one another.
+
+We see both changes early, and both persist into adulthood.
+
+I would take that very seriously.
+
+## 2. Why doesn't that contradict what Opus found?
+
+Because we're averaging over very different populations of genomic regions.
+
+Imagine that heterochromatin contains two populations:
+
+- A relatively small number of exceptionally strong Polycomb domains that are important for maintaining higher-order nuclear organization.
+- A much larger number of ordinary H3K27me3-marked regions that have relatively modest Polycomb enrichment.
+
+If BAP1 loss disproportionately affects the first population, averaging over the entirety of heterochromatin could easily obscure the biologically important effect.
+
+Here's an illustrative example.
+
+| Region class | Control H2Aub | Mutant H2Aub | Change |
+|---|---:|---:|---:|
+| Strong Polycomb domains | 100 | 75 | −25% |
+| Ordinary Polycomb domains | 20 | 20 | 0% |
+| Other chromatin | 10 | 10 | 0% |
+
+Depending on the relative sizes of those populations, you could obtain a very small average change across heterochromatin while having a substantial effect at the regions most important for its structural organization.
+
+And we actually have additional evidence for this kind of heterogeneity.
+
+When Opus compared H3K27me3 regions with unmarked regions **matched for their starting H2Aub density**, H3K27me3 regions lost an additional **0.28–0.41 log₂** of H2Aub relative to those comparators.
+
+That's approximately 18–25% less relative signal.
+
+When compared with their immediate ±250 kb surroundings, however, the average domain result goes in the other direction. That tells us the spatial scale and the choice of comparator matter substantially.
+
+[Opus's comparator analysis, finding 7](research/OPUS_REPORT.md#b-sign-or-size-depends-on-the-scale-or-comparator)
+
+So I would be very reluctant to conclude from the genome-wide class average that heterochromatin is unaffected.
+
+**The strongest Polycomb regions appear to behave differently from heterochromatin as a whole.**
+
+## 3. And you're right about the transcriptional evidence
+
+Take *Iqsec3*, the example from Figures 5F and 5G of the histone paper.
+
+The lab describes it as a normally repressed gene that loses H2Aub and H3K27me3, gains H3K27ac, and becomes overexpressed following Bap1 deletion.
+
+I went back to Astra's RNA-seq reanalysis for that specific gene.
+
+| Age | RNA log₂ fold change | Fold increase | Adjusted *p* |
+|---|---:|---:|---:|
+| P12 | +0.513 | 1.43× | 3.0 × 10⁻⁶ |
+| Adult | +1.303 | 2.47× | 4.8 × 10⁻⁴⁶ |
+
+[Early RNA measurements](research/investigations/rna/tables/salmon_p12_all_import_adjusted_genes.tsv) · [Adult RNA measurements](research/investigations/rna/tables/salmon_adult_adjusted_genes.tsv) · [Original manuscript interpretation](research/notebookLM/v2/BAP1%20Paper%20-%20Part%2002.md#L30)
+
+That is a very convincing transcriptional phenotype. It gets substantially larger with development. Roman normalization cannot account for the RNA-seq result.
+
+Now consider something interesting about the normalization offsets for the three relevant histone marks.
+
+| Mark | Reported change at *Iqsec3* | Effect of Roman normalization |
+|---|---|---|
+| H2Aub | Decrease | Exaggerates a decrease |
+| H3K27me3 | Decrease | **Attenuates** a decrease |
+| H3K27ac | Increase | Exaggerates an increase |
+
+The H3K27me3 observation is particularly interesting to me. The percentile normalization shifts mutant H3K27me3 **upward** relative to depth. Consequently, a genuine decrease observed on the percentile scale could actually be larger on the depth scale.
+
+I haven't reconstructed the individual histone measurements at *Iqsec3* here, so that's a statement about the direction of the normalization effect, conditional on those plotted tracks being used.
+
+But the point is that the combination of chromatin changes at this locus cannot all be explained away by the respective normalization offsets. And the RNA is independently changing in exactly the direction you'd expect from loss of repression.
+
+There's also a broader statistical point. If we observe an association across genes between the magnitude of H2Aub depletion and transcriptional upregulation, a common additive offset to every gene's log₂ fold change **cannot manufacture that correlation**.
+
+Mathematically,
+
+\[
+\operatorname{cor}(\Delta \mathrm{H2Aub}-0.276,\ \Delta \mathrm{RNA})
+=
+\operatorname{cor}(\Delta \mathrm{H2Aub},\ \Delta \mathrm{RNA})
+\]
+
+provided we're comparing the same genes, using the same weighting and a common log-scale offset.
+
+It can absolutely change how many genes we classify as depleted. It can change the mean across the upregulated gene set. It cannot, by itself, create a continuous correlation across a fixed set of genes.
+
+That distinction also applies to correlations with Hi-C changes.
+
+## 4. I think the Hi-C phenotype is telling us something more interesting than simple depletion
+
+There's another detail from Astra's investigation that I keep coming back to.
+
+The strongest Polycomb regions lose their preferential long-range associations, but their average compartment shifts are almost indistinguishable from those of the less extreme comparison regions.
+
+| Adult measurement | Strongest Polycomb windows | Comparison windows |
+|---|---:|---:|
+| Mean PC1 change toward A | +0.119 | +0.123 |
+
+Despite that nearly identical average compartment shift, the ratio of their interchromosomal contact preferences falls by **22%** [13%, 31%].
+
+[Chromatin and compartment measurements](research/reviews/synthesis_contacts/results/marks.tsv) · [Contact contrasts](research/reviews/synthesis_contacts/results/contrasts.tsv)
+
+So there appears to be something particularly vulnerable about the ability of these strong Polycomb regions to associate with one another over long distances, beyond a general shift toward a more active compartment.
+
+And there's an even stranger observation.
+
+When Astra defined the strongest sites using P12 H3K27me3 and measured their H3K27me3 enrichment in adulthood, avoiding selection on the same measurement, the relative adult H3K27me3 change was only **+0.006 log₂** [−0.244, +0.255].
+
+Meanwhile, that population still showed approximately 23% deficits in distant and interchromosomal contact preference.
+
+That confidence interval leaves room for a meaningful histone change. But the point estimate is essentially zero.
+
+**We may be looking at a failure of Polycomb-mediated genome organization that is disproportionate to the change in the abundance of individual Polycomb-associated histone marks.**
+
+That would be a biologically fascinating phenotype.
+
+## 5. Here's the model I would currently favor
+
+I think we've been treating the abundance of a histone modification and the functionality of a repressive chromatin domain as somewhat interchangeable.
+
+I'm increasingly interested in separating them.
+
+Consider the following potential sequence of events.
+
+```text
+                       Loss of BAP1
+                            │
+                            ▼
+             Reduced removal of H2AK119ub
+                            │
+                            ▼
+           Accumulation at active regulatory sites
+                            │
+              ┌─────────────┴─────────────┐
+              ▼                           ▼
+     Active chromatin              Polycomb chromatin
+              │                           │
+     Increased H2Aub              Reduced relative enrichment
+     Reduced acetylation          at strongest Polycomb sites
+     Regional H3K27me3 gains              │
+              │                   Weaker preferential
+              │                   long-range associations
+              │                           │
+              ▼                           ▼
+     Reduced expression           Reduced stability of
+     of neuronal genes            transcriptional repression
+                                          │
+                                          ▼
+                                  Derepression of some
+                                  normally repressed genes
+```
+
+The arrows in this diagram are my proposed mechanistic interpretation. The existing measurements establish several of the individual observations, but they don't establish all the causal connections between them.
+
+In particular, I can imagine at least three explanations for the heterochromatic side.
+
+### A. Genuine depletion of Polycomb machinery from its normal targets
+
+This is closest to what I understand the lab's existing model to be.
+
+The ectopic accumulation of H2Aub creates new opportunities for Polycomb-associated proteins to bind throughout active chromatin. If some component of the system is limiting, that could reduce its availability at canonical Polycomb targets, impairing repression and long-range organization.
+
+The observed RING1B gains at H2Aub-gained sites support part of this model. The evidence for compensatory RING1B losses at canonical targets is considerably weaker after the audit.
+
+I still consider this plausible. I just wouldn't claim that we've demonstrated a limiting pool.
+
+### B. Loss of spatial specificity without substantial absolute depletion
+
+This is the possibility I'm becoming particularly interested in.
+
+Suppose you maintain approximately the same amount of H2Aub at canonical Polycomb domains, while allowing it to accumulate throughout normally active chromatin.
+
+The absolute amount of the mark at the canonical domains could remain unchanged, but its ability to distinguish those domains from the rest of the genome would diminish.
+
+For a hypothetical protein that recognizes H2Aub, the relative specificity of its binding landscape has changed.
+
+| | Canonical Polycomb domain | Active region | Enrichment ratio |
+|---|---:|---:|---:|
+| Control | 100 | 10 | 10× |
+| Mutant | 100 | 40 | 2.5× |
+
+The canonical domain has lost **zero** H2Aub molecules.
+
+Its enrichment relative to active chromatin has nevertheless fallen by **75%**.
+
+If preferential interactions between Polycomb regions depend on the selective concentration of interacting proteins at those sites, this could plausibly compromise their organization even without substantial depletion of the modification itself.
+
+This is a way in which the lab's **blurring hypothesis** could be fundamentally correct even if the original quantitative interpretation of the CUT&RUN data needs revision.
+
+It also makes the Hi-C data especially valuable. They give us a functional readout of spatial organization that CUT&RUN alone cannot provide.
+
+### C. An altered developmental or cellular state
+
+We also need to take seriously the possibility that Bap1 deletion changes the distribution of neuronal maturation states, which in turn affects histone modifications, gene expression and genome folding together.
+
+That could generate remarkably coherent associations across assays without requiring one of those molecular changes to drive the others.
+
+Astra found evidence of altered relative granule-lineage RNA contributions and some developmental marker changes, although a simple global developmental delay explains surprisingly little of the transcriptome-wide response.
+
+[Cell identity analysis](research/investigations/rna/COMPOSITION.md) · [Developmental alignment](research/investigations/rna/DEVELOPMENTAL_ALIGNMENT.md)
+
+I don't find a generic maturation delay particularly satisfying as a complete explanation, but bulk tissue makes it difficult to exclude more specific changes in neuronal state.
+
+## 6. There is one analysis I really want to distinguish from what we've already done
+
+What I would most like to know now is:
+
+**Among normally repressed genes, are the ones that lose the most preferential Polycomb contacts also the ones most likely to become transcriptionally derepressed?**
+
+And within that population, does the association persist after accounting for local changes in H2Aub, H3K27me3 and H3K27ac?
+
+That's a more specific question than demonstrating that:
+
+- Strong Polycomb domains lose contacts on average.
+- Strong Polycomb domains lose relative H2Aub enrichment on average.
+- Normally repressed genes can become upregulated.
+
+All three can be true without necessarily occurring at the same individual loci. The existing analysis I checked establishes convergence at the level of the genomic class. I haven't established a gene-by-gene relationship between all three measurements from those results.
+
+There is also a useful counterexample already in our data. The Hox clusters exhibit substantial relative H2Aub loss in adults, averaging −0.63 log₂, yet we don't detect convincing Hox derepression. Only two of the 39 Hox genes had sufficient expression to enter the adult RNA model, so this is a limited observation, but it cautions against assuming that loss of H2Aub is sufficient to activate a gene.
+
+[Hox chromatin results](research/OPUS_REPORT.md#L135) · [RNA detection caveat](research/reviews/opus_factcheck/README.md#L97)
+
+It may be that losing Polycomb organization makes genes *permissive* to activation, while the presence of appropriate transcription factors and accessible regulatory elements determines which genes actually turn on.
+
+---
+
+## Where I've changed my mind
+
+Your question makes me reconsider the emphasis of my previous answer.
+
+I was concentrating on whether the observed CUT&RUN depletion could be quantitatively trusted, and I think I gave too much weight to the average across all H3K27me3 domains when assessing the biological consequences.
+
+**I now think the strongest defensible version of the lab's model is that BAP1 maintains the spatial specificity and functional organization of Polycomb repression.** Its loss permits H2Aub accumulation at active elements, reduces the relative distinction of canonical Polycomb targets, compromises preferential long-range associations among those targets, and is accompanied by inappropriate expression of some normally repressed genes.
+
+I would still be cautious about claiming that the molecular mechanism is physical transfer of a fixed pool of PRC1 from heterochromatin into euchromatin. That's a more specific claim than the evidence establishes.
+
+But I don't think the normalization issue invalidates the heterochromatic phenotype. In fact, the combination of **normalization-independent relative H2Aub depletion at the strongest Polycomb sites, substantial Hi-C disruption at those same sites, and independent transcriptional evidence of derepression** makes me considerably more confident that there's real biology on that side of the story.
+
+The question has shifted for me from *whether heterochromatic repression is compromised* to *what exactly BAP1 is maintaining that allows these regions to function as a coherent repressive system*.
