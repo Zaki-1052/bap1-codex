@@ -1,0 +1,17 @@
+/debug-config
+
+Config layer stack (lowest precedence first):
+  1. packaged defaults (/home/ubuntu/.codex/packages/standalone/releases/0.178.0-x86_64-unknown-linux-musl/bin/codex) (enabled)
+  2. system (/etc/codex/config.toml) (enabled)
+  3. user (/home/ubuntu/.codex/config.toml) (enabled)
+
+Requirements:
+  <none>
+
+[agents]:
+  - enabled = true
+  - max_concurrent_threads_per_session = <unset>
+  - max_depth = 1 (V1 only; ignored by V2)
+  - default_subagent_model = <unset>
+  - default_subagent_reasoning_effort = <unset>
+  - interrupt_message = true

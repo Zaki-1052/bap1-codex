@@ -1,0 +1,1078 @@
+[
+  {
+    "kind": "cover",
+    "title": "Bap1 loss narrows the 5hmCG gap between genes but widens it within the top 584",
+    "pic": "opener",
+    "src": "scale_contrast A",
+    "refs": [
+      "synthesis/data/contrast_levels.tsv",
+      "synthesis/code/contrast_figure.py",
+      "investigations/gene_contacts/scale.md",
+      "reviews/synthesis_scale_check/top_summary.tsv",
+      "investigations/cohorts/README.md"
+    ],
+    "n": [
+      "What did we miss when we averaged over whole genes? Start with the two slopes. Each gap is high minus low normal H3K27ac, in percentage points of all CGs carrying 5hmC.",
+      "Rank 2,922 genes by mean H3K27ac in an external normal P20 granule reference. Navy compares the top and bottom 584 genes. Green compares the highest and lowest fifths of 5 kb intervals inside each top gene. Give each gene one vote.",
+      "Between genes the adult gap falls from 17.15 to 14.47. Within the top 584 it grows from 6.25 to 8.04. Both lines come from the same mutant and control preparations.",
+      "Mean 5hmCG falls from 24.91% to 22.63% in the top genes but rises from 7.76% to 8.16% in the bottom genes. Which parts of those top genes lose less?",
+      "Each open point represents one of four pools per genotype, three mice per pool. These are granule-enriched bulk preparations. The top fifth was explored after seeing the broader pattern."
+    ]
+  },
+  {
+    "kind": "list",
+    "title": "How the investigation unfolded",
+    "sub": "Cole’s question was what we might have missed across years of separate analyses.",
+    "src": "Investigation record  /  PROCESS · STATUS · FABLE_FINAL",
+    "rows": [
+      [
+        "Astra 6.3",
+        "I supplied data, figure code, drafts and our disagreements. Astra chose the questions, methods and follow-up tests."
+      ],
+      [
+        "Opus and Fable",
+        "Opus checked the normalization and audited the analyses. Fable advised Opus, then challenged the biological interpretation."
+      ],
+      [
+        "Astra’s second pass",
+        "I asked which explanations still fit. Astra tested competing predictions. Fable reviewed the completed synthesis."
+      ]
+    ],
+    "refs": [
+      "../astra-bap1/GOAL.md",
+      "../astra-bap1/PROCESS.md",
+      "../astra-bap1/CONTEXT.md",
+      "../astra-bap1/PHASE_2.md",
+      "FINDINGS.md",
+      "OPUS_REPORT.md",
+      "reviews/FABLE_REVIEW.md",
+      "STATUS.md",
+      "FABLE_FINAL.md"
+    ],
+    "n": [
+      "What could an investigator find if it could choose comparisons across assays? We already knew about ubiquitin redistribution and reciprocal gene-body changes.",
+      "On December 18 Pacific time I launched the first investigation. I supplied additional measurements and directed the closing audit. The first report and separate Hi-C check preceded the handoff to Opus.",
+      "Opus 5.5 took over December 19 at 09:54 UTC. Fable advised that work and wrote a separate review before the second Astra investigation.",
+      "Phase 2 ended December 20 at 05:31 UTC. Fable’s final reading includes the late chemistry check. Its objections are part of the argument today.",
+      "These reviews reuse the same observations. Agreement checks reasoning and arithmetic. It adds no animals."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Matching weakened the case for PRC2 recruitment",
+    "sub": "Opus initially saw the extra H3K27me3 at active ubiquitin gain sites as evidence for recruitment.",
+    "src": "Opus audit  /  me3_matching · summary",
+    "widths": [
+      41,
+      22,
+      20,
+      17
+    ],
+    "data": [
+      [
+        "Active bins compared",
+        "Extra log₂ gain",
+        "Area retained",
+        "Pairs above 0"
+      ],
+      [
+        "Before matching",
+        "+0.659",
+        "100%",
+        "4 of 4"
+      ],
+      [
+        "After matching",
+        "+0.358",
+        "80%",
+        "4 of 4"
+      ]
+    ],
+    "take": "Opus withdrew the recruitment claim. Both ubiquitin gain and acetylation loss tracked higher H3K27me3.",
+    "refs": [
+      "OPUS_REPORT.md",
+      "reviews/opus_audit/SUMMARY.md",
+      "reviews/opus_audit/me3_matching/README.md",
+      "reviews/opus_audit/me3_matching/results/summary.tsv",
+      "reviews/opus_audit/me3_matching/code/analysis.py"
+    ],
+    "n": [
+      "Did H2AK119ub recruit PRC2? Opus initially read this result as support for that mechanism.",
+      "Compare the adult change in H3K27me3 library share in active bins inside ubiquitin gain peaks versus outside tested peaks. Four mutant–control comparisons span three dates.",
+      "The raw changes were +1.135 versus +0.477 log₂. Read the up-vs-none rows. Coarsened matching on chromatin features including starting signal, acetylation loss and width leaves 80% of gain territory.",
+      "All four estimates stay positive. Acetylation loss also predicts H3K27me3 gain at comparable ubiquitin change. The revised report keeps both associations.",
+      "The populations differ after matching. Neither a mark nor this adjustment measures recruitment. This revision addressed interpretation, not a counting error."
+    ]
+  },
+  {
+    "pic": "fifths",
+    "title": "Most of the widening comes from the top fifth",
+    "sub": "Rank genes by mean H3K27ac in normal P20 granule cells, then rank positions within each gene.",
+    "src": "scale_contrast B",
+    "lead": "+1.79 points",
+    "body": "The local 5hmCG gap widens in the top 584 genes. The other 2,338 average almost no change.",
+    "end": "At P12 the local gap changes by just −0.08 points in the top fifth.",
+    "refs": [
+      "synthesis/data/contrast_fifths.tsv",
+      "synthesis/data/contrast_high.tsv",
+      "synthesis/code/contrast_figure.py",
+      "investigations/gene_contacts/scale_methods.md",
+      "investigations/gene_contacts/results/scale_change.tsv",
+      "reviews/synthesis_scale_check/top_summary.tsv"
+    ],
+    "n": [
+      "Does every gene show the second slope? Keep the high-minus-low comparison inside each gene, then group the answers by gene-wide acetylation.",
+      "There are 62,567 intervals in 2,922 genes with at least six sampled 5 kb bins each. The top group contributes 2,441 intervals per tail. Longer genes are favored.",
+      "Each dot is a mutant–control contrast matched by sex and batch. The top estimate is +1.79 points with a 95% pool interval of +1.55 to +2.03. The rest average −0.007.",
+      "The widening increases by 1.87 points [1.63, 2.11] between the separate P12 and adult cohorts. In adults the high sites lose 0.87 points of all-CG 5hmCG and low sites lose 2.66. This explains why the local gap grows.",
+      "The interval covers four observed pool contrasts. It does not account for choosing this fifth after inspecting the results."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "A smaller 5hmCG loss can hide a larger fall in share",
+    "sub": "Adult mutant minus control in the top 584 genes, in percentage points",
+    "src": "scale_contrast C  /  contrast_high · contrast_terms",
+    "widths": [
+      49,
+      25,
+      26
+    ],
+    "data": [
+      [
+        "What we count",
+        "Low H3K27ac",
+        "High H3K27ac"
+      ],
+      [
+        "5hmCG / all CG",
+        "−2.66",
+        "−0.87"
+      ],
+      [
+        "Total modified CG / all CG",
+        "−0.59",
+        "+4.55"
+      ],
+      [
+        "5hmCG / (5mCG + 5hmCG)",
+        "−3.01",
+        "−4.47"
+      ]
+    ],
+    "take": "At highly acetylated positions, more CG carries a modification. A smaller fraction of those classified modifications is 5hmC.",
+    "refs": [
+      "synthesis/data/contrast_high.tsv",
+      "synthesis/data/contrast_terms.tsv",
+      "synthesis/code/contrast_figure.py",
+      "investigations/gene_contacts/scale_methods.md",
+      "FABLE_FINAL.md"
+    ],
+    "n": [
+      "Are the highly acetylated positions protected from a loss of hydroxymethylation? Read down the right column before comparing it with the left.",
+      "For the same observations, the 5hmCG fraction equals the classified modified fraction times its hydroxymethylated share. Reported total also includes unresolved modified calls. Use only 5mCG plus 5hmCG for the identity.",
+      "The share falls 4.47 points at high positions versus 3.01 at low positions. Total rises 4.55 points at high positions while it falls 0.59 at low positions.",
+      "The decomposition before averaging gives +2.115 points from amount and −0.323 from composition for the widening. Both terms use the same calls.",
+      "More methylated substrate can lower the share. Neither a smaller all-CG loss nor a falling share establishes protection or an oxidation rate."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Does the top fifth form a distinct class?",
+    "sub": "Fable’s objection was that the top genes also span a wider range of local H3K27ac.",
+    "src": "gene_contacts  /  scale_overlap · ac20, remaining, width 0.1",
+    "widths": [
+      45,
+      15,
+      15,
+      25
+    ],
+    "data": [
+      [
+        "Comparison",
+        "Top genes",
+        "Others",
+        "Extra widening"
+      ],
+      [
+        "All eligible genes",
+        "584",
+        "2,338",
+        "+1.80 points"
+      ],
+      [
+        "Overlapping local levels",
+        "134",
+        "219",
+        "+0.19 points"
+      ],
+      [
+        "Same genes, balanced levels",
+        "134",
+        "219",
+        "−0.06 points"
+      ]
+    ],
+    "take": "Most of the difference disappears when we restrict the range. The extreme genes have few comparable controls.",
+    "refs": [
+      "FABLE_FINAL.md",
+      "investigations/gene_contacts/scale.md",
+      "investigations/gene_contacts/results/scale_overlap.tsv",
+      "investigations/gene_contacts/results/scale_fifths.tsv",
+      "investigations/gene_contacts/code/scale_support.py"
+    ],
+    "n": [
+      "Does belonging to the top fifth add information beyond the local contrast? This is the top group’s widening minus the widening in all other genes.",
+      "Fable pointed out that total and share change gradually across fifths. Their product can appear to jump. Require shared high AND low local H3K27ac levels in joint 0.1 log₂ strata.",
+      "Restriction alone changes +1.80 to +0.19. Reweighting those same 134 and 219 genes yields −0.06, with a 95% pool interval of −0.56 to +0.45.",
+      "The spatial observation survives. A threshold defining unusually susceptible genes has little support where the groups overlap.",
+      "We cannot extend the matched result to genes without matches. A second P21 ranking reproduces the direction with a much weaker local contrast."
+    ]
+  },
+  {
+    "pic": "peaks",
+    "title": "5hmCG can even rise inside ubiquitin gain peaks",
+    "sub": "Within 2,351 genes, compare full adult H2AK119ub gain peaks with the rest of each gene.",
+    "lead": "+0.36 vs −1.36",
+    "body": "Adult 5hmCG rises inside peaks and falls elsewhere, in points of all CGs.",
+    "end": "At P12 the two estimates differ by just 0.005 points.",
+    "src": "gene_chemistry A",
+    "refs": [
+      "synthesis/code/figures.py",
+      "synthesis/data/gene_age.tsv",
+      "synthesis/data/gene_components.tsv",
+      "investigations/discordance/chemistry.md",
+      "reviews/synthesis_gene_check/results/development.tsv",
+      "reviews/synthesis_gene_check/results/geography.tsv"
+    ],
+    "n": [
+      "Can extra modification outweigh the decline in share? This second definition selects full adult gain peaks in nonoverlapping coding genes, with at least ten common CGs in each part.",
+      "Compare mutant minus control at both ages. The difference between the two regions grows by 1.713 points [1.482, 1.944] across pools, driven mainly by the rest of the gene.",
+      "In the 2,237 genes with measurable share, the share drops 2.39 points inside and 1.89 outside. Only inside does the amount term outweigh it.",
+      "Open dots are pooled contrasts. The plotted bars use chromosome omissions. P12 and adult are separate cohorts and processing batches.",
+      "Control total starts near 37% versus 82%. Restricting both sides to accessible sites nearly removes the contrast in 645 genes. See slide 28."
+    ]
+  },
+  {
+    "kind": "broad",
+    "pic": "region",
+    "title": "CAC and compartment shifts track different DNA changes",
+    "sub": "Across 85,645 regions of 25 kb, CAC tracks total modification (r = 0.392) and PC1 tracks share (r = 0.439).",
+    "src": "synthesis_region_check  /  profiles",
+    "refs": [
+      "reviews/synthesis_region_check/results/response_rank.tsv",
+      "reviews/synthesis_region_check/results/figure.tsv",
+      "reviews/synthesis_region_check/code/plot.py",
+      "reviews/synthesis_region_check/methods.md",
+      "reviews/synthesis_region_check/README.md",
+      "investigations/cohorts/README.md"
+    ],
+    "n": [
+      "Could the two DNA readouts just be scaled copies of one regional change? The rows give adult female evoC effects in two batches, each with one pool per genotype.",
+      "Rank the same bins by protected CAC in four male EM-seq pilot mice on the left and by P13 PC1 change on the right. Higher PC1 means a shift toward A. Predictors come from animals outside the female pools.",
+      "Read the diagonal. Pearson r is .392 for CAC with total and .439 for PC1 with share. The other correlations are .037 and .009. The bottom left bends down at the extreme.",
+      "The determinant is .172 [.160, .184] by chromosome omission. One response in constant linear proportions misses this pattern if outcome errors are unrelated to the predictors.",
+      "A single perturbation with effects that vary by context still fits. PC1 is a regional correlate. It does not show that a compartment change drove oxidation."
+    ]
+  },
+  {
+    "kind": "partner",
+    "pic": "partner",
+    "title": "The change in 5hmCG share follows the gene",
+    "sub": "Which equidistant partner has the more similar adult DNA response?",
+    "src": "contact_choice A  /  repeat_grid",
+    "lead": "When Hi-C favors the other gene",
+    "body": "Share correlates more strongly within the gene, 0.461 vs 0.221.",
+    "end": "For total modified CG the correlations are 0.068 vs 0.085.",
+    "refs": [
+      "synthesis/code/figures.py",
+      "synthesis/data/contact_ranges.tsv",
+      "investigations/gene_contacts/results/repeat_grid.tsv",
+      "investigations/gene_contacts/results/mutant_response.tsv",
+      "investigations/gene_contacts/README.md",
+      "reviews/synthesis_partner_check/results/exact.tsv"
+    ],
+    "n": [
+      "Could contact frequency explain the continuity along genes? The schematic puts two 5 kb partners the same distance from a focal interval, on opposite sides.",
+      "Use P13 control Hi-C to rank partners. Compare adult genotype effects between DNA batches, swapping focal and partner batches. Weight each focal gene equally.",
+      "Look left of the dashed line. Among 75,556 comparisons in 1,938 genes favoring the other gene, the magenta share advantage stays positive. The plotted values are differences of rank correlations.",
+      "Even when all four age and genotype means favor the other gene by over 1.5-fold, the advantage is +.163 for share versus −.136 for total across 449 genes.",
+      "Gene identity tracks expression and cell class. Holding both identities and distance fixed gives inconclusive evidence about changes of contact preference. No transmission mechanism follows."
+    ]
+  },
+  {
+    "pic": "early",
+    "title": "H2AK119ub shifts toward active sites by P12",
+    "sub": "84,977 distal DNase sites ranked by control H3K27ac in separate collections",
+    "src": "synthesis_activity  /  curves B",
+    "lead": "+0.34 log₂ at P12",
+    "body": "The highest tenth gains more relative H2AK119ub than the lowest tenth, 1–3 kb from the center.",
+    "end": "The adult contrast is +0.59 log₂.",
+    "refs": [
+      "reviews/synthesis_activity/README.md",
+      "reviews/synthesis_activity/code/figures.py",
+      "reviews/synthesis_activity/results/rank_contrasts.tsv",
+      "reviews/synthesis_activity/results/figure_deciles.tsv",
+      "OPUS_REPORT.md"
+    ],
+    "n": [
+      "When is the activity gradient visible? The lab already saw redistribution. The additional test ranks sites using control collections held apart from the comparison.",
+      "Compare the top-to-bottom decile ratio in mutants versus controls, using H2AK119ub 1–3 kb from each site. Subtract the mean across deciles for display.",
+      "Follow the right-hand rise at each age. P12 has four libraries per genotype for each mark. Adult has six for ubiquitin and five for acetylation.",
+      "The relative shift is visible early and points the same way across splits. Opus’s composition analysis and this follow-up agree on location.",
+      "Dashed splits reuse libraries. Ages span different preparations. A positive relative contrast tells us neither the absolute amount per nucleus nor which molecular change came first."
+    ]
+  },
+  {
+    "kind": "wide",
+    "pic": "distant",
+    "title": "Strong Polycomb sites lose distant contact preference",
+    "sub": "430 windows selected by adult control H3K27me3, including pairs with zero observed contacts",
+    "src": "synthesis_contacts  /  preference A",
+    "take": "At ≥3 Mb, preference falls 21% at P13 and 24% in adults. Across chromosomes it falls 23% and 25%.",
+    "refs": [
+      "reviews/synthesis_contacts/code/figure.py",
+      "reviews/synthesis_contacts/results/preference.tsv",
+      "reviews/synthesis_contacts/results/loop_membership.tsv",
+      "reviews/synthesis_contacts/README.md",
+      "reviews/synthesis_contacts/design.md"
+    ],
+    "n": [
+      "Do distant contacts weaken even without selecting loops by detection? Select the top 0.5% of 86,094 autosomal 25 kb windows on control chromatin alone.",
+      "Compare observed contacts with an expectation preserving endpoint totals within range and distance or partner chromosome. Each point is one library.",
+      "Read the bottom two rows on the log axis. At ≥3 Mb the ratio falls from 5.23 to 4.15 at P13 and 2.40 to 1.83 in adults. Trans values fall from 4.35 to 3.36 and 2.57 to 1.92.",
+      "Preference persists above one. Stronger short loops can coexist with this. Only 7 of 231 eligible stronger Polycomb pairs link two top windows.",
+      "All three mutants are below all three controls at each distant range. With three per genotype the minimum exact two-sided allocation probability is .10. Absolute Polycomb loss remains unmeasured."
+    ]
+  },
+  {
+    "pic": "core",
+    "title": "Similar ubiquitin gains accompany opposite DNA changes",
+    "sub": "The two groups had similar control DNA levels at both ages and similar ubiquitin gains.",
+    "src": "position A  /  matched 500 bp centers",
+    "lead": "−7.52 vs +7.29",
+    "body": "Total modified CG falls where H3K4me3 and RING1B rise. It rises where H3K27ac falls.",
+    "end": "Both groups gain in the outer DNA (761 purple and 2,733 green windows).",
+    "refs": [
+      "synthesis/code/figures.py",
+      "synthesis/data/position.tsv",
+      "investigations/discordance/cores.md",
+      "investigations/discordance/context.md",
+      "investigations/masking/ubiquitin.md",
+      "FINDINGS.md"
+    ],
+    "n": [
+      "If the ubiquitin gain were enough to specify the response, would matched sites move in the same direction?",
+      "Require a normal increase of at least 20 points in separate controls. Match control DNA at both ages and measured ubiquitin gain. Across assignments 761 H3K4me3/RING1B-gain and 2,733 acetylation-loss windows qualify.",
+      "Compare the 500 bp centers and then the outer bands. The purple deficit reverses to +1.24 outside. Green stays positive at +2.88. Dots are four pool contrasts and bars are chromosome intervals.",
+      "5mCG accounts for 14.01 of the 14.81-point separation. Both groups lose 5hmCG. The deficit centers are more accessible in mutants, consistent with local differences in substrate access.",
+      "Mutant chromatin defines the groups. Matching measured ubiquitin does not equalize true occupancy. These are selected exceptions, and extra adjustment can shift both groups below control."
+    ]
+  },
+  {
+    "pic": "activity",
+    "title": "Acetylation loss marks the larger central DNA gain",
+    "sub": "A separate test uses 13,221 eligible control H3K27ac peaks and compares each group with stable peaks.",
+    "src": "position B  /  discordance",
+    "lead": "+3.45 points",
+    "body": "At the center, total modified CG rises most when acetylation falls and ubiquitin changes little.",
+    "end": "Ubiquitin gain alone tracks more modification on the flanks.",
+    "refs": [
+      "synthesis/code/figures.py",
+      "synthesis/data/position.tsv",
+      "investigations/discordance/README.md",
+      "investigations/discordance/precision.md",
+      "reviews/FABLE_REVIEW.md",
+      "FABLE_FINAL.md"
+    ],
+    "n": [
+      "Fable proposed separating sites where the marks disagree. Astra predicted that ubiquitin would dominate farther from the center.",
+      "Select one change of at least 0.5 log₂ with the other under 0.15 in absolute value. Compare each with peaks where both changes are small. Separate histone collection dates support selection and checking.",
+      "At centers the extra change is +3.45 points for acetylation loss versus −0.33 for ubiquitin gain. At 1–2 kb the estimates are +2.62 and +1.17. Bars omit chromosomes. Dots compare pools.",
+      "The ubiquitin association becomes clearer off center. Acetylation remains informative there too. Astra’s prediction of dominance failed.",
+      "Selecting on whole peaks misses local activity changes. Accounting for flanking activity shrinks the ubiquitin contrast. These data cannot separate direct recognition from activity-dependent deposition."
+    ]
+  },
+  {
+    "pic": "normal",
+    "title": "A younger mixture misses the split at the centers",
+    "sub": "If age alone explains the split, a mixture of normal profiles should reproduce it.",
+    "src": "synthesis_maturation  /  normal_gap A",
+    "lead": "15.54-point gap",
+    "body": "Adult mutants separate sharply. Controls differ by 0.52 points and external profiles by at most 0.64.",
+    "end": "After subtracting outer DNA, the genotype effect is 13.36 points. A common mixture allows 2.35.",
+    "refs": [
+      "reviews/synthesis_maturation/README.md",
+      "reviews/synthesis_maturation/code/figure.py",
+      "reviews/synthesis_maturation/results/figure_values.tsv",
+      "reviews/synthesis_maturation/results/extended_changes.tsv",
+      "reviews/synthesis_maturation/results/extended_bounds.tsv",
+      "reviews/synthesis_maturation/code/recount.py",
+      "reviews/synthesis_maturation/methods.md"
+    ],
+    "n": [
+      "Can one mixture of normal ages explain both sets of centers? Return to the matched sites and keep CGs covered in all studies. That changes the support from slide 12.",
+      "Subtract the H3K4me3/RING1B-gain group from the acetylation-loss group. Five displayed external rows summarize seven profiles in three studies. The lab alone supplies mutants.",
+      "The two symbols separate in adult mutants. The raw gap is 15.54 points. For a stricter test, also subtract the outer gap and then compare genotypes.",
+      "That adjusted effect is +13.36 [12.22, 14.52] in adults and +2.01 at P12. A common mixture of seven reference and two control profiles can shift it by at most 2.35 points, averaging bounds across assignments.",
+      "The intervals resample chromosomes. Unmeasured states, regional mixtures, different recombination and age-specific batches remain possible. This rejects a particular mixture prediction."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Long genes differ in RNA despite similar ubiquitin changes",
+    "sub": "Adult Bap1 effects in 65 Brd4-sensitive genes minus those in 33 Etv1-sensitive genes",
+    "src": "long_genes  /  lab100_contrasts · external",
+    "widths": [
+      38,
+      24,
+      38
+    ],
+    "compact": true,
+    "data": [
+      [
+        "Adult readout",
+        "Difference",
+        "95% sample interval"
+      ],
+      [
+        "H2AK119ub",
+        "+0.002 log₂",
+        "−0.034 to +0.037"
+      ],
+      [
+        "H3K27ac",
+        "−0.238 log₂",
+        "−0.292 to −0.183"
+      ],
+      [
+        "Nuclear RNA",
+        "−0.264 log₂",
+        "−0.373 to −0.154"
+      ],
+      [
+        "5mCG",
+        "+1.69 points",
+        "+1.47 to +1.90"
+      ],
+      [
+        "5hmCG",
+        "−1.60 points",
+        "−1.77 to −1.42"
+      ],
+      [
+        "5mCG + 5hmCG",
+        "+0.09 points",
+        "−0.11 to +0.29"
+      ]
+    ],
+    "take": "The group with greater RNA loss also shifts toward 5mCG. The two DNA changes nearly cancel in the sum.",
+    "refs": [
+      "investigations/long_genes/README.md",
+      "investigations/long_genes/results/lab100_contrasts.tsv.gz",
+      "investigations/long_genes/results/lab100_assays.tsv",
+      "investigations/long_genes/results/lab100_balance.tsv.gz",
+      "investigations/long_genes/reproduce.md"
+    ],
+    "n": [
+      "Does reciprocal DNA change track transcription when ubiquitin responses look similar? Use genes defined in separate Brd4 and Etv1 perturbations, outside the Bap1 study.",
+      "Take exclusive RNA-loss lists among expressed genes ≥100 kb. Balance 14 reference features without using the mutant response. The external rows have effective sizes 47.7 and 26.1.",
+      "Subtract Etv1-list mutant–control effects from Brd4-list effects. Read across the first three rows, then compare the opposing changes in CG with their classified sum.",
+      "There are 7 RNA animals, 5 H3K27ac libraries, 6 ubiquitin libraries and 4 DNA pools per adult genotype. Intervals describe sample variation at fixed genes and weights.",
+      "The external experiments measured different RNA compartments. The result links transcriptional vulnerability to DNA composition. It cannot establish Brd4 dependence in these mice or equivalent ubiquitin gains."
+    ]
+  },
+  {
+    "pic": "rna",
+    "title": "Three histone changes mark a subset with frequent RNA loss",
+    "sub": "One active intragenic H2AK119ub gain site per expressed gene, with 760 genes in total",
+    "src": "polycomb  /  three_marks A",
+    "lead": "35 of 44 genes",
+    "body": "Nuclear RNA falls where H3K27me1 and H3K36me3 fall and H3K36me2 rises.",
+    "end": "Among the other genes, 213 of 716 lose RNA at FDR < 0.05.",
+    "refs": [
+      "investigations/polycomb/residue.md",
+      "investigations/polycomb/code/plot_residue.py",
+      "investigations/polycomb/results/residue_plot_combinations.tsv",
+      "investigations/polycomb/results/residue_genes_initial_events.tsv",
+      "investigations/polycomb/specificity.md",
+      "investigations/cohorts/README.md"
+    ],
+    "n": [
+      "Does a local histone pattern identify which genes lose RNA? Read the first row against all seven remaining combinations. Filled circles mean a threshold passed in both sample splits.",
+      "For each gene use one active intragenic ubiquitin gain. RNA calls use adult nuclear RNA at FDR below .05. Bars reflect chromosome variation.",
+      "The raw rates are 80% versus 30%. After weighting on baseline RNA, accessibility, histone signals, location and sequence the risk ratio falls from 2.67 to 1.50 [1.20, 1.84].",
+      "This identifies only 35 of 248 decreases. All 44 end at low H3K27me3 by a separate benchmark, although 21 still gain it.",
+      "The subgroup is exploratory. H3K36me3 specificity is uncertain. Both H3K36 assays share the 12 adult evoC batch 2 mice. The changes cannot establish histone conversion or causality."
+    ]
+  },
+  {
+    "pic": "gst",
+    "title": "MeCP2-GST gains track higher CAC modification",
+    "sub": "Adult recombinant MeCP2-GST windows grouped by signal change, then compared by EM-seq",
+    "src": "noncg  /  readout A",
+    "lead": "7,395 of 7,518",
+    "body": "Protected CAC increases in 98.4% of gain windows. It decreases in 1,099 of 1,194 loss windows.",
+    "end": "CAC nearly doubles held-out R², from 0.281 to 0.521.",
+    "refs": [
+      "investigations/noncg/README.md",
+      "investigations/noncg/code/figures.py",
+      "investigations/noncg/results/combined_prevalence.tsv",
+      "investigations/noncg/results/GST401_sensitivity.tsv",
+      "investigations/noncg/METHODS.md"
+    ],
+    "n": [
+      "Does an apparent methylation-independent binding change persist when we include CAC? The earlier model omitted a major DNA predictor.",
+      "Use the same covered CACs outside Cre regions and group-average EM-seq. Group GST windows by DiffBind FDR .05 without selecting DNA significance.",
+      "At zero, almost all of the green gain distribution lies to the right and most of the red loss distribution to the left. These are direction counts. Even 623 of 634 gain windows lacking a reference CpG show higher CAC.",
+      "Adding CAC change to the updated CG, sequence and chromatin model improves prediction across 196,641 eligible windows. Held-out chromosomes test generalization to loci.",
+      "This is a recombinant probe. Nearby DNA, cleavage and accessibility remain plausible contributors. The counts establish neither direct CAC recognition nor endogenous occupancy."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "The fivefold GST enrichment used the wrong denominator",
+    "sub": "Section 74 counted missing GST assignments as non-gains after selecting on significant 5mCG calls.",
+    "src": "Methylation §74  /  final · gst · eligibility_joint · gst_confirmed",
+    "widths": [
+      32,
+      19,
+      22,
+      27
+    ],
+    "data": [
+      [
+        "Gene definition",
+        "GST gain",
+        "Other genes",
+        "Odds ratio (95% CI)"
+      ],
+      [
+        "Original §74",
+        "51 / 79",
+        "6,018 / 23,071",
+        "5.16  (3.19–8.51)"
+      ],
+      [
+        "Measured nearest peak",
+        "48 / 96",
+        "6,014 / 16,790",
+        "1.79  (1.17–2.73)"
+      ],
+      [
+        "Local overlap, pool model",
+        "298 / 574",
+        "4,397 / 13,989",
+        "2.36  (1.93–2.88)"
+      ]
+    ],
+    "take": "Genes with a local GST gain more often show both higher 5mCG and lower 5hmCG. The estimated enrichment depends on how we assign peaks.",
+    "refs": [
+      "reviews/final/gst.md",
+      "reviews/audit_methylation/results/coordinated_GST_enrichment_revisions.tsv",
+      "reviews/final/eligibility_joint.tsv",
+      "reviews/final/coordinates/gst_confirmed.tsv",
+      "reviews/final/legacy_gene_eligibility.py",
+      "reviews/final/gst_local_check.R"
+    ],
+    "n": [
+      "How many genes in each GST category have BOTH DNA calls? Numerators count joint 5mCG gain and 5hmCG loss. Denominators count all genes assigned to each category.",
+      "Section 11 first restricted the GST export to significant 5mCG genes. Section 74 expanded the comparison population, treating missing assignments as non-gains. The sign and FDR could come from different peaks.",
+      "Use 16,886 unique jointly measured symbols and a single nearest-to-TSS peak for direction and FDR. Retain the legacy DNA model for this diagnostic. The odds ratio falls to 1.79.",
+      "The final row asks a different local question. Require an assigned overlapping gain, corrected coordinates and an autosomal DNA model with eight pools, sex and batch. The association remains.",
+      "The first two intervals assume independent rows. The last omits chromosomes. Changing the denominator corrects an error. Choosing nearest versus local changes the estimand."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Adult RNA provides no evidence of coordinated Tet loss",
+    "sub": "The methylation outline claimed a decrease. The original adult workbook already points the other way.",
+    "src": "Methylation result 6  /  rna · workbook_candidates · salmon_adult_adjusted_genes",
+    "widths": [
+      16,
+      26,
+      16,
+      18,
+      24
+    ],
+    "data": [
+      [
+        "Transcript",
+        "Workbook log₂ FC",
+        "BH q",
+        "Refit log₂ FC",
+        "Refit 95% CI"
+      ],
+      [
+        "Tet1",
+        "+0.146",
+        "0.150",
+        "+0.129",
+        "−0.070 to +0.327"
+      ],
+      [
+        "Tet2",
+        "+0.053",
+        "0.793",
+        "+0.030",
+        "−0.136 to +0.197"
+      ],
+      [
+        "Tet3",
+        "+0.005",
+        "0.986",
+        "+0.001",
+        "−0.135 to +0.137"
+      ]
+    ],
+    "take": "All three intervals include zero in the same seven adult animals per genotype. TET protein abundance and activity remain open questions.",
+    "refs": [
+      "../astra-bap1/astra-sources/research/Methylation-Paper.md",
+      "investigations/rna/REPORT.md",
+      "investigations/rna/tables/workbook_candidates.tsv",
+      "investigations/rna/tables/salmon_adult_adjusted_genes.tsv",
+      "investigations/rna/analyze_salmon.R",
+      "synthesis/papers.md"
+    ],
+    "n": [
+      "Could lower adult Tet transcription explain the smaller 5hmCG rise? Test the direction stated in result 6 of the supplied outline.",
+      "Read mutant versus control within adults. A base mean pooled across genotypes or a comparison between ages cannot estimate this contrast. The record does not establish which calculation produced the wording.",
+      "All three workbook log₂ fold changes are positive and none passes BH q < .05. Requantifying the same 14 libraries with Salmon and adjusting for matched age, sex and date strata yields the right-hand estimates.",
+      "Withdraw the adult decrease. The refit is a computational check of the same animals, spanning P50–P126.",
+      "The intervals allow modest shifts. Bulk nuclear RNA cannot resolve state-specific effects, protein localization, cofactor supply or enzyme rates."
+    ]
+  },
+  {
+    "pic": "hist",
+    "title": "The apparent H2AK119ub loss depends on scaling",
+    "sub": "Matching the 99th percentile scales down the mutant tracks. Dots show four dates and bars show means.",
+    "src": "ub_composition_main A  /  chromhmm · state_genotype_scale",
+    "lead": "−0.22 vs +0.02",
+    "body": "Bivalent segments in Fig. 1L show a loss only on the percentile scale (six libraries per genotype).",
+    "end": "Active enhancers gain +0.17 vs +0.42 log₂. Absolute abundance remains unknown.",
+    "refs": [
+      "investigations/ub_composition/code/figure_main.py",
+      "investigations/ub_composition/results/lab_scale_effects.tsv",
+      "investigations/ub_composition/README.md",
+      "reviews/opus_audit/chromhmm/README.md",
+      "reviews/opus_audit/chromhmm/results/state_genotype_scale.tsv",
+      "reviews/opus_audit/chromhmm/code/state_genotype_scale.py"
+    ],
+    "n": [
+      "Did bivalent loci lose H2AK119ub? The plot shows what the scaling rule does across broad classes. The numbers on the right come from the separate ChromHMM segment reconstruction.",
+      "Orange equalizes the 99th percentile of nonzero 50 bp bins. Many mutant gains occupy that tail, pushing the rest of each track down. Blue divides by readable autosomal signal. Dots show four dates.",
+      "Hold state 3 segments fixed for −0.222 versus +0.021. Only one of four dates is negative by depth. The ±5 kb windows instead give −0.22 versus +0.03. State 12 segments retain a gain.",
+      "Say that relative H2AK119ub shifts toward active elements. We cannot infer absolute depletion or redistribution of a limiting RING1B pool.",
+      "The figure-wide offset and the pooled state estimates use different aggregation. Neither normalization calibrates copies per nucleus. Verify panel provenance against the final artwork."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "One Hi-C enrichment call depends on peak width",
+    "sub": "Fig. 2E, Dec 20 at 03:28 UTC. Adult H2AK119ub losses at strengthened loop anchors",
+    "src": "Hi-C 2E  /  synthesis · hic · replay rows 29 and 35",
+    "widths": [
+      27,
+      19,
+      22,
+      16,
+      16
+    ],
+    "data": [
+      [
+        "Peak interval",
+        "Loss peaks",
+        "Other tested",
+        "log₂ odds ratio",
+        "Shuffle q"
+      ],
+      [
+        "Summit annotation",
+        "520 / 5,003",
+        "4,059 / 35,639",
+        "−0.147",
+        "0.0457"
+      ],
+      [
+        "Full peak",
+        "592 / 5,002",
+        "4,375 / 35,630",
+        "−0.059",
+        "0.4592"
+      ]
+    ],
+    "take": "The depletion passes q < 0.05 only for summit windows. Label that geometry explicitly or omit the star on a full-peak panel.",
+    "refs": [
+      "reviews/synthesis_contacts/versions.md",
+      "reviews/synthesis_contacts/checks/lab_widths.tsv",
+      "synthesis/hic/README.md",
+      "synthesis/hic/replay.tsv",
+      "synthesis/hic/compare.tsv",
+      "synthesis/code/refresh.py",
+      "synthesis/code/label_replay.R",
+      "synthesis/data/paper_last_check.tsv"
+    ],
+    "n": [
+      "Does the current full-peak claim use full intervals? The lab had already replaced lowest-FDR loop selection with finest resolution and fixed the earlier bias issue. The later 2E label shuffle supersedes the earlier spatial test.",
+      "The export uses annotation coordinates. Of 40,852 tested adult ubiquitin rows, 40,850 are 401 bp. The full median is 2,337 bp. Reapply the whole-interval mask, so denominators change.",
+      "Numerators count peaks overlapping stronger anchors. The replay uses a million label shuffles per cell and adjusts six tests per mark. Both chromosome intervals include zero.",
+      "Only one of 24 calls changes. The sign stays negative. The summit is a valid target if named correctly. Calling these full peaks misstates the analysis.",
+      "The December 20 check at 05:04 UTC covers named exports. We do not know which version went into the artwork or whether later edits supersede it."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Opus dropped half the fragments in 32 libraries",
+    "sub": "The original code required read 1 to be leftmost. The rerun counted proper pairs in both orientations.",
+    "src": "Opus audit  /  fix_rerun · fragments_validation · heldout_summary_compare",
+    "widths": [
+      49,
+      25,
+      26
+    ],
+    "data": [
+      [
+        "Measurement",
+        "Original",
+        "Corrected"
+      ],
+      [
+        "Proper pairs in P12 Ub control 2",
+        "7,572,614",
+        "15,140,945"
+      ],
+      [
+        "P12 H2AK119ub change, log₂",
+        "+0.457",
+        "+0.450"
+      ],
+      [
+        "Adult reference change, log₂",
+        "+1.001",
+        "+1.001"
+      ],
+      [
+        "P12 as a fraction of adult change",
+        "46%",
+        "45%"
+      ]
+    ],
+    "take": "At adult sites that gain H2AK119ub and lose H3K27ac, a substantial relative ubiquitin gain is already visible at P12.",
+    "refs": [
+      "reviews/opus_audit/SUMMARY.md",
+      "reviews/opus_audit/fix_rerun/README.md",
+      "reviews/opus_audit/fix_rerun/results/fragments_validation.tsv",
+      "reviews/opus_audit/fix_rerun/results/heldout_summary_compare.tsv",
+      "reviews/opus_audit/fix_rerun/results/code_changes.patch",
+      "investigations/temporal_order/results/heldout_summary.tsv"
+    ],
+    "n": [
+      "How much did an actual coding mistake change the science? This was in the Opus conversion, separate from the lab’s original analysis.",
+      "Read 1 with positive template length retained 49.73–50.22% of proper pairs in 32 P12 histone and adult RING1B libraries. The count row shows one library. The other rows summarize group effects.",
+      "The audit restored both orientations, checked counts, then repeated the site comparison. Adult-selected groups vary from 3,052 to 4,751 elements across splits. The held-out adult ubiquitin reference was unaffected.",
+      "P12 retains about 45% of the adult log₂ contrast at these particular elements. The early direction survives.",
+      "The age cohorts differ. This ratio does not estimate the fraction of development completed, and this small effect on a group mean cannot validate every individual site."
+    ]
+  },
+  {
+    "kind": "list",
+    "title": "A working model for the Bap1 phenotype",
+    "sub": "Local access may shape DNA modification. DNMT3A1 recruitment and TET activity remain untested.",
+    "src": "Proposed interpretation  /  SYNTHESIS · FABLE_FINAL",
+    "rows": [
+      [
+        "Early chromatin",
+        "H2AK119ub shifts toward active elements by P12. Strong H3K27me3 sites show weaker distant contacts by P13."
+      ],
+      [
+        "Local DNA response",
+        "Sites that lose acetylation often gain modified CG. Some accessible centers fall short even when ubiquitin rises."
+      ],
+      [
+        "Gene-wide response",
+        "Active genes accumulate less 5hmCG. Their changing chemical balance tracks transcription more closely than the local total does."
+      ]
+    ],
+    "refs": [
+      "SYNTHESIS.md",
+      "FABLE_FINAL.md",
+      "investigations/discordance/regional.md",
+      "investigations/gene_contacts/activity.md",
+      "investigations/kinetics/README.md",
+      "reviews/synthesis_mechanism/README.md"
+    ],
+    "n": [
+      "Which model accounts for both the gene and center comparisons? Treat these as observed relationships in distinct preparations.",
+      "One hypothesis is that altered regulatory occupancy changes access to DNA, while altered transcription changes the balance of modified forms along genes.",
+      "Direct recognition of H2AK119ub by DNMT3A1 could contribute to local gains. A changing substrate pool, altered oxidation or retention could each move the share.",
+      "The strongest evidence is for different spatial patterns. The same perturbation could produce both. There is no necessity for two independent enzyme defects.",
+      "The data do not identify reaction rates or a chain from contacts to RNA to DNA. Changes within cells and changes in the sampled cell populations can coexist."
+    ]
+  },
+  {
+    "kind": "list",
+    "title": "What the three papers could say now",
+    "sub": "Proposed revisions for discussion with the authors",
+    "src": "Manuscript review  /  synthesis · papers",
+    "rows": [
+      [
+        "Methylation",
+        "Separate total modified CG from 5hmCG share. Retain local GST enrichment and CAC. Drop the fivefold estimate and adult Tet decrease."
+      ],
+      [
+        "Histones",
+        "Report relative H2AK119ub enrichment at active elements. Withdraw absolute bivalent loss and leave PRC2 recruitment open."
+      ],
+      [
+        "Hi-C",
+        "Keep the distant contact deficit alongside stronger short loops. Name the peak widths and drop the full-peak 2E significance claim."
+      ]
+    ],
+    "refs": [
+      "synthesis/papers.md",
+      "reviews/final/README.md",
+      "reviews/opus_audit/SUMMARY.md",
+      "reviews/synthesis_contacts/versions.md",
+      "synthesis/hic/README.md"
+    ],
+    "n": [
+      "Which statements should survive into the manuscripts? These are recommendations for discussion. No author has approved edits here.",
+      "For methylation, describe the recombinant probe and the eligible gene population. Report amounts, shares and age-specific denominators. Avoid inferring TET activity from an endpoint.",
+      "For histones, explain how tracks were scaled. Relative movement toward active elements survives. A limiting PRC1 pool or direct recruitment requires additional evidence.",
+      "For Hi-C, separate contact preference from the proportion of selected pairs that weaken. The older resolution and bias problems were addressed. Check the exported widths against the actual figure.",
+      "Each claim applies to the versions supplied in this vault. The current submitted panels were not established by the audit."
+    ]
+  },
+  {
+    "kind": "list",
+    "title": "Would the DNA differences persist within a cell state?",
+    "sub": "Proposed experiment in recombined granule-lineage nuclei at P12, P21 and adulthood",
+    "src": "Proposed experiment  /  SYNTHESIS · What I would measure next",
+    "rows": [
+      [
+        "Design",
+        "Compare independent mice within matched differentiation states. Measure RNA, accessibility, 5mCG and 5hmCG in paired preparations."
+      ],
+      [
+        "If mixture explains it",
+        "Reweighting normal states reproduces the bulk effect. The center split and gene-wide share deficit disappear within states."
+      ],
+      [
+        "If the effects persist",
+        "A change within comparable neurons becomes more likely. P21 shows when the differences grow."
+      ]
+    ],
+    "refs": [
+      "SYNTHESIS.md",
+      "reviews/synthesis_maturation/README.md",
+      "investigations/gene_contacts/scale.md",
+      "investigations/discordance/cores.md",
+      "reviews/synthesis_mechanism/evidence.md"
+    ],
+    "n": [
+      "Which remaining uncertainty most affects the interpretation of all three assays? Prioritize the contribution of normal cell-state composition before naming an enzyme.",
+      "Use independent mice as replicates. Confirm recombination and match states on a predefined normal reference. Resolve DNA forms in matched preparations rather than assuming multi-assay measurements come from the same nucleus.",
+      "Freeze the high and low intervals and the two center groups in advance. Estimate center minus outer contrasts and gene-level share within states. Predict bulk outcomes by changing only the state weights.",
+      "If one contrast survives and the other disappears, the two phenotypes have different sensitivity to mixture. Check effect sizes and uncertainty before declaring disappearance.",
+      "P21 cannot establish onset before P12. Even persistent differences would leave direct DNMT3A1 recognition versus activity-mediated deposition unresolved."
+    ]
+  },
+  {
+    "kind": "decide",
+    "title": "Two decisions for Cole, Jai and the lab",
+    "sub": "Proposals for today’s discussion",
+    "src": "Ferguson Lab  /  UC San Diego",
+    "rows": [
+      [
+        "01",
+        "Which claims should we change in the drafts?",
+        "Do we agree to separate amount from share, retire the GST and Tet claims as written, and verify the histone scales and Hi-C intervals against the artwork?"
+      ],
+      [
+        "02",
+        "Should we prioritize the matched-state experiment?",
+        "Can we commit to independent mice, recombination checks and a P21 cohort before interpreting these patterns as enzyme recruitment?"
+      ]
+    ],
+    "refs": [
+      "synthesis/papers.md",
+      "SYNTHESIS.md",
+      "FABLE_FINAL.md"
+    ],
+    "n": [
+      "First, decide whether the evidence is strong enough to change the three manuscripts now. Ask the authors to name any panel whose provenance is still uncertain.",
+      "For Jai, the source index links each comparison to the original plots, numeric rows and analysis code. Start with the 2E export if the layout has changed.",
+      "Second, choose whether to prioritize matched-state measurements with separate DNA forms. The aim is to distinguish a bulk mixture effect from a persistent change within comparable states.",
+      "If the grant question is specifically recruitment, the needed evidence would also include a selective test of DNMT3A1 recognition. The proposed experiment alone cannot answer it.",
+      "These are decisions for the lab. The recommendations here are provisional."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "EM-seq confirms the local contrast in total modification",
+    "sub": "Adult mutant minus control in points at 621 shared CpGs in 147 genes, using the same 24 mice",
+    "src": "gene_contacts  /  chemistry_check · random, paired_genes, top",
+    "widths": [
+      20,
+      22,
+      22,
+      36
+    ],
+    "data": [
+      [
+        "Assay",
+        "High sites",
+        "Low sites",
+        "High minus low (95% CI)"
+      ],
+      [
+        "EM-seq",
+        "+4.34",
+        "−1.29",
+        "+5.63  (+3.81 to +7.46)"
+      ],
+      [
+        "evoC",
+        "+4.75",
+        "−1.89",
+        "+6.65  (+4.80 to +8.50)"
+      ]
+    ],
+    "take": "Both chemistries show a larger gain at highly acetylated positions. Only evoC separates 5mCG and 5hmCG here.",
+    "refs": [
+      "investigations/gene_contacts/chemistry_check.md",
+      "investigations/gene_contacts/results/chemistry_check.tsv",
+      "investigations/gene_contacts/code/chemistry_contrasts.py",
+      "investigations/cohorts/README.md"
+    ],
+    "n": [
+      "Could the amount contrast come from evoC chemistry? The earlier random EM-seq panel covers 317 high and 304 low sites in genes with both kinds.",
+      "Use the same positions in both assays and give genes equal weight. Entries are adult mutant minus control percentage points of modified CG. Intervals use chromosome omissions.",
+      "All four sex-by-batch EM contrasts are positive. The matched-site evoC estimate is somewhat larger.",
+      "The local gain is detectable with another assay. Shared coverage changes the estimate relative to all 584 genes.",
+      "The mice are identical across deep EM-seq and evoC. This checks measurement only. It supplies no second estimate of the hydroxymethylated share."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Accessible comparison sites almost erase the peak gap",
+    "sub": "Adult mutant minus control in points of 5hmCG among all CGs, with the same 645 genes in both rows",
+    "src": "synthesis_gene_check  /  geography · ATAC",
+    "widths": [
+      32,
+      24,
+      21,
+      23
+    ],
+    "data": [
+      [
+        "CGs included",
+        "Inside gain peaks",
+        "Elsewhere",
+        "Difference"
+      ],
+      [
+        "All eligible CGs",
+        "+0.45",
+        "−1.64",
+        "+2.09"
+      ],
+      [
+        "Only in ATAC peaks",
+        "+0.46",
+        "+0.34",
+        "+0.12"
+      ]
+    ],
+    "take": "The comparison sites change sign. The estimated 5hmCG response inside ubiquitin gain peaks barely moves.",
+    "refs": [
+      "reviews/synthesis_gene_check/README.md",
+      "reviews/synthesis_gene_check/methods.md",
+      "reviews/synthesis_gene_check/results/geography.tsv",
+      "investigations/discordance/chemistry.md"
+    ],
+    "n": [
+      "Could the contrast on slide 7 reflect which other CGs we choose? Restrict to genes supporting accessible sites on both sides.",
+      "Entries are adult changes in 5hmCG as a percentage of all CGs, in points. Compare unrestricted and ATAC-only estimates in exactly the same genes.",
+      "The outside effect moves almost two points while the inside effect moves about 0.01. The restricted difference has a chromosome interval of −0.10 to +0.34.",
+      "The apparent sign reversal depends heavily on the reference population.",
+      "Mutant measurements can help define ATAC peaks. Conditioning on accessibility after deletion can select on the response itself. This is a sensitivity check."
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Which Hi-C pairs enter Figure 7H?",
+    "sub": "The December 20 adult RING1B-positive export selects pairs detected in at least one genotype.",
+    "src": "synthesis_contacts  /  checks · F7H",
+    "widths": [
+      46,
+      27,
+      27
+    ],
+    "data": [
+      [
+        "Where the pair was detected",
+        "Weaker / detected",
+        "Percent weaker"
+      ],
+      [
+        "Control only",
+        "266 / 267",
+        "99.6%"
+      ],
+      [
+        "Mutant only",
+        "0 / 89",
+        "0%"
+      ],
+      [
+        "Both groups",
+        "78 / 132",
+        "59.1%"
+      ],
+      [
+        "Union",
+        "344 / 488",
+        "70.5%"
+      ]
+    ],
+    "take": "Detection strongly selects the direction. The 70.5% describes this list of pairs. The aggregate contact test uses sites chosen independently of Hi-C.",
+    "refs": [
+      "reviews/synthesis_contacts/versions.md",
+      "reviews/synthesis_contacts/checks/F7H.tsv",
+      "reviews/synthesis_contacts/data/lab/F7H.csv.gz",
+      "reviews/synthesis_contacts/code/versions.py",
+      "reviews/synthesis_contacts/README.md"
+    ],
+    "n": [
+      "Can the observed fraction be generalized to all pairs? Compare observed-to-expected ratios in the replacement 7H export.",
+      "Separate pairs called only in controls, only in mutants and in both. Each row counts lower mutant ratios among eligible pairs.",
+      "The nearly deterministic first two rows have opposite directions. The union depends on their relative sizes.",
+      "There is an aggregate deficit at sites selected by control H3K27me3 independently of contact detection, shown on slide 11.",
+      "Even the both-called subset is selected. The old FitHiC2 bias handling was repaired. This remaining issue concerns interpretation of detection, not the old code."
+    ]
+  },
+  {
+    "kind": "wide",
+    "pic": "counts",
+    "title": "The RNA call count depends on sample size and cutoff",
+    "sub": "Compare P11–12 with adults using five animals per genotype and 21 overlapping adult subsets.",
+    "src": "final  /  rna · rna_comparison A–B",
+    "take": "With the Figure 5B fold cutoff, 567 early genes and a median 614 adult genes pass. Among the same 10,333 genes, the counts are 288 and 448.",
+    "refs": [
+      "reviews/final/rna/README.md",
+      "reviews/final/rna/call_summary.tsv",
+      "reviews/final/rna/plot.py",
+      "reviews/final/rna/equal_n.tsv",
+      "reviews/final/rna/cross_products.tsv",
+      "FABLE_FINAL.md"
+    ],
+    "n": [
+      "Did dysregulation grow, or did the adult study just have more power? Compare the full adult seven per genotype in orange to all size-five subsets in purple and early five in blue.",
+      "At q < .05 alone, all modeled genes give 1,099 early versus 1,543 adult. Equalizing sample size gives an adult median of 984. The figure legend also requires a 1.5-fold estimate.",
+      "Read the middle row. At both thresholds adult counts exceed early in 20 of 21 subsets, with 565–650 adult calls. The lower row formally tests the fold threshold, a different null.",
+      "Fable revised its earlier interpretation. Changes are already detectable early, and larger recurring effects support growth in magnitude.",
+      "Subsets overlap and individual cohorts differ. More discoveries alone cannot establish age-dependent change for any gene."
+    ]
+  }
+]

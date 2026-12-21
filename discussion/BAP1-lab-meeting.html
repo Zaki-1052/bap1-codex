@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What did Astra find in our BAP1 data? · Zara Alibhai</title>
+<style>
+*{box-sizing:border-box}html{scroll-snap-type:y mandatory;background:#132535;color:#152e42;font:normal min(1vw,1.777778vh) Arial,Helvetica,sans-serif}body,h1,p{margin:0}
+section{height:100vh;display:grid;place-items:center;scroll-snap-align:start;scroll-snap-stop:always}
+article{position:relative;width:100rem;height:56.25rem;background:white;padding:3rem 4.2rem 2.2rem;display:flex;flex-direction:column}
+header,footer{display:flex;align-items:center;justify-content:space-between}
+header{font-size:1.04rem;font-weight:bold;text-transform:uppercase;letter-spacing:.13em;color:#006d6a}header span{color:#657484;letter-spacing:.07em}
+h1{font-size:2.85rem;line-height:1.09;letter-spacing:-.035em;margin:1.25rem 0 1.1rem;text-wrap:balance}
+main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.55rem}
+table{width:100%;border-collapse:collapse;line-height:1.3;font-size:1.69rem}
+th,td{text-align:left;padding:1.04rem 1.15rem;border-bottom:.09rem solid #c8d5db}th{color:#125c61;font-size:1.38rem;background:#edf5f4}td:first-child{color:#153953;font-weight:bold;min-width:19rem;max-width:37rem}td{font-variant-numeric:tabular-nums}
+p{font-size:1.73rem;line-height:1.34;text-wrap:pretty}p.lead{color:#006663;font-weight:550}p.note{font-size:1.42rem;color:#415669}
+footer{font-size:1rem;color:#546878;padding-top:.8rem;border-top:.08rem solid #d1dce0;margin-top:1rem}
+a{color:inherit;text-decoration:none}a:hover,a:focus{color:#006663;text-decoration:underline}
+nav a{font-size:1.35rem;padding:.2rem .45rem}nav{white-space:nowrap}
+.fig main{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:2rem;grid-template-rows:100%}
+.fig .plot{min-width:0}
+.plot,img{width:100%;height:100%;min-height:0;display:block;object-fit:contain}
+aside{display:grid;gap:1.55rem}aside p{font-size:1.59rem}aside p:first-child{color:#006663;font-weight:bold}
+.cover h1{font-size:5.4rem;width:78rem;margin:10rem 0 1.6rem}
+.cover main{justify-content:start}.cover p:first-child{font-size:2.35rem;color:#086a67}.cover p:last-child{margin-top:7rem}
+.dense table{font-size:1.52rem}.dense td{padding:.9rem 1rem}.dense p{font-size:1.55rem}
+@page{size:16in 9in;margin:0}@media print{html{font-size:.16in;background:white}section{height:9in;break-after:page}nav a{display:none}article{print-color-adjust:exact}}
+</style></head><body>
+<section id="s1"><article class="cover">
+<header>01   /   The investigation<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>What did Astra find in our BAP1 data?</h1><main><p class="">New biological insights and a critical reanalysis of our work</p>
+<p class="">Zara Alibhai · Ferguson Lab · UC San Diego</p></main>
+<footer><div><a target="_blank" href="../research/../astra-bap1/PROCESS.md">../astra-bap1/PROCESS</a></div><nav><a href="#s1" aria-label="Previous">‹</a> 1 / 40 <a href="#s2" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s2"><article class="dense">
+<header>01   /   The investigation<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>I gave Astra the project history and let it choose the questions</h1><main><table><tr><th>What Astra 6.3 could use</th><th>What I asked it to do</th></tr>
+<tr><td>Years of CUT&amp;RUN, ATAC, nuclear RNA, evoC, EM-seq and Hi-C data</td><td>Look for relationships we missed when we analyzed each assay separately.</td></tr>
+<tr><td>Manuscripts, grant aims, figure code and our disagreements</td><td>Challenge the proposed mechanisms and reconstruct the comparisons behind our figures.</td></tr>
+<tr><td>AWS compute and access to additional data on request</td><td>Record predictions before looking at new measurements. Keep the failed tests.</td></tr></table><p class="lead">The main constraint was biological. Every adult evoC group contains four pools of three mice. Deep EM-seq reuses all 24 mice.</p></main>
+<footer><div><a target="_blank" href="../research/../astra-bap1/PROCESS.md">../astra-bap1/PROCESS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s1" aria-label="Previous">‹</a> 2 / 40 <a href="#s3" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s3"><article class="dense">
+<header>01   /   The investigation<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>How the question changed over four rounds of review</h1><main><table><tr><th>Investigator</th><th>Question that drove the next analysis</th></tr>
+<tr><td>Astra 6.3 · first study</td><td>At sites with similar H2AK119ub gains, why did modified CG move in opposite directions?</td></tr>
+<tr><td>Opus 5.5 · study and audit</td><td>Which chromatin effects survive a different normalization or a recount from fragments?</td></tr>
+<tr><td>Fable 5.2 · critique</td><td>Look where acetylation and ubiquitin disagree. Which change better predicts the DNA response?</td></tr>
+<tr><td>Astra · synthesis, then Fable’s final review</td><td>Test that prediction at several distances and ask whether the same explanation works across whole genes.</td></tr></table><p class="lead">Fable also advised Opus. Separate implementations can catch errors, but the investigators shared ideas and biological samples.</p></main>
+<footer><div><a target="_blank" href="../research/FINDINGS.md">FINDINGS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/OPUS_REPORT.md">OPUS_REPORT</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/FABLE_REVIEW.md">FABLE_REVIEW</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/FABLE_FINAL.md">FABLE_FINAL</a></div><nav><a href="#s2" aria-label="Previous">‹</a> 3 / 40 <a href="#s4" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s4"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>H2AK119ub shifts toward the most acetylated elements</h1><main><a class="plot" href="../research/investigations/ub_composition/figures/ub_composition_main.png" target="_blank"><img alt="H2AK119ub shifts toward the most acetylated elements" src="../research/investigations/ub_composition/figures/ub_composition_main.png"></a><aside><p class="">Panel D ranks sites by control H3K27ac. Adult H2AK119ub rises from +0.08 to +0.46 log₂ mutant/control across deciles on the depth scale.</p>
+<p class="">Active sites gain +0.49 log₂ relative to unmarked regions. All four collection dates agree (+0.29 to +0.72).</p>
+<p class="">This contrast survives a common rescaling of each library.</p></aside></main>
+<footer><div><a target="_blank" href="../research/investigations/ub_composition/figures/ub_composition_main.png">ub_composition_main.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/OPUS_REPORT.md">OPUS_REPORT</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/temporal_order/results/level_strata.tsv">temporal_order/results/level_strata.tsv</a></div><nav><a href="#s3" aria-label="Previous">‹</a> 4 / 40 <a href="#s5" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s5"><article class="">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The chromatin shift is already visible at P12</h1><main><table><tr><th>At ~3,650 adult-selected elements</th><th>P12 as a fraction of the held-out adult effect</th></tr>
+<tr><td>H2AK119ub gain</td><td>45%</td></tr>
+<tr><td>H3K27ac loss</td><td>33.5%</td></tr></table><p class="lead">Opus selected sites on one set of adult dates and estimated the adult effect on other dates. Both changes are present early. Separate cohorts cannot tell us which came first.</p></main>
+<footer><div><a target="_blank" href="../research/OPUS_REPORT.md">OPUS_REPORT</a></div><nav><a href="#s4" aria-label="Previous">‹</a> 5 / 40 <a href="#s6" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s6"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>A single rule for dampening activity fails</h1><main><table><tr><th>Normal granule-cell activity</th><th>Adult Δ H2AK119ub</th><th>Adult Δ H3K27ac</th></tr>
+<tr><td>Later-active sites</td><td>+0.34</td><td>−0.25</td></tr>
+<tr><td>Earlier-active sites</td><td>+0.36</td><td>−0.53</td></tr></table><p class="lead">Log₂ mutant/control. Acetylation falls more at earlier-active sites. The later/earlier log₂ ratio reaches at least 0.372 in every mutant. A rule that preserves control ranks and compresses every ratio can reach only 0.260.</p>
+<p class="note">Opus could reproduce one age reversal by dampening. Astra’s external site ranking ruled this out as a general law, and Fable withdrew that interpretation.</p></main>
+<footer><div><a target="_blank" href="../research/FABLE_FINAL.md">FABLE_FINAL</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s5" aria-label="Previous">‹</a> 6 / 40 <a href="#s7" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s7"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Ubiquitin gain predicts more modified CG at full peaks</h1><main><table><tr><th>Adult full peaks</th><th>H2AK119ub gain</th><th>Below histone cutoff</th><th>Odds ratio [95% interval]</th></tr>
+<tr><td>Total CG modification rises</td><td>5,466 / 16,471</td><td>2,219 / 19,085</td><td>3.78 [3.38, 4.22]</td></tr>
+<tr><td>5mCG rises</td><td>4,967 / 16,471</td><td>2,243 / 19,085</td><td>3.24 [2.97, 3.54]</td></tr></table><p class="lead">DNA calls use q &lt; 0.05. Even among ubiquitin gains, 1,291 peaks show a supported 5mCG decrease. A regional association leaves the sign at an individual site open.</p>
+<p class="note">Each row tests a different DNA outcome on restored intervals. Below-cutoff peaks can have real histone changes.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/final/coordinates/README.md">final/coordinates</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s6" aria-label="Previous">‹</a> 7 / 40 <a href="#s8" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s8"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Similar ubiquitin gains accompany opposite DNA changes</h1><main><a class="plot" href="../research/investigations/masking/figures/matched_reads.png" target="_blank"><img alt="Similar ubiquitin gains accompany opposite DNA changes" src="../research/investigations/masking/figures/matched_reads.png"></a><aside><p class="">Astra realigned 12 adult H2AK119ub libraries and selected gains from reads, independently of the peak calls.</p>
+<p class="">At +0.754 log₂ measured gain in each group, total modified CG changes by −7.46 versus +7.36 percentage points.</p>
+<p class="">The separation is 14.82 points. A held-out collection still differed by 0.130 log₂ in ubiquitin, so exact dose matching remains uncertain.</p></aside></main>
+<footer><div><a target="_blank" href="../research/investigations/masking/figures/matched_reads.png">matched_reads.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/FINDINGS.md">FINDINGS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/masking/ubiquitin.md">masking/ubiquitin</a></div><nav><a href="#s7" aria-label="Previous">‹</a> 8 / 40 <a href="#s9" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s9"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>A 25 kb average hides a sharp deficit at the center</h1><main><a class="plot" href="../research/synthesis/figures/position.png" target="_blank"><img alt="A 25 kb average hides a sharp deficit at the center" src="../research/synthesis/figures/position.png"></a><aside><p class="">Panel A compares sites that normally gain DNA modification. At H3K4me3 and RING1B gains, the center loses 7.52 points while outer DNA gains 1.24.</p>
+<p class="">The 25 kb mean is +0.27. Centers losing acetylation instead gain 7.29 points.</p>
+<p class="">5mCG accounts for 14.01 of the 14.81 points separating centers. Both groups lose 5hmCG.</p></aside></main>
+<footer><div><a target="_blank" href="../research/synthesis/figures/position.png">position.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/FABLE_FINAL.md">FABLE_FINAL</a></div><nav><a href="#s8" aria-label="Previous">‹</a> 9 / 40 <a href="#s10" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s10"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Acetylation loss best separates the responses at open centers</h1><main><table><tr><th>Contrast across 13,221 eligible adult peaks</th><th>Center Δ total, points</th><th>What changed outside?</th></tr>
+<tr><td>More H3K27ac loss at comparable ubiquitin response</td><td>+3.45 and +3.51</td><td>Acetylation loss still predicts gains on the flanks.</td></tr>
+<tr><td>More H2AK119ub gain at comparable acetylation response</td><td>−0.33 and −0.26</td><td>+1.17 and +1.21 points at 1–2 kb.</td></tr></table><p class="lead">Each pair gives the contrast in the two strata of the other mark. Separate dates supplied selection, balancing and checks. The groups are observational.</p>
+<p class="note">Astra predicted ubiquitin would dominate farther out. Measuring acetylation in each band revealed local losses the whole peak had obscured.</p></main>
+<footer><div><a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/figures/position.png">position.png</a></div><nav><a href="#s9" aria-label="Previous">‹</a> 10 / 40 <a href="#s11" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s11"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>More 5mCG can reflect a change in chemical balance</h1><main><table><tr><th>Adult mutant − control, 3,171 long genes</th><th>Contribution to mean Δ5mCG</th></tr>
+<tr><td>Change in the 5hmCG share of classified modifications</td><td>+1.21 percentage points</td></tr>
+<tr><td>Change in the amount of classified modification</td><td>−0.05 percentage points</td></tr>
+<tr><td>Observed change in 5mCG</td><td>+1.16 percentage points</td></tr></table><p class="lead">5hmCG as a fraction of all CGs equals (5mCG + 5hmCG) × the 5hmCG share. Total modified CG also includes unresolved modified calls.</p>
+<p class="note">This arithmetic separates amount and composition. A lower share alone cannot identify oxidation, deposition or removal rates.</p></main>
+<footer><div><a target="_blank" href="../research/investigations/discordance/chemistry.md">discordance/chemistry</a> &nbsp;·&nbsp; <a target="_blank" href="../research/FABLE_FINAL.md">FABLE_FINAL</a></div><nav><a href="#s10" aria-label="Previous">‹</a> 11 / 40 <a href="#s12" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s12"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>CAC and compartment shifts track different DNA outcomes</h1><main><a class="plot" href="../research/reviews/synthesis_region_check/results/profiles.png" target="_blank"><img alt="CAC and compartment shifts track different DNA outcomes" src="../research/reviews/synthesis_region_check/results/profiles.png"></a><aside><p class="">Across 85,645 bins of 25 kb, male pilot ΔCAC correlates with female Δtotal at r = 0.392 and Δshare at 0.009.</p>
+<p class="">Juvenile ΔPC1 gives 0.037 and 0.439 respectively. Positive PC1 change means movement toward A.</p>
+<p class="">In the top 1% for CAC gain, 581/857 bins gain total and lose share. The two responses can coexist.</p></aside></main>
+<footer><div><a target="_blank" href="../research/reviews/synthesis_region_check/results/profiles.png">synthesis_region_check/results/profiles.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/synthesis_region_check/README.md">synthesis_region_check</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s11" aria-label="Previous">‹</a> 12 / 40 <a href="#s13" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s13"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Mean 5hmCG rises at gain peaks and falls elsewhere in the same genes</h1><main><a class="plot" href="../research/synthesis/figures/gene_chemistry.png" target="_blank"><img alt="Mean 5hmCG rises at gain peaks and falls elsewhere in the same genes" src="../research/synthesis/figures/gene_chemistry.png"></a><aside><p class="">Across 2,351 genes, adult Δ5hmCG averages +0.36 points inside H2AK119ub gains and −1.36 elsewhere. Total rises by 1.72 and 0.41 points.</p>
+<p class="">The inside–outside contrast grows by 1.71 points from P12 to adult (95% interval 1.48–1.94 across pools).</p>
+<p class="">Most of that divergence comes from the DNA outside peaks.</p></aside></main>
+<footer><div><a target="_blank" href="../research/synthesis/figures/gene_chemistry.png">gene_chemistry.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/synthesis_gene_check/README.md">synthesis_gene_check</a></div><nav><a href="#s12" aria-label="Previous">‹</a> 13 / 40 <a href="#s14" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s14"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Accessible comparison sites nearly erase the peak contrast</h1><main><table><tr><th>Same 645 genes, adult mutant − control</th><th>Δ5hmCG outside gain peaks</th><th>Inside minus outside</th></tr>
+<tr><td>All eligible sites</td><td>−1.64 points</td><td>+2.09 points</td></tr>
+<tr><td>Only ATAC peaks on both sides</td><td>+0.34 points</td><td>+0.12 [−0.10, +0.34]</td></tr></table><p class="lead">Changing the comparison DNA moves the estimate by nearly two points. The original regions also start far apart in the full cohort, at 37% versus 82% total modification.</p>
+<p class="note">The interval measures chromosome sensitivity. Mutant data helped define accessible sites, so this restriction cannot establish that accessibility caused the difference.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/synthesis_gene_check/methods.md">synthesis_gene_check/methods</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s13" aria-label="Previous">‹</a> 14 / 40 <a href="#s15" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s15"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Across genes, the adult 5hmCG gap narrows</h1><main><a class="plot" href="../research/synthesis/figures/scale_contrast.png" target="_blank"><img alt="Across genes, the adult 5hmCG gap narrows" src="../research/synthesis/figures/scale_contrast.png"></a><aside><p class="">Rank 2,922 genes by mean H3K27ac in normal granule cells near P20. The high–low fifth gap falls from 17.15 points in controls to 14.47 in mutants.</p>
+<p class="">In the top 584 genes, controls rise from 8.21% at P12 to 24.91% in adulthood. Mutants rise from 8.22% to 22.63%.</p>
+<p class="">The bottom fifth gains 0.40 points in adults. These are fractions of all CGs.</p></aside></main>
+<footer><div><a target="_blank" href="../research/synthesis/figures/scale_contrast.png">scale_contrast.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/gene_contacts/scale.md">gene_contacts/scale</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s14" aria-label="Previous">‹</a> 15 / 40 <a href="#s16" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s16"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Inside the top 584 genes, the 5hmCG gap widens</h1><main><table><tr><th>Adult Δ in percentage points</th><th>High local H3K27ac</th><th>Low local H3K27ac</th></tr>
+<tr><td>Total modified CG</td><td>+4.55</td><td>−0.59</td></tr>
+<tr><td>5hmCG fraction</td><td>−0.87</td><td>−2.66</td></tr></table><p class="lead">The high positions lose more 5hmCG share, yet gain enough total modification to offset much of that loss. The local 5hmCG gap grows from 6.25 to 8.04 points.</p>
+<p class="note">Widening is +1.79 [1.55, 2.03] across adult pools versus −0.08 at P12. The direct age difference is +1.87 [1.63, 2.11]. Each gene contributes at least six 5 kb intervals.</p></main>
+<footer><div><a target="_blank" href="../research/investigations/gene_contacts/scale.md">gene_contacts/scale</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/figures/scale_contrast.png">scale_contrast.png</a></div><nav><a href="#s15" aria-label="Previous">‹</a> 16 / 40 <a href="#s17" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s17"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Local acetylation accounts for much of the apparent gene specificity</h1><main><table><tr><th>Extra widening in the top fifth</th><th>Top genes</th><th>Other genes</th><th>Difference, points</th></tr>
+<tr><td>All eligible genes</td><td>584</td><td>2,338</td><td>+1.80</td></tr>
+<tr><td>Matched high and low acetylation levels</td><td>134</td><td>219</td><td>−0.06 [−0.56, +0.45]</td></tr></table><p class="lead">The top genes span a wider local activity range. Little independent class effect remains where the ranges overlap. Matching excludes most genes, and the top fifth was explored after seeing the broader result.</p>
+<p class="note">At 621 shared CpGs in 147 top genes, high–low Δtotal is +6.65 points by evoC and +5.63 by EM-seq. The same animals support a chemistry check only. EM-seq cannot verify share.</p></main>
+<footer><div><a target="_blank" href="../research/investigations/gene_contacts/scale.md">gene_contacts/scale</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/gene_contacts/chemistry_check.md">gene_contacts/chemistry_check</a></div><nav><a href="#s16" aria-label="Previous">‹</a> 17 / 40 <a href="#s18" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s18"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The 5hmCG share follows genes more closely than total does</h1><main><a class="plot" href="../research/synthesis/figures/gene_scale.png" target="_blank"><img alt="The 5hmCG share follows genes more closely than total does" src="../research/synthesis/figures/gene_scale.png"></a><aside><p class="">Across 3,020 genes, gene averages account for 75% of cross-batch covariance in Δshare and 41% in Δtotal at the same 5 kb intervals.</p>
+<p class="">A recount of 14 adult RNA libraries links gene-average RNA to Δshare.</p>
+<p class="">Local H3K27ac adds 15.2% and 16.4% of within-gene variance in Δtotal in the two batches. Local RNA adds little.</p></aside></main>
+<footer><div><a target="_blank" href="../research/synthesis/figures/gene_scale.png">gene_scale.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s17" aria-label="Previous">‹</a> 18 / 40 <a href="#s19" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s19"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Share changes track the gene even when Hi-C favors its neighbor</h1><main><a class="plot" href="../research/synthesis/figures/contact_choice.png" target="_blank"><img alt="Share changes track the gene even when Hi-C favors its neighbor" src="../research/synthesis/figures/contact_choice.png"></a><aside><p class="">Compare equidistant partners on opposite sides of a focal interval. P13 controls favor the other gene in 75,556 comparisons across 1,938 genes.</p>
+<p class="">Cross-batch correlations for same versus other gene are 0.461 vs 0.221 for share and 0.068 vs 0.085 for total.</p>
+<p class="">In a stricter subset, the same gene predicts share more closely only 53.3% of the time.</p></aside></main>
+<footer><div><a target="_blank" href="../research/synthesis/figures/contact_choice.png">contact_choice.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s18" aria-label="Previous">‹</a> 19 / 40 <a href="#s20" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s20"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Normal neuronal activity predicts much of the partner preference</h1><main><table><tr><th>Features used to predict DNA on held-out chromosomes</th><th>Residual difference in same-gene advantage, share minus total</th></tr>
+<tr><td>Unadjusted, 592 focal genes</td><td>+0.320</td></tr>
+<tr><td>Position, coverage and P12 control DNA</td><td>+0.245</td></tr>
+<tr><td>Add normal granule RNA or local H3K27ac separately</td><td>+0.106 or +0.115</td></tr>
+<tr><td>Both features and other cell classes</td><td>+0.037 [−0.019, +0.092]</td></tr></table><p class="lead">Gene expression accounts for much of the share pattern. Local acetylation accounts for much of the total pattern. Neither comparison requires a chemical change to spread through a gene or a contact.</p></main>
+<footer><div><a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s19" aria-label="Previous">‹</a> 20 / 40 <a href="#s21" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s21"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The RNA response resembles Brd4 depletion more than Etv1 loss</h1><main><table><tr><th>Bap1 response in Brd4-sensitive minus Etv1-sensitive genes</th><th>Between-group difference</th></tr>
+<tr><td>Nuclear RNA and H3K27ac</td><td>−0.264 and −0.238 log₂</td></tr>
+<tr><td>H2AK119ub</td><td>+0.002 log₂</td></tr>
+<tr><td>5mCG and 5hmCG</td><td>+1.69 and −1.60 points</td></tr></table><p class="lead">In 65 versus 33 matched long genes, RNA loss accompanies a chemical shift at nearly identical ubiquitin response. Normal maturation and granule representation explain part of the Etv1 overlap.</p>
+<p class="note">External studies measured ribosome-associated and nuclear RNA respectively. A shared response does not establish BRD4 dependence.</p></main>
+<footer><div><a target="_blank" href="../research/investigations/perturbation_rna/README.md">perturbation_rna</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s20" aria-label="Previous">‹</a> 21 / 40 <a href="#s22" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s22"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>A common developmental delay cannot reproduce the center split</h1><main><table><tr><th>Total modified CG at acetylation-loss centers minus H3K4me3/RING1B-gain centers</th><th>Gap in percentage points</th></tr>
+<tr><td>Seven normal profiles, precursors through old age</td><td>−0.64 to +0.16</td></tr>
+<tr><td>Lab adult controls</td><td>+0.52</td></tr>
+<tr><td>Lab adult mutants</td><td>+15.54</td></tr></table><p class="lead">After subtracting the flank difference, the genotype contrast grows from +2.01 at P12 to +13.36 in adults. A common mixture of these nine normal profiles can move it by at most 2.35 points.</p>
+<p class="note">Nearly half of repeatable variation in the 25 kb share response opposes normal maturation. Broader cell atlases have limited coverage, leaving composition and mutant-specific states open.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/synthesis_maturation/README.md">synthesis_maturation</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/progression/age.md">progression/age</a></div><nav><a href="#s21" aria-label="Previous">‹</a> 22 / 40 <a href="#s23" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s23"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Protected CAC rises at nearly every adult MeCP2-GST gain</h1><main><a class="plot" href="../research/investigations/noncg/figures/readout.png" target="_blank"><img alt="Protected CAC rises at nearly every adult MeCP2-GST gain" src="../research/investigations/noncg/figures/readout.png"></a><aside><p class="">7,395 of 7,518 gain windows show higher protected CAC, including 623 of 634 windows without a reference CpG.</p>
+<p class="">At GST losses, 1,099 of 1,194 windows lose protected CAC. Among 189,986 below-cutoff windows, 82,599 gain it.</p>
+<p class="">The previous model omitted this predictor. Cleavage and accessibility still matter. Recombinant affinity cannot establish endogenous occupancy.</p></aside></main>
+<footer><div><a target="_blank" href="../research/investigations/noncg/figures/readout.png">readout.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/noncg/README.md">noncg</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s22" aria-label="Previous">‹</a> 23 / 40 <a href="#s24" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s24"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>H3K27me3 often rises without a new peak call</h1><main><table><tr><th>4,752 active H2AK119ub gain summits</th><th>Adult observations</th></tr>
+<tr><td>Count model supports more H3K27me3</td><td>1,897 summits</td></tr>
+<tr><td>Newly covered by a called H3K27me3 peak</td><td>54 summits</td></tr>
+<tr><td>PRC2/PRC1 pilot tracks passing quality checks</td><td>0 of 16 tracks</td></tr></table><p class="lead">Opus withdrew the recruitment interpretation after balancing starting signal, width and acetylation change. H3K27ac loss predicts H3K27me3 gain about as well as ubiquitin gain.</p>
+<p class="note">The regional signal increase warrants reporting. The pilot cannot identify a change in PRC2 occupancy.</p></main>
+<footer><div><a target="_blank" href="../research/OPUS_REPORT.md">OPUS_REPORT</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/prc2_panel/README.md">prc2_panel</a></div><nav><a href="#s23" aria-label="Previous">‹</a> 24 / 40 <a href="#s25" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s25"><article class="fig">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Strong H3K27me3 sites lose distant partners by P13</h1><main><a class="plot" href="../research/reviews/synthesis_contacts/figures/preference.png" target="_blank"><img alt="Strong H3K27me3 sites lose distant partners by P13" src="../research/reviews/synthesis_contacts/figures/preference.png"></a><aside><p class="">Select 430 top adult control 25 kb windows before looking at Hi-C. Include zero contacts and account for each endpoint’s contacts at that range.</p>
+<p class="">At ≥3 Mb, preference falls 21% at P13 and 24% in adults. Across chromosomes it falls 23% and 25%.</p>
+<p class="">Every mutant falls below every control. With three libraries per group, the smallest two-sided allocation P is 0.10.</p></aside></main>
+<footer><div><a target="_blank" href="../research/reviews/synthesis_contacts/figures/preference.png">preference.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/synthesis_contacts/README.md">synthesis_contacts</a></div><nav><a href="#s24" aria-label="Previous">‹</a> 25 / 40 <a href="#s26" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s26"><article class="dense">
+<header>02   /   Biological findings<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Stronger short loops involve a different mix of sites</h1><main><table><tr><th>Which pairs enter the denominator?</th><th>Observed result</th></tr>
+<tr><td>Stronger eligible Polycomb pairs</td><td>7 of 231 join two top H3K27me3 sites.</td></tr>
+<tr><td>Pairs joining two top sites</td><td>7 of 9 strengthen. All seven are short range.</td></tr>
+<tr><td>437 nearby pairs chosen at P13</td><td>Adult excess falls from 15.5% to 5.0% [−0.3, 10.6] after accounting for local contact totals.</td></tr></table><p class="lead">Many nearby contacts increase together. The evidence for a specific partner gain is weaker. In 427 top windows, adult total modified CG changes only +0.09 points [−0.35, +0.54].</p></main>
+<footer><div><a target="_blank" href="../research/reviews/synthesis_contacts/README.md">synthesis_contacts</a> &nbsp;·&nbsp; <a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a></div><nav><a href="#s25" aria-label="Previous">‹</a> 26 / 40 <a href="#s27" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s27"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The normalization scale can create apparent depletion</h1><main><table><tr><th>Adult H2AK119ub, log₂ mutant/control</th><th>Depth scale</th><th>Lab percentile scale</th></tr>
+<tr><td>Active elements</td><td>+0.33</td><td>+0.05</td></tr>
+<tr><td>Chromatin state 3</td><td>+0.02</td><td>−0.22</td></tr></table><p class="lead">The reconstructed percentile rule shifts the overall estimate by −0.276 log₂ relative to depth. Unequal recovery before spike-in leaves molecules per nucleus unresolved.</p>
+<p class="note">Retain relative Hox loss and RING1B gain at ubiquitin gains. Withdraw the inference that a limiting pool left Hox. Only three designated RING1B pairs support that comparison.</p></main>
+<footer><div><a target="_blank" href="../research/OPUS_REPORT.md">OPUS_REPORT</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/opus_audit/SUMMARY.md">opus_audit/SUMMARY</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s26" aria-label="Previous">‹</a> 27 / 40 <a href="#s28" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s28"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Counting mates inflates the P12 differential peak list</h1><main><table><tr><th>Analysis</th><th>Original calls</th><th>Recount</th></tr>
+<tr><td>P12 H2AK119ub summits</td><td>2,838 counting mates</td><td>2,044 fragment calls, 1,884 up and 160 down</td></tr>
+<tr><td>RING1B</td><td>1,850 before deduplication</td><td>1,310 after deduplication</td></tr>
+<tr><td>ATAC full peaks</td><td>Mate counts</td><td>About 6–8% fewer calls with fragments</td></tr></table><p class="lead">Separate peak discovery from differential counting. All 30 adult SEACR files used all fragments with duplicates retained as described. The ATAC text uses full peaks while plots use summit windows.</p>
+<p class="note">Opus also mislabeled an IgG contrast. Neither library was mutant. Use these tracks for background shape only.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/opus_audit/SUMMARY.md">opus_audit/SUMMARY</a></div><nav><a href="#s27" aria-label="Previous">‹</a> 28 / 40 <a href="#s29" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s29"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The overlap sampler placed peaks outside the allowed genome</h1><main><table><tr><th>Full-peak pairs, developmental → adult</th><th>Observed</th><th>Old expected</th><th>Corrected expected</th></tr>
+<tr><td>H2AK119ub gain → gain</td><td>4,559</td><td>431</td><td>2,737</td></tr>
+<tr><td>H2AK119ub loss → loss</td><td>1,003</td><td>118</td><td>3,279</td></tr></table><p class="lead">The sampler treated each interval ending at E as [0, E). It repeatedly sampled chromosome prefixes. Requiring the whole query to fit inside eligible regions reverses the loss comparison.</p>
+<p class="note">Set aside the affected z-scores and stars. These runs match the Methods for S1G and 4M. Confirm which source produced the submitted panels before assigning the error to the artwork.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/final/histone/placements.md">final/histone/placements</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/final/README.md">final</a></div><nav><a href="#s28" aria-label="Previous">‹</a> 29 / 40 <a href="#s30" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s30"><article class="fig">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Direct counts recover a width-dependent loss association</h1><main><a class="plot" href="../research/reviews/final/histone/fixed_regions.png" target="_blank"><img alt="Direct counts recover a width-dependent loss association" src="../research/reviews/final/histone/fixed_regions.png"></a><aside><p class="">Fix the normal developmental regions and count adult fragments there, including regions without an adult peak call.</p>
+<p class="">31.5% of developmental loss peaks show adult mutant loss versus 20.4% of other peaks.</p>
+<p class="">The excess nearly disappears at 401 bp summits and disappears in H3K27me3-only regions. This tests a different question than shuffled overlap.</p></aside></main>
+<footer><div><a target="_blank" href="../research/reviews/final/histone/fixed_regions.png">final/histone/fixed_regions.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/final/histone/README.md">final/histone</a></div><nav><a href="#s29" aria-label="Previous">‹</a> 30 / 40 <a href="#s31" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s31"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The fivefold GST enrichment used an ineligible background</h1><main><table><tr><th>§74 joint 5mCG gain and 5hmCG loss</th><th>GST gain</th><th>Comparison</th><th>Odds ratio</th></tr>
+<tr><td>Original assignment</td><td>51/79</td><td>6,018/23,071</td><td>5.16 [3.19, 8.51]</td></tr>
+<tr><td>Measured nearest peak</td><td>48/96</td><td>6,014/16,790</td><td>1.79 [1.17, 2.73]</td></tr>
+<tr><td>Local gene-body overlap</td><td>298/574</td><td>4,397/13,989</td><td>2.36 [1.93, 2.88]</td></tr></table><p class="lead">We filtered GST assignments on significant 5mCG, then expanded the denominator and treated missing assignments as negatives. Retire 5.16. The positive association survives.</p>
+<p class="note">The last row changes both the definition and DNA model. Its estimate answers a different question. The clearest gene-body difference is larger 5mCG gain.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/final/gst.md">final/gst</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s30" aria-label="Previous">‹</a> 31 / 40 <a href="#s32" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s32"><article class="fig">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Pool variation cuts the P12 5mCG list by more than three quarters</h1><main><a class="plot" href="../research/investigations/assay_model/figures/dispersion.png" target="_blank"><img alt="Pool variation cuts the P12 5mCG list by more than three quarters" src="../research/investigations/assay_model/figures/dispersion.png"></a><aside><p class="">On identical intervals, the original binomial test calls 4,974 of 20,098 genes. A paired-count edgeR model allowing extra variation calls 1,178.</p>
+<p class="">Of those, 1,073 lose 5mCG. The direction survives. The estimate of how widespread it is changes sharply.</p>
+<p class="">Sequencing more CGs improves precision within a pool. It cannot add biological replicates beyond the four pools per genotype.</p></aside></main>
+<footer><div><a target="_blank" href="../research/investigations/assay_model/figures/dispersion.png">dispersion.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/investigations/assay_model/README.md">assay_model</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/final/coordinates/README.md">final/coordinates</a></div><nav><a href="#s31" aria-label="Previous">‹</a> 32 / 40 <a href="#s33" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s33"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Restoring interval boundaries changes few adult calls</h1><main><table><tr><th>Region or inference</th><th>Correction</th><th>Impact</th></tr>
+<tr><td>P12 summits</td><td>Restore the left base of 401 bp windows.</td><td>31,561 → 31,583 measurable intervals</td></tr>
+<tr><td>Adult full peaks</td><td>Recount on restored BED coordinates.</td><td>One gain peak loses 5mCG and total significance.</td></tr>
+<tr><td>Gene bodies</td><td>Restore the final GTF base.</td><td>20,593 autosomal spans match. Tested counts hold.</td></tr></table><p class="lead">Model four three-mouse pools per genotype, with sex and adult batch. Test each chemical form separately. Of 5,559 genes with reciprocal calls, only 179 support total modification within ±1 point.</p>
+<p class="note">Opposite calls alone cannot establish conservation of total modification in a gene.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/final/coordinates/README.md">final/coordinates</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s32" aria-label="Previous">‹</a> 33 / 40 <a href="#s34" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s34"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Withdraw the claim that adult Tet expression falls</h1><main><table><tr><th>Adult nuclear RNA</th><th>Workbook log₂ fold change</th><th>Adjusted q</th><th>Refit log₂ change [95% interval]</th></tr>
+<tr><td>Tet1</td><td>+0.146</td><td>0.150</td><td>+0.129 [−0.070, +0.327]</td></tr>
+<tr><td>Tet2</td><td>+0.053</td><td>0.793</td><td>+0.030 [−0.136, +0.197]</td></tr>
+<tr><td>Tet3</td><td>+0.005</td><td>0.986</td><td>+0.001 [−0.135, +0.137]</td></tr></table><p class="lead">All three point estimates are positive. The same 14 adult libraries leave modest changes possible. Dnmt1 RNA rises at both ages. Neither observation measures catalytic activity.</p>
+<p class="note">A separate §26 “complete loss” claim also fails. In the TET knockout comparison, 14,077 of 14,292 apparent losses have positive source signal.</p></main>
+<footer><div><a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/final/README.md">final</a></div><nav><a href="#s33" aria-label="Previous">‹</a> 34 / 40 <a href="#s35" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s35"><article class="fig">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>RNA progression depends on which genes and cutoff we count</h1><main><a class="plot" href="../research/reviews/final/rna/rna_comparison.png" target="_blank"><img alt="RNA progression depends on which genes and cutoff we count" src="../research/reviews/final/rna/rna_comparison.png"></a><aside><p class="">Match the early five animals per group using all 21 five-of-seven adult subsets. At q &lt; 0.05, early has 1,099 calls versus 884–1,091 adult.</p>
+<p class="">Figure 5B also requires 1.5-fold change. Counts become 567 versus median 614.</p>
+<p class="">Among 10,333 jointly eligible genes, 288 versus 448 pass both. Recurring effects also grow. The subsets overlap.</p></aside></main>
+<footer><div><a target="_blank" href="../research/reviews/final/rna/rna_comparison.png">final/rna/rna_comparison.png</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/final/rna/README.md">final/rna</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s34" aria-label="Previous">‹</a> 35 / 40 <a href="#s36" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s36"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>The revised Hi-C analyses resolve three earlier objections</h1><main><table><tr><th>Earlier analysis</th><th>What changed in the inspected December 20 files</th></tr>
+<tr><td>FitHiC2 bias handling</td><td>A replay with the two new endpoint biases recovers the reported anchor probabilities.</td></tr>
+<tr><td>Nearby HiCCUPS candidates ranked by differential FDR</td><td>All 39,344 coordinates match a finest-resolution selection independent of differential FDR.</td></tr>
+<tr><td>1C and S1F sampled an incompatible background</td><td>The new tested universe resolves eligibility. All 72 directions survive full-width annotation.</td></tr></table><p class="lead">Most full H2AK119ub gains overlap control A (12,579/16,411), yet A is less frequent than among other tested peaks (20,010/24,221). Prevalence and enrichment answer different questions.</p></main>
+<footer><div><a target="_blank" href="../research/reviews/synthesis_contacts/versions.md">synthesis_contacts/versions</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/final/README.md">final</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s35" aria-label="Previous">‹</a> 36 / 40 <a href="#s37" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s37"><article class="dense">
+<header>03   /   What we got wrong<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Hi-C Figure 2E still depends on width and 7H on detection</h1><main><table><tr><th>December 20 exports</th><th>Reported comparison</th><th>Sensitivity check</th></tr>
+<tr><td>2E · Ub losses at stronger anchors</td><td>Summits log₂ OR −0.147, q = 0.0457</td><td>Full peaks log₂ OR −0.059, q = 0.4592</td></tr>
+<tr><td>7H · RING1B-positive pairs</td><td>344/488 weaker in the detected union</td><td>266/267 control-only, 0/89 mutant-only and 78/132 shared pairs are weaker</td></tr></table><p class="lead">The 03:28 UTC 2E rerun supersedes the earlier spatial test. Label summits or regenerate full intervals. Remove the star for full peaks.</p>
+<p class="note">Detection selects direction in 7H. Use independently chosen sites for distant preference and avoid estimating the fraction of true losses from this union. Checks cover named exports only.</p></main>
+<footer><div><a target="_blank" href="../research/synthesis/hic/README.md">synthesis/hic</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/synthesis_contacts/versions.md">synthesis_contacts/versions</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s36" aria-label="Previous">‹</a> 37 / 40 <a href="#s38" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s38"><article class="dense">
+<header>04   /   Working model and lab decisions<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Two DNA responses emerge as neurons mature</h1><main><table><tr><th>Observation</th><th>Working explanation</th><th>What remains open</th></tr>
+<tr><td>P12 active-site ubiquitin shift and P13 distant Polycomb contact loss</td><td>BAP1 affects regulatory activity and repressed genome organization early.</td><td>Their order and causal connection remain unknown.</td></tr>
+<tr><td>Local total CG and CAC gains</td><td>Reduced occupancy may expose DNA to methylation. DNMT3A1 may also recognize ubiquitinated nucleosomes.</td><td>Open centers can lose modification despite ubiquitin gain.</td></tr>
+<tr><td>Gene-wide reduction in 5hmCG share</td><td>Altered transcription or maturation may change the balance of deposition and oxidation.</td><td>Cell composition and enzyme targeting could give similar bulk patterns.</td></tr></table><p class="lead">Fable prioritized the two chemical quantities. Astra prioritized the spatial reversal. Together they explain why the gene-body result alone cannot establish recruitment.</p></main>
+<footer><div><a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/FABLE_FINAL.md">FABLE_FINAL</a></div><nav><a href="#s37" aria-label="Previous">‹</a> 38 / 40 <a href="#s39" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s39"><article class="dense">
+<header>04   /   Working model and lab decisions<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>What I would change in the three manuscripts</h1><main><table><tr><th>Paper</th><th>Keep as the main result</th><th>Change before submission</th></tr>
+<tr><td>BAP1</td><td>Early relative redistribution toward active chromatin</td><td>Reconcile ATAC versions, recount fragments and replace invalid overlap tests. Reserve absolute claims for calibrated data.</td></tr>
+<tr><td>Methylation</td><td>Local total gains, gene-scale chemical shifts and protected CAC at GST gains</td><td>Show total and share together. Replace §74, remove reduced Tet expression and distinguish recombinant affinity from occupancy.</td></tr>
+<tr><td>Hi-C</td><td>Early distant preference loss alongside stronger short contacts</td><td>Specify distance, endpoint totals and selection. Match annotation widths to legends and split 7H by detection.</td></tr></table></main>
+<footer><div><a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a> &nbsp;·&nbsp; <a target="_blank" href="../research/reviews/opus_audit/SUMMARY.md">opus_audit/SUMMARY</a></div><nav><a href="#s38" aria-label="Previous">‹</a> 39 / 40 <a href="#s40" aria-label="Next">›</a></nav></footer>
+</article></section>
+<section id="s40"><article class="dense">
+<header>04   /   Working model and lab decisions<span>Ferguson Lab &nbsp; / &nbsp; UC San Diego</span></header>
+<h1>Which experiment would change our model most?</h1><main><table><tr><th>Question for the lab</th><th>Discriminating measurement</th></tr>
+<tr><td>Does the DNA split persist within comparable neurons?</td><td>Prioritize independent mice at P12, P21 and adult. Identify recombined granule nuclei, match states and measure RNA, accessibility and both CG forms at fixed centers and gene intervals.</td></tr>
+<tr><td>Does DNMT3A1 read ubiquitin productively?</td><td>Measure occupancy during acquisition and impair ubiquitin recognition while preserving basal function. Selective loss of excess modification would favor direct recognition.</td></tr>
+<tr><td>Is absolute depletion central to the histone paper?</td><td>Measure H2AK119ub relative to H2A in matched nuclei with recovery controls. A global shift can coexist with the observed relative gradient.</td></tr></table><p class="lead">I would start with matched cell states. If both DNA contrasts disappear within states and reweighting restores them, we should revise the within-neuron model.</p></main>
+<footer><div><a target="_blank" href="../research/SYNTHESIS.md">SYNTHESIS</a> &nbsp;·&nbsp; <a target="_blank" href="../research/synthesis/papers.md">synthesis/papers</a></div><nav><a href="#s39" aria-label="Previous">‹</a> 40 / 40 <a href="#s40" aria-label="Next">›</a></nav></footer>
+</article></section>
+</body></html>

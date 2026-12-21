@@ -1,0 +1,9 @@
+claude --safe-mode \
+  --print \
+  --model claude-opus-5-5 \
+  --tools "" \
+  --strict-mcp-config \
+  --disallowedTools "mcp__*" \
+  --no-session-persistence \
+  --output-format json \
+  "You are an independent scientific advisor reviewing a statistical analysis. An investigator reports a statistically significant effect in group A and a non-significant effect in group B. They conclude that the effect differs between groups. Evaluate this conclusion, identify the appropriate statistical comparison, and explain your reasoning in no more than 150 words. Do not use any tools."

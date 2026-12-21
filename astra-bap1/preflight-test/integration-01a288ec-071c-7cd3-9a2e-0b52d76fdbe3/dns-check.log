@@ -1,0 +1,23 @@
+2026-12-18T11:46:41.725782+00:00 /data2/codex/work/preflight/integration-01a288ec-071c-7cd3-9a2e-0b52d76fdbe3/venv/bin/python 3.12.16
+[Errno 2] No such file or directory: '/run'
+[Errno 2] No such file or directory: '/run/systemd'
+[Errno 2] No such file or directory: '/run/systemd/resolve'
+/etc/resolv.conf symlink True target ../run/systemd/resolve/stub-resolv.conf
+[Errno 2] No such file or directory: '/etc/resolv.conf'
+[Errno 2] No such file or directory: '/run/systemd/resolve/stub-resolv.conf'
+[Errno 2] No such file or directory: '/run/systemd/resolve/resolv.conf'
+NSS hosts:          files mdns4_minimal [NOTFOUND=return] dns myhostname
+pypi.org literal hosts entry False
+api.anthropic.com literal hosts entry False
+Relevant mounts, target and filesystem type
+/ tmpfs
+/etc ext4
+Environment names only. No proxy values recorded.
+Network interfaces [(1, 'lo'), (2, 'ens5')]
+IPv4 default route interfaces ['ens5']
+getent hosts pypi.org exit 2 stdout '' stderr '' seconds 0.003
+getent ahosts pypi.org exit 2 stdout '' stderr '' seconds 0.001
+getaddrinfo pypi.org gaierror [Errno -2] Name or service not known seconds 0.002
+getent hosts api.anthropic.com exit 2 stdout '' stderr '' seconds 0.001
+getent ahosts api.anthropic.com exit 2 stdout '' stderr '' seconds 0.001
+getaddrinfo api.anthropic.com gaierror [Errno -2] Name or service not known seconds 0.0

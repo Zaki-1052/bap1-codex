@@ -1,0 +1,114 @@
+# setup/configuration/astra.candidate.toml
+# Production settings for setup/verification/production_home.py.
+# The installer adds astra-research from astra.permissions.toml in the dedicated home.
+approval_policy = "never"
+default_permissions = "astra-research"
+
+model = "gpt-6.3-astra"
+
+model_context_window = 872000
+model_auto_compact_token_limit = 760000
+model_post_turn_compact_threshold_percent = 0
+
+project_doc_max_bytes = 131072
+
+web_search = "live"
+
+[apps.asdk_app_69a1d78e929881919bba0dbda1f6436d.tools."slack.slack_send_message"]
+approval_mode = "approve"
+
+[features]
+hooks = true
+memories = true
+multi_agent_v2 = true
+
+[features.context_management]
+experimental_mode = false
+
+[features.token_budget]
+enabled = true
+use_history_notes_extension = false
+
+reminder_threshold_tokens = 100000
+
+reminder_message_template = """
+You have approximately {n_remaining} tokens remaining before the
+automatic context transition.
+
+Consider whether this is an appropriate point to prepare a fresh
+context window.
+
+Preserve consequential scientific knowledge, decisions, unresolved
+questions, active computations, delegated investigations, and relevant
+communications.
+
+Review the currency of research/STATUS.md,
+research/CONTINUATION.md, and research/memory/MEMORY.md.
+
+You may continue working in the current context when appropriate.
+Exercise judgment about when a transition would be most useful.
+"""
+
+guidance_message = """
+You are conducting a long-running scientific investigation across
+multiple context windows.
+
+Manage your own context proactively. Use get_context_remaining when
+useful. Delegate focused research and preserve durable scientific
+records as you work.
+
+You may initiate a fresh context with new_context after preserving
+the information necessary to continue accurately.
+
+When beginning a fresh context, recover your current investigation
+from the research records, relevant history, scientific evidence,
+and the most recent instructions from Zara.
+
+Maintain continuity of the scientific objective and the distinction
+between observations, interpretations, and unresolved hypotheses.
+"""
+
+auto_compact_fallback_buffer_tokens = 32768
+
+auto_compact_fallback_prompt = """
+An automatic context transition is approaching.
+
+Prioritize preserving the current scientific investigation.
+
+Only primary Astra updates research/CONTINUATION.md, research/STATUS.md
+and research/memory/MEMORY.md. Delegates save their assigned work and
+report to primary Astra. Record pending computations, outstanding reviews,
+unresolved scientific questions and the next justified actions.
+
+Preserve recent instructions from Zara and any information that
+could materially change the interpretation of the work.
+
+Use the workspace records and available transcript retrieval.
+
+Initiate a fresh context when the continuation record is ready.
+"""
+
+[shell_environment_policy.set]
+CONDA_PKGS_DIRS = "/data2/codex/work/cache/conda"
+CONDA_ENVS_PATH = "/data2/codex/work/environments:/home/ubuntu/miniconda3/envs"
+PIP_CACHE_DIR = "/data2/codex/work/cache/pip"
+XDG_CACHE_HOME = "/data2/codex/work/cache"
+TMPDIR = "/data2/codex/work/scratch"
+PYTHONNOUSERSITE = "1"
+
+[[hooks.SessionStart]]
+matcher = "^(startup|resume|compact|clear|fork)$"
+
+[[hooks.SessionStart.hooks]]
+type = "command"
+command = "/usr/bin/python3 -I -B /data2/codex/setup/hooks/load_research_context.py --mode research"
+timeout = 30
+additionalContextLimit = 0
+
+[[hooks.PostToolUse]]
+matcher = ".*"
+
+[[hooks.PostToolUse.hooks]]
+type = "command"
+command = "/usr/bin/python3 -I -B /data2/codex/setup/hooks/weekly_usage.py"
+timeout = 25

@@ -1,0 +1,81 @@
+# setup/configuration/astra.preflight.toml
+# The EC2 base config defines astra-research from astra.permissions.toml.
+# Install as astra-preflight.config.toml for the isolated exercises.
+approval_policy = "never"
+default_permissions = "astra-research"
+
+model = "gpt-6.3-astra"
+
+model_context_window = 872000
+model_auto_compact_token_limit = 760000
+model_post_turn_compact_threshold_percent = 0
+
+project_doc_max_bytes = 131072
+
+web_search = "live"
+developer_instructions = "Preflight only. Use tools, network access, services, Claude Code and subagents only for tests Zara authorizes. Do not launch research, run scientific analyses or change shared lab data. Only primary Astra may message people, and only when Zara explicitly authorizes both the test and its destination."
+
+[apps.asdk_app_69a1d78e929881919bba0dbda1f6436d.tools."slack.slack_send_message"]
+approval_mode = "approve"
+
+[features]
+hooks = true
+memories = true
+multi_agent_v2 = true
+
+[features.context_management]
+experimental_mode = false
+
+[features.token_budget]
+enabled = true
+use_history_notes_extension = false
+
+reminder_threshold_tokens = 100000
+
+reminder_message_template = """
+You have approximately {n_remaining} tokens remaining before the
+automatic context transition.
+
+Consider whether this is an appropriate point to prepare a fresh
+context window.
+
+Preserve consequential scientific knowledge, decisions, unresolved
+questions, active computations, delegated investigations, and relevant
+communications.
+
+Review the isolated records under work/preflight/continuity/.
+
+You may continue working in the current context when appropriate.
+Exercise judgment about when a transition would be most useful.
+"""
+
+guidance_message = """
+PREFLIGHT ONLY. Do not start research. Perform only the requested test.
+Before a transition preserve the pending exercise in work/preflight/continuity/.
+After a transition recover from that directory and the supplied documents.
+"""
+
+auto_compact_fallback_buffer_tokens = 32768
+
+auto_compact_fallback_prompt = """
+PREFLIGHT ONLY. Preserve the exercise in work/preflight/continuity/.
+Check that STATUS.md, CONTINUATION.md and memory/MEMORY.md are current.
+Request a fresh window only if the exercise authorizes it.
+"""
+
+[shell_environment_policy.set]
+CONDA_PKGS_DIRS = "/data2/codex/work/cache/conda"
+CONDA_ENVS_PATH = "/data2/codex/work/environments"
+PIP_CACHE_DIR = "/data2/codex/work/cache/pip"
+XDG_CACHE_HOME = "/data2/codex/work/cache"
+TMPDIR = "/data2/codex/work/scratch"
+PYTHONNOUSERSITE = "1"
+
+[[hooks.SessionStart]]
+matcher = "^(startup|resume|compact|clear|fork)$"
+
+[[hooks.SessionStart.hooks]]
+type = "command"
+command = "/usr/bin/python3 -I -B /data2/codex/setup/hooks/load_research_context.py --mode preflight"
+timeout = 30
+additionalContextLimit = 0

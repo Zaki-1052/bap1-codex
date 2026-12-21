@@ -1,0 +1,62 @@
+(base) zakiralibhai@Zaras-MacBook-Air-2 ~ % /opt/homebrew/bin/rsync -rvi --ignore-existing --exclude='.DS_Store' \
+  /Users/zakiralibhai/early-modality/astra-bap1/ ec2:/data2/codex/
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+sending incremental file list
+<f+++++++++ AGENTS.md
+<f+++++++++ CONTEXT.md
+<f+++++++++ GOAL.md
+<f+++++++++ SETUP.md
+<f+++++++++ WORKSPACE.md
+cd+++++++++ setup/
+<f+++++++++ setup/README.md
+cd+++++++++ setup/configuration/
+<f+++++++++ setup/configuration/astra.candidate.toml
+<f+++++++++ setup/configuration/astra.preflight.toml
+cd+++++++++ setup/environments/
+<f+++++++++ setup/environments/README.md
+<f+++++++++ setup/environments/check_python.py
+<f+++++++++ setup/environments/inventory.R
+<f+++++++++ setup/environments/mariner.bash
+<f+++++++++ setup/environments/mariner_env.yml
+cd+++++++++ setup/hooks/
+<f+++++++++ setup/hooks/README.md
+<f+++++++++ setup/hooks/load_research_context.py
+cd+++++++++ setup/prompts/
+<f+++++++++ setup/prompts/automatic-transition.md
+<f+++++++++ setup/prompts/claude-test.md
+<f+++++++++ setup/prompts/cold-recovery.md
+<f+++++++++ setup/prompts/continuity-test.md
+<f+++++++++ setup/prompts/instruction-test.md
+<f+++++++++ setup/prompts/launch.md
+<f+++++++++ setup/prompts/missing-record.md
+<f+++++++++ setup/prompts/native-recovery.md
+<f+++++++++ setup/prompts/permission-test.md
+<f+++++++++ setup/prompts/progress-review.md
+<f+++++++++ setup/prompts/recovery.md
+<f+++++++++ setup/prompts/slack-test-message.md
+<f+++++++++ setup/prompts/subagent-test.md
+cd+++++++++ setup/verification/
+<f+++++++++ setup/verification/README.md
+<f+++++++++ setup/verification/check_R_permissions.R
+<f+++++++++ setup/verification/check_context.py
+<f+++++++++ setup/verification/check_permissions.py
+<f+++++++++ setup/verification/check_setup.py
+<f+++++++++ setup/verification/codex-features-baseline.txt
+<f+++++++++ setup/verification/codex-help.txt
+<f+++++++++ setup/verification/debug-config.txt
+<f+++++++++ setup/verification/history-notes-http.bash
+<f+++++++++ setup/verification/history-notes-http.txt
+<f+++++++++ setup/verification/native-recovery-export.md
+<f+++++++++ setup/verification/native-recovery-phase3.txt
+<f+++++++++ setup/verification/preflight.md
+<f+++++++++ setup/verification/three-turn-export.md
+cd+++++++++ sources/
+<f+++++++++ sources/INDEX.md
+cd+++++++++ sources/preparation/
+<f+++++++++ sources/preparation/context-management-discussion.md
+
+sent 459,367 bytes  received 912 bytes  306,852.67 bytes/sec
+total size is 455,645  speedup is 0.99
+(base) zakiralibhai@Zaras-MacBook-Air-2 ~ %
