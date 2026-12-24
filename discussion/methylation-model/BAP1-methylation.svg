@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- discussion/methylation-model/BAP1-methylation.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2100" height="1764" viewBox="0 0 2100 1764" role="img" aria-labelledby="title desc">
+<title id="title">DNA methylation after BAP1 loss in the developing mouse cerebellum</title>
+<desc id="desc">A working model and selected evidence from granule-enriched mouse cerebellum. PRC1 adds ubiquitin to H2A and BAP1 removes it. Direct recruitment of DNMT3A1 and changes in transcription or regulatory occupancy could intersect with altered cytosine oxidation. DNA modification and hydroxymethylated share have distinct regional correlates. Matched centers show opposite differences in total modification. At highly acetylated positions an adult excess of methylated CG emerges as both cohorts show declines from P12.</desc>
+<defs>
+<style>
+ text{font-family:"Helvetica Neue",Arial,sans-serif;font-size:24px;fill:#162f42}
+ .title{font-size:56px;font-weight:700;letter-spacing:-1.55px}
+ .head{font-size:32px;font-weight:700;letter-spacing:-.55px}
+ .sub{font-size:25px;font-weight:600}
+ .p{font-size:24px}
+ .s{font-size:22px}
+ .xs{font-size:20px}
+ .micro{font-size:18px;letter-spacing:1.9px;font-weight:700}
+ .b{font-weight:700}
+ .ctr{text-anchor:middle}
+ .end{text-anchor:end}
+ .dim{fill:#435e71}
+ .m{fill:#b54421}
+ .h{fill:#00766e}
+ .u{fill:#925800}
+ .v{fill:#644197}
+ .white{fill:#fff}
+ .num{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+ .letter{font-size:32px;font-weight:700;fill:#167580}
+ .line{fill:none;stroke:#355366;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+ .rule{fill:none;stroke:#b9cbd1;stroke-width:1.7}
+ .rx{fill:none;stroke:#233f50;stroke-width:3.6;marker-end:url(#arrow)}
+ .hyp{stroke:#7952a3;stroke-width:3.5;stroke-dasharray:9 7;fill:none;marker-end:url(#violetArrow)}
+ .chem{fill:none;stroke:#1a394b;stroke-width:3.3;stroke-linejoin:round;stroke-linecap:round}
+ .atom{font-size:23px;font-weight:500;text-anchor:middle}
+ .branch{font-size:26px;font-weight:700}
+ .fiber{stroke:#1b506c;fill:none;stroke-width:15;stroke-linecap:round;stroke-linejoin:round}
+ .fiberIn{stroke:#d8eff3;fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+ .fiberBar{stroke:#6492a3;fill:none;stroke-width:7;stroke-dasharray:1.8 6.5}
+ .tail{fill:none;stroke:#756c99;stroke-width:6;stroke-linecap:round}
+ .whisk{stroke-width:3;fill:none}
+</style>
+<linearGradient id="shell" x1="0" y1="0" x2=".3" y2="1">
+ <stop stop-color="#e7e3f5"/><stop offset=".55" stop-color="#b9b5d7"/><stop offset="1" stop-color="#918eb7"/>
+</linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2=".75" y2="1">
+ <stop stop-color="#d3e0ee"/><stop offset="1" stop-color="#869dbc"/>
+</linearGradient>
+<linearGradient id="gold" x2=".25" y2="1">
+ <stop stop-color="#ffe6a0"/><stop offset=".6" stop-color="#f8c14f"/><stop offset="1" stop-color="#e8a334"/>
+</linearGradient>
+<linearGradient id="d3" x2=".35" y2="1">
+ <stop stop-color="#a39bda"/><stop offset=".58" stop-color="#7e68b8"/><stop offset="1" stop-color="#655296"/>
+</linearGradient>
+<linearGradient id="pol" x2=".35" y2="1">
+ <stop stop-color="#87d7cb"/><stop offset="1" stop-color="#3e9b9f"/>
+</linearGradient>
+<marker id="arrow" viewBox="0 0 12 10" refX="10.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 5 0 10 2 5Z" fill="#233f50"/></marker>
+<marker id="violetArrow" viewBox="0 0 12 10" refX="10.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L12 5 0 10 2 5Z" fill="#7952a3"/></marker>
+<!-- Oblique octamer. The DNA passes behind the core and twice across its face. -->
+<path id="backbone" d="M-110 10C-99 10-86-24-63-45C-28-78 69-80 81-38C93-5 34 38-6 48C-32 55-65 56-76 36"/>
+<path id="wrap" d="M81-39C88-8 17 12-28 8C-96 2-94-37-58-52M-78-19C-89 19-60 47-22 51C20 56 89 36 85 4C82-12 72-14 65-19M-78 11C-83 62-25 84 29 68C66 57 96 12 111 12"/>
+<g id="core">
+ <use xlink:href="#backbone" class="fiber"/><use xlink:href="#backbone" class="fiberIn"/><use xlink:href="#backbone" class="fiberBar"/>
+ <path d="M-70-14Q-63-59-11-62Q62-69 75-19L77 24Q60 63 3 66Q-65 67-71 16Z" fill="#817da1" stroke="#4c5879" stroke-width="3"/>
+ <g fill="url(#shell)" stroke="#615f85" stroke-width="2.6">
+  <path d="M-60-6Q-71-38-42-52Q-17-63-4-42Q11-15-15 0Q-42 18-60-6Z"/>
+  <path d="M-9-49Q0-76 26-64Q58-63 53-31Q51-6 20-4Q-18-4-9-49Z" fill="url(#shade)"/>
+  <path d="M25-20C31-51 65-55 73-30Q90-9 63 9C37 26 12 6 25-20Z"/>
+  <path d="M-73 3Q-76-17-53-22Q-16-25-19 9Q-20 42-48 40Q-75 42-73 3Z" fill="url(#shade)"/>
+  <path d="M-28-8Q-35-35-9-42Q16-47 24-29Q34-2 20 12Q2 27-17 15Q-33 7-28-8Z"/>
+  <path d="M9 8Q15-15 41-10Q75-7 68 25Q61 48 38 48Q4 48 9 8Z" fill="url(#shade)"/>
+  <path d="M-51 38Q-47 9-28 7Q1-2 9 30Q17 62-8 65Q-45 68-51 38Z"/>
+  <path d="M-8 37Q-13 12 17 11Q53 10 49 36Q47 62 15 65Q-7 64-8 37Z" fill="url(#shade)"/>
+ </g>
+ <path d="M-56-31Q-52-43-36-44M4-54Q17-62 28-53M-16-26Q-10-35 1-32M45-31Q57-37 62-25" stroke="#f5f5ff" stroke-width="5" stroke-linecap="round" opacity=".68" fill="none"/>
+ <use xlink:href="#wrap" stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round"/>
+ <use xlink:href="#wrap" class="fiber"/><use xlink:href="#wrap" class="fiberIn"/><use xlink:href="#wrap" class="fiberBar"/>
+</g>
+<g id="ub">
+ <path d="M-19 24C-37 19-36 1-26-6Q-28-20-12-21C-6-36 15-35 19-19C37-19 39-2 30 8Q33 26 15 25C8 35-12 37-19 24Z" stroke="#9b5e0b" stroke-width="2.7" fill="url(#gold)"/>
+ <path d="M-19-8Q-20-16-10-15Q-1-29 10-20" stroke="#fff5cf" stroke-width="4" stroke-linecap="round" fill="none"/>
+ <text class="s b ctr" y="10" style="fill:#543807">Ub</text>
+</g>
+<g id="islet">
+ <path d="M-107 8L-126 8M104 14L128 14" stroke="#235374" stroke-width="14"/>
+ <path d="M-107 8L-126 8M104 14L128 14" stroke="#ccdee4" stroke-width="5"/>
+ <use xlink:href="#core"/>
+ <path class="tail" d="M-42-44Q-70-46-62-77Q-51-95-71-107"/>
+ <use xlink:href="#ub" x="-73" y="-120"/>
+</g>
+<!-- Two helical turns of linker DNA -->
+<g id="twist">
+ <g stroke="#7da7b7" stroke-width="2.6">
+  <path id="rungs" d="M7.5-7V7M15-12V12M22.5-14V14M30-12V12M37.5-7V7M52.5-7V7M60-12V12M67.5-14V14M75-12V12M82.5-7V7"/>
+  <use xlink:href="#rungs" x="90"/>
+ </g>
+ <path d="M0 0C15-18.6 30-18.6 45 0S75 18.6 90 0S120-18.6 135 0S165 18.6 180 0" fill="none" stroke="#669aad" stroke-width="6.7" stroke-linecap="round"/>
+ <path d="M0 0C15 18.6 30 18.6 45 0S75-18.6 90 0S120 18.6 135 0S165-18.6 180 0" fill="none" stroke="#184c6a" stroke-width="6.7" stroke-linecap="round"/>
+</g>
+<!-- N1 joins the sugar below the ring. The C5 substituent changes on the right. -->
+<g id="base">
+ <path class="chem" d="M-34-6V20L-11 34M11 34L34 20V-20L0-40L-23-27M27 14V-15M0-32L-19-21M0-40V-57M-34 16L-56 29M-31 22L-53 35"/>
+ <text x="-34" y="-12" class="atom">N</text><text y="48" class="atom">N</text>
+ <text x="-66" y="46" class="atom">O</text><text y="-64" class="atom">NH₂</text>
+ <path d="M0 52V71M-12 71q3-8 8 0t8 0t8 0" class="chem"/>
+</g>
+</defs>
+<rect width="2100" height="1764" fill="white"/>
+<g id="header">
+ <text x="59" y="74" class="title">DNA methylation after BAP1 loss</text>
+ <text x="62" y="118" class="p dim">Mouse cerebellum  ·  Math1-Cre deletion of <tspan font-style="italic">Bap1</tspan> in the granule lineage  ·  Bulk preparations enriched for granule nuclei</text>
+ <path class="rx" d="M1578 55H1646"/><text x="1670" y="63" class="s">Established reaction</text>
+ <path class="hyp" d="M1578 99H1646"/><text x="1670" y="107" class="s v">Proposed effect in mutants</text>
+ <path d="M60 147H2040" stroke="#193d50" stroke-width="2.5"/>
+</g>
+<g id="chromatin">
+ <g id="turnover">
+  <text x="60" y="199" class="letter">A</text>
+  <text x="103" y="199" class="head">H2AK119ub turnover</text>
+  <use xlink:href="#core" transform="translate(154 371) scale(.87)"/>
+  <path d="M116 332Q84 311 101 284Q105 268 90 264" class="tail"/>
+  <text x="67" y="245" class="s b">H2A</text>
+  <path class="line" d="M107 298L126 278H135"/>
+  <text x="142" y="284" class="xs dim">K119</text>
+  <circle cx="99" cy="298" r="6" fill="#fdf6de" stroke="#9b5e0b" stroke-width="2.6"/>
+  <use xlink:href="#core" transform="translate(541 371) scale(.88)"/>
+  <path d="M504 332Q474 311 488 283Q497 263 471 259" class="tail"/>
+  <circle cx="485" cy="298" r="6" fill="#dda230" stroke="#965d12" stroke-width="2"/>
+  <path d="M485 298Q508 298 513 277T532 274" fill="none" stroke="#a56b12" stroke-width="5"/>
+  <use xlink:href="#ub" transform="translate(553 263) scale(1.1) rotate(8)"/>
+  <path class="rx" d="M231 330Q331 268 447 323"/>
+  <text x="337" y="257" class="sub ctr">PRC1</text>
+  <text x="337" y="283" class="xs dim ctr">RING1A/B</text>
+  <path class="rx" d="M457 400Q351 466 232 405"/>
+  <path d="M334 415L358 449M358 415L334 449" fill="none" stroke="white" stroke-width="12"/>
+  <path d="M334 415L358 449M358 415L334 449" fill="none" stroke="#b54421" stroke-width="6" stroke-linecap="round"/>
+  <text x="347" y="484" class="sub ctr">BAP1 <tspan class="s dim" font-weight="400">/ PR-DUB</tspan></text>
+  <text x="62" y="539" class="p">BAP1 removes ubiquitin from H2A. By P12,</text>
+  <text x="62" y="571" class="p">mutants show a relative shift in <tspan class="u b">H2AK119ub</tspan></text>
+  <text x="62" y="603" class="p">toward normally active regulatory elements.</text>
+ </g>
+ <g id="recruitment">
+  <text x="696" y="199" class="letter">B</text>
+  <text x="739" y="199" class="head">Direct recruitment of DNMT3A1?</text>
+  <path class="fiber" d="M703 421Q727 421 757 408M957 415Q1012 445 1042 422T1103 423"/>
+  <path class="fiberIn" d="M703 421Q727 421 757 408M957 415Q1012 445 1042 422T1103 423"/>
+  <path class="fiberBar" d="M703 421Q727 421 757 408M957 415Q1012 445 1042 422T1103 423"/>
+  <use xlink:href="#core" transform="translate(856 399) rotate(-7) scale(1.08)"/>
+  <path class="tail" d="M801 358Q763 344 774 324Q783 303 765 287"/>
+  <path d="M771 324Q802 322 802 300L811 296" stroke="#a56b12" stroke-width="5" fill="none"/>
+  <use xlink:href="#ub" transform="translate(814 278) rotate(-8)"/>
+  <path class="tail" d="M891 340C906 314 943 366 968 351S991 320 1013 333Q1036 356 1050 340"/>
+  <path d="M986 337l-7-16m7 16 9-16" stroke="#845c35" stroke-width="3"/>
+  <circle cx="977" cy="319" r="7" fill="#efa053" stroke="#985729" stroke-width="2"/>
+  <circle cx="995" cy="319" r="7" fill="#efa053" stroke="#985729" stroke-width="2"/>
+  <path class="line" d="M714 291V320H762"/>
+  <text x="699" y="280" class="s b u">H2A</text>
+  <path class="line" d="M992 348L1008 365H1022"/>
+  <text x="1029" y="372" class="xs b">H3K36me2</text>
+  <!-- The domain cartoon indicates potential contacts, not a solved complex. -->
+  <path d="M874 274C925 207 960 276 987 264S1043 242 1086 276S1152 270 1208 327" fill="none" stroke="#8f84be" stroke-width="13" stroke-linecap="round"/>
+  <g fill="url(#d3)" stroke="#544178" stroke-width="2.8">
+   <path d="M859 261C865 234 902 229 914 249Q934 267 922 283C917 305 895 306 878 299Q848 301 859 261Z"/>
+   <path d="M937 263Q942 235 969 238C985 216 1027 232 1031 249C1056 269 1034 298 1012 300Q1000 310 988 299C962 313 929 294 937 263Z"/>
+   <path d="M1056 284C1041 246 1086 226 1117 246C1140 236 1167 276 1148 292C1148 318 1124 326 1104 317Q1063 334 1056 284Z"/>
+   <path d="M1143 314C1143 279 1184 268 1203 276Q1236 253 1264 291C1281 287 1312 325 1294 348C1307 374 1277 404 1250 394C1238 370 1213 378 1201 399C1173 401 1148 377 1153 353Q1133 335 1143 314Z"/>
+  </g>
+  <path d="M864 262Q872 240 897 246M950 259Q960 243 977 246M1081 251Q1096 244 1109 252M1159 311Q1168 282 1206 289Q1231 268 1251 293" stroke="#c6bfe9" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <text x="890" y="278" class="xs b white ctr">UDR</text>
+  <text x="988" y="277" class="xs b white ctr">PWWP</text>
+  <text x="1104" y="290" class="xs b white ctr">ADD</text>
+  <text x="1221" y="329" class="s b white ctr">Catalytic</text><text x="1221" y="355" class="s b white ctr">domain</text>
+  <g stroke="#745695" stroke-width="3.8" stroke-dasharray="3 5" fill="none"><path d="M845 266L863 264M845 283L860 283M977 308V298M997 310V298"/></g>
+  <use xlink:href="#twist" transform="translate(1097 425) scale(1.41 .92)"/>
+  <path class="hyp" d="M1227 388Q1224 408 1211 418"/>
+  <path class="line" d="M1133 450L1115 474H1057"/>
+  <text x="1045" y="482" class="s end dim">Linker DNA</text>
+  <path d="M1278 419V449" stroke="#b54421" stroke-width="3"/>
+  <circle cx="1278" cy="449" r="8" fill="#b54421" stroke="#fff" stroke-width="2"/>
+  <text x="1278" y="484" class="s b m ctr">5mC</text>
+  <text x="698" y="539" class="p">DNMT3A1 can dock via its ubiquitin-binding</text>
+  <text x="698" y="571" class="p">region (UDR). Binding of PWWP to H3K36me2</text>
+  <text x="698" y="603" class="p">may favor methylation of nearby DNA.</text>
+ </g>
+ <g id="activity">
+  <text x="1417" y="199" class="letter">C</text>
+  <text x="1460" y="199" class="head">Activity-dependent targeting?</text>
+  <path class="fiber" d="M1428 393Q1497 386 1580 393M1910 394H2026"/>
+  <path class="fiberIn" d="M1428 393Q1497 386 1580 393M1910 394H2026"/>
+  <path class="fiberBar" d="M1428 393Q1497 386 1580 393M1910 394H2026"/>
+  <use xlink:href="#core" transform="translate(1514 384) scale(.74)"/>
+  <path class="tail" d="M1491 343C1456 308 1506 281 1453 277"/>
+  <path d="M1461 255L1480 266V288L1461 299L1442 288V266Z" stroke="#126461" stroke-width="2.6" fill="#c9f1e6"/>
+  <text class="xs b h ctr" x="1461" y="285">Ac</text>
+  <text x="1493" y="270" class="s b h">H3K27ac ↓</text>
+  <path d="M1690 406Q1634 392 1649 338C1638 311 1664 271 1691 280C1714 248 1765 273 1766 303Q1816 310 1799 371C1786 433 1733 437 1690 406Z" fill="url(#pol)" stroke="#19606a" stroke-width="3"/>
+  <path d="M1649 338Q1696 332 1691 280M1766 303Q1730 317 1754 368M1664 318Q1652 292 1686 289" stroke="#1e7175" fill="none" stroke-width="2.7"/>
+  <use xlink:href="#twist" transform="translate(1591 392) scale(.71 1)"/>
+  <use xlink:href="#twist" transform="translate(1719 392) scale(1.15 1)"/>
+  <path d="M1725 390C1758 373 1768 337 1754 321S1697 269 1719 244Q1736 224 1755 237C1789 259 1791 210 1828 239" stroke="#fff" stroke-width="10" fill="none"/>
+  <path d="M1725 390C1758 373 1768 337 1754 321S1697 269 1719 244Q1736 224 1755 237C1789 259 1791 210 1828 239" stroke="#b34374" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <text x="1841" y="249" class="s b" style="fill:#9b3864">RNA</text>
+  <path d="M1665 385Q1692 364 1720 372Q1738 360 1754 377C1782 378 1794 416 1764 433Q1727 460 1682 438C1661 442 1637 404 1665 385Z" fill="#b7e2da" stroke="#1b6b74" stroke-width="3"/>
+  <text x="1719" y="418" class="s b ctr">Pol II</text>
+  <g transform="translate(33 -41)">
+  <path d="M1848 329C1848 308 1865 293 1886 305Q1913 282 1943 315C1976 307 1993 346 1964 361Q1962 379 1930 375Q1911 355 1895 374C1858 379 1831 357 1848 329Z" fill="#d9d2ef" stroke="#695096" stroke-width="3"/>
+  <text x="1910" y="349" class="xs b ctr v">DNMT3A</text>
+  </g>
+  <path class="hyp" d="M1942 342Q1934 374 1893 378"/>
+  <text x="1727" y="483" class="s ctr v">Less competition for access to DNA?</text>
+  <text x="1419" y="539" class="p">Where H3K27ac falls, reduced transcription</text>
+  <text x="1419" y="571" class="p">or loss of bound factors could increase access</text>
+  <text x="1419" y="603" class="p">for DNMT3A or change local TET activity.</text>
+ </g>
+</g>
+<g id="chemistry">
+ <path fill="#f1f6f7" d="M0 639H2100V1096H0Z"/>
+ <text x="60" y="691" class="letter">D</text>
+ <text x="103" y="691" class="head">How extra 5mC could accumulate</text>
+ <text x="61" y="734" class="s"><tspan class="m b">More deposition</tspan> could replenish 5mC. <tspan class="h b">Slower TET oxidation</tspan> could reduce both the formation and the consumption of 5hmC.</text>
+ <g id="reactions">
+  <use xlink:href="#base" x="145" y="858"/>
+  <use xlink:href="#base" x="419" y="858"/>
+  <use xlink:href="#base" x="698" y="858"/>
+  <use xlink:href="#base" x="981" y="858"/>
+  <use xlink:href="#base" x="1255" y="858"/>
+  <path d="M453 838L481 822" stroke="#b54421" stroke-width="4" stroke-linecap="round"/>
+  <path d="M732 838L760 822" stroke="#00766e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1015 838L1043 822M1289 838L1317 822" stroke="#52697a" fill="none" stroke-linecap="round" stroke-width="3.5"/>
+  <text x="485" y="826" class="branch m">CH₃</text>
+  <text x="764" y="826" class="branch h">CH₂OH</text>
+  <text x="1047" y="826" class="branch dim">CHO</text>
+  <text x="1321" y="826" class="branch dim">COOH</text>
+  <path class="rx" d="M214 865H327"/><path class="rx" d="M502 865H606"/><path class="rx" d="M800 865H889"/><path class="rx" d="M1064 865H1163"/>
+  <text x="270" y="898" class="s b ctr">DNMT3A</text>
+  <text x="554" y="898" class="s b ctr">TET</text>
+  <text x="849" y="898" class="s b ctr">TET</text>
+  <text x="1114" y="898" class="s b ctr">TET</text>
+  <text x="145" y="969" class="sub ctr">C</text>
+  <text x="419" y="969" class="sub m ctr">5mC</text>
+  <text x="698" y="969" class="sub h ctr">5hmC</text>
+  <text x="981" y="969" class="sub ctr">5fC</text>
+  <text x="1255" y="969" class="sub ctr">5caC</text>
+  <path d="M1255 986V997Q1255 1010 1242 1010H158Q145 1010 145 997V980" class="rx"/>
+  <path d="M981 986V1010" fill="none" stroke="#233f50" stroke-width="3.6"/>
+  <circle cx="981" cy="1010" r="5" fill="#233f50"/>
+  <rect x="466" y="990" width="418" height="39" fill="#f1f6f7"/>
+  <text x="675" y="1018" class="s b ctr">TDG and base excision repair</text>
+ </g>
+ <text x="62" y="1066" class="s">5hmC can persist or undergo further oxidation. Adult RNA measurements show no clear decrease in <tspan font-style="italic">Tet1</tspan>, <tspan font-style="italic">Tet2</tspan> or <tspan font-style="italic">Tet3</tspan>.</text>
+ <path class="rule" d="M1445 674V1060"/>
+ <g id="regional">
+  <text x="1490" y="691" class="head">Two DNA readouts</text>
+  <text x="1490" y="733" class="s b">Total</text><text x="1582" y="733" class="s">Modified CG / all CG</text>
+  <text x="1490" y="766" class="s b">Share</text><text x="1582" y="766" class="s"><tspan class="h b">5hmCG</tspan> / (<tspan class="m b">5mCG</tspan> + <tspan class="h b">5hmCG</tspan>)</text>
+  <text x="1490" y="813" class="s b">Adult changes</text>
+  <text x="1815" y="813" class="s b ctr">ΔTotal</text><text x="1964" y="813" class="s b ctr">ΔShare</text>
+  <path d="M1490 826H2035" class="rule"/>
+  <rect x="1745" y="834" width="140" height="44" rx="3" fill="#306783"/><rect x="1894" y="834" width="140" height="44" rx="3" fill="#f1e5da"/>
+  <rect x="1745" y="885" width="140" height="44" rx="3" fill="#184864"/><rect x="1894" y="885" width="140" height="44" rx="3" fill="#a9c9d5"/>
+  <rect x="1745" y="936" width="140" height="44" rx="3" fill="#dbe9ee"/><rect x="1894" y="936" width="140" height="44" rx="3" fill="#2b617d"/>
+  <text x="1490" y="864" class="s">ΔH2AK119ub rank</text>
+  <text x="1490" y="915" class="s">ΔProtected CAC</text>
+  <text x="1490" y="966" class="s">ΔHi-C PC1</text>
+  <text x="1815" y="865" class="num ctr white">+0.423</text><text x="1964" y="865" class="num ctr">−0.055</text>
+  <text x="1815" y="916" class="num ctr white">+0.541</text><text x="1964" y="916" class="num ctr">+0.201</text>
+  <text x="1815" y="967" class="num ctr">+0.083</text><text x="1964" y="967" class="num ctr white">+0.438</text>
+  <text x="1490" y="1026" class="s dim">Spearman ρ across 86,553 regions of 25 kb.</text>
+  <text x="1490" y="1061" class="s dim">Higher PC1 indicates a shift toward A.</text>
+ </g>
+</g>
+<g id="matched-windows">
+ <text x="60" y="1151" class="letter">E</text>
+ <text x="103" y="1151" class="head">Similar H2AK119ub gains, opposite DNA changes</text>
+ <text x="62" y="1194" class="s">These 500 bp windows normally gain modified CG. We matched the groups on control</text>
+ <text x="62" y="1224" class="s">DNA and relative H2AK119ub gain (mean log₂ change of +0.754 in both groups).</text>
+ <g id="accessible">
+  <use xlink:href="#islet" transform="translate(158 1322) scale(.52)"/>
+  <use xlink:href="#islet" transform="translate(410 1322) scale(.52)"/>
+  <use xlink:href="#twist" transform="translate(223 1329) scale(.68 .66)"/>
+  <path class="tail" d="M175 1301Q187 1278 209 1280L211 1262"/>
+  <g stroke="#4a477b" stroke-width="2" fill="#948ac6"><circle cx="199" cy="1259" r="6"/><circle cx="210" cy="1252" r="6"/><circle cx="222" cy="1259" r="6"/></g>
+  <path d="M256 1322C240 1310 243 1288 263 1287Q277 1261 296 1286C330 1278 329 1311 311 1320Q278 1306 256 1322Z" fill="#a4d5cf" stroke="#287473" stroke-width="2.6"/>
+  <text x="284" y="1307" class="xs ctr b">TF?</text>
+  <circle cx="120" cy="1401" r="8.5" fill="#286698"/>
+  <text x="141" y="1409" class="s b" style="fill:#1d598a">H3K4me3 and RING1B gain</text>
+ </g>
+ <g id="deacetylated">
+  <use xlink:href="#islet" transform="translate(648 1322) scale(.52)"/>
+  <use xlink:href="#islet" transform="translate(885 1322) scale(.52)"/>
+  <use xlink:href="#twist" transform="translate(713 1329) scale(.60 .66)"/>
+  <path d="M721 1321V1306M751 1315V1298M775 1318V1304M809 1320V1302" stroke="#b54421" stroke-width="3.6"/>
+  <g fill="#c35b37" stroke="#fff" stroke-width="1.5"><circle cx="721" cy="1306" r="7"/><circle cx="751" cy="1298" r="7"/><circle cx="775" cy="1304" r="7"/><circle cx="809" cy="1302" r="7"/></g>
+  <path d="M656 1401l10-10 10 10-10 10Z" fill="#963d6a"/>
+  <text x="688" y="1409" class="s b" style="fill:#8c365e">H3K27ac loss</text>
+ </g>
+ <text x="62" y="1460" class="s b">ΔTotal modified CG</text>
+ <text x="62" y="1493" class="s">500 bp center</text>
+ <text x="62" y="1545" class="s">1–2 kb away</text>
+ <text x="62" y="1597" class="s">3–12.5 kb away</text>
+ <!-- x = 641 + 33 * effect (percentage points). Whiskers show the autosome jackknife ranges. -->
+ <text x="641" y="1455" class="xs ctr dim">Adult mutant − control (percentage points)</text>
+ <path d="M377 1469V1610M509 1469V1610M773 1469V1610M905 1469V1610" stroke="#cfdee3" stroke-width="1.6" stroke-dasharray="4 5"/>
+ <path d="M311 1610H971" stroke="#c2d2d9" stroke-width="1.6"/>
+ <path stroke="white" stroke-width="4.5" d="M773 1580V1606"/>
+ <path d="M641 1465V1612" stroke="#5c7486" stroke-width="2.2"/>
+ <g class="whisk" stroke="#286698">
+  <path d="M352.68 1479H432.75M352.68 1473V1485M432.75 1473V1485"/>
+  <path d="M631.57 1531H667.16M631.57 1525V1537M667.16 1525V1537"/>
+  <path d="M673.17 1583H690.69M673.17 1577V1589M690.69 1577V1589"/>
+ </g>
+ <g class="whisk" stroke="#963d6a">
+  <path d="M853.67 1491H909.52M853.67 1485V1497M909.52 1485V1497"/>
+  <path d="M741.78 1543H789.77M741.78 1537V1549M789.77 1537V1549"/>
+  <path d="M725.74 1595H746.12M725.74 1589V1601M746.12 1589V1601"/>
+ </g>
+ <g fill="#286698"><circle cx="392.71" cy="1479" r="8"/><circle cx="649.37" cy="1531" r="8"/><circle cx="681.93" cy="1583" r="8"/></g>
+ <path d="M871.59 1491l10-10 10 10-10 10ZM755.81 1543l10-10 10 10-10 10ZM725.93 1595l10-10 10 10-10 10Z" fill="#963d6a"/>
+ <g class="b">
+  <text x="339" y="1487" class="s end" style="fill:#1d598a">−7.52</text>
+  <text x="614" y="1539" class="s end" style="fill:#1d598a">+0.25</text>
+  <text x="622" y="1591" class="s end" style="fill:#1d598a">+1.24</text>
+  <text x="922" y="1499" class="s" style="fill:#8c365e">+7.29</text>
+  <text x="804" y="1551" class="s" style="fill:#8c365e">+3.78</text>
+  <text x="761" y="1603" class="s" style="fill:#8c365e">+2.88</text>
+ </g>
+ <text x="377" y="1634" class="xs ctr dim">−8</text><text x="509" y="1634" class="xs ctr dim">−4</text>
+ <text x="641" y="1634" class="xs ctr dim">0</text>
+ <text x="773" y="1634" class="xs ctr dim">+4</text><text x="905" y="1634" class="xs ctr dim">+8</text>
+ <text x="62" y="1663" class="xs dim">Whiskers show 95% chromosome jackknife intervals. Both groups have less 5hmCG at the center.</text>
+</g>
+<path d="M1050 1131V1662" class="rule"/>
+<g id="maturation">
+ <text x="1090" y="1151" class="letter">F</text>
+ <text x="1132" y="1151" class="head">A smaller developmental decline in 5mCG</text>
+ <text x="1091" y="1194" class="s">In 584 genes with high normal H3K27ac, we compared the top and bottom fifths</text>
+ <text x="1091" y="1224" class="s">of 5 kb intervals ranked by H3K27ac within each gene. The plot shows the top fifth.</text>
+ <g id="age-comparison">
+  <text x="1092" y="1284" class="sub">5mCG at high H3K27ac sites</text>
+  <text x="1177" y="1334" class="s ctr dim">P12</text><text x="1455" y="1334" class="s ctr dim">Adult</text>
+  <!-- y = 1779 - 7.5 * percent 5mCG. Cohort means are connected for comparison only. -->
+  <path d="M1177 1350V1553M1455 1350V1553" stroke="#b9cbd1" stroke-width="1.8"/>
+  <path d="M1177 1375.73L1455 1518.45L1455 1477.95L1177 1376.25Z" fill="#f6dfd4"/>
+  <path d="M1177 1375.73L1455 1518.45" fill="none" stroke="#284961" stroke-width="4.5"/>
+  <path d="M1177 1376.25L1455 1477.95" fill="none" stroke="#b54421" stroke-width="4.5"/>
+  <g fill="white" stroke="#284961" stroke-width="3.5"><circle cx="1177" cy="1375.73" r="9"/><circle cx="1455" cy="1518.45" r="8"/></g>
+  <path d="M1170 1376.25l7-7 7 7-7 7ZM1445 1477.95l10-10 10 10-10 10Z" fill="#b54421"/>
+  <text x="1159" y="1368" class="xs b end">53.77%</text><text x="1159" y="1399" class="xs b m end">53.70%</text>
+  <text x="1474" y="1486" class="s b m">40.14%</text>
+  <text x="1474" y="1527" class="s b">34.74%</text>
+  <circle cx="1155" cy="1582" r="7.5" fill="white" stroke="#284961" stroke-width="3"/>
+  <text x="1174" y="1590" class="s b">Control</text>
+  <path d="M1326 1582l9-9 9 9-9 9Z" fill="#b54421"/><text x="1354" y="1590" class="s b m">Mutant</text>
+ </g>
+ <g id="within-gene">
+  <text x="1601" y="1284" class="sub">Adult differences <tspan class="s dim" font-weight="400">(points)</tspan></text>
+  <text x="1601" y="1334" class="s dim">H3K27ac</text><text x="1881" y="1334" class="s b end">High</text><text x="2021" y="1334" class="s b end">Low</text>
+  <path class="rule" d="M1601 1350H2025M1601 1470H2025"/>
+  <text x="1601" y="1396" class="p m b">5mCG</text><text x="1881" y="1396" class="num end m">+5.40</text><text x="2021" y="1396" class="num end m">+2.08</text>
+  <text x="1601" y="1448" class="p h b">5hmCG</text><text x="1881" y="1448" class="num end h">−0.87</text><text x="2021" y="1448" class="num end h">−2.66</text>
+  <text x="1601" y="1519" class="p b">Total</text><text x="1881" y="1519" class="num end">+4.55</text><text x="2021" y="1519" class="num end">−0.59</text>
+  <text x="1601" y="1571" class="p b">Share</text><text x="1881" y="1571" class="num end">−4.47</text><text x="2021" y="1571" class="num end">−3.01</text>
+ </g>
+ <text x="1091" y="1632" class="s">At high H3K27ac positions, more CG is modified. This offsets much of the drop in</text>
+ <text x="1091" y="1663" class="s">5hmCG share, so 5hmCG itself falls less there than at low H3K27ac positions.</text>
+</g>
+<path d="M60 1692H2040" stroke="#24465b" stroke-width="2.2"/>
+<text x="61" y="1733" class="xs dim"><tspan class="b">Δ = mutant − control.</tspan>  evoC used four pools of three mice per genotype at each age. Separate P12 and adult cohorts. Cell mixtures and enzyme rates remain unresolved.</text>
+</svg>

@@ -10,6 +10,10 @@ figure to inspect here. Read this section when switching assistants.
 
 ## Explanations
 
+[WT and Bap1 KO at the two classes of regulatory centers](methylation-model/BAP1-WT-vs-KO.pdf) · [How to read the four panels](methylation-model/README.md#why-do-the-two-classes-of-centers-diverge) · [Original discussion with tables, verbatim](methylation-phenotype.md)
+
+[Why is there more 5mCG in adult Bap1 mutants?](methylation-model/README.md) · [Working model for a slide](methylation-model/BAP1-working-model.pdf) · [Detailed schematic and measurements](methylation-model/BAP1-methylation.pdf)
+
 [Why does CAC show up twice in the BAP1 story?](cac.md) · Slides 8 and 17, regional DNA changes and the MeCP2-GST probe.
 
 [Chromatin analysis with Astra 6.3](astra-lab-meeting/BAP1.pptx) · Ferguson Lab meeting, 26 main slides and four backups. [PDF preview](astra-lab-meeting/BAP1.pdf) · [Evidence for each slide](astra-lab-meeting/sources.md)
