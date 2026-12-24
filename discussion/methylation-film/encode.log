@@ -1,0 +1,163 @@
++zsh:3> ./film 1920 24 movie
++zsh:3> ffmpeg -n -nostdin -hide_banner -nostats -f rawvideo -pixel_format bgra -video_size 1920x1080 -framerate 24 -i pipe:0 -f ffmetadata -i chapters.ffmeta -map 0:v:0 -map_metadata 1 -map_chapters 1 -an -vf 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p' -c:v libx264 -preset fast -threads 6 -crf 17 -g 48 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart BAP1-methylation.mp4
+Apple M4, 1920x1080
+t=  0.00   1/3408 frames   0.03s elapsed
+Input #0, rawvideo, from 'pipe:0':
+  Duration: N/A, start: 0.000000, bitrate: 1592524 kb/s
+  Stream #0:0: Video: rawvideo (BGRA / 0x41524742), bgra, 1920x1080, 1592524 kb/s, 24 tbr, 24 tbn
+Input #1, ffmetadata, from 'chapters.ffmeta':
+  Metadata:
+    title           : DNA methylation after BAP1 loss
+    comment         : Working model in mouse cerebellum. Protein contacts are schematic. See the accompanying evidence guide.
+  Duration: 00:02:22.00, start: 0.000000, bitrate: 0 kb/s
+  Chapters:
+    Chapter #1:0: start 0.000000, end 7.000000
+      Metadata:
+        title           : DNA methylation after BAP1 loss
+    Chapter #1:1: start 7.000000, end 16.000000
+      Metadata:
+        title           : WT • BAP1 removes ubiquitin
+    Chapter #1:2: start 16.000000, end 25.000000
+      Metadata:
+        title           : KO • A relative shift toward active sites
+    Chapter #1:3: start 25.000000, end 35.000000
+      Metadata:
+        title           : How DNMT3A1 might dock
+    Chapter #1:4: start 35.000000, end 46.000000
+      Metadata:
+        title           : A • H3K4me3 and RING1B gain
+    Chapter #1:5: start 46.000000, end 57.000000
+      Metadata:
+        title           : B • H3K27ac loss
+    Chapter #1:6: start 57.000000, end 69.000000
+      Metadata:
+        title           : Adult data • Matched centers and flanks
+    Chapter #1:7: start 69.000000, end 80.000000
+      Metadata:
+        title           : Cytosine oxidation
+    Chapter #1:8: start 80.000000, end 89.000000
+      Metadata:
+        title           : A smaller developmental decline
+    Chapter #1:9: start 89.000000, end 99.000000
+      Metadata:
+        title           : What the MeCP2–GST probe reports
+    Chapter #1:10: start 99.000000, end 110.000000
+      Metadata:
+        title           : What endogenous MeCP2 might read
+    Chapter #1:11: start 110.000000, end 122.000000
+      Metadata:
+        title           : NCoR/SMRT and HDAC3
+    Chapter #1:12: start 122.000000, end 131.000000
+      Metadata:
+        title           : Transcription and causal order
+    Chapter #1:13: start 131.000000, end 142.000000
+      Metadata:
+        title           : A test of the reader model
+Stream mapping:
+  Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+[libx264 @ 0x89ac18a80] using cpu capabilities: ARMv8 NEON DotProd I8MM
+[libx264 @ 0x89ac18a80] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0x89ac18a80] 264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=48 keyint_min=4 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'BAP1-methylation.mp4':
+  Metadata:
+    title           : DNA methylation after BAP1 loss
+    comment         : Working model in mouse cerebellum. Protein contacts are schematic. See the accompanying evidence guide.
+    encoder         : Lavf63.1.102
+  Chapters:
+    Chapter #0:0: start 0.000000, end 7.000000
+      Metadata:
+        title           : DNA methylation after BAP1 loss
+    Chapter #0:1: start 7.000000, end 16.000000
+      Metadata:
+        title           : WT • BAP1 removes ubiquitin
+    Chapter #0:2: start 16.000000, end 25.000000
+      Metadata:
+        title           : KO • A relative shift toward active sites
+    Chapter #0:3: start 25.000000, end 35.000000
+      Metadata:
+        title           : How DNMT3A1 might dock
+    Chapter #0:4: start 35.000000, end 46.000000
+      Metadata:
+        title           : A • H3K4me3 and RING1B gain
+    Chapter #0:5: start 46.000000, end 57.000000
+      Metadata:
+        title           : B • H3K27ac loss
+    Chapter #0:6: start 57.000000, end 69.000000
+      Metadata:
+        title           : Adult data • Matched centers and flanks
+    Chapter #0:7: start 69.000000, end 80.000000
+      Metadata:
+        title           : Cytosine oxidation
+    Chapter #0:8: start 80.000000, end 89.000000
+      Metadata:
+        title           : A smaller developmental decline
+    Chapter #0:9: start 89.000000, end 99.000000
+      Metadata:
+        title           : What the MeCP2–GST probe reports
+    Chapter #0:10: start 99.000000, end 110.000000
+      Metadata:
+        title           : What endogenous MeCP2 might read
+    Chapter #0:11: start 110.000000, end 122.000000
+      Metadata:
+        title           : NCoR/SMRT and HDAC3
+    Chapter #0:12: start 122.000000, end 131.000000
+      Metadata:
+        title           : Transcription and causal order
+    Chapter #0:13: start 131.000000, end 142.000000
+      Metadata:
+        title           : A test of the reader model
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080, q=2-31, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc63.1.102 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+t=  5.00   121/3408 frames   1.91s elapsed
+t= 10.00   241/3408 frames   3.65s elapsed
+t= 15.00   361/3408 frames   5.55s elapsed
+t= 20.00   481/3408 frames   7.47s elapsed
+t= 25.00   601/3408 frames   9.49s elapsed
+t= 30.00   721/3408 frames   11.64s elapsed
+t= 35.00   841/3408 frames   13.52s elapsed
+t= 40.00   961/3408 frames   15.52s elapsed
+t= 45.00   1081/3408 frames   17.54s elapsed
+t= 50.00   1201/3408 frames   19.22s elapsed
+t= 55.00   1321/3408 frames   20.97s elapsed
+t= 60.00   1441/3408 frames   22.72s elapsed
+t= 65.00   1561/3408 frames   24.37s elapsed
+t= 70.00   1681/3408 frames   25.94s elapsed
+t= 75.00   1801/3408 frames   27.48s elapsed
+t= 80.00   1921/3408 frames   29.07s elapsed
+t= 85.00   2041/3408 frames   30.72s elapsed
+t= 90.00   2161/3408 frames   32.34s elapsed
+t= 95.00   2281/3408 frames   33.91s elapsed
+t=100.00   2401/3408 frames   35.58s elapsed
+t=105.00   2521/3408 frames   37.41s elapsed
+t=110.00   2641/3408 frames   39.22s elapsed
+t=115.00   2761/3408 frames   41.22s elapsed
+t=120.00   2881/3408 frames   43.01s elapsed
+t=125.00   3001/3408 frames   44.56s elapsed
+t=130.00   3121/3408 frames   46.30s elapsed
+t=135.00   3241/3408 frames   48.10s elapsed
+t=140.00   3361/3408 frames   49.62s elapsed
+t=141.96   3408/3408 frames   50.24s elapsed
+[mp4 @ 0x89b010500] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x89ac1c180] video:110791KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.039719%
+frame= 3408 fps= 67 q=-1.0 Lsize=  110835KiB time=00:02:21.91 bitrate=6397.8kbits/s speed=2.81x elapsed=0:00:50.58    
+[libx264 @ 0x89ac18a80] frame I:76    Avg QP:11.43  size:229989
+[libx264 @ 0x89ac18a80] frame P:890   Avg QP:15.00  size: 61160
+[libx264 @ 0x89ac18a80] frame B:2442  Avg QP:16.50  size: 17010
+[libx264 @ 0x89ac18a80] consecutive B-frames:  3.5%  1.2%  5.3% 90.0%
+[libx264 @ 0x89ac18a80] mb I  I16..4: 16.2% 61.6% 22.2%
+[libx264 @ 0x89ac18a80] mb P  I16..4:  2.9%  3.6%  1.7%  P16..4: 32.3% 14.9% 12.5%  0.0%  0.0%    skip:32.0%
+[libx264 @ 0x89ac18a80] mb B  I16..4:  2.4% 12.0%  0.1%  B16..8: 16.2%  6.3%  1.5%  direct:16.2%  skip:45.3%  L0:47.3% L1:41.9% BI:10.8%
+[libx264 @ 0x89ac18a80] 8x8 transform intra:74.0% inter:59.6%
+[libx264 @ 0x89ac18a80] coded y,uvDC,uvAC intra: 65.9% 25.4% 8.8% inter: 20.2% 11.3% 2.3%
+[libx264 @ 0x89ac18a80] i16 v,h,dc,p: 66% 16% 11%  6%
+[libx264 @ 0x89ac18a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9%  6% 78%  1%  1%  1%  1%  1%  1%
+[libx264 @ 0x89ac18a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 14% 32%  5%  5%  5%  5%  5%  5%
+[libx264 @ 0x89ac18a80] i8c dc,h,v,p: 78% 11%  9%  2%
+[libx264 @ 0x89ac18a80] Weighted P-Frames: Y:11.7% UV:11.7%
+[libx264 @ 0x89ac18a80] ref P L0: 62.2% 37.8%
+[libx264 @ 0x89ac18a80] ref B L0: 73.0% 27.0%
+[libx264 @ 0x89ac18a80] ref B L1: 90.0% 10.0%
+[libx264 @ 0x89ac18a80] kb/s:6391.50

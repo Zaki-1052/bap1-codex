@@ -1,0 +1,6 @@
++zsh:2> xcrun clang++ -O2 '-std=c++17' -fobjc-arc -framework Metal -framework Foundation device.mm -o device
+In file included from device.mm:3:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdio:107:5: error: <cstdio> tried including <stdio.h> but didn't find libc++'s <stdio.h> header.           This usually means that your header search paths are not configured properly.           The header search paths should contain the C++ Standard Library headers before           any C Standard Library, and you are probably using compiler flags that make that           not be the case.
+  107 | #   error <cstdio> tried including <stdio.h> but didn't find libc++'s <stdio.h> header. \
+      |     ^
+1 error generated.

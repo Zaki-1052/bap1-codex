@@ -1,0 +1,21 @@
++zsh:3> ffprobe -v error -show_entries 'stream=codec_name,width,height,avg_frame_rate,nb_frames,pix_fmt,duration:format=size,duration:chapter=start_time,end_time:chapter_tags=title' -of compact BAP1-methylation.mp4
+stream|codec_name=h264|width=1920|height=1080|pix_fmt=yuv420p|avg_frame_rate=24/1|duration=142.000000|nb_frames=3408
+stream|codec_name=bin_data|avg_frame_rate=0/0|duration=142.000000|nb_frames=14
+chapter|start_time=0.000000|end_time=7.000000|tag:title=DNA methylation after BAP1 loss
+chapter|start_time=7.000000|end_time=16.000000|tag:title=WT • BAP1 removes ubiquitin
+chapter|start_time=16.000000|end_time=25.000000|tag:title=KO • A relative shift toward active sites
+chapter|start_time=25.000000|end_time=35.000000|tag:title=How DNMT3A1 might dock
+chapter|start_time=35.000000|end_time=46.000000|tag:title=A • H3K4me3 and RING1B gain
+chapter|start_time=46.000000|end_time=57.000000|tag:title=B • H3K27ac loss
+chapter|start_time=57.000000|end_time=69.000000|tag:title=Adult data • Matched centers and flanks
+chapter|start_time=69.000000|end_time=80.000000|tag:title=Cytosine oxidation
+chapter|start_time=80.000000|end_time=89.000000|tag:title=A smaller developmental decline
+chapter|start_time=89.000000|end_time=99.000000|tag:title=What the MeCP2–GST probe reports
+chapter|start_time=99.000000|end_time=110.000000|tag:title=What endogenous MeCP2 might read
+chapter|start_time=110.000000|end_time=122.000000|tag:title=NCoR/SMRT and HDAC3
+chapter|start_time=122.000000|end_time=131.000000|tag:title=Transcription and causal order
+chapter|start_time=131.000000|end_time=142.000000|tag:title=A test of the reader model
+format|duration=142.000000|size=113494807
++zsh:4> ffmpeg -nostdin -hide_banner -v error -xerror -i BAP1-methylation.mp4 -map 0:v -f null -
++zsh:5> echo 'decode exit code 0'
+decode exit code 0

@@ -1,0 +1,89 @@
++zsh:2> ffmpeg -n -hide_banner -nostdin -loglevel error -i BAP1-methylation.mp4 -vf 'select='\''eq(n,118)+eq(n,247)+eq(n,474)+eq(n,749)+eq(n,974)+eq(n,1300)+eq(n,1570)+eq(n,1864)+eq(n,2074)+eq(n,2300)+eq(n,2515)+eq(n,2796)+eq(n,3046)+eq(n,3300)'\'',scale=576:324,tile=2x4:padding=2:color=#303849' -fps_mode passthrough decoded-%d.png
++zsh:3> ffmpeg -n -hide_banner -nostdin -ss 116.6 -i BAP1-methylation.mp4 -frames:v 1 -update 1 -vf 'scale=1536:864:flags=lanczos' reader-frame.jpg
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'BAP1-methylation.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : DNA methylation after BAP1 loss
+    encoder         : Lavf63.1.102
+    comment         : Working model in mouse cerebellum. Protein contacts are schematic. See the accompanying evidence guide.
+  Duration: 00:02:22.00, start: 0.000000, bitrate: 6394 kb/s
+  Chapters:
+    Chapter #0:0: start 0.000000, end 7.000000
+      Metadata:
+        title           : DNA methylation after BAP1 loss
+    Chapter #0:1: start 7.000000, end 16.000000
+      Metadata:
+        title           : WT • BAP1 removes ubiquitin
+    Chapter #0:2: start 16.000000, end 25.000000
+      Metadata:
+        title           : KO • A relative shift toward active sites
+    Chapter #0:3: start 25.000000, end 35.000000
+      Metadata:
+        title           : How DNMT3A1 might dock
+    Chapter #0:4: start 35.000000, end 46.000000
+      Metadata:
+        title           : A • H3K4me3 and RING1B gain
+    Chapter #0:5: start 46.000000, end 57.000000
+      Metadata:
+        title           : B • H3K27ac loss
+    Chapter #0:6: start 57.000000, end 69.000000
+      Metadata:
+        title           : Adult data • Matched centers and flanks
+    Chapter #0:7: start 69.000000, end 80.000000
+      Metadata:
+        title           : Cytosine oxidation
+    Chapter #0:8: start 80.000000, end 89.000000
+      Metadata:
+        title           : A smaller developmental decline
+    Chapter #0:9: start 89.000000, end 99.000000
+      Metadata:
+        title           : What the MeCP2–GST probe reports
+    Chapter #0:10: start 99.000000, end 110.000000
+      Metadata:
+        title           : What endogenous MeCP2 might read
+    Chapter #0:11: start 110.000000, end 122.000000
+      Metadata:
+        title           : NCoR/SMRT and HDAC3
+    Chapter #0:12: start 122.000000, end 131.000000
+      Metadata:
+        title           : Transcription and causal order
+    Chapter #0:13: start 131.000000, end 142.000000
+      Metadata:
+        title           : A test of the reader model
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080, 6391 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](eng): Data: bin_data (text / 0x74786574), 0 kb/s
+    Metadata:
+      handler_name    : SubtitleHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Output #0, image2, to 'reader-frame.jpg':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : DNA methylation after BAP1 loss
+    comment         : Working model in mouse cerebellum. Protein contacts are schematic. See the accompanying evidence guide.
+    encoder         : Lavf63.1.102
+  Chapters:
+    Chapter #0:0: start 0.000000, end 5.400000
+      Metadata:
+        title           : NCoR/SMRT and HDAC3
+    Chapter #0:1: start 5.400000, end 14.400000
+      Metadata:
+        title           : Transcription and causal order
+    Chapter #0:2: start 14.400000, end 25.400000
+      Metadata:
+        title           : A test of the reader model
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, bt709/unknown/unknown, progressive), 1536x864, q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 mjpeg
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[out#0/image2 @ 0x7e905c180] video:82KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=9.2 Lsize=N/A time=00:00:00.04 bitrate=N/A dup=1 drop=0 speed=0.691x elapsed=0:00:00.06    

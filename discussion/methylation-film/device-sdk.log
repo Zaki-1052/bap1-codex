@@ -1,0 +1,3 @@
++zsh:2> env -u CPATH -u CPLUS_INCLUDE_PATH xcrun clang++ -O2 '-std=c++17' -fobjc-arc -framework Metal -framework Foundation device.mm -o device
++zsh:2> ./device
+No Metal device available.

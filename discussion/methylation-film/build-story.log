@@ -1,0 +1,1 @@
+env -u CPATH -u CPLUS_INCLUDE_PATH xcrun clang++ -std=c++17 -O3 -fobjc-arc -Wall -Wextra Film.mm -framework Foundation -framework Metal -framework CoreGraphics -framework CoreText -o film

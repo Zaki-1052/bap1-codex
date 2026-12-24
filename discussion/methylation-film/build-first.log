@@ -1,0 +1,42 @@
+env -u CPATH -u CPLUS_INCLUDE_PATH xcrun clang++ -std=c++17 -O3 -fobjc-arc -Wall -Wextra Film.mm -framework Foundation -framework Metal -framework CoreGraphics -framework CoreText -o film
+In file included from Film.mm:2:
+In file included from ./Render.hpp:6:
+./Molecules.hpp:35:30: warning: 'pi' is deprecated: first deprecated in macOS 10.8 [-Wdeprecated-declarations]
+   35 |     V dir(){double f=rnd()*2*pi,z=2*rnd()-1,r=sqrt(1-z*z);return {cos(f)*r,sin(f)*r,z};}
+      |                              ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Headers/fp.h:1191:23: note: 'pi' has been explicitly marked deprecated here
+ 1191 | extern const double_t pi                                             __OSX_AVAILABLE_BUT_DEPRECATED(__MAC_10_0, __MAC_10_8, __IPHONE_NA, __IPHONE_NA);
+      |                       ^
+In file included from Film.mm:2:
+In file included from ./Render.hpp:6:
+./Molecules.hpp:88:90: warning: 'pi' is deprecated: first deprecated in macOS 10.8 [-Wdeprecated-declarations]
+   88 |             V p=mix(a,b,t)+V{.26*cos(t*10+seed),bend+.16*sin(t*12),.3*sin(9*t+seed)}*sin(pi*t);
+      |                                                                                          ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Headers/fp.h:1191:23: note: 'pi' has been explicitly marked deprecated here
+ 1191 | extern const double_t pi                                             __OSX_AVAILABLE_BUT_DEPRECATED(__MAC_10_0, __MAC_10_8, __IPHONE_NA, __IPHONE_NA);
+      |                       ^
+In file included from Film.mm:2:
+In file included from ./Render.hpp:6:
+./Molecules.hpp:106:24: warning: 'pi' is deprecated: first deprecated in macOS 10.8 [-Wdeprecated-declarations]
+  106 |         double angle=2*pi*s/10.5+phase;
+      |                        ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Headers/fp.h:1191:23: note: 'pi' has been explicitly marked deprecated here
+ 1191 | extern const double_t pi                                             __OSX_AVAILABLE_BUT_DEPRECATED(__MAC_10_0, __MAC_10_8, __IPHONE_NA, __IPHONE_NA);
+      |                       ^
+In file included from Film.mm:2:
+In file included from ./Render.hpp:6:
+./Molecules.hpp:141:24: warning: 'pi' is deprecated: first deprecated in macOS 10.8 [-Wdeprecated-declarations]
+  141 |             double a=j*pi/2+k*.61;
+      |                        ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Headers/fp.h:1191:23: note: 'pi' has been explicitly marked deprecated here
+ 1191 | extern const double_t pi                                             __OSX_AVAILABLE_BUT_DEPRECATED(__MAC_10_0, __MAC_10_8, __IPHONE_NA, __IPHONE_NA);
+      |                       ^
+In file included from Film.mm:2:
+In file included from ./Render.hpp:6:
+./Molecules.hpp:146:24: warning: 'pi' is deprecated: first deprecated in macOS 10.8 [-Wdeprecated-declarations]
+  146 |             double a=j*pi/2+2.45;
+      |                        ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Headers/fp.h:1191:23: note: 'pi' has been explicitly marked deprecated here
+ 1191 | extern const double_t pi                                             __OSX_AVAILABLE_BUT_DEPRECATED(__MAC_10_0, __MAC_10_8, __IPHONE_NA, __IPHONE_NA);
+      |                       ^
+5 warnings generated.

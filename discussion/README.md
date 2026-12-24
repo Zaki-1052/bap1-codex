@@ -10,6 +10,10 @@ figure to inspect here. Read this section when switching assistants.
 
 ## Explanations
 
+[DNA methylation after BAP1 loss · 3D film](methylation-film/BAP1-presentation.mp4) · 2 min 22 s, silent, with chapters. [Could MeCP2 reinforce the loss of H3K27ac?](methylation-film/README.md)
+
+[Original film discussion and tables, verbatim](methylation-film-discussion.md) · [URS conference slides](URS-methylation.pdf) · [Full-quality film via Git LFS](methylation-film/BAP1-methylation.mp4)
+
 [WT and Bap1 KO at the two classes of regulatory centers](methylation-model/BAP1-WT-vs-KO.pdf) · [How to read the four panels](methylation-model/README.md#why-do-the-two-classes-of-centers-diverge) · [Original discussion with tables, verbatim](methylation-phenotype.md)
 
 [Why is there more 5mCG in adult Bap1 mutants?](methylation-model/README.md) · [Working model for a slide](methylation-model/BAP1-working-model.pdf) · [Detailed schematic and measurements](methylation-model/BAP1-methylation.pdf)

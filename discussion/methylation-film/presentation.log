@@ -1,0 +1,4 @@
++zsh:2> ffmpeg -n -hide_banner -nostdin -nostats -loglevel warning -i BAP1-methylation.mp4 -map 0:v:0 -map_metadata 0 -map_chapters 0 -an -c:v libx264 -threads 6 -preset fast -crf 21 -maxrate 5300k -bufsize 8500k -g 48 -pix_fmt yuv420p -movflags +faststart BAP1-presentation.mp4
++zsh:2> ffprobe -v error -select_streams v:0 -count_frames -show_entries 'stream=codec_name,width,height,duration,nb_read_frames:format=size' -of compact BAP1-presentation.mp4
+stream|codec_name=h264|width=1920|height=1080|duration=142.000000|nb_read_frames=3408
+format|size=62860673
